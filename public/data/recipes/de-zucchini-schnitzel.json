@@ -1,6 +1,6 @@
 {
   "id": "de-zucchini-schnitzel",
-  "title": "Zucchinischetzel",
+  "title": "Zucchinischnitzel",
   "description": "Längs geschnittene Zucchinischeiben in knuspriger Panier, schnell in der Pfanne oder aus der Heißluftfritteuse gebraten. Dazu Zitrone und frische Kräuter.",
   "images": [
     "media/recipes/de-zucchini-schnitzel.svg"
@@ -300,13 +300,13 @@
           "equipmentState": "Heißluftfritteuse: 190 °C"
         }
       },
-      "alertText": "Die Zucchinischetzel sind gar. Jetzt anrichten."
+      "alertText": "Die Zucchinischnitzel sind gar. Jetzt anrichten."
     },
     {
       "id": "servieren",
       "phaseId": "anrichten",
       "title": "Anrichten und servieren",
-      "instruction": "Zucchinischetzel auf Küchenpapier abtropfen lassen und mit Zitrone und gehackter Petersilie servieren.",
+      "instruction": "Zucchinischnitzel auf Küchenpapier abtropfen lassen und mit Zitrone und gehackter Petersilie servieren.",
       "durationMinutes": 3,
       "ingredients": [
         {
