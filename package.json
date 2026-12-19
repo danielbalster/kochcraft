@@ -8,7 +8,8 @@
     "build": "tsc --noEmit && vite build",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.ts",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "pixel-previews": "node scripts/generate-pixel-previews.mjs"
   },
   "dependencies": {
     "idb": "^8.0.4",
