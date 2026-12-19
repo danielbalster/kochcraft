@@ -109,3 +109,14 @@ Acceptance criteria:
 - Custom names are saved with the menu and appear in lanes, role selectors, handoff labels, role cards and role views.
 - QR payloads carry the custom names so participant devices show the same names.
 - Removing assistants drops their custom names; clearing a name falls back to the derived role name.
+
+## US-12: Customize a recipe per person and label the dish
+
+As a host, I want to customize a menu recipe for an individual guest – leaving out ingredients, adding special ingredients and noting requests – so that the right plate is clearly labelled and served.
+
+Acceptance criteria:
+- Every menu recipe entry has per-person customizations with person name, ingredients to leave out from the resolved recipe, free-text special ingredients and a note.
+- A customization such as `Anna: ohne Zwiebeln · mit Thunfisch` appears as a dish label on the entry card, in timeline tooltips and task list rows, on role cards and in the shared role view for that recipe.
+- A dedicated plate-label overview lists all customizations by course, recipe, person and details; `Teller-Labels drucken` prints only the labels.
+- Customizations are saved with the menu, cloned on duplication and carried through the QR payload so participant devices show the same labels.
+- Customizing one guest does not change the recipe, tasks or timing for the rest of the menu.

@@ -34,6 +34,14 @@ function duplicateMenu(source: Menu): Menu {
             )
           : undefined,
         includedSubRecipes: entry.includedSubRecipes ? [...entry.includedSubRecipes] : undefined,
+        customizations: entry.customizations
+          ? entry.customizations.map((customization) => ({
+              ...customization,
+              omitIngredientIds: customization.omitIngredientIds
+                ? [...customization.omitIngredientIds]
+                : undefined,
+            }))
+          : undefined,
       })),
     })),
     taskAssignments: {},

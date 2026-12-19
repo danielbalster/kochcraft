@@ -4642,3 +4642,134 @@ ol {
   border-radius: var(--radius-md);
   background: var(--surface-2);
 }
+
+.menu-customizations {
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--border);
+}
+
+.menu-customization-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+}
+
+.menu-customization-head {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.menu-customization-head .field {
+  flex: 1;
+  min-width: 12rem;
+}
+
+.menu-omit-details summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.menu-omit-grid {
+  display: grid;
+  gap: 0.3rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-top: 0.5rem;
+  max-height: 220px;
+  overflow-y: auto;
+  padding: 0.25rem;
+}
+
+.menu-customization-preview {
+  border-left: 3px solid var(--accent);
+  padding-left: 0.55rem;
+}
+
+.menu-dish-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.4rem;
+}
+
+.menu-dish-label {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: var(--accent-soft);
+  color: var(--text);
+  font-weight: 600;
+}
+
+.menu-dish-labels-box {
+  margin-top: 0.75rem;
+}
+
+.menu-dish-label-list {
+  list-style: none;
+  margin: 0.4rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.menu-plate-labels {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+.menu-plate-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1rem;
+  border: 2px solid var(--text);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  break-inside: avoid;
+}
+
+.menu-plate-label strong {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+}
+
+.menu-plate-label-recipe {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.menu-plate-label-detail {
+  margin-top: 0.35rem;
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--border);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  .print-area,
+  .print-area * {
+    visibility: visible;
+  }
+
+  .print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    color: #000;
+  }
+}

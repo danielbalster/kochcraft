@@ -1,6 +1,6 @@
-import type { MenuPlan, MenuRole } from './types';
+import type { MenuCustomization, MenuPlan, MenuRole } from './types';
 
-export const MENU_PAYLOAD_VERSION = 1;
+export const MENU_PAYLOAD_VERSION = 2;
 
 export interface MenuPayloadRole {
   id: string;
@@ -15,6 +15,7 @@ export interface MenuPayloadEntry {
   portions: number;
   compilerSelection: Record<string, string[]>;
   includedSubRecipes: string[];
+  customizations: MenuCustomization[];
 }
 
 export interface MenuPayloadCourse {
@@ -44,6 +45,16 @@ export type MenuDecodeResult =
   | { ok: true; payload: MenuPayload }
   | { ok: false; error: string };
 
+type CompactCustomization = [string, string, string[], string, string];
+type CompactEntry = [
+  string,
+  string,
+  number,
+  Record<string, string[]>,
+  string[],
+  CompactCustomization[],
+];
+
 interface CompactMenuPayload {
   v: number;
   m?: string;
@@ -51,7 +62,7 @@ interface CompactMenuPayload {
   s?: string;
   a: number;
   role: string;
-  courses: Array<[string, string, Array<[string, string, number, Record<string, string[]>, string[]]>]>;
+  courses: Array<[string, string, CompactEntry[]]>;
   roles: Array<[string, string, number, string[]]>;
   tc?: Record<string, string>;
   rc?: Record<string, string>;
@@ -100,6 +111,13 @@ function compactPayload(payload: MenuPayload): CompactMenuPayload {
         entry.portions,
         entry.compilerSelection,
         entry.includedSubRecipes,
+        (entry.customizations ?? []).map((customization) => [
+          customization.id,
+          customization.person,
+          customization.omitIngredientIds ?? [],
+          customization.extras ?? '',
+          customization.note ?? '',
+        ]),
       ]),
     ]),
     roles: payload.roles.map((role) => [
@@ -203,12 +221,39 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
         }
         compilerSelection[slotId] = optionIds;
       }
+      const customizations: MenuCustomization[] = [];
+      if (entry[5] !== undefined) {
+        if (!Array.isArray(entry[5])) {
+          return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+        }
+        for (const rawCustomization of entry[5] as unknown[]) {
+          if (
+            !Array.isArray(rawCustomization) ||
+            typeof rawCustomization[0] !== 'string' ||
+            typeof rawCustomization[1] !== 'string' ||
+            !isStringArray(rawCustomization[2]) ||
+            typeof rawCustomization[3] !== 'string' ||
+            typeof rawCustomization[4] !== 'string'
+          ) {
+            return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+          }
+          const customization: MenuCustomization = {
+            id: rawCustomization[0],
+            person: rawCustomization[1],
+            omitIngredientIds: [...rawCustomization[2]],
+          };
+          if (rawCustomization[3]) customization.extras = rawCustomization[3];
+          if (rawCustomization[4]) customization.note = rawCustomization[4];
+          customizations.push(customization);
+        }
+      }
       entries.push({
         id: entry[0],
         recipeId: entry[1],
         portions: Math.max(1, Math.round(entry[2])),
         compilerSelection,
         includedSubRecipes: [...(entry[4] as string[])],
+        customizations,
       });
     }
     courses.push({ id: course[0], title: course[1], entries });
@@ -296,6 +341,12 @@ export function createMenuPayload(plan: MenuPlan, roleId: string): MenuPayload {
             Object.entries(entry.compilerSelection ?? {}).map(([slotId, ids]) => [slotId, [...ids]]),
           ),
           includedSubRecipes: [...(entry.includedSubRecipes ?? [])],
+          customizations: (entry.customizations ?? []).map((customization) => ({
+            ...customization,
+            omitIngredientIds: customization.omitIngredientIds
+              ? [...customization.omitIngredientIds]
+              : undefined,
+          })),
         };
         if (existing) {
           existing.entries.push(payloadEntry);

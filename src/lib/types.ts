@@ -375,12 +375,21 @@ export interface AssistantSession {
   backgroundTimers: RunningTimer[];
 }
 
+export interface MenuCustomization {
+  id: string;
+  person: string;
+  omitIngredientIds?: string[];
+  extras?: string;
+  note?: string;
+}
+
 export interface MenuEntry {
   id: string;
   recipeId: string;
   portions: number;
   compilerSelection?: Record<string, string[]>;
   includedSubRecipes?: string[];
+  customizations?: MenuCustomization[];
 }
 
 export interface MenuCourse {
@@ -468,6 +477,7 @@ export interface MenuPlanEntry {
   portions: number;
   compilerSelection: Record<string, string[]>;
   includedSubRecipes: string[];
+  customizations: MenuCustomization[];
   recipe: Recipe;
   ready: boolean;
 }
@@ -492,6 +502,7 @@ export interface MenuScenarioEntry {
   portions: number;
   compilerSelection: Record<string, string[]>;
   includedSubRecipes: string[];
+  customizations?: MenuCustomization[];
 }
 
 export interface MenuScenarioCourse {

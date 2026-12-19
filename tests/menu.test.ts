@@ -6,6 +6,8 @@ import {
   clampMenuAssistantCount,
   deriveMenuLaneWaits,
   formatServeOffset,
+  menuCustomizationDetails,
+  menuCustomizationLabel,
   menuFromScenario,
   menuOffsetLabel,
   menuRoleStartOffset,
@@ -398,6 +400,60 @@ test('custom assistant names override derived role names and travel in the paylo
   assert.deepEqual(
     rebuilt.roles.map((role) => role.name),
     ['Chef', 'Anna', 'Ben'],
+  );
+});
+
+test('per-person recipe customizations label dishes and round-trip through the payload', () => {
+  const menu = sampleMenu(0);
+  menu.courses[0].entries[0].customizations = [
+    {
+      id: 'c1',
+      person: 'Anna',
+      omitIngredientIds: ['salat'],
+      extras: 'Thunfisch',
+      note: 'ohne Dressing',
+    },
+    {
+      id: 'c2',
+      person: 'Ben',
+      extras: 'Salami',
+      note: 'gut durchgebacken',
+    },
+    { id: 'c3', person: '', note: '' },
+  ];
+  const plan = buildMenuPlan({ menu, recipesById: recipesById() });
+  const entry = plan.entries.find((item) => item.id === 'entry-a');
+  assert.ok(entry);
+  assert.equal(entry.customizations.length, 3);
+  assert.equal(
+    menuCustomizationLabel(entry.customizations[0], entry.recipe),
+    'Anna: ohne Salat · mit Thunfisch · ohne Dressing',
+  );
+  assert.equal(
+    menuCustomizationLabel(entry.customizations[1], entry.recipe),
+    'Ben: mit Salami · gut durchgebacken',
+  );
+  assert.equal(menuCustomizationLabel(entry.customizations[2], entry.recipe), '');
+  assert.equal(menuCustomizationDetails(entry.customizations[0], entry.recipe), 'ohne Salat · mit Thunfisch · ohne Dressing');
+
+  const payload = createMenuPayload(plan, 'chef');
+  const decoded = decodeMenuPayload(encodeMenuPayload(payload));
+  assert.equal(decoded.ok, true);
+  if (!decoded.ok) return;
+  const payloadEntry = decoded.payload.scenario.courses[0].entries[0];
+  assert.equal(payloadEntry.customizations.length, 3);
+  assert.deepEqual(payloadEntry.customizations[0].omitIngredientIds, ['salat']);
+  assert.equal(payloadEntry.customizations[0].extras, 'Thunfisch');
+  assert.equal(payloadEntry.customizations[0].note, 'ohne Dressing');
+  assert.equal(payloadEntry.customizations[1].person, 'Ben');
+
+  const rebuiltMenu = menuFromScenario(decoded.payload.scenario);
+  const rebuiltPlan = buildMenuPlan({ menu: rebuiltMenu, recipesById: recipesById() });
+  const rebuiltEntry = rebuiltPlan.entries.find((item) => item.id === 'entry-a');
+  assert.ok(rebuiltEntry);
+  assert.equal(
+    menuCustomizationLabel(rebuiltEntry.customizations[0], rebuiltEntry.recipe),
+    'Anna: ohne Salat · mit Thunfisch · ohne Dressing',
   );
 });
 

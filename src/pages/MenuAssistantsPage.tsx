@@ -6,6 +6,7 @@ import {
   MAX_MENU_ASSISTANTS,
   buildMenuPlan,
   clampMenuAssistantCount,
+  menuCustomizationLabel,
   menuRoleTasks,
   menuRoleTotalMinutes,
   menuTimeLabel,
@@ -220,6 +221,17 @@ export function MenuAssistantsPage() {
           {plan.roles.map((role) => {
             const entry = qrEntries.find((item) => item.roleId === role.id);
             const tasks = menuRoleTasks(plan, role.id);
+            const entryIds = new Set(tasks.map((task) => task.entryId));
+            const dishLabels = plan.entries
+              .filter((planEntry) => entryIds.has(planEntry.id))
+              .flatMap((planEntry) =>
+                planEntry.customizations
+                  .map((customization) => ({
+                    key: `${planEntry.id}:${customization.id}`,
+                    label: menuCustomizationLabel(customization, planEntry.recipe),
+                  }))
+                  .filter((item) => item.label.length > 0),
+              );
             return (
               <article className="card assistant-role-card" key={role.id}>
                 <div className="assistant-role-card-head">
@@ -263,6 +275,15 @@ export function MenuAssistantsPage() {
                     onChange={(event) => setRoleComment(role.id, event.target.value)}
                   />
                 </label>
+                {dishLabels.length > 0 ? (
+                  <div className="menu-dish-labels">
+                    {dishLabels.map((item) => (
+                      <span className="pill pill-soft menu-dish-label" key={item.key}>
+                        Teller-Label: {item.label}
+                      </span>
+                    ))}
+                  </div>
+                ) : null}
                 <ul className="assistant-role-task-list">
                   {tasks.slice(0, 5).map((task) => (
                     <li key={task.key}>

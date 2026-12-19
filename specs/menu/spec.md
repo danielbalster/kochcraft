@@ -39,6 +39,16 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - The scheduler and previews use each entry's compiled recipe; changes to an entry configuration update the menu plan and reset derived entry assignments only where tasks no longer exist.
 - Opening a recipe from a menu entry leads to the recipe page and its existing flow; the menu entry configuration stays in the menu and does not overwrite the recipe's saved state.
 
+### Per-person recipe customizations
+
+- Individual guests can be accommodated per menu recipe entry without a global guest list: every entry stores its own list of personal customizations.
+- Each customization has a person name, optional ingredients of the resolved recipe to leave out (for example `Zwiebeln`), optional free-text special ingredients (for example `Thunfisch` or `Salami`), and an optional note.
+- Omission checkboxes list the ingredients of the entry's resolved compiled recipe, including included sub-recipes; customizations apply only to that person's dish and do not change ingredients, tasks or timing for the rest of the menu.
+- When a customization has content, the dish for that person is labelled with a `Teller-Label` built from the person name and the German summary: `ohne <Zutaten>`, `mit <besonderen Zutaten>` and/or the note (for example `Anna: ohne Zwiebeln · mit Thunfisch`).
+- Dish labels appear on the menu entry card, in timeline task tooltips and the task list, on role cards, in the shared role view for the affected recipe, and in a dedicated plate-label overview on the menu page.
+- The plate-label overview lists every customization clearly by course, recipe, person and details and offers a print action that prints only the labels.
+- Customizations are saved with the menu, survive reloads, are cloned when a menu is duplicated and are embedded in the QR payload so participant devices show the same dish labels.
+
 ### Global scheduler
 
 - The menu has one serving anchor; the global schedule is expressed relative to serving (`0 min`), with tasks placed as late as possible before it.
@@ -110,4 +120,5 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - Renamed assistants appear with their custom names across lanes, handoffs, role cards, role views and participant devices.
 - Each role opens on a phone by scanning its QR code, shows the same menu scenario, and works through its tasks locally with timeline, timers and `Geliefert` confirmations.
 - Task comments and role comments are saved with the menu, visible in the timeline and role views, and carried by the QR payload to participant devices.
+- A guest can be accommodated per recipe with omitted ingredients, special ingredients and a note; the resulting dish is labelled everywhere and listed in a printable plate-label overview.
 - All screens remain readable on narrow mobile screens in both themes and all texts are German.

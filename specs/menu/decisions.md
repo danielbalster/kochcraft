@@ -95,3 +95,19 @@ Status: Accepted
 Decision: Menus store custom assistant names keyed by role id (`assist-N`). Assistant roles can be renamed in the menu editor and in the team QR setup; the derived role name is the fallback when no custom name is set. Custom names are applied when the plan is built, appear in lanes, handoff labels, role cards and role views, travel in the QR payload's role names and are filtered together with other role data when the assistant count shrinks. Chef remains `Chef`.
 
 Consequences: Real names make delegation in the kitchen clearer while role ids remain stable for assignments, comments and session keys.
+
+## D-013: Per-person customizations attached to recipe entries
+
+Status: Accepted
+
+Decision: Menus have no global guest list. Each menu recipe entry stores its own customization list with person name, ingredient ids of the resolved recipe to omit, free-text special ingredients and an optional note. Customizations are labels and kitchen instructions per person; they do not alter the recipe, tasks or schedule for the rest of the table.
+
+Consequences: A guest asking for a dish without onions or with tuna instead of salami is handled directly on the affected recipe. Copying a menu clones its customizations, and the resolved recipe supplies ingredient names for labels and omission checkboxes.
+
+## D-014: Dish labels everywhere and printable plate labels
+
+Status: Accepted
+
+Decision: Any customization with content produces a German `Teller-Label`. Labels are shown on the menu entry card, in timeline tooltips and task list rows, on role cards, in the shared role view for the recipe group, and in a dedicated plate-label overview with a print action that prints only the labels. Customizations are included in the versioned QR payload (payload version 2).
+
+Consequences: Everyone can identify customized plates at serving time, and participant devices show the same labels as the master. The payload version bump rejects outdated menu QR codes with a German message so stale devices cannot miss customizations.

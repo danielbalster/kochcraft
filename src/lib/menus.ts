@@ -14,6 +14,7 @@ import type {
   EquipmentItem,
   Menu,
   MenuCourse,
+  MenuCustomization,
   MenuEntry,
   MenuHandoff,
   MenuLaneWait,
@@ -69,6 +70,45 @@ export function newMenuEntryId(): string {
   return `entry-${Date.now().toString(36)}-${randomSuffix()}`;
 }
 
+export function newMenuCustomizationId(): string {
+  return `custom-${Date.now().toString(36)}-${randomSuffix()}`;
+}
+
+export function cloneMenuCustomizations(
+  customizations: MenuCustomization[] | undefined,
+): MenuCustomization[] | undefined {
+  if (!customizations) return undefined;
+  return customizations.map((customization) => ({
+    ...customization,
+    omitIngredientIds: customization.omitIngredientIds
+      ? [...customization.omitIngredientIds]
+      : undefined,
+  }));
+}
+
+export function menuCustomizationDetails(customization: MenuCustomization, recipe: Recipe): string {
+  const parts: string[] = [];
+  const omitIds = customization.omitIngredientIds ?? [];
+  if (omitIds.length > 0) {
+    const names = omitIds
+      .map((id) => recipe.ingredients.find((ingredient) => ingredient.id === id)?.name ?? id)
+      .filter((name, index, list) => list.indexOf(name) === index);
+    if (names.length > 0) parts.push(`ohne ${names.join(', ')}`);
+  }
+  const extras = customization.extras?.trim();
+  if (extras) parts.push(`mit ${extras}`);
+  const note = customization.note?.trim();
+  if (note) parts.push(note);
+  return parts.join(' · ');
+}
+
+export function menuCustomizationLabel(customization: MenuCustomization, recipe: Recipe): string {
+  const person = customization.person.trim() || 'Gast';
+  const details = menuCustomizationDetails(customization, recipe);
+  if (!customization.person.trim() && !details) return '';
+  return details ? `${person}: ${details}` : `${person}`;
+}
+
 export function clampMenuAssistantCount(value: number): number {
   if (!Number.isFinite(value)) return MIN_MENU_ASSISTANTS;
   return Math.max(MIN_MENU_ASSISTANTS, Math.min(MAX_MENU_ASSISTANTS, Math.round(value)));
@@ -121,6 +161,7 @@ export function menuScenarioFromMenu(menu: Menu): MenuScenario {
         portions: entry.portions,
         compilerSelection: entry.compilerSelection ?? {},
         includedSubRecipes: entry.includedSubRecipes ?? [],
+        customizations: cloneMenuCustomizations(entry.customizations) ?? [],
       })),
     })),
     taskComments: { ...(menu.taskComments ?? {}) },
@@ -146,6 +187,7 @@ export function menuFromScenario(scenario: MenuScenario): Menu {
         portions: entry.portions,
         compilerSelection: entry.compilerSelection,
         includedSubRecipes: entry.includedSubRecipes,
+        customizations: cloneMenuCustomizations(entry.customizations) ?? [],
       })),
     })),
   };
@@ -294,6 +336,7 @@ function buildEntryBundle(
       portions: entry.portions,
       compilerSelection: { ...(entry.compilerSelection ?? {}) },
       includedSubRecipes: [...(entry.includedSubRecipes ?? [])],
+      customizations: cloneMenuCustomizations(entry.customizations) ?? [],
       recipe: resolved,
       ready,
     },

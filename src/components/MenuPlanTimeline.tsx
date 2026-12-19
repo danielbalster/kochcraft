@@ -2,6 +2,7 @@ import { useState, type DragEvent } from 'react';
 import { flowAxisTicks } from './FlowGraph';
 import {
   deriveMenuLaneWaits,
+  menuCustomizationLabel,
   menuDeliveriesForTask,
   menuHandoffsForTask,
   menuRoleById,
@@ -26,6 +27,9 @@ function taskTooltip(plan: MenuPlan, task: MenuTask): string {
   const roleName = (id: string) => menuRoleById(plan, id)?.name ?? id;
   const timeLabel = (offset: number) => menuTimeLabel(offset, plan.serveAt);
   const entry = plan.entries.find((item) => item.id === task.entryId);
+  const entryLabels = entry
+    ? entry.customizations.map((customization) => menuCustomizationLabel(customization, entry.recipe)).filter(Boolean)
+    : [];
   const deliveries = menuDeliveriesForTask(plan, task.key).map(
     (handoff) => `Liefern ${timeLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}`,
   );
@@ -34,6 +38,7 @@ function taskTooltip(plan: MenuPlan, task: MenuTask): string {
     `Start ${timeLabel(task.startOffsetMinutes)}`,
     `Ende ${timeLabel(menuTaskEndOffset(task))}`,
     menuTaskActivity(task) === 'waiting' ? 'Warten' : 'Arbeit',
+    ...(entryLabels.length > 0 ? [`Teller-Label: ${entryLabels.join('; ')}`] : []),
     ...(task.comment ? [`Notiz: ${task.comment}`] : []),
     ...deliveries,
   ].join(' · ');
@@ -277,6 +282,11 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
         <ul className="plan-task-list">
           {sortedTasks.map((task) => {
             const entry = entryById.get(task.entryId);
+            const taskLabels = entry
+              ? entry.customizations
+                  .map((customization) => menuCustomizationLabel(customization, entry.recipe))
+                  .filter(Boolean)
+              : [];
             const kindLabel = task.kind === 'preparation' ? 'Vorbereitung' : 'Kochen';
             const activity = menuTaskActivity(task);
             const waitMinutes = menuTaskWaitMinutes(task);
@@ -301,6 +311,15 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                     {kindLabel} · Start {timeLabel(task.startOffsetMinutes)} · Ende{' '}
                     {timeLabel(menuTaskEndOffset(task))}
                   </span>
+                  {taskLabels.length > 0 ? (
+                    <div className="menu-dish-labels">
+                      {taskLabels.map((label) => (
+                        <span className="pill pill-soft menu-dish-label" key={label}>
+                          Teller-Label: {label}
+                        </span>
+                      ))}
+                    </div>
+                  ) : null}
                   {deliveries.map((handoff) => (
                     <span className="plan-task-delivery" key={handoff.id}>
                       Liefern {timeLabel(handoff.deadlineOffsetMinutes)} an{' '}

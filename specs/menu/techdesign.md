@@ -5,16 +5,18 @@
 ### Types (`src/lib/types.ts`)
 
 - `MenuCourse`: `id`, `title` (German), `custom`, ordered recipe entries.
-- `MenuEntry`: `id`, `recipeId`, `portions`, optional `compilerSelection`, optional `includedSubRecipes`.
+- `MenuCustomization`: `id`, `person`, optional `omitIngredientIds`, optional `extras` free text and optional `note`.
+- `MenuEntry`: `id`, `recipeId`, `portions`, optional `compilerSelection`, optional `includedSubRecipes`, optional `customizations: MenuCustomization[]`.
 - `Menu`: `id`, `name`, optional `serveAt` (`HH:MM`), ordered `courses`, `assistantCount`, `taskAssignments: Record<string, string>` keyed by menu task key, optional `taskComments: Record<string, string>` keyed by menu task key, optional `roleComments: Record<string, string>` keyed by role id and optional `roleNames: Record<string, string>` for custom assistant names keyed by role id.
 - `MenuTaskKind = 'preparation' | 'step'`, `MenuTaskActivity = 'busy' | 'waiting'`.
 - `MenuTask`: stable `key` (`<entryId>:<recipeTaskId>`), `entryId`, `recipeId`, `courseId`, `kind`, `sourceId`, optional `parentTaskId`, global `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes` (relative to serving, negative before serving), optional `earliestStartMinutes`, `ingredientIds`, optional `ingredientForms`, optional `processingIds`, `equipmentIds`, optional `equipmentState`, optional `backgroundTimer`, optional `alertText`, optional `nextHint`, optional `concurrent`, optional `comment`.
 - `MenuHandoff`: `id`, `fromRoleId`, `toRoleId`, `fromTaskKey`, `toTaskKey`, `entryId`, `label`, `deadlineOffsetMinutes`, `ingredientIds`.
 - `MenuLaneWait`: `id`, `roleId`, `startMinutes`, `endMinutes`, `reason: 'handoff' | 'process' | 'holding'`, optional `taskKey`, optional `handoffId`, `label`.
 - `MenuRole`: `id`, `name`, `kind: 'chef' | 'assistant'`, ordered task keys.
-- `MenuPlanEntry`: entry id, `recipeId`, `courseId`, `courseTitle`, portions, compiler selection, included sub-recipes, resolved compiled `recipe` and readiness flag.
+- `MenuPlanEntry`: entry id, `recipeId`, `courseId`, `courseTitle`, portions, compiler selection, included sub-recipes, cloned `customizations`, resolved compiled `recipe` and readiness flag.
 - `MenuPlan`: `version`, `menuId`, `menuName`, `serveAt?`, resolved `entries`, `assistantCount`, `roles`, `tasks`, `handoffs`, `startBeforeServeMinutes`, `roleComments`.
-- `MenuScenario` and `MenuScenarioPayload`: compact encoded menu scenario with menu id/name, serving time, assistant count, courses and entry configuration, plus `taskComments` and `roleComments`, target `roleId` and embedded role assignments.
+- `MenuScenarioEntry`: entry configuration plus optional `customizations`.
+- `MenuScenario` and `MenuScenarioPayload`: compact encoded menu scenario with menu id/name, serving time, assistant count, courses, entry configuration and per-entry customizations, plus `taskComments` and `roleComments`, target `roleId` and embedded role assignments.
 - `MenuRoleSession`: same shape as `AssistantSession` keyed by menu role and scenario hash (`startedAt?`, `completedTaskKeys`, `deliveredHandoffIds`, step timer, background timers).
 
 ### Plan derivation (`src/lib/menus.ts`)
@@ -25,6 +27,7 @@ Pure, deterministic helpers:
 - `menuScenarioFromMenu(menu)` and `menuFromScenario(scenario)`: convert between saved menus and the QR scenario representation.
 - `parseServeTime(serveAt)`, `formatServeOffset(serveAt, offsetMinutes)` and `menuTimeLabel(offsetMinutes, serveAt)`: parse `HH:MM`, compute absolute clock labels around serving with modulo-24-hour wrapping and fall back to `menuOffsetLabel` relative labels when no serve time is set.
 - `assignMenuRoles` applies `menu.roleNames` to assistant roles after deriving default role names, before handoffs are derived, so handoff labels, lanes, role cards, role views and payload role names use the custom names. Role ids stay `assist-N`.
+- `newMenuCustomizationId()`, `cloneMenuCustomizations()`, `menuCustomizationDetails(customization, recipe)` and `menuCustomizationLabel(customization, recipe)` build per-person customizations and their German labels (`ohne …`, `mit …`, note) using ingredient names from the resolved recipe; empty customizations produce no label.
 - `buildMenuPlan(input)`: resolves entries, collects tasks, applies task comments from the menu, derives global roles, applies overrides, schedules backwards and records role comments for existing roles. Per-entry task collection reuses the existing assistant plan builder internals for preparation checklist tasks (heat-up and ingredient requirement tasks), preparation subtask splitting with explicit subtasks and processings, and cooking steps; menu task keys are namespaced with the entry id and carry course/recipe metadata.
 - Task comments are keyed by menu task key on the menu and copied onto matching plan tasks; role comments are keyed by role id and filtered to roles present in the plan, including when `applyMenuRolePlan` reapplies payload roles.
   - Global roles: `Chef` plus assistant roles derived from typical lane classification (preparation, stove, oven, side, sauce) across all entries; fallback names `Assistenz N`. Lane balancing distributes tasks by classification, cumulative duration and entry proximity so every task has exactly one role and unused lanes receive meaningful tasks.
@@ -42,8 +45,8 @@ Pure, deterministic helpers:
 ### Payload codec (`src/lib/menuPayload.ts`)
 
 - Versioned compact object with short keys and base64url encoding, reusing the strategies of `assistantPayload.ts`: stores ids, courses, entry configuration, assistant count, role task lists and target role once.
-- `encodeMenuPayload(payload)` and `decodeMenuPayload(raw)`; decode validates version, shape, required ids, role references and optional comment maps and returns a typed result or a German error code. Non-empty task and role comments are encoded compactly in `tc` and `rc` fields.
-- Recipe content, explicit subtasks and processings are resolved by id on the receiving device, then the plan is rebuilt with comments and payload role assignments are applied through `applyMenuRolePlan`.
+- `encodeMenuPayload(payload)` and `decodeMenuPayload(raw)`; payload version 2 encodes per-entry customizations as the sixth tuple element `[id, person, omitIngredientIds, extras, note]`. Decode validates version, shape, required ids, role references, optional customization tuples and optional comment maps and returns a typed result or a German error code. Non-empty task and role comments are encoded compactly in `tc` and `rc` fields.
+- Recipe content, explicit subtasks and processings are resolved by id on the receiving device, then the plan is rebuilt with customizations, comments and payload role assignments through `applyMenuRolePlan`.
 
 ### Persistence (`src/lib/db.ts`)
 
@@ -81,6 +84,8 @@ Pure, deterministic helpers:
 - Menu page edits name and serving time, manages ordered courses with standard suggestions and custom names, adds recipes through the catalog picker with active dietary filters, configures entries, and shows the global plan.
 - Without assistants the page shows a single Chef lane; with assistants it shows Chef and assistant lanes, an assistant count stepper, role assignment by drag-and-drop or selector, and reset.
 - The menu page role section offers a name field for assistant roles and a comment field per role; each task row in the timeline task list offers a comment field bound to the menu task comments. The team setup page role cards offer the same assistant name and role comment editing.
+- The per-entry settings in the menu page include a customization editor: person name, free-text special ingredients, note and an omit-ingredient checkbox grid built from the entry's resolved recipe ingredients. Customization cards preview the resulting `Teller-Label`.
+- Dish labels appear on entry cards, in timeline tooltips and task list rows, on assistant role cards, in the shared role view recipe groups and in a dedicated plate-label overview on the menu page. The overview uses a `print-area` class with print media styles so `Teller-Labels drucken` prints only the label cards.
 - The shared role view shows the role comment as a prominent hint below the header and each task comment inside its task card; task comments also appear in timeline task tooltips.
 - With a serving time set, the timeline axis, tooltips, task list, delivery/waiting labels, role cards, role timeline, task pills and `Geliefert` deadlines show absolute clock times via `menuTimeLabel`. Without a serving time the plan shows relative offsets and the role view shows relative times from the device's local start.
 - Save and every plan-affecting change persist the menu in IndexedDB; timeline and task list recompute immediately.
@@ -98,4 +103,4 @@ Pure, deterministic helpers:
 
 ## Verification
 
-- Targeted tests in `tests/menu.test.ts` cover solo Chef lane coverage, team role filling and overrides, backward serving alignment, lane and shared equipment conflict avoidance, lane waits, payload round-trip with entry configuration, task and role comment preservation through the payload and rebuilt plan, serve-time clock helpers including midnight wrap, custom assistant names through plan and payload, payload rejection and applying payload role assignments.
+- Targeted tests in `tests/menu.test.ts` cover solo Chef lane coverage, team role filling and overrides, backward serving alignment, lane and shared equipment conflict avoidance, lane waits, payload round-trip with entry configuration, task and role comment preservation through the payload and rebuilt plan, per-person customization labels and payload round-trip, serve-time clock helpers including midnight wrap, custom assistant names through plan and payload, payload rejection and applying payload role assignments.

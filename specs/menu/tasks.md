@@ -44,3 +44,14 @@
 - [x] Duplicate menus with cloned comments and custom names.
 - [x] Add styles and targeted tests for clock helpers and custom assistant names.
 - [x] Run type check, tests and production build; update state and request user review.
+
+## Per-Person Customizations and Dish Labels Addition
+
+- [x] Add per-entry customization types, cloning and German label/detail helpers using resolved recipe ingredient names.
+- [x] Add the customization editor to per-entry settings with person name, omit-ingredient checkboxes, special ingredients and note.
+- [x] Show dish labels on entry cards, timeline tooltips and task list rows, assistant role cards and the shared role view.
+- [x] Add the plate-label overview and print-only label printing on the menu page.
+- [x] Carry customizations in the versioned QR payload (version 2) and rebuild them on participant devices.
+- [x] Clone customizations when duplicating menus.
+- [x] Add styles and targeted tests for customization labels and payload round-trip.
+- [x] Run type check, tests and production build; update state and request user review.

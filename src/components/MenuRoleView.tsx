@@ -4,6 +4,7 @@ import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from './Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
 import {
+  menuCustomizationLabel,
   menuDeliveriesForTask,
   menuHandoffsForTask,
   menuRoleById,
@@ -542,6 +543,24 @@ export function MenuRoleView({
             </div>
             <span className="section-count">{group.tasks.length} Aufgaben</span>
           </div>
+          {group.entry.customizations.length > 0 ? (
+            <div className="info-box menu-dish-labels-box">
+              <strong>Angepasste Teller für dieses Rezept:</strong>
+              <ul className="menu-dish-label-list">
+                {group.entry.customizations
+                  .map((customization) => ({
+                    id: customization.id,
+                    label: menuCustomizationLabel(customization, group.entry.recipe),
+                  }))
+                  .filter((item) => item.label.length > 0)
+                  .map((item) => (
+                    <li key={item.id}>
+                      <span className="pill pill-soft menu-dish-label">Teller-Label: {item.label}</span>
+                    </li>
+                  ))}
+              </ul>
+            </div>
+          ) : null}
           <ol className="assistant-task-list">
             {group.tasks.map((task) => {
               const done = completedTaskKeys.includes(task.key);
