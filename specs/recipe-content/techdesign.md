@@ -38,7 +38,7 @@
 - `public/data/editor/ingredients.json` extends the seed database with detailed German entries for vegetarian base ingredients, including preparation, storage, stock, freshness, cooling, nutrition, allergies, background and tags.
 - The seed version in `public/data/editor/version.json` advances so existing editor databases merge the new entries automatically.
 - `public/data/equipment.json` adds generic entries for preparation and multifunction tools without brand names.
-- `public/data/recipes/as-kimchi.json` is listed in `index.json`, uses `public/media/recipes/as-kimchi.svg`, and carries the `Asiatische Küche` and `Vegetarisch` tags.
+- `public/data/recipes/as-kimchi.json` is listed in `index.json`, uses `public/media/recipes/as-kimchi.png`, and carries the `Asiatische Küche` and `Vegetarisch` tags.
 
 ## Recipe Adaptation to Reference Data
 
