@@ -212,31 +212,33 @@ export function HomePage() {
 
       {!loading && !failed ? (
         <section className="section" aria-labelledby="recipe-list-heading">
-          <nav className="category-filter" aria-label="Rezeptkategorien">
-            <button
-              type="button"
-              className={`category-chip${categoryId === 'all' && !searching ? ' active' : ''}`}
-              onClick={() => selectCategory('all')}
-            >
-              Alle Rezepte
-              <span className="category-chip-count">{filteredRecipes.length}</span>
-            </button>
-            {recipeCategories.map((category) => {
-              const count = categoryCounts.get(category.id) ?? 0;
-              if (count === 0) return null;
-              return (
-                <button
-                  type="button"
-                  key={category.id}
-                  className={`category-chip${categoryId === category.id && !searching ? ' active' : ''}`}
-                  onClick={() => selectCategory(category.id)}
-                >
-                  {category.label}
-                  <span className="category-chip-count">{count}</span>
-                </button>
-              );
-            })}
-          </nav>
+          {!searching ? (
+            <nav className="category-filter" aria-label="Rezeptkategorien">
+              <button
+                type="button"
+                className={`category-chip${categoryId === 'all' ? ' active' : ''}`}
+                onClick={() => selectCategory('all')}
+              >
+                Alle Rezepte
+                <span className="category-chip-count">{filteredRecipes.length}</span>
+              </button>
+              {recipeCategories.map((category) => {
+                const count = categoryCounts.get(category.id) ?? 0;
+                if (count === 0) return null;
+                return (
+                  <button
+                    type="button"
+                    key={category.id}
+                    className={`category-chip${categoryId === category.id ? ' active' : ''}`}
+                    onClick={() => selectCategory(category.id)}
+                  >
+                    {category.label}
+                    <span className="category-chip-count">{count}</span>
+                  </button>
+                );
+              })}
+            </nav>
+          ) : null}
           <div className="section-head">
             <h2 id="recipe-list-heading">
               {searching ? 'Suchergebnisse' : activeCategory ? activeCategory.label : 'Alle Rezepte'}
