@@ -1,0 +1,96 @@
+# Spec: Menu
+
+## Purpose
+
+Menus let users compose a multi-course meal from several recipes arranged by course such as salad, main course and dessert, and plan the whole meal on one global timeline backwards from the serving time. The same menu can be cooked alone on a single Chef lane or as a team with assistant roles handed to phones via QR code, consistent with the Assistants feature.
+
+## Goals
+
+- Compose and manage multiple named menus from any catalog recipe, organized into standard and custom courses.
+- Configure each menu recipe individually with portions, compiler selection and included sub-recipes without changing the recipe's own saved state.
+- Derive one global timeline across all menu recipes backwards from the serving time, covering advance lead time, dependencies, participant lanes and shared equipment.
+- Let a solo cook see one Chef lane with a complete task list, check-offs, timers and links into the recipe flows.
+- Let a team split the menu work across Chef and assistant roles, refine assignments in the global time plan and hand each role a QR link with the full menu scenario.
+- Keep the feature offline-capable, German, mobile-first and consistent across both themes.
+
+## Scope
+
+In scope: menu list and editor routes at `/menue`, multiple named menus persisted in IndexedDB, standard and custom courses with ordering, catalog recipe picker with dietary filtering, per-entry portions, compiler selection and sub-recipe configuration, menu serving time, global backward scheduler across all entries including lead time, lane and equipment constraints, task check-offs and timers, solo Chef execution, team mode with assistant count, automatic balanced global role assignment, drag-and-drop and role-select overrides, reset, global timeline with busy and waiting visualization, per-role QR cards, menu QR payload codec, join route with scanner and manual fallback, shared menu role view with local START, timers, `Geliefert` handoffs and session persistence, navigation entry points and a recipe-page action to add a recipe to a menu.
+
+Out of scope: automatic menu suggestions or menu generation, aggregated shopping list or combined ingredient check-in across recipes, calendar integration, real-time inter-device sync or websockets, backend services or accounts, cross-device notifications or presence, push messages between phones, voice control, automatic appliance control, and collaborative editing of the same saved menu across devices.
+
+## Functional Requirements
+
+### Menu management
+
+- `/menue` lists all saved menus with name, course count, recipe count, planned serving time and derived start-before-serving duration.
+- The user can create, rename, duplicate and delete menus; deleting a menu asks for German confirmation.
+- Menus are persisted locally in IndexedDB and survive reloads.
+- Each menu stores its name, optional serving clock time, ordered courses with recipe entries, assistant count and task-role assignments.
+- Every menu is independent of the recipe flow state stored per recipe id.
+
+### Courses and recipes
+
+- A menu consists of ordered courses. Standard courses `Vorspeise`, `Salat`, `Suppe`, `Hauptgang`, `Beilage` and `Dessert` are offered as suggestions, and users can add custom named courses.
+- Courses can be added, renamed, reordered, removed when empty and removed with their entries after confirmation otherwise.
+- Recipes are added to a course through the catalog recipe picker with search and the active dietary filters; compiler recipes and base recipes are selectable like normal recipes.
+- A recipe entry can be moved between courses, reordered within a course and removed. The same recipe can appear in multiple courses or multiple times with independent configuration.
+- Each menu recipe entry stores its own portions and, where applicable, its compiler selection and included sub-recipe choices, mirroring the settings of the recipe flow.
+- The scheduler and previews use each entry's compiled recipe; changes to an entry configuration update the menu plan and reset derived entry assignments only where tasks no longer exist.
+- Opening a recipe from a menu entry leads to the recipe page and its existing flow; the menu entry configuration stays in the menu and does not overwrite the recipe's saved state.
+
+### Global scheduler
+
+- The menu has one serving anchor; the global schedule is expressed relative to serving (`0 min`), with tasks placed as late as possible before it.
+- Every menu entry contributes its merged preparation checklist including generated heat-up and ingredient requirement tasks, preparation subtasks derived from explicit recipe subtasks or editable `Processings`, phases and cooking steps.
+- Tasks are placed backwards from the serving anchor so the final active work of each recipe completes at serving time; advance lead-time work is placed earlier according to its required offset.
+- The schedule respects within-recipe step order, ingredient and subtask dependencies, phase timing and concurrency, and participant lane availability: active busy work blocks a lane, passive process waits do not.
+- Shared equipment constraints are respected: tasks occupying the same appliance or equipment resource do not overlap while that resource is in single capacity.
+- The plan reports the overall start-before-serving duration as the earliest task start to serving, including lead time.
+- Busy work, process waits, handoff waits and holding waits until serving are distinguished and visualized like in the recipe time plan.
+- The timeline axis shows negative offsets relative to serving and shows wall-clock times when a serving clock time is configured.
+- Without assistants, the menu shows one Chef lane covering all courses and recipes.
+- With one or more assistants, the menu shows Chef and assistant lanes across all entries; automatic global role assignment is deterministic, names roles from typical lanes and balances workload across the whole menu, filling unused lanes with meaningful tasks.
+- Tasks can be dragged between lanes or reassigned through a role selector in the menu task list; assignments persist on the menu and drive the menu role plan and QR payload; a reset action restores automatic assignment.
+- Handoffs are derived when a task in one role depends on a task or ingredient prepared by another role, including across menu entries.
+
+### Solo execution
+
+- The menu offers a start action that opens the shared role view as `Chef` on the same device.
+- The Chef role view lists all menu tasks grouped by course and recipe with title, instruction, scaled ingredients for the entry's portions, required equipment and duration.
+- The role view shows the global timeline with the planned serving marker and upcoming deadlines; timelines and deadlines are relative to the device's local START time.
+- Tasks can be checked off; timed steps and background timers run with absolute end timestamps, one-minute extension, visual expired state, acoustic and vibration alerts, system notification when permitted and wake lock while active.
+- The solo session persists in IndexedDB and resumes on reload with the same start time, check-offs and timers.
+- Menu entries link into the individual recipe flows for details, ingredient check-in, equipment, preparation and cooking mode.
+
+### Team mode and QR handoff
+
+- A stepper in the menu plan sets the assistant count from zero to the maximum; the count and assignments persist on the menu.
+- With assistants, the menu setup at `/menue/:id/assistenz` shows one preview per role with ordered tasks, durations, courses and ingredients.
+- The setup provides one QR code per role, including Chef, rendered large enough to scan or photograph.
+- Each QR link points to `#/menue/assistenz?d=<payload>` and embeds a versioned compact menu scenario: menu name, courses, recipe entries with portions, compiler selection, included sub-recipes, assistant count, role id and role task assignments. Recipe content, explicit subtasks and processings stay referenced by id and are rebuilt on the receiving device together with tasks, schedule and handoffs.
+- Opening a QR link validates the payload and shows a German error message when the link is invalid, incomplete or references a missing recipe.
+- The join route without payload shows a German join screen with the in-app camera scanner and manual payload/link fallback, matching the Assistants join behavior.
+- Each participant sees the shared menu role view with the role's tasks across the menu, local START, relative timeline, serving marker, check-offs, timers, alerts, wake lock and local session resume.
+- Dependent tasks show `Geliefert` with the delivering role and planned time, and delivering lanes show matching delivery markers; confirmations are local to each device.
+
+### Navigation and entry points
+
+- App navigation and the home screen link to the menu list at `/menue`.
+- Recipe pages offer an action to add the recipe to an existing menu in a chosen course or to a new menu.
+- The menu detail links to the team setup and to the solo Chef view.
+
+### Persistence and constraints
+
+- Menus persist in the `menus` IndexedDB store and menu role sessions in the `menuRoleSessions` store with in-memory fallback following the existing database pattern.
+- All user-facing labels, instructions and errors are German; screens are mobile-first and usable in bright and dark themes.
+- The feature works offline after the app has loaded and needs no backend or inter-device sync.
+
+## Success Criteria
+
+- A user creates a named menu with salad, main course and dessert, configures each recipe's portions and compilers, and reloads the page with the menu intact.
+- The global timeline places all recipes backwards from the serving time, shows lead time and constraints, and updates when serving time, entry configuration or assignments change.
+- Without assistants, the Chef lane covers every task of every course and can be started on the same device with checks, timers and resume.
+- With assistants, each role lane shows balanced tasks across the whole menu; moving a task to another lane updates the schedule, deadlines, handoffs and QR payload.
+- Each role opens on a phone by scanning its QR code, shows the same menu scenario, and works through its tasks locally with timeline, timers and `Geliefert` confirmations.
+- All screens remain readable on narrow mobile screens in both themes and all texts are German.

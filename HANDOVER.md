@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization and the Catalog Info Pages feature are implemented and build successfully. Time Management, Assistants, Recipe Editor and Catalog Info Pages await user approval for their latest changes.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization and the Catalog Info Pages feature are implemented and build successfully. The Menu feature is specified and ready for implementation. Time Management, Assistants, Recipe Editor and Catalog Info Pages await user approval for their latest changes.
 
 ## Feature Status
 
@@ -31,6 +31,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Dietary Filters](specs/dietary-filters/state.md) | implemented | approved | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
 | [Prep Requirements](specs/prep-requirements/state.md) | implemented | approved | Heat-up times and ingredient state requirements as advance tasks, derived lead time, flow lead segment |
 | [Assistants](specs/assistants/state.md) | implemented | pending user approval | Auto role split with time plan assignments and processings subtasks, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
+| [Menu](specs/menu/state.md) | specified | pending user approval | Named multi-course menus, per-entry portions and compiler config, global backward timeline from serving, solo Chef lane and team roles with QR handoff |
 | [Catalog Info Pages](specs/catalog-info-pages/state.md) | implemented | pending user approval | Ingredient and equipment info pages, labeled identity-only search results, per-item recipe flow links, enriched equipment descriptions |
 
 ## What Exists
@@ -82,6 +83,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 - Review and approve the Catalog Info Pages feature.
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
+- Review the Menu specification and confirm whether implementation should start.
 - Review and approve the updated Time Management, Assistants and Recipe Editor specifications, including assistant lanes, drag assignment, processings action verbs and preparation subtasks.
 - Review and approve the Sanddorn, sill, Balkan, Rentier, basic egg, regional German, North Sea and camping recipe additions.
 - Collect feedback on recipes, categories, presets and compiler options for refinement.
@@ -89,12 +91,13 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Next Steps
 
-1. Test assistant QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
-2. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
-3. Refine heat-up defaults and seed ingredient requirements based on user feedback.
-4. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
-5. Replace generated recipe illustrations with photographs when available.
-6. Continue using the spec-driven-development skill for new features, changes and session close.
+1. Implement the Menu feature from `specs/menu/` after user confirmation.
+2. Test assistant QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
+3. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
+4. Refine heat-up defaults and seed ingredient requirements based on user feedback.
+5. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
+6. Replace generated recipe illustrations with photographs when available.
+7. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 

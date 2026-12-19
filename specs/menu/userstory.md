@@ -1,0 +1,80 @@
+# User Story: Menu
+
+## US-1: Compose a menu
+
+As a home cook, I want to compose a named menu from recipes arranged by course, so that I can plan a complete multi-course meal.
+
+Acceptance criteria:
+- `/menue` lists saved menus and allows creating, renaming, duplicating and deleting them.
+- Standard courses such as Vorspeise, Salat, Hauptgang and Dessert are offered, and custom courses can be added and reordered.
+- Recipes are added to a course through the catalog picker with search and the active dietary filters.
+- Entries can be reordered, moved between courses and removed; the menu persists across reloads.
+
+## US-2: Configure each menu recipe
+
+As a home cook, I want to set portions and compiler choices per menu recipe, so that each course matches my plan without changing the recipe itself.
+
+Acceptance criteria:
+- Each entry stores its own portions and, where applicable, compiler selection and included sub-recipes.
+- The menu preview and scheduler use the entry's compiled recipe.
+- Changing an entry's configuration updates the plan.
+- The recipe's own saved flow state is not overwritten.
+
+## US-3: Global backwards timeline
+
+As a home cook, I want one timeline across all menu recipes backwards from the serving time, so that I know when to start and what runs in parallel.
+
+Acceptance criteria:
+- All entries finish their final active work at serving time; lead-time work is placed earlier.
+- Dependencies, participant lanes and shared single-capacity equipment do not conflict.
+- The plan shows start-before-serving, busy work and waiting times, with negative offsets to serving and clock times when a serving time is set.
+- Changing serving time, entries or assignments recomputes the schedule immediately.
+
+## US-4: Cook the menu alone
+
+As a home cook without helpers, I want a single Chef lane with all tasks, timers and check-offs, so that I can follow the whole menu from one device.
+
+Acceptance criteria:
+- Without assistants the plan shows one Chef lane covering every task of every course.
+- Starting opens the shared role view as Chef with tasks grouped by course and recipe.
+- Tasks show instructions, scaled ingredients, equipment and duration; check-offs and timed tasks work with alerts and wake lock.
+- The session resumes after reload, and entries link to their individual recipe flows.
+
+## US-5: Delegate the menu to assistants
+
+As a master chef, I want to split the menu work across Chef and assistant roles and adjust assignments, so that the team shares the workload across all courses.
+
+Acceptance criteria:
+- An assistant count stepper adds up to the maximum number of assistants, with deterministic balanced roles across the whole menu.
+- The global timeline shows Chef and assistant lanes with busy and waiting times.
+- Tasks can be dragged between lanes or reassigned by selector, and assignments persist and drive handoffs and the QR payload.
+- Reset restores the automatic assignment.
+
+## US-6: Hand each role a QR code
+
+As a master chef, I want a QR code per role with the full menu scenario, so that every helper opens exactly their part of the menu on their phone without setup or sync.
+
+Acceptance criteria:
+- Each role card shows a scannable QR link to `#/menue/assistenz?d=<payload>` and can be shown large.
+- Scanning in the app or with the phone camera opens the role view with the same menu, entries, portions and assignments as the master.
+- Invalid, incomplete or outdated links show a German error and keep manual fallback options available.
+- The join screen works with the in-app scanner, manual paste and phone-camera fallback like in Assistants.
+
+## US-7: Work through a menu role view
+
+As a participant, I want to press START on my device and work through my menu tasks with timeline, timers and delivery confirmations, so that the team stays coordinated offline.
+
+Acceptance criteria:
+- START begins a local session; timeline, deadlines and serving marker are shown relative to that start.
+- Tasks appear grouped by course and recipe with instruction, scaled ingredients, equipment and duration.
+- Dependent tasks show `Geliefert` with delivering role and planned time; delivering lanes show matching delivery markers.
+- Check-offs, delivered confirmations and running timers survive reloads and work offline.
+
+## US-8: Add a recipe to a menu from the recipe page
+
+As a user browsing a recipe, I want to add it directly to a menu, so that I can assemble a menu while discovering dishes.
+
+Acceptance criteria:
+- Recipe detail offers `Zum Menü hinzufügen`.
+- The user chooses an existing menu and course or creates a new menu.
+- The recipe appears as a configured entry in that menu.
