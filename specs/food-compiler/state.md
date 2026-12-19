@@ -1,7 +1,7 @@
 # State: Food Compiler
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
@@ -19,5 +19,4 @@ Approval: pending user approval
 
 ## Next Steps
 
-- User reviews the implemented Food Compiler and seed recipes.
-- Approve the feature or request changes.
+- Refine compiler slots, presets and seed recipes on request.

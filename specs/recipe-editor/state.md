@@ -1,7 +1,7 @@
 # State: Recipe Editor
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
@@ -29,5 +29,4 @@ Approval: pending user approval
 
 ## Next Steps
 
-- User reviews the implemented Recipe Editor, including the databases, merge workflow and machine interface.
-- Approve the feature or request changes.
+- Refine editor forms, database workflows or the machine interface on request.

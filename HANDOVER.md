@@ -9,28 +9,28 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature and the Assistants feature are implemented and build successfully. Implemented specifications await user approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature and the Assistants feature are implemented and build successfully. All implemented specifications are approved.
 
 ## Feature Status
 
 | Feature | Status | Approval | Notes |
 | --- | --- | --- | --- |
 | [App Shell](specs/app-shell/state.md) | implemented | approved | PWA, themes, routing, IndexedDB, hosting |
-| [Recipe Catalog](specs/recipe-catalog/state.md) | implemented | pending user approval | Search, category filters, dietary filters, daily suggestion, discovery carousel, shuffled pagination, detail |
-| [Recipe Content](specs/recipe-content/state.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content, dietary flags, hygiene notes |
-| [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | pending user approval | Scaled checklist, mandatory/optional, alternatives, dietary filtering and badges |
+| [Recipe Catalog](specs/recipe-catalog/state.md) | implemented | approved | Search, category filters, dietary filters, daily suggestion, discovery carousel, shuffled pagination, detail |
+| [Recipe Content](specs/recipe-content/state.md) | implemented | approved | Cuisine categories, bread section, alternatives, appliances, compiler content, dietary flags, hygiene notes |
+| [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | approved | Scaled checklist, mandatory/optional, alternatives, dietary filtering and badges |
 | [Time Management](specs/time-management/state.md) | implemented | approved | Summary cards, lead time, buffer, compact flow graph |
-| [Equipment Mode](specs/equipment-mode/state.md) | implemented | pending user approval | Generic catalog, mandatory pre-selection, recipe-relevant equipment, appliance variants, hygiene notes |
+| [Equipment Mode](specs/equipment-mode/state.md) | implemented | approved | Generic catalog, mandatory pre-selection, recipe-relevant equipment, appliance variants, hygiene notes |
 | [Preparation Mode](specs/preparation-mode/state.md) | implemented | approved | Relaxed advance-task checklist |
 | [Cooking Mode](specs/cooking-mode/state.md) | implemented | approved | Step flow, timers, parallel timers, alerts, resume |
-| [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, auto ids, local reference databases, merge/branch, machine interface, validation, export, compiler authoring, dietary and hygiene fields |
+| [Recipe Editor](specs/recipe-editor/state.md) | implemented | approved | Draft workspace, auto ids, local reference databases, merge/branch, machine interface, validation, export, compiler authoring, dietary and hygiene fields |
 | [Install QR](specs/install-qr/state.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
-| [Food Compiler](specs/food-compiler/state.md) | implemented | pending user approval | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring, dietary option filtering |
+| [Food Compiler](specs/food-compiler/state.md) | implemented | approved | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring, dietary option filtering |
 | [Development Workflow](specs/development-workflow/state.md) | implemented | approved | Skill, specs, approval gate, handover |
 | [Sub-Recipes](specs/sub-recipes/state.md) | implemented | approved | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
-| [Dietary Filters](specs/dietary-filters/state.md) | implemented | pending user approval | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
-| [Prep Requirements](specs/prep-requirements/state.md) | implemented | pending user approval | Heat-up times and ingredient state requirements as advance tasks, derived lead time, flow lead segment |
-| [Assistants](specs/assistants/state.md) | implemented | pending user approval | Auto role split, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
+| [Dietary Filters](specs/dietary-filters/state.md) | implemented | approved | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
+| [Prep Requirements](specs/prep-requirements/state.md) | implemented | approved | Heat-up times and ingredient state requirements as advance tasks, derived lead time, flow lead segment |
+| [Assistants](specs/assistants/state.md) | implemented | approved | Auto role split, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
 
 ## What Exists
 
@@ -80,13 +80,12 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Next Steps
 
-1. Collect user approval for the assistants, prep requirements, dietary filters, hygiene notes and touched feature specifications.
-2. Test assistant QR scanning and role sessions on real Android and iOS phones.
-3. Refine role naming, lane balancing and handoff heuristics based on user feedback.
-4. Refine heat-up defaults and seed ingredient requirements based on user feedback.
-5. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
-6. Replace generated recipe illustrations with photographs when available.
-7. Continue using the spec-driven-development skill for new features, changes and session close.
+1. Test assistant QR scanning and role sessions on real Android and iOS phones.
+2. Refine role naming, lane balancing and handoff heuristics based on user feedback.
+3. Refine heat-up defaults and seed ingredient requirements based on user feedback.
+4. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
+5. Replace generated recipe illustrations with photographs when available.
+6. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 

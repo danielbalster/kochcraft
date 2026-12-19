@@ -1,7 +1,7 @@
 # State: Recipe Content
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
@@ -33,5 +33,4 @@ Approval: pending user approval
 
 ## Next Steps
 
-- Collect user review and approval for the expanded content, including dietary flags and hygiene data.
 - Review generated recipes and refine individual dishes or presets on request.

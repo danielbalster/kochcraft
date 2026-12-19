@@ -1,7 +1,7 @@
 # State: Dietary Filters
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
@@ -21,5 +21,4 @@ Approval: pending user approval
 
 ## Next Steps
 
-- User reviews the dietary filter and hygiene behavior.
-- Approve the feature or request classification or UI adjustments.
+- Refine dietary classifications or filter and hygiene UI on request.

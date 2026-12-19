@@ -1,7 +1,7 @@
 # State: Assistants
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
@@ -21,6 +21,5 @@ Approval: pending user approval
 
 ## Next Steps
 
-- Ask the user to review and approve the Assistants feature.
 - Test QR scanning and role sessions on Android Chrome and iOS Safari devices.
 - Refine role classification or handoff heuristics based on recipe feedback.

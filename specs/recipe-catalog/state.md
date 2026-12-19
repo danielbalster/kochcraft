@@ -1,7 +1,7 @@
 # State: Recipe Catalog
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
@@ -20,5 +20,4 @@ Approval: pending user approval
 
 ## Next Steps
 
-- Collect user review and approval for the recipe catalog specification and implementation, including dietary filtering.
 - Replace generated recipe illustrations with photographs when available.

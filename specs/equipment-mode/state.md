@@ -1,7 +1,7 @@
 # State: Equipment Mode
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
@@ -22,4 +22,4 @@ Approval: pending user approval
 
 ## Next Steps
 
-- Collect user review and approval for the equipment mode specification and implementation, including kitchen hygiene notes.
+- Refine equipment entries, variants or hygiene notes on request.

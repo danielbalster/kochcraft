@@ -28,21 +28,21 @@ A feature is final only after explicit user approval. Completed implementation i
 | Feature | Status | Approval | Summary |
 | --- | --- | --- | --- |
 | [app-shell](app-shell/spec.md) | implemented | approved | Installable German PWA, themes, routing, persistence, hosting |
-| [recipe-catalog](recipe-catalog/spec.md) | implemented | pending user approval | Static recipes, search, categories, daily suggestion, discovery carousel, shuffled pagination, detail |
-| [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
-| [ingredient-checkin](ingredient-checkin/spec.md) | implemented | pending user approval | Scaled ingredient checklist with tags and alternatives |
+| [recipe-catalog](recipe-catalog/spec.md) | implemented | approved | Static recipes, search, categories, daily suggestion, discovery carousel, shuffled pagination, detail |
+| [recipe-content](recipe-content/spec.md) | implemented | approved | Cuisine categories, bread section, alternatives, appliances, compiler content |
+| [ingredient-checkin](ingredient-checkin/spec.md) | implemented | approved | Scaled ingredient checklist with tags and alternatives |
 | [time-management](time-management/spec.md) | implemented | approved | Timing summary and compact concurrent flow graph |
-| [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection and appliance-aware step variants |
+| [equipment-mode](equipment-mode/spec.md) | implemented | approved | Equipment selection and appliance-aware step variants |
 | [preparation-mode](preparation-mode/spec.md) | implemented | approved | Relaxed checklist for non-time-critical tasks |
 | [cooking-mode](cooking-mode/spec.md) | implemented | approved | Step-by-step cooking with timers, alerts and resume |
-| [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app workspace, auto ids, local reference databases with merge/branch, machine interface, export and compiler authoring |
+| [recipe-editor](recipe-editor/spec.md) | implemented | approved | In-app workspace, auto ids, local reference databases with merge/branch, machine interface, export and compiler authoring |
 | [install-qr](install-qr/spec.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
-| [food-compiler](food-compiler/spec.md) | implemented | pending user approval | Configurable recipe slots, presets, guidance and compiled cooking flow |
+| [food-compiler](food-compiler/spec.md) | implemented | approved | Configurable recipe slots, presets, guidance and compiled cooking flow |
 | [development-workflow](development-workflow/spec.md) | implemented | approved | Spec-driven skill, approval gate and session handover |
 | [sub-recipes](sub-recipes/spec.md) | implemented | approved | Reusable component recipes referenced from parent ingredients, optional full include |
-| [dietary-filters](dietary-filters/spec.md) | implemented | pending user approval | Persisted global vegan/vegetarian/halal/kosher flags and filters for recipes and ingredients, kitchen hygiene notes |
-| [prep-requirements](prep-requirements/spec.md) | implemented | pending user approval | Appliance heat-up times and ingredient state requirements as advance tasks, derived lead time and flow lead segment |
-| [assistants](assistants/spec.md) | implemented | pending user approval | Automatic role split, per-role QR handoff with full scenario payload, in-app QR scanner, parallel role views with local start, timeline and derived handoffs |
+| [dietary-filters](dietary-filters/spec.md) | implemented | approved | Persisted global vegan/vegetarian/halal/kosher flags and filters for recipes and ingredients, kitchen hygiene notes |
+| [prep-requirements](prep-requirements/spec.md) | implemented | approved | Appliance heat-up times and ingredient state requirements as advance tasks, derived lead time and flow lead segment |
+| [assistants](assistants/spec.md) | implemented | approved | Automatic role split, per-role QR handoff with full scenario payload, in-app QR scanner, parallel role views with local start, timeline and derived handoffs |
 
 ## Current Snapshot
 

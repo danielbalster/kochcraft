@@ -1,7 +1,7 @@
 # State: Ingredient Check-in
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
@@ -20,4 +20,4 @@ Approval: pending user approval
 
 ## Next Steps
 
-- Collect user review and approval for the ingredient check-in specification and implementation, including dietary filtering and badges.
+- Refine ingredient check-in behavior on request.
