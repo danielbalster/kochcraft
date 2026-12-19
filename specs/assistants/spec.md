@@ -8,15 +8,17 @@ Assistants let a master chef and several helpers cook one recipe in parallel in 
 
 - Let the master chef configure how many people assist and see the resulting role split before cooking starts.
 - Derive typical kitchen roles and parallel work lanes automatically from the recipe's preparation tasks, phases, steps and equipment.
+- Split preparation tasks into assignable subtasks using explicit editable recipe subtasks and editable `Processings` actions.
+- Let the user refine the role assignment in the recipe time plan through drag-and-drop or role selection and carry those assignments into the role plan and QR payload.
 - Hand each participant their exact role view via a scannable QR link that carries the full cooking scenario.
 - Start each participant locally on their own device, with a role-focused task list, timeline, timers and delivery deadlines.
 - Make dependencies between roles visible and confirmable with a `Geliefert` action while keeping the kitchen workflow completely offline and sync-free.
 
 ## Scope
 
-In scope: assistant count selection, automatic role assignment, derived handoff dependencies, self-contained QR generation per role, in-app camera QR scanning with fallback input, full scenario payload in the QR link, participant join route, shared chef and assistant role view with local START, timeline with delivery times, task check-off, timers and alerts, local persistence and resume, entry points from recipe detail and app navigation.
+In scope: assistant count selection, automatic role assignment, timeline drag-and-drop and role-select overrides shared with the time plan, preparation subtask derivation with editable processings, derived handoff dependencies, self-contained QR generation per role, in-app camera QR scanning with fallback input, full scenario payload in the QR link, participant join route, shared chef and assistant role view with local START, timeline with delivery times, task check-off, timers and alerts, local persistence and resume, entry points from recipe detail and app navigation.
 
-Out of scope: real-time inter-device sync or websockets, backend services or accounts, cross-device notifications or presence, manual role definition or drag-and-drop reassignment, push messages between phones, voice control, appliance control, and multi-recipe sessions.
+Out of scope: real-time inter-device sync or websockets, backend services or accounts, cross-device notifications or presence, manual free-form role naming, push messages between phones, voice control, appliance control, and multi-recipe sessions.
 
 ## Functional Requirements
 
@@ -27,17 +29,21 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
 - The master sets the number of assistants with a stepper. Assistants assist in addition to the master chef, who always takes part as `Chef`.
 - The app derives a deterministic plan from the recipe:
   - The merged preparation checklist (explicit tasks plus generated heat-up and ingredient requirement tasks) and all cooking steps become assignable tasks.
+  - Preparation tasks carry explicit editable subtasks or are split deterministically into action subtasks using the recipe text, the built-in German cooking-action vocabulary and the editable `Processings` reference database.
   - Tasks are grouped into typical role lanes such as `Vorbereitung`, `Herd`, `Ofen`, `Beilage` or `Sauce`, based on phase, equipment, concurrent flags and task content.
   - Every task is assigned to exactly one role. The master keeps the primary cooking sequence and finishing work; assistants take parallel preparation and side work.
   - Work is balanced across the available role count. When fewer roles are needed than assistants selected, remaining roles receive meaningful sharing of prep and side tasks instead of staying empty.
   - Assistant role names derive from their lane; fallback names are `Assistenz 1`, `Assistenz 2` and so on.
+  - Task assignments made in the recipe time plan override the automatic role split and are respected by the assistant plan and QR payload.
+  - A scheduler computes task start offsets from recipe timing, ingredient and phase dependencies, lane availability and active time; passive process waits do not block a lane.
+  - Busy time and waiting time (process waits and handoff waits) are distinguished so timelines show when a participant works, waits for a machine or waits for a delivery.
 - The setup preview shows each role with its name and ordered task list, including durations and ingredients, before anything is started.
 
 ### QR code and scenario payload
 
 - The master generates one QR code per role, including the chef role, and can show each code large enough to scan or photograph.
 - The QR link points to the same app origin with the assistant route and a compact payload: `#/assistenz?d=<payload>`.
-- The payload embeds the full scenario in a versioned compact format: recipe id, portions, selected equipment, compiler selection, included sub-recipes, ingredient check-in state, assistant count, role id and the derived plan with tasks, roles and handoffs. Recipe content itself stays referenced by id and is loaded from the app's recipe collection.
+- The payload embeds the full scenario in a versioned compact format: recipe id, portions, selected equipment, compiler selection, included sub-recipes, ingredient check-in state, assistant count, role id and the derived plan with roles and task assignments. Recipe content, explicit preparation subtasks and processings stay referenced by id and are rebuilt together with tasks and handoffs on the receiving device, so the role assignment from the time plan and setup is reproduced.
 - The QR generation runs entirely in the browser through a self-contained encoder in `src/lib/qr.ts` without an external dependency.
 - QR codes use a readable error correction level and quiet zone and render reliably in both themes on a white background.
 - Opening a QR link validates the payload and shows a German error message when the link is invalid, incomplete or references a missing recipe.
@@ -59,8 +65,9 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
 
 ### Tasks, ingredients and timeline
 
-- Assigned preparation tasks and cooking steps appear in planned order with title, German instruction, duration, ingredient amounts scaled to the selected portions with prep form, and required equipment.
+- Assigned preparation tasks and cooking steps, including preparation subtasks, appear in planned order with title, German instruction, duration, ingredient amounts scaled to the selected portions with prep form, and required equipment.
 - The role view includes a timeline showing the role's tasks across the recipe phases, when each task should be finished and when a delivery is due to another role.
+- Task start offsets and handoff deadlines follow the shared scheduler, including delegated subtasks assigned in the recipe time plan.
 - Every task has a check-off control; checked tasks are saved and visibly marked.
 - Timed steps and background timers run like in cooking mode with an absolute end timestamp, a one-minute extension, visual expired state, acoustic and vibration alerts, system notification when permitted and wake lock while active.
 - The next task and upcoming delivery deadlines are visible while working through the lane.
@@ -75,13 +82,14 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
 
 ### Persistence
 
-- Master setup values (assistant count) are stored with the recipe state.
+- Master setup values (assistant count) and task-role assignments are stored with the recipe state and shared with the recipe time plan.
 - Each role session stores its encoded scenario, role, local start time, checked tasks, delivered confirmations and timers in IndexedDB and restores on reload.
 - The feature works offline after the app has loaded.
 
 ## Success Criteria
 
-- Selecting a recipe and an assistant count produces a clear, balanced role plan with typical role names and complete task coverage.
+- Selecting a recipe and an assistant count produces a clear, balanced role plan with typical role names, preparation subtasks and complete task coverage.
+- Tasks delegated in the recipe time plan appear in the matching role and in the QR role views with the same start and delivery times.
 - Each role can be opened on a phone by scanning its QR code in the app or via the phone camera app, showing the same dish, portions, equipment, compiler choices and ingredients as the master.
 - The camera scanner works in browsers with `BarcodeDetector` and degrades cleanly to manual input elsewhere.
 - Each participant can press START independently, work through a focused task list with timeline, timers and alerts, and resume after reload.

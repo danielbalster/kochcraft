@@ -1,4 +1,10 @@
-import type { IngredientPrepRequirement, Recipe, SeasonTag } from './types';
+import type {
+  IngredientPrepRequirement,
+  PreparationSubtask,
+  PreparationTask,
+  Recipe,
+  SeasonTag,
+} from './types';
 
 export interface DraftImage {
   id: string;
@@ -139,6 +145,49 @@ function normalizeHeatUp(value: unknown): number | undefined {
   return typeof value === 'number' && Number.isFinite(value) ? value : undefined;
 }
 
+function normalizeIdList(value: unknown): string[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const list = value.filter(
+    (entry): entry is string => typeof entry === 'string' && entry.trim().length > 0,
+  );
+  return list.length ? list : undefined;
+}
+
+function normalizePreparationSubtask(value: unknown): PreparationSubtask | null {
+  if (!value || typeof value !== 'object') return null;
+  const record = value as Record<string, unknown>;
+  const title = typeof record.title === 'string' ? record.title.trim() : '';
+  if (!title) return null;
+  const durationMinutes =
+    typeof record.durationMinutes === 'number' && Number.isFinite(record.durationMinutes)
+      ? record.durationMinutes
+      : undefined;
+  return {
+    id: typeof record.id === 'string' && record.id.trim() ? record.id.trim() : makeId('teil'),
+    title,
+    description:
+      typeof record.description === 'string' && record.description.trim()
+        ? record.description
+        : undefined,
+    durationMinutes,
+    processings: normalizeIdList(record.processings),
+    ingredientIds: normalizeIdList(record.ingredientIds),
+    equipmentIds: normalizeIdList(record.equipmentIds),
+  };
+}
+
+function normalizePreparationTask(task: PreparationTask): PreparationTask {
+  const subtasks = Array.isArray(task.subtasks)
+    ? task.subtasks
+        .map(normalizePreparationSubtask)
+        .filter((subtask): subtask is PreparationSubtask => subtask !== null)
+    : [];
+  return {
+    ...task,
+    subtasks: subtasks.length ? subtasks : undefined,
+  };
+}
+
 export function normalizeImportedRecipe(recipe: Recipe): Recipe {
   return {
     ...recipe,
@@ -161,7 +210,7 @@ export function normalizeImportedRecipe(recipe: Recipe): Recipe {
       heatUpMinutes: normalizeHeatUp(item.heatUpMinutes),
     })),
     phases: recipe.phases ?? [],
-    preparation: recipe.preparation ?? [],
+    preparation: (recipe.preparation ?? []).map(normalizePreparationTask),
     steps: recipe.steps ?? [],
   };
 }

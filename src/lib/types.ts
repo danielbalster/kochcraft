@@ -73,6 +73,7 @@ export interface ProcessingItem {
   category?: string;
   description?: string;
   note?: string;
+  action?: string;
 }
 
 export interface UnitItem {
@@ -114,6 +115,16 @@ export interface EditorDatabase {
   units: StoredUnitItem[];
 }
 
+export interface PreparationSubtask {
+  id: string;
+  title: string;
+  description?: string;
+  durationMinutes?: number;
+  processings?: string[];
+  ingredientIds?: string[];
+  equipmentIds?: string[];
+}
+
 export interface PreparationTask {
   id: string;
   title: string;
@@ -121,6 +132,7 @@ export interface PreparationTask {
   durationMinutes?: number;
   ingredientIds?: string[];
   equipmentIds?: string[];
+  subtasks?: PreparationSubtask[];
 }
 
 export interface StepIngredient {
@@ -272,10 +284,12 @@ export interface RecipeState {
   compilerSelection?: Record<string, string[]>;
   includedSubRecipes?: string[];
   assistantCount?: number;
+  assistantAssignments?: Record<string, string>;
 }
 
 export type AssistantTaskKind = 'preparation' | 'step';
 export type AssistantRoleKind = 'chef' | 'assistant';
+export type AssistantTaskActivity = 'busy' | 'waiting';
 
 export interface AssistantTask {
   id: string;
@@ -285,16 +299,30 @@ export interface AssistantTask {
   title: string;
   instruction: string;
   phaseId?: string;
+  parentTaskId?: string;
   durationMinutes?: number;
   startOffsetMinutes: number;
+  earliestStartMinutes?: number;
   ingredientIds: string[];
   ingredientForms?: Record<string, string>;
+  processingIds?: string[];
   equipmentIds: string[];
   equipmentState?: string;
   backgroundTimer?: BackgroundTimerDefinition;
   alertText?: string;
   nextHint?: string;
   concurrent?: boolean;
+}
+
+export interface AssistantLaneWait {
+  id: string;
+  roleId: string;
+  startMinutes: number;
+  endMinutes: number;
+  reason: 'handoff' | 'process';
+  taskId?: string;
+  handoffId?: string;
+  label: string;
 }
 
 export interface AssistantRole {

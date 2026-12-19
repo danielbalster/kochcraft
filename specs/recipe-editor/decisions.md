@@ -127,3 +127,11 @@ Status: Accepted
 Decision: Replace the unfiltered catalog recipe dropdown with a picker filtered by name, category and tag, applied through a search button.
 
 Consequences: The picker stays usable as the catalog grows.
+
+## D-017: Editable preparation subtasks and processings actions
+
+Status: Accepted
+
+Decision: Preparation tasks carry an optional list of explicit subtasks with generated ids, durations, processing references and ingredient/equipment references. `Processings` entries carry an optional action verb that extends the time plan's subtask-splitting vocabulary; authors can edit both in the editor.
+
+Consequences: User-authored recipes can define exact parallelizable subtasks and teach custom cooking actions without code changes, while imported and existing recipes without subtasks fall back to deterministic splitting using the built-in verbs and processing actions.

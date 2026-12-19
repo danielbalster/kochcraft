@@ -1,21 +1,68 @@
+import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
-import { ChevronRightIcon, ClockIcon, TimerIcon } from '../components/Icons';
+import { AssistantPlanTimeline } from '../components/AssistantPlanTimeline';
+import { ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, UsersIcon } from '../components/Icons';
 import { FlowGraph } from '../components/FlowGraph';
+import {
+  MAX_ASSISTANTS,
+  MIN_ASSISTANTS,
+  MIN_TIMELINE_ASSISTANTS,
+  buildAssistantPlan,
+  clampTimelineAssistantCount,
+  planDurationMinutes,
+} from '../lib/assistants';
 import {
   effectiveLeadTimeMinutes,
   flowPhasesWithLead,
   leadTimeTasks,
 } from '../lib/prepRequirements';
 import { formatMinutes, getSelectedEquipment } from '../lib/recipes';
+import type { AssistantScenario } from '../lib/types';
 import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
+import { useProcessings } from '../lib/useProcessings';
 
 export function TimePlanPage() {
   const { id } = useParams();
   const catalogData = useEquipmentCatalog();
-  const { recipe, state, loaded, ready, missingSlots } = useFlowRecipe(id);
+  const processings = useProcessings();
+  const { recipe, state, loaded, ready, missingSlots, update } = useFlowRecipe(id);
+  const timelineCount = clampTimelineAssistantCount(
+    state.assistantCount ?? MIN_TIMELINE_ASSISTANTS,
+  );
+  const portions = recipe ? state.portions ?? recipe.servings : 1;
+  const scenario = useMemo<AssistantScenario | null>(() => {
+    if (!recipe) return null;
+    return {
+      recipeId: recipe.id,
+      portions,
+      equipmentIds: getSelectedEquipment(recipe, state.equipment),
+      compilerSelection: state.compilerSelection ?? {},
+      includedSubRecipes: state.includedSubRecipes ?? [],
+      ingredientChecks: state.ingredients ?? {},
+      assistantCount: Math.max(MIN_ASSISTANTS, timelineCount),
+    };
+  }, [
+    recipe,
+    portions,
+    state.equipment,
+    state.compilerSelection,
+    state.includedSubRecipes,
+    state.ingredients,
+    timelineCount,
+  ]);
+  const plan = useMemo(() => {
+    if (!recipe || !catalogData || !scenario || timelineCount === 0) return null;
+    return buildAssistantPlan({
+      recipe,
+      catalog: catalogData.equipment,
+      processings,
+      scenario,
+      taskAssignments: state.assistantAssignments,
+    });
+  }, [recipe, catalogData, processings, scenario, state.assistantAssignments, timelineCount]);
 
   if (!loaded || !catalogData) {
     return (
@@ -44,6 +91,41 @@ export function TimePlanPage() {
   const startBefore = leadTimeMinutes + recipe.totalMinutes;
   const leadTasks = leadTimeTasks(recipe, catalog, selectedEquipment);
   const flow = flowPhasesWithLead(recipe, leadTasks, leadTimeMinutes);
+  const phaseNames = new Map(recipe.phases.map((phase) => [phase.id, phase.name]));
+  const hasAssignments = Object.keys(state.assistantAssignments ?? {}).length > 0;
+
+  const changeCount = (delta: number) => {
+    const nextCount = clampTimelineAssistantCount(timelineCount + delta);
+    update((current) => {
+      const assignments = current.assistantAssignments ?? {};
+      const validRoleIds = new Set([
+        'chef',
+        ...Array.from({ length: nextCount }, (_, index) => `assist-${index + 1}`),
+      ]);
+      const filtered = Object.fromEntries(
+        Object.entries(assignments).filter(([, roleId]) => validRoleIds.has(roleId)),
+      );
+      return {
+        ...current,
+        assistantCount: nextCount,
+        assistantAssignments: Object.keys(filtered).length > 0 ? filtered : undefined,
+      };
+    });
+  };
+
+  const assignTask = (taskId: string, roleId: string) => {
+    update((current) => ({
+      ...current,
+      assistantAssignments: {
+        ...(current.assistantAssignments ?? {}),
+        [taskId]: roleId,
+      },
+    }));
+  };
+
+  const resetAssignments = () => {
+    update((current) => ({ ...current, assistantAssignments: undefined }));
+  };
 
   return (
     <div className="page page-timeplan">
@@ -91,12 +173,97 @@ export function TimePlanPage() {
         </div>
       ) : null}
 
+      <section className="card plan-assistants-card" aria-labelledby="plan-assistants-heading">
+        <div className="assistant-setup-row">
+          <div>
+            <h2 id="plan-assistants-heading">
+              <UsersIcon width={20} height={20} /> Mit Assistenten parallelisieren
+            </h2>
+            <p className="fine-print">
+              Füge Assistenten hinzu, um Aufgaben und Teilaufgaben auf eigene Spuren zu verteilen. Ziehe Aufgaben in
+              eine Spur oder wähle die Rolle direkt.
+            </p>
+          </div>
+          <div className="stepper">
+            <button
+              type="button"
+              className="stepper-button"
+              onClick={() => changeCount(-1)}
+              aria-label="Weniger Assistenten"
+              disabled={timelineCount <= MIN_TIMELINE_ASSISTANTS}
+            >
+              <MinusIcon width={18} height={18} />
+            </button>
+            <span className="stepper-value" aria-live="polite">
+              {timelineCount}
+            </span>
+            <button
+              type="button"
+              className="stepper-button"
+              onClick={() => changeCount(1)}
+              aria-label="Mehr Assistenten"
+              disabled={timelineCount >= MAX_ASSISTANTS}
+            >
+              <PlusIcon width={18} height={18} />
+            </button>
+          </div>
+        </div>
+        {plan ? (
+          <div className="tag-row">
+            <span className="pill pill-mandatory">{plan.roles[0]?.name ?? 'Chef'} (Du)</span>
+            {plan.roles.slice(1).map((role) => (
+              <span className="pill pill-soft" key={role.id}>
+                {role.name}
+              </span>
+            ))}
+            <span className="pill pill-soft">{plan.tasks.length} Aufgaben</span>
+            <span className="pill pill-soft">{plan.handoffs.length} Übergaben</span>
+            <span className="pill pill-soft">fertig in {formatMinutes(planDurationMinutes(plan))}</span>
+          </div>
+        ) : (
+          <p className="fine-print">
+            Ohne Assistenten zeigt der Zeitplan die Hauptphasen. Mit Assistenten erscheinen einzelne Aufgaben und
+            Teilaufgaben mit Arbeits- und Wartezeiten.
+          </p>
+        )}
+        <div className="button-row">
+          {hasAssignments ? (
+            <button type="button" className="button button-small button-ghost" onClick={resetAssignments}>
+              Automatisch verteilen
+            </button>
+          ) : null}
+          <Link to={`/rezept/${recipe.id}/assistenz`} className="button button-small button-ghost">
+            Assistenz-Rollen &amp; QR-Codes
+          </Link>
+        </div>
+      </section>
+
       <section className="card flow-card" aria-labelledby="flow-graph-heading">
         <div className="section-head">
-          <h2 id="flow-graph-heading">Ablauf</h2>
-          <span className="section-count">{formatMinutes(flow.totalMinutes)}</span>
+          <h2 id="flow-graph-heading">
+            {timelineCount === 0 ? 'Ablauf' : 'Ablauf mit Assistenten'}
+          </h2>
+          <span className="section-count">
+            {plan ? formatMinutes(planDurationMinutes(plan)) : formatMinutes(flow.totalMinutes)}
+          </span>
         </div>
-        <FlowGraph phases={flow.phases} totalMinutes={flow.totalMinutes} />
+        {timelineCount === 0 || !plan ? (
+          <>
+            <p className="fine-print">
+              Hauptphasen auf einer Zeitachse. Füge oben Assistenten hinzu, um Aufgaben und Teilaufgaben parallel zu
+              verteilen.
+            </p>
+            <FlowGraph phases={flow.phases} totalMinutes={flow.totalMinutes} />
+          </>
+        ) : (
+          <>
+            <p className="fine-print">
+              Spuren für Chef und Assistenten mit Aufgaben, Teilaufgaben, Start- und Lieferzeiten sowie markierten
+              Arbeits- und Wartezeiten.
+            </p>
+            <AssistantPlanTimeline plan={plan} phaseNames={phaseNames} onAssign={assignTask} />
+          </>
+        )}
       </section>
 
       <div className="page-actions">

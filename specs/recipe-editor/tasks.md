@@ -23,4 +23,5 @@
 - [x] Implement database JSON export, import and conflict branching merge.
 - [x] Implement machine interface at `window.kochcraft` with documentation.
 - [x] Add tests for merge/branch behavior and seeded recipe shuffling.
+- [x] Add editable preparation subtasks and processing action verbs to recipe forms, database manager, normalization and validation.
 - [x] Review and approve the recipe editor feature with the user.

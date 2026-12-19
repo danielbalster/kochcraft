@@ -36,3 +36,35 @@ As a home cook, I want clear previous and next actions so that I can move betwee
 Acceptance criteria:
 - A back action returns to ingredient check-in.
 - A primary action continues to equipment selection.
+
+## US-5: Add assistants in the time plan
+
+As a master chef, I want to add assistants directly in the Zeitplan so that I see one lane per participant and the recipe's subtasks without leaving the timeline.
+
+Acceptance criteria:
+- A stepper adds or removes assistants starting from zero.
+- With zero assistants the phase flow graph stays visible.
+- With one or more assistants the timeline shows one lane each for Chef and the assistant roles.
+- Preparation tasks appear as subtasks that can run in parallel, such as peeling and cutting.
+
+## US-6: Delegate tasks by drag and assign
+
+As a master chef, I want to drag tasks to an assistant lane or select their role so that I can balance the parallel work.
+
+Acceptance criteria:
+- Task bars can be dragged from one lane to another.
+- Every task can be reassigned through a role selector.
+- Reassignment updates start times, handoffs and wait gaps immediately.
+- Assignments persist and carry over into the assistant roles and QR handoff.
+- Automatic distribution can be restored.
+
+## US-7: See start, delivery and waiting times
+
+As a participant, I want tasks to show when they start, when they must be delivered and where time is busy or waiting, so that I know when to hand over or wait.
+
+Acceptance criteria:
+- Each task shows its start time and end time.
+- Delivering tasks show the delivery deadline and receiving role.
+- Busy time and process waiting time are visually distinct on task bars.
+- Gaps waiting for a delivery or handover are highlighted and explained.
+- A legend labels busy, process wait, handoff wait and delivery deadlines.

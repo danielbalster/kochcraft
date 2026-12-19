@@ -3740,3 +3740,377 @@ ol {
     padding: 18px;
   }
 }
+
+/* Time plan assistant lanes */
+
+.plan-assistants-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.plan-assistants-card h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.15rem;
+}
+
+.plan-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.plan-timeline-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.plan-lane {
+  display: grid;
+  grid-template-columns: minmax(110px, 170px) minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+
+.plan-lane-axis {
+  align-items: end;
+}
+
+.plan-lane-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 0.86rem;
+}
+
+.plan-lane-label > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.plan-lane-label strong {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.plan-axis {
+  position: relative;
+  height: 26px;
+}
+
+.plan-axis-line {
+  position: absolute;
+  top: 5px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: var(--border);
+}
+
+.plan-tick {
+  position: absolute;
+  top: 12px;
+  transform: translateX(-50%);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.plan-tick-first {
+  transform: none;
+}
+
+.plan-tick-last {
+  transform: translateX(-100%);
+}
+
+.plan-lane-track {
+  position: relative;
+  height: 54px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-2);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.plan-lane-track-drop {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface-2));
+}
+
+.plan-lane-wait-handoff {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  min-width: 2px;
+  border-left: 1px dashed color-mix(in srgb, var(--danger) 55%, var(--border));
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--danger) 18%, transparent) 0 5px,
+    transparent 5px 10px
+  );
+  z-index: 0;
+  pointer-events: none;
+}
+
+.plan-lane-task {
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  min-width: 12px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--primary) 45%, var(--border));
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  cursor: grab;
+  z-index: 2;
+}
+
+.plan-lane-task:active {
+  cursor: grabbing;
+}
+
+.plan-lane-task-dragging {
+  opacity: 0.55;
+}
+
+.plan-lane-task-active {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: linear-gradient(90deg, var(--primary), color-mix(in srgb, var(--primary) 70%, var(--accent)));
+  z-index: 0;
+}
+
+.plan-lane-task-wait {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 45%, var(--surface)) 0 5px,
+    color-mix(in srgb, var(--accent) 22%, var(--surface)) 5px 10px
+  );
+  z-index: 0;
+}
+
+.plan-lane-task-waiting {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+}
+
+.plan-lane-task-label {
+  position: relative;
+  z-index: 1;
+  margin: 0 4px;
+  padding: 1px 6px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--bg-elevated) 88%, transparent);
+  color: var(--text);
+  font-size: 0.72rem;
+  font-weight: 700;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  pointer-events: none;
+}
+
+.plan-lane-delivery {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  transform: translateX(-50%);
+  background: var(--accent);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.plan-lane-delivery::before {
+  content: '';
+  position: absolute;
+  top: -4px;
+  left: -4px;
+  width: 10px;
+  height: 10px;
+  border: 1px solid var(--surface);
+  border-radius: 2px;
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+
+.plan-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.plan-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.plan-legend-swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+}
+
+.plan-legend-busy {
+  background: linear-gradient(90deg, var(--primary), color-mix(in srgb, var(--primary) 70%, var(--accent)));
+}
+
+.plan-legend-wait-process {
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 45%, var(--surface)) 0 4px,
+    color-mix(in srgb, var(--accent) 22%, var(--surface)) 4px 8px
+  );
+}
+
+.plan-legend-wait-handoff {
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--danger) 25%, transparent) 0 4px,
+    transparent 4px 8px
+  );
+}
+
+.plan-legend-delivery {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: var(--accent);
+  transform: rotate(45deg);
+}
+
+.plan-assign {
+  padding-top: 12px;
+  border-top: 1px dashed var(--border);
+}
+
+.plan-assign summary {
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.plan-assign > p {
+  margin-top: 6px;
+}
+
+.plan-task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.plan-task-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface-2);
+}
+
+.plan-task-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  font-size: 0.88rem;
+}
+
+.plan-task-title-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.plan-task-title-row strong {
+  overflow-wrap: anywhere;
+}
+
+.plan-task-delivery {
+  color: var(--primary-strong);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.plan-task-waiting {
+  color: var(--danger);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.plan-task-role {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 130px;
+  font-size: 0.78rem;
+}
+
+.plan-task-role .select {
+  min-width: 120px;
+}
+
+@media (max-width: 640px) {
+  .plan-lane {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .plan-lane-axis {
+    grid-template-columns: 1fr;
+  }
+
+  .plan-lane-axis .plan-lane-label {
+    display: none;
+  }
+
+  .plan-lane-track {
+    height: 50px;
+  }
+
+  .plan-task-row {
+    flex-direction: column;
+  }
+
+  .plan-task-role {
+    width: 100%;
+  }
+
+  .plan-task-role .select {
+    width: 100%;
+  }
+}
+
+.editor-subtasks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+}
+
+.editor-subtasks .editor-row-card {
+  background: var(--surface-2);
+}

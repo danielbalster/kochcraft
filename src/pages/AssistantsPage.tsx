@@ -21,6 +21,7 @@ import { formatMinutes, getSelectedEquipment } from '../lib/recipes';
 import type { AssistantScenario } from '../lib/types';
 import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
+import { useProcessings } from '../lib/useProcessings';
 
 interface QrEntry {
   roleId: string;
@@ -34,6 +35,7 @@ interface QrEntry {
 export function AssistantsPage() {
   const { id } = useParams();
   const catalogData = useEquipmentCatalog();
+  const processings = useProcessings();
   const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
   const [fullscreenRole, setFullscreenRole] = useState<string | null>(null);
 
@@ -63,8 +65,14 @@ export function AssistantsPage() {
 
   const plan = useMemo(() => {
     if (!recipe || !catalogData || !scenario) return null;
-    return buildAssistantPlan({ recipe, catalog: catalogData.equipment, scenario });
-  }, [recipe, catalogData, scenario]);
+    return buildAssistantPlan({
+      recipe,
+      catalog: catalogData.equipment,
+      processings,
+      scenario,
+      taskAssignments: state.assistantAssignments,
+    });
+  }, [recipe, catalogData, processings, scenario, state.assistantAssignments]);
 
   const qrEntries = useMemo<QrEntry[]>(() => {
     if (!plan) return [];

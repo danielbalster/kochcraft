@@ -20,6 +20,7 @@ import {
   resolveCompilerSelection,
 } from '../lib/foodCompiler';
 import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
+import { useProcessings } from '../lib/useProcessings';
 
 function JoinScreen({ onOpen }: { onOpen: (code: string) => void }) {
   const [manualInput, setManualInput] = useState('');
@@ -124,6 +125,7 @@ function JoinScreen({ onOpen }: { onOpen: (code: string) => void }) {
 
 function AssistantRoleLoader({ code }: { code: string }) {
   const catalogData = useEquipmentCatalog();
+  const processings = useProcessings();
   const { recipes, loading: recipesLoading } = useRecipes();
   const decoded = useMemo(() => decodeAssistantPayload(code), [code]);
 
@@ -150,11 +152,12 @@ function AssistantRoleLoader({ code }: { code: string }) {
     const base = buildAssistantPlan({
       recipe: resolved,
       catalog: catalogData.equipment,
+      processings,
       scenario: payload.scenario,
     });
     const ingredientNames = new Map(resolved.ingredients.map((ingredient) => [ingredient.id, ingredient.name]));
     return applyRolePlan(base, payload.roles, ingredientNames);
-  }, [resolved, payload, catalogData]);
+  }, [resolved, payload, catalogData, processings]);
 
   if (!decoded.ok) {
     return (

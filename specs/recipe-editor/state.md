@@ -1,7 +1,7 @@
 # State: Recipe Editor
 
 Status: implemented
-Approval: approved
+Approval: pending user approval
 
 ## Current State
 
@@ -10,7 +10,8 @@ Approval: approved
 - Draft list supports create, open, duplicate, delete, catalog recipe loading and JSON import.
 - Structured forms cover basics, media, ingredients, equipment, phases, preparation, steps, variants and Food Compiler authoring.
 - Recipe and child ids are generated automatically; id inputs are removed and the recipe id is read-only.
-- Browser-hosted database view manages ingredients, equipment, processing steps and units in IndexedDB, seeded from `public/data/`.
+- Preparation tasks support editable nested subtasks with generated ids, durations, processing references, ingredients and equipment.
+- Browser-hosted database view manages ingredients, equipment, processings and units in IndexedDB, seeded from `public/data/`; processing entries carry an editable action verb and the collection is labeled `Processings`.
 - Ingredient database entries include preparation, storage, stock, freshness, cooling, nutrition, allergies and background fields and cover detailed vegetarian base ingredients.
 - The equipment seed includes preparation and multifunction accessories such as mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill and electric blender.
 - Recipe ingredients can select database entries with default unit and knowledge preview; units and processing forms use dropdowns with custom options.

@@ -254,6 +254,10 @@ export function EditorPage() {
     () => (databaseLoaded ? new Set(catalog.map((item) => item.id)) : undefined),
     [catalog, databaseLoaded],
   );
+  const processingIds = useMemo(
+    () => (databaseLoaded ? new Set((database?.processing ?? []).map((item) => item.id)) : undefined),
+    [database, databaseLoaded],
+  );
   const recipesById = useMemo(() => {
     if (!recipes && !active) return undefined;
     const map = new Map((recipes ?? []).map((recipe) => [recipe.id, recipe]));
@@ -261,8 +265,11 @@ export function EditorPage() {
     return map;
   }, [recipes, active]);
   const issues = useMemo(
-    () => (active ? validateRecipe(active.recipe, { equipmentIds, missingImages, recipesById }) : []),
-    [active, equipmentIds, missingImages, recipesById],
+    () =>
+      active
+        ? validateRecipe(active.recipe, { equipmentIds, processingIds, missingImages, recipesById })
+        : [],
+    [active, equipmentIds, processingIds, missingImages, recipesById],
   );
   const sectionIssues = (section: ValidationSection): ValidationIssue[] =>
     issues.filter((issue) => issue.section === section);
@@ -651,6 +658,7 @@ export function EditorPage() {
                   onChange={(preparation) => setRecipe({ preparation })}
                   ingredientOptions={ingredientOptions}
                   catalog={catalog}
+                  processings={database?.processing ?? []}
                 />
               </section>
 

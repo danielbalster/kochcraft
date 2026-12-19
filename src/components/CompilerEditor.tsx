@@ -393,6 +393,7 @@ export function CompilerEditor({
                             }
                             ingredientOptions={omitIngredientOptions}
                             catalog={catalog}
+                            processings={processing}
                           />
                         </details>
 

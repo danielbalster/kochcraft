@@ -2,19 +2,21 @@
 
 ## Purpose
 
-Time management shows how a recipe fits into the user's schedule by combining a compact flow graph with key timings.
+Time management shows how a recipe fits into the user's schedule by combining a compact flow graph with key timings, and lets the user parallelize the recipe with assistants directly in the time plan.
 
 ## Goals
 
 - Show a compact visual overview of concurrent and sequential phases.
 - Show total active time, required advance lead time, buffer and when to start before serving.
 - Make parallel work such as boiling potatoes while searing steak immediately understandable.
+- Let the user add assistants directly in the time plan, see one lane per chef and assistant, and delegate tasks and subtasks by drag-and-drop or role selection.
+- Show when each task can start and when it must be delivered to the next person, and highlight busy and waiting times.
 
 ## Scope
 
-In scope: time summary cards, compact phase flow graph, phase legend, lead-time hint and navigation between check-in and equipment.
+In scope: time summary cards, compact phase flow graph, phase legend, lead-time hint, assistant count control in the time plan, per-role lanes with task and subtask bars, subtitle derivation from preparation tasks and editable processings, drag-and-drop and select-based task assignment, start and delivery times, busy and waiting highlighting, shared task assignment persistence and assistant plan integration.
 
-Out of scope: calendar integration, scheduling reminders, and automatic timeline editing during cooking.
+Out of scope: calendar integration, scheduling reminders, automatic timeline editing during cooking, and live inter-device sync.
 
 ## Functional Requirements
 
@@ -33,21 +35,45 @@ Out of scope: calendar integration, scheduling reminders, and automatic timeline
 
 ### Compact flow graph
 
-- Phases from the recipe timeline are plotted on a horizontal time axis.
+- Without assistants, phases from the recipe timeline are plotted on a horizontal time axis.
 - Each phase bar starts at its offset and spans its duration.
 - Overlapping phases are placed on separate lanes so concurrent work is visible at the same time.
 - Concurrent phases carry a visual pattern and a parallel label in the legend.
 - The legend lists each phase with its name, duration and parallel marker where applicable.
 - A time axis with labeled ticks shows the overall scale.
 
+### Assistant delegation in the time plan
+
+- A stepper in the time plan adds or removes assistants in addition to the chef, from zero assistants to the maximum assistant count, and persists the count with the recipe state.
+- With zero assistants, the time plan keeps the phase flow graph and explains that assistants reveal tasks and subtasks.
+- With one or more assistants, the timeline shows one lane per participant: `Chef` plus the derived assistant roles.
+- Preparation tasks become subtasks that can be assigned in parallel. Explicit subtasks from the recipe editor are used as authored; otherwise preparation tasks are split deterministically into action subtasks using the editable `Processings` reference database and the built-in German cooking-action vocabulary.
+- Preparation tasks that describe separate actions, such as peeling potatoes and cutting onions, appear as separate task bars that can run in parallel on different lanes.
+- Cooking steps and preparation subtasks appear with title, start time, end time and activity state.
+- Every task shows when it can start and, when another participant depends on it, when it must be delivered to the next person.
+- Tasks can be dragged from one lane to another or reassigned through a role selector in the task list.
+- Task assignments persist with the recipe state, drive the assistant plan, and are handed to the assistants QR payload so delegated work carries over to the role views.
+- A reset action restores the automatic role assignment.
+
+### Busy and waiting times
+
+- Busy time covers active work such as peeling, cutting, mixing or cleaning.
+- Waiting time covers passive process waits such as simmering, baking, resting, proofing or soaking, and gaps where a lane waits for a delivery or handover from another lane.
+- Busy and waiting portions of task bars and handoff wait gaps are visually distinct and labeled in the legend.
+- Wait gaps name the dependency they wait for in their tooltip and task details.
+
 ### Navigation
 
 - The screen links back to the recipe detail and ingredient check-in.
 - The primary action continues to equipment selection.
+- The screen links to the assistants setup for QR role handoff.
 
 ## Success Criteria
 
 - Steak mit Kartoffeln shows the potato phase running in parallel with preparation, pan heating, searing and resting.
 - Total, lead, buffer and start-before-serving values match the recipe definition.
 - Recipes with overnight soaking show the lead-time hint and a start-before-serving value that includes the lead time.
-- The flow graph remains readable on narrow mobile screens and in both themes.
+- Adding assistants in the time plan shows a lane per chef and assistant with preparation subtasks and cooking steps.
+- Moving a task to another lane updates the schedule, delivery times and wait gaps and persists across reloads.
+- Busy work and waiting-for-process or waiting-for-handoff periods are visually distinguishable in both themes.
+- The flow graph and lane timeline remain readable on narrow mobile screens and in both themes.

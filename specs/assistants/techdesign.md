@@ -5,30 +5,39 @@
 ### Types (`src/lib/types.ts`)
 
 - `AssistantTaskKind = 'preparation' | 'step'`.
-- `AssistantTask`: `id`, `kind`, `sourceId`, `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes`, `ingredientIds`, `equipmentIds`.
+- `AssistantTaskActivity = 'busy' | 'waiting'`.
+- `AssistantTask`: `id`, `kind`, `sourceId`, optional `parentTaskId`, `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes`, optional `earliestStartMinutes`, `ingredientIds`, optional `ingredientForms`, optional `processingIds`, `equipmentIds`, optional `equipmentState`, optional `backgroundTimer`, optional `alertText`, optional `nextHint`, optional `concurrent`.
 - `AssistantHandoff`: `id`, `fromRoleId`, `toRoleId`, `fromTaskId`, `toTaskId`, `label`, `deadlineOffsetMinutes` and `ingredientIds`.
+- `AssistantLaneWait`: `id`, `roleId`, `startMinutes`, `endMinutes`, `reason: 'handoff' | 'process'`, optional `taskId`, optional `handoffId`, `label`.
 - `AssistantRole`: `id`, `name`, `kind: 'chef' | 'assistant'`, ordered `taskIds`.
 - `AssistantPlan`: `version`, `recipeId`, `portions`, `equipmentIds`, `compilerSelection`, `includedSubRecipes`, `ingredientChecks`, `assistantCount`, `roles`, `tasks`, `handoffs`.
+- `PreparationTask.subtasks`: optional explicit editable subtasks with `id`, `title`, `description`, `durationMinutes`, `processings`, `ingredientIds` and `equipmentIds`.
+- `ProcessingItem.action`: optional action verb on editable processings.
 - `AssistantScenarioPayload`: compact encoded form of the plan plus the target `roleId`.
 - `AssistantSession`: `key`, `scenarioHash`, `roleId`, `startedAt?`, `completedTaskIds`, `deliveredHandoffIds`, `stepTimer?: { taskId: string; endsAt: number; alerted: boolean }`, `backgroundTimers: RunningTimer[]`.
-- `RecipeState` gains `assistantCount?: number`.
+- `RecipeState` gains `assistantCount?: number` and `assistantAssignments?: Record<string, string>` (task id to role id).
 
 ### Plan derivation (`src/lib/assistants.ts`)
 
 Pure, deterministic helpers:
 
-- `buildAssistantPlan(input)`: takes the resolved flow recipe, portions, merged preparation checklist, selected equipment ids, ingredient check state and assistant count, and returns an `AssistantPlan`.
-- Task collection merges generated preparation tasks and explicit preparation tasks from `preparationChecklist(...)` with cooking steps. Preparation task ids are prefixed to avoid colliding with step ids.
+- `buildAssistantPlan(input)`: takes the resolved flow recipe, portions, merged preparation checklist, selected equipment ids, ingredient check state, assistant count, optional processings and optional task assignments, and returns an `AssistantPlan`.
+- Task collection merges generated preparation tasks and explicit preparation tasks from `preparationChecklist(...)` with cooking steps. Each preparation task uses `splitPreparationTask(...)`: explicit subtasks keep their ids (`prep:<task>:<subtask>`), otherwise title or description clauses are split into action subtasks (`prep:<task>:<n>`). Subtask durations divide the parent duration; single tasks keep `prep:<task>`.
+- The splitter recognizes German cooking verbs from a built-in list plus `Processings` entries' `action` verbs, splits sentences and action clauses, inherits subjects for subordinate clauses, and maps ingredient names into subtasks.
 - Classification uses phase membership, concurrent flags, background timers, equipment ids (`backofen`, `airfryer`, `dampfgarer`, `herd`, `topf`, `pfanne`, `messer`, `schneidebrett`) and title/instruction keywords for preparation, stove, oven, side and sauce lanes.
 - Lane balancing assigns tasks to the chef lane and assistant lanes by cumulative duration, phase proximity and ingredient overlap, guaranteeing every task has exactly one role. Unused assistant lanes receive split preparation or side tasks; fallback names are `Assistenz N`.
-- Offsets derive from recipe phase `startMinute` values; tasks without phase timing follow the cumulative duration of previous tasks in their role.
-- `deriveHandoffs(plan)`: creates handoffs when a role's cooking step uses ingredient ids prepared by another role's task or follows a task-assigned dependency. Deadlines use the dependent task's start offset, clamped to at least the delivering task end offset.
+- `taskAssignments` overrides the derived task role ids for valid role ids before scheduling.
+- `scheduleAssistantTasks(tasks, roles)`: builds dependencies from ingredient producers to consuming steps and from step order within phases; schedules tasks by earliest recipe start offset, lane availability and dependency completion; advances lane occupancy by active time only, so passive waits do not block other tasks.
+- `taskActivity()`, `taskSpanMinutes()`, `taskActiveMinutes()` and `taskWaitMinutes()` classify busy tasks versus waiting tasks (background timers and passive process keywords) and split active from waiting portions.
+- `deriveLaneWaits(plan, roleId)`: returns process waits and handoff wait gaps for a lane.
+- `deriveHandoffs(plan)`: creates handoffs when a role's cooking step uses ingredient ids prepared by another role's task. Deadlines use the dependent task's start offset, clamped to at least the delivering task end offset.
+- `applyRolePlan` reapplies payload role assignments and reschedules tasks and handoffs deterministically.
 
 ### Payload codec (`src/lib/assistantPayload.ts`)
 
-- Versioned compact object with short keys. Encodes to JSON, compresses obvious redundancy by storing ids and a task list once, then encodes with base64url.
+- Versioned compact object with short keys. Encodes to JSON, compresses obvious redundancy by storing ids and role task lists once, then encodes with base64url.
 - `encodeAssistantPayload(payload)` and `decodeAssistantPayload(raw)`; decode validates version, shape and required ids and returns a typed result or a German error code.
-- Plan is rebuilt deterministically from recipe plus payload scenario data; payload embeds the derived plan so an assistant device matches the master's assignment even if seed content changes.
+- Plan is rebuilt deterministically from recipe plus payload scenario data; payload embeds the derived role task assignments so an assistant device matches the master's delegation even if seed content changes.
 - Ingredient check state includes checked flags and selected alternatives so the assistant sees the same ingredient selection.
 
 ### QR encoder (`src/lib/qr.ts`)
@@ -43,6 +52,7 @@ Pure, deterministic helpers:
 - Helpers `getAssistantSession`, `putAssistantSession`, `deleteAssistantSession` mirror the existing store pattern with in-memory fallback.
 - Session key: `<roleId>:<scenarioHash>`, where the scenario hash is derived from the encoded payload so every role and scenario stays separate on a device.
 - `useAssistantSession` hook loads and exposes update and reset helpers analogous to `useRecipeState`.
+- `RecipeState.assistantCount` and `RecipeState.assistantAssignments` persist through `useRecipeState` and are shared with the time plan.
 
 ### Apps shell and routing (`src/App.tsx`)
 
@@ -53,19 +63,22 @@ Pure, deterministic helpers:
 
 ## Helpers and Components
 
-- `src/lib/assistants.ts` — plan derivation, handoffs, timeline offsets and role naming.
+- `src/lib/assistants.ts` — plan derivation, subtask splitting, processings vocabulary, scheduling, busy/waiting helpers, lane waits, handoffs and role naming.
 - `src/lib/assistantPayload.ts` — payload encode/decode and validation.
 - `src/lib/qr.ts` — self-contained QR matrix and SVG renderer.
 - `src/lib/assistantScanner.ts` — camera lifecycle, `BarcodeDetector` feature detection and decode loop, cleanup.
+- `src/lib/useProcessings.ts` — loads editable processings for plan derivation.
 - `src/pages/AssistantsPage.tsx` — assistant count stepper, role plan preview, per-role QR cards with large display mode, entry to the chef role view.
 - `src/pages/AssistantJoinPage.tsx` — join screen with scanner, manual paste and link fallback, or role view when a payload is present.
 - `src/components/AssistantRoleView.tsx` — shared role view: header, START gate, timeline, task list with checks, timers, delivery markers and `Geliefert` controls.
+- `src/components/AssistantPlanTimeline.tsx` — recipe time plan lanes with drag-and-drop assignment, busy/waiting bars, delivery markers and task role selectors.
 - `src/components/AssistantQrScanner.tsx` — camera preview, scan state, German error states and cancel action.
 
 ## Screens and Interactions
 
 - Recipe detail adds a flow link to the assistants setup and keeps the existing cooking flow unchanged.
-- Assistants setup shows the portion-aware role split, lets the master change the assistant count, renders one QR card per role with scannable SVG and a fullscreen display, and offers `Als Chef starten` to open the chef role view on the same device.
+- Recipe time plan lets the user add assistants, drag or select tasks onto lanes, inspect subtasks, start and delivery times and busy/waiting periods, and links into the assistants setup; assignments feed the assistant plan.
+- Assistants setup shows the portion-aware role split with shared time plan overrides, lets the master change the assistant count, renders one QR card per role with scannable SVG and a fullscreen display, and offers `Als Chef starten` to open the chef role view on the same device.
 - Join screen explains the QR handoff in German, opens the camera on `QR-Code scannen`, keeps a manual link/payload field and notes that scanning with the phone camera works as a fallback. Invalid payloads show a German error and keep the fallback visible.
 - Role view preview before START shows role name, participant list, ordered tasks, ingredients and timeline with deadlines. START sets `startedAt` and switches to the active view.
 - Active role view shows the current and upcoming tasks, checkboxes, timers reusing `audio.ts`, `notifications.ts` and `useWakeLock.ts`, delivery markers for the role's own outputs and `Geliefert` buttons on dependent tasks waiting for another role.
@@ -74,7 +87,7 @@ Pure, deterministic helpers:
 
 ## Persistence
 
-- Assistant count saves into `RecipeState.assistantCount` through `useRecipeState`.
+- Assistant count and task assignments save into `RecipeState` through `useRecipeState`.
 - Role sessions save into the `assistantSessions` IndexedDB store with in-memory fallback.
 - Timers store absolute end timestamps so reloads and screen sleep preserve remaining time.
 - Existing recipe state continues to provide portions, equipment, compiler selection, included sub-recipes and ingredient check-in choices.

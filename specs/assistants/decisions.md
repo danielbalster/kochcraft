@@ -1,12 +1,12 @@
 # Decisions: Assistants
 
-## D-001: Automatic typical roles
+## D-001: Automatic typical roles with timeline overrides
 
 Status: Accepted
 
-Decision: The app derives typical kitchen roles (`Chef` plus named assistant lanes such as `Vorbereitung`, `Herd`, `Ofen`, `Beilage`, `Sauce`) and their tasks automatically from the recipe's preparation checklist, phases, steps and equipment. The master only chooses the number of assistants.
+Decision: The app derives typical kitchen roles (`Chef` plus named assistant lanes such as `Vorbereitung`, `Herd`, `Ofen`, `Beilage`, `Sauce`) and their tasks automatically from the recipe's preparation checklist, phases, steps and equipment. The master chooses the number of assistants and can refine task-role assignments in the recipe time plan by drag-and-drop or role selection; overrides are stored in recipe state and embedded through the payload roles.
 
-Consequences: No role editor or manual reassignment UI is needed. Assignment must stay deterministic so every device builds or reads the same plan from the payload. Rules live in a pure helper module and are covered by targeted tests.
+Consequences: The default split needs no manual setup, while delegation decisions in the time plan stay consistent across the plan, QR payload and role views. Automatic assignment remains deterministic and covered by targeted tests.
 
 ## D-002: Local start per device, no sync
 
@@ -60,6 +60,30 @@ Consequences: One page owns setup, QR display and chef viewing. The join route h
 
 Status: Accepted
 
-Decision: Assistant setup count is stored in the recipe state. Role sessions store payload, local start, task checks, delivered confirmations and timers in a new IndexedDB `assistantSessions` store.
+Decision: Assistant setup count and task-role assignments are stored in the recipe state. Role sessions store payload, local start, task checks, delivered confirmations and timers in a new IndexedDB `assistantSessions` store.
 
 Consequences: Sessions survive reloads and offline use. The database schema version is bumped; the in-memory fallback follows the existing database pattern.
+
+## D-009: Preparation subtasks through editable processings
+
+Status: Accepted
+
+Decision: Preparation tasks use explicit editable subtasks when present. Otherwise the plan splits preparation task titles and descriptions into action subtasks using built-in German cooking verbs extended by the user-editable `Processings` reference database, whose entries carry an optional action verb. Subtasks carry ingredient and processing references so handoffs and role views stay accurate.
+
+Consequences: Existing and imported recipes gain parallelizable sub-tasks without manual edits, while recipe authors can define exact subtasks and refine the action vocabulary in the editor. Task ids stay deterministic across devices for the same recipe and processings.
+
+## D-010: Shared scheduler and dependency-driven offsets
+
+Status: Accepted
+
+Decision: A shared pure scheduler assigns task start offsets after role assignment from recipe earliest offsets, ingredient and phase dependencies, lane availability and active time. Passive process waits advance completion time but do not block the lane. Handoff deadlines use the dependent task start time.
+
+Consequences: Reassigning a task in the time plan immediately recomputes schedules and handoffs for every role, and master and assistant devices reproduce the same plan when applying payload roles.
+
+## D-011: Busy and waiting visualization
+
+Status: Accepted
+
+Decision: Tasks are classified as busy or waiting (background timers and passive process tasks). Task spans split into active busy and waiting portions; handoff waits are derived as idle gaps before dependent tasks while another lane's delivery is outstanding.
+
+Consequences: Timelines and role views distinguish hands-on work from machine, process or delivery waits without changing stored recipe content.

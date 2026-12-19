@@ -16,11 +16,25 @@ Phase fields:
 - `durationMinutes`
 - optional `concurrent`
 
+Assistant planning data:
+
+- `RecipeState.assistantCount`: assistant count shared with the assistants feature; zero shows the phase-only flow graph.
+- `RecipeState.assistantAssignments`: map from task id to role id for user-delegated tasks.
+- `AssistantPlan`: roles, tasks, handoffs, start offsets and earliest recipe offsets built by `buildAssistantPlan()`.
+- `PreparationTask.subtasks`: optional explicit editable subtasks with id, title, description, duration, `processings` ids, ingredient ids and equipment ids.
+- `ProcessingItem.action`: optional action verb on editable `Processings` entries used to recognize cooking actions.
+
 ## Helpers
 
 - `formatMinutes()` renders German labels such as minutes or hours and minutes.
 - `layoutPhaseLanes()` sorts phases, assigns each phase to the first free lane, tracks lane ends and computes the total span.
 - `FlowGraph` positions phase bars by percentage of total span, adds a patterned overlay for concurrent phases, draws axis ticks and renders a legend.
+- `flowAxisTicks()` provides shared axis ticks for both phase graph and lane timeline.
+- `splitPreparationTask()` uses explicit subtasks when present and otherwise splits title or description clauses into action subtasks using the built-in cooking vocabulary plus `Processings` actions.
+- `scheduleAssistantTasks()` orders tasks by dependencies, earliest recipe offsets, lane availability and active time; passive waits do not block the lane.
+- `taskActivity()`, `taskSpanMinutes()`, `taskActiveMinutes()` and `taskWaitMinutes()` classify busy versus waiting time and background timers.
+- `deriveLaneWaits()` computes handoff wait gaps and process waits for a lane.
+- `useProcessings()` loads the editable processing reference database for plan derivation.
 
 ## Screen
 
@@ -29,13 +43,25 @@ Phase fields:
 - Computes `startBefore = leadTimeMinutes + totalMinutes`.
 - Shows four stat cards: total time, lead time, buffer and start before serving.
 - Selects long preparation tasks as lead-time hints when lead time exists.
-- Renders `FlowGraph` inside a card.
+- Shows an assistant stepper from zero assistants to the maximum, with derived role pills, task and handoff counts and parallel duration when assistants are added.
+- With zero assistants, renders `FlowGraph` inside the flow card.
+- With one or more assistants, builds the shared assistant plan with `taskAssignments` and renders `AssistantPlanTimeline`.
+- Persists count and assignment changes through recipe state; resets assignments to automatic distribution.
+- Links to the assistants setup for QR role handoff.
 - Links back to ingredient check-in and forward to equipment selection.
 
-## Flow Graph Rendering
+## Lane Timeline Rendering
 
-- One row per lane; rows stack vertically with consistent height.
-- Bars use absolute positioning with left offset and width derived from phase timing relative to the total span.
-- Narrow bars keep a minimum visible width and truncate labels, while the legend retains full labels.
-- Axis ticks are chosen from a small set of step sizes based on total duration, with the final tick anchored to the end.
-- Phase colours cycle through a shared tone palette used by both bars and legend dots.
+- One row per role (`Chef` first, then assistant roles) with a lane label and a horizontal time track.
+- Task bars are positioned by start offset and total span, with an active busy fill and a patterned waiting fill for process waits.
+- Handoff waits render as patterned background segments between or before tasks; delivery deadlines render as markers on the delivering lane.
+- Task bars are draggable between lanes; dropping calls the assignment callback. The assignment list below offers a role selector per task for touch and keyboard use.
+- Each task row shows start, end, activity state, delivery deadlines and incoming handoff waits in German.
+- A legend distinguishes work, process wait, handoff wait and delivery deadline in both themes.
+- The axis uses shared tick steps and remains readable on narrow screens.
+
+## Persistence
+
+- Assistant count and task assignments persist in `RecipeState` through `useRecipeState`.
+- Assignments are filtered when the assistant count shrinks so removed roles do not keep stale assignments.
+- The assistants setup and QR payload consume the same assignment map through the shared assistant plan.

@@ -62,9 +62,8 @@ export function useFlowRecipe(recipeId: string | undefined) {
   const updateSelection = useCallback(
     (next: CompilerSelection) => {
       update((current) => ({
-        portions: current.portions,
+        ...current,
         compilerSelection: next,
-        includedSubRecipes: current.includedSubRecipes,
       }));
     },
     [update],
@@ -78,8 +77,7 @@ export function useFlowRecipe(recipeId: string | undefined) {
           ? currentList.filter((id) => id !== ingredientId)
           : [...currentList, ingredientId];
         return {
-          portions: current.portions,
-          compilerSelection: current.compilerSelection,
+          ...current,
           includedSubRecipes: nextList,
         };
       });

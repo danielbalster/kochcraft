@@ -4,15 +4,20 @@ import { getSelectedEquipment, normalizeText, resolveStep } from './recipes.ts';
 import { resolveSubRecipes } from './subRecipes.ts';
 import type {
   AssistantHandoff,
+  AssistantLaneWait,
   AssistantPlan,
   AssistantRole,
   AssistantScenario,
   AssistantTask,
+  AssistantTaskActivity,
   EquipmentItem,
+  PreparationTask,
+  ProcessingItem,
   Recipe,
 } from './types';
 
 export const MIN_ASSISTANTS = 1;
+export const MIN_TIMELINE_ASSISTANTS = 0;
 export const MAX_ASSISTANTS = 6;
 export const ASSISTANT_PLAN_VERSION = 1;
 
@@ -33,12 +38,395 @@ const STOVE_EQUIPMENT = new Set(['herd', 'topf', 'pfanne', 'plancha', 'fritteuse
 export interface BuildAssistantPlanInput {
   recipe: Recipe;
   catalog?: EquipmentItem[];
+  processings?: ProcessingItem[];
   scenario: AssistantScenario;
+  taskAssignments?: Record<string, string>;
+}
+
+export interface PreparationSubtask {
+  id?: string;
+  title: string;
+  instruction: string;
+  durationMinutes?: number;
+  processings?: string[];
+  ingredientIds: string[];
+  equipmentIds: string[];
+}
+
+const COOKING_VERBS = [
+  'abdecken',
+  'abgießen',
+  'abkühlen',
+  'abmessen',
+  'abschmecken',
+  'abschrecken',
+  'abspülen',
+  'abtropfen',
+  'abwiegen',
+  'anbraten',
+  'aufheizen',
+  'auflösen',
+  'aufsetzen',
+  'ausspülen',
+  'backen',
+  'bereitlegen',
+  'bereitstellen',
+  'bestreichen',
+  'braten',
+  'dämpfen',
+  'durchkneten',
+  'einlegen',
+  'einweichen',
+  'entfernen',
+  'enthäuten',
+  'entkernen',
+  'erhitzen',
+  'fermentieren',
+  'filtern',
+  'frittieren',
+  'garen',
+  'gehen lassen',
+  'griffbereit hinstellen',
+  'halbieren',
+  'hacken',
+  'hinstellen',
+  'kneten',
+  'kochen',
+  'kühlen',
+  'mahlen',
+  'marinieren',
+  'mischen',
+  'pfeffern',
+  'pressen',
+  'putzen',
+  'pürieren',
+  'reiben',
+  'ruhen lassen',
+  'salzen',
+  'schälen',
+  'schmelzen',
+  'schmoren',
+  'schneiden',
+  'schütteln',
+  'sieben',
+  'teilen',
+  'trocken tupfen',
+  'trocknen',
+  'tupfen',
+  'überbacken',
+  'verrühren',
+  'verlesen',
+  'vierteln',
+  'vorbereiten',
+  'vorheizen',
+  'waschen',
+  'wenden',
+  'wiegen',
+  'würfeln',
+  'würzen',
+  'zerdrücken',
+  'zerkleinern',
+  'zerstoßen',
+  'ziehen lassen',
+  'zupfen',
+  'zusammenstellen',
+  'zustellen',
+];
+
+interface ActionVocabulary {
+  normalizedVerbs: string[];
+  singleWordVerbs: Set<string>;
+}
+
+function buildActionVocabulary(processings: ProcessingItem[] = []): ActionVocabulary {
+  const verbs = [...COOKING_VERBS];
+  for (const item of processings) {
+    const explicitAction = item.action?.trim();
+    if (explicitAction) {
+      verbs.push(explicitAction);
+      continue;
+    }
+    const name = item.name?.trim() ?? '';
+    if (/^[a-zäöüß]+(?:en|eln|ern|ieren)$/i.test(name) && !name.includes(' ')) {
+      verbs.push(name);
+    }
+  }
+  const normalizedVerbs = Array.from(new Set(verbs.map((verb) => normalizeText(verb))));
+  return {
+    normalizedVerbs,
+    singleWordVerbs: new Set(normalizedVerbs.filter((verb) => !verb.includes(' '))),
+  };
+}
+
+const DEFAULT_VOCABULARY = buildActionVocabulary();
+const ACTION_ADVERBS = new Set([
+  'abgedeckt',
+  'anschliessend',
+  'butterweich',
+  'dann',
+  'danach',
+  'dunn',
+  'etwa',
+  'fein',
+  'frisch',
+  'grob',
+  'griffbereit',
+  'grundlich',
+  'gut',
+  'in',
+  'kalt',
+  'klein',
+  'kurz',
+  'lauwarm',
+  'leicht',
+  'mit',
+  'mundgerechte',
+  'ohne',
+  'optional',
+  'rundherum',
+  'trocken',
+  'warm',
+  'wie',
+  'zuerst',
+]);
+const PURE_WAIT_RE =
+  /(ruhen|gehen lassen|einweichen|ziehen|marinieren|kuhl|abkuhl|stehen|quellen|abtropfen|fermentieren)/;
+const PROCESS_WAIT_RE =
+  /(vorheiz|aufheiz|backen|uberbacken|gratinieren|schmoren|kocheln|dampfen|garen|frittieren|timer)/;
+const GENERIC_PREP_RE =
+  /(alle zutaten|wie in den schritten|arbeitsflache und|arbeitsplatz einrichten|zutaten vorbereiten)/;
+
+function escapeRegExp(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function hasCookingVerb(text: string, vocabulary: ActionVocabulary = DEFAULT_VOCABULARY): boolean {
+  const normalized = normalizeText(text);
+  return vocabulary.normalizedVerbs.some((verb) => {
+    const pattern = new RegExp(`(^|[^a-z])${escapeRegExp(verb)}([^a-z]|$)`);
+    return pattern.test(normalized);
+  });
+}
+
+function startsWithAction(text: string, vocabulary: ActionVocabulary = DEFAULT_VOCABULARY): boolean {
+  const normalized = normalizeText(text).trim();
+  if (!normalized) return false;
+  const first = normalized.split(/\s+/)[0] ?? '';
+  if (ACTION_ADVERBS.has(first)) return true;
+  return vocabulary.normalizedVerbs.some(
+    (verb) => normalized === verb || normalized.startsWith(`${verb} `),
+  );
+}
+
+function splitSentenceClauses(
+  sentence: string,
+  vocabulary: ActionVocabulary = DEFAULT_VOCABULARY,
+): string[] {
+  const parts = sentence.split(/(,\s*|\s+und\s+)/i);
+  const clauses: string[] = [];
+  let current = '';
+  for (let index = 0; index < parts.length; index += 2) {
+    const part = parts[index]?.trim() ?? '';
+    const separator = parts[index + 1] ?? '';
+    if (!part) continue;
+    if (!current) {
+      current = part;
+      continue;
+    }
+    const startsClause =
+      hasCookingVerb(part, vocabulary) &&
+      (startsWithAction(part, vocabulary) || hasCookingVerb(current, vocabulary));
+    if (startsClause) {
+      clauses.push(current);
+      current = part;
+    } else {
+      const joiner = separator.trim() === ',' ? ', ' : ' und ';
+      current = `${current}${joiner}${part}`;
+    }
+  }
+  if (current) clauses.push(current);
+  return clauses;
+}
+
+function extractSubject(clause: string, vocabulary: ActionVocabulary = DEFAULT_VOCABULARY): string {
+  const words = clause.trim().split(/\s+/).filter(Boolean);
+  const subject: string[] = [];
+  for (const word of words) {
+    const normalized = normalizeText(word).replace(/[^a-z0-9-]/g, '');
+    if (!normalized) continue;
+    if (vocabulary.singleWordVerbs.has(normalized) || ACTION_ADVERBS.has(normalized)) break;
+    subject.push(word);
+    if (subject.length >= 5) break;
+  }
+  return subject.join(' ');
+}
+
+function cleanClause(clause: string): string {
+  const trimmed = clause
+    .replace(/\s+/g, ' ')
+    .replace(/^[,;:.\-–\s]+|[,;:.\-–\s]+$/g, '')
+    .trim();
+  if (!trimmed) return '';
+  return `${trimmed[0].toLocaleUpperCase('de-DE')}${trimmed.slice(1)}`;
+}
+
+function splitActionText(
+  text: string,
+  vocabulary: ActionVocabulary = DEFAULT_VOCABULARY,
+): string[] {
+  const sentences = text
+    .replace(/\s+/g, ' ')
+    .trim()
+    .split(/[.!?](?:\s+|$)|;\s*/)
+    .map((sentence) => sentence.trim())
+    .filter(Boolean);
+  const clauses: string[] = [];
+  for (const sentence of sentences) {
+    const rawClauses = splitSentenceClauses(sentence, vocabulary);
+    const firstSubject = rawClauses.length > 1 ? extractSubject(rawClauses[0], vocabulary) : '';
+    const prefixSubject = firstSubject && firstSubject.split(/\s+/).length <= 4;
+    rawClauses.forEach((rawClause, index) => {
+      let clause = rawClause;
+      if (
+        index > 0 &&
+        startsWithAction(clause, vocabulary) &&
+        !extractSubject(clause, vocabulary) &&
+        prefixSubject
+      ) {
+        clause = `${firstSubject} ${clause}`;
+      }
+      const cleaned = cleanClause(clause);
+      if (cleaned.length >= 3) clauses.push(cleaned);
+    });
+  }
+  return clauses;
+}
+
+function matchIngredientIds(text: string, recipe: Recipe): string[] {
+  const normalizedText = normalizeText(text);
+  const matched: string[] = [];
+  for (const ingredient of recipe.ingredients) {
+    const name = normalizeText(ingredient.name);
+    if (name.length < 3) continue;
+    const stem = name.length > 4 ? name.replace(/(en|er|e|n|s)$/, '') : name;
+    const stemMatch = stem.length >= 4 && normalizedText.includes(stem);
+    if (normalizedText.includes(name) || stemMatch) matched.push(ingredient.id);
+  }
+  return matched;
+}
+
+export function splitPreparationTask(
+  task: PreparationTask,
+  recipe: Recipe,
+  processings: ProcessingItem[] = [],
+): PreparationSubtask[] {
+  const duration = task.durationMinutes;
+  if (task.subtasks && task.subtasks.length > 0) {
+    const totalDuration = task.durationMinutes ?? 0;
+    const definedDuration = task.subtasks.reduce(
+      (sum, subtask) => sum + (typeof subtask.durationMinutes === 'number' ? subtask.durationMinutes : 0),
+      0,
+    );
+    const undefinedSubs = task.subtasks.filter((subtask) => typeof subtask.durationMinutes !== 'number');
+    const remaining = Math.max(0, totalDuration - definedDuration);
+    const perUndefined = undefinedSubs.length > 0 ? Math.floor(remaining / undefinedSubs.length) : 0;
+    const remainder =
+      undefinedSubs.length > 0 ? remaining - perUndefined * undefinedSubs.length : 0;
+    let undefinedIndex = 0;
+    return task.subtasks.map((subtask) => {
+      let minutes = subtask.durationMinutes;
+      if (minutes === undefined) {
+        if (undefinedSubs.length > 0 && (totalDuration > 0 || remaining > 0)) {
+          minutes = perUndefined + (undefinedIndex === undefinedSubs.length - 1 ? remainder : 0);
+          undefinedIndex += 1;
+        } else if (totalDuration > 0) {
+          minutes = Math.floor(totalDuration / Math.max(1, task.subtasks!.length));
+        }
+      }
+      return {
+        id: subtask.id,
+        title: subtask.title,
+        instruction: subtask.description ?? task.description ?? subtask.title,
+        durationMinutes: minutes,
+        processings: subtask.processings ? [...subtask.processings] : undefined,
+        ingredientIds: subtask.ingredientIds ?? task.ingredientIds ?? [],
+        equipmentIds: subtask.equipmentIds ?? task.equipmentIds ?? [],
+      };
+    });
+  }
+
+  const single: PreparationSubtask[] = [
+    {
+      title: task.title,
+      instruction: task.description ?? task.title,
+      durationMinutes: task.durationMinutes,
+      ingredientIds: [...(task.ingredientIds ?? [])],
+      equipmentIds: [...(task.equipmentIds ?? [])],
+    },
+  ];
+  if (!duration || duration < 4 || duration > 90) return single;
+  const vocabulary = buildActionVocabulary(processings);
+
+  let clauses = splitActionText(task.title, vocabulary);
+  if (clauses.length < 2) {
+    const description = task.description?.trim() ?? '';
+    if (!description || GENERIC_PREP_RE.test(normalizeText(description))) return single;
+    clauses = splitActionText(description, vocabulary);
+  }
+  if (clauses.length < 2) return single;
+  const limited = clauses.slice(0, 8);
+  const count = limited.length;
+  const base = Math.floor(duration / count);
+  if (base < 1) return single;
+
+  return limited.map((clause, index) => {
+    const minutes = index === count - 1 ? duration - base * (count - 1) : base;
+    const matchedIngredients = matchIngredientIds(clause, recipe);
+    return {
+      title: clause,
+      instruction: task.description?.trim() || clause,
+      durationMinutes: minutes,
+      ingredientIds:
+        matchedIngredients.length > 0 ? matchedIngredients : [...(task.ingredientIds ?? [])],
+      equipmentIds: [...(task.equipmentIds ?? [])],
+    };
+  });
+}
+
+export function taskActivity(task: AssistantTask): AssistantTaskActivity {
+  if (task.backgroundTimer) return 'waiting';
+  const text = normalizeText(`${task.title} ${task.instruction}`);
+  return PURE_WAIT_RE.test(text) || PROCESS_WAIT_RE.test(text) ? 'waiting' : 'busy';
+}
+
+export function taskSpanMinutes(task: AssistantTask): number {
+  const duration = task.durationMinutes ?? 0;
+  const timer = task.backgroundTimer?.minutes ?? 0;
+  return Math.max(duration, timer, 0);
+}
+
+export function taskActiveMinutes(task: AssistantTask): number {
+  const span = taskSpanMinutes(task);
+  if (span <= 0) return 0;
+  if (taskActivity(task) === 'busy') return span;
+  if (task.backgroundTimer) return Math.min(2, span);
+  const text = normalizeText(`${task.title} ${task.instruction}`);
+  if (PURE_WAIT_RE.test(text)) return 0;
+  return Math.min(2, span);
+}
+
+export function taskWaitMinutes(task: AssistantTask): number {
+  return Math.max(0, taskSpanMinutes(task) - taskActiveMinutes(task));
 }
 
 export function clampAssistantCount(value: number): number {
   if (!Number.isFinite(value)) return MIN_ASSISTANTS;
   return Math.max(MIN_ASSISTANTS, Math.min(MAX_ASSISTANTS, Math.round(value)));
+}
+
+export function clampTimelineAssistantCount(value: number): number {
+  if (!Number.isFinite(value)) return MIN_TIMELINE_ASSISTANTS;
+  return Math.max(MIN_TIMELINE_ASSISTANTS, Math.min(MAX_ASSISTANTS, Math.round(value)));
 }
 
 export function resolveAssistantRecipe(
@@ -148,7 +536,12 @@ function mergeLanes(lanes: LaneDraft[]): void {
   lanes.splice(0, lanes.length, ...next);
 }
 
-function buildTasks(recipe: Recipe, catalog: EquipmentItem[], scenario: AssistantScenario): {
+function buildTasks(
+  recipe: Recipe,
+  catalog: EquipmentItem[],
+  scenario: AssistantScenario,
+  processings: ProcessingItem[] = [],
+): {
   tasks: AssistantTask[];
   finalPhaseId?: string;
   lastStepId?: string;
@@ -158,17 +551,43 @@ function buildTasks(recipe: Recipe, catalog: EquipmentItem[], scenario: Assistan
   const tasks: AssistantTask[] = [];
 
   for (const preparation of checklist) {
-    tasks.push({
-      id: `prep:${preparation.id}`,
-      kind: 'preparation',
-      sourceId: preparation.id,
-      roleId: '',
-      title: preparation.title,
-      instruction: preparation.description ?? preparation.title,
-      durationMinutes: preparation.durationMinutes,
-      startOffsetMinutes: 0,
-      ingredientIds: preparation.ingredientIds ?? [],
-      equipmentIds: preparation.equipmentIds ?? [],
+    const explicitSubtasks = Boolean(preparation.subtasks && preparation.subtasks.length > 0);
+    const subtasks = splitPreparationTask(preparation, recipe, processings);
+    if (subtasks.length <= 1 && !explicitSubtasks) {
+      const subtask = subtasks[0];
+      tasks.push({
+        id: `prep:${preparation.id}`,
+        kind: 'preparation',
+        sourceId: preparation.id,
+        roleId: '',
+        title: subtask.title,
+        instruction: subtask.instruction,
+        durationMinutes: subtask.durationMinutes,
+        startOffsetMinutes: 0,
+        earliestStartMinutes: 0,
+        ingredientIds: subtask.ingredientIds,
+        processingIds: subtask.processings,
+        equipmentIds: subtask.equipmentIds,
+      });
+      continue;
+    }
+    subtasks.forEach((subtask, index) => {
+      const suffix = explicitSubtasks ? subtask.id || `${index + 1}` : `${index + 1}`;
+      tasks.push({
+        id: `prep:${preparation.id}:${suffix}`,
+        kind: 'preparation',
+        sourceId: preparation.id,
+        parentTaskId: preparation.id,
+        roleId: '',
+        title: subtask.title,
+        instruction: subtask.instruction,
+        durationMinutes: subtask.durationMinutes,
+        startOffsetMinutes: 0,
+        earliestStartMinutes: 0,
+        ingredientIds: subtask.ingredientIds,
+        processingIds: subtask.processings,
+        equipmentIds: subtask.equipmentIds,
+      });
     });
   }
 
@@ -203,6 +622,7 @@ function buildTasks(recipe: Recipe, catalog: EquipmentItem[], scenario: Assistan
       phaseId: step.phaseId,
       durationMinutes: resolved.durationMinutes,
       startOffsetMinutes: startOffset,
+      earliestStartMinutes: startOffset,
       ingredientIds: (step.ingredients ?? []).map((ingredient) => ingredient.id),
       ingredientForms: Object.keys(ingredientForms).length > 0 ? ingredientForms : undefined,
       equipmentIds: resolved.equipmentIds ?? [],
@@ -223,14 +643,19 @@ function buildTasks(recipe: Recipe, catalog: EquipmentItem[], scenario: Assistan
 }
 
 export function buildAssistantPlan(input: BuildAssistantPlanInput): AssistantPlan {
-  const { recipe, catalog = [], scenario } = input;
+  const { recipe, catalog = [], processings = [], scenario } = input;
   const assistantCount = clampAssistantCount(scenario.assistantCount);
   const normalizedScenario: AssistantScenario = {
     ...scenario,
     recipeId: recipe.id,
     assistantCount,
   };
-  const { tasks, finalPhaseId, lastStepId } = buildTasks(recipe, catalog, normalizedScenario);
+  const { tasks, finalPhaseId, lastStepId } = buildTasks(
+    recipe,
+    catalog,
+    normalizedScenario,
+    processings,
+  );
   const phaseNames = new Map(recipe.phases.map((phase) => [phase.id, phase.name]));
   const finalPhaseNameMatch = recipe.phases.length > 1 && /(fertig|servier|anricht)/i.test(recipe.phases[recipe.phases.length - 1].name);
 
@@ -317,17 +742,16 @@ export function buildAssistantPlan(input: BuildAssistantPlanInput): AssistantPla
     for (const task of lane.tasks) task.roleId = roleId;
   });
 
-  const taskOrder = new Map(tasks.map((task, index) => [task.id, index]));
-
-  for (const role of roles) {
-    const roleTaskList = tasks.filter((task) => task.roleId === role.id);
-    const prepTasks = roleTaskList.filter((task) => task.kind === 'preparation');
-    let prepCursor = 0;
-    for (const prep of prepTasks) {
-      prep.startOffsetMinutes = prepCursor;
-      prepCursor += prep.durationMinutes ?? 0;
+  if (input.taskAssignments) {
+    const roleIds = new Set(roles.map((role) => role.id));
+    for (const task of tasks) {
+      const target = input.taskAssignments[task.id];
+      if (target && roleIds.has(target)) task.roleId = target;
     }
   }
+
+  const taskOrder = new Map(tasks.map((task, index) => [task.id, index]));
+  scheduleAssistantTasks(tasks, roles);
 
   const ingredientNames = new Map(recipe.ingredients.map((ingredient) => [ingredient.id, ingredient.name]));
   const handoffs = deriveHandoffs(tasks, roles, ingredientNames);
@@ -340,6 +764,92 @@ export function buildAssistantPlan(input: BuildAssistantPlanInput): AssistantPla
     tasks,
     handoffs,
   };
+}
+
+function buildTaskDependencies(tasks: AssistantTask[]): Map<string, Set<string>> {
+  const deps = new Map<string, Set<string>>();
+  for (const task of tasks) deps.set(task.id, new Set());
+  const producers = new Map<string, AssistantTask[]>();
+  for (const task of tasks) {
+    if (task.kind !== 'preparation') continue;
+    for (const ingredientId of task.ingredientIds) {
+      const list = producers.get(ingredientId) ?? [];
+      list.push(task);
+      producers.set(ingredientId, list);
+    }
+  }
+  for (const task of tasks) {
+    if (task.kind !== 'step') continue;
+    for (const ingredientId of task.ingredientIds) {
+      for (const producer of producers.get(ingredientId) ?? []) {
+        if (producer.id !== task.id) deps.get(task.id)!.add(producer.id);
+      }
+    }
+  }
+  const lastStepByPhase = new Map<string, AssistantTask>();
+  for (const task of tasks) {
+    if (task.kind !== 'step') continue;
+    const key = task.phaseId ?? '__none__';
+    const previous = lastStepByPhase.get(key);
+    if (previous && !task.concurrent) deps.get(task.id)!.add(previous.id);
+    lastStepByPhase.set(key, task);
+  }
+  return deps;
+}
+
+export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantRole[]): void {
+  const roleIds = new Set(roles.map((role) => role.id));
+  const chefId = roles.find((role) => role.kind === 'chef')?.id ?? roles[0]?.id ?? 'chef';
+  const deps = buildTaskDependencies(tasks);
+  const order = new Map(tasks.map((task, index) => [task.id, index]));
+  const byId = new Map(tasks.map((task) => [task.id, task]));
+  const ends = new Map<string, number>();
+  const laneCursors = new Map<string, number>();
+  const remaining = new Set(tasks.map((task) => task.id));
+  const limit = tasks.length * tasks.length + tasks.length + 10;
+
+  for (let step = 0; remaining.size > 0 && step < limit; step += 1) {
+    let best: { task: AssistantTask; ready: number; index: number } | null = null;
+    for (const taskId of remaining) {
+      const task = byId.get(taskId);
+      if (!task) continue;
+      let allDone = true;
+      let depEnd = 0;
+      for (const dep of deps.get(taskId) ?? []) {
+        const depEndTime = ends.get(dep);
+        if (depEndTime === undefined) {
+          allDone = false;
+          break;
+        }
+        depEnd = Math.max(depEnd, depEndTime);
+      }
+      if (!allDone) continue;
+      const roleId = roleIds.has(task.roleId) ? task.roleId : chefId;
+      const base = task.earliestStartMinutes ?? 0;
+      const laneFree = laneCursors.get(roleId) ?? 0;
+      const ready = Math.max(base, laneFree, depEnd);
+      const index = order.get(taskId) ?? 0;
+      if (!best || ready < best.ready || (ready === best.ready && index < best.index)) {
+        best = { task, ready, index };
+      }
+    }
+    if (!best) {
+      const task = tasks.find((entry) => remaining.has(entry.id));
+      if (!task) break;
+      task.roleId = roleIds.has(task.roleId) ? task.roleId : chefId;
+      task.startOffsetMinutes = task.earliestStartMinutes ?? 0;
+      ends.set(task.id, taskEndOffset(task));
+      remaining.delete(task.id);
+      continue;
+    }
+    const { task, ready } = best;
+    const roleId = roleIds.has(task.roleId) ? task.roleId : chefId;
+    task.roleId = roleId;
+    task.startOffsetMinutes = ready;
+    ends.set(task.id, taskEndOffset(task));
+    laneCursors.set(roleId, ready + taskActiveMinutes(task));
+    remaining.delete(task.id);
+  }
 }
 
 export function deriveHandoffs(
@@ -393,7 +903,7 @@ export function deriveHandoffs(
         .map((id) => ingredientNames.get(id) ?? id)
         .filter((name, index, list) => list.indexOf(name) === index);
       const nameLabel = names.length > 2 ? `${names.slice(0, 2).join(', ')} u. a.` : names.join(', ');
-      const fromEnd = entry.fromTask.startOffsetMinutes + (entry.fromTask.durationMinutes ?? 0);
+      const fromEnd = taskEndOffset(entry.fromTask);
       return {
         id: `handoff:${key}`,
         fromRoleId: entry.fromTask.roleId,
@@ -461,16 +971,7 @@ export function applyRolePlan(
   for (const task of tasks) {
     task.roleId = roleForTask.get(task.id) ?? chef.id;
   }
-  for (const role of nextRoles) {
-    const prepTasks = role.taskIds
-      .map((id) => tasks.find((task) => task.id === id))
-      .filter((task): task is AssistantTask => Boolean(task && task.kind === 'preparation'));
-    let prepCursor = 0;
-    for (const prep of prepTasks) {
-      prep.startOffsetMinutes = prepCursor;
-      prepCursor += prep.durationMinutes ?? 0;
-    }
-  }
+  scheduleAssistantTasks(tasks, nextRoles);
   const order = new Map(tasks.map((task, index) => [task.id, index]));
   for (const role of nextRoles) {
     const ids = new Set(role.taskIds);
@@ -507,11 +1008,77 @@ export function roleTotalMinutes(plan: AssistantPlan, roleId: string): number {
 }
 
 export function taskEndOffset(task: AssistantTask): number {
-  return task.startOffsetMinutes + (task.durationMinutes ?? 0);
+  return task.startOffsetMinutes + taskSpanMinutes(task);
 }
 
 export function planDurationMinutes(plan: AssistantPlan): number {
   return plan.tasks.reduce((max, task) => Math.max(max, taskEndOffset(task)), 0);
+}
+
+export function deriveLaneWaits(plan: AssistantPlan, roleId: string): AssistantLaneWait[] {
+  const tasks = roleTasks(plan, roleId);
+  if (tasks.length === 0) return [];
+  const waits: AssistantLaneWait[] = [];
+
+  for (const task of tasks) {
+    const waitMinutes = taskWaitMinutes(task);
+    if (waitMinutes <= 0) continue;
+    const start = task.startOffsetMinutes + taskActiveMinutes(task);
+    const end = task.startOffsetMinutes + taskSpanMinutes(task);
+    if (end <= start) continue;
+    waits.push({
+      id: `process:${task.id}`,
+      roleId,
+      startMinutes: start,
+      endMinutes: end,
+      reason: 'process',
+      taskId: task.id,
+      label: task.backgroundTimer?.label ?? `${task.title}: Prozess läuft`,
+    });
+  }
+
+  const ordered = [...tasks].sort(
+    (a, b) => a.startOffsetMinutes - b.startOffsetMinutes || a.id.localeCompare(b.id),
+  );
+  for (const task of ordered) {
+    const incoming = handoffsForTask(plan, task.id);
+    if (incoming.length === 0) continue;
+    const activeEndBefore = ordered
+      .filter((other) => other.id !== task.id && other.startOffsetMinutes <= task.startOffsetMinutes)
+      .reduce(
+        (max, other) => Math.max(max, other.startOffsetMinutes + taskActiveMinutes(other)),
+        0,
+      );
+    const base = Math.max(activeEndBefore, task.earliestStartMinutes ?? 0);
+    let latest: { handoff: AssistantHandoff; end: number } | null = null;
+    for (const handoff of incoming) {
+      const producer = taskById(plan, handoff.fromTaskId);
+      const end = producer ? taskEndOffset(producer) : handoff.deadlineOffsetMinutes;
+      if (!latest || end > latest.end) latest = { handoff, end };
+    }
+    if (!latest) continue;
+    const waitStart = base;
+    const waitEnd = Math.min(task.startOffsetMinutes, latest.end);
+    if (waitEnd > waitStart + 0.001) {
+      waits.push({
+        id: `handoff:${task.id}`,
+        roleId,
+        startMinutes: waitStart,
+        endMinutes: waitEnd,
+        reason: 'handoff',
+        taskId: task.id,
+        handoffId: latest.handoff.id,
+        label: `Wartet auf ${latest.handoff.label}`,
+      });
+    }
+  }
+
+  return waits.sort(
+    (a, b) =>
+      a.startMinutes - b.startMinutes ||
+      a.endMinutes - b.endMinutes ||
+      a.id.localeCompare(b.id),
+  );
 }
 
 export function handoffsForRole(plan: AssistantPlan, roleId: string): AssistantHandoff[] {

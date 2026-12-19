@@ -668,11 +668,13 @@ export function PreparationListEditor({
   onChange,
   ingredientOptions,
   catalog,
+  processings = [],
 }: {
   tasks: PreparationTask[];
   onChange: (next: PreparationTask[]) => void;
   ingredientOptions: { id: string; label: string }[];
   catalog: EquipmentItem[];
+  processings?: StoredProcessingItem[];
 }) {
   const update = (index: number, patch: Partial<PreparationTask>) =>
     onChange(tasks.map((task, itemIndex) => (itemIndex === index ? { ...task, ...patch } : task)));
@@ -682,6 +684,31 @@ export function PreparationListEditor({
       ...tasks,
       { id: makeId('vorbereitung'), title: '', description: '', durationMinutes: undefined },
     ]);
+  const updateSubtask = (
+    taskIndex: number,
+    subtaskIndex: number,
+    patch: Partial<NonNullable<PreparationTask['subtasks']>[number]>,
+  ) => {
+    const task = tasks[taskIndex];
+    const subtasks = (task.subtasks ?? []).map((subtask, index) =>
+      index === subtaskIndex ? { ...subtask, ...patch } : subtask,
+    );
+    update(taskIndex, { subtasks });
+  };
+  const addSubtask = (taskIndex: number) => {
+    const task = tasks[taskIndex];
+    update(taskIndex, {
+      subtasks: [
+        ...(task.subtasks ?? []),
+        { id: makeId('teil'), title: '', processings: undefined },
+      ],
+    });
+  };
+  const removeSubtask = (taskIndex: number, subtaskIndex: number) => {
+    const task = tasks[taskIndex];
+    const subtasks = (task.subtasks ?? []).filter((_, index) => index !== subtaskIndex);
+    update(taskIndex, { subtasks: subtasks.length ? subtasks : undefined });
+  };
   const equipmentOptions = catalog.map((item) => ({ id: item.id, label: item.name }));
   return (
     <div className="editor-subsection">
@@ -743,6 +770,114 @@ export function PreparationListEditor({
               <button type="button" className="button button-small button-ghost editor-remove" onClick={() => remove(index)}>
                 Entfernen
               </button>
+              <div className="field field-wide editor-subtasks">
+                <div className="editor-subhead">
+                  <span>Teilaufgaben (Processings)</span>
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => addSubtask(index)}
+                  >
+                    Teilaufgabe hinzufügen
+                  </button>
+                </div>
+                <p className="fine-print">
+                  Teilaufgaben lassen sich im Zeitplan parallel an Assistenten verteilen. Ohne eigene Teilaufgaben
+                  teilt Kochcraft die Aufgabe automatisch über Processings in Aktionen auf.
+                </p>
+                {(task.subtasks ?? []).map((subtask, subtaskIndex) => (
+                  <div className="editor-row-card" key={subtask.id || subtaskIndex}>
+                    <div className="form-grid form-grid-compact">
+                      <label className="field">
+                        <span>Titel</span>
+                        <input
+                          className="input"
+                          value={subtask.title}
+                          onChange={(e) => updateSubtask(index, subtaskIndex, { title: e.target.value })}
+                        />
+                      </label>
+                      <label className="field">
+                        <span>Dauer (Min.)</span>
+                        <input
+                          className="input"
+                          type="number"
+                          value={subtask.durationMinutes ?? ''}
+                          onChange={(e) =>
+                            updateSubtask(index, subtaskIndex, {
+                              durationMinutes: e.target.value === '' ? undefined : Number(e.target.value),
+                            })
+                          }
+                        />
+                      </label>
+                      <label className="field">
+                        <span>Processing</span>
+                        <select
+                          className="select"
+                          value={subtask.processings?.[0] ?? ''}
+                          onChange={(e) =>
+                            updateSubtask(index, subtaskIndex, {
+                              processings: e.target.value ? [e.target.value] : undefined,
+                            })
+                          }
+                        >
+                          <option value="">– kein Processing –</option>
+                          {processings.map((processing) => (
+                            <option key={processing.id} value={processing.id}>
+                              {processing.action
+                                ? `${processing.name} (${processing.action})`
+                                : processing.name}
+                            </option>
+                          ))}
+                        </select>
+                      </label>
+                      <label className="field field-wide">
+                        <span>Beschreibung</span>
+                        <textarea
+                          className="textarea"
+                          rows={2}
+                          value={subtask.description ?? ''}
+                          onChange={(e) =>
+                            updateSubtask(index, subtaskIndex, {
+                              description: e.target.value || undefined,
+                            })
+                          }
+                        />
+                      </label>
+                      <div className="field field-wide">
+                        <span>Zutaten</span>
+                        <IdCheckboxPicker
+                          options={ingredientOptions}
+                          value={subtask.ingredientIds ?? []}
+                          onChange={(ingredientIds) =>
+                            updateSubtask(index, subtaskIndex, {
+                              ingredientIds: ingredientIds.length ? ingredientIds : undefined,
+                            })
+                          }
+                        />
+                      </div>
+                      <div className="field field-wide">
+                        <span>Geräte</span>
+                        <IdCheckboxPicker
+                          options={equipmentOptions}
+                          value={subtask.equipmentIds ?? []}
+                          onChange={(equipmentIds) =>
+                            updateSubtask(index, subtaskIndex, {
+                              equipmentIds: equipmentIds.length ? equipmentIds : undefined,
+                            })
+                          }
+                        />
+                      </div>
+                      <button
+                        type="button"
+                        className="button button-small button-ghost editor-remove"
+                        onClick={() => removeSubtask(index, subtaskIndex)}
+                      >
+                        Entfernen
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         ))}

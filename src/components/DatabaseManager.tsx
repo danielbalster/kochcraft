@@ -170,9 +170,10 @@ export function DatabaseManager({
           <div>
             <h2>Datenbanken</h2>
             <p className="fine-print">
-              Zutaten, Geräte, Verarbeitung und Einheiten liegen im Browser (IndexedDB) und lassen sich als JSON
-              exportieren und zusammenführen. Maschinenschnittstelle: <code>window.kochcraft</code> (siehe{' '}
-              <code>help()</code>).
+              Zutaten, Geräte, Processings und Einheiten liegen im Browser (IndexedDB) und lassen sich als JSON
+              exportieren und zusammenführen. Processings beschreiben Tätigkeiten wie schälen, schneiden oder garen
+              und steuern die automatische Aufteilung in Teilaufgaben. Maschinenschnittstelle:{' '}
+              <code>window.kochcraft</code> (siehe <code>help()</code>).
             </p>
           </div>
           <div className="button-row">
@@ -314,7 +315,7 @@ export function DatabaseManager({
                         ? 'Zutat bearbeiten'
                         : collection === 'equipment'
                           ? 'Gerät bearbeiten'
-                          : 'Verarbeitung bearbeiten'}
+                          : 'Processing bearbeiten'}
                     </h4>
                     <div className="editor-row-actions">
                       <span className="fine-print">ID: {selected.id}</span>
@@ -555,6 +556,15 @@ export function DatabaseManager({
                           className="input"
                           value={(selected as StoredProcessingItem).category ?? ''}
                           onChange={(event) => patchSelected({ category: event.target.value || undefined })}
+                        />
+                      </label>
+                      <label className="field">
+                        <span>Tätigkeit (Verb)</span>
+                        <input
+                          className="input"
+                          placeholder="z. B. schneiden"
+                          value={(selected as StoredProcessingItem).action ?? ''}
+                          onChange={(event) => patchSelected({ action: event.target.value || undefined })}
                         />
                       </label>
                       <label className="field field-wide">

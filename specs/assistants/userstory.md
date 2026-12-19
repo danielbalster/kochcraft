@@ -47,3 +47,13 @@ Acceptance criteria:
 - Pressing `Geliefert` locally marks the dependency satisfied and unlocks the waiting task visually.
 - The delivering role sees the matching delivery marker and deadline on its own timeline and task list.
 - No network connection or cross-device signal is required at any point.
+
+## US-6: Refine delegation from the time plan
+
+As a master chef, I want to split preparation tasks into subtasks and assign tasks to assistant lanes in the recipe time plan so that the QR role views and handoffs match my kitchen delegation.
+
+Acceptance criteria:
+- Preparation tasks become assignable subtasks using explicit recipe subtasks or editable processings actions.
+- Assigning a task in the time plan updates the assistant plan roles, task order, handoff deadlines and QR payload.
+- Busy work, process waits and handoff waits are visible on the timeline and in the shared role timeline.
+- Recipe authors can edit preparation subtasks and processing action verbs in the recipe editor.

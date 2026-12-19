@@ -38,9 +38,10 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - Units: choose a common unit from a dropdown or enter a custom unit.
 - Equipment: select required recipe equipment from the browser-hosted equipment database and mark items as mandatory or optional. The database is seeded from the shared catalog.
 - Phases: edit phase name, start minute, duration and concurrent flag for the flow graph.
-- Preparation: add tasks with title, description, duration hint, ingredient references and equipment references.
+- Preparation: add tasks with title, description, duration hint, ingredient references and equipment references, and add editable subtasks with title, description, duration, processing reference, ingredient references and equipment references.
 - Steps: add, remove and reorder steps with title, instruction, duration, phase, equipment references, equipment state, ingredient uses with processing form, alert text, next hint, background timer and appliance variants.
 - Processing form: select a processing step from the processing database dropdown or enter a custom value.
+- Processings: processing entries carry an optional action verb so the time plan can recognize cooking actions when deriving preparation subtasks.
 
 ### Catalog recipe picker
 
@@ -52,7 +53,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - The editor maintains four local databases: ingredients, equipment/devices, processing steps and units.
 - Ingredient entries carry name, category, default unit, tags, preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies, historical/informal background and vegan, vegetarian, halal and kosher flags.
 - Equipment entries carry name, category, description, usage, care notes and hygiene/cleaning notes.
-- Processing entries carry name, category, description and notes.
+- Processing entries carry name, category, action verb, description and notes; the collection is labeled `Processings`.
 - Units can be added, renamed and removed; recipes choose units from this list or a custom value.
 - Databases are stored in IndexedDB, survive reloads and work offline.
 - Databases can be exported as one JSON document and imported with merge.
@@ -80,8 +81,9 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 ### Validation
 
 - Required fields are checked before export: recipe id, title, description, base servings and at least one ingredient and step.
-- Generated ids keep ingredient, phase, preparation and step ids unique within a recipe.
+- Generated ids keep ingredient, phase, preparation, preparation-subtask and step ids unique within a recipe.
 - Step phase references match a defined phase.
+- Preparation subtasks have a title, non-negative durations and only reference processings defined in the database.
 - Numeric timing and serving values are valid positive values.
 - Validation messages are shown in German next to the affected sections and summarized before export.
 

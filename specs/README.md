@@ -31,18 +31,18 @@ A feature is final only after explicit user approval. Completed implementation i
 | [recipe-catalog](recipe-catalog/spec.md) | implemented | approved | Static recipes, search, categories, daily suggestion, discovery carousel, shuffled pagination, detail |
 | [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
 | [ingredient-checkin](ingredient-checkin/spec.md) | implemented | approved | Scaled ingredient checklist with tags and alternatives |
-| [time-management](time-management/spec.md) | implemented | approved | Timing summary and compact concurrent flow graph |
+| [time-management](time-management/spec.md) | implemented | pending user approval | Timing summary, compact flow graph, assistant lanes, subtasks, drag assignment, busy/waiting times |
 | [equipment-mode](equipment-mode/spec.md) | implemented | approved | Equipment selection and appliance-aware step variants |
 | [preparation-mode](preparation-mode/spec.md) | implemented | approved | Relaxed checklist for non-time-critical tasks |
 | [cooking-mode](cooking-mode/spec.md) | implemented | approved | Step-by-step cooking with timers, alerts and resume |
-| [recipe-editor](recipe-editor/spec.md) | implemented | approved | In-app workspace, auto ids, local reference databases with merge/branch, machine interface, export and compiler authoring |
+| [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app workspace, auto ids, local reference databases with merge/branch, editable processings and preparation subtasks, machine interface, export and compiler authoring |
 | [install-qr](install-qr/spec.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
 | [food-compiler](food-compiler/spec.md) | implemented | approved | Configurable recipe slots, presets, guidance and compiled cooking flow |
 | [development-workflow](development-workflow/spec.md) | implemented | approved | Spec-driven skill, approval gate and session handover |
 | [sub-recipes](sub-recipes/spec.md) | implemented | approved | Reusable component recipes referenced from parent ingredients, optional full include |
 | [dietary-filters](dietary-filters/spec.md) | implemented | approved | Persisted global vegan/vegetarian/halal/kosher flags and filters for recipes and ingredients, kitchen hygiene notes |
 | [prep-requirements](prep-requirements/spec.md) | implemented | approved | Appliance heat-up times and ingredient state requirements as advance tasks, derived lead time and flow lead segment |
-| [assistants](assistants/spec.md) | implemented | approved | Automatic role split, per-role QR handoff with full scenario payload, in-app QR scanner, parallel role views with local start, timeline and derived handoffs |
+| [assistants](assistants/spec.md) | implemented | pending user approval | Automatic role split, shared time plan assignments and processings subtasks, per-role QR handoff with full scenario payload, in-app QR scanner, parallel role views with local start, timeline and derived handoffs |
 
 ## Current Snapshot
 
@@ -61,5 +61,7 @@ A feature is final only after explicit user approval. Completed implementation i
 - Sub-recipes are implemented: first-class `Basisrezepte` recipes referenced from parent ingredients, pre-made by default and optionally merged into the parent flow; dressings, sauces, doughs, marinades, pastes and bases are extracted across the recipe collection and compiler options.
 - Dietary flags (vegan, vegetarian, halal, kosher) cover all ingredients, a persisted global filter applies strictly to recipes, compiler options, check-in and the editor database, and equipment entries carry kitchen hygiene notes with general hygiene rules.
 - Prep requirements are implemented: appliance heat-up defaults with recipe overrides and per-recipe ingredient state requirements feed generated preparation tasks, derived lead time and the flow lead segment, with editor authoring and validation.
+- Time plan and Assistants are implemented together: the Zeitplan adds assistants in place, shows Chef and assistant lanes with subtasks, supports drag-and-drop and role-select assignment, highlights busy work, process waits and handoff waits, and carries assignments into the shared assistant plan and QR payload.
+- Preparation subtasks derive from explicit recipe subtasks or editable `Processings` action verbs and the built-in German cooking-action vocabulary; recipe authors edit both in the Recipe Editor.
 - Assistants are implemented: automatic typical role split, QR links carrying the full scenario with self-contained in-browser QR encoding, native camera scanning with fallback, local-start role views with timeline, timers and derived `Geliefert` handoffs, plus local session persistence.
 - See `HANDOVER.md` for current focus and next steps.

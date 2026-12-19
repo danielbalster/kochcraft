@@ -6,4 +6,10 @@
 - [x] Build compact flow graph with axis, phase bars, concurrent pattern and legend.
 - [x] Add lead-time hint derived from long preparation tasks.
 - [x] Link time plan between ingredient check-in and equipment selection.
-- [x] Review and approve the time management feature with the user.
+- [x] Add assistant count stepper and persisted delegated task assignments to the time plan.
+- [x] Derive preparation subtasks from recipe data, processings and the built-in cooking-action vocabulary.
+- [x] Build per-role lanes with drag-and-drop reassignment and role selector fallback.
+- [x] Show task start and end times, delivery deadlines, busy work, process waits and handoff waits.
+- [x] Add assistant editor subtasks and editable processings action verbs.
+- [x] Add targeted tests for subtasks, assignments, scheduling, waits and busy/waiting classification.
+- [x] Run type check, tests and build; update state and request user review.

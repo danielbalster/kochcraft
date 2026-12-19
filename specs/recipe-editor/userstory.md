@@ -106,7 +106,17 @@ Acceptance criteria:
 - Results show matching recipes with title and category.
 - Selecting a result loads it into a new draft.
 
-## US-12: Use the machine interface
+## US-12: Edit preparation subtasks and processings actions
+
+As the recipe owner, I want to define preparation subtasks and teach cooking action verbs in the processings database so that new recipes produce accurate parallel tasks in the time plan and assistant lanes.
+
+Acceptance criteria:
+- Each preparation task can receive explicit subtasks with title, description, duration, processing select, ingredients and equipment and generated ids.
+- Processings entries can store an action verb in the database manager.
+- Validation checks subtask ids, titles, durations and processing references in German.
+- The time plan uses explicit subtasks when present and otherwise derives subtasks using processings action verbs and built-in cooking verbs.
+
+## US-13: Use the machine interface
 
 As an AI agent, I want a direct browser interface to databases and drafts so that I can read, change and export recipe data programmatically.
 

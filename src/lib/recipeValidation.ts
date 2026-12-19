@@ -1,5 +1,5 @@
 import { findSubRecipeCycle } from './subRecipes.ts';
-import type { Ingredient, Recipe } from './types';
+import type { Ingredient, PreparationTask, Recipe } from './types';
 
 export type ValidationSection =
   | 'basics'
@@ -18,6 +18,7 @@ export interface ValidationIssue {
 
 export interface ValidationOptions {
   equipmentIds?: Set<string>;
+  processingIds?: Set<string>;
   missingImages?: string[];
   recipesById?: Map<string, Recipe>;
 }
@@ -49,6 +50,38 @@ function findDuplicates(values: string[]): string[] {
     seen.add(value);
   }
   return Array.from(duplicates);
+}
+
+function validatePreparationSubtasks(
+  task: PreparationTask,
+  add: (section: ValidationSection, message: string) => void,
+  processingIds: Set<string> | undefined,
+  context: ValidationSection,
+  label: string,
+): void {
+  if (!task.subtasks || task.subtasks.length === 0) return;
+  for (const duplicate of findDuplicates(task.subtasks.map((subtask) => subtask.id))) {
+    add(context, `Teilaufgaben-ID "${duplicate}" wird in ${label} mehrfach verwendet.`);
+  }
+  for (const subtask of task.subtasks) {
+    if (!isNonEmpty(subtask.id)) add(context, `Teilaufgabe in ${label} hat keine ID.`);
+    if (!isNonEmpty(subtask.title)) {
+      add(context, `Teilaufgabe "${subtask.id || 'ohne ID'}" in ${label} hat keinen Titel.`);
+    }
+    if (!isNonNegative(subtask.durationMinutes)) {
+      add(context, `Dauer von Teilaufgabe "${subtask.title || subtask.id}" in ${label} darf nicht negativ sein.`);
+    }
+    if (processingIds) {
+      for (const processingId of subtask.processings ?? []) {
+        if (!processingIds.has(processingId)) {
+          add(
+            context,
+            `Processing "${processingId}" in Teilaufgabe "${subtask.title || subtask.id}" von ${label} ist nicht in der Datenbank vorhanden.`,
+          );
+        }
+      }
+    }
+  }
 }
 
 export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}): ValidationIssue[] {
@@ -142,6 +175,8 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     }
   }
 
+  const processingIds = options.processingIds;
+
   for (const duplicate of findDuplicates(recipe.preparation.map((task) => task.id))) {
     add('preparation', `Vorbereitungs-ID "${duplicate}" wird mehrfach verwendet.`);
   }
@@ -151,6 +186,13 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     if (!isNonNegative(task.durationMinutes)) {
       add('preparation', `Dauer von "${task.title || task.id}" darf nicht negativ sein.`);
     }
+    validatePreparationSubtasks(
+      task,
+      add,
+      processingIds,
+      'preparation',
+      `Aufgabe "${task.title || task.id}"`,
+    );
   }
 
   if (recipe.steps.length === 0) add('steps', 'Mindestens ein Schritt wird benötigt.');
@@ -187,7 +229,7 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
   }
 
   if (recipe.compiler) {
-    validateCompiler(recipe, add, catalogIds, recipesById, recipe);
+    validateCompiler(recipe, add, catalogIds, recipesById, recipe, processingIds);
   }
 
   return issues;
@@ -199,6 +241,7 @@ function validateCompiler(
   catalogIds: Set<string> | undefined,
   recipesById: Map<string, Recipe> | undefined,
   currentRecipe: Recipe,
+  processingIds: Set<string> | undefined,
 ): void {
   const config = recipe.compiler!;
   if (config.slots.length === 0) {
@@ -356,6 +399,13 @@ function validateCompiler(
           if (!isNonNegative(task.durationMinutes)) {
             add('compiler', `Dauer einer Vorbereitungsaufgabe in Option "${option.name || option.id}" darf nicht negativ sein.`);
           }
+          validatePreparationSubtasks(
+            task,
+            add,
+            processingIds,
+            'compiler',
+            `Vorbereitungsaufgabe "${task.title || task.id}" in Option "${option.name || option.id}"`,
+          );
         }
       }
     }

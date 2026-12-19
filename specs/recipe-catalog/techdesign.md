@@ -24,11 +24,13 @@
 | `ingredients` | Ingredient[] | Ingredient definitions |
 | `equipment` | RecipeEquipment[] | Required and optional equipment ids |
 | `phases` | Phase[] | Timeline entries for the flow graph |
-| `preparation` | PreparationTask[] | Non-time-critical tasks |
+| `preparation` | PreparationTask[] | Non-time-critical tasks with optional explicit subtasks and processing references |
 | `steps` | CookingStep[] | Ordered cooking instructions |
 | `compiler` | CompilerConfig? | Optional Food Compiler slots, presets and guidance; see the food compiler technical design |
 
 Ingredient fields: `id`, `name`, optional `amount`, optional `unit`, `mandatory`, optional `alternatives`, optional `note` and the boolean dietary flags `vegan`, `vegetarian`, `halal` and `kosher`.
+
+Preparation task fields: `id`, `title`, optional `description`, optional `durationMinutes`, optional `ingredientIds`, optional `equipmentIds` and optional `subtasks` with `id`, `title`, optional `description`, optional `durationMinutes`, optional `processings`, optional `ingredientIds` and optional `equipmentIds`.
 
 Cooking step fields: `id`, `phaseId`, `title`, `instruction`, optional `durationMinutes`, optional `concurrent`, optional `backgroundTimer`, optional `equipmentIds`, optional `equipmentState`, optional `ingredients`, optional `variants`, optional `alertText`, optional `nextHint`.
 

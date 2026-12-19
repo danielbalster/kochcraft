@@ -218,7 +218,7 @@ export function loadSeedDatabase(): Promise<SeedDatabase> {
   if (!seedPromise) {
     seedPromise = (async () => {
       const [meta, ingredients, equipment, processing, units] = await Promise.all([
-        fetchOptional<SeedFile>('data/editor/version.json', { seedVersion: '2026-12-19.3', schemaVersion: 1 }),
+        fetchOptional<SeedFile>('data/editor/version.json', { seedVersion: '2026-12-19.12', schemaVersion: 1 }),
         fetchOptional<IngredientCatalogItem[]>('data/editor/ingredients.json', []),
         fetchOptional<{ equipment?: EquipmentItem[] }>('data/equipment.json', { equipment: [] }),
         fetchOptional<ProcessingItem[]>('data/editor/processing.json', []),
@@ -371,6 +371,7 @@ function normalizeCollectionItem<T extends StoredItem>(
     category: typeof record.category === 'string' ? record.category : undefined,
     description: typeof record.description === 'string' ? record.description : undefined,
     note: typeof record.note === 'string' ? record.note : undefined,
+    action: typeof record.action === 'string' && record.action.trim() ? record.action.trim() : undefined,
     ...meta,
   };
   return item as T;
@@ -467,7 +468,7 @@ export function collectionLabel(collection: EditorCollection): string {
   const labels: Record<EditorCollection, string> = {
     ingredients: 'Zutaten',
     equipment: 'Geräte',
-    processing: 'Verarbeitung',
+    processing: 'Processings',
     units: 'Einheiten',
   };
   return labels[collection];

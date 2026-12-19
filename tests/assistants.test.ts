@@ -4,10 +4,18 @@ import {
   applyRolePlan,
   buildAssistantPlan,
   clampAssistantCount,
+  clampTimelineAssistantCount,
+  deliveriesForTask,
+  deriveLaneWaits,
   handoffsForTask,
   roleTasks,
+  splitPreparationTask,
+  taskActiveMinutes,
+  taskActivity,
+  taskSpanMinutes,
+  taskWaitMinutes,
 } from '../src/lib/assistants.ts';
-import type { AssistantScenario, Recipe } from '../src/lib/types.ts';
+import type { AssistantScenario, AssistantTask, ProcessingItem, Recipe } from '../src/lib/types.ts';
 import {
   buildAssistantLink,
   createAssistantPayload,
@@ -212,4 +220,275 @@ test('applyRolePlan keeps payload assignments and reassigns unknown tasks to the
   assert.ok(assistant.length > 0);
   assert.equal(reassigned.roles[0].id, 'chef');
   assert.ok(roleTasks(reassigned, 'chef').some((task) => task.kind === 'step'));
+});
+
+function parallelRecipe(): Recipe {
+  return {
+    id: 'test-parallel',
+    title: 'Test Parallel',
+    description: 'Test',
+    images: [],
+    servings: 2,
+    seasons: ['all'],
+    tags: [],
+    totalMinutes: 20,
+    leadTimeMinutes: 0,
+    bufferMinutes: 5,
+    ingredients: [
+      { id: 'kartoffeln', name: 'Kartoffeln', amount: 4, unit: 'Stück', mandatory: true },
+      { id: 'zwiebeln', name: 'Zwiebeln', amount: 2, unit: 'Stück', mandatory: true },
+    ],
+    equipment: [
+      { id: 'topf', mandatory: true },
+      { id: 'herd', mandatory: true },
+      { id: 'messer', mandatory: false },
+    ],
+    phases: [{ id: 'garen', name: 'Garen', startMinute: 0, durationMinutes: 20 }],
+    preparation: [
+      {
+        id: 'kartoffeln-prep',
+        title: 'Kartoffeln schälen und schneiden',
+        description: 'Kartoffeln schälen, waschen und schneiden.',
+        durationMinutes: 10,
+        ingredientIds: ['kartoffeln'],
+        equipmentIds: ['messer'],
+      },
+      {
+        id: 'zwiebeln-prep',
+        title: 'Zwiebeln schneiden',
+        description: 'Zwiebeln fein würfeln.',
+        durationMinutes: 4,
+        ingredientIds: ['zwiebeln'],
+      },
+    ],
+    steps: [
+      {
+        id: 'garen',
+        phaseId: 'garen',
+        title: 'Alles garen',
+        instruction: 'Kartoffeln und Zwiebeln in den Topf geben und garen.',
+        durationMinutes: 5,
+        equipmentIds: ['topf', 'herd'],
+        ingredients: [{ id: 'kartoffeln' }, { id: 'zwiebeln' }],
+      },
+    ],
+  };
+}
+
+test('splitPreparationTask derives subtasks and honors explicit editable subtasks', () => {
+  const recipe = parallelRecipe();
+  const derived = splitPreparationTask(recipe.preparation[0], recipe);
+  assert.equal(derived.length, 2);
+  assert.deepEqual(
+    derived.map((subtask) => subtask.title),
+    ['Kartoffeln schälen', 'Kartoffeln schneiden'],
+  );
+  assert.equal(
+    derived.reduce((sum, subtask) => sum + (subtask.durationMinutes ?? 0), 0),
+    10,
+  );
+
+  const described = splitPreparationTask(
+    {
+      id: 'gemuese',
+      title: 'Gemüse vorbereiten',
+      description: 'Möhren schälen. Zwiebeln schneiden.',
+      durationMinutes: 8,
+      ingredientIds: ['kartoffeln'],
+    },
+    recipe,
+  );
+  assert.equal(described.length, 2);
+  assert.equal(described[0].title, 'Möhren schälen');
+  assert.equal(described[1].title, 'Zwiebeln schneiden');
+
+  const processings: ProcessingItem[] = [
+    { id: 'tournieren', name: 'tournieren', action: 'tournieren' },
+    { id: 'waelzen', name: 'wälzen', action: 'wälzen' },
+  ];
+  const custom = splitPreparationTask(
+    {
+      id: 'custom',
+      title: 'Möhren tournieren und wälzen',
+      durationMinutes: 6,
+      ingredientIds: ['kartoffeln'],
+    },
+    recipe,
+    processings,
+  );
+  assert.deepEqual(
+    custom.map((subtask) => subtask.title),
+    ['Möhren tournieren', 'Möhren wälzen'],
+  );
+
+  const explicit = splitPreparationTask(
+    {
+      id: 'explicit',
+      title: 'Gemüse vorbereiten',
+      durationMinutes: 10,
+      ingredientIds: ['kartoffeln'],
+      subtasks: [
+        {
+          id: 'schaelen',
+          title: 'Möhren schälen',
+          durationMinutes: 4,
+          processings: ['schaelen'],
+          ingredientIds: ['kartoffeln'],
+        },
+        {
+          id: 'schneiden',
+          title: 'Möhren schneiden',
+          processings: ['schneiden'],
+          ingredientIds: ['kartoffeln'],
+        },
+      ],
+    },
+    recipe,
+    processings,
+  );
+  assert.deepEqual(
+    explicit.map((subtask) => [subtask.id, subtask.title, subtask.durationMinutes]),
+    [
+      ['schaelen', 'Möhren schälen', 4],
+      ['schneiden', 'Möhren schneiden', 6],
+    ],
+  );
+  assert.deepEqual(explicit[0].processings, ['schaelen']);
+});
+
+test('buildAssistantPlan keeps explicit subtasks, processings and task assignments', () => {
+  const recipe = parallelRecipe();
+  recipe.ingredients.push({ id: 'moehren', name: 'Möhren', amount: 2, unit: 'Stück', mandatory: true });
+  recipe.preparation = [
+    {
+      id: 'gemuese',
+      title: 'Gemüse vorbereiten',
+      durationMinutes: 10,
+      ingredientIds: ['moehren'],
+      subtasks: [
+        {
+          id: 'schaelen',
+          title: 'Möhren schälen',
+          durationMinutes: 4,
+          processings: ['schaelen'],
+          ingredientIds: ['moehren'],
+        },
+        {
+          id: 'schneiden',
+          title: 'Möhren schneiden',
+          durationMinutes: 6,
+          processings: ['schneiden'],
+          ingredientIds: ['moehren'],
+        },
+      ],
+    },
+  ];
+  recipe.steps = [
+    {
+      id: 'garen',
+      phaseId: 'garen',
+      title: 'Möhren garen',
+      instruction: 'Möhren in den Topf geben und garen.',
+      durationMinutes: 5,
+      equipmentIds: ['topf', 'herd'],
+      ingredients: [{ id: 'moehren' }],
+    },
+  ];
+  const plan = buildAssistantPlan({
+    recipe,
+    scenario: sampleScenario(1),
+    taskAssignments: {
+      'prep:gemuese:schaelen': 'chef',
+      'prep:gemuese:schneiden': 'assist-1',
+    },
+  });
+  const subtasks = plan.tasks.filter((task) => task.parentTaskId === 'gemuese');
+  assert.deepEqual(
+    subtasks.map((task) => task.id),
+    ['prep:gemuese:schaelen', 'prep:gemuese:schneiden'],
+  );
+  assert.deepEqual(subtasks[0].processingIds, ['schaelen']);
+  assert.equal(subtasks[0].roleId, 'chef');
+  assert.equal(subtasks[1].roleId, 'assist-1');
+  assert.ok(roleTasks(plan, 'assist-1').some((task) => task.id === 'prep:gemuese:schneiden'));
+  const assignedIds = plan.roles.flatMap((role) => role.taskIds);
+  assert.equal(assignedIds.length, plan.tasks.length);
+  assert.equal(new Set(assignedIds).size, plan.tasks.length);
+  const handoff = plan.handoffs.find(
+    (entry) => entry.fromTaskId === 'prep:gemuese:schneiden' && entry.toTaskId === 'step:garen',
+  );
+  assert.ok(handoff);
+  assert.equal(handoff.toRoleId, 'chef');
+  const step = plan.tasks.find((task) => task.id === 'step:garen');
+  assert.ok(step);
+  assert.ok(step.startOffsetMinutes >= 6);
+  assert.equal(handoff.deadlineOffsetMinutes, step.startOffsetMinutes);
+  assert.equal(clampTimelineAssistantCount(0), 0);
+  assert.equal(clampTimelineAssistantCount(99), 6);
+});
+
+test('task assignments reschedule lanes, derive delivery waits and expose busy and waiting states', () => {
+  const recipe = parallelRecipe();
+  const scenario = sampleScenario(1);
+  const prepIds = ['prep:kartoffeln-prep:1', 'prep:kartoffeln-prep:2', 'prep:zwiebeln-prep'];
+  const assignments: Record<string, string> = {
+    'step:garen': 'chef',
+  };
+  for (const id of prepIds) assignments[id] = 'assist-1';
+  const plan = buildAssistantPlan({ recipe, scenario, taskAssignments: assignments });
+  for (const id of prepIds) {
+    const task = plan.tasks.find((entry) => entry.id === id);
+    assert.ok(task);
+    assert.equal(task.roleId, 'assist-1');
+  }
+  const step = plan.tasks.find((task) => task.id === 'step:garen');
+  assert.ok(step);
+  assert.equal(step.roleId, 'chef');
+  const assistantTasks = roleTasks(plan, 'assist-1');
+  const lastPrepEnd = Math.max(
+    ...assistantTasks.map((task) => task.startOffsetMinutes + (task.durationMinutes ?? 0)),
+  );
+  assert.ok(step.startOffsetMinutes >= lastPrepEnd);
+
+  const chefWaits = deriveLaneWaits(plan, 'chef');
+  assert.ok(chefWaits.some((wait) => wait.reason === 'handoff' && wait.taskId === step.id));
+  const deliveries = deliveriesForTask(plan, 'prep:kartoffeln-prep:1');
+  assert.ok(deliveries.length > 0);
+  assert.ok(deliveries.every((handoff) => handoff.deadlineOffsetMinutes >= step.startOffsetMinutes));
+
+  const busyTask: AssistantTask = {
+    id: 'busy',
+    kind: 'preparation',
+    sourceId: 'busy',
+    roleId: 'chef',
+    title: 'Kartoffeln schälen',
+    instruction: 'Kartoffeln schälen.',
+    durationMinutes: 5,
+    startOffsetMinutes: 0,
+    ingredientIds: [],
+    equipmentIds: [],
+  };
+  const processTask: AssistantTask = {
+    ...busyTask,
+    id: 'process',
+    title: 'Kartoffeln kochen',
+    instruction: 'Kartoffeln aufsetzen und kochen.',
+    durationMinutes: undefined,
+    backgroundTimer: { label: 'Kartoffeln kochen', minutes: 20 },
+  };
+  const passiveTask: AssistantTask = {
+    ...busyTask,
+    id: 'passive',
+    title: 'Teig gehen lassen',
+    instruction: 'Teig abgedeckt gehen lassen.',
+    durationMinutes: 60,
+  };
+  assert.equal(taskActivity(busyTask), 'busy');
+  assert.equal(taskActivity(processTask), 'waiting');
+  assert.equal(taskSpanMinutes(processTask), 20);
+  assert.equal(taskActiveMinutes(processTask), 2);
+  assert.equal(taskWaitMinutes(processTask), 18);
+  assert.equal(taskActivity(passiveTask), 'waiting');
+  assert.equal(taskActiveMinutes(passiveTask), 0);
+  assert.equal(taskWaitMinutes(passiveTask), 60);
 });

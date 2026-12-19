@@ -40,10 +40,42 @@ Decision: Surface long preparation tasks as the lead-time explanation by filteri
 
 Consequences: Users see what the lead time is for, such as soaking chickpeas overnight, without duplicating text in the recipe schema.
 
-## D-006: Read-only plan screen
+## D-006: Read-only baseline plan, editable delegation
 
 Status: Accepted
 
-Decision: The time plan is an overview before cooking; live timers and confirmations live in cooking mode.
+Decision: The time plan shows the phase overview without assistants. Adding assistants turns it into an editable delegation plan with lanes, subtasks, drag-and-drop assignment and busy/waiting visualization; live timers and confirmations still live in cooking and assistant mode.
 
-Consequences: Each screen has a clear responsibility and the plan remains quick to scan.
+Consequences: Each screen has a clear responsibility while the time plan becomes the place to plan parallel work before cooking.
+
+## D-007: Time plan shares the assistant plan model
+
+Status: Accepted
+
+Decision: The time plan builds the same deterministic `AssistantPlan` used by the assistants feature and stores the assistant count and task-role overrides in `RecipeState`. Overrides flow into the assistant QR payload so the role endpoints match the delegated timeline.
+
+Consequences: There is one scheduling model for timeline, role split and QR handoff; reassigning a task in the time plan changes the assistant plan consistently.
+
+## D-008: Subtasks from recipe data and editable processings
+
+Status: Accepted
+
+Decision: Preparation tasks can carry explicit editable subtasks with an optional `Processings` reference. When subtasks are absent, the plan derives them deterministically from the task title or description using the built-in German cooking-action vocabulary extended by user-editable processing actions. Recipe users can edit the `Processings` database and preparation subtasks in the recipe editor.
+
+Consequences: Hand-authored recipes control their parallel subtasks explicitly, while existing and imported recipes still produce useful subtask splits without manual work. New cooking actions can be taught without changing code.
+
+## D-009: Drag-and-drop plus role selector
+
+Status: Accepted
+
+Decision: Tasks can be reassigned by dragging bars between lanes or by choosing a role in the task list. Both paths write the same persisted assignment map.
+
+Consequences: Desktop users get direct manipulation while touch users have an accessible fallback; assignment remains keyboard and screen-reader friendly.
+
+## D-010: Busy and waiting time model
+
+Status: Accepted
+
+Decision: Task bars split into active busy time and passive waiting time. Process waits come from background timers and passive activity keywords such as resting, proofing, soaking or baking. Handoff waits are gaps before a dependent task while another lane's output is outstanding.
+
+Consequences: Users can distinguish hands-on work from machine or process time and see where a lane is blocked by a delivery, and the scheduler can overlap passive waits with other active tasks on the same lane.

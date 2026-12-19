@@ -1,9 +1,9 @@
 import { formatMinutes, layoutPhaseLanes } from '../lib/recipes';
 import type { Phase } from '../lib/types';
 
-function tickValues(totalMinutes: number): { value: number; label: string }[] {
+export function flowAxisTicks(totalMinutes: number): { value: number; label: string }[] {
   const total = Math.max(totalMinutes, 1);
-  const step = total <= 15 ? 5 : total <= 45 ? 10 : total <= 120 ? 30 : 60;
+  const step = total <= 15 ? 5 : total <= 45 ? 10 : total <= 120 ? 30 : total <= 240 ? 60 : Math.ceil(total / 8);
   const values: number[] = [];
   for (let value = 0; value < total; value += step) {
     values.push(value);
@@ -15,7 +15,7 @@ function tickValues(totalMinutes: number): { value: number; label: string }[] {
 export function FlowGraph({ phases, totalMinutes }: { phases: Phase[]; totalMinutes: number }) {
   const { lanes, laneCount, totalMinutes: phaseTotal } = layoutPhaseLanes(phases);
   const total = Math.max(totalMinutes, phaseTotal, 1);
-  const ticks = tickValues(total);
+  const ticks = flowAxisTicks(total);
 
   return (
     <div className="flow-graph">

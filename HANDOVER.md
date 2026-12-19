@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature and the Assistants feature are implemented and build successfully. All implemented specifications are approved.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature, the Assistants feature and the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization are implemented and build successfully. Time Management, Assistants and Recipe Editor await user approval for their latest changes.
 
 ## Feature Status
 
@@ -19,18 +19,18 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Recipe Catalog](specs/recipe-catalog/state.md) | implemented | approved | Search, category filters, dietary filters, daily suggestion, discovery carousel, shuffled pagination, detail |
 | [Recipe Content](specs/recipe-content/state.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content, dietary flags, hygiene notes, Sanddorn, sill, Balkan and Rentier recipes |
 | [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | approved | Scaled checklist, mandatory/optional, alternatives, dietary filtering and badges |
-| [Time Management](specs/time-management/state.md) | implemented | approved | Summary cards, lead time, buffer, compact flow graph |
+| [Time Management](specs/time-management/state.md) | implemented | pending user approval | Summary cards, lead time, buffer, compact flow graph, assistant lanes, subtasks, drag assignment, busy/waiting times |
 | [Equipment Mode](specs/equipment-mode/state.md) | implemented | approved | Generic catalog, mandatory pre-selection, recipe-relevant equipment, appliance variants, hygiene notes |
 | [Preparation Mode](specs/preparation-mode/state.md) | implemented | approved | Relaxed advance-task checklist |
 | [Cooking Mode](specs/cooking-mode/state.md) | implemented | approved | Step flow, timers, parallel timers, alerts, resume |
-| [Recipe Editor](specs/recipe-editor/state.md) | implemented | approved | Draft workspace, auto ids, local reference databases, merge/branch, machine interface, validation, export, compiler authoring, dietary and hygiene fields |
+| [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, auto ids, local reference databases with processings action verbs, editable preparation subtasks, merge/branch, machine interface, validation, export, compiler authoring, dietary and hygiene fields |
 | [Install QR](specs/install-qr/state.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
 | [Food Compiler](specs/food-compiler/state.md) | implemented | approved | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring, dietary option filtering |
 | [Development Workflow](specs/development-workflow/state.md) | implemented | approved | Skill, specs, approval gate, handover |
 | [Sub-Recipes](specs/sub-recipes/state.md) | implemented | approved | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
 | [Dietary Filters](specs/dietary-filters/state.md) | implemented | approved | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
 | [Prep Requirements](specs/prep-requirements/state.md) | implemented | approved | Heat-up times and ingredient state requirements as advance tasks, derived lead time, flow lead segment |
-| [Assistants](specs/assistants/state.md) | implemented | approved | Auto role split, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
+| [Assistants](specs/assistants/state.md) | implemented | pending user approval | Auto role split with time plan assignments and processings subtasks, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
 
 ## What Exists
 
@@ -57,12 +57,13 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Browser-hosted reference databases in IndexedDB for ingredients, equipment, processing and units, seeded from static JSON, with ingredient knowledge fields, JSON export, merge import and branch-on-conflict seed updates.
 - Machine interface at `window.kochcraft` for databases, catalog recipes, drafts, validation, merge and JSON exchange.
 - Ingredient check-in with scaled amounts, mandatory/optional tags and alternatives.
-- Time plan with total, lead, buffer, start-before-serving and compact concurrent flow graph.
+- Time plan with total, lead, buffer, start-before-serving and compact concurrent flow graph; adding assistants turns it into a multi-lane delegation timeline with Chef and assistant lanes, preparation subtasks derived from explicit recipe subtasks or editable `Processings` action verbs, drag-and-drop and role-select assignment, start and delivery times, busy work, process waits and handoff waits, persisted task-role assignments and links into the assistants QR setup.
 - Equipment selection with mandatory pre-ticking, recipe-relevant equipment filtering and appliance-specific step variants for kitchen machine with cooking function, air fryer, steamer, sous-vide unit and plancha; catalog uses generic names without brands.
 - Preparation checklist with persistence, merged with generated heat-up tasks and ingredient state requirement tasks; derived lead time and time plan flow lead segment; editor and database authoring for heat-up defaults, recipe overrides and ingredient requirements.
 - Cooking mode with large countdown, one-minute extension, parallel background timers, confirmations, visual/acoustic/vibration/system alerts, progress resume and wake lock.
 - Install page at `/installieren` with QR code, native browser install prompt, Android/iOS guidance, print template and header/home entry points.
-- Assistants mode with typical role split, per-role QR links carrying the full scenario, self-contained QR encoder, in-app camera scanner with manual fallback, local-start role views, relative timelines, task timers, derived `Geliefert` handoffs and local session persistence.
+- Assistants mode with typical role split, shared scheduler and time plan assignments, preparation subtasks, per-role QR links carrying the full scenario, self-contained QR encoder, in-app camera scanner with manual fallback, local-start role views, relative timelines, task timers, derived `Geliefert` handoffs and local session persistence.
+- Recipe Editor supports editable preparation subtasks with processing references and an editable `Processings` database whose action verbs drive subtask derivation; validation and import normalization cover preparation subtasks.
 - Spec-driven workflow with skill, feature documents, handover files and approval tracking.
 - GitHub Actions for CI, GitHub Pages deployment from main, and tagged releases with a zipped PWA build.
 
@@ -78,14 +79,15 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 ## Open Points Needing User Input
 
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
+- Review and approve the updated Time Management, Assistants and Recipe Editor specifications, including assistant lanes, drag assignment, processings action verbs and preparation subtasks.
 - Review and approve the Sanddorn, sill, Balkan, Rentier, basic egg, regional German, North Sea and camping recipe additions.
 - Collect feedback on recipes, categories, presets and compiler options for refinement.
 - Review dietary classifications on request (for example animal-rennet cheeses, wine-derived vinegars, Worcestersauce and processed alternatives).
 
 ## Next Steps
 
-1. Test assistant QR scanning and role sessions on real Android and iOS phones.
-2. Refine role naming, lane balancing and handoff heuristics based on user feedback.
+1. Test assistant QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
+2. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
 3. Refine heat-up defaults and seed ingredient requirements based on user feedback.
 4. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
 5. Replace generated recipe illustrations with photographs when available.

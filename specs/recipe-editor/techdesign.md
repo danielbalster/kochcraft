@@ -39,6 +39,8 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 - Recipe, ingredient, phase, preparation, step, compiler slot, option, preset and guidance ids are generated automatically; no editable id inputs are rendered.
 - Ingredient editing selects from the ingredient database, fills name and default unit, and displays knowledge fields.
 - Units use `UnitField` with the database unit list and a custom option; step ingredient processing uses `ProcessingField` with the processing database and a custom option.
+- Preparation tasks edit optional nested subtasks with generated ids, title, description, duration, processing select, ingredient picker and equipment picker. Imported recipes normalize subtask arrays.
+- Processing entries store an optional `action` verb used by the shared assistant/time plan subtask splitter; `useProcessings()` loads the editable processings database for plan derivation.
 
 ## Reference Databases
 
@@ -51,6 +53,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 - Database export uses format `kochcraft-editor-database` with `schemaVersion`, `seedVersion`, `exportedAt` and the four collections. Import parses this document and merges it with branch-on-conflict.
 - Ingredient entries store `preparation`, `storage`, `stock`, `freshness`, `cooling`, `nutrition`, `allergies`, `background`, `category`, `defaultUnit`, `tags` and the boolean dietary flags `vegan`, `vegetarian`, `halal`, `kosher`.
 - Equipment entries store `description`, `usage`, `notes` and `hygiene`.
+- Processing entries store `name`, `category`, `action`, `description` and `note`; the collection is labeled `Processings`.
 - The database manager filters ingredient rows strictly by the active global dietary filter and edits dietary flags and equipment hygiene in the item forms.
 - Recipe ingredients store an optional `catalogId` referencing an ingredient database entry.
 
@@ -80,6 +83,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 
 - Required: id, title, description, servings greater than zero, at least one ingredient, at least one step, total minutes not negative.
 - Ingredients: unique ids, non-empty names, non-negative amounts when provided.
+- Preparation subtasks: unique ids per task, non-empty titles, non-negative durations and processing references present in the database when available.
 - Steps: unique ids, phase reference matching a phase id, non-negative durations, background timer minutes greater than zero when present.
 - Phases: duration greater than zero, start minute not negative.
 - Variant keys reference catalog equipment ids.
