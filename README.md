@@ -15,6 +15,7 @@ Live app: https://danielbalster.github.io/deepcuisine/
 - Equipment selection with mandatory pre-selection and appliance-specific step variants
 - Preparation checklist for relaxed, non-time-critical advance work
 - Cooking mode with step-by-step instructions, large countdown, one-minute extension, concurrent background timers, confirmations, acoustic and visual alerts, system notifications and resume support
+- QR install workflow with German install page, Android install prompt, iOS Safari guidance, header/home shortcuts and a print-ready QR poster
 - Recipe editor specification for an in-app authoring workspace with images and JSON export
 
 The application interface and recipe content are German. Engineering documentation and code are English.
@@ -76,6 +77,7 @@ The equipment catalog lives in `public/data/equipment.json`.
 
 - The manifest declares German metadata, standalone display, theme colours and standard, maskable and Apple icons.
 - The service worker precaches the app shell, recipe data and media so the app works offline after the first visit.
+- The install page at `/installieren` shows the QR code, platform guidance and a print-ready QR poster; the QR code opens that page directly.
 - Pushing to `main` builds and deploys the app to GitHub Pages through `deploy.yml`.
 - Pull requests run type checking and a production build through `ci.yml`.
 - Pushing a `v*` tag builds the app and attaches a zipped PWA build to a GitHub Release through `release.yml`.

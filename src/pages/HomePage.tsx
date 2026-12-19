@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRightIcon, ClockIcon, SearchIcon, UsersIcon } from '../components/Icons';
+import { ChevronRightIcon, ClockIcon, QrCodeIcon, SearchIcon, UsersIcon } from '../components/Icons';
 import { RecipeCard } from '../components/RecipeCard';
+import { INSTALL_QR_ASSET } from '../lib/install';
 import {
   assetUrl,
   currentSeason,
@@ -107,6 +108,26 @@ export function HomePage() {
           )}
         </section>
       ) : null}
+
+      <section className="install-callout" aria-labelledby="install-callout-heading">
+        <div className="install-callout-main">
+          <Link to="/installieren" className="install-callout-qr" aria-label="QR-Code und Installation öffnen">
+            <img src={assetUrl(INSTALL_QR_ASSET)} alt="" />
+          </Link>
+          <div className="install-callout-copy">
+            <span className="eyebrow">App installieren</span>
+            <h2 id="install-callout-heading">Deep Cuisine aufs Handy holen</h2>
+            <p>
+              QR-Code scannen oder die Installationsanleitung für Android und iPhone öffnen – danach startet die App
+              wie eine eigene Anwendung.
+            </p>
+          </div>
+        </div>
+        <Link to="/installieren" className="button button-primary">
+          <QrCodeIcon width={18} height={18} />
+          QR-Code &amp; Installation
+        </Link>
+      </section>
     </div>
   );
 }

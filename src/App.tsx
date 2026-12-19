@@ -5,6 +5,7 @@ import { CookingPage } from './pages/CookingPage';
 import { EquipmentPage } from './pages/EquipmentPage';
 import { HomePage } from './pages/HomePage';
 import { IngredientCheckinPage } from './pages/IngredientCheckinPage';
+import { InstallPage } from './pages/InstallPage';
 import { PreparationPage } from './pages/PreparationPage';
 import { RecipePage } from './pages/RecipePage';
 import { TimePlanPage } from './pages/TimePlanPage';
@@ -24,6 +25,7 @@ export default function App() {
       <AppShell>
         <Routes>
           <Route path="/" element={<HomePage />} />
+          <Route path="/installieren" element={<InstallPage />} />
           <Route path="/rezept/:id" element={<RecipePage />} />
           <Route path="/rezept/:id/zutaten" element={<IngredientCheckinPage />} />
           <Route path="/rezept/:id/zeit" element={<TimePlanPage />} />

@@ -146,6 +146,12 @@ ol {
   gap: 16px;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
 .brand {
   display: inline-flex;
   align-items: center;
@@ -1760,9 +1766,247 @@ ol {
   color: var(--success);
 }
 
+/* Install and share */
+
+.install-callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  padding: 20px 22px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+}
+
+.install-callout-main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  flex: 1;
+}
+
+.install-callout-qr {
+  width: 86px;
+  height: 86px;
+  flex: 0 0 86px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+
+.install-callout-qr:hover {
+  transform: scale(1.03);
+}
+
+.install-callout-qr img {
+  width: 100%;
+  height: 100%;
+}
+
+.install-callout-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.install-callout-copy h2 {
+  font-size: 1.35rem;
+}
+
+.install-callout-copy p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.install-success {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 18px 20px;
+  border: 1px solid color-mix(in srgb, var(--success) 35%, var(--border));
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--success) 10%, var(--surface));
+}
+
+.install-success .finish-badge {
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+}
+
+.install-success div {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.install-success div span {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.install-action-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.install-action-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.install-action-copy h2 {
+  font-size: 1.35rem;
+}
+
+.install-action-copy p {
+  color: var(--text-muted);
+}
+
+.install-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.install-note {
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
+  border-radius: 14px;
+  background: var(--accent-soft);
+  font-size: 0.9rem;
+}
+
+.install-hint {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.install-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.install-qr-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.install-qr-card > p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.install-qr-frame {
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+  padding: 14px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.install-qr-frame img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.install-url {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  overflow-wrap: anywhere;
+}
+
+.install-guide-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.install-guide-card h2 {
+  font-size: 1.35rem;
+}
+
+.install-platform {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  background: var(--surface-2);
+}
+
+.install-platform-active {
+  border-color: color-mix(in srgb, var(--primary) 35%, var(--border));
+  background: color-mix(in srgb, var(--primary) 7%, var(--surface-2));
+}
+
+.install-platform-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.install-platform h3 {
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  font-weight: 700;
+}
+
+.install-platform ol {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 20px;
+  list-style: decimal;
+  font-size: 0.9rem;
+}
+
+.install-platform ol li::marker {
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.install-platform p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
 /* Responsive */
 
 @media (max-width: 760px) {
+  .install-grid {
+    grid-template-columns: 1fr;
+  }
+
   .daily-card {
     grid-template-columns: 1fr;
   }
@@ -1846,6 +2090,19 @@ ol {
   .cooking-finish .button-row .button,
   .daily-body .button-row .button {
     flex: 1;
+  }
+
+  .install-callout {
+    padding: 18px;
+  }
+
+  .install-callout-main {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .install-callout .button {
+    width: 100%;
   }
 }
 

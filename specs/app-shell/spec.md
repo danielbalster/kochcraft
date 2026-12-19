@@ -34,6 +34,7 @@ Out of scope: accounts, cloud sync, native app-store packages, server-side rende
 - iOS home-screen metadata and an Apple touch icon are present.
 - A service worker precaches the application shell, recipe data, equipment catalog and media assets.
 - The service worker updates automatically when a new version is published.
+- Guided install onboarding and QR sharing are specified in `specs/install-qr/`.
 
 ### Themes
 

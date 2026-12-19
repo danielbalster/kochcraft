@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
-import { MoonIcon, SunIcon } from './Icons';
+import { MoonIcon, QrCodeIcon, SunIcon } from './Icons';
 
 export function AppShell({ children }: { children: ReactNode }) {
   const { theme, toggleTheme } = useTheme();
@@ -20,15 +20,25 @@ export function AppShell({ children }: { children: ReactNode }) {
               <span className="brand-tagline">Entspannt kochen</span>
             </span>
           </Link>
-          <button
-            type="button"
-            className="icon-button"
-            onClick={toggleTheme}
-            aria-label={theme === 'dark' ? 'Zum hellen Design wechseln' : 'Zum dunklen Design wechseln'}
-            title={theme === 'dark' ? 'Helles Design' : 'Dunkles Design'}
-          >
-            {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
-          </button>
+          <div className="header-actions">
+            <Link
+              to="/installieren"
+              className="icon-button"
+              aria-label="App installieren und teilen"
+              title="Installieren & teilen"
+            >
+              <QrCodeIcon />
+            </Link>
+            <button
+              type="button"
+              className="icon-button"
+              onClick={toggleTheme}
+              aria-label={theme === 'dark' ? 'Zum hellen Design wechseln' : 'Zum dunklen Design wechseln'}
+              title={theme === 'dark' ? 'Helles Design' : 'Dunkles Design'}
+            >
+              {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
+            </button>
+          </div>
         </div>
       </header>
       <main className={isHome ? 'app-main' : 'app-main app-main-sub'}>{children}</main>

@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation and the complete cooking flow for recipes are implemented and build successfully. All features await user review and approval. The recipe editor is specified and ready for implementation.
+The application foundation, the complete cooking flow for recipes and the QR install onboarding are implemented and build successfully. All features await user review and approval. The recipe editor is specified and ready for implementation.
 
 ## Feature Status
 
@@ -23,6 +23,7 @@ The application foundation and the complete cooking flow for recipes are impleme
 | [Preparation Mode](specs/preparation-mode/state.md) | implemented | pending user approval | Relaxed advance-task checklist |
 | [Cooking Mode](specs/cooking-mode/state.md) | implemented | pending user approval | Step flow, timers, parallel timers, alerts, resume |
 | [Recipe Editor](specs/recipe-editor/state.md) | specified | pending user approval | Workspace and forms ready to implement |
+| [Install QR](specs/install-qr/state.md) | implemented | pending user approval | QR install page, native prompt, platform guidance, printable poster |
 | [Development Workflow](specs/development-workflow/state.md) | implemented | pending user approval | Skill, specs, approval gate, handover |
 
 ## What Exists
@@ -37,6 +38,7 @@ The application foundation and the complete cooking flow for recipes are impleme
 - Equipment selection with mandatory pre-ticking and appliance-specific step variants (Thermomix, air fryer).
 - Preparation checklist with persistence.
 - Cooking mode with large countdown, one-minute extension, parallel background timers, confirmations, visual/acoustic/vibration/system alerts, progress resume and wake lock.
+- Install page at `/installieren` with QR code, native browser install prompt, Android/iOS guidance, print template and header/home entry points.
 - Spec-driven workflow with skill, feature documents, handover files and approval tracking.
 - GitHub Actions for CI, GitHub Pages deployment from main, and tagged releases with a zipped PWA build.
 
@@ -50,7 +52,7 @@ The application foundation and the complete cooking flow for recipes are impleme
 
 ## Open Points Needing User Input
 
-- Review and approve the current feature specifications and implementations.
+- Review and approve the current feature specifications and implementations, including the install QR onboarding.
 - Recipe Editor decisions to confirm:
   - Export images as individual file downloads or as a zip archive?
   - Allow loading catalog recipes directly into the editor without a separate import step?

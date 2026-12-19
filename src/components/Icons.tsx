@@ -124,3 +124,22 @@ export function ChefIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function QrCodeIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <rect x="3" y="3" width="7" height="7" rx="1.2" />
+      <rect x="14" y="3" width="7" height="7" rx="1.2" />
+      <rect x="3" y="14" width="7" height="7" rx="1.2" />
+      <path d="M6.5 6.5h.01M17.5 6.5h.01M6.5 17.5h.01M14 14h3v3h-3zM20 14v3M14 20h3M20 17v4h-4" />
+    </svg>
+  );
+}
+
+export function DownloadIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M12 3v12M7.5 10.5L12 15l4.5-4.5M5 21h14" />
+    </svg>
+  );
+}

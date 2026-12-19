@@ -27,6 +27,7 @@
 | Route | Screen |
 | --- | --- |
 | `/` | Home with search and daily suggestion |
+| `/installieren` | Install onboarding, QR code and print template |
 | `/rezept/:id` | Recipe detail and flow entry points |
 | `/rezept/:id/zutaten` | Ingredient check-in |
 | `/rezept/:id/zeit` | Time plan and compact flow graph |
@@ -55,7 +56,7 @@ IndexedDB database `deepcuisine` contains three object stores:
 
 ## PWA Configuration
 
-`vite-plugin-pwa` generates the manifest and Workbox service worker. Recipe JSON, equipment data and media are included in the precache patterns. The manifest declares standalone display, German language, theme colours and standard, maskable and Apple icons. The service worker is registered in `src/main.tsx` through `virtual:pwa-register`.
+`vite-plugin-pwa` generates the manifest and Workbox service worker. Recipe JSON, equipment data and media are included in the precache patterns. The manifest declares standalone display, German language, theme colours and standard, maskable and Apple icons. The service worker is registered in `src/main.tsx` through `virtual:pwa-register`. Install prompt listeners are registered from `src/lib/install.ts`, also imported at startup from `src/main.tsx`.
 
 ## Asset Resolution
 
