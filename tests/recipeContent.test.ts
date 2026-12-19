@@ -182,6 +182,17 @@ test('referenced recipe equipment is declared and part of the recipe equipment s
         for (const task of option.preparation ?? []) referenced.push(...(task.equipmentIds ?? []));
       }
     }
+    for (const [key, flowVariant] of Object.entries(recipe.flowVariants ?? {})) {
+      referenced.push(key);
+      baseReferenced.push(key);
+      for (const step of flowVariant.steps ?? []) {
+        referenced.push(...(step.equipmentIds ?? []));
+        baseReferenced.push(...(step.equipmentIds ?? []));
+        for (const variant of Object.values(step.variants ?? {})) {
+          referenced.push(...(variant.equipmentIds ?? []));
+        }
+      }
+    }
     for (const id of referenced) {
       assert.ok(declared.has(id), `${recipe.id}: referenced equipment ${id} is not declared`);
     }

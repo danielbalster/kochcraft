@@ -202,6 +202,10 @@
     {
       "id": "schuessel",
       "mandatory": false
+    },
+    {
+      "id": "teppan",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -314,7 +318,17 @@
           "form": "Öl"
         }
       ],
-      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha-Grillplatte mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+          "equipmentState": "Mittlere bis hohe Hitze",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "garen",
@@ -396,5 +410,89 @@
       ],
       "alertText": "Fertig! Sofort servieren."
     }
-  ]
+  ],
+  "flowVariants": {
+    "teppan": {
+      "name": "Teppan (Teppanyaki-Grillplatte)",
+      "description": "Fladen auf der großen, heißen Metallplatte statt in der Pfanne backen.",
+      "steps": [
+        {
+          "id": "teppan-okonomiyaki",
+          "phaseId": "fertig",
+          "title": "Okonomiyaki auf dem Teppan backen",
+          "instruction": "Teppan auf mittlerer bis hoher Hitze vorheizen und dünn mit Öl ausstreichen. Den Teig zu einem dicken Fladen gießen und bei mittlerer Hitze 5–6 Minuten von jeder Seite goldbraun backen. Den zweiten Fladen ebenso backen.",
+          "durationMinutes": 14,
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ],
+          "equipmentState": "Teppan: mittlere bis hohe Hitze, vorgeheizt",
+          "ingredients": [
+            {
+              "id": "mehl",
+              "form": "Mehl"
+            },
+            {
+              "id": "ei",
+              "form": "Eier"
+            },
+            {
+              "id": "weisskohl",
+              "form": "Weißkohl"
+            },
+            {
+              "id": "fruehlingszwiebel",
+              "form": "Frühlingszwiebeln"
+            },
+            {
+              "id": "karotte",
+              "form": "Karotte"
+            },
+            {
+              "id": "sauce",
+              "form": "Okonomiyaki-Sauce"
+            },
+            {
+              "id": "mayonnaise",
+              "form": "Mayonnaise"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen",
+            "garen"
+          ],
+          "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Die Oberfläche ist goldbraun."
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Zubereiten auf dem Teppan",
+          "startMinute": 10,
+          "durationMinutes": 14
+        },
+        {
+          "id": "anrichten",
+          "name": "Anrichten",
+          "startMinute": 24,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 27
+    }
+  }
 }

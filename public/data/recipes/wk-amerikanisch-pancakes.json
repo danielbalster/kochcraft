@@ -189,6 +189,14 @@
     {
       "id": "waage",
       "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "teppan",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -363,5 +371,121 @@
       ],
       "alertText": "Fertig! Guten Appetit."
     }
-  ]
+  ],
+  "flowVariants": {
+    "plancha": {
+      "name": "Plancha-Grillplatte",
+      "description": "Große, wärmespeichernde Fläche: mehrere Pancakes gleichzeitig und gleichmäßige Bräunung.",
+      "steps": [
+        {
+          "id": "plancha-ausbacken",
+          "phaseId": "garen",
+          "title": "Pancakes auf dem Plancha ausbacken",
+          "instruction": "Plancha-Grillplatte auf mittlerer bis hoher Hitze etwa 5 Minuten vorheizen und dünn mit Öl ausstreichen. Durch die große, wärmespeichernde Fläche mehrere Pancakes gleichzeitig mit je etwa 2–3 Minuten pro Seite goldbraun backen, bis sich kleine Bläschen auf der Oberfläche bilden. Warm halten.",
+          "durationMinutes": 16,
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ],
+          "equipmentState": "Plancha: mittlere bis hohe Hitze, gut vorgeheizt",
+          "ingredients": [
+            {
+              "id": "oel"
+            }
+          ],
+          "alertText": "Alles erledigt. Weiter mit: Stapeln und servieren.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Die Oberfläche ist goldbraun."
+            }
+          ],
+          "replacesStepIds": [
+            "erhitzen",
+            "ausbacken"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 13
+        },
+        {
+          "id": "garen",
+          "name": "Garen auf der Plancha",
+          "startMinute": 13,
+          "durationMinutes": 16
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 29,
+          "durationMinutes": 4
+        }
+      ],
+      "totalMinutes": 33
+    },
+    "teppan": {
+      "name": "Teppan (Teppanyaki-Grillplatte)",
+      "description": "Große, wärmespeichernde Fläche: mehrere Pancakes gleichzeitig und gleichmäßige Bräunung.",
+      "steps": [
+        {
+          "id": "teppan-ausbacken",
+          "phaseId": "garen",
+          "title": "Pancakes auf dem Teppan ausbacken",
+          "instruction": "Teppan (Teppanyaki-Grillplatte) auf mittlerer bis hoher Hitze etwa 5 Minuten vorheizen und dünn mit Öl ausstreichen. Durch die große, wärmespeichernde Fläche mehrere Pancakes gleichzeitig mit je etwa 2–3 Minuten pro Seite goldbraun backen, bis sich kleine Bläschen auf der Oberfläche bilden. Warm halten.",
+          "durationMinutes": 16,
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ],
+          "equipmentState": "Teppan: mittlere bis hohe Hitze, gut vorgeheizt",
+          "ingredients": [
+            {
+              "id": "oel"
+            }
+          ],
+          "alertText": "Alles erledigt. Weiter mit: Stapeln und servieren.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Die Oberfläche ist goldbraun."
+            }
+          ],
+          "replacesStepIds": [
+            "erhitzen",
+            "ausbacken"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 13
+        },
+        {
+          "id": "garen",
+          "name": "Garen auf dem Teppan",
+          "startMinute": 13,
+          "durationMinutes": 16
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 29,
+          "durationMinutes": 4
+        }
+      ],
+      "totalMinutes": 33
+    }
+  }
 }

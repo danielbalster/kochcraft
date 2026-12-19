@@ -12,6 +12,8 @@ import {
   getMandatoryEquipmentIds,
   getSelectedEquipment,
   recipeSeasonsLabel,
+  resolveRecipeSteps,
+  resolveRecipeTotalMinutes,
 } from '../lib/recipes';
 import { primeAudio } from '../lib/audio';
 import { recipeDietFlags, recipeMatchesDiet } from '../lib/dietary';
@@ -64,11 +66,13 @@ export function RecipePage() {
   const mandatoryEquipment = getMandatoryEquipmentIds(recipe);
   const equipmentCount = mandatoryEquipment.length;
   const catalog = catalogData.equipment;
-  const selectedEquipment = getSelectedEquipment(recipe, state.equipment);
+  const selectedEquipment = getSelectedEquipment(recipe, state.equipment, catalog);
   const leadTimeMinutes = effectiveLeadTimeMinutes(recipe, catalog, selectedEquipment);
   const hasLeadTime = leadTimeMinutes > 0;
   const leadTasks = leadTimeTasks(recipe, catalog, selectedEquipment);
-  const stepTitles = new Map(recipe.steps.map((step) => [step.id, step.title]));
+  const resolvedSteps = resolveRecipeSteps(recipe, selectedEquipment, catalog);
+  const totalMinutes = resolveRecipeTotalMinutes(recipe, selectedEquipment);
+  const stepTitles = new Map(resolvedSteps.map((step) => [step.id, step.title]));
   const leadTaskLabel = (task: (typeof leadTasks)[number]) => {
     const targetTitle = task.beforeStepId ? stepTitles.get(task.beforeStepId) : undefined;
     const target = targetTitle ? ` vor „${targetTitle}“` : '';
@@ -108,7 +112,7 @@ export function RecipePage() {
       to: `/rezept/${recipe.id}/geraete`,
       number: 3,
       title: 'Geräte wählen',
-      text: 'Pflichtgeräte sind vorausgewählt. Weitere Geräte passen Schritte an.',
+      text: 'Pflichtgeräte sind vorausgewählt. Alternativgeräte lösen Basisgeräte ab und passen Ablauf und Schritte an.',
       icon: <ChefIcon width={20} height={20} />,
     },
     {
@@ -180,7 +184,7 @@ export function RecipePage() {
           <div className="meta-row meta-row-large">
             <span>
               <ClockIcon width={18} height={18} />
-              {formatMinutes(recipe.totalMinutes)}
+              {formatMinutes(totalMinutes)}
             </span>
             <span>
               <TimerIcon width={18} height={18} />

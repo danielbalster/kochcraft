@@ -358,7 +358,17 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Knoblauch im heißen Öl 30 Sekunden anbraten. Tofu zugeben und rundherum goldbraun braten.",
+          "equipmentState": "Hohe Hitze, ständig rühren",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "braten",
@@ -426,7 +436,16 @@
           "form": "Reisnudeln"
         }
       ],
-      "alertText": "Alles ist verbunden. Jetzt anrichten."
+      "alertText": "Alles ist verbunden. Jetzt anrichten.",
+      "variants": {
+        "plancha": {
+          "instruction": "Sojasprossen und Frühlingszwiebeln unterheben und 1 Minute mitbraten.",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "servieren",

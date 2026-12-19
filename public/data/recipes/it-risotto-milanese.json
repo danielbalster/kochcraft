@@ -388,5 +388,86 @@
       ],
       "alertText": "Fertig! Guten Appetit."
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Anrösten, Ablöschen und Rühren im selben Behälter statt Topf und Herd.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-risotto",
+          "phaseId": "kochen",
+          "title": "Risotto in der Küchenmaschine garen",
+          "instruction": "Zwiebel und Olivenöl in den Behälter der Küchenmaschine mit Kochfunktion geben und 2 Minuten bei 120 °C andünsten. Reis zugeben und 2 Minuten mitrösten. Mit Weißwein ablöschen, Safranbrühe und heiße Brühe zugeben und 18–20 Minuten bei 100 °C mit langsamem Rührwerk garen, bis der Reis cremig und al dente ist.",
+          "durationMinutes": 24,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 120 °C anrösten, 100 °C garen, Rührwerk",
+          "ingredients": [
+            {
+              "id": "zwiebel",
+              "form": "Zwiebel"
+            },
+            {
+              "id": "oel",
+              "form": "Olivenöl"
+            },
+            {
+              "id": "salz",
+              "form": "Salz"
+            },
+            {
+              "id": "pfeffer",
+              "form": "Pfeffer"
+            },
+            {
+              "id": "reis",
+              "form": "Risottoreis (Carnaroli)"
+            },
+            {
+              "id": "weisswein",
+              "form": "Weißwein"
+            },
+            {
+              "id": "bruehe",
+              "form": "Gemüsebrühe"
+            },
+            {
+              "id": "safran",
+              "form": "Safranfäden"
+            }
+          ],
+          "alertText": "Das Risotto ist cremig und al dente. Jetzt fertigstellen.",
+          "replacesStepIds": [
+            "aromen",
+            "anbraten",
+            "augeissen",
+            "koecheln"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 12
+        },
+        {
+          "id": "kochen",
+          "name": "Garen in der Küchenmaschine",
+          "startMinute": 12,
+          "durationMinutes": 24
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 36,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 41
+    }
+  }
 }

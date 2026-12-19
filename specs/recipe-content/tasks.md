@@ -55,3 +55,9 @@
 - [x] Generate realistic editorial previews incrementally for every new recipe with the recipe-previews script.
 - [x] Verify tests, type check and build after the regional and camping recipe additions.
 - [x] Replace pixel-art previews with realistic editorial WebP previews for all recipes, update recipe image references and PWA precaching, and verify tests, type check and build.
+- [x] Extend the equipment catalog with gas grill, charcoal grill and teppan including descriptions, hygiene notes and relations.
+- [x] Author plancha and teppan flow variants for pancakes and potato fritters and sweep plancha and teppan preheat and cooking steps across pan recipes.
+- [x] Add air-fryer phase and step adaptations for oven dishes.
+- [x] Add kitchen-machine flow variants merging steps for Kürbissuppe, Kichererbsen-Curry, Linsensuppe and Risotto alla Milanese.
+- [x] Add gas-grill and charcoal-grill variants for steak, Thüringer Rostbratwurst, Souvlaki, Gyros and Pljeskavica.
+- [x] Verify tests, type check and build after the equipment adaptation additions.

@@ -199,6 +199,14 @@
     {
       "id": "messbecher",
       "mandatory": true
+    },
+    {
+      "id": "gasgrill",
+      "mandatory": false
+    },
+    {
+      "id": "holzkohlegrill",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -340,6 +348,22 @@
           "instruction": "Plancha auf mittlere bis hohe Hitze vorheizen und die Pljeskavica von beiden Seiten jeweils etwa 5 Minuten grillen.",
           "durationMinutes": 10,
           "equipmentState": "Plancha: mittlere bis hohe Hitze"
+        },
+        "gasgrill": {
+          "instruction": "Gasgrill auf mittlere bis hohe direkte Hitze vorheizen und die Pljeskavica von beiden Seiten jeweils etwa 5 Minuten grillen, bis sie durchgegart und kräftig gebräunt ist.",
+          "durationMinutes": 12,
+          "equipmentState": "Gasgrill: mittlere bis hohe direkte Hitze",
+          "equipmentIds": [
+            "gasgrill"
+          ]
+        },
+        "holzkohlegrill": {
+          "instruction": "Holzkohlegrill auf mittlere bis hohe direkte Hitze vorheizen und die Pljeskavica von beiden Seiten jeweils etwa 5 Minuten grillen, bis sie durchgegart und kräftig gebräunt ist.",
+          "durationMinutes": 12,
+          "equipmentState": "Holzkohlegrill: direkte Glut",
+          "equipmentIds": [
+            "holzkohlegrill"
+          ]
         }
       },
       "alertText": "Die Pljeskavica sind goldbraun und durchgegart.",

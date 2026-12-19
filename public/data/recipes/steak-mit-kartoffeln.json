@@ -174,6 +174,14 @@
     {
       "id": "gewuerzmuehle",
       "mandatory": false
+    },
+    {
+      "id": "gasgrill",
+      "mandatory": false
+    },
+    {
+      "id": "holzkohlegrill",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -420,5 +428,209 @@
       "alertText": "Fertig! Kartoffeln abgießen, anrichten und servieren.",
       "nextHint": "Kartoffeln abgießen und anrichten."
     }
-  ]
+  ],
+  "flowVariants": {
+    "gasgrill": {
+      "name": "Gasgrill",
+      "description": "Steak direkt auf dem Grill statt in der Pfanne braten.",
+      "steps": [
+        {
+          "id": "gasgrill-vorheizen",
+          "phaseId": "pfanne",
+          "title": "Gasgrill vorheizen",
+          "instruction": "Gasgrill auf hohe direkte Hitze vorheizen und die Roste mit etwas Öl einstreichen.",
+          "durationMinutes": 3,
+          "equipmentIds": [
+            "gasgrill"
+          ],
+          "equipmentState": "Gasgrill: hohe direkte Hitze",
+          "ingredients": [
+            {
+              "id": "oel",
+              "form": "auf die Roste"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen"
+          ],
+          "alertText": "Der Grill ist heiß. Jetzt das Steak auflegen."
+        },
+        {
+          "id": "gasgrill-steak-grillen",
+          "phaseId": "braten",
+          "title": "Steak auf dem Gasgrill braten",
+          "instruction": "Steak auf die heißen Roste legen und ohne Bewegen 2–3 Minuten scharf anbraten. Wenden, Knoblauch und Thymian zugeben und die zweite Seite 2–3 Minuten braten, bis der gewünschte Gargrad erreicht ist. Danach vom Grill nehmen und kurz ruhen lassen.",
+          "durationMinutes": 6,
+          "equipmentIds": [
+            "gasgrill"
+          ],
+          "equipmentState": "Gasgrill: direkte Hitze, Deckel zu",
+          "ingredients": [
+            {
+              "id": "rindersteak",
+              "form": "auf dem Grill"
+            },
+            {
+              "id": "knoblauch",
+              "form": "dazu"
+            },
+            {
+              "id": "thymian",
+              "form": "dazu"
+            }
+          ],
+          "tests": [
+            {
+              "id": "pruefung-kerntemperatur",
+              "kind": "temperature",
+              "label": "Kerntemperatur",
+              "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+              "targetValue": 60,
+              "unit": "°C"
+            }
+          ],
+          "replacesStepIds": [
+            "steak-seite-1",
+            "steak-seite-2"
+          ],
+          "alertText": "Hitze aus, Pfanne beiseite. Das Steak ruht jetzt."
+        }
+      ],
+      "phases": [
+        {
+          "id": "kartoffeln",
+          "name": "Kartoffeln kochen",
+          "startMinute": 0,
+          "durationMinutes": 30,
+          "concurrent": true
+        },
+        {
+          "id": "vorbereiten",
+          "name": "Steak vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 17
+        },
+        {
+          "id": "pfanne",
+          "name": "Gasgrill vorheizen",
+          "startMinute": 17,
+          "durationMinutes": 3
+        },
+        {
+          "id": "braten",
+          "name": "Steak auf dem Gasgrill",
+          "startMinute": 20,
+          "durationMinutes": 6
+        },
+        {
+          "id": "ruhen",
+          "name": "Steak ruhen",
+          "startMinute": 26,
+          "durationMinutes": 4
+        }
+      ],
+      "totalMinutes": 30
+    },
+    "holzkohlegrill": {
+      "name": "Holzkohlegrill",
+      "description": "Steak direkt auf dem Grill statt in der Pfanne braten.",
+      "steps": [
+        {
+          "id": "holzkohlegrill-vorheizen",
+          "phaseId": "pfanne",
+          "title": "Holzkohlegrill vorheizen",
+          "instruction": "Holzkohlegrill auf hohe direkte Hitze vorheizen und die Roste mit etwas Öl einstreichen.",
+          "durationMinutes": 10,
+          "equipmentIds": [
+            "holzkohlegrill"
+          ],
+          "equipmentState": "Holzkohlegrill: hohe direkte Hitze",
+          "ingredients": [
+            {
+              "id": "oel",
+              "form": "auf die Roste"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen"
+          ],
+          "alertText": "Der Grill ist heiß. Jetzt das Steak auflegen."
+        },
+        {
+          "id": "holzkohlegrill-steak-grillen",
+          "phaseId": "braten",
+          "title": "Steak auf dem Holzkohlegrill braten",
+          "instruction": "Steak auf die heißen Roste legen und ohne Bewegen 2–3 Minuten scharf anbraten. Wenden, Knoblauch und Thymian zugeben und die zweite Seite 2–3 Minuten braten, bis der gewünschte Gargrad erreicht ist. Danach vom Grill nehmen und kurz ruhen lassen.",
+          "durationMinutes": 6,
+          "equipmentIds": [
+            "holzkohlegrill"
+          ],
+          "equipmentState": "Holzkohlegrill: direkte Hitze, Deckel zu",
+          "ingredients": [
+            {
+              "id": "rindersteak",
+              "form": "auf dem Grill"
+            },
+            {
+              "id": "knoblauch",
+              "form": "dazu"
+            },
+            {
+              "id": "thymian",
+              "form": "dazu"
+            }
+          ],
+          "tests": [
+            {
+              "id": "pruefung-kerntemperatur",
+              "kind": "temperature",
+              "label": "Kerntemperatur",
+              "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+              "targetValue": 60,
+              "unit": "°C"
+            }
+          ],
+          "replacesStepIds": [
+            "steak-seite-1",
+            "steak-seite-2"
+          ],
+          "alertText": "Hitze aus, Pfanne beiseite. Das Steak ruht jetzt."
+        }
+      ],
+      "phases": [
+        {
+          "id": "kartoffeln",
+          "name": "Kartoffeln kochen",
+          "startMinute": 0,
+          "durationMinutes": 30,
+          "concurrent": true
+        },
+        {
+          "id": "vorbereiten",
+          "name": "Steak vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 17
+        },
+        {
+          "id": "pfanne",
+          "name": "Holzkohlegrill vorheizen",
+          "startMinute": 17,
+          "durationMinutes": 10
+        },
+        {
+          "id": "braten",
+          "name": "Steak auf dem Holzkohlegrill",
+          "startMinute": 27,
+          "durationMinutes": 6
+        },
+        {
+          "id": "ruhen",
+          "name": "Steak ruhen",
+          "startMinute": 33,
+          "durationMinutes": 4
+        }
+      ],
+      "totalMinutes": 37
+    }
+  }
 }

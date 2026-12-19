@@ -202,6 +202,10 @@
     {
       "id": "schuessel",
       "mandatory": false
+    },
+    {
+      "id": "teppan",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -357,7 +361,25 @@
           "form": "Öl"
         }
       ],
-      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Frühlingszwiebelweiß, Knoblauch und Ingwer im heißen Öl 1 Minute anbraten.",
+          "equipmentState": "Hohe Hitze, ständig rühren",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        },
+        "teppan": {
+          "instruction": "Frühlingszwiebelweiß, Knoblauch und Ingwer im heißen Öl 1 Minute anbraten.",
+          "equipmentState": "Hohe Hitze, ständig rühren",
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "braten",
@@ -397,6 +419,11 @@
           "instruction": "Frühlingszwiebeln, Knoblauchzehe und Frischer Ingwer und Eier, Erbsen und Karotte auf der heißen Plancha-Grillplatte unter Wenden kräftig anbraten.",
           "durationMinutes": 6,
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "teppan": {
+          "instruction": "Frühlingszwiebeln, Knoblauchzehe und Frischer Ingwer und Eier, Erbsen und Karotte auf dem heißen Teppan unter Wenden kräftig anbraten.",
+          "durationMinutes": 6,
+          "equipmentState": "Teppan: hohe Hitze"
         }
       },
       "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
@@ -425,7 +452,23 @@
           "form": "Gekochter Reis"
         }
       ],
-      "alertText": "Alles ist verbunden. Jetzt anrichten."
+      "alertText": "Alles ist verbunden. Jetzt anrichten.",
+      "variants": {
+        "plancha": {
+          "instruction": "Sojasauce und Sesamöl zugeben und alles gleichmäßig vermengen.",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        },
+        "teppan": {
+          "instruction": "Sojasauce und Sesamöl zugeben und alles gleichmäßig vermengen.",
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "servieren",

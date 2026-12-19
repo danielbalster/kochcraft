@@ -6,7 +6,13 @@ import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import { primeAudio } from '../lib/audio';
 import { requestNotificationPermission } from '../lib/notifications';
 import { preparationChecklist } from '../lib/prepRequirements';
-import { equipmentName, formatMinutes, getIngredient, getSelectedEquipment } from '../lib/recipes';
+import {
+  equipmentName,
+  formatMinutes,
+  getIngredient,
+  getSelectedEquipment,
+  resolveRecipeSteps,
+} from '../lib/recipes';
 import { useEquipment } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
@@ -37,11 +43,9 @@ export function PreparationPage() {
   }
 
   const done = state.preparationDone ?? {};
-  const checklist = preparationChecklist(
-    recipe,
-    catalog ?? [],
-    getSelectedEquipment(recipe, state.equipment),
-  );
+  const selectedEquipment = getSelectedEquipment(recipe, state.equipment, catalog ?? []);
+  const checklist = preparationChecklist(recipe, catalog ?? [], selectedEquipment);
+  const resolvedSteps = resolveRecipeSteps(recipe, selectedEquipment, catalog ?? []);
   const doneCount = checklist.filter((task) => done[task.id]).length;
   const portions = state.portions ?? recipe.servings;
 
@@ -102,7 +106,7 @@ export function PreparationPage() {
             equipmentName(catalog ?? [], equipmentId),
           );
           const targetStep = task.beforeStepId
-            ? recipe.steps.find((step) => step.id === task.beforeStepId)
+            ? resolvedSteps.find((step) => step.id === task.beforeStepId)
             : undefined;
           return (
             <li key={task.id} className={`card prep-card${checked ? ' prep-card-done' : ''}`}>

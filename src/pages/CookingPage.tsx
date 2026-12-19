@@ -13,7 +13,8 @@ import {
   getIngredient,
   getSelectedEquipment,
   ingredientAmountLabel,
-  resolveStep,
+  resolveRecipePhases,
+  resolveRecipeSteps,
 } from '../lib/recipes';
 import type { CookingProgress, ResolvedStep, RunningTimer } from '../lib/types';
 import { useEquipment } from '../lib/useRecipes';
@@ -66,14 +67,17 @@ export function CookingPage() {
   );
   const alertedRef = useRef<Set<string>>(new Set());
 
-  const recipeSteps = recipe?.steps;
   const selectedEquipment = useMemo(
-    () => (recipe ? getSelectedEquipment(recipe, state.equipment) : []),
-    [recipe, state.equipment],
+    () => (recipe ? getSelectedEquipment(recipe, state.equipment, catalog ?? []) : []),
+    [recipe, state.equipment, catalog],
   );
   const resolvedSteps = useMemo(
-    () => (recipeSteps ? recipeSteps.map((step) => resolveStep(step, selectedEquipment)) : []),
-    [recipeSteps, selectedEquipment],
+    () => (recipe ? resolveRecipeSteps(recipe, selectedEquipment, catalog ?? []) : []),
+    [recipe, selectedEquipment, catalog],
+  );
+  const resolvedPhases = useMemo(
+    () => (recipe ? resolveRecipePhases(recipe, selectedEquipment) : []),
+    [recipe, selectedEquipment],
   );
 
   const cooking = state.cooking;
@@ -369,13 +373,15 @@ export function CookingPage() {
     );
   }
 
-  const phase = recipe.phases.find((entry) => entry.id === currentStep.phaseId);
+  const phase = resolvedPhases.find((entry) => entry.id === currentStep.phaseId);
   const stepNumber = cooking.stepIndex + 1;
   const stepCount = resolvedSteps.length;
   const nextStep = resolvedSteps[cooking.stepIndex + 1];
   const variantName = currentStep.variantEquipmentId
     ? equipmentName(catalog ?? [], currentStep.variantEquipmentId)
-    : null;
+    : currentStep.flowVariantEquipmentId
+      ? equipmentName(catalog ?? [], currentStep.flowVariantEquipmentId)
+      : null;
   const stepEquipment = (currentStep.equipmentIds ?? []).map((equipmentId) =>
     equipmentName(catalog ?? [], equipmentId),
   );

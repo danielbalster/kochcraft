@@ -1,6 +1,9 @@
 import {
   equipmentName,
   getSelectedEquipment,
+  resolveRecipePhases,
+  resolveRecipeSteps,
+  resolveRecipeTotalMinutes,
   stepStartOffsets,
 } from './recipes.ts';
 import type {
@@ -23,8 +26,14 @@ export function effectiveHeatUpMinutes(
   return value;
 }
 
-export function firstStepUsingEquipment(recipe: Recipe, equipmentId: string): string | undefined {
-  for (const step of recipe.steps) {
+export function firstStepUsingEquipment(
+  recipe: Recipe,
+  equipmentId: string,
+  selectedEquipmentIds?: string[],
+  catalog: EquipmentItem[] = [],
+): string | undefined {
+  const selected = selectedEquipmentIds ?? [equipmentId];
+  for (const step of resolveRecipeSteps(recipe, selected, catalog)) {
     if (step.equipmentIds?.includes(equipmentId)) return step.id;
     if (step.variants && Object.prototype.hasOwnProperty.call(step.variants, equipmentId)) {
       return step.id;
@@ -108,7 +117,8 @@ export function heatUpTasks(
   catalog: EquipmentItem[] = [],
   selectedEquipmentIds?: string[],
 ): PreparationTask[] {
-  const selected = new Set(selectedEquipmentIds ?? getSelectedEquipment(recipe));
+  const selectedList = selectedEquipmentIds ?? getSelectedEquipment(recipe, undefined, catalog);
+  const selected = new Set(selectedList);
   const catalogById = new Map(catalog.map((item) => [item.id, item]));
   const explicitHeatUps = new Set<string>();
   for (const task of recipe.preparation) {
@@ -123,7 +133,7 @@ export function heatUpTasks(
     const minutes = effectiveHeatUpMinutes(entry, catalogById.get(entry.id));
     if (minutes === undefined) continue;
     const beforeStepId =
-      entry.beforeStepId?.trim() || firstStepUsingEquipment(recipe, entry.id);
+      entry.beforeStepId?.trim() || firstStepUsingEquipment(recipe, entry.id, selectedList, catalog);
     tasks.push({
       id: `heatup:${entry.id}`,
       title: `${equipmentName(catalog, entry.id)} vorheizen`,
@@ -160,7 +170,7 @@ export function effectiveLeadTimeMinutes(
   catalog: EquipmentItem[] = [],
   selectedEquipmentIds?: string[],
 ): number {
-  const offsets = stepStartOffsets(recipe, selectedEquipmentIds);
+  const offsets = stepStartOffsets(recipe, selectedEquipmentIds, catalog);
   let lead = Math.max(0, recipe.leadTimeMinutes);
   for (const task of leadTimeTasks(recipe, catalog, selectedEquipmentIds)) {
     const duration = task.durationMinutes ?? 0;
@@ -189,8 +199,11 @@ export function flowPhasesWithLead(
   advance: PreparationTask[],
   leadMinutes: number,
   selectedEquipmentIds?: string[],
+  catalog: EquipmentItem[] = [],
 ): { phases: Phase[]; totalMinutes: number } {
-  const offsets = stepStartOffsets(recipe, selectedEquipmentIds);
+  const offsets = stepStartOffsets(recipe, selectedEquipmentIds, catalog);
+  const basePhases = resolveRecipePhases(recipe, selectedEquipmentIds);
+  const baseTotalMinutes = resolveRecipeTotalMinutes(recipe, selectedEquipmentIds);
   const leadPhases: Phase[] = advance
     .filter((task) => (task.durationMinutes ?? 0) > 0)
     .map((task) => {
@@ -203,14 +216,14 @@ export function flowPhasesWithLead(
       };
     });
   if (leadMinutes <= 0 && leadPhases.length === 0) {
-    return { phases: recipe.phases, totalMinutes: recipe.totalMinutes };
+    return { phases: basePhases, totalMinutes: baseTotalMinutes };
   }
-  const shifted = recipe.phases.map((phase) => ({
+  const shifted = basePhases.map((phase) => ({
     ...phase,
     startMinute: phase.startMinute + leadMinutes,
   }));
   const totalMinutes = Math.max(
-    leadMinutes + recipe.totalMinutes,
+    leadMinutes + baseTotalMinutes,
     ...leadPhases.map((phase) => phase.startMinute + phase.durationMinutes),
   );
   return {

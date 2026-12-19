@@ -400,5 +400,82 @@
       ],
       "alertText": "Fertig! Curry anrichten und servieren."
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Aromen anrösten und Curry garen im selben Behälter statt Topf und Herd.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-curry",
+          "phaseId": "kuechenmaschine",
+          "title": "Curry in der Küchenmaschine garen",
+          "instruction": "Zwiebel, Knoblauch, Ingwer und Öl in den Behälter der Küchenmaschine mit Kochfunktion geben und 3 Minuten bei 120 °C mit Rührwerk andünsten. Currypulver 1 Minute mitrösten. Kichererbsen, passierte Tomaten, Kokosmilch, 100 ml Wasser und Salz zugeben und 25 Minuten bei 100 °C mit langsamem Rührwerk garen.",
+          "durationMinutes": 29,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 120 °C andünsten, 100 °C garen, Rührwerk",
+          "ingredients": [
+            {
+              "id": "zwiebel",
+              "form": "fein gewürfelt"
+            },
+            {
+              "id": "knoblauch",
+              "form": "fein gehackt"
+            },
+            {
+              "id": "ingwer",
+              "form": "fein gehackt"
+            },
+            {
+              "id": "currypulver",
+              "form": "3 EL"
+            },
+            {
+              "id": "oel",
+              "form": "2 EL in den Topf"
+            },
+            {
+              "id": "kichererbsen",
+              "form": "abgetropft"
+            },
+            {
+              "id": "tomaten",
+              "form": "400 ml"
+            },
+            {
+              "id": "kokosmilch",
+              "form": "400 ml"
+            },
+            {
+              "id": "salz",
+              "form": "1 TL"
+            }
+          ],
+          "alertText": "Curry ist fertig gegart. Jetzt abschmecken und servieren.",
+          "replacesStepIds": [
+            "aromen-anbraten",
+            "curry-koecheln"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "kuechenmaschine",
+          "name": "In der Küchenmaschine garen",
+          "startMinute": 0,
+          "durationMinutes": 29
+        },
+        {
+          "id": "abschmecken",
+          "name": "Abschmecken",
+          "startMinute": 29,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 34
+    }
+  }
 }

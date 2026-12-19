@@ -47,7 +47,7 @@ export function AssistantsPage() {
     return {
       recipeId: recipe.id,
       portions,
-      equipmentIds: getSelectedEquipment(recipe, state.equipment),
+      equipmentIds: getSelectedEquipment(recipe, state.equipment, catalogData?.equipment ?? []),
       compilerSelection: state.compilerSelection ?? {},
       includedSubRecipes: state.includedSubRecipes ?? [],
       ingredientChecks: state.ingredients ?? {},
@@ -61,6 +61,7 @@ export function AssistantsPage() {
     state.includedSubRecipes,
     state.ingredients,
     assistantCount,
+    catalogData,
   ]);
 
   const plan = useMemo(() => {

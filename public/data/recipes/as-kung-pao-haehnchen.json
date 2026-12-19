@@ -337,7 +337,17 @@
           "form": "Öl"
         }
       ],
-      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Chilis, Knoblauch und Ingwer im heißen Öl 30 Sekunden anbraten, bis sie duften.",
+          "equipmentState": "Hohe Hitze, ständig rühren",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "braten",
@@ -411,7 +421,16 @@
           "form": "Speisestärke"
         }
       ],
-      "alertText": "Alles ist verbunden. Jetzt anrichten."
+      "alertText": "Alles ist verbunden. Jetzt anrichten.",
+      "variants": {
+        "plancha": {
+          "instruction": "Sojasauce, Essig, Zucker und 2 EL Wasser verrühren, auf die Plancha-Grillplatte geben und alles 1 Minute glasig einkochen lassen.",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "servieren",

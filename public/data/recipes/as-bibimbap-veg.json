@@ -214,6 +214,10 @@
     {
       "id": "schuessel",
       "mandatory": false
+    },
+    {
+      "id": "teppan",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -366,7 +370,25 @@
           "form": "Sesamöl"
         }
       ],
-      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Knoblauchzehe auf der heißen Plancha-Grillplatte mit Sesamöl bei hoher Hitze 1–2 Minuten unter Rühren anbraten, bis sie duften.",
+          "equipmentState": "Hohe Hitze, ständig rühren",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        },
+        "teppan": {
+          "instruction": "Knoblauchzehe auf dem heißen Teppan mit Sesamöl bei hoher Hitze 1–2 Minuten unter Rühren anbraten, bis sie duften.",
+          "equipmentState": "Hohe Hitze, ständig rühren",
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "braten",
@@ -410,6 +432,11 @@
           "instruction": "Knoblauchzehe und Babyspinat, Karotte, Salatgurke, Shiitake oder Champignons und Sojasprossen auf der heißen Plancha-Grillplatte unter Wenden kräftig anbraten.",
           "durationMinutes": 6,
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "teppan": {
+          "instruction": "Knoblauchzehe und Babyspinat, Karotte, Salatgurke, Shiitake oder Champignons und Sojasprossen auf dem heißen Teppan unter Wenden kräftig anbraten.",
+          "durationMinutes": 6,
+          "equipmentState": "Teppan: hohe Hitze"
         }
       },
       "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
@@ -442,7 +469,23 @@
           "form": "Sushireis oder Rundkornreis"
         }
       ],
-      "alertText": "Alles ist verbunden. Jetzt anrichten."
+      "alertText": "Alles ist verbunden. Jetzt anrichten.",
+      "variants": {
+        "plancha": {
+          "instruction": "Gochujang mit Sesamöl, Sojasauce, Knoblauch und 2 EL Wasser zu einer Sauce verrühren.",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        },
+        "teppan": {
+          "instruction": "Gochujang mit Sesamöl, Sojasauce, Knoblauch und 2 EL Wasser zu einer Sauce verrühren.",
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "servieren",

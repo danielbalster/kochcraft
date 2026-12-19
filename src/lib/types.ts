@@ -178,6 +178,7 @@ export interface StepVariant {
   instruction: string;
   durationMinutes?: number;
   equipmentState?: string;
+  equipmentIds?: string[];
   tests?: StepTest[];
 }
 
@@ -196,6 +197,20 @@ export interface CookingStep {
   alertText?: string;
   nextHint?: string;
   tests?: StepTest[];
+}
+
+export interface FlowVariantStep extends CookingStep {
+  replacesStepIds?: string[];
+}
+
+export interface FlowVariant {
+  name?: string;
+  description?: string;
+  replacesEquipmentIds?: string[];
+  removeStepIds?: string[];
+  steps?: FlowVariantStep[];
+  phases?: Phase[];
+  totalMinutes?: number;
 }
 
 export interface Phase {
@@ -274,6 +289,7 @@ export interface Recipe {
   phases: Phase[];
   preparation: PreparationTask[];
   steps: CookingStep[];
+  flowVariants?: Record<string, FlowVariant>;
   compiler?: CompilerConfig;
 }
 
@@ -283,6 +299,7 @@ export interface RecipeIndex {
 
 export interface ResolvedStep extends CookingStep {
   variantEquipmentId?: string;
+  flowVariantEquipmentId?: string;
 }
 
 export interface IngredientCheck {

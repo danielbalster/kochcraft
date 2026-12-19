@@ -225,6 +225,14 @@
     {
       "id": "messbecher",
       "mandatory": true
+    },
+    {
+      "id": "teppan",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -369,7 +377,25 @@
           "id": "pfeffer"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Quesadillas belegen."
+      "alertText": "Alles erledigt. Weiter mit: Quesadillas belegen.",
+      "variants": {
+        "plancha": {
+          "instruction": "Öl in einer Plancha-Grillplatte erhitzen. Zwiebel und Knoblauch 2 Minuten andünsten. Paprika, Mais und Bohnen zugeben, mit Kreuzkümmel, Räucherpaprika, Salz und Pfeffer würzen und 5 Minuten unter Rühren anbraten.",
+          "equipmentState": "Mittlere Hitze",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        },
+        "teppan": {
+          "instruction": "Öl in einer Teppan erhitzen. Zwiebel und Knoblauch 2 Minuten andünsten. Paprika, Mais und Bohnen zugeben, mit Kreuzkümmel, Räucherpaprika, Salz und Pfeffer würzen und 5 Minuten unter Rühren anbraten.",
+          "equipmentState": "Mittlere Hitze",
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "belegen",
@@ -419,7 +445,21 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "variants": {
+        "teppan": {
+          "instruction": "Quesadillas auf dem vorgeheizten Teppan bei mittlerer Hitze je Seite 3–4 Minuten goldbraun backen, bis der Käse geschmolzen ist. Auf der großen Fläche mehrere gleichzeitig backen und warm halten.",
+          "equipmentIds": [
+            "teppan"
+          ]
+        },
+        "plancha": {
+          "instruction": "Quesadillas auf der vorgeheizten Plancha-Grillplatte bei mittlerer Hitze je Seite 3–4 Minuten goldbraun backen, bis der Käse geschmolzen ist. Auf der großen Fläche mehrere gleichzeitig backen und warm halten.",
+          "equipmentIds": [
+            "plancha"
+          ]
+        }
+      }
     },
     {
       "id": "servieren",

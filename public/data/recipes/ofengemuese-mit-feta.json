@@ -334,7 +334,10 @@
         "airfryer": {
           "instruction": "Gemüse in den Airfryer-Korb geben und bei 180 °C 32 Minuten garen. Nach der Hälfte der Zeit den Korb einmal schütteln.",
           "durationMinutes": 32,
-          "equipmentState": "Heißluftfritteuse: 180 °C"
+          "equipmentState": "Heißluftfritteuse: 180 °C",
+          "equipmentIds": [
+            "airfryer"
+          ]
         }
       },
       "alertText": "Gemüse ist goldbraun. Jetzt Feta dazugeben."
@@ -364,7 +367,10 @@
         "airfryer": {
           "instruction": "Feta über dem Gemüse verteilen und bei 180 °C weitere 8 Minuten überbacken, bis der Käse goldbraun ist.",
           "durationMinutes": 8,
-          "equipmentState": "Heißluftfritteuse: 180 °C"
+          "equipmentState": "Heißluftfritteuse: 180 °C",
+          "equipmentIds": [
+            "airfryer"
+          ]
         }
       },
       "alertText": "Fertig! Ofengemüse aus dem Ofen nehmen und servieren.",
@@ -377,5 +383,29 @@
         }
       ]
     }
-  ]
+  ],
+  "flowVariants": {
+    "airfryer": {
+      "name": "Heißluftfritteuse",
+      "description": "Garen und Überbacken im Korb statt im Backofen.",
+      "phases": [
+        {
+          "id": "garen",
+          "name": "Im Heißluftfritteusen-Korb garen",
+          "startMinute": 0,
+          "durationMinutes": 32
+        },
+        {
+          "id": "ueberbacken",
+          "name": "Feta im Korb überbacken",
+          "startMinute": 32,
+          "durationMinutes": 8
+        }
+      ],
+      "totalMinutes": 40,
+      "replacesEquipmentIds": [
+        "backblech"
+      ]
+    }
+  }
 }

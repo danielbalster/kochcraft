@@ -314,17 +314,84 @@ export function getMandatoryEquipmentIds(recipe: Recipe): string[] {
   return recipe.equipment.filter((item) => item.mandatory).map((item) => item.id);
 }
 
-export function getSelectedEquipment(recipe: Recipe, stored?: string[]): string[] {
-  if (!stored) return getMandatoryEquipmentIds(recipe);
+export function equipmentReplacements(
+  catalog: EquipmentItem[],
+  selected: string[],
+): Map<string, string> {
+  const selectedSet = new Set(selected);
+  const byId = new Map(catalog.map((item) => [item.id, item]));
+  const replacements = new Map<string, string>();
+  for (const id of selected) {
+    const item = byId.get(id);
+    if (!item?.replacesIds) continue;
+    for (const replacedId of item.replacesIds) {
+      if (replacedId === id || !selectedSet.has(replacedId)) continue;
+      if (!replacements.has(replacedId)) replacements.set(replacedId, id);
+    }
+  }
+  for (const [replacedId, replacerId] of Array.from(replacements)) {
+    if (replacements.has(replacerId)) replacements.delete(replacedId);
+  }
+  return replacements;
+}
+
+export function recipeEquipmentReplacements(
+  recipe: Recipe,
+  catalog: EquipmentItem[],
+  selected: string[],
+): Map<string, string> {
+  const replacements = equipmentReplacements(catalog, selected);
+  for (const [key, variant] of Object.entries(recipe.flowVariants ?? {})) {
+    if (!selected.includes(key)) continue;
+    for (const replacedId of variant.replacesEquipmentIds ?? []) {
+      if (replacedId === key || !selected.includes(replacedId)) continue;
+      if (!replacements.has(replacedId) && !replacements.has(key)) {
+        replacements.set(replacedId, key);
+      }
+    }
+  }
+  return replacements;
+}
+
+export function getSelectedEquipment(
+  recipe: Recipe,
+  stored?: string[],
+  catalog: EquipmentItem[] = [],
+): string[] {
   const mandatory = getMandatoryEquipmentIds(recipe);
-  return Array.from(new Set([...mandatory, ...stored]));
+  const base = stored ? Array.from(new Set([...mandatory, ...stored])) : mandatory;
+  if (catalog.length === 0) return base;
+  const replacements = recipeEquipmentReplacements(recipe, catalog, base);
+  if (replacements.size === 0) return base;
+  return base.filter((id) => !replacements.has(id));
 }
 
 export function equipmentName(catalog: EquipmentItem[], id: string): string {
   return catalog.find((item) => item.id === id)?.name ?? id;
 }
 
-export function resolveStep(step: CookingStep, equipmentIds: string[]): ResolvedStep {
+function substituteEquipmentIds(
+  equipmentIds: string[] | undefined,
+  toolId: string,
+  catalog: EquipmentItem[],
+): string[] | undefined {
+  if (!equipmentIds) return undefined;
+  const tool = catalog.find((item) => item.id === toolId);
+  const replaced = new Set(tool?.replacesIds ?? []);
+  if (replaced.size === 0) return equipmentIds;
+  const result: string[] = [];
+  for (const id of equipmentIds) {
+    const next = replaced.has(id) ? toolId : id;
+    if (!result.includes(next)) result.push(next);
+  }
+  return result;
+}
+
+export function resolveStep(
+  step: CookingStep,
+  equipmentIds: string[],
+  catalog: EquipmentItem[] = [],
+): ResolvedStep {
   if (step.variants) {
     const variantKey = Object.keys(step.variants).find((key) => equipmentIds.includes(key));
     if (variantKey) {
@@ -334,6 +401,8 @@ export function resolveStep(step: CookingStep, equipmentIds: string[]): Resolved
         instruction: variant.instruction,
         durationMinutes: variant.durationMinutes ?? step.durationMinutes,
         equipmentState: variant.equipmentState ?? step.equipmentState,
+        equipmentIds:
+          variant.equipmentIds ?? substituteEquipmentIds(step.equipmentIds, variantKey, catalog),
         tests: variant.tests ?? step.tests,
         variantEquipmentId: variantKey,
       };
@@ -342,19 +411,101 @@ export function resolveStep(step: CookingStep, equipmentIds: string[]): Resolved
   return { ...step };
 }
 
+export function activeFlowVariant(recipe: Recipe, equipmentIds: string[]): string | undefined {
+  if (!recipe.flowVariants) return undefined;
+  return Object.keys(recipe.flowVariants).find((key) => equipmentIds.includes(key));
+}
+
+export function resolveRecipePhases(recipe: Recipe, equipmentIds: string[] = []): Phase[] {
+  const key = activeFlowVariant(recipe, equipmentIds);
+  const variant = key ? recipe.flowVariants?.[key] : undefined;
+  return variant?.phases ?? recipe.phases;
+}
+
+export function resolveRecipeTotalMinutes(recipe: Recipe, equipmentIds: string[] = []): number {
+  const key = activeFlowVariant(recipe, equipmentIds);
+  const variant = key ? recipe.flowVariants?.[key] : undefined;
+  return variant?.totalMinutes ?? recipe.totalMinutes;
+}
+
+export function resolveRecipeSteps(
+  recipe: Recipe,
+  equipmentIds: string[] = [],
+  catalog: EquipmentItem[] = [],
+): ResolvedStep[] {
+  const flowKey = activeFlowVariant(recipe, equipmentIds);
+  const flowVariant = flowKey ? recipe.flowVariants?.[flowKey] : undefined;
+  if (!flowKey || !flowVariant) {
+    return recipe.steps.map((step) => resolveStep(step, equipmentIds, catalog));
+  }
+
+  const flowSteps = flowVariant.steps ?? [];
+  const removed = new Set(variantRemovedStepIds(recipe, flowKey));
+  const baseIndex = new Map(recipe.steps.map((step, index) => [step.id, index]));
+  const insertAt = new Map<number, typeof flowSteps>();
+  for (const step of flowSteps) {
+    const replacedIndexes = (step.replacesStepIds ?? [])
+      .map((id) => baseIndex.get(id))
+      .filter((index): index is number => index !== undefined);
+    let anchor: number;
+    if (replacedIndexes.length > 0) {
+      anchor = Math.min(...replacedIndexes);
+    } else {
+      let lastPhaseIndex = -1;
+      recipe.steps.forEach((base, index) => {
+        if (base.phaseId === step.phaseId) lastPhaseIndex = index;
+      });
+      anchor = lastPhaseIndex >= 0 ? lastPhaseIndex + 1 : recipe.steps.length;
+    }
+    const bucket = insertAt.get(anchor) ?? [];
+    bucket.push(step);
+    insertAt.set(anchor, bucket);
+  }
+
+  const steps: ResolvedStep[] = [];
+  const pushFlowStep = (flowStep: (typeof flowSteps)[number]) => {
+    const { replacesStepIds: _replaces, variants: _variants, ...rest } = flowStep;
+    steps.push({
+      ...rest,
+      equipmentIds: substituteEquipmentIds(rest.equipmentIds, flowKey, catalog),
+      variantEquipmentId: flowKey,
+      flowVariantEquipmentId: flowKey,
+    });
+  };
+  for (let index = 0; index <= recipe.steps.length; index += 1) {
+    for (const flowStep of insertAt.get(index) ?? []) pushFlowStep(flowStep);
+    if (index === recipe.steps.length) break;
+    const base = recipe.steps[index];
+    if (removed.has(base.id)) continue;
+    steps.push(resolveStep(base, equipmentIds, catalog));
+  }
+  return steps;
+}
+
+function variantRemovedStepIds(recipe: Recipe, flowKey: string): string[] {
+  const flowVariant = recipe.flowVariants?.[flowKey];
+  if (!flowVariant) return [];
+  const removed = new Set(flowVariant.removeStepIds ?? []);
+  for (const step of flowVariant.steps ?? []) {
+    for (const id of step.replacesStepIds ?? []) removed.add(id);
+  }
+  return Array.from(removed);
+}
+
 export function stepStartOffsets(
   recipe: Recipe,
   equipmentIds?: string[],
+  catalog: EquipmentItem[] = [],
 ): Map<string, number> {
   const selected = equipmentIds ?? getMandatoryEquipmentIds(recipe);
   const offsets = new Map<string, number>();
   const phaseCursors = new Map<string, number>();
-  for (const phase of recipe.phases) phaseCursors.set(phase.id, phase.startMinute);
+  const phases = resolveRecipePhases(recipe, selected);
+  for (const phase of phases) phaseCursors.set(phase.id, phase.startMinute);
   let fallbackCursor = 0;
-  for (const step of recipe.steps) {
-    const resolved = resolveStep(step, selected);
-    const duration = resolved.durationMinutes ?? 0;
-    const phase = recipe.phases.find((entry) => entry.id === step.phaseId);
+  for (const step of resolveRecipeSteps(recipe, selected, catalog)) {
+    const duration = step.durationMinutes ?? 0;
+    const phase = phases.find((entry) => entry.id === step.phaseId);
     let startOffset = 0;
     if (phase) {
       const cursor = Math.max(phase.startMinute, phaseCursors.get(phase.id) ?? phase.startMinute);
@@ -393,11 +544,13 @@ export function layoutPhaseLanes(phases: Phase[]): { lanes: PhaseLane[]; laneCou
 }
 
 export function recipeHasVariants(recipe: Recipe): boolean {
+  if (recipe.flowVariants && Object.keys(recipe.flowVariants).length > 0) return true;
   return recipe.steps.some((step) => step.variants && Object.keys(step.variants).length > 0);
 }
 
 export function variantEquipmentIds(recipe: Recipe): string[] {
   const ids = new Set<string>();
+  for (const key of Object.keys(recipe.flowVariants ?? {})) ids.add(key);
   for (const step of recipe.steps) {
     if (step.variants) {
       Object.keys(step.variants).forEach((key) => ids.add(key));
@@ -412,6 +565,14 @@ export function recipeEquipmentIds(recipe: Recipe): string[] {
   for (const id of variantEquipmentIds(recipe)) ids.add(id);
   for (const step of recipe.steps) {
     for (const id of step.equipmentIds ?? []) ids.add(id);
+    for (const variant of Object.values(step.variants ?? {})) {
+      for (const id of variant.equipmentIds ?? []) ids.add(id);
+    }
+  }
+  for (const flowVariant of Object.values(recipe.flowVariants ?? {})) {
+    for (const step of flowVariant.steps ?? []) {
+      for (const id of step.equipmentIds ?? []) ids.add(id);
+    }
   }
   for (const task of recipe.preparation) {
     for (const id of task.equipmentIds ?? []) ids.add(id);

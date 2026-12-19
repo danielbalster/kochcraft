@@ -347,7 +347,17 @@
           "form": "Öl"
         }
       ],
-      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha-Grillplatte mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+          "equipmentState": "Mittlere bis hohe Hitze",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "garen",

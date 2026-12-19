@@ -116,6 +116,14 @@
     {
       "id": "herd",
       "mandatory": true
+    },
+    {
+      "id": "gasgrill",
+      "mandatory": false
+    },
+    {
+      "id": "holzkohlegrill",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -234,7 +242,169 @@
           "form": "nach Bedarf"
         }
       ],
-      "alertText": "Fertig! Thüringer Rostbratwurst heiß servieren."
+      "alertText": "Fertig! Thüringer Rostbratwurst heiß servieren.",
+      "variants": {
+        "gasgrill": {
+          "instruction": "Bratwürste vom Gasgrill nehmen, nach Bedarf mit Salz und Pfeffer würzen und mit Senf, Brot oder Kartoffelsalat servieren.",
+          "equipmentIds": [
+            "gasgrill"
+          ]
+        },
+        "holzkohlegrill": {
+          "instruction": "Bratwürste vom Holzkohlegrill nehmen, nach Bedarf mit Salz und Pfeffer würzen und mit Senf, Brot oder Kartoffelsalat servieren.",
+          "equipmentIds": [
+            "holzkohlegrill"
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "flowVariants": {
+    "gasgrill": {
+      "name": "Gasgrill",
+      "description": "Bratwürste direkt auf dem Grill statt in der Pfanne braten.",
+      "steps": [
+        {
+          "id": "gasgrill-vorheizen",
+          "phaseId": "braten",
+          "title": "Gasgrill vorheizen",
+          "instruction": "Gasgrill auf mittlere Hitze vorheizen und die Roste mit etwas Öl einstreichen.",
+          "durationMinutes": 3,
+          "equipmentIds": [
+            "gasgrill"
+          ],
+          "equipmentState": "Gasgrill: mittlere Hitze",
+          "ingredients": [
+            {
+              "id": "oel",
+              "form": "auf die Roste"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen"
+          ],
+          "alertText": "Der Grill ist heiß. Jetzt die Bratwürste auflegen."
+        },
+        {
+          "id": "gasgrill-braten",
+          "phaseId": "braten",
+          "title": "Rostbratwurst auf dem Gasgrill braten",
+          "instruction": "Bratwürste bei mittlerer Hitze auf den Rosten von allen Seiten etwa 15–17 Minuten goldbraun und durchgegart grillen, dabei mehrfach wenden. Zwiebelringe optional in einer Grillpfanne mitrösten.",
+          "durationMinutes": 17,
+          "equipmentIds": [
+            "gasgrill"
+          ],
+          "equipmentState": "Gasgrill: mittlere Hitze",
+          "ingredients": [
+            {
+              "id": "bratwurst",
+              "form": "goldbraun gebraten"
+            },
+            {
+              "id": "zwiebel",
+              "form": "optional geröstet"
+            }
+          ],
+          "replacesStepIds": [
+            "bratwurst-braten"
+          ],
+          "alertText": "Bratwürste sind durchgegart. Jetzt mit Senf servieren."
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 8
+        },
+        {
+          "id": "braten",
+          "name": "Braten auf dem Gasgrill",
+          "startMinute": 8,
+          "durationMinutes": 20
+        },
+        {
+          "id": "fertig",
+          "name": "Fertig",
+          "startMinute": 28,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 30
+    },
+    "holzkohlegrill": {
+      "name": "Holzkohlegrill",
+      "description": "Bratwürste direkt auf dem Grill statt in der Pfanne braten.",
+      "steps": [
+        {
+          "id": "holzkohlegrill-vorheizen",
+          "phaseId": "braten",
+          "title": "Holzkohlegrill vorheizen",
+          "instruction": "Holzkohlegrill auf mittlere Hitze vorheizen und die Roste mit etwas Öl einstreichen.",
+          "durationMinutes": 10,
+          "equipmentIds": [
+            "holzkohlegrill"
+          ],
+          "equipmentState": "Holzkohlegrill: mittlere Hitze",
+          "ingredients": [
+            {
+              "id": "oel",
+              "form": "auf die Roste"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen"
+          ],
+          "alertText": "Der Grill ist heiß. Jetzt die Bratwürste auflegen."
+        },
+        {
+          "id": "holzkohlegrill-braten",
+          "phaseId": "braten",
+          "title": "Rostbratwurst auf dem Holzkohlegrill braten",
+          "instruction": "Bratwürste bei mittlerer Hitze auf den Rosten von allen Seiten etwa 15–17 Minuten goldbraun und durchgegart grillen, dabei mehrfach wenden. Zwiebelringe optional in einer Grillpfanne mitrösten.",
+          "durationMinutes": 17,
+          "equipmentIds": [
+            "holzkohlegrill"
+          ],
+          "equipmentState": "Holzkohlegrill: mittlere Hitze",
+          "ingredients": [
+            {
+              "id": "bratwurst",
+              "form": "goldbraun gebraten"
+            },
+            {
+              "id": "zwiebel",
+              "form": "optional geröstet"
+            }
+          ],
+          "replacesStepIds": [
+            "bratwurst-braten"
+          ],
+          "alertText": "Bratwürste sind durchgegart. Jetzt mit Senf servieren."
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 8
+        },
+        {
+          "id": "braten",
+          "name": "Braten auf dem Holzkohlegrill",
+          "startMinute": 8,
+          "durationMinutes": 27
+        },
+        {
+          "id": "fertig",
+          "name": "Fertig",
+          "startMinute": 35,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 40
+    }
+  }
 }

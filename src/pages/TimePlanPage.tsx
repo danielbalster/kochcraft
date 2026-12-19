@@ -18,7 +18,13 @@ import {
   flowPhasesWithLead,
   leadTimeTasks,
 } from '../lib/prepRequirements';
-import { formatMinutes, getSelectedEquipment } from '../lib/recipes';
+import {
+  formatMinutes,
+  getSelectedEquipment,
+  resolveRecipePhases,
+  resolveRecipeSteps,
+  resolveRecipeTotalMinutes,
+} from '../lib/recipes';
 import type { AssistantScenario } from '../lib/types';
 import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
@@ -38,7 +44,7 @@ export function TimePlanPage() {
     return {
       recipeId: recipe.id,
       portions,
-      equipmentIds: getSelectedEquipment(recipe, state.equipment),
+      equipmentIds: getSelectedEquipment(recipe, state.equipment, catalogData?.equipment ?? []),
       compilerSelection: state.compilerSelection ?? {},
       includedSubRecipes: state.includedSubRecipes ?? [],
       ingredientChecks: state.ingredients ?? {},
@@ -52,6 +58,7 @@ export function TimePlanPage() {
     state.includedSubRecipes,
     state.ingredients,
     timelineCount,
+    catalogData,
   ]);
   const plan = useMemo(() => {
     if (!recipe || !catalogData || !scenario || timelineCount === 0) return null;
@@ -86,13 +93,16 @@ export function TimePlanPage() {
   }
 
   const catalog = catalogData.equipment;
-  const selectedEquipment = getSelectedEquipment(recipe, state.equipment);
+  const selectedEquipment = getSelectedEquipment(recipe, state.equipment, catalog);
   const leadTimeMinutes = effectiveLeadTimeMinutes(recipe, catalog, selectedEquipment);
-  const startBefore = leadTimeMinutes + recipe.totalMinutes;
+  const totalMinutes = resolveRecipeTotalMinutes(recipe, selectedEquipment);
+  const startBefore = leadTimeMinutes + totalMinutes;
   const leadTasks = leadTimeTasks(recipe, catalog, selectedEquipment);
-  const flow = flowPhasesWithLead(recipe, leadTasks, leadTimeMinutes, selectedEquipment);
-  const phaseNames = new Map(recipe.phases.map((phase) => [phase.id, phase.name]));
-  const stepTitles = new Map(recipe.steps.map((step) => [step.id, step.title]));
+  const flow = flowPhasesWithLead(recipe, leadTasks, leadTimeMinutes, selectedEquipment, catalog);
+  const phases = resolveRecipePhases(recipe, selectedEquipment);
+  const resolvedSteps = resolveRecipeSteps(recipe, selectedEquipment, catalog);
+  const phaseNames = new Map(phases.map((phase) => [phase.id, phase.name]));
+  const stepTitles = new Map(resolvedSteps.map((step) => [step.id, step.title]));
   const leadTaskLabel = (task: (typeof leadTasks)[number]) => {
     const targetTitle = task.beforeStepId ? stepTitles.get(task.beforeStepId) : undefined;
     const target = targetTitle ? ` vor „${targetTitle}“` : '';
@@ -146,7 +156,7 @@ export function TimePlanPage() {
       <section className="stat-grid" aria-label="Zeitübersicht">
         <article className="stat-card stat-card-accent">
           <span className="stat-label">Gesamtzeit</span>
-          <strong>{formatMinutes(recipe.totalMinutes)}</strong>
+          <strong>{formatMinutes(totalMinutes)}</strong>
           <span className="stat-hint">aktive Kochzeit</span>
         </article>
         <article className="stat-card">

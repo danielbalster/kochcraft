@@ -175,6 +175,10 @@
     {
       "id": "schuessel",
       "mandatory": false
+    },
+    {
+      "id": "teppan",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -311,18 +315,6 @@
           "form": "Zwiebel"
         }
       ],
-      "variants": {
-        "plancha": {
-          "instruction": "Kartoffeln, Ei und Mehl auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
-          "durationMinutes": 14,
-          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
-        },
-        "airfryer": {
-          "instruction": "Kartoffeln, Ei und Mehl im Korb der Heißluftfritteuse bei 190 °C 16 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
-          "durationMinutes": 16,
-          "equipmentState": "Heißluftfritteuse: 190 °C"
-        }
-      },
       "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
       "tests": [
         {
@@ -359,5 +351,219 @@
       ],
       "alertText": "Fertig! Sofort servieren."
     }
-  ]
+  ],
+  "flowVariants": {
+    "plancha": {
+      "name": "Plancha-Grillplatte",
+      "description": "Große, wärmespeichernde Fläche für mehrere Puffer gleichzeitig.",
+      "steps": [
+        {
+          "id": "plancha-garen",
+          "phaseId": "fertig",
+          "title": "Kartoffelpuffer auf der Plancha ausbacken",
+          "instruction": "Plancha-Grillplatte auf mittlerer bis hoher Hitze etwa 5 Minuten vorheizen und dünn mit Öl ausstreichen. Teig zu flachen Puffern in größerer Zahl nebeneinander setzen und dank der wärmespeichernden Fläche bei gleichmäßiger Hitze von beiden Seiten etwa 3–4 Minuten goldbraun und knusprig backen. Auf Küchenpapier kurz abtropfen lassen.",
+          "durationMinutes": 15,
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ],
+          "equipmentState": "Plancha: mittlere bis hohe Hitze, gut vorgeheizt",
+          "ingredients": [
+            {
+              "id": "kartoffeln",
+              "form": "Kartoffeln"
+            },
+            {
+              "id": "ei",
+              "form": "Ei"
+            },
+            {
+              "id": "mehl",
+              "form": "Mehl"
+            },
+            {
+              "id": "zwiebel",
+              "form": "Zwiebel"
+            }
+          ],
+          "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Oberfläche und Rand sind goldbraun und knusprig."
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen",
+            "garen"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Zubereiten auf der Plancha",
+          "startMinute": 10,
+          "durationMinutes": 15
+        },
+        {
+          "id": "anrichten",
+          "name": "Anrichten",
+          "startMinute": 25,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 28
+    },
+    "teppan": {
+      "name": "Teppan (Teppanyaki-Grillplatte)",
+      "description": "Große, heiße Metallplatte für viele Puffer auf einmal.",
+      "steps": [
+        {
+          "id": "teppan-garen",
+          "phaseId": "fertig",
+          "title": "Kartoffelpuffer auf dem Teppan ausbacken",
+          "instruction": "Teppan auf mittlerer bis hoher Hitze etwa 5 Minuten vorheizen und dünn mit Öl ausstreichen. Teig zu flachen Puffern auf der großen Fläche setzen und bei gleichmäßiger Hitze von beiden Seiten etwa 3–4 Minuten goldbraun und knusprig backen. Auf Küchenpapier kurz abtropfen lassen.",
+          "durationMinutes": 15,
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ],
+          "equipmentState": "Teppan: mittlere bis hohe Hitze, vorgeheizt",
+          "ingredients": [
+            {
+              "id": "kartoffeln",
+              "form": "Kartoffeln"
+            },
+            {
+              "id": "ei",
+              "form": "Ei"
+            },
+            {
+              "id": "mehl",
+              "form": "Mehl"
+            },
+            {
+              "id": "zwiebel",
+              "form": "Zwiebel"
+            }
+          ],
+          "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Oberfläche und Rand sind goldbraun und knusprig."
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen",
+            "garen"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Zubereiten auf dem Teppan",
+          "startMinute": 10,
+          "durationMinutes": 15
+        },
+        {
+          "id": "anrichten",
+          "name": "Anrichten",
+          "startMinute": 25,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 28
+    },
+    "airfryer": {
+      "name": "Heißluftfritteuse",
+      "steps": [
+        {
+          "id": "airfryer-garen",
+          "phaseId": "fertig",
+          "title": "Kartoffelpuffer in der Heißluftfritteuse garen",
+          "instruction": "Teig zu flachen Puffern formen und in den Korb der Heißluftfritteuse legen. Bei 190 °C 16 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden, bis die Puffer außen goldbraun und knusprig sind.",
+          "durationMinutes": 16,
+          "equipmentIds": [
+            "airfryer"
+          ],
+          "equipmentState": "Heißluftfritteuse: 190 °C",
+          "ingredients": [
+            {
+              "id": "kartoffeln",
+              "form": "Kartoffeln"
+            },
+            {
+              "id": "ei",
+              "form": "Ei"
+            },
+            {
+              "id": "mehl",
+              "form": "Mehl"
+            },
+            {
+              "id": "zwiebel",
+              "form": "Zwiebel"
+            }
+          ],
+          "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Oberfläche und Rand sind goldbraun und knusprig."
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen",
+            "garen"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Zubereiten in der Heißluftfritteuse",
+          "startMinute": 10,
+          "durationMinutes": 16
+        },
+        {
+          "id": "anrichten",
+          "name": "Anrichten",
+          "startMinute": 26,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 29,
+      "replacesEquipmentIds": [
+        "pfanne",
+        "herd"
+      ]
+    }
+  }
 }

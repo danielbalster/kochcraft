@@ -1,6 +1,12 @@
 import { compileRecipe, hasCompiler, isCompilerSelectionReady, resolveCompilerSelection } from './foodCompiler.ts';
 import { preparationChecklist } from './prepRequirements.ts';
-import { getSelectedEquipment, normalizeText, resolveStep, stepStartOffsets } from './recipes.ts';
+import {
+  getSelectedEquipment,
+  normalizeText,
+  resolveRecipePhases,
+  resolveRecipeSteps,
+  stepStartOffsets,
+} from './recipes.ts';
 import { resolveSubRecipes } from './subRecipes.ts';
 import type {
   AssistantHandoff,
@@ -558,8 +564,9 @@ function buildTasks(
   tasks: AssistantTask[];
   finalPhaseId?: string;
   lastStepId?: string;
+  phases: Recipe['phases'];
 } {
-  const selectedEquipment = getSelectedEquipment(recipe, scenario.equipmentIds);
+  const selectedEquipment = getSelectedEquipment(recipe, scenario.equipmentIds, catalog);
   const checklist = preparationChecklist(recipe, catalog, selectedEquipment);
   const tasks: AssistantTask[] = [];
 
@@ -609,10 +616,12 @@ function buildTasks(
     });
   }
 
-  const stepOffsets = stepStartOffsets(recipe, selectedEquipment);
+  const resolvedSteps = resolveRecipeSteps(recipe, selectedEquipment, catalog);
+  const phases = resolveRecipePhases(recipe, selectedEquipment);
+  const stepOffsets = stepStartOffsets(recipe, selectedEquipment, catalog);
 
-  for (const step of recipe.steps) {
-    const resolved = resolveStep(step, selectedEquipment);
+  for (const resolved of resolvedSteps) {
+    const step = resolved;
     const startOffset = stepOffsets.get(step.id) ?? 0;
     const ingredientForms: Record<string, string> = {};
     for (const ingredient of step.ingredients ?? []) {
@@ -642,11 +651,11 @@ function buildTasks(
   }
 
   const finalPhaseId =
-    recipe.phases.length > 1
-      ? recipe.phases[recipe.phases.length - 1].id
+    phases.length > 1
+      ? phases[phases.length - 1].id
       : undefined;
-  const lastStepId = recipe.steps.length > 0 ? `step:${recipe.steps[recipe.steps.length - 1].id}` : undefined;
-  return { tasks, finalPhaseId, lastStepId };
+  const lastStepId = resolvedSteps.length > 0 ? `step:${resolvedSteps[resolvedSteps.length - 1].id}` : undefined;
+  return { tasks, finalPhaseId, lastStepId, phases };
 }
 
 export function buildAssistantPlan(input: BuildAssistantPlanInput): AssistantPlan {
@@ -657,14 +666,14 @@ export function buildAssistantPlan(input: BuildAssistantPlanInput): AssistantPla
     recipeId: recipe.id,
     assistantCount,
   };
-  const { tasks, finalPhaseId, lastStepId } = buildTasks(
+  const { tasks, finalPhaseId, lastStepId, phases } = buildTasks(
     recipe,
     catalog,
     normalizedScenario,
     processings,
   );
-  const phaseNames = new Map(recipe.phases.map((phase) => [phase.id, phase.name]));
-  const finalPhaseNameMatch = recipe.phases.length > 1 && /(fertig|servier|anricht)/i.test(recipe.phases[recipe.phases.length - 1].name);
+  const phaseNames = new Map(phases.map((phase) => [phase.id, phase.name]));
+  const finalPhaseNameMatch = phases.length > 1 && /(fertig|servier|anricht)/i.test(phases[phases.length - 1].name);
 
   const chefTasks: AssistantTask[] = [];
   const buckets = new Map<TaskCategory, AssistantTask[]>();
@@ -677,7 +686,7 @@ export function buildAssistantPlan(input: BuildAssistantPlanInput): AssistantPla
       task.kind === 'step' &&
       (task.phaseId
         ? (finalPhaseId !== undefined && task.phaseId === finalPhaseId) ||
-          (finalPhaseNameMatch && task.phaseId === recipe.phases[recipe.phases.length - 1].id)
+          (finalPhaseNameMatch && task.phaseId === phases[phases.length - 1].id)
         : task.id === lastStepId);
     if (isFinalStep && !/(vorbereit)/i.test(phaseName)) {
       finalTaskIds.add(task.id);

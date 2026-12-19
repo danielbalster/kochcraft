@@ -272,7 +272,8 @@
       "hygiene": "Deckel und Griffe nach Kontakt mit rohen Lebensmitteln mit heißem Wasser und Spülmittel reinigen. Töpfe nicht über Nacht mit Speiseresten stehen lassen.",
       "similarIds": [
         "pfanne",
-        "campinggeschirr"
+        "campinggeschirr",
+        "kuechenmaschine"
       ],
       "processingIds": [
         "gekocht",
@@ -300,7 +301,8 @@
       "similarIds": [
         "topf",
         "campinggeschirr",
-        "plancha"
+        "plancha",
+        "teppan"
       ],
       "processingIds": [
         "angebraten",
@@ -394,11 +396,13 @@
       "id": "plancha",
       "name": "Plancha-Grillplatte",
       "category": "Kochen",
-      "description": "Schwere Grillplatte für kräftige Röstaromen.",
-      "usage": "Zum scharfen Anbraten von Gemüse, Fleisch, Fisch und Tortillas; vorheizen für gleichmäßige Hitze.",
+      "description": "Schwere, wärmespeichernde Grillplatte für kräftige Röstaromen und große Auflagen.",
+      "usage": "Zum scharfen Anbraten von Gemüse, Fleisch, Fisch, Pfannkuchen, Kartoffelpuffern und Tortillas; vorheizen für gleichmäßige, anhaltende Hitze und große Flächen nutzen.",
       "hygiene": "Nach rohem Fleisch oder Fisch sofort heiß reinigen und Fettreste entfernen; vor dem nächsten Garen vollständig erhitzen.",
       "similarIds": [
-        "pfanne"
+        "pfanne",
+        "teppan",
+        "gasgrill"
       ],
       "replacesIds": [
         "pfanne"
@@ -412,6 +416,88 @@
         "teilen"
       ],
       "heatUpMinutes": 10
+    },
+    {
+      "id": "teppan",
+      "name": "Teppan (Teppanyaki-Grillplatte)",
+      "category": "Kochen",
+      "description": "Heiße, wärmespeichernde Metallplatte für Teppanyaki und scharfes Anbraten.",
+      "usage": "Für Pfannkuchen, Kartoffelpuffer, Tortillas, Gemüse, Fleisch, Fisch und gebratenen Reis; vorheizen und auf großer Fläche bei hoher Hitze arbeiten.",
+      "hygiene": "Nach rohem Fleisch oder Fisch die heiße Platte sofort mit einem Schaber reinigen und Fettreste entfernen; vor dem nächsten Garen vollständig erhitzen und die Auffangrinne leeren.",
+      "similarIds": [
+        "plancha",
+        "pfanne",
+        "gasgrill"
+      ],
+      "replacesIds": [
+        "pfanne"
+      ],
+      "processingIds": [
+        "gegrillt",
+        "angebraten",
+        "gedünstet",
+        "erhitzen",
+        "vorheizen",
+        "wenden",
+        "teilen",
+        "mischen",
+        "verruehren"
+      ],
+      "heatUpMinutes": 10
+    },
+    {
+      "id": "gasgrill",
+      "name": "Gasgrill",
+      "category": "Kochen",
+      "description": "Gasbetriebener Grill mit regelbarer direkter und indirekter Hitze.",
+      "usage": "Für Steaks, Würste, Fisch, Gemüse und Grillgerichte; direkte Hitze zum scharfen Anbraten, geschlossener Deckel für indirektes Garen.",
+      "hygiene": "Fettauffangschale und Grillroste nach jedem Gebrauch heiß reinigen und Fettreste entfernen. Vor dem Grillen mit rohem Fleisch oder Fisch die Roste vollständig durchheizen und danach gründlich säubern; Gasflasche nur im Freien und gut belüftet betreiben.",
+      "similarIds": [
+        "holzkohlegrill",
+        "plancha",
+        "teppan"
+      ],
+      "processingIds": [
+        "gegrillt",
+        "angebraten",
+        "gedünstet",
+        "geschmort",
+        "erhitzen",
+        "vorheizen",
+        "wenden",
+        "teilen"
+      ],
+      "heatUpMinutes": 10,
+      "replacesIds": [
+        "pfanne"
+      ]
+    },
+    {
+      "id": "holzkohlegrill",
+      "name": "Holzkohlegrill",
+      "category": "Kochen",
+      "description": "Klassischer Grill mit Holzkohle für kräftige Rauch- und Röstaromen.",
+      "usage": "Für Steaks, Würste, Fisch und Gemüse; direkte Glut für scharfes Anbraten, indirekte Zone für längeres Garen mit Deckel.",
+      "hygiene": "Holzkohle vollständig durchglühen lassen und Grillroste nach Gebrauch bei starker Hitze abbürsten. Rohes Fleisch und Fisch getrennt handhaben, Auffangschale leeren und Asche erst vollständig abgekühlt entsorgen; nur im Freien und mit Abstand zu brennbaren Materialien grillen.",
+      "similarIds": [
+        "gasgrill",
+        "plancha",
+        "teppan"
+      ],
+      "processingIds": [
+        "gegrillt",
+        "angebraten",
+        "gedünstet",
+        "geschmort",
+        "erhitzen",
+        "vorheizen",
+        "wenden",
+        "teilen"
+      ],
+      "heatUpMinutes": 20,
+      "replacesIds": [
+        "pfanne"
+      ]
     },
     {
       "id": "backofen",
@@ -455,16 +541,18 @@
       "id": "airfryer",
       "name": "Heißluftfritteuse",
       "category": "Backen",
-      "description": "Kompakte Heißluftfritteuse mit Umluft und Korb.",
-      "usage": "Für knusprige Häppchen, Gemüse, Kartoffeln und kleine Portionen, die mit wenig Öl gegart werden.",
+      "description": "Kompakte Heißluftfritteuse mit Umluft und Korb für knusprige kleine und mittlere Portionen.",
+      "usage": "Für knusprige Häppchen, Ofengemüse, Kartoffeln, Aufläufe und kleine Portionen, die mit wenig Öl gegart werden; ersetzt für geeignete Gerichte den Backofen und die Fritteuse.",
       "hygiene": "Frittierkorb und Auffangschale nach jedem Gebrauch mit heißem Wasser und Spülmittel reinigen und Fettreste nicht stehen lassen.",
       "similarIds": [
         "backofen",
+        "backblech",
         "mikrowelle",
         "fritteuse"
       ],
       "replacesIds": [
-        "fritteuse"
+        "fritteuse",
+        "backofen"
       ],
       "processingIds": [
         "gebacken",
@@ -498,8 +586,8 @@
       "id": "kuechenmaschine",
       "name": "Küchenmaschine mit Kochfunktion",
       "category": "Multifunktion",
-      "description": "Vielseitige Küchenmaschine mit Rühr- und Kochfunktion.",
-      "usage": "Zum Kneten, Rühren, Mixen und kontrollierten Erhitzen von Teigen, Saucen und Suppen.",
+      "description": "Moderne Küchenmaschine mit Waage, Rührwerk, Mixer und Kochfunktion.",
+      "usage": "Zum Wiegen, Zerkleinern, Kneten, Rühren, Mixen und kontrollierten Erhitzen in einem Behälter; ersetzt für geeignete Gerichte Mixer, Pürierstab, Topf und Herd und fasst mehrere Arbeitsschritte zusammen.",
       "hygiene": "Knethaken, Schüssel und Deckel nach Kontakt mit rohen Zutaten heiß reinigen; Dichtungen und Rillen auf Rückstände prüfen.",
       "similarIds": [
         "dampfgarer",
@@ -511,9 +599,14 @@
       ],
       "replacesIds": [
         "mixer",
-        "stabmixer"
+        "stabmixer",
+        "topf",
+        "herd"
       ],
       "processingIds": [
+        "wiegen",
+        "abwiegen",
+        "abmessen",
         "kneten",
         "mixen",
         "mischen",

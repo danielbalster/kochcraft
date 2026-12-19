@@ -11,7 +11,7 @@ Kochcraft ships a broad, German-language recipe collection that spans twelve reg
 - Keep every cuisine category at roughly three quarters vegetarian recipes and one quarter fish or meat recipes.
 - Offer replacement alternatives for fish and meat whenever a dish can be prepared without them.
 - Dedicate a distinct section to bread baking with a Food Compiler base recipe and varied bread recipes.
-- Consider air fryer, multifunction kitchen machine with cooking function, steamer, sous-vide and plancha in equipment lists and optional step variants.
+- Consider air fryer, multifunction kitchen machine with cooking function, steamer, sous-vide, plancha, teppan, gas grill and charcoal grill in equipment lists, optional step variants and recipe flow variants.
 - Keep all brand names out of recipe content and the equipment catalog.
 - Use ingredients that can be bought in Germany and expand pepper, lentil, salad and vegetable varieties with every entry used in at least one recipe.
 
@@ -42,7 +42,7 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 ### Appliances and techniques
 
 - Recipes consider air fryer, kitchen machine with cooking function, steamer, sous-vide and plancha as optional equipment where suitable.
-- Step variants adapt instructions when a matching device is selected.
+- Step variants and recipe flow variants adapt instructions, steps and phases when a matching device is selected; plancha and teppan cover pan recipes, air fryer covers oven dishes, the kitchen machine with cooking function merges soup, curry and risotto steps, and grills cover grilled dishes.
 - Equipment names are generic and contain no brand names.
 
 ### Food Compiler

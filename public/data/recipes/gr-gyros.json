@@ -158,6 +158,14 @@
     {
       "id": "zitruspresse",
       "mandatory": false
+    },
+    {
+      "id": "gasgrill",
+      "mandatory": false
+    },
+    {
+      "id": "holzkohlegrill",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -248,7 +256,17 @@
         "herd"
       ],
       "equipmentState": "Mittlere bis hohe Hitze",
-      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha-Grillplatte mit Olivenöl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+          "equipmentState": "Mittlere bis hohe Hitze",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "garen",
@@ -325,5 +343,133 @@
       ],
       "alertText": "Fertig! Sofort servieren."
     }
-  ]
+  ],
+  "flowVariants": {
+    "gasgrill": {
+      "name": "Gasgrill",
+      "description": "Fleisch und Zwiebeln auf dem Grill statt in der Pfanne braten.",
+      "steps": [
+        {
+          "id": "gasgrill-gyros",
+          "phaseId": "fertig",
+          "title": "Gyros auf dem Gasgrill grillen",
+          "instruction": "Fleisch und Zwiebeln auf der Grillfläche oder in einer Grillpfanne bei mittlerer bis hoher direkter Hitze unter Wenden 8–10 Minuten kross grillen, bis alles durchgegart ist.",
+          "durationMinutes": 12,
+          "equipmentIds": [
+            "gasgrill"
+          ],
+          "equipmentState": "Gasgrill: mittlere bis hohe direkte Hitze",
+          "ingredients": [
+            {
+              "id": "fleisch",
+              "form": "Schweineschulter (dünn geschnitten)"
+            },
+            {
+              "id": "zwiebel",
+              "form": "Zwiebeln"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen",
+            "garen"
+          ],
+          "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-kerntemperatur",
+              "kind": "temperature",
+              "label": "Kerntemperatur",
+              "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+              "targetValue": 70,
+              "unit": "°C"
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Grillen",
+          "startMinute": 10,
+          "durationMinutes": 12
+        },
+        {
+          "id": "anrichten",
+          "name": "Anrichten",
+          "startMinute": 22,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 25
+    },
+    "holzkohlegrill": {
+      "name": "Holzkohlegrill",
+      "description": "Fleisch und Zwiebeln auf dem Grill statt in der Pfanne braten.",
+      "steps": [
+        {
+          "id": "holzkohlegrill-gyros",
+          "phaseId": "fertig",
+          "title": "Gyros auf dem Holzkohlegrill grillen",
+          "instruction": "Holzkohlegrill etwa 10 Minuten vorheizen, bis die Kohle durchgeglüht ist. Fleisch und Zwiebeln auf der Grillfläche oder in einer Grillpfanne bei mittlerer bis hoher direkter Hitze unter Wenden 8–10 Minuten kross grillen, bis alles durchgegart ist.",
+          "durationMinutes": 18,
+          "equipmentIds": [
+            "holzkohlegrill"
+          ],
+          "equipmentState": "Holzkohlegrill: mittlere bis hohe direkte Hitze",
+          "ingredients": [
+            {
+              "id": "fleisch",
+              "form": "Schweineschulter (dünn geschnitten)"
+            },
+            {
+              "id": "zwiebel",
+              "form": "Zwiebeln"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen",
+            "garen"
+          ],
+          "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-kerntemperatur",
+              "kind": "temperature",
+              "label": "Kerntemperatur",
+              "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+              "targetValue": 70,
+              "unit": "°C"
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Grillen",
+          "startMinute": 10,
+          "durationMinutes": 18
+        },
+        {
+          "id": "anrichten",
+          "name": "Anrichten",
+          "startMinute": 28,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 31
+    }
+  }
 }

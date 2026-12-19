@@ -294,7 +294,15 @@
           "form": "Knoblauchzehe"
         }
       ],
-      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten.",
+      "variants": {
+        "airfryer": {
+          "instruction": "Kartoffelscheiben schuppenförmig in eine passende Form schichten. Sahne und Milch mit Knoblauch, Salz, Pfeffer und Muskat verrühren und über die Kartoffeln gießen. Mit Reibekäse bestreuen und die Form in den Korb der Heißluftfritteuse stellen.",
+          "equipmentIds": [
+            "airfryer"
+          ]
+        }
+      }
     },
     {
       "id": "backen",
@@ -350,5 +358,31 @@
       ],
       "alertText": "Fertig! Guten Appetit."
     }
-  ]
+  ],
+  "flowVariants": {
+    "airfryer": {
+      "name": "Heißluftfritteuse",
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 23
+        },
+        {
+          "id": "backen",
+          "name": "Im Heißluftfritteusen-Korb backen",
+          "startMinute": 23,
+          "durationMinutes": 35
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 58,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 63
+    }
+  }
 }

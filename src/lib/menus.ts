@@ -8,7 +8,13 @@ import {
 } from './assistants.ts';
 import { compileRecipe, hasCompiler, isCompilerSelectionReady, resolveCompilerSelection } from './foodCompiler.ts';
 import { effectiveLeadTimeMinutes } from './prepRequirements.ts';
-import { formatMinutes, getSelectedEquipment, normalizeText } from './recipes.ts';
+import {
+  formatMinutes,
+  getSelectedEquipment,
+  normalizeText,
+  resolveRecipePhases,
+  resolveRecipeSteps,
+} from './recipes.ts';
 import { resolveSubRecipes } from './subRecipes.ts';
 import type {
   EquipmentItem,
@@ -273,7 +279,9 @@ function buildEntryBundle(
   processings: ProcessingItem[],
 ): EntryTaskBundle {
   const resolved = resolveMenuRecipe(source, recipesById, entry);
-  const selectedEquipment = getSelectedEquipment(resolved);
+  const selectedEquipment = getSelectedEquipment(resolved, undefined, catalog);
+  const resolvedSteps = resolveRecipeSteps(resolved, selectedEquipment, catalog);
+  const resolvedPhases = resolveRecipePhases(resolved, selectedEquipment);
   const scenario = {
     recipeId: resolved.id,
     portions: entry.portions,
@@ -289,9 +297,10 @@ function buildEntryBundle(
     processings,
     scenario,
   });
-  const phaseNames = new Map(resolved.phases.map((phase) => [phase.id, phase.name]));
-  const finalPhaseId = resolved.phases.length > 1 ? resolved.phases[resolved.phases.length - 1].id : undefined;
-  const lastStepId = resolved.steps.length > 0 ? `step:${resolved.steps[resolved.steps.length - 1].id}` : undefined;
+  const phaseNames = new Map(resolvedPhases.map((phase) => [phase.id, phase.name]));
+  const finalPhaseId = resolvedPhases.length > 1 ? resolvedPhases[resolvedPhases.length - 1].id : undefined;
+  const lastStepId =
+    resolvedSteps.length > 0 ? `step:${resolvedSteps[resolvedSteps.length - 1].id}` : undefined;
   const finalStepKey = lastStepId ? `${entry.id}:${lastStepId}` : undefined;
   const finalStepKeys = new Set<string>();
   const tasks: MenuTask[] = basePlan.tasks.map((task) => {
@@ -393,18 +402,15 @@ function buildMenuDependencies(tasks: MenuTask[], entries: MenuPlanEntry[]): Dep
       }
     }
 
-    const recipeSteps = entry.recipe.steps;
     let previousStepKey: string | undefined;
-    const firstStepKey = recipeSteps.length > 0 ? stepBySource.get(recipeSteps[0].id)?.key : undefined;
-    for (const step of recipeSteps) {
-      const task = stepBySource.get(step.id);
-      if (!task) continue;
-      if (step.concurrent) continue;
+    const firstStepKey = stepTasks[0]?.key;
+    for (const task of stepTasks) {
+      if (task.concurrent) continue;
       if (previousStepKey) addDep(task.key, previousStepKey);
       previousStepKey = task.key;
     }
 
-    const lastStepKey = recipeSteps.length > 0 ? stepBySource.get(recipeSteps[recipeSteps.length - 1].id)?.key : undefined;
+    const lastStepKey = stepTasks.length > 0 ? stepTasks[stepTasks.length - 1].key : undefined;
     for (const task of entryTasks) {
       if (task.kind !== 'preparation') continue;
       const targetKey = task.beforeStepId ? stepBySource.get(task.beforeStepId)?.key : undefined;
@@ -817,7 +823,11 @@ function computeStartBeforeServe(
       .map((task) => task.startOffsetMinutes);
     const activeStart =
       stepStarts.length > 0 ? Math.min(...stepStarts) : Math.min(...entryTasks.map((task) => task.startOffsetMinutes));
-    const lead = effectiveLeadTimeMinutes(entry.recipe, catalog, getSelectedEquipment(entry.recipe));
+    const lead = effectiveLeadTimeMinutes(
+      entry.recipe,
+      catalog,
+      getSelectedEquipment(entry.recipe, undefined, catalog),
+    );
     startBefore = Math.max(startBefore, -activeStart + lead);
   }
   return Math.max(0, Math.round(startBefore));

@@ -166,6 +166,14 @@
     {
       "id": "zitruspresse",
       "mandatory": false
+    },
+    {
+      "id": "gasgrill",
+      "mandatory": false
+    },
+    {
+      "id": "holzkohlegrill",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -262,7 +270,17 @@
         "herd"
       ],
       "equipmentState": "Mittlere bis hohe Hitze",
-      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha-Grillplatte mit Olivenöl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+          "equipmentState": "Mittlere bis hohe Hitze",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "garen",
@@ -350,5 +368,137 @@
       ],
       "alertText": "Fertig! Sofort servieren."
     }
-  ]
+  ],
+  "flowVariants": {
+    "gasgrill": {
+      "name": "Gasgrill",
+      "description": "Spieße auf dem Grill statt in der Pfanne garen.",
+      "steps": [
+        {
+          "id": "gasgrill-souvlaki",
+          "phaseId": "fertig",
+          "title": "Souvlaki auf dem Gasgrill grillen",
+          "instruction": "Spieße auf die heißen Roste legen und bei mittlerer bis hoher direkter Hitze unter mehrmaligem Wenden 8–10 Minuten rundherum goldbraun und durchgegart grillen. Zitrone zum Schluss darüberpressen.",
+          "durationMinutes": 11,
+          "equipmentIds": [
+            "gasgrill"
+          ],
+          "equipmentState": "Gasgrill: mittlere bis hohe direkte Hitze",
+          "ingredients": [
+            {
+              "id": "haehnchen",
+              "form": "Hähnchenbrust"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen",
+            "garen"
+          ],
+          "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Die Oberfläche ist goldbraun."
+            },
+            {
+              "id": "pruefung-kerntemperatur",
+              "kind": "temperature",
+              "label": "Kerntemperatur",
+              "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+              "targetValue": 75,
+              "unit": "°C"
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Grillen",
+          "startMinute": 10,
+          "durationMinutes": 11
+        },
+        {
+          "id": "anrichten",
+          "name": "Anrichten",
+          "startMinute": 21,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 24
+    },
+    "holzkohlegrill": {
+      "name": "Holzkohlegrill",
+      "description": "Spieße auf dem Grill statt in der Pfanne garen.",
+      "steps": [
+        {
+          "id": "holzkohlegrill-souvlaki",
+          "phaseId": "fertig",
+          "title": "Souvlaki auf dem Holzkohlegrill grillen",
+          "instruction": "Holzkohlegrill etwa 10 Minuten vorheizen, bis die Kohle durchgeglüht ist. Spieße auf die heißen Roste legen und bei mittlerer bis hoher direkter Hitze unter mehrmaligem Wenden 8–10 Minuten rundherum goldbraun und durchgegart grillen. Zitrone zum Schluss darüberpressen.",
+          "durationMinutes": 18,
+          "equipmentIds": [
+            "holzkohlegrill"
+          ],
+          "equipmentState": "Holzkohlegrill: mittlere bis hohe direkte Hitze",
+          "ingredients": [
+            {
+              "id": "haehnchen",
+              "form": "Hähnchenbrust"
+            }
+          ],
+          "replacesStepIds": [
+            "pfanne-erhitzen",
+            "garen"
+          ],
+          "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Die Oberfläche ist goldbraun."
+            },
+            {
+              "id": "pruefung-kerntemperatur",
+              "kind": "temperature",
+              "label": "Kerntemperatur",
+              "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+              "targetValue": 75,
+              "unit": "°C"
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Grillen",
+          "startMinute": 10,
+          "durationMinutes": 18
+        },
+        {
+          "id": "anrichten",
+          "name": "Anrichten",
+          "startMinute": 28,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 31
+    }
+  }
 }

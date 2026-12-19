@@ -430,5 +430,31 @@
       ],
       "alertText": "Fertig! Guten Appetit."
     }
-  ]
+  ],
+  "flowVariants": {
+    "airfryer": {
+      "name": "Heißluftfritteuse",
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 23
+        },
+        {
+          "id": "backen",
+          "name": "Im Heißluftfritteusen-Korb backen",
+          "startMinute": 23,
+          "durationMinutes": 28
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 51,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 56
+    }
+  }
 }

@@ -13,3 +13,17 @@
 - [x] Clean recipe equipment lists to keep only accessories and appliances that match the recipe content.
 - [x] Add a test that referenced recipe equipment is declared and covered by the recipe equipment set.
 - [x] Review and approve the equipment mode feature with the user.
+- [x] Extend the equipment catalog with gas grill, charcoal grill and teppan including descriptions, hygiene notes and relations.
+- [x] Declare replacement relations for plancha, teppan, air fryer and kitchen machine with cooking function.
+- [x] Remove tools superseded by a selected replacement tool from the active selection and restore mandatory tools when unticked.
+- [x] Show replacement hints and superseded state on the equipment screen.
+- [x] Add recipe flow variants that replace, remove, merge or add steps and override phases and total time.
+- [x] Extend step variants with equipment list overrides and replacement-aware equipment mapping.
+- [x] Resolve flow variants centrally for cooking mode, time plan, preparation, assistant plan and menu.
+- [x] Author plancha and teppan variants for pancakes, potato fritters and griddle dishes.
+- [x] Author air-fryer variants and phase adjustments for oven dishes.
+- [x] Author kitchen-machine flow variants that merge steps for soups, curries and sauces.
+- [x] Author gas-grill and charcoal-grill variants for grilled recipes.
+- [x] Update editor normalization and validation for flow variants and equipment overrides.
+- [x] Add tests for replacement-aware selection and flow variant resolution.
+- [x] Run type check, tests and production build.

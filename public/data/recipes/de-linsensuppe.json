@@ -431,5 +431,89 @@
       ],
       "alertText": "Fertig! Suppe heiß servieren."
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Andünsten, Aufgießen und Köcheln in einem Behälter statt Topf und Herd.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-suppe",
+          "phaseId": "kochen",
+          "title": "Suppe in der Küchenmaschine garen",
+          "instruction": "Zwiebel, Knoblauch, Tellerlinsen, Karotten, Sellerieknolle, Kartoffeln und Öl in den Behälter der Küchenmaschine mit Kochfunktion geben und 3 Minuten bei 120 °C andünsten. Gemüsebrühe und Lorbeerblatt zugeben und 25 Minuten bei 100 °C mit langsamem Rührwerk garen, bis alles weich ist. Lorbeerblatt entfernen.",
+          "durationMinutes": 28,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 120 °C andünsten, 100 °C garen, Rührwerk",
+          "ingredients": [
+            {
+              "id": "zwiebel",
+              "form": "Zwiebel"
+            },
+            {
+              "id": "knoblauch",
+              "form": "Knoblauch"
+            },
+            {
+              "id": "linsen",
+              "form": "Tellerlinsen"
+            },
+            {
+              "id": "karotten",
+              "form": "Karotten"
+            },
+            {
+              "id": "sellerie",
+              "form": "Sellerieknolle"
+            },
+            {
+              "id": "kartoffeln",
+              "form": "Kartoffeln"
+            },
+            {
+              "id": "oel",
+              "form": "Öl"
+            },
+            {
+              "id": "bruehe",
+              "form": "Gemüsebrühe"
+            },
+            {
+              "id": "lorbeer",
+              "form": "Lorbeerblatt"
+            }
+          ],
+          "alertText": "Die Suppe ist weich gegart. Jetzt abschmecken und servieren.",
+          "replacesStepIds": [
+            "anduensten",
+            "aufgiessen",
+            "koecheln"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "kochen",
+          "name": "Garen in der Küchenmaschine",
+          "startMinute": 10,
+          "durationMinutes": 28
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 38,
+          "durationMinutes": 4
+        }
+      ],
+      "totalMinutes": 42
+    }
+  }
 }

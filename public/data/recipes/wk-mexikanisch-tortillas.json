@@ -120,6 +120,10 @@
     {
       "id": "waage",
       "mandatory": true
+    },
+    {
+      "id": "teppan",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -229,7 +233,12 @@
         "schneidebrett",
         "schuessel"
       ],
-      "alertText": "Alles erledigt. Weiter mit: Portionieren und ausrollen."
+      "alertText": "Alles erledigt. Weiter mit: Portionieren und ausrollen.",
+      "variants": {
+        "teppan": {
+          "instruction": "Teig abgedeckt 15 Minuten ruhen lassen. In der Zwischenzeit den Teppan bei mittlerer Hitze vorheizen."
+        }
+      }
     },
     {
       "id": "portionieren",
@@ -269,5 +278,53 @@
       "durationMinutes": 2,
       "alertText": "Fertig! Guten Appetit."
     }
-  ]
+  ],
+  "flowVariants": {
+    "teppan": {
+      "name": "Teppan (Teppanyaki-Grillplatte)",
+      "description": "Mehrere Tortillas gleichzeitig auf der großen, heißen Platte backen.",
+      "steps": [
+        {
+          "id": "teppan-tortillas",
+          "phaseId": "garen",
+          "title": "Tortillas auf dem Teppan ausbacken",
+          "instruction": "Tortillas nacheinander trocken auf dem vorgeheizten Teppan je Seite 30–45 Sekunden backen, bis kleine braune Flecken entstehen; auf der großen Fläche passen mehrere gleichzeitig auf die Platte. Fertige Tortillas zwischen einem Tuch warm halten.",
+          "durationMinutes": 10,
+          "equipmentIds": [
+            "teppan",
+            "schoepfer"
+          ],
+          "equipmentState": "Teppan: mittlere Hitze, vorgeheizt",
+          "replacesStepIds": [
+            "ausbacken"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 38
+        },
+        {
+          "id": "garen",
+          "name": "Auf dem Teppan ausbacken",
+          "startMinute": 38,
+          "durationMinutes": 10
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 48,
+          "durationMinutes": 2
+        }
+      ],
+      "totalMinutes": 50,
+      "replacesEquipmentIds": [
+        "pfanne",
+        "herd"
+      ]
+    }
+  }
 }

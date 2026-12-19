@@ -299,6 +299,61 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     }
   }
 
+  if (recipe.flowVariants) {
+    const baseStepIds = new Set(recipe.steps.map((step) => step.id));
+    for (const [key, variant] of Object.entries(recipe.flowVariants)) {
+      if (catalogIds && !catalogIds.has(key)) {
+        add('steps', `Ablaufvariante "${key}" ist kein Kataloggerät.`);
+      }
+      if (variant.totalMinutes !== undefined && !isNonNegative(variant.totalMinutes)) {
+        add('steps', `Gesamtzeit der Ablaufvariante "${key}" darf nicht negativ sein.`);
+      }
+      for (const phase of variant.phases ?? []) {
+        if (!isNonEmpty(phase.id)) add('steps', `Phase der Ablaufvariante "${key}" hat keine ID.`);
+        if (!isNonEmpty(phase.name)) add('steps', `Phase "${phase.id || 'ohne ID'}" der Ablaufvariante "${key}" hat keinen Namen.`);
+        if (!isNonNegative(phase.startMinute)) {
+          add('steps', `Startzeit von "${phase.name || phase.id}" in Ablaufvariante "${key}" darf nicht negativ sein.`);
+        }
+        if (!Number.isFinite(phase.durationMinutes) || phase.durationMinutes <= 0) {
+          add('steps', `Dauer von "${phase.name || phase.id}" in Ablaufvariante "${key}" muss größer als 0 sein.`);
+        }
+      }
+      for (const replacedEquipmentId of variant.replacesEquipmentIds ?? []) {
+        if (catalogIds && !catalogIds.has(replacedEquipmentId)) {
+          add('steps', `Ablaufvariante "${key}" ersetzt unbekanntes Gerät "${replacedEquipmentId}".`);
+        }
+      }
+      for (const removedId of variant.removeStepIds ?? []) {
+        if (!baseStepIds.has(removedId)) {
+          add('steps', `Ablaufvariante "${key}" entfernt unbekannten Schritt "${removedId}".`);
+        }
+      }
+      const variantPhaseIds = new Set([...phaseIds, ...(variant.phases ?? []).map((phase) => phase.id)]);
+      for (const duplicate of findDuplicates((variant.steps ?? []).map((step) => step.id))) {
+        add('steps', `Schritt-ID "${duplicate}" wird in Ablaufvariante "${key}" mehrfach verwendet.`);
+      }
+      for (const step of variant.steps ?? []) {
+        if (!isNonEmpty(step.id)) add('steps', `Ein Schritt der Ablaufvariante "${key}" hat keine ID.`);
+        if (!isNonEmpty(step.title)) add('steps', `Schritt "${step.id || 'ohne ID'}" der Ablaufvariante "${key}" hat keinen Titel.`);
+        if (!isNonEmpty(step.instruction)) {
+          add('steps', `Schritt "${step.title || step.id}" der Ablaufvariante "${key}" hat keine Anleitung.`);
+        }
+        if (!variantPhaseIds.has(step.phaseId)) {
+          add('steps', `Schritt "${step.title || step.id}" der Ablaufvariante "${key}" verweist auf eine unbekannte Phase "${step.phaseId}".`);
+        }
+        if (!isNonNegative(step.durationMinutes)) {
+          add('steps', `Dauer von "${step.title || step.id}" in Ablaufvariante "${key}" darf nicht negativ sein.`);
+        }
+        validateStepTests(step.tests, add, 'steps', `Schritt "${step.title || step.id}" in Ablaufvariante "${key}"`);
+        for (const replacedId of step.replacesStepIds ?? []) {
+          if (!baseStepIds.has(replacedId)) {
+            add('steps', `Ablaufvariante "${key}" ersetzt unbekannten Schritt "${replacedId}".`);
+          }
+        }
+      }
+    }
+  }
+
   if (recipe.compiler) {
     validateCompiler(recipe, add, catalogIds, recipesById, recipe, processingIds);
   }

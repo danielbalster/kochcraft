@@ -387,5 +387,106 @@
       ],
       "alertText": "Fertig! Guten Appetit."
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Andünsten, Garen und Pürieren im selben Behälter statt Topf, Herd und Pürierstab.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-anduensten",
+          "phaseId": "anbraten",
+          "title": "Gemüse in der Küchenmaschine andünsten",
+          "instruction": "Zwiebel, Knoblauch, Ingwer und Kürbiswürfel in den Behälter der Küchenmaschine mit Kochfunktion geben und 10 Sekunden zerkleinern. Öl zugeben und alles 4 Minuten bei 120 °C mit Rührwerk andünsten.",
+          "durationMinutes": 4,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 120 °C, Rührwerk",
+          "ingredients": [
+            {
+              "id": "zwiebel",
+              "form": "fein gewürfelt"
+            },
+            {
+              "id": "knoblauch",
+              "form": "fein gehackt"
+            },
+            {
+              "id": "ingwer",
+              "form": "fein gerieben"
+            },
+            {
+              "id": "oel",
+              "form": "2 EL in den Topf"
+            },
+            {
+              "id": "kuerbis",
+              "form": "gewürfelt, mit Schale"
+            }
+          ],
+          "alertText": "Alles erledigt. Weiter mit: Suppe garen und pürieren.",
+          "replacesStepIds": [
+            "gemuese-anduensten"
+          ]
+        },
+        {
+          "id": "kuechenmaschine-garen-puerieren",
+          "phaseId": "kochen",
+          "title": "Suppe garen und pürieren",
+          "instruction": "Brühe, 1 TL Salz und Kokosmilch direkt in den Behälter geben. 18 Minuten bei 100 °C mit langsamem Rührwerk garen, anschließend 30 Sekunden auf höchster Stufe fein pürieren und mit Salz und Pfeffer abschmecken.",
+          "durationMinutes": 18,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 100 °C, Rührwerk; zum Pürieren höchste Stufe",
+          "ingredients": [
+            {
+              "id": "bruehe",
+              "form": "800 ml einfüllen"
+            },
+            {
+              "id": "salz",
+              "form": "1 TL"
+            },
+            {
+              "id": "kokosmilch",
+              "form": "200 ml einfüllen"
+            },
+            {
+              "id": "pfeffer",
+              "form": "nach Geschmack"
+            }
+          ],
+          "alertText": "Suppe ist cremig. Jetzt anrichten.",
+          "tests": [],
+          "replacesStepIds": [
+            "koecheln",
+            "puerieren"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "anbraten",
+          "name": "Andünsten in der Küchenmaschine",
+          "startMinute": 0,
+          "durationMinutes": 4
+        },
+        {
+          "id": "kochen",
+          "name": "Garen und pürieren",
+          "startMinute": 4,
+          "durationMinutes": 18
+        },
+        {
+          "id": "puerieren",
+          "name": "Servieren",
+          "startMinute": 22,
+          "durationMinutes": 4
+        }
+      ],
+      "totalMinutes": 26
+    }
+  }
 }

@@ -128,6 +128,10 @@
     {
       "id": "schuessel",
       "mandatory": false
+    },
+    {
+      "id": "teppan",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -235,7 +239,25 @@
           "form": "Öl"
         }
       ],
-      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha-Grillplatte mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+          "equipmentState": "Mittlere bis hohe Hitze",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        },
+        "teppan": {
+          "instruction": "Teppan mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+          "equipmentState": "Mittlere bis hohe Hitze",
+          "equipmentIds": [
+            "teppan",
+            "herd"
+          ]
+        }
+      }
     },
     {
       "id": "garen",
@@ -267,6 +289,11 @@
           "instruction": "Rindfleisch (dünn geschnitten) und Champignons auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
           "durationMinutes": 8,
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "teppan": {
+          "instruction": "Rindfleisch (dünn geschnitten) und Champignons auf dem heißen Teppan von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 8,
+          "equipmentState": "Teppan: hohe Hitze"
         }
       },
       "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",

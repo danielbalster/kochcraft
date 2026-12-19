@@ -20,9 +20,10 @@ Approval: pending user approval
 - The ingredient database adds German-available pepper, lentil, salad and vegetable varieties; every seed ingredient is used in at least one recipe or compiler option.
 - The home screen offers category filters and a dedicated `Brot backen` section with twelve bread recipes, including the `Hefebrot Grundrezept` Food Compiler.
 - Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping and baking.
-- Equipment catalog uses generic names and covers air fryer, kitchen machine with cooking function, steamer, sous-vide and plancha.
+- Equipment catalog uses generic names and covers air fryer, kitchen machine with cooking function, steamer, sous-vide, plancha, teppan, gas grill and charcoal grill.
+- Recipe variants cover plancha and teppan on pancakes, potato fritters and pan dishes, air fryer on oven dishes including phase adjustments, kitchen machine with cooking function flow merges for Kürbissuppe, Kichererbsen-Curry, Linsensuppe and Risotto alla Milanese, gas and charcoal grill for steak, Rostbratwurst, Souvlaki, Gyros and Pljeskavica, and teppan on Okonomiyaki, Tortillas, Quesadillas and stir-fried dishes.
 - Existing Food Compiler recipes are extended with cuisine-specific options and presets; the bread compiler is added.
-- Recipe previews are realistic editorial WebP images under `public/media/recipes/`, generated incrementally with the `recipe-previews` script.
+- Recipe previews are realistic editorial WebP images under `public/media/recipes/`, generated incrementally with the `recipe-previews` script from deterministic per-dish prompts and special recipe overrides.
 - The collection includes Smash Burger, American Pancakes, homemade Weizentortillas, Quesadillas, Burritos, Enchiladas, `Fenchel mit Red Snapper`, Mettigel, Heringssalat, Matjessalat, a vegetarian Schwarzbrot-Lasagne, Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf, a Couscous-Salat compiler, and Korma, Kadai and Palak variants with paneer, chicken, fish, lamb or Tofu/Gemüse.
 - The ingredient database adds Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln; the Bowl and Salat compilers expose geraspelte Rote Bete, Mango, Avocado, Sprossen, karamellisierte Zwiebeln and Mais.
 - Tests validate all recipes, category counts and diet mix, alternatives, brand neutrality, pizza dough steps and the bread compiler.

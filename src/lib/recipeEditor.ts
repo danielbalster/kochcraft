@@ -1,6 +1,8 @@
 import { normalizeRelationIds } from './relations.ts';
 import type {
   CookingStep,
+  FlowVariant,
+  FlowVariantStep,
   IngredientPrepRequirement,
   PreparationSubtask,
   PreparationTask,
@@ -209,8 +211,34 @@ export function normalizeStepTests(value: unknown): StepTest[] | undefined {
 function normalizeStepVariant(variant: StepVariant): StepVariant {
   return {
     ...variant,
+    equipmentIds: normalizeIdList(variant.equipmentIds),
     tests: normalizeStepTests(variant.tests),
   };
+}
+
+function normalizeFlowVariantStep(step: FlowVariantStep): FlowVariantStep {
+  const { replacesStepIds, ...base } = step;
+  return {
+    ...normalizeCookingStep(base),
+    replacesStepIds: normalizeIdList(replacesStepIds),
+  };
+}
+
+function normalizeFlowVariants(
+  value: Record<string, FlowVariant> | undefined,
+): Record<string, FlowVariant> | undefined {
+  if (!value || typeof value !== 'object') return undefined;
+  const entries = Object.entries(value).map(([key, variant]) => [
+    key,
+    {
+      ...variant,
+      replacesEquipmentIds: normalizeIdList(variant.replacesEquipmentIds),
+      removeStepIds: normalizeIdList(variant.removeStepIds),
+      steps: Array.isArray(variant.steps) ? variant.steps.map(normalizeFlowVariantStep) : undefined,
+      phases: Array.isArray(variant.phases) ? variant.phases : undefined,
+    },
+  ]);
+  return entries.length > 0 ? Object.fromEntries(entries) : undefined;
 }
 
 function normalizeCookingStep<T extends CookingStep>(step: T): T {
@@ -304,6 +332,7 @@ export function normalizeImportedRecipe(recipe: Recipe): Recipe {
     phases: recipe.phases ?? [],
     preparation: (recipe.preparation ?? []).map(normalizePreparationTask),
     steps: (recipe.steps ?? []).map(normalizeCookingStep),
+    flowVariants: normalizeFlowVariants(recipe.flowVariants),
     compiler,
   };
 }

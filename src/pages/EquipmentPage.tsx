@@ -8,6 +8,7 @@ import {
   getMandatoryEquipmentIds,
   getSelectedEquipment,
   recipeEquipmentIds,
+  recipeEquipmentReplacements,
   recipeHasVariants,
   variantEquipmentIds,
 } from '../lib/recipes';
@@ -43,7 +44,9 @@ export function EquipmentPage() {
   const catalog = catalogData.equipment;
   const hygieneRules = catalogData.hygieneRules ?? [];
   const mandatoryIds = getMandatoryEquipmentIds(recipe);
-  const selected = getSelectedEquipment(recipe, state.equipment);
+  const rawSelected = getSelectedEquipment(recipe, state.equipment);
+  const replacements = recipeEquipmentReplacements(recipe, catalog, rawSelected);
+  const selected = getSelectedEquipment(recipe, state.equipment, catalog);
   const relevantIds = new Set(recipeEquipmentIds(recipe));
   const categories: { name: string; items: typeof catalog }[] = [];
   for (const item of catalog) {
@@ -57,7 +60,7 @@ export function EquipmentPage() {
   }
 
   const toggleEquipment = (equipmentId: string) => {
-    if (mandatoryIds.includes(equipmentId)) return;
+    if (mandatoryIds.includes(equipmentId) || replacements.has(equipmentId)) return;
     update((current) => {
       const currentSelection = getSelectedEquipment(recipe, current.equipment);
       const nextSelection = currentSelection.includes(equipmentId)
@@ -79,7 +82,8 @@ export function EquipmentPage() {
         <h1>Geräte auswählen</h1>
         <p>
           Für {recipe.title} werden nur die passenden Geräte angezeigt. Pflichtgeräte sind bereits angehakt, optionale
-          Geräte kannst du ergänzen – manche Rezepte passen ihre Schritte dann automatisch an.
+          Geräte kannst du ergänzen. Wählst du ein Alternativgerät wie Plancha, Heißluftfritteuse oder Küchenmaschine,
+          ersetzt es die Geräte, die es ablöst – und das Rezept passt Ablauf und Schritte automatisch an.
         </p>
       </header>
 
@@ -97,8 +101,8 @@ export function EquipmentPage() {
       {variantsAvailable ? (
         <div className="info-box">
           <strong>Geräteabhängige Schritte:</strong> Mit{' '}
-          {variantIds.map((variantId) => equipmentName(catalog, variantId)).join(' oder ')} werden die Kochschritte
-          angepasst.{' '}
+          {variantIds.map((variantId) => equipmentName(catalog, variantId)).join(' oder ')} werden Ablauf und
+          Kochschritte angepasst.{' '}
           {variantIds.some((variantId) => selected.includes(variantId))
             ? 'Eine passende Variante ist aktiv.'
             : 'Wähle ein passendes Gerät, um die Variante zu nutzen.'}
@@ -112,24 +116,38 @@ export function EquipmentPage() {
             <ul className="equipment-list">
               {category.items.map((item) => {
                 const mandatory = mandatoryIds.includes(item.id);
+                const supersededBy = replacements.get(item.id);
                 const checked = selected.includes(item.id);
                 const enhances = variantIds.includes(item.id);
+                const replaces = (item.replacesIds ?? []).filter(
+                  (replacedId) => relevantIds.has(replacedId) && rawSelected.includes(item.id),
+                );
                 return (
                   <li key={item.id}>
                     <div className="equipment-row-main">
-                      <label className={`equipment-row${mandatory ? ' equipment-row-mandatory' : ''}`}>
+                      <label className={`equipment-row${mandatory && !supersededBy ? ' equipment-row-mandatory' : ''}`}>
                         <input
                           type="checkbox"
                           className="checkbox-input"
                           checked={checked}
-                          disabled={mandatory}
+                          disabled={Boolean(mandatory) || Boolean(supersededBy)}
                           onChange={() => toggleEquipment(item.id)}
                         />
                         <span className="checkbox-box" aria-hidden="true">
                           <CheckIcon width={15} height={15} />
                         </span>
                         <span className="equipment-name">{item.name}</span>
-                        {mandatory ? <span className="pill pill-mandatory">Pflicht</span> : null}
+                        {mandatory && !supersededBy ? <span className="pill pill-mandatory">Pflicht</span> : null}
+                        {supersededBy ? (
+                          <span className="pill pill-soft">
+                            ersetzt durch {equipmentName(catalog, supersededBy)}
+                          </span>
+                        ) : null}
+                        {replaces.length > 0 ? (
+                          <span className="pill pill-soft">
+                            ersetzt {replaces.map((replacedId) => equipmentName(catalog, replacedId)).join(', ')}
+                          </span>
+                        ) : null}
                         {!mandatory && enhances ? <span className="pill pill-soft">passt Schritte an</span> : null}
                       </label>
                       <Link

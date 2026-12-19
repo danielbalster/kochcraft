@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature with action-dependent reverse scheduling, the Step Tests feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization, the Catalog Info Pages feature, the Menu feature and the Menu Service Photos feature are implemented and build successfully. Prep Requirements, Time Management, Assistants, Recipe Editor, Catalog Info Pages, Menu, Step Tests and Menu Service Photos await user approval for their latest changes. The Catalog Relations feature is implemented and awaits user approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature with action-dependent reverse scheduling, the Step Tests feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization, the Catalog Info Pages feature, the Menu feature and the Menu Service Photos feature are implemented and build successfully. Prep Requirements, Time Management, Assistants, Recipe Editor, Catalog Info Pages, Menu, Step Tests and Menu Service Photos await user approval for their latest changes. The Catalog Relations feature is implemented and awaits user approval. Equipment Mode now supports alternative tools superseding base ones, full recipe flow variants and grill and teppan equipment; its latest changes await user approval.
 
 ## Feature Status
 
@@ -20,7 +20,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Recipe Content](specs/recipe-content/state.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content, dietary flags, hygiene notes, Sanddorn, sill, Balkan and Rentier recipes |
 | [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | approved | Scaled checklist, mandatory/optional, alternatives, dietary filtering and badges |
 | [Time Management](specs/time-management/state.md) | implemented | pending user approval | Summary cards, lead time, buffer, compact flow graph, assistant lanes, subtasks, drag assignment, busy/waiting times |
-| [Equipment Mode](specs/equipment-mode/state.md) | implemented | approved | Generic catalog, mandatory pre-selection, recipe-relevant equipment, appliance variants, hygiene notes |
+| [Equipment Mode](specs/equipment-mode/state.md) | implemented | pending user approval | Generic catalog, replacement-aware selection, step and flow variants, plancha, teppan, grills, hygiene notes |
 | [Preparation Mode](specs/preparation-mode/state.md) | implemented | approved | Relaxed advance-task checklist |
 | [Cooking Mode](specs/cooking-mode/state.md) | implemented | approved | Step flow, timers, parallel timers, alerts, resume |
 | [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, auto ids, local reference databases with processings action verbs, editable preparation subtasks, merge/branch, machine interface, validation, export, compiler authoring, dietary and hygiene fields |
@@ -48,7 +48,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Added Sanddorn recipes (Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen, Sanddorn-Hähnchen mit Kartoffelstampf), Swedish sill recipes (Inlagd sill, Senapssill), Rentier recipes (Poronkäristys, Bidos) with vegetarian Nordic companions (Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål, Risgrøt), and typical Balkan recipes (Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica, Sarma), each with an incrementally generated realistic editorial WebP preview.
 - Added basic egg recipes: Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei in the German classics plus Tamagoyaki (Tamago) in the Asian cuisine, each with an incrementally generated realistic editorial WebP preview.
 - Added regional German, North Sea and camping recipes: Schweine- and Gemüsesülze, Leber- and Gemüsetterrine, Töttchen, Pfefferpotthast, Pickert, Pumpernickel, Obatzter, Weißwurst, Dampfnudeln, Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen, Thüringer Klöße, Thüringer Rostbratwurst, Sächsische Quarkkeulchen, Dresdner Stollen, Sylter Krabbensalat, Norderneyer Fischsuppe and four camping dishes under `Blitzschnell`, with camping stove and cookware added to the equipment catalog and incrementally generated realistic editorial WebP previews for every recipe.
-- Every recipe preview is a realistic editorial WebP photograph under `public/media/recipes/`, generated incrementally with `npm run recipe-previews` through local ComfyUI Z-Image-Turbo and converted with `sharp`.
+- Every recipe preview is a realistic editorial WebP photograph under `public/media/recipes/`, generated incrementally with `npm run recipe-previews` through local ComfyUI FLUX.1 Krea Dev fp8 with deterministic per-dish prompts and special recipe overrides, and converted with `sharp`.
 - Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl, fermentation glass, microwave, microwave-safe lidded dish, camping stove and camping cookware.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
 - Existing recipes link ingredients to the ingredient reference database and list only accessories and appliances that match their content.
@@ -64,7 +64,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Machine interface at `window.kochcraft` for databases, catalog recipes, drafts, validation, merge and JSON exchange.
 - Ingredient check-in with scaled amounts, mandatory/optional tags and alternatives.
 - Time plan with total, lead, buffer, start-before-serving and compact concurrent flow graph; adding assistants turns it into a multi-lane delegation timeline with Chef and assistant lanes, preparation subtasks derived from explicit recipe subtasks or editable `Processings` action verbs, drag-and-drop and role-select assignment, start and delivery times, busy work, process waits and handoff waits, persisted task-role assignments and links into the assistants QR setup.
-- Equipment selection with mandatory pre-ticking, recipe-relevant equipment filtering and appliance-specific step variants for kitchen machine with cooking function, air fryer, steamer, sous-vide unit and plancha; catalog uses generic names without brands.
+- Equipment selection with mandatory pre-ticking, recipe-relevant equipment filtering, replacement-aware alternatives and appliance-specific step or flow variants for kitchen machine with cooking function, air fryer, steamer, sous-vide unit, plancha, teppan, gas grill and charcoal grill; selected alternatives supersede the tools they replace, flow variants can merge, replace or remove steps and adjust phases, and recipe-specific replacements cover cases such as the air fryer on Kartoffelpuffer or Ofengemüse; catalog uses generic names without brands and includes hygiene notes.
 - Preparation checklist with persistence, merged with generated heat-up tasks and ingredient state requirement tasks; derived lead time and time plan flow lead segment; editor and database authoring for heat-up defaults, recipe overrides and ingredient requirements.
 - Cooking mode with large countdown, one-minute extension, parallel background timers, confirmations, visual/acoustic/vibration/system alerts, progress resume and wake lock.
 - Install page at `/installieren` with QR code, native browser install prompt, Android/iOS guidance, print template and header/home entry points.
@@ -90,6 +90,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Open Points Needing User Input
 
+- Review and approve the updated Equipment Mode with replacement-aware alternatives, full flow variants and grill and teppan equipment.
 - Review and approve the Catalog Relations feature.
 - Review and approve the Catalog Info Pages feature.
 - Review and approve the Step Tests feature, including common templates and seeded checks.
@@ -104,17 +105,18 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Next Steps
 
-1. Review and approve the Catalog Relations feature, including seeded related recipes, ingredient/tool relations and tool processing tags.
-2. Review and approve the Menu feature, Step Tests feature and Menu Service Photos feature.
-3. Test assistant and menu QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
-4. Test camera photo capture and the `Service!` phase on real Android and iOS phones.
-5. Refine common test templates and seeded recipe tests based on user feedback.
-6. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
-7. Refine menu scheduling equipment capacity assumptions and holding-wait presentation based on user feedback.
-8. Refine heat-up defaults and seed ingredient requirements based on user feedback.
-9. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
-10. Use own food photographs as recipe previews where available, replacing the generated editorial previews.
-11. Continue using the spec-driven-development skill for new features, changes and session close.
+1. Review and approve the updated Equipment Mode with alternatives, flow variants, plancha, teppan and grill adaptations.
+2. Review and approve the Catalog Relations feature, including seeded related recipes, ingredient/tool relations and tool processing tags.
+3. Review and approve the Menu feature, Step Tests feature and Menu Service Photos feature.
+4. Test assistant and menu QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
+5. Test camera photo capture and the `Service!` phase on real Android and iOS phones.
+6. Refine common test templates and seeded recipe tests based on user feedback.
+7. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
+8. Refine menu scheduling equipment capacity assumptions and holding-wait presentation based on user feedback.
+9. Refine heat-up defaults and seed ingredient requirements based on user feedback.
+10. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
+11. Use own food photographs as recipe previews where available, replacing the generated editorial previews.
+12. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 
