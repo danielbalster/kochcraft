@@ -61,3 +61,5 @@
 - [x] Add kitchen-machine flow variants merging steps for Kürbissuppe, Kichererbsen-Curry, Linsensuppe and Risotto alla Milanese.
 - [x] Add gas-grill and charcoal-grill variants for steak, Thüringer Rostbratwurst, Souvlaki, Gyros and Pljeskavica.
 - [x] Verify tests, type check and build after the equipment adaptation additions.
+- [x] Add kitchen-machine flow variants for classic sauces Béchamel, Velouté, Espagnole, Béarnaise and Hollandaise.
+- [x] Add whisk, hand mixer, bread slicing machine and moulinette equipment with descriptions, hygiene notes, relations and processing references.

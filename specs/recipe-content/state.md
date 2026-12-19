@@ -20,7 +20,7 @@ Approval: pending user approval
 - The ingredient database adds German-available pepper, lentil, salad and vegetable varieties; every seed ingredient is used in at least one recipe or compiler option.
 - The home screen offers category filters and a dedicated `Brot backen` section with twelve bread recipes, including the `Hefebrot Grundrezept` Food Compiler.
 - Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping and baking.
-- Equipment catalog uses generic names and covers air fryer, kitchen machine with cooking function, steamer, sous-vide, plancha, teppan, gas grill and charcoal grill.
+- Equipment catalog uses generic names and covers air fryer, kitchen machine with cooking function, steamer, sous-vide, plancha, teppan, gas grill, charcoal grill, whisk, hand mixer, bread slicing machine and moulinette; kitchen-machine flow variants cover Béchamel, Velouté, Espagnole, Béarnaise and Hollandaise in addition to soups, curries and risotto.
 - Recipe variants cover plancha and teppan on pancakes, potato fritters and pan dishes, air fryer on oven dishes including phase adjustments, kitchen machine with cooking function flow merges for Kürbissuppe, Kichererbsen-Curry, Linsensuppe and Risotto alla Milanese, gas and charcoal grill for steak, Rostbratwurst, Souvlaki, Gyros and Pljeskavica, and teppan on Okonomiyaki, Tortillas, Quesadillas and stir-fried dishes.
 - Existing Food Compiler recipes are extended with cuisine-specific options and presets; the bread compiler is added.
 - Recipe previews are realistic editorial WebP images under `public/media/recipes/`, generated incrementally with the `recipe-previews` script from deterministic per-dish prompts and special recipe overrides.

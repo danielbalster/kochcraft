@@ -5,6 +5,7 @@ import { test } from 'node:test';
 import {
   equipmentReplacements,
   getSelectedEquipment,
+  recipeRelevantEquipmentIds,
   resolveRecipePhases,
   resolveRecipeSteps,
   resolveRecipeTotalMinutes,
@@ -161,4 +162,129 @@ test('grill flow variants replace pan steps and step variants map replaced equip
   const garen = resolved.find((step) => step.id === 'garen');
   assert.equal(garen?.equipmentIds?.includes('plancha'), true);
   assert.equal(garen?.equipmentIds?.includes('pfanne'), false);
+});
+
+test('catalog adds whisk, hand mixer, bread slicer and moulinette with automatic replacement rules', () => {
+  const catalog = loadCatalog();
+  const byId = new Map(catalog.map((item) => [item.id, item]));
+  for (const id of ['schneebesen', 'handmixer', 'brotschneidemaschine', 'moulinette']) {
+    const item = byId.get(id);
+    assert.ok(item, `${id} should exist`);
+    assert.ok(item?.hygiene && item.hygiene.length > 0);
+    assert.ok(item?.processingIds && item.processingIds.length > 0);
+  }
+  assert.ok(byId.get('plancha')?.autoReplacesIds?.includes('pfanne'));
+  assert.ok(byId.get('teppan')?.autoReplacesIds?.includes('pfanne'));
+  assert.ok(byId.get('kuechenmaschine')?.autoReplacesIds?.includes('schneebesen'));
+  assert.ok(byId.get('kuechenmaschine')?.autoReplacesIds?.includes('handmixer'));
+  assert.ok(byId.get('kuechenmaschine')?.autoReplacesIds?.includes('waage'));
+  assert.ok(byId.get('brotschneidemaschine')?.contextualReplaces?.some((rule) => rule.id === 'messer'));
+  assert.ok(byId.get('moulinette')?.contextualReplaces?.some((rule) => rule.id === 'messer'));
+  assert.ok(byId.get('blender')?.contextualReplaces?.some((rule) => rule.id === 'messer'));
+});
+
+test('plancha and teppan are offered on plain pan recipes and adapt steps without authored variants', () => {
+  const catalog = loadCatalog();
+  const recipe = loadRecipe('steak-mit-kartoffeln');
+  assert.equal(recipe.flowVariants?.plancha, undefined);
+  const relevant = recipeRelevantEquipmentIds(recipe, catalog);
+  assert.ok(relevant.includes('plancha'));
+  assert.ok(relevant.includes('teppan'));
+
+  for (const key of ['plancha', 'teppan']) {
+    const selected = getSelectedEquipment(recipe, [key], catalog);
+    assert.equal(selected.includes('pfanne'), false);
+    assert.ok(selected.includes(key));
+    const steps = resolveRecipeSteps(recipe, selected, catalog);
+    const seared = steps.find((step) => step.id === 'steak-seite-1');
+    assert.equal(seared?.equipmentIds?.includes(key), true);
+    assert.equal(seared?.equipmentIds?.includes('pfanne'), false);
+    assert.match(seared?.instruction ?? '', key === 'plancha' ? /Plancha-Grillplatte/ : /Teppan/);
+    assert.doesNotMatch(seared?.instruction ?? '', /Pfanne/);
+  }
+});
+
+test('kitchen machine replaces whisk, mixer, scale and pot staircase in any recipe', () => {
+  const catalog = loadCatalog();
+  const recipe = loadRecipe('de-kartoffelsuppe');
+  assert.equal(recipe.equipment.some((item) => item.id === 'kuechenmaschine'), false);
+  const relevant = recipeRelevantEquipmentIds(recipe, catalog);
+  assert.ok(relevant.includes('kuechenmaschine'));
+
+  const selected = getSelectedEquipment(recipe, ['kuechenmaschine'], catalog);
+  assert.ok(selected.includes('kuechenmaschine'));
+  assert.equal(selected.includes('topf'), false);
+  assert.ok(selected.includes('herd'));
+  const steps = resolveRecipeSteps(recipe, selected, catalog);
+  const anduensten = steps.find((step) => step.id === 'anduensten');
+  assert.deepEqual(anduensten?.equipmentIds, ['kuechenmaschine']);
+  assert.match(anduensten?.instruction ?? '', /Behälter der Küchenmaschine/);
+  assert.doesNotMatch(anduensten?.instruction ?? '', /Topf/);
+  const puerieren = steps.find((step) => step.id === 'puerieren');
+  assert.deepEqual(puerieren?.equipmentIds, ['kuechenmaschine']);
+  assert.match(puerieren?.instruction ?? '', /Küchenmaschine mit Kochfunktion/);
+  const croutons = steps.find((step) => step.id === 'croutons');
+  assert.ok(croutons?.equipmentIds?.includes('herd'));
+  assert.ok(croutons?.equipmentIds?.includes('pfanne'));
+});
+
+test('pancakes adapt whisk and mixing bowl to the kitchen machine automatically', () => {
+  const catalog = loadCatalog();
+  const recipe = loadRecipe('wk-amerikanisch-pancakes');
+  const selected = getSelectedEquipment(recipe, ['kuechenmaschine'], catalog);
+  assert.ok(selected.includes('kuechenmaschine'));
+  assert.equal(selected.includes('waage'), false);
+  const steps = resolveRecipeSteps(recipe, selected, catalog);
+  const teig = steps.find((step) => step.id === 'teig');
+  assert.ok(teig?.equipmentIds?.includes('kuechenmaschine'));
+  assert.equal(teig?.equipmentIds?.includes('schuessel'), false);
+  assert.match(teig?.instruction ?? '', /Rührwerk der Küchenmaschine mit Kochfunktion/);
+  assert.match(teig?.instruction ?? '', /Behälter der Küchenmaschine/);
+  assert.doesNotMatch(teig?.instruction ?? '', /Schneebesen/);
+});
+
+test('kitchen machine flow merges sauce steps for Béchamel and Hollandaise', () => {
+  const catalog = loadCatalog();
+  const bechamel = loadRecipe('basis-bechamel');
+  const selected = getSelectedEquipment(bechamel, ['kuechenmaschine'], catalog);
+  assert.equal(selected.includes('topf'), false);
+  assert.equal(selected.includes('herd'), false);
+  const steps = resolveRecipeSteps(bechamel, selected, catalog);
+  assert.deepEqual(steps.map((step) => step.id), ['kuechenmaschine-bechamel']);
+  assert.match(steps[0]?.instruction ?? '', /90 °C/);
+  assert.deepEqual(steps[0]?.equipmentIds, ['kuechenmaschine']);
+
+  const hollandaise = loadRecipe('basis-sauce-hollandaise');
+  const hollandaiseSteps = resolveRecipeSteps(
+    hollandaise,
+    getSelectedEquipment(hollandaise, ['kuechenmaschine'], catalog),
+    catalog,
+  );
+  assert.deepEqual(hollandaiseSteps.map((step) => step.id), ['kuechenmaschine-hollandaise']);
+  assert.match(hollandaiseSteps[0]?.instruction ?? '', /65 °C/);
+});
+
+test('bread slicing machine and moulinette adapt bread and herb steps contextually', () => {
+  const catalog = loadCatalog();
+  const bread = loadRecipe('brot-vollkorn');
+  const slicerRelevant = recipeRelevantEquipmentIds(bread, catalog);
+  assert.ok(slicerRelevant.includes('brotschneidemaschine'));
+  const slicerSelected = getSelectedEquipment(bread, ['brotschneidemaschine'], catalog);
+  assert.ok(slicerSelected.includes('brotschneidemaschine'));
+  assert.equal(slicerSelected.includes('messer'), false);
+  const breadSteps = resolveRecipeSteps(bread, slicerSelected, catalog);
+  const auskuehlen = breadSteps.find((step) => step.id === 'auskuehlen');
+  assert.deepEqual(auskuehlen?.equipmentIds, ['brotschneidemaschine']);
+  assert.match(auskuehlen?.instruction ?? '', /mit der Brotschneidemaschine in Scheiben schneiden/);
+
+  const tabbouleh = loadRecipe('ar-tabbouleh');
+  assert.ok(recipeRelevantEquipmentIds(tabbouleh, catalog).includes('moulinette'));
+  assert.ok(recipeRelevantEquipmentIds(tabbouleh, catalog).includes('blender'));
+  const herbSelected = getSelectedEquipment(tabbouleh, ['moulinette'], catalog);
+  assert.ok(herbSelected.includes('moulinette'));
+  const herbSteps = resolveRecipeSteps(tabbouleh, herbSelected, catalog);
+  const herbs = herbSteps.find((step) => step.id === 'kraeuter-gemuese');
+  assert.ok(herbs?.equipmentIds?.includes('moulinette'));
+  assert.match(herbs?.instruction ?? '', /mit der Moulinette fein zerkleinern/);
+  assert.match(herbs?.instruction ?? '', /Tomaten und Gurke fein würfeln/);
 });

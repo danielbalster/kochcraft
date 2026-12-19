@@ -114,6 +114,10 @@
     {
       "id": "schneidebrett",
       "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -168,5 +172,67 @@
       ],
       "alertText": "Die Sauce ist fertig. Jetzt anrichten."
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Butter schmelzen, Eigelb aufschlagen und Sauce binden mit kontrollierter Temperatur im selben Behälter.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-hollandaise",
+          "phaseId": "fertig",
+          "title": "Sauce Hollandaise in der Küchenmaschine rühren",
+          "instruction": "Butter im Behälter der Küchenmaschine bei 80 °C schmelzen. Eigelb, 1 EL Wasser und Zitronensaft zugeben und bei 65 °C mit dem Rührwerk cremig aufschlagen. Die flüssige Butter langsam in dünnem Strahl bei laufendem Rührwerk einarbeiten, bis die Sauce bindet. Mit Salz, Muskatnuss und etwas Zitronensaft abschmecken.",
+          "durationMinutes": 5,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 80 °C schmelzen, 65 °C aufschlagen, Rührwerk",
+          "ingredients": [
+            {
+              "id": "butter",
+              "form": "Butter"
+            },
+            {
+              "id": "eigelb",
+              "form": "Eigelb"
+            },
+            {
+              "id": "zitrone",
+              "form": "Zitrone"
+            },
+            {
+              "id": "sahne",
+              "form": "Sahne"
+            },
+            {
+              "id": "salz",
+              "form": "Salz"
+            },
+            {
+              "id": "zucker",
+              "form": "Zucker"
+            },
+            {
+              "id": "muskat",
+              "form": "Muskatnuss"
+            }
+          ],
+          "tests": [],
+          "replacesStepIds": [
+            "sauce"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "fertig",
+          "name": "Fertigstellen in der Küchenmaschine",
+          "startMinute": 0,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 5
+    }
+  }
 }

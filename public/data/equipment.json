@@ -83,6 +83,24 @@
       ]
     },
     {
+      "id": "schneebesen",
+      "name": "Schneebesen",
+      "category": "Vorbereitung",
+      "description": "Handgerät aus Drahtschlaufen zum Aufschlagen und Verrühren.",
+      "usage": "Zum Aufschlagen von Sahne und Eiweiß sowie zum glatten Verrühren von Teigen, Saucen und Dressings.",
+      "hygiene": "Nach Gebrauch unter heißem Wasser abspülen und trocknen, damit keine Speisereste zwischen den Drähten antrocknen; bei Kontakt mit rohen Eiern oder tierischen Zutaten gründlich mit Spülmittel reinigen.",
+      "similarIds": [
+        "handmixer",
+        "kuechenmaschine",
+        "mixer"
+      ],
+      "processingIds": [
+        "verruehren",
+        "mischen",
+        "schlagen"
+      ]
+    },
+    {
       "id": "waage",
       "name": "Küchenwaage",
       "category": "Vorbereitung",
@@ -397,7 +415,7 @@
       "name": "Plancha-Grillplatte",
       "category": "Kochen",
       "description": "Schwere, wärmespeichernde Grillplatte für kräftige Röstaromen und große Auflagen.",
-      "usage": "Zum scharfen Anbraten von Gemüse, Fleisch, Fisch, Pfannkuchen, Kartoffelpuffern und Tortillas; vorheizen für gleichmäßige, anhaltende Hitze und große Flächen nutzen.",
+      "usage": "Zum scharfen Anbraten von Gemüse, Fleisch, Fisch, Pfannkuchen, Kartoffelpuffern und Tortillas; vorheizen für gleichmäßige, anhaltende Hitze und große Flächen nutzen. Ersetzt in fast allen Rezepten die Pfanne.",
       "hygiene": "Nach rohem Fleisch oder Fisch sofort heiß reinigen und Fettreste entfernen; vor dem nächsten Garen vollständig erhitzen.",
       "similarIds": [
         "pfanne",
@@ -415,7 +433,10 @@
         "vorheizen",
         "teilen"
       ],
-      "heatUpMinutes": 10
+      "heatUpMinutes": 10,
+      "autoReplacesIds": [
+        "pfanne"
+      ]
     },
     {
       "id": "teppan",
@@ -443,7 +464,10 @@
         "mischen",
         "verruehren"
       ],
-      "heatUpMinutes": 10
+      "heatUpMinutes": 10,
+      "autoReplacesIds": [
+        "pfanne"
+      ]
     },
     {
       "id": "gasgrill",
@@ -586,8 +610,8 @@
       "id": "kuechenmaschine",
       "name": "Küchenmaschine mit Kochfunktion",
       "category": "Multifunktion",
-      "description": "Moderne Küchenmaschine mit Waage, Rührwerk, Mixer und Kochfunktion.",
-      "usage": "Zum Wiegen, Zerkleinern, Kneten, Rühren, Mixen und kontrollierten Erhitzen in einem Behälter; ersetzt für geeignete Gerichte Mixer, Pürierstab, Topf und Herd und fasst mehrere Arbeitsschritte zusammen.",
+      "description": "Moderne Küchenmaschine mit integrierter Waage, Rührwerk, Mixer und Kochfunktion.",
+      "usage": "Zum Wiegen, Zerkleinern, Schlagen, Kneten, Rühren, Mixen und kontrollierten Erhitzen in einem Behälter; ersetzt Schneebesen, Handmixer, Standmixer, Pürierstab, Blender, Moulinette, Küchenwaage sowie Topf und Herd für Saucen, Suppen und Eintöpfe und fasst mehrere Arbeitsschritte zusammen.",
       "hygiene": "Knethaken, Schüssel und Deckel nach Kontakt mit rohen Zutaten heiß reinigen; Dichtungen und Rillen auf Rückstände prüfen.",
       "similarIds": [
         "dampfgarer",
@@ -600,6 +624,11 @@
       "replacesIds": [
         "mixer",
         "stabmixer",
+        "schneebesen",
+        "handmixer",
+        "blender",
+        "moulinette",
+        "waage",
         "topf",
         "herd"
       ],
@@ -611,6 +640,7 @@
         "mixen",
         "mischen",
         "verruehren",
+        "schlagen",
         "püriert",
         "hacken",
         "fein-gehackt",
@@ -622,6 +652,17 @@
         "geschmort",
         "gedaempft",
         "vorheizen"
+      ],
+      "autoReplacesIds": [
+        "schneebesen",
+        "handmixer",
+        "mixer",
+        "stabmixer",
+        "blender",
+        "moulinette",
+        "waage",
+        "topf",
+        "herd"
       ]
     },
     {
@@ -664,9 +705,38 @@
         "mixen",
         "püriert",
         "hacken",
+        "fein-gehackt",
         "zerdrueckt",
         "mischen",
-        "verruehren"
+        "verruehren",
+        "schlagen"
+      ],
+      "contextualReplaces": [
+        {
+          "id": "messer",
+          "keywords": [
+            "Kräuter",
+            "Petersilie",
+            "Minze",
+            "Koriander",
+            "Dill",
+            "Basilikum",
+            "Schnittlauch",
+            "Rosmarin",
+            "Thymian",
+            "Oregano",
+            "Estragon",
+            "Kerbel",
+            "Bärlauch",
+            "Salbei",
+            "Liebstöckel",
+            "Knoblauch"
+          ],
+          "verbs": [
+            "hack",
+            "zerkleiner"
+          ]
+        }
       ]
     },
     {
@@ -879,6 +949,126 @@
         "mischen",
         "abgiessen",
         "abtropfen"
+      ]
+    },
+    {
+      "id": "handmixer",
+      "name": "Handmixer",
+      "category": "Multifunktion",
+      "description": "Elektrisches Handrührgerät mit Rührbesen für Teige, Cremes und Saucen.",
+      "usage": "Zum Schlagen, Rühren und Mixen kleiner und mittlerer Mengen; ersetzt den Schneebesen.",
+      "hygiene": "Rührbesen und Knethaken nach Gebrauch abnehmen, heiß abspülen und trocknen; nach rohen Eiern oder tierischen Zutaten gründlich reinigen und das Gehäuse nur feucht abwischen.",
+      "similarIds": [
+        "schneebesen",
+        "mixer",
+        "kuechenmaschine",
+        "stabmixer"
+      ],
+      "replacesIds": [
+        "schneebesen"
+      ],
+      "autoReplacesIds": [
+        "schneebesen"
+      ],
+      "processingIds": [
+        "mixen",
+        "verruehren",
+        "mischen",
+        "schlagen",
+        "kneten"
+      ]
+    },
+    {
+      "id": "brotschneidemaschine",
+      "name": "Brotschneidemaschine",
+      "category": "Vorbereitung",
+      "description": "Elektrische Schneidemaschine für gleichmäßige Brotscheiben.",
+      "usage": "Zum Schneiden von Brot, Toast, Baguette und Stollen in gleichmäßige Scheiben; ersetzt das Messer beim Aufschneiden von Brot.",
+      "hygiene": "Nach jedem Gebrauch Krümel entfernen und Klinge sowie Führung abwischen oder abnehmen und reinigen; nach Kontakt mit rohen Zutaten gründlich säubern, Klinge abdecken und trocken lagern.",
+      "similarIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "contextualReplaces": [
+        {
+          "id": "messer",
+          "keywords": [
+            "Brot",
+            "Baguette",
+            "Toast",
+            "Brioche",
+            "Laib",
+            "Brötchen",
+            "Bagel",
+            "Sandwichbrot",
+            "Pumpernickel",
+            "Weißbrot",
+            "Vollkornbrot",
+            "Sauerteigbrot",
+            "Bauernbrot",
+            "Dinkelbrot",
+            "Stollen"
+          ],
+          "verbs": [
+            "schneid",
+            "aufschneid",
+            "scheib"
+          ]
+        }
+      ],
+      "processingIds": [
+        "schneiden",
+        "in-scheiben-geschnitten",
+        "teilen"
+      ]
+    },
+    {
+      "id": "moulinette",
+      "name": "Moulinette (Küchenhacke)",
+      "category": "Vorbereitung",
+      "description": "Kompakte elektrische Küchenhacke mit rotierendem Messer.",
+      "usage": "Zum feinen Zerkleinern von Kräutern, Knoblauch, Zwiebeln, Nüssen und kleinen Mengen Gemüse; gleichmäßiger als das Hacken mit dem Messer.",
+      "hygiene": "Behälter und Klinge nach jedem Gebrauch zerlegen und reinigen; nach rohen Zutaten heiß abwaschen und vollständig trocknen, damit sich keine Reste hinter der Dichtung sammeln.",
+      "similarIds": [
+        "messer",
+        "blender",
+        "mixer",
+        "kuechenmaschine"
+      ],
+      "contextualReplaces": [
+        {
+          "id": "messer",
+          "keywords": [
+            "Kräuter",
+            "Petersilie",
+            "Minze",
+            "Koriander",
+            "Dill",
+            "Basilikum",
+            "Schnittlauch",
+            "Rosmarin",
+            "Thymian",
+            "Oregano",
+            "Estragon",
+            "Kerbel",
+            "Bärlauch",
+            "Salbei",
+            "Liebstöckel",
+            "Knoblauch"
+          ],
+          "verbs": [
+            "hack",
+            "zerkleiner"
+          ]
+        }
+      ],
+      "processingIds": [
+        "hacken",
+        "fein-gehackt",
+        "grob-gehackt",
+        "schneiden",
+        "mischen",
+        "zerdrueckt"
       ]
     }
   ],

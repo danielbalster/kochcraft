@@ -55,3 +55,23 @@ As a home cook, I want to continue to preparation after choosing equipment.
 Acceptance criteria:
 - A back action returns to the time plan.
 - A primary action continues to preparation.
+
+## US-7: Replace common tools broadly with capability-based alternatives
+
+As a home cook, I want my plancha, teppan or kitchen machine to replace the tools it can handle in any recipe so that I can follow recipes without reaching for redundant equipment.
+
+Acceptance criteria:
+- Plancha and teppan are offered on every recipe that uses a frying pan and rewrite pan instructions even without an authored variant.
+- The kitchen machine is offered where a recipe uses a whisk, hand mixer, mixer, blender, moulinette, scale, pot or stove, and rewrites those tool references and equipment lists automatically.
+- On sauces, soups and curries the kitchen machine uses its bowl, stirring attachment, heating and integrated scale; authored flow variants merge steps for Béchamel, Velouté, Espagnole, Béarnaise, Hollandaise, Kürbissuppe, Curry, Linsensuppe and Risotto.
+- The stove stays required when the recipe still cooks in a pan on the stove.
+
+## US-8: Use a bread slicing machine or herb chopper instead of a knife
+
+As a home cook with a bread slicing machine, moulinette or blender, I want recipes to use them for bread slicing and herb mincing so that I get faster and more even results.
+
+Acceptance criteria:
+- A bread slicing machine is offered on recipes that slice bread and rewrites bread slicing steps to use the machine.
+- When only bread slicing uses the knife, the knife is superseded; otherwise it remains for other cutting tasks.
+- A moulinette or blender is offered on recipes that mince herbs or garlic and rewrites the matching clauses to use the tool.
+- Preparation tasks and heat-up tasks follow the same equipment replacements.

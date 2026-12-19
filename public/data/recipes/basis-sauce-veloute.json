@@ -105,6 +105,10 @@
     {
       "id": "herd",
       "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -156,5 +160,51 @@
       ],
       "alertText": "Sauce Velouté ist fertig. Bei Bedarf durch ein feines Sieb passieren."
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Mehlschwitze anrühren und mit Brühe abbinden im selben Behälter mit Rührwerk.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-veloute",
+          "phaseId": "sauce",
+          "title": "Sauce Velouté in der Küchenmaschine rühren",
+          "instruction": "Butter und Mehl in den Behälter der Küchenmaschine geben und bei 100 °C 2 Minuten mit dem Rührwerk hell anschwitzen, ohne dass die Mehlschwitze Farbe nimmt. Gemüsebrühe angießen und 8–10 Minuten bei 90 °C mit langsamem Rührwerk simmern lassen, bis die Sauce leicht bindet. Mit Salz und Pfeffer abschmecken.",
+          "durationMinutes": 15,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 100 °C anschwitzen, 90 °C simmern, Rührwerk",
+          "ingredients": [
+            {
+              "id": "butter",
+              "form": "glatt geschmolzen"
+            },
+            {
+              "id": "mehl",
+              "form": "hell angeschwitzt"
+            },
+            {
+              "id": "bruehe",
+              "form": "eingerührt"
+            }
+          ],
+          "replacesStepIds": [
+            "mehlschwitze",
+            "ablöschen"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "sauce",
+          "name": "Sauce in der Küchenmaschine",
+          "startMinute": 0,
+          "durationMinutes": 15
+        }
+      ],
+      "totalMinutes": 15
+    }
+  }
 }

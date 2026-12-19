@@ -99,6 +99,10 @@
     {
       "id": "herd",
       "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -142,5 +146,57 @@
         "herd"
       ]
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Mehlschwitze und Sauce mit Rührwerk und kontrollierter Temperatur in einem Behälter.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-bechamel",
+          "phaseId": "bechamel",
+          "title": "Béchamel in der Küchenmaschine rühren",
+          "instruction": "Butter im Behälter der Küchenmaschine bei 100 °C schmelzen. Mehl zugeben und 1 Minute mit dem Rührwerk anschwitzen. Milch angießen und 6–7 Minuten bei 90 °C mit langsamem Rührwerk zu einer glatten Sauce rühren. Mit Muskatnuss, Salz und Pfeffer abschmecken.",
+          "durationMinutes": 8,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 100 °C schmelzen, 90 °C rühren, Rührwerk",
+          "ingredients": [
+            {
+              "id": "butter"
+            },
+            {
+              "id": "mehl"
+            },
+            {
+              "id": "milch"
+            },
+            {
+              "id": "muskat"
+            },
+            {
+              "id": "salz"
+            },
+            {
+              "id": "pfeffer"
+            }
+          ],
+          "tests": [],
+          "replacesStepIds": [
+            "bechamel-anruehren"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "bechamel",
+          "name": "Béchamel in der Küchenmaschine",
+          "startMinute": 0,
+          "durationMinutes": 8
+        }
+      ],
+      "totalMinutes": 8
+    }
+  }
 }

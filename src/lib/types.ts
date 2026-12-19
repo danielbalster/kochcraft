@@ -37,6 +37,12 @@ export interface RecipeEquipment {
   beforeStepId?: string;
 }
 
+export interface EquipmentContextRule {
+  id: string;
+  keywords: string[];
+  verbs?: string[];
+}
+
 export interface EquipmentItem {
   id: string;
   name: string;
@@ -48,6 +54,8 @@ export interface EquipmentItem {
   heatUpMinutes?: number;
   similarIds?: string[];
   replacesIds?: string[];
+  autoReplacesIds?: string[];
+  contextualReplaces?: EquipmentContextRule[];
   processingIds?: string[];
 }
 

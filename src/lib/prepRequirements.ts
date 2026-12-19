@@ -1,6 +1,9 @@
 import {
+  adaptTextToEquipmentReplacements,
   equipmentName,
   getSelectedEquipment,
+  mapEquipmentIdsWithReplacements,
+  recipeEquipmentReplacements,
   resolveRecipePhases,
   resolveRecipeSteps,
   resolveRecipeTotalMinutes,
@@ -142,6 +145,22 @@ export function heatUpTasks(
       ...(beforeStepId ? { beforeStepId } : {}),
     });
   }
+  const declaredIds = new Set(recipe.equipment.map((entry) => entry.id));
+  for (const equipmentId of selectedList) {
+    if (declaredIds.has(equipmentId) || explicitHeatUps.has(equipmentId)) continue;
+    const catalogItem = catalogById.get(equipmentId);
+    const minutes = effectiveHeatUpMinutes({ id: equipmentId, mandatory: false }, catalogItem);
+    if (minutes === undefined) continue;
+    const beforeStepId = firstStepUsingEquipment(recipe, equipmentId, selectedList, catalog);
+    if (!beforeStepId) continue;
+    tasks.push({
+      id: `heatup:${equipmentId}`,
+      title: `${equipmentName(catalog, equipmentId)} vorheizen`,
+      durationMinutes: minutes,
+      equipmentIds: [equipmentId],
+      beforeStepId,
+    });
+  }
   return tasks;
 }
 
@@ -158,11 +177,33 @@ export function preparationChecklist(
   catalog: EquipmentItem[] = [],
   selectedEquipmentIds?: string[],
 ): PreparationTask[] {
+  const selected = selectedEquipmentIds ?? getSelectedEquipment(recipe, undefined, catalog);
+  const rawSelected = getSelectedEquipment(recipe, selected);
+  const replacements = recipeEquipmentReplacements(recipe, catalog, rawSelected);
+  const adaptTask = (task: PreparationTask): PreparationTask => {
+    if (replacements.size === 0) return task;
+    return {
+      ...task,
+      title: adaptTextToEquipmentReplacements(task.title, replacements, catalog),
+      description: task.description
+        ? adaptTextToEquipmentReplacements(task.description, replacements, catalog)
+        : undefined,
+      equipmentIds: mapEquipmentIdsWithReplacements(task.equipmentIds, replacements),
+      subtasks: task.subtasks?.map((subtask) => ({
+        ...subtask,
+        title: adaptTextToEquipmentReplacements(subtask.title, replacements, catalog),
+        description: subtask.description
+          ? adaptTextToEquipmentReplacements(subtask.description, replacements, catalog)
+          : undefined,
+        equipmentIds: mapEquipmentIdsWithReplacements(subtask.equipmentIds, replacements),
+      })),
+    };
+  };
   return [
-    ...heatUpTasks(recipe, catalog, selectedEquipmentIds),
+    ...heatUpTasks(recipe, catalog, selected),
     ...recipe.preparation,
     ...ingredientPrepTasks(recipe),
-  ];
+  ].map(adaptTask);
 }
 
 export function effectiveLeadTimeMinutes(

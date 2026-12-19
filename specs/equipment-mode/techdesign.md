@@ -12,7 +12,11 @@ Equipment catalog (`public/data/equipment.json`):
       "name": "Küchenmesser",
       "category": "Vorbereitung",
       "hygiene": "German cleaning and cross-contamination guidance",
-      "replacesIds": ["optional equipment ids this tool supersedes"]
+      "replacesIds": ["equipment ids superseded when both are selected"],
+      "autoReplacesIds": ["equipment ids automatically replaced in any recipe"],
+      "contextualReplaces": [
+        { "id": "messer", "keywords": ["Brot"], "verbs": ["schneid"] }
+      ]
     }
   ],
   "hygieneRules": ["German kitchen hygiene best practices"]
@@ -51,7 +55,7 @@ Record<string, {
 }>
 ```
 
-`replacesIds` in the catalog covers plancha/teppan replacing pan, air fryer replacing oven and deep fryer, and kitchen machine with cooking function replacing stand mixer, immersion blender, pot and stove. `replacesEquipmentIds` on a flow variant covers recipe-specific supersessions such as the air fryer superseding the baking tray on Ofengemüse or the pan and stove on Kartoffelpuffer.
+`replacesIds` in the catalog covers plancha/teppan replacing pan, air fryer replacing oven and deep fryer, and kitchen machine with cooking function replacing whisk, hand mixer, stand mixer, blender, immersion blender, moulinette, scale, pot and stove. `replacesEquipmentIds` on a flow variant covers recipe-specific supersessions such as the air fryer superseding the baking tray on Ofengemüse or the pan and stove on Kartoffelpuffer. `autoReplacesIds` enables broad automatic substitution and step rewriting; `contextualReplaces` matches recipe keywords and verb stems for bread slicer, moulinette and blender knife replacement.
 
 ## Helpers
 
@@ -60,13 +64,17 @@ Record<string, {
 - `equipmentName(catalog, id)` resolves a German display name with the id as fallback.
 - `getMandatoryEquipmentIds(recipe)` collects mandatory equipment ids.
 - `equipmentReplacements(catalog, selected)` maps each replaced tool id to the selected tool that replaces it using catalog relations.
-- `recipeEquipmentReplacements(recipe, catalog, selected)` extends that map with `replacesEquipmentIds` from active flow variants.
+- `recipeEquipmentReplacements(recipe, catalog, selected)` extends that map with `replacesEquipmentIds` from active flow variants, conditionally keeps the stove when a recipe uses it with a pan, and adds contextual knife replacements when a tool covers every knife step.
 - `getSelectedEquipment(recipe, stored, catalog)` merges mandatory ids, applies stored selection and removes tools replaced by another selected tool.
+- `recipeRelevantEquipmentIds(recipe, catalog)` adds named tools and automatic or contextual replacement candidates to the selection screen.
+- `equipmentAdaptsRecipe(recipe, item, catalog)` marks tools that adapt a recipe for hints and info box.
+- `recipeEquipmentReplacements` also feeds preparation task adaptation through `preparationChecklist`, mapping task equipment ids and rewriting task text.
 - `activeFlowVariant(recipe, selected)` returns the first matching flow variant key.
 - `resolveRecipePhases(recipe, selected)` returns flow variant phases or base phases.
 - `resolveRecipeSteps(recipe, selected, catalog)` builds the flow steps for the selected equipment, applies step variants and maps replaced equipment ids inside variant steps to the replacing tool.
 - `resolveRecipeTotalMinutes(recipe, selected)` returns the flow variant total time when present.
-- `resolveStep(step, selected, catalog)` finds the first matching step variant key, applies its overrides and substitutes replaced equipment ids.
+- `resolveStep(step, selected, catalog)` finds the first matching step variant key, applies its overrides and substitutes replaced equipment ids; without an authored variant it runs automatic adaptation.
+- Automatic adaptation (`adaptStepAutomatically`) maps auto-replaced equipment, rewrites German tool references (pan to plancha/teppan, pot/stove/whisk/mixers/scale/bowl to the kitchen machine) and applies contextual replacements for bread slicing and herb chopping.
 - `resolveRecipeTotalMinutes(recipe, selected)` returns a flow variant total time when present and falls back to the recipe total.
 - `recipeHasVariants(recipe)`, `variantEquipmentIds(recipe)` and `recipeEquipmentIds(recipe)` drive hints and filtering on the selection screen and include flow variants.
 - `stepStartOffsets`, `effectiveLeadTimeMinutes`, `preparationChecklist` and `flowPhasesWithLead` accept the selected equipment and resolve the same flow.

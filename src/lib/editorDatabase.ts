@@ -6,6 +6,7 @@ import type {
   DatabaseItemMeta,
   EditorCollection,
   EditorDatabase,
+  EquipmentContextRule,
   EquipmentItem,
   IngredientCatalogItem,
   MergeSummary,
@@ -296,6 +297,29 @@ export async function saveEditorDatabase(database: EditorDatabase): Promise<Edit
   return next;
 }
 
+function normalizeContextRules(value: unknown): EquipmentContextRule[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const rules: EquipmentContextRule[] = [];
+  for (const entry of value) {
+    if (!entry || typeof entry !== 'object') continue;
+    const record = entry as Record<string, unknown>;
+    const id = typeof record.id === 'string' ? record.id.trim() : '';
+    const keywords = Array.isArray(record.keywords)
+      ? record.keywords
+          .filter((keyword): keyword is string => typeof keyword === 'string' && keyword.trim().length > 0)
+          .map((keyword) => keyword.trim())
+      : [];
+    const verbs = Array.isArray(record.verbs)
+      ? record.verbs
+          .filter((verb): verb is string => typeof verb === 'string' && verb.trim().length > 0)
+          .map((verb) => verb.trim())
+      : [];
+    if (!id || keywords.length === 0) continue;
+    rules.push({ id, keywords, ...(verbs.length ? { verbs } : {}) });
+  }
+  return rules.length ? rules : undefined;
+}
+
 function normalizeCollectionItem<T extends StoredItem>(
   collection: EditorCollection,
   value: unknown,
@@ -366,6 +390,8 @@ function normalizeCollectionItem<T extends StoredItem>(
           : undefined,
       similarIds: normalizeRelationIds(record.similarIds),
       replacesIds: normalizeRelationIds(record.replacesIds),
+      autoReplacesIds: normalizeRelationIds(record.autoReplacesIds),
+      contextualReplaces: normalizeContextRules(record.contextualReplaces),
       processingIds: normalizeRelationIds(record.processingIds),
       ...meta,
     };

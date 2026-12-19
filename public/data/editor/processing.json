@@ -265,6 +265,13 @@
     "action": "bereitlegen"
   },
   {
+    "id": "schlagen",
+    "name": "schlagen",
+    "category": "Mischen",
+    "description": "Luftig aufschlagen oder cremig rühren, zum Beispiel Sahne, Eiweiß oder Saucen.",
+    "action": "schlagen"
+  },
+  {
     "id": "mischen",
     "name": "mischen",
     "category": "Tätigkeit",

@@ -32,7 +32,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content, plancha, teppan, grill and kitchen-machine adaptations |
 | [ingredient-checkin](ingredient-checkin/spec.md) | implemented | approved | Scaled ingredient checklist with tags and alternatives |
 | [time-management](time-management/spec.md) | implemented | pending user approval | Timing summary, compact flow graph, assistant lanes, subtasks, drag assignment, busy/waiting times |
-| [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection, tool replacement, step and flow variants, grills and teppan |
+| [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection, capability-based automatic and contextual tool replacement, step and flow variants, grills, teppan, whisk, mixers, bread slicer, moulinette |
 | [preparation-mode](preparation-mode/spec.md) | implemented | approved | Relaxed checklist for non-time-critical tasks |
 | [cooking-mode](cooking-mode/spec.md) | implemented | approved | Step-by-step cooking with timers, alerts and resume |
 | [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app workspace, auto ids, local reference databases with merge/branch, editable processings and preparation subtasks, machine interface, export and compiler authoring |

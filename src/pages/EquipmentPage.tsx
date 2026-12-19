@@ -4,13 +4,12 @@ import { CompilerNotice } from '../components/CompilerNotice';
 import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
 import { catalogInfoPath } from '../lib/catalogInfo';
 import {
+  equipmentAdaptsRecipe,
   equipmentName,
   getMandatoryEquipmentIds,
   getSelectedEquipment,
-  recipeEquipmentIds,
   recipeEquipmentReplacements,
-  recipeHasVariants,
-  variantEquipmentIds,
+  recipeRelevantEquipmentIds,
 } from '../lib/recipes';
 import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
@@ -47,7 +46,16 @@ export function EquipmentPage() {
   const rawSelected = getSelectedEquipment(recipe, state.equipment);
   const replacements = recipeEquipmentReplacements(recipe, catalog, rawSelected);
   const selected = getSelectedEquipment(recipe, state.equipment, catalog);
-  const relevantIds = new Set(recipeEquipmentIds(recipe));
+  const relevantIds = new Set(recipeRelevantEquipmentIds(recipe, catalog));
+  const adaptiveIds = new Set<string>();
+  for (const item of catalog) {
+    if (relevantIds.has(item.id) && equipmentAdaptsRecipe(recipe, item, catalog)) {
+      adaptiveIds.add(item.id);
+    }
+  }
+  const adaptiveNames = catalog
+    .filter((item) => adaptiveIds.has(item.id))
+    .map((item) => item.name);
   const categories: { name: string; items: typeof catalog }[] = [];
   for (const item of catalog) {
     if (!relevantIds.has(item.id)) continue;
@@ -70,8 +78,7 @@ export function EquipmentPage() {
     });
   };
 
-  const variantIds = variantEquipmentIds(recipe);
-  const variantsAvailable = recipeHasVariants(recipe);
+  const variantsAvailable = adaptiveIds.size > 0;
 
   return (
     <div className="page page-equipment">
@@ -82,8 +89,9 @@ export function EquipmentPage() {
         <h1>Geräte auswählen</h1>
         <p>
           Für {recipe.title} werden nur die passenden Geräte angezeigt. Pflichtgeräte sind bereits angehakt, optionale
-          Geräte kannst du ergänzen. Wählst du ein Alternativgerät wie Plancha, Heißluftfritteuse oder Küchenmaschine,
-          ersetzt es die Geräte, die es ablöst – und das Rezept passt Ablauf und Schritte automatisch an.
+          Geräte kannst du ergänzen. Wählst du ein Alternativgerät wie Plancha, Teppan, Küchenmaschine,
+          Brotschneidemaschine oder Moulinette, ersetzt es die Geräte, die es ablöst – und das Rezept passt Ablauf und
+          Schritte automatisch an.
         </p>
       </header>
 
@@ -101,11 +109,10 @@ export function EquipmentPage() {
       {variantsAvailable ? (
         <div className="info-box">
           <strong>Geräteabhängige Schritte:</strong> Mit{' '}
-          {variantIds.map((variantId) => equipmentName(catalog, variantId)).join(' oder ')} werden Ablauf und
-          Kochschritte angepasst.{' '}
-          {variantIds.some((variantId) => selected.includes(variantId))
-            ? 'Eine passende Variante ist aktiv.'
-            : 'Wähle ein passendes Gerät, um die Variante zu nutzen.'}
+          {adaptiveNames.join(', ')} werden Ablauf und Kochschritte angepasst.{' '}
+          {catalog.some((item) => adaptiveIds.has(item.id) && selected.includes(item.id))
+            ? 'Eine passende Anpassung ist aktiv.'
+            : 'Wähle ein passendes Gerät, um die Anpassung zu nutzen.'}
         </div>
       ) : null}
 
@@ -118,9 +125,9 @@ export function EquipmentPage() {
                 const mandatory = mandatoryIds.includes(item.id);
                 const supersededBy = replacements.get(item.id);
                 const checked = selected.includes(item.id);
-                const enhances = variantIds.includes(item.id);
+                const enhances = adaptiveIds.has(item.id);
                 const replaces = (item.replacesIds ?? []).filter(
-                  (replacedId) => relevantIds.has(replacedId) && rawSelected.includes(item.id),
+                  (replacedId) => replacedId !== item.id && relevantIds.has(replacedId),
                 );
                 return (
                   <li key={item.id}>
@@ -145,7 +152,8 @@ export function EquipmentPage() {
                         ) : null}
                         {replaces.length > 0 ? (
                           <span className="pill pill-soft">
-                            ersetzt {replaces.map((replacedId) => equipmentName(catalog, replacedId)).join(', ')}
+                            ersetzt {replaces.slice(0, 3).map((replacedId) => equipmentName(catalog, replacedId)).join(', ')}
+                            {replaces.length > 3 ? ' u. a.' : ''}
                           </span>
                         ) : null}
                         {!mandatory && enhances ? <span className="pill pill-soft">passt Schritte an</span> : null}

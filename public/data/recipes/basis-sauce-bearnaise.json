@@ -154,6 +154,10 @@
     {
       "id": "sieb",
       "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -253,5 +257,102 @@
       ],
       "alertText": "Sauce Béarnaise ist fertig. Lauwarm servieren."
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Reduktion, geschmolzene Butter und Sauce mit kontrollierter Temperatur und Rührwerk in einem Behälter.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-reduktion",
+          "phaseId": "reduktion",
+          "title": "Estragon-Reduktion in der Küchenmaschine ansetzen",
+          "instruction": "Schalotten, Estragonstiele und Pfefferkörner in den Behälter der Küchenmaschine geben und 10 Sekunden zerkleinern. Weißweinessig zugeben und bei 100 °C etwa 5 Minuten auf die Hälfte einkochen. Reduktion durch ein Sieb geben und abkühlen lassen.",
+          "durationMinutes": 8,
+          "equipmentIds": [
+            "kuechenmaschine",
+            "sieb"
+          ],
+          "equipmentState": "Küchenmaschine: 100 °C einkochen, Mixstufe zum Zerkleinern",
+          "ingredients": [
+            {
+              "id": "schalotten",
+              "form": "fein gehackt"
+            },
+            {
+              "id": "essig",
+              "form": "eingekocht"
+            }
+          ],
+          "replacesStepIds": [
+            "reduktion-ansetzen"
+          ]
+        },
+        {
+          "id": "kuechenmaschine-butter",
+          "phaseId": "sauce",
+          "title": "Butter in der Küchenmaschine schmelzen",
+          "instruction": "Butter im Behälter der Küchenmaschine bei 80 °C schmelzen und warm halten.",
+          "durationMinutes": 4,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 80 °C",
+          "ingredients": [
+            {
+              "id": "butter",
+              "form": "geschmolzen"
+            }
+          ],
+          "replacesStepIds": [
+            "butter-klären"
+          ]
+        },
+        {
+          "id": "kuechenmaschine-sauce",
+          "phaseId": "sauce",
+          "title": "Sauce Béarnaise in der Küchenmaschine aufschlagen",
+          "instruction": "Reduktion und Eigelbe in den Behälter der Küchenmaschine geben und bei 65 °C mit dem Rührwerk cremig aufschlagen. Geschmolzene Butter langsam in dünnem Strahl bei laufendem Rührwerk einarbeiten, bis die Sauce bindet. Gehackten Estragon und Petersilie unterrühren und mit Salz und Pfeffer abschmecken.",
+          "durationMinutes": 13,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 65 °C, Rührwerk",
+          "ingredients": [
+            {
+              "id": "eigelb",
+              "form": "cremig aufgeschlagen"
+            },
+            {
+              "id": "estragon",
+              "form": "fein gehackt"
+            },
+            {
+              "id": "petersilie",
+              "form": "fein gehackt"
+            }
+          ],
+          "replacesStepIds": [
+            "eigelb-aufschlagen",
+            "butter-einarbeiten"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "reduktion",
+          "name": "Reduktion in der Küchenmaschine",
+          "startMinute": 0,
+          "durationMinutes": 8
+        },
+        {
+          "id": "sauce",
+          "name": "Sauce in der Küchenmaschine",
+          "startMinute": 8,
+          "durationMinutes": 17
+        }
+      ],
+      "totalMinutes": 25
+    }
+  }
 }

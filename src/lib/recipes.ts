@@ -1,6 +1,7 @@
 import type {
   CookingStep,
   EquipmentCatalog,
+  EquipmentContextRule,
   EquipmentItem,
   Ingredient,
   Phase,
@@ -335,18 +336,426 @@ export function equipmentReplacements(
   return replacements;
 }
 
+const BASE_TOOL_ALIASES: Record<string, string[]> = {
+  schneebesen: ['Schneebesen', 'Rührbesen'],
+  handmixer: ['Handmixer', 'Handrührgerät'],
+  mixer: ['Standmixer', 'Mixer'],
+  stabmixer: ['Stabmixer', 'Pürierstab'],
+  blender: ['Blender'],
+  moulinette: ['Moulinette', 'Küchenhacke'],
+  waage: ['Küchenwaage', 'Waage'],
+  topf: ['Topf', 'Töpfe'],
+  herd: ['Herd'],
+  pfanne: ['Pfanne', 'Pfannenboden'],
+};
+
+const EQUIPMENT_NAME_ALIASES: Record<string, string[]> = {
+  schneebesen: ['Schneebesen', 'Rührbesen'],
+  handmixer: ['Handmixer', 'Handrührgerät'],
+  mixer: ['Standmixer', 'Mixer'],
+  stabmixer: ['Stabmixer', 'Pürierstab'],
+  blender: ['Blender'],
+  moulinette: ['Moulinette', 'Küchenhacke'],
+  brotschneidemaschine: ['Brotschneidemaschine'],
+  kuechenmaschine: ['Küchenmaschine', 'Kochfunktion'],
+};
+
+function escapeRegExp(value: string): string {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function boundaryPattern(phrase: string): RegExp {
+  return new RegExp(`(?<![\\p{L}])${escapeRegExp(phrase)}(?![\\p{L}])`, 'gu');
+}
+
+function dedupeIds(ids: string[]): string[] {
+  const result: string[] = [];
+  for (const id of ids) {
+    if (!result.includes(id)) result.push(id);
+  }
+  return result;
+}
+
+function toolAliases(baseId: string, catalog: EquipmentItem[]): string[] {
+  const aliases = BASE_TOOL_ALIASES[baseId];
+  if (aliases) return aliases;
+  const name = catalog.find((item) => item.id === baseId)?.name;
+  return name ? [name] : [baseId];
+}
+
+function textMentionsBaseTool(text: string | undefined, baseId: string, catalog: EquipmentItem[] = []): boolean {
+  if (!text) return false;
+  const lower = text.toLowerCase();
+  return toolAliases(baseId, catalog).some((alias) => lower.includes(alias.toLowerCase()));
+}
+
+function recipeMatchingText(recipe: Recipe): string {
+  const parts: string[] = [recipe.title, recipe.description];
+  for (const step of recipe.steps) {
+    parts.push(step.title, step.instruction, step.equipmentState ?? '');
+    for (const variant of Object.values(step.variants ?? {})) {
+      parts.push(variant.instruction, variant.equipmentState ?? '');
+    }
+  }
+  for (const task of recipe.preparation) {
+    parts.push(task.title, task.description ?? '');
+  }
+  for (const flowVariant of Object.values(recipe.flowVariants ?? {})) {
+    for (const step of flowVariant.steps ?? []) {
+      parts.push(step.title, step.instruction, step.equipmentState ?? '');
+    }
+  }
+  return parts.filter(Boolean).join(' ');
+}
+
+function recipeUsesEquipment(recipe: Recipe, baseId: string, catalog: EquipmentItem[]): boolean {
+  if (recipeEquipmentIds(recipe).includes(baseId)) return true;
+  return textMentionsBaseTool(recipeMatchingText(recipe), baseId, catalog);
+}
+
+function replacePatterns(text: string, patterns: Array<[RegExp, string]>): string {
+  let result = text;
+  for (const [pattern, replacement] of patterns) {
+    result = result.replace(pattern, replacement);
+  }
+  return result;
+}
+
+function replacementPatterns(
+  toolId: string,
+  baseId: string,
+  catalog: EquipmentItem[],
+): Array<[RegExp, string]> {
+  const p = (from: string, to: string): [RegExp, string] => [boundaryPattern(from), to];
+  if (baseId === 'pfanne' && toolId === 'plancha') {
+    return [
+      p('im heißen Pfannenboden', 'auf der heißen Plancha-Grillplatte'),
+      p('Pfannenboden', 'Plancha-Fläche'),
+      p('in die heiße Pfanne', 'auf die heiße Plancha-Grillplatte'),
+      p('in der heißen Pfanne', 'auf der heißen Plancha-Grillplatte'),
+      p('aus der heißen Pfanne', 'von der heißen Plancha-Grillplatte'),
+      p('in die Pfanne', 'auf die Plancha-Grillplatte'),
+      p('in der Pfanne', 'auf der Plancha-Grillplatte'),
+      p('aus der Pfanne', 'von der Plancha-Grillplatte'),
+      p('die Pfanne', 'die Plancha-Grillplatte'),
+      p('der Pfanne', 'der Plancha-Grillplatte'),
+      p('Pfanne', 'Plancha-Grillplatte'),
+    ];
+  }
+  if (baseId === 'pfanne' && toolId === 'teppan') {
+    return [
+      p('im heißen Pfannenboden', 'auf dem heißen Teppan'),
+      p('Pfannenboden', 'Teppan-Fläche'),
+      p('in die heiße Pfanne', 'auf den heißen Teppan'),
+      p('in der heißen Pfanne', 'auf dem heißen Teppan'),
+      p('aus der heißen Pfanne', 'vom heißen Teppan'),
+      p('in die Pfanne', 'auf den Teppan'),
+      p('in der Pfanne', 'auf dem Teppan'),
+      p('aus der Pfanne', 'vom Teppan'),
+      p('die Pfanne', 'den Teppan'),
+      p('der Pfanne', 'dem Teppan'),
+      p('Pfanne', 'Teppan'),
+    ];
+  }
+  if (toolId === 'kuechenmaschine') {
+    if (baseId === 'schneebesen') {
+      return [p('Schneebesen', 'Rührwerk der Küchenmaschine mit Kochfunktion'), p('Rührbesen', 'Rührwerk der Küchenmaschine mit Kochfunktion')];
+    }
+    if (baseId === 'handmixer') {
+      return [p('Handmixer', 'Küchenmaschine mit Kochfunktion'), p('Handrührgerät', 'Küchenmaschine mit Kochfunktion')];
+    }
+    if (baseId === 'mixer') {
+      return [p('Standmixer', 'Küchenmaschine mit Kochfunktion'), p('Mixer', 'Küchenmaschine mit Kochfunktion')];
+    }
+    if (baseId === 'stabmixer') {
+      return [p('Pürierstab', 'Küchenmaschine mit Kochfunktion'), p('Stabmixer', 'Küchenmaschine mit Kochfunktion')];
+    }
+    if (baseId === 'blender') {
+      return [p('Blender', 'Küchenmaschine mit Kochfunktion')];
+    }
+    if (baseId === 'moulinette') {
+      return [p('Moulinette', 'Küchenmaschine mit Kochfunktion'), p('Küchenhacke', 'Küchenmaschine mit Kochfunktion')];
+    }
+    if (baseId === 'waage') {
+      return [
+        p('Küchenwaage', 'Küchenmaschine mit integrierter Waage'),
+        p('Waage', 'Küchenmaschine mit integrierter Waage'),
+      ];
+    }
+    if (baseId === 'topf') {
+      return [
+        p('in einem Topf', 'im Behälter der Küchenmaschine'),
+        p('im Topf', 'im Behälter der Küchenmaschine'),
+        p('in den Topf', 'in den Behälter der Küchenmaschine'),
+        p('aus dem Topf', 'aus dem Behälter der Küchenmaschine'),
+        p('den Topf', 'den Behälter der Küchenmaschine'),
+        p('der Topf', 'der Behälter der Küchenmaschine'),
+        p('Topf', 'Behälter der Küchenmaschine'),
+      ];
+    }
+    if (baseId === 'herd') {
+      return [
+        p('auf dem Herd', 'auf der Kochfunktion der Küchenmaschine'),
+        p('auf den Herd', 'auf die Kochfunktion der Küchenmaschine'),
+        p('an den Herd', 'an die Kochfunktion der Küchenmaschine'),
+        p('vom Herd', 'von der Küchenmaschine'),
+        p('am Herd', 'an der Küchenmaschine'),
+        p('den Herd', 'die Küchenmaschine'),
+        p('der Herd', 'die Küchenmaschine'),
+        p('Herd', 'Kochfunktion der Küchenmaschine'),
+      ];
+    }
+  }
+  if (baseId === 'schneebesen' && toolId === 'handmixer') {
+    return [p('Schneebesen', 'Handmixer'), p('Rührbesen', 'Rührbesen des Handmixers')];
+  }
+  const baseName = catalog.find((item) => item.id === baseId)?.name;
+  const toolName = catalog.find((item) => item.id === toolId)?.name;
+  if (baseName && toolName && baseName !== toolName) {
+    return [[boundaryPattern(baseName), toolName]];
+  }
+  return [];
+}
+
+function replaceTextForReplacement(
+  text: string,
+  baseId: string,
+  toolId: string,
+  catalog: EquipmentItem[],
+): string {
+  let result = replacePatterns(text, replacementPatterns(toolId, baseId, catalog));
+  if (baseId === 'topf' || baseId === 'herd') {
+    result = result.replace(
+      /Behälter der Küchenmaschine auf (?:die|der) Kochfunktion der Küchenmaschine/g,
+      'Behälter der Küchenmaschine',
+    );
+  }
+  return result;
+}
+
+function adaptBowlText(text: string): string {
+  return replacePatterns(text, [
+    [boundaryPattern('in einer großen Schüssel'), 'im Behälter der Küchenmaschine'],
+    [boundaryPattern('in einer Schüssel'), 'im Behälter der Küchenmaschine'],
+    [boundaryPattern('in die Schüssel'), 'in den Behälter der Küchenmaschine'],
+    [boundaryPattern('aus der Schüssel'), 'aus dem Behälter der Küchenmaschine'],
+    [boundaryPattern('die Schüssel'), 'den Behälter der Küchenmaschine'],
+    [boundaryPattern('der Schüssel'), 'des Behälters der Küchenmaschine'],
+    [boundaryPattern('Schüssel'), 'Behälter der Küchenmaschine'],
+  ]);
+}
+
+function contextualToolPhrase(toolId: string, catalog: EquipmentItem[]): string {
+  if (toolId === 'moulinette') return 'mit der Moulinette';
+  if (toolId === 'blender') return 'mit dem Blender';
+  if (toolId === 'brotschneidemaschine') return 'mit der Brotschneidemaschine';
+  const name = catalog.find((item) => item.id === toolId)?.name ?? toolId;
+  return `mit ${name}`;
+}
+
+function ruleMatchesText(text: string, rule: EquipmentContextRule): boolean {
+  const normalized = normalizeText(text);
+  if (!rule.keywords.some((keyword) => normalized.includes(normalizeText(keyword)))) return false;
+  if (!rule.verbs || rule.verbs.length === 0) return true;
+  return rule.verbs.some((verb) => new RegExp(`\\b${escapeRegExp(normalizeText(verb))}\\w*`).test(normalized));
+}
+
+function stepMatchesContextRule(
+  step: Pick<CookingStep, 'title' | 'instruction' | 'equipmentState'>,
+  rule: EquipmentContextRule,
+): boolean {
+  return ruleMatchesText(`${step.title} ${step.instruction} ${step.equipmentState ?? ''}`, rule);
+}
+
+function recipeHasContextualMatch(recipe: Recipe, rule: EquipmentContextRule): boolean {
+  return recipe.steps.some((step) => stepMatchesContextRule(step, rule));
+}
+
+function isBreadContextRule(rule: EquipmentContextRule): boolean {
+  return rule.keywords.some((keyword) => /brot|baguette|toast|brioche|bagel|laib|stollen/i.test(keyword));
+}
+
+function transformHerbInstruction(
+  instruction: string,
+  phrase: string,
+  rule: EquipmentContextRule,
+): { instruction: string; changed: boolean } {
+  const segments = instruction.match(/[^.!?]+[.!?]*\s*/g) ?? [instruction];
+  let changed = false;
+  const result = segments
+    .map((segment) => {
+      if (!stepMatchesContextRule({ title: '', instruction: segment }, rule)) return segment;
+      const parts = segment.split(/([,;]\s*)/);
+      return parts
+        .map((part) => {
+          if (/^[,;]\s*$/.test(part)) return part;
+          return part.replace(/\b(fein|grob)?\s*hacken\b/iu, (_match, grade: string | undefined) => {
+            changed = true;
+            return `${phrase} ${grade ?? 'fein'} zerkleinern`;
+          });
+        })
+        .join('');
+    })
+    .join('');
+  return { instruction: result, changed };
+}
+
+function hasKnifeCuttingVerb(text: string): boolean {
+  return /\b(?:schneid|wurfel|wuerfel|schal|schael|reib|zupf|halbier|viertel|teil|hack|mahl)\w*/.test(
+    normalizeText(text),
+  );
+}
+
+function transformBreadInstruction(
+  instruction: string,
+  phrase: string,
+  rule: EquipmentContextRule,
+): { instruction: string; changed: boolean; remainingCutting: boolean } {
+  const segments = instruction.match(/[^.!?]+[.!?]*\s*/g) ?? [instruction];
+  let changed = false;
+  let remainingCutting = false;
+  const result = segments
+    .map((segment) => {
+      if (!stepMatchesContextRule({ title: '', instruction: segment }, rule)) {
+        if (hasKnifeCuttingVerb(segment)) remainingCutting = true;
+        return segment;
+      }
+      let segmentChanged = false;
+      let next = segment.replace(
+        /\bin\s+((?:[A-Za-zÄÖÜäöüß-]+\s+)?Scheiben)\s+schneiden\b/iu,
+        (_match, form: string) => {
+          segmentChanged = true;
+          return `${phrase} in ${form} schneiden`;
+        },
+      );
+      if (!segmentChanged) {
+        next = next.replace(/\baufschneiden\b/iu, () => {
+          segmentChanged = true;
+          return `${phrase} aufschneiden`;
+        });
+      }
+      if (!segmentChanged) {
+        next = next.replace(/\bscheibenweise\s+schneiden\b/iu, () => {
+          segmentChanged = true;
+          return `${phrase} scheibenweise schneiden`;
+        });
+      }
+      if (!segmentChanged) {
+        next = next.replace(/\bschneiden\b/iu, () => {
+          segmentChanged = true;
+          return `${phrase} schneiden`;
+        });
+      }
+      if (segmentChanged) {
+        changed = true;
+        if (/\b(?:wurfel|wuerfel|schal|schael|reib|zupf|halbier|viertel|teil|hack|mahl)\w*/.test(normalizeText(segment))) {
+          remainingCutting = true;
+        }
+      } else if (hasKnifeCuttingVerb(segment)) {
+        remainingCutting = true;
+      }
+      return next;
+    })
+    .join('');
+  return { instruction: result, changed, remainingCutting };
+}
+
+function adaptContextualStep(
+  step: CookingStep,
+  toolId: string,
+  rule: EquipmentContextRule,
+  catalog: EquipmentItem[],
+): { step: CookingStep; changed: boolean } {
+  if (!stepMatchesContextRule(step, rule)) return { step, changed: false };
+  const phrase = contextualToolPhrase(toolId, catalog);
+  const bread = isBreadContextRule(rule);
+  const herbResult = bread
+    ? null
+    : transformHerbInstruction(step.instruction, phrase, rule);
+  const breadResult = bread
+    ? transformBreadInstruction(step.instruction, phrase, rule)
+    : null;
+  const transformedInstruction = herbResult?.instruction ?? breadResult?.instruction ?? step.instruction;
+  const changed = herbResult?.changed ?? breadResult?.changed ?? false;
+  if (!changed) return { step, changed: false };
+  const remainingCutting = breadResult
+    ? breadResult.remainingCutting
+    : hasKnifeCuttingVerb(transformedInstruction);
+  let ids = [...(step.equipmentIds ?? [])];
+  if (!remainingCutting) {
+    ids = ids.map((id) => (id === rule.id || id === 'schneidebrett' ? toolId : id));
+    if (!ids.includes(toolId)) ids.push(toolId);
+  } else if (!ids.includes(toolId)) {
+    ids.push(toolId);
+  }
+  ids = dedupeIds(ids);
+  return {
+    step: {
+      ...step,
+      instruction: transformedInstruction,
+      equipmentIds: ids.length > 0 ? ids : undefined,
+    },
+    changed: true,
+  };
+}
+
+function contextualCoversRecipeTool(
+  recipe: Recipe,
+  toolId: string,
+  rule: EquipmentContextRule,
+  catalog: EquipmentItem[],
+): boolean {
+  let referenced = 0;
+  for (const step of recipe.steps) {
+    if (!(step.equipmentIds ?? []).includes(rule.id)) continue;
+    referenced += 1;
+    const adapted = adaptContextualStep(step, toolId, rule, catalog);
+    if (!adapted.changed) return false;
+    if ((adapted.step.equipmentIds ?? []).includes(rule.id)) return false;
+  }
+  return referenced > 0;
+}
+
+function recipeHerdOnlyWithPot(recipe: Recipe): boolean {
+  let used = false;
+  for (const step of recipe.steps) {
+    if (!(step.equipmentIds ?? []).includes('herd')) continue;
+    used = true;
+    const usesPot =
+      (step.equipmentIds ?? []).includes('topf') || textMentionsBaseTool(step.instruction, 'topf');
+    if (!usesPot) return false;
+  }
+  return used;
+}
+
 export function recipeEquipmentReplacements(
   recipe: Recipe,
   catalog: EquipmentItem[],
   selected: string[],
 ): Map<string, string> {
   const replacements = equipmentReplacements(catalog, selected);
+  const byId = new Map(catalog.map((item) => [item.id, item]));
+  for (const [replacedId, replacerId] of Array.from(replacements)) {
+    if (replacedId === 'herd' && replacerId === 'kuechenmaschine' && !recipeHerdOnlyWithPot(recipe)) {
+      replacements.delete(replacedId);
+    }
+  }
   for (const [key, variant] of Object.entries(recipe.flowVariants ?? {})) {
     if (!selected.includes(key)) continue;
     for (const replacedId of variant.replacesEquipmentIds ?? []) {
       if (replacedId === key || !selected.includes(replacedId)) continue;
       if (!replacements.has(replacedId) && !replacements.has(key)) {
         replacements.set(replacedId, key);
+      }
+    }
+  }
+  for (const toolId of selected) {
+    const tool = byId.get(toolId);
+    if (!tool?.contextualReplaces) continue;
+    for (const rule of tool.contextualReplaces) {
+      if (!selected.includes(rule.id) || replacements.has(rule.id)) continue;
+      if (contextualCoversRecipeTool(recipe, toolId, rule, catalog)) {
+        replacements.set(rule.id, toolId);
       }
     }
   }
@@ -387,6 +796,96 @@ function substituteEquipmentIds(
   return result;
 }
 
+function buildAutoReplacementMap(equipmentIds: string[], catalog: EquipmentItem[]): Map<string, string> {
+  const byId = new Map(catalog.map((item) => [item.id, item]));
+  const map = new Map<string, string>();
+  for (const toolId of equipmentIds) {
+    const tool = byId.get(toolId);
+    for (const baseId of tool?.autoReplacesIds ?? []) {
+      if (!map.has(baseId)) map.set(baseId, toolId);
+    }
+  }
+  return map;
+}
+
+function adaptStepAutomatically(
+  step: CookingStep,
+  equipmentIds: string[],
+  catalog: EquipmentItem[],
+): ResolvedStep | null {
+  const autoMap = buildAutoReplacementMap(equipmentIds, catalog);
+  const originalIds = step.equipmentIds ?? [];
+  let ids = [...originalIds];
+  let instruction = step.instruction;
+  let equipmentState = step.equipmentState;
+  const appliedTools: string[] = [];
+  const applyTool = (toolId: string) => {
+    if (!appliedTools.includes(toolId)) appliedTools.push(toolId);
+  };
+
+  for (const [baseId, toolId] of autoMap) {
+    if (baseId === 'herd' && toolId === 'kuechenmaschine') {
+      const usesPot = originalIds.includes('topf') || textMentionsBaseTool(step.instruction, 'topf', catalog);
+      if (!usesPot) continue;
+    }
+    const inEquipment = originalIds.includes(baseId);
+    const inText =
+      textMentionsBaseTool(step.instruction, baseId, catalog) ||
+      textMentionsBaseTool(step.equipmentState, baseId, catalog);
+    if (!inEquipment && !inText) continue;
+    if (inEquipment) {
+      ids = dedupeIds(ids.map((id) => (id === baseId ? toolId : id)));
+    }
+    const nextInstruction = replaceTextForReplacement(instruction, baseId, toolId, catalog);
+    const instructionChanged = nextInstruction !== instruction;
+    instruction = nextInstruction;
+    let stateChanged = false;
+    if (equipmentState) {
+      const nextState = replaceTextForReplacement(equipmentState, baseId, toolId, catalog);
+      stateChanged = nextState !== equipmentState;
+      equipmentState = nextState;
+    }
+    if (instructionChanged || stateChanged || inEquipment) {
+      if ((instructionChanged || stateChanged) && !ids.includes(toolId)) ids.push(toolId);
+      applyTool(toolId);
+    }
+  }
+
+  if (appliedTools.includes('kuechenmaschine')) {
+    const beforeInstruction = instruction;
+    instruction = adaptBowlText(instruction);
+    if (equipmentState) equipmentState = adaptBowlText(equipmentState);
+    if (instruction !== beforeInstruction && ids.includes('schuessel')) {
+      ids = dedupeIds(ids.map((id) => (id === 'schuessel' ? 'kuechenmaschine' : id)));
+    }
+  }
+
+  let currentStep: CookingStep = {
+    ...step,
+    instruction,
+    equipmentIds: ids.length > 0 ? dedupeIds(ids) : undefined,
+    equipmentState,
+  };
+
+  for (const toolId of equipmentIds) {
+    const tool = catalog.find((item) => item.id === toolId);
+    if (!tool?.contextualReplaces) continue;
+    for (const rule of tool.contextualReplaces) {
+      const adapted = adaptContextualStep(currentStep, toolId, rule, catalog);
+      if (!adapted.changed) continue;
+      currentStep = adapted.step;
+      applyTool(toolId);
+      break;
+    }
+  }
+
+  if (appliedTools.length === 0) return null;
+  return {
+    ...currentStep,
+    variantEquipmentId: appliedTools[0],
+  };
+}
+
 export function resolveStep(
   step: CookingStep,
   equipmentIds: string[],
@@ -408,7 +907,74 @@ export function resolveStep(
       };
     }
   }
+  if (catalog.length > 0) {
+    const adapted = adaptStepAutomatically(step, equipmentIds, catalog);
+    if (adapted) return adapted;
+  }
   return { ...step };
+}
+
+export function adaptTextToEquipmentReplacements(
+  text: string,
+  replacements: Map<string, string>,
+  catalog: EquipmentItem[],
+): string {
+  let result = text;
+  for (const [baseId, toolId] of replacements) {
+    result = replaceTextForReplacement(result, baseId, toolId, catalog);
+  }
+  return result;
+}
+
+export function mapEquipmentIdsWithReplacements(
+  ids: string[] | undefined,
+  replacements: Map<string, string>,
+): string[] | undefined {
+  if (!ids) return undefined;
+  return dedupeIds(ids.map((id) => replacements.get(id) ?? id));
+}
+
+export function equipmentAdaptsRecipe(
+  recipe: Recipe,
+  item: EquipmentItem,
+  catalog: EquipmentItem[],
+): boolean {
+  if (variantEquipmentIds(recipe).includes(item.id)) return true;
+  if ((item.autoReplacesIds ?? []).some((baseId) => recipeUsesEquipment(recipe, baseId, catalog))) {
+    return true;
+  }
+  if ((item.contextualReplaces ?? []).some((rule) => recipeHasContextualMatch(recipe, rule))) {
+    return true;
+  }
+  return false;
+}
+
+export function recipeRelevantEquipmentIds(recipe: Recipe, catalog: EquipmentItem[]): string[] {
+  const equipmentIds = new Set(recipeEquipmentIds(recipe));
+  const ids = new Set(equipmentIds);
+  const text = normalizeText(recipeMatchingText(recipe));
+  const usesEquipment = (baseId: string): boolean => {
+    if (equipmentIds.has(baseId)) return true;
+    return toolAliases(baseId, catalog).some((alias) => text.includes(normalizeText(alias)));
+  };
+  let changed = true;
+  while (changed) {
+    changed = false;
+    for (const item of catalog) {
+      if (ids.has(item.id)) continue;
+      const nameAliases = EQUIPMENT_NAME_ALIASES[item.id] ?? [item.name];
+      const nameMatch = nameAliases.some((alias) => text.includes(normalizeText(alias)));
+      const autoMatch = (item.autoReplacesIds ?? []).some((baseId) => usesEquipment(baseId));
+      const contextualMatch = (item.contextualReplaces ?? []).some((rule) =>
+        recipeHasContextualMatch(recipe, rule),
+      );
+      if (nameMatch || autoMatch || contextualMatch) {
+        ids.add(item.id);
+        changed = true;
+      }
+    }
+  }
+  return Array.from(ids);
 }
 
 export function activeFlowVariant(recipe: Recipe, equipmentIds: string[]): string | undefined {

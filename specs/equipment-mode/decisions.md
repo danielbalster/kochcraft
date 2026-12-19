@@ -95,3 +95,27 @@ Status: Accepted
 Decision: A flow variant may list `replacesEquipmentIds` for tools that only exist as an alternative in that recipe, without declaring a global catalog replacement that would affect other dishes.
 
 Consequences: The air fryer supersedes the baking tray only where the recipe cooks directly in the basket, and the frying pan and stove only where the whole recipe switches to the air fryer, while other oven dishes keep their baking form.
+
+## D-013: Capability-based automatic replacement tools
+
+Status: Accepted
+
+Decision: Equipment entries declare `autoReplacesIds` for tools that broadly replace other tools in any recipe. Plancha and teppan automatically replace the frying pan, and the kitchen machine with cooking function automatically replaces whisk, hand mixer, stand mixer, stick blender, blender, moulinette, scale, pot and stove. When no authored step or flow variant applies, resolution rewrites matched tool words in instructions and equipment state and maps the equipment ids.
+
+Consequences: Recipes adopt to the selected tool even when the recipe has no authored variant. Pot and stove are only superseded when the recipe uses the stove with a pot; pan and stove steps keep the stove. Mixing bowls become the machine bowl when mixing tools are replaced.
+
+## D-014: Contextual replacements with keyword and verb rules
+
+Status: Accepted
+
+Decision: Equipment entries may declare `contextualReplaces` rules with equipment id, keywords and verb stems. A bread slicing machine matches bread words with slicing verbs; moulinette and blender match herb or garlic words with chopping verbs. Matching steps are rewritten at sentence or clause level, and the knife is superseded only when every step using it is fully covered by the contextual tool; otherwise the knife stays for remaining cutting work.
+
+Consequences: A bread slicing machine replaces a bread knife where only bread is sliced, and a moulinette or blender handles herb mincing, while recipes that still chop or dice other ingredients keep the knife and add the alternative tool.
+
+## D-015: Expanded tool catalog for whisk, hand mixer, bread slicer and moulinette
+
+Status: Accepted
+
+Decision: The equipment catalog adds `Schneebesen`, `Handmixer`, `Brotschneidemaschine` and `Moulinette (Küchenhacke)` with descriptions, usage notes, hygiene notes, relations and processing references; the processing catalog adds `schlagen`.
+
+Consequences: The selection screen offers these tools where relevant, and the editor database carries their normalized relation and contextual rule fields.

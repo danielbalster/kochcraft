@@ -27,3 +27,11 @@
 - [x] Update editor normalization and validation for flow variants and equipment overrides.
 - [x] Add tests for replacement-aware selection and flow variant resolution.
 - [x] Run type check, tests and production build.
+- [x] Add Schneebesen, Handmixer, Brotschneidemaschine and Moulinette (Küchenhacke) with descriptions, hygiene notes, relations and processing references.
+- [x] Add automatic capability replacements for plancha and teppan over the pan and for the kitchen machine over whisk, mixers, scale, pot, stove and mixing bowl.
+- [x] Rewrite instructions, equipment state and preparation tasks automatically when automatic replacement tools are selected.
+- [x] Add contextual knife replacement rules for bread slicing (Brotschneidemaschine) and herb mincing (Moulinette, Blender) with verb and keyword matching.
+- [x] Keep the stove required when a recipe still uses it with a pan.
+- [x] Offer automatic and contextual replacement tools on the equipment screen for all matching recipes.
+- [x] Author kitchen-machine flow variants for Béchamel, Velouté, Espagnole, Béarnaise and Hollandaise.
+- [x] Add tests for broad automatic and contextual tool adaptation.

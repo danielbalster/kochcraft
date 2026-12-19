@@ -178,6 +178,10 @@
     {
       "id": "sieb",
       "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
     }
   ],
   "phases": [
@@ -298,5 +302,66 @@
       ],
       "alertText": "Sauce Espagnole ist fertig."
     }
-  ]
+  ],
+  "flowVariants": {
+    "kuechenmaschine": {
+      "name": "Küchenmaschine mit Kochfunktion",
+      "description": "Bratgemüse, Mehlschwitze und Sauce mit Rührwerk und kontrollierter Temperatur in einem Behälter.",
+      "steps": [
+        {
+          "id": "kuechenmaschine-espagnole",
+          "phaseId": "bratgemuese",
+          "title": "Sauce Espagnole in der Küchenmaschine garen",
+          "instruction": "Butter im Behälter der Küchenmaschine bei 120 °C schmelzen und die gewürfelten Zwiebeln, Möhre und Sellerie 8 Minuten goldbraun anbraten. Mehl darüber stäuben und 4 Minuten mit dem Rührwerk zu einer nussbraunen Mehlschwitze rösten. Rinderbrühe und passierte Tomaten angießen, Lorbeer, Thymian und Pfefferkörner zugeben und die Sauce 30 Minuten bei 90 °C mit langsamem Rührwerk simmern lassen.",
+          "durationMinutes": 42,
+          "equipmentIds": [
+            "kuechenmaschine"
+          ],
+          "equipmentState": "Küchenmaschine: 120 °C anbraten, 90 °C simmern, Rührwerk",
+          "ingredients": [
+            {
+              "id": "zwiebel",
+              "form": "goldbraun"
+            },
+            {
+              "id": "moehren",
+              "form": "goldbraun"
+            },
+            {
+              "id": "mehl",
+              "form": "nussbraun geröstet"
+            },
+            {
+              "id": "bruehe",
+              "form": "eingerührt"
+            },
+            {
+              "id": "tomaten",
+              "form": "eingerührt"
+            }
+          ],
+          "replacesStepIds": [
+            "bratgemuese-anbraten",
+            "braune-mehlschwitze",
+            "ablöschen"
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "bratgemuese",
+          "name": "In der Küchenmaschine anbraten und garen",
+          "startMinute": 0,
+          "durationMinutes": 42
+        },
+        {
+          "id": "sauce",
+          "name": "Passieren und abschmecken",
+          "startMinute": 42,
+          "durationMinutes": 3
+        }
+      ],
+      "totalMinutes": 45
+    }
+  }
 }

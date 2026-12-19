@@ -8,7 +8,8 @@ Equipment mode lets the user declare which kitchen equipment is available so tha
 
 - Pre-select the mandatory equipment for a recipe.
 - Let the user tick additional equipment that makes sense for the recipe.
-- Let a selected alternative tool replace the base tool it supersedes, such as plancha or teppan for a frying pan, air fryer for oven and baking tray, or a kitchen machine with cooking function for mixer, pot and stove.
+- Let a selected alternative tool replace the base tool it supersedes, such as plancha or teppan for a frying pan, air fryer for oven and deep fryer, or a kitchen machine with cooking function for whisk, hand mixer, stand mixer, stick blender, blender, moulinette, kitchen scale, pot and stove.
+- Adapt recipes beyond authored variants: selected tools automatically rewrite step instructions, equipment lists and preparation tasks, and contextual tools such as a bread slicing machine, moulinette or blender replace a knife where the recipe context fits.
 - Adapt whole recipe flows when a recipe provides a flow variant for a selected appliance: replace, remove, merge or add steps and adjust phases, instructions, durations and equipment.
 - Adapt individual step instructions through step variants.
 - Persist the equipment selection per recipe.
@@ -24,8 +25,9 @@ Out of scope: appliance connectivity, remote control of kitchen devices, invento
 ### Equipment catalog
 
 - A shared catalog lists equipment with German names and categories such as preparation, cooking, baking and multifunction.
-- The catalog covers common tools such as kitchen knife, cutting board, peeler, scale, pot, pan, stove, induction cooktop, oven, air fryer, steamer, plancha, teppan, gas grill, charcoal grill, sous-vide unit, kitchen machine with cooking function, blender and immersion blender.
-- Equipment entries declare what they replace, such as plancha and teppan replacing the frying pan, air fryer replacing oven and deep fryer, and the kitchen machine with cooking function replacing stand mixer, immersion blender, pot and stove. A recipe flow variant can declare additional recipe-specific replacements, such as an air fryer superseding the baking tray on Ofengemüse or the frying pan and stove on Kartoffelpuffer.
+- The catalog covers common tools such as kitchen knife, cutting board, peeler, scale, pot, pan, stove, induction cooktop, oven, air fryer, steamer, plancha, teppan, gas grill, charcoal grill, sous-vide unit, whisk, hand mixer, kitchen machine with cooking function, blender, immersion blender, moulinette and bread slicing machine.
+- Equipment entries declare what they replace, such as plancha and teppan replacing the frying pan, air fryer replacing oven and deep fryer, and the kitchen machine with cooking function replacing whisk, hand mixer, stand mixer, stick blender, blender, moulinette, scale, pot and stove. A recipe flow variant can declare additional recipe-specific replacements, such as an air fryer superseding the baking tray on Ofengemüse or the frying pan and stove on Kartoffelpuffer.
+- Equipment entries can declare automatic replacement tools and contextual replacement rules with keywords and verbs. Plancha, teppan and the kitchen machine adapt every suitable recipe; bread slicing machine, moulinette and blender adapt matching bread or herb steps.
 - Every equipment item carries a German hygiene and cleaning note covering cross-contamination, cleaning and care.
 - The catalog provides a general list of kitchen hygiene rules and best practices.
 
@@ -33,7 +35,7 @@ Out of scope: appliance connectivity, remote control of kitchen devices, invento
 
 - A recipe lists equipment items with a mandatory flag.
 - Mandatory equipment is pre-ticked and cannot be unticked, unless a selected alternative tool replaces it.
-- Only equipment relevant to the recipe is offered: its listed equipment, variant-capable appliances and equipment referenced by its steps, flow variants or preparation tasks.
+- Only equipment relevant to the recipe is offered: its listed equipment, variant-capable appliances, equipment referenced by its steps, flow variants or preparation tasks, tools named in the recipe text and catalog tools that can automatically or contextually replace used tools.
 - Optional relevant equipment can be ticked by the user; unrelated catalog items are hidden.
 
 ### Selection screen
@@ -56,6 +58,9 @@ Out of scope: appliance connectivity, remote control of kitchen devices, invento
 
 ### Variant influence
 
+- Automatic adaptation applies when no authored variant matches: selected auto-replacement tools rewrite tool names and equipment ids in instructions and equipment state. Plancha and teppan replace the pan almost everywhere; the kitchen machine replaces whisk, mixers, scale, pot and stove and adapts mixing bowls, including sauces where it stirs and heats at once.
+- Contextual rules adapt steps where recipe keywords and verbs match: a bread slicing machine replaces knife slicing of bread, and a moulinette or blender replaces knife mincing of herbs. The knife is superseded when every knife step is covered, otherwise it stays for other cutting tasks.
+- Preparation tasks and heat-up tasks follow the same replacements; selected tools that are not declared in the recipe still contribute heat-up tasks when they have a heat-up default.
 - Cooking steps may define step variants keyed by equipment id that override instruction, duration, equipment state, equipment list and tests.
 - A recipe may define flow variants keyed by equipment id that replace, remove, merge or add steps, adjust phases and override total time.
 - Flow variant steps merge into the base flow at the position of their replaced steps; steps without replaced step ids are placed after the base steps of their phase.
@@ -76,7 +81,9 @@ Out of scope: appliance connectivity, remote control of kitchen devices, invento
 - Selecting plancha or teppan on Amerikanische Pancakes or Kartoffelpuffer supersedes the frying pan and activates a plancha or teppan flow with more space and adapted browning instructions.
 - Ticking the air fryer on Ofengemüse mit Feta supersedes oven and baking tray, activates the air-fryer variant and adapts the phase names.
 - Selecting the gas grill or charcoal grill on a grilled dish activates its grill variant.
-- Selecting plancha or teppan on standard pan recipes adapts preheat and cooking steps across the recipe collection; selecting teppan on griddle-style dishes adapts them to the teppan.
+- Selecting plancha or teppan on any recipe with a frying pan adapts preheat and cooking steps automatically, even without an authored variant; selecting teppan on griddle-style dishes adapts them to the teppan.
+- Selecting the kitchen machine on a recipe without authored variants rewrites pot, stove, whisk, mixer, scale and bowl references to the machine and its attachments; soups and sauces merge into machine steps where flow variants exist.
+- Selecting the bread slicing machine adapts bread slicing steps and supersedes the knife when only bread is sliced; selecting the moulinette or blender adapts herb mincing steps.
 - Starting cooking mode with the variant appliance selected shows the adapted instructions, durations and step count.
 - The equipment selection survives reloads.
 - Recipes show no equipment or accessories that their content does not use, such as a garlic press when garlic is chopped or a baker's oven for a stovetop dish.
