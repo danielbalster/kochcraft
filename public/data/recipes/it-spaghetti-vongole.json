@@ -15,7 +15,7 @@
     "Hauptgericht",
     "Pasta"
   ],
-  "totalMinutes": 29,
+  "totalMinutes": 21,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -27,49 +27,12 @@
       "unit": "g"
     },
     {
-      "id": "vongole",
-      "name": "Venusmuscheln",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "kg",
-      "alternatives": [
-        "Herzhaftes Pilzragout (vegan)",
-        "Kichererbsen mit Algen (vegetarisch)"
-      ]
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Zehen"
-    },
-    {
-      "id": "oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 4,
-      "unit": "EL"
-    },
-    {
-      "id": "weisswein",
-      "name": "Weißwein",
-      "mandatory": true,
-      "amount": 150,
-      "unit": "ml",
-      "alternatives": [
-        "Gemüsebrühe"
-      ]
-    },
-    {
-      "id": "chili",
-      "catalogId": "chilischote",
-      "name": "Chilischote",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "Stk."
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-vongole",
+      "name": "Vongole-Sauce",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "zitrone",
@@ -85,18 +48,6 @@
       "mandatory": true,
       "amount": 0.5,
       "unit": "Bund"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer-schwarz",
-      "name": "Pfeffer",
-      "mandatory": true
     }
   ],
   "equipment": [
@@ -137,15 +88,9 @@
       "durationMinutes": 15
     },
     {
-      "id": "sauce",
-      "name": "Sauce kochen",
-      "startMinute": 15,
-      "durationMinutes": 8
-    },
-    {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 23,
+      "startMinute": 15,
       "durationMinutes": 6
     }
   ],
@@ -157,15 +102,9 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "spaghetti",
-        "vongole",
-        "knoblauch",
-        "oel",
-        "weisswein",
-        "chili",
         "zitrone",
         "petersilie",
-        "salz",
-        "pfeffer"
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -220,49 +159,6 @@
       "alertText": "Die Pasta ist al dente. Jetzt abgießen und mit der Sauce verbinden."
     },
     {
-      "id": "sauce",
-      "phaseId": "sauce",
-      "title": "Sauce ansetzen",
-      "instruction": "Muscheln gründlich waschen und offene Muscheln aussortieren. Knoblauch und Chili fein hacken und im Olivenöl andünsten. Muscheln zugeben, mit Weißwein ablöschen und zugedeckt 5–6 Minuten garen, bis sich die Muscheln öffnen. Nicht geöffnete Muscheln entfernen.",
-      "durationMinutes": 8,
-      "equipmentIds": [
-        "pfanne",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze",
-      "ingredients": [
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "chili",
-          "form": "Chilischote"
-        },
-        {
-          "id": "vongole",
-          "form": "Venusmuscheln"
-        },
-        {
-          "id": "weisswein",
-          "form": "Weißwein"
-        },
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
-    },
-    {
       "id": "verbinden",
       "phaseId": "fertig",
       "title": "Pasta und Sauce verbinden",
@@ -276,14 +172,6 @@
         {
           "id": "zitrone",
           "form": "Zitrone"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
         }
       ],
       "alertText": "Alles ist cremig verbunden. Jetzt anrichten."

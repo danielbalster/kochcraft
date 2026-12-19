@@ -85,34 +85,12 @@
       "unit": "ml"
     },
     {
-      "id": "kartoffeln",
-      "catalogId": "kartoffel",
-      "name": "Kartoffeln",
-      "mandatory": true,
-      "amount": 800,
-      "unit": "g"
-    },
-    {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Butter",
-      "mandatory": true,
-      "amount": 40,
-      "unit": "g",
-      "alternatives": [
-        "Pflanzenmargarine (vegan)"
-      ]
-    },
-    {
-      "id": "milch",
-      "catalogId": "milch",
-      "name": "Milch",
-      "mandatory": true,
-      "amount": 100,
-      "unit": "ml",
-      "alternatives": [
-        "Hafermilch (vegan)"
-      ]
+      "id": "kartoffelpuree",
+      "subRecipeId": "basis-kartoffelpuree",
+      "name": "Kartoffelpüree",
+      "amount": 1,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "cheddar",
@@ -233,14 +211,12 @@
         "knoblauch",
         "tomatenmark",
         "bruehe",
-        "kartoffeln",
-        "butter",
-        "milch",
         "cheddar",
         "oel",
         "thymian",
         "salz",
-        "pfeffer"
+        "pfeffer",
+        "kartoffelpuree"
       ],
       "equipmentIds": [
         "messer",
@@ -296,10 +272,6 @@
         {
           "id": "erbsen",
           "form": "Erbsen"
-        },
-        {
-          "id": "kartoffeln",
-          "form": "Kartoffeln"
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
@@ -329,10 +301,6 @@
         {
           "id": "erbsen",
           "form": "Erbsen"
-        },
-        {
-          "id": "kartoffeln",
-          "form": "Kartoffeln"
         },
         {
           "id": "zwiebel",

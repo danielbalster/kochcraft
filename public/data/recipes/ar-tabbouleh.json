@@ -70,30 +70,11 @@
       "unit": "Stk."
     },
     {
-      "id": "zitrone",
-      "name": "Zitrone",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "olivenoel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer",
-      "name": "Pfeffer",
+      "id": "dressing",
+      "subRecipeId": "basis-dressing-zitrone-olivenoel",
+      "name": "Zitronen-Olivenöl-Dressing",
+      "amount": 1.0,
+      "unit": "Rezept",
       "mandatory": true
     }
   ],
@@ -154,10 +135,7 @@
         "tomaten",
         "gurke",
         "fruehlingszwiebel",
-        "zitrone",
-        "olivenoel",
-        "salz",
-        "pfeffer"
+        "dressing"
       ],
       "equipmentIds": [
         "messer",
@@ -242,22 +220,6 @@
         "schuessel"
       ],
       "ingredients": [
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
-        },
-        {
-          "id": "olivenoel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        },
         {
           "id": "bulgur",
           "form": "Bulgur (fein)"

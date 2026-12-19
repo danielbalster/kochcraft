@@ -1,0 +1,149 @@
+{
+  "id": "basis-sauce-kaese",
+  "title": "Käsesauce",
+  "description": "Basisrezept für Käsesauce. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-sauce-kaese.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Cheddar",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Käsesauce",
+      "startMinute": 0,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "sauce-anruehren",
+      "phaseId": "sauce",
+      "title": "Käsesauce anrühren",
+      "instruction": "Butter schmelzen, Mehl einrühren und die Milch unter Rühren angießen. Cheddar, Senf, Muskat, Paprika, Salz und Pfeffer einrühren, bis die Sauce cremig ist.",
+      "durationMinutes": 15,
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "kaese"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "basis-muerbeteig",
+  "title": "Mürbeteig",
+  "description": "Basisrezept für Mürbeteig. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-muerbeteig.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Dinkelmehl"
+      ]
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Kalte Butter",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ]
+    },
+    {
+      "id": "ei",
+      "catalogId": "eier",
+      "name": "Ei",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk. für den Teig"
+    },
+    {
+      "id": "wasser",
+      "name": "Kaltes Wasser",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 30
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "muerbeteig-herstellen",
+      "phaseId": "teig",
+      "title": "Mürbeteig herstellen",
+      "instruction": "Mehl, kalte Butter, Ei und kaltes Wasser rasch zu einem Mürbeteig verkneten, abdecken und kalt stellen.",
+      "durationMinutes": 30,
+      "ingredients": [
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "ei"
+        },
+        {
+          "id": "wasser"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel",
+        "waage"
+      ]
+    }
+  ]
+}

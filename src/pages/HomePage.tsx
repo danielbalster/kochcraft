@@ -8,6 +8,7 @@ import {
   currentSeason,
   dailySuggestionRecipes,
   formatMinutes,
+  isBaseRecipe,
   pickDailySuggestion,
   recipeCategories,
   recipeCategory,
@@ -59,7 +60,9 @@ export function HomePage() {
   const searching = query.trim().length > 0;
   const discoveryPicks = useMemo(() => {
     if (!recipes) return [];
-    return seededShuffle(recipes, seed).filter((recipe) => recipe.id !== daily?.id).slice(0, 10);
+    return seededShuffle(recipes.filter((recipe) => !isBaseRecipe(recipe)), seed)
+      .filter((recipe) => recipe.id !== daily?.id)
+      .slice(0, 10);
   }, [recipes, seed, daily]);
   const browseRecipes = useMemo(
     () => (searching ? searchResults : seededShuffle(categoryResults, seed)),

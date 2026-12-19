@@ -17,7 +17,7 @@
     "Käse",
     "Ofen"
   ],
-  "totalMinutes": 47,
+  "totalMinutes": 32,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -30,60 +30,12 @@
       "unit": "g"
     },
     {
-      "id": "kaese",
-      "catalogId": "kaese",
-      "name": "Cheddar",
-      "mandatory": true,
-      "amount": 250,
-      "unit": "g"
-    },
-    {
-      "id": "milch",
-      "catalogId": "milch",
-      "name": "Milch",
-      "mandatory": true,
-      "amount": 500,
-      "unit": "ml"
-    },
-    {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Butter",
-      "mandatory": true,
-      "amount": 40,
-      "unit": "g"
-    },
-    {
-      "id": "mehl",
-      "catalogId": "weizenmehl",
-      "name": "Weizenmehl",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
-    },
-    {
-      "id": "senf",
-      "catalogId": "senf",
-      "name": "Senf",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "muskat",
-      "catalogId": "muskatnuss",
-      "name": "Muskatnuss",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Prise"
-    },
-    {
-      "id": "paprika",
-      "catalogId": "paprikapulver-edelsuess",
-      "name": "Paprikapulver edelsüß",
-      "mandatory": true,
-      "amount": 0.5,
-      "unit": "TL"
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-kaese",
+      "name": "Käsesauce",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "brokkoli",
@@ -92,18 +44,6 @@
       "mandatory": false,
       "amount": 200,
       "unit": "g"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer",
-      "name": "Pfeffer",
-      "mandatory": true
     }
   ],
   "equipment": [
@@ -163,12 +103,12 @@
       "id": "garen",
       "name": "Garen",
       "startMinute": 12,
-      "durationMinutes": 32
+      "durationMinutes": 17
     },
     {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 44,
+      "startMinute": 29,
       "durationMinutes": 3
     }
   ],
@@ -180,16 +120,8 @@
       "durationMinutes": 8,
       "ingredientIds": [
         "pasta",
-        "kaese",
-        "milch",
-        "butter",
-        "mehl",
-        "senf",
-        "muskat",
-        "paprika",
         "brokkoli",
-        "salz",
-        "pfeffer"
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -233,89 +165,11 @@
           "form": "Makkaroni"
         },
         {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
           "id": "brokkoli",
           "form": "Brokkoli"
         }
       ],
       "alertText": "Alles erledigt. Weiter mit: Käsesauce anrühren."
-    },
-    {
-      "id": "sauce-anruehren",
-      "phaseId": "garen",
-      "title": "Käsesauce anrühren",
-      "instruction": "Butter im Topf schmelzen, Mehl einstreuen und 2 Minuten unter Rühren anschwitzen. Milch unter ständigem Rühren angießen und 5 Minuten köcheln lassen, bis die Sauce bindet.",
-      "durationMinutes": 9,
-      "equipmentIds": [
-        "topf",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze, ständig rühren",
-      "ingredients": [
-        {
-          "id": "butter",
-          "form": "Butter"
-        },
-        {
-          "id": "mehl",
-          "form": "Weizenmehl"
-        },
-        {
-          "id": "milch",
-          "form": "Milch"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Käse einrühren."
-    },
-    {
-      "id": "kaese-einruehren",
-      "phaseId": "garen",
-      "title": "Käse einrühren",
-      "instruction": "Topf vom Herd nehmen. Cheddar gerieben einrühren, bis er geschmolzen ist. Mit Senf, Muskatnuss, Paprikapulver, Salz und Pfeffer abschmecken. Nudeln und Brokkoli unterheben.",
-      "durationMinutes": 6,
-      "equipmentIds": [
-        "topf",
-        "herd",
-        "muskatreibe"
-      ],
-      "ingredients": [
-        {
-          "id": "kaese",
-          "form": "Cheddar"
-        },
-        {
-          "id": "senf",
-          "form": "Senf"
-        },
-        {
-          "id": "muskat",
-          "form": "Muskatnuss"
-        },
-        {
-          "id": "paprika",
-          "form": "Paprikapulver edelsüß"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        },
-        {
-          "id": "pasta",
-          "form": "Makkaroni"
-        },
-        {
-          "id": "brokkoli",
-          "form": "Brokkoli"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Überbacken."
     },
     {
       "id": "ueberbacken",
@@ -332,10 +186,6 @@
         {
           "id": "pasta",
           "form": "Makkaroni"
-        },
-        {
-          "id": "kaese",
-          "form": "Cheddar"
         }
       ],
       "alertText": "Alles erledigt. Weiter mit: Warm servieren."

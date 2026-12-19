@@ -31,34 +31,12 @@
       ]
     },
     {
-      "id": "kartoffeln",
-      "catalogId": "kartoffel",
-      "name": "Kartoffeln",
-      "mandatory": true,
-      "amount": 800,
-      "unit": "g"
-    },
-    {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Butter",
-      "mandatory": true,
-      "amount": 50,
-      "unit": "g",
-      "alternatives": [
-        "Pflanzenmargarine (vegan)"
-      ]
-    },
-    {
-      "id": "milch",
-      "catalogId": "milch",
-      "name": "Milch",
-      "mandatory": true,
-      "amount": 120,
-      "unit": "ml",
-      "alternatives": [
-        "Hafermilch (vegan)"
-      ]
+      "id": "kartoffelpuree",
+      "subRecipeId": "basis-kartoffelpuree",
+      "name": "Kartoffelpüree",
+      "amount": 1,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "zwiebel",
@@ -182,9 +160,6 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "wurst",
-        "kartoffeln",
-        "butter",
-        "milch",
         "zwiebel",
         "bruehe",
         "mehl",
@@ -192,7 +167,8 @@
         "oel",
         "rosmarin",
         "salz",
-        "pfeffer"
+        "pfeffer",
+        "kartoffelpuree"
       ],
       "equipmentIds": [
         "messer",
@@ -228,10 +204,6 @@
         {
           "id": "wurst",
           "form": "Vegetarische Bratwürstchen"
-        },
-        {
-          "id": "kartoffeln",
-          "form": "Kartoffeln"
         },
         {
           "id": "zwiebel",
@@ -276,10 +248,6 @@
           "form": "Vegetarische Bratwürstchen"
         },
         {
-          "id": "kartoffeln",
-          "form": "Kartoffeln"
-        },
-        {
           "id": "zwiebel",
           "form": "Zwiebeln"
         },
@@ -294,10 +262,6 @@
         {
           "id": "senf",
           "form": "Senf"
-        },
-        {
-          "id": "butter",
-          "form": "Butter"
         }
       ],
       "variants": {

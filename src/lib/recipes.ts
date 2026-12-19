@@ -139,6 +139,12 @@ export const recipeCategories: RecipeCategory[] = [
     description: 'Teige, Brote und Gebäck – vom Grundrezept bis zur Spezialität.',
   },
   {
+    id: 'base-recipes',
+    label: 'Basisrezepte',
+    tag: 'Basisrezepte',
+    description: 'Bausteine wie Teige, Saucen, Dressings, Marinaden und Pasten zum Vorbereiten oder Mitkochen.',
+  },
+  {
     id: 'more',
     label: 'Weitere Rezepte',
     tag: 'Weitere Rezepte',
@@ -146,7 +152,14 @@ export const recipeCategories: RecipeCategory[] = [
   },
 ];
 
+export function isBaseRecipe(recipe: Recipe): boolean {
+  return recipe.tags.includes('Basisrezepte');
+}
+
 export function recipeCategory(recipe: Recipe): RecipeCategory {
+  if (isBaseRecipe(recipe)) {
+    return recipeCategories.find((category) => category.id === 'base-recipes') ?? recipeCategories[recipeCategories.length - 1];
+  }
   return (
     recipeCategories.find((category) => recipe.tags.includes(category.tag)) ??
     recipeCategories[recipeCategories.length - 1]
@@ -232,8 +245,9 @@ export function seededShuffle<T>(items: T[], seed: string | number): T[] {
 
 export function dailySuggestionRecipes(recipes: Recipe[], date: Date = new Date()): Recipe[] {
   const season = currentSeason(date);
-  const eligible = recipes.filter((recipe) => recipe.seasons.includes('all') || recipe.seasons.includes(season));
-  return eligible.length > 0 ? eligible : recipes;
+  const candidates = recipes.filter((recipe) => !isBaseRecipe(recipe));
+  const eligible = candidates.filter((recipe) => recipe.seasons.includes('all') || recipe.seasons.includes(season));
+  return eligible.length > 0 ? eligible : candidates;
 }
 
 export function pickDailySuggestion(recipes: Recipe[], date: Date = new Date(), offset = 0): Recipe | null {

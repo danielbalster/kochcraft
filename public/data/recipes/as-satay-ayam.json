@@ -32,67 +32,12 @@
       ]
     },
     {
-      "id": "erdnussbutter",
-      "name": "Erdnussbutter",
-      "mandatory": true,
-      "amount": 100,
-      "unit": "g"
-    },
-    {
-      "id": "kokosmilch",
-      "catalogId": "kokosmilch",
-      "name": "Kokosmilch",
-      "mandatory": true,
-      "amount": 150,
-      "unit": "ml"
-    },
-    {
-      "id": "kecap-manis",
-      "name": "Kecap Manis",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL",
-      "alternatives": [
-        "Sojasauce mit 1 TL braunem Zucker"
-      ]
-    },
-    {
-      "id": "ingwer",
-      "catalogId": "ingwer",
-      "name": "Frischer Ingwer",
-      "mandatory": true,
-      "amount": 15,
-      "unit": "g"
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Zehen"
-    },
-    {
-      "id": "limette",
-      "name": "Limette",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "sambal",
-      "name": "Sambal Oelek",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "EL"
-    },
-    {
-      "id": "sojasauce",
-      "catalogId": "sojasauce",
-      "name": "Sojasauce",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL"
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-satay",
+      "name": "Satay-Erdnusssauce",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "oel",
@@ -175,16 +120,9 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "haehnchen",
-        "erdnussbutter",
-        "kokosmilch",
-        "kecap-manis",
-        "ingwer",
-        "knoblauch",
-        "limette",
-        "sambal",
-        "sojasauce",
         "oel",
-        "erdnuesse"
+        "erdnuesse",
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -228,14 +166,6 @@
         {
           "id": "haehnchen",
           "form": "Hähnchenbrust"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
@@ -274,34 +204,6 @@
         {
           "id": "haehnchen",
           "form": "Hähnchenbrust"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "erdnussbutter",
-          "form": "Erdnussbutter"
-        },
-        {
-          "id": "kokosmilch",
-          "form": "Kokosmilch"
-        },
-        {
-          "id": "kecap-manis",
-          "form": "Kecap Manis"
-        },
-        {
-          "id": "sambal",
-          "form": "Sambal Oelek"
-        },
-        {
-          "id": "sojasauce",
-          "form": "Sojasauce"
         }
       ],
       "variants": {
@@ -325,10 +227,6 @@
       "instruction": "Erdnussbutter mit Kokosmilch, Kecap Manis, Sambal, etwas Limettensaft und 2 EL Wasser zur glatten Sauce verrühren. Spieße mit der Sauce und Erdnüssen bestreut servieren.",
       "durationMinutes": 3,
       "ingredients": [
-        {
-          "id": "limette",
-          "form": "Limette"
-        },
         {
           "id": "erdnuesse",
           "form": "Erdnüsse"

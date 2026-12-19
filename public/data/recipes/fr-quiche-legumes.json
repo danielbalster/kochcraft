@@ -20,41 +20,12 @@
   "bufferMinutes": 5,
   "ingredients": [
     {
-      "id": "mehl",
-      "catalogId": "weizenmehl",
-      "name": "Mehl",
-      "mandatory": true,
-      "amount": 200,
-      "unit": "g",
-      "alternatives": [
-        "Dinkelmehl"
-      ]
-    },
-    {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Kalte Butter",
-      "mandatory": true,
-      "amount": 100,
-      "unit": "g",
-      "alternatives": [
-        "Margarine (vegan)"
-      ]
-    },
-    {
-      "id": "ei",
-      "catalogId": "eier",
-      "name": "Ei",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk. für den Teig"
-    },
-    {
-      "id": "wasser",
-      "name": "Kaltes Wasser",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
+      "id": "teig",
+      "subRecipeId": "basis-muerbeteig",
+      "name": "Mürbeteig",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "zucchini",
@@ -204,10 +175,6 @@
       "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
       "durationMinutes": 10,
       "ingredientIds": [
-        "mehl",
-        "butter",
-        "ei",
-        "wasser",
         "zucchini",
         "paprika",
         "lauch",
@@ -217,7 +184,8 @@
         "kaese",
         "muskat",
         "salz",
-        "pfeffer"
+        "pfeffer",
+        "teig"
       ],
       "equipmentIds": [
         "messer",
@@ -258,10 +226,6 @@
           "form": "Lauch"
         },
         {
-          "id": "mehl",
-          "form": "Mehl"
-        },
-        {
           "id": "eier",
           "form": "Eier"
         },
@@ -290,10 +254,6 @@
         "backblech"
       ],
       "ingredients": [
-        {
-          "id": "mehl",
-          "form": "Mehl"
-        },
         {
           "id": "eier",
           "form": "Eier"

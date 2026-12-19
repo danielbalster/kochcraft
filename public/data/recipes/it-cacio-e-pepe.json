@@ -16,7 +16,7 @@
     "Schnell",
     "Pasta"
   ],
-  "totalMinutes": 28,
+  "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -28,22 +28,12 @@
       "unit": "g"
     },
     {
-      "id": "pecorino",
-      "name": "Pecorino Romano",
-      "mandatory": true,
-      "amount": 150,
-      "unit": "g",
-      "alternatives": [
-        "vegetarischer Hartkäse"
-      ]
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer-schwarz",
-      "name": "Schwarze Pfefferkörner",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "TL"
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-cacio-e-pepe",
+      "name": "Cacio-e-Pepe-Sauce",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "salz",
@@ -98,15 +88,9 @@
       "durationMinutes": 14
     },
     {
-      "id": "sauce",
-      "name": "Sauce kochen",
-      "startMinute": 14,
-      "durationMinutes": 8
-    },
-    {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 22,
+      "startMinute": 14,
       "durationMinutes": 6
     }
   ],
@@ -118,9 +102,8 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "spaghetti",
-        "pecorino",
-        "pfeffer",
-        "salz"
+        "salz",
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -175,29 +158,6 @@
       "alertText": "Die Pasta ist al dente. Jetzt abgießen und mit der Sauce verbinden."
     },
     {
-      "id": "sauce",
-      "phaseId": "sauce",
-      "title": "Sauce ansetzen",
-      "instruction": "Pfefferkörner grob zerstoßen und in einer Pfanne ohne Fett kurz rösten, bis sie duften. Pecorino fein reiben und mit etwas lauwarmem Kochwasser zu einer glatten Paste verrühren.",
-      "durationMinutes": 8,
-      "equipmentIds": [
-        "pfanne",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze",
-      "ingredients": [
-        {
-          "id": "pecorino",
-          "form": "Pecorino Romano"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Schwarze Pfefferkörner"
-        }
-      ],
-      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
-    },
-    {
       "id": "verbinden",
       "phaseId": "fertig",
       "title": "Pasta und Sauce verbinden",
@@ -211,10 +171,6 @@
         {
           "id": "salz",
           "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Schwarze Pfefferkörner"
         }
       ],
       "alertText": "Alles ist cremig verbunden. Jetzt anrichten."

@@ -1,0 +1,103 @@
+{
+  "id": "basis-dressing-som-tam",
+  "title": "Som-Tam-Dressing",
+  "description": "Basisrezept für Som-Tam-Dressing. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-dressing-som-tam.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Palmzucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Brauner Zucker"
+      ]
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "dressing-mischen",
+      "phaseId": "fertig",
+      "title": "Dressing herstellen",
+      "instruction": "Limettensaft, Zucker, Sojasauce und Salz mischen, bis sich der Zucker löst.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "zucker",
+          "form": "Palmzucker"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat mischen und anrichten."
+    }
+  ]
+}

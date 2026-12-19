@@ -1,0 +1,93 @@
+{
+  "id": "basis-dressing-soja-ingwer",
+  "title": "Soja-Ingwer-Dressing",
+  "description": "Basisrezept für Soja-Ingwer-Dressing.",
+  "images": [
+    "media/recipes/basis-dressing-soja-ingwer.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "soja-dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Soja-Ingwer-Dressing anrühren",
+      "instruction": "Sojasauce, geriebenen Ingwer, Limettensaft und Sesamöl verrühren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "sojasauce"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "limette"
+        },
+        {
+          "id": "sesamoel"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

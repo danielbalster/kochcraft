@@ -27,34 +27,12 @@
       "unit": "Stk."
     },
     {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Butter",
-      "mandatory": true,
-      "amount": 40,
-      "unit": "g",
-      "alternatives": [
-        "Pflanzenmargarine (vegan)"
-      ]
-    },
-    {
-      "id": "mehl",
-      "catalogId": "weizenmehl",
-      "name": "Mehl",
-      "mandatory": true,
-      "amount": 40,
-      "unit": "g"
-    },
-    {
-      "id": "milch",
-      "catalogId": "milch",
-      "name": "Milch",
-      "mandatory": true,
-      "amount": 500,
-      "unit": "ml",
-      "alternatives": [
-        "Hafermilch (vegan)"
-      ]
+      "id": "bechamel",
+      "subRecipeId": "basis-bechamel",
+      "name": "Béchamel",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "kaese",
@@ -81,14 +59,6 @@
       "mandatory": false,
       "amount": 30,
       "unit": "g"
-    },
-    {
-      "id": "muskat",
-      "catalogId": "muskatnuss",
-      "name": "Muskatnuss",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Prise"
     },
     {
       "id": "salz",
@@ -173,15 +143,12 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "blumenkohl",
-        "butter",
-        "mehl",
-        "milch",
         "kaese",
         "senf",
         "brotbroesel",
-        "muskat",
         "salz",
-        "pfeffer"
+        "pfeffer",
+        "bechamel"
       ],
       "equipmentIds": [
         "messer",
@@ -223,10 +190,6 @@
           "form": "Blumenkohl"
         },
         {
-          "id": "milch",
-          "form": "Milch"
-        },
-        {
           "id": "kaese",
           "form": "Cheddar"
         }
@@ -246,10 +209,6 @@
         {
           "id": "blumenkohl",
           "form": "Blumenkohl"
-        },
-        {
-          "id": "milch",
-          "form": "Milch"
         },
         {
           "id": "kaese",
@@ -296,10 +255,6 @@
         {
           "id": "pfeffer",
           "form": "Pfeffer"
-        },
-        {
-          "id": "muskat",
-          "form": "Muskatnuss"
         },
         {
           "id": "brotbroesel",

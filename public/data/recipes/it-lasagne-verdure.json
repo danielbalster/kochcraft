@@ -81,34 +81,12 @@
       "unit": "EL"
     },
     {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Butter",
-      "mandatory": true,
-      "amount": 40,
-      "unit": "g",
-      "alternatives": [
-        "Margarine (vegan)"
-      ]
-    },
-    {
-      "id": "mehl",
-      "catalogId": "weizenmehl",
-      "name": "Mehl",
-      "mandatory": true,
-      "amount": 40,
-      "unit": "g"
-    },
-    {
-      "id": "milch",
-      "catalogId": "milch",
-      "name": "Milch",
-      "mandatory": true,
-      "amount": 500,
-      "unit": "ml",
-      "alternatives": [
-        "Hafermilch (vegan)"
-      ]
+      "id": "bechamel",
+      "subRecipeId": "basis-bechamel",
+      "name": "Béchamel",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "mozzarella",
@@ -142,14 +120,6 @@
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
-    },
-    {
-      "id": "muskat",
-      "catalogId": "muskatnuss",
-      "name": "Muskatnuss",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Prise"
     },
     {
       "id": "basilikum",
@@ -245,15 +215,12 @@
         "zwiebel",
         "knoblauch",
         "oel",
-        "butter",
-        "mehl",
-        "milch",
         "mozzarella",
         "parmesan",
         "salz",
         "pfeffer",
-        "muskat",
-        "basilikum"
+        "basilikum",
+        "bechamel"
       ],
       "equipmentIds": [
         "messer",
@@ -399,10 +366,6 @@
         {
           "id": "pfeffer",
           "form": "Pfeffer"
-        },
-        {
-          "id": "muskat",
-          "form": "Muskatnuss"
         },
         {
           "id": "mozzarella",

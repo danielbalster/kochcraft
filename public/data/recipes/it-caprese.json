@@ -16,7 +16,7 @@
     "Sommer",
     "Schnell"
   ],
-  "totalMinutes": 18,
+  "totalMinutes": 14,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -48,31 +48,12 @@
       "unit": "Bund"
     },
     {
-      "id": "oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
-    },
-    {
-      "id": "balsamico",
-      "name": "Balsamicoessig",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "EL"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": false
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer-schwarz",
-      "name": "Pfeffer",
-      "mandatory": false
+      "id": "dressing",
+      "subRecipeId": "basis-dressing-balsamico",
+      "name": "Balsamico-Dressing",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     }
   ],
   "equipment": [
@@ -101,15 +82,9 @@
       "durationMinutes": 10
     },
     {
-      "id": "dressing",
-      "name": "Dressing",
-      "startMinute": 10,
-      "durationMinutes": 4
-    },
-    {
       "id": "fertig",
       "name": "Mischen und Anrichten",
-      "startMinute": 14,
+      "startMinute": 10,
       "durationMinutes": 4
     }
   ],
@@ -123,10 +98,7 @@
         "tomate",
         "mozzarella",
         "basilikum",
-        "oel",
-        "balsamico",
-        "salz",
-        "pfeffer"
+        "dressing"
       ],
       "equipmentIds": [
         "messer",
@@ -172,36 +144,6 @@
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
-    },
-    {
-      "id": "dressing",
-      "phaseId": "dressing",
-      "title": "Dressing anrühren",
-      "instruction": "Olivenöl und Balsamicoessig in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
-      "durationMinutes": 4,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ],
-      "ingredients": [
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "balsamico",
-          "form": "Balsamicoessig"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
     },
     {
       "id": "mischen",

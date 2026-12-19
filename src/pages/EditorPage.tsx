@@ -254,9 +254,15 @@ export function EditorPage() {
     () => (databaseLoaded ? new Set(catalog.map((item) => item.id)) : undefined),
     [catalog, databaseLoaded],
   );
+  const recipesById = useMemo(() => {
+    if (!recipes && !active) return undefined;
+    const map = new Map((recipes ?? []).map((recipe) => [recipe.id, recipe]));
+    if (active) map.set(active.recipe.id, active.recipe);
+    return map;
+  }, [recipes, active]);
   const issues = useMemo(
-    () => (active ? validateRecipe(active.recipe, { equipmentIds, missingImages }) : []),
-    [active, equipmentIds, missingImages],
+    () => (active ? validateRecipe(active.recipe, { equipmentIds, missingImages, recipesById }) : []),
+    [active, equipmentIds, missingImages, recipesById],
   );
   const sectionIssues = (section: ValidationSection): ValidationIssue[] =>
     issues.filter((issue) => issue.section === section);
@@ -616,6 +622,8 @@ export function EditorPage() {
                   onChange={(ingredients) => setRecipe({ ingredients })}
                   ingredientCatalog={database?.ingredients ?? []}
                   units={unitLabels}
+                  recipes={recipes ?? []}
+                  currentRecipeId={active.recipe.id}
                 />
               </section>
 
@@ -671,6 +679,7 @@ export function EditorPage() {
                   ingredientCatalog={database?.ingredients ?? []}
                   units={unitLabels}
                   processing={database?.processing ?? []}
+                  recipes={recipes ?? []}
                   onChange={(nextRecipe) =>
                     updateDraft(active.id, (draft) => ({ ...draft, recipe: nextRecipe }))
                   }

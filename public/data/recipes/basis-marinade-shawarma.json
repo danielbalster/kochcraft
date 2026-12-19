@@ -1,0 +1,187 @@
+{
+  "id": "basis-marinade-shawarma",
+  "title": "Shawarma-Marinade",
+  "description": "Basisrezept für Shawarma-Marinade. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-marinade-shawarma.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 8,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "baharat",
+      "catalogId": "baharat",
+      "name": "Baharat",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment (Nelkenpfeffer)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "TL"
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "marinade-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Marinade anrühren",
+      "instruction": "Knoblauch pressen, Zitrone auspressen. Olivenöl, Baharat, Piment, Paprikapulver, Kreuzkümmel, Zimt, Essig, Zitronensaft, Salz und Pfeffer verrühren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "knoblauchpresse",
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "baharat",
+          "form": "Baharat"
+        },
+        {
+          "id": "piment",
+          "form": "Piment (Nelkenpfeffer)"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprikapulver edelsüß"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        },
+        {
+          "id": "essig",
+          "form": "Essig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hähnchen marinieren."
+    }
+  ]
+}

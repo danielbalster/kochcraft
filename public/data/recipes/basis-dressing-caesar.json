@@ -1,0 +1,119 @@
+{
+  "id": "basis-dressing-caesar",
+  "title": "Caesar-Dressing",
+  "description": "Basisrezept für Caesar-Dressing.",
+  "images": [
+    "media/recipes/basis-dressing-caesar.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mayo",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "parmesan",
+      "name": "Parmesan",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "caesar-dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Caesar-Dressing anrühren",
+      "instruction": "Mayonnaise, Parmesan, Zitronensaft, Knoblauch und Senf verrühren und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "mayo"
+        },
+        {
+          "id": "parmesan"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

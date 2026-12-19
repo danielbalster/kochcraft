@@ -1,0 +1,134 @@
+{
+  "id": "basis-dressing-krautsalat",
+  "title": "Krautsalat-Dressing",
+  "description": "Basisrezept für Krautsalat-Dressing. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-dressing-krautsalat.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weißweinessig",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kuemmel",
+      "catalogId": "kuemmel",
+      "name": "Kümmel",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "dressing",
+      "phaseId": "dressing",
+      "title": "Dressing anrühren",
+      "instruction": "Weißweinessig, Öl, Senf und Zucker in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "essig",
+          "form": "Weißweinessig"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "kuemmel",
+          "form": "Kümmel"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
+    }
+  ]
+}

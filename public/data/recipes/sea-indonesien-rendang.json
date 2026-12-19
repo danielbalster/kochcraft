@@ -17,7 +17,7 @@
     "Schmortopf",
     "Kokos"
   ],
-  "totalMinutes": 87,
+  "totalMinutes": 66,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -41,52 +41,12 @@
       "unit": "ml"
     },
     {
-      "id": "kokosraspeln",
-      "catalogId": "kokosraspeln",
-      "name": "Kokosraspeln",
-      "mandatory": true,
-      "amount": 40,
-      "unit": "g"
-    },
-    {
-      "id": "zwiebel",
-      "catalogId": "schalotte",
-      "name": "Schalotten",
-      "mandatory": true,
-      "amount": 5,
-      "unit": "Stk."
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 4,
-      "unit": "Zehen"
-    },
-    {
-      "id": "ingwer",
-      "catalogId": "ingwer",
-      "name": "Frischer Ingwer",
-      "mandatory": true,
-      "amount": 20,
-      "unit": "g"
-    },
-    {
-      "id": "galgant",
-      "catalogId": "galgant",
-      "name": "Galgant (frisch)",
-      "mandatory": true,
-      "amount": 15,
-      "unit": "g"
-    },
-    {
-      "id": "zitronengras",
-      "catalogId": "zitronengras",
-      "name": "Zitronengras",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "Stangen"
+      "id": "paste",
+      "subRecipeId": "basis-gewuerzpaste-rendang",
+      "name": "Rendang-Gewürzpaste",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "limettenblaetter",
@@ -94,22 +54,6 @@
       "name": "Limettenblätter",
       "mandatory": true,
       "amount": 4,
-      "unit": "Stk."
-    },
-    {
-      "id": "kurkuma",
-      "catalogId": "kurkuma",
-      "name": "Kurkuma",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "chili",
-      "catalogId": "chilischote",
-      "name": "Chilischote",
-      "mandatory": true,
-      "amount": 3,
       "unit": "Stk."
     },
     {
@@ -130,13 +74,6 @@
       "mandatory": true,
       "amount": 300,
       "unit": "ml"
-    },
-    {
-      "id": "oel",
-      "name": "Öl",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL"
     },
     {
       "id": "salz",
@@ -193,21 +130,15 @@
   ],
   "phases": [
     {
-      "id": "vorbereiten",
-      "name": "Vorbereiten",
-      "startMinute": 0,
-      "durationMinutes": 15
-    },
-    {
       "id": "garen",
       "name": "Garen",
-      "startMinute": 15,
-      "durationMinutes": 68
+      "startMinute": 0,
+      "durationMinutes": 62
     },
     {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 83,
+      "startMinute": 62,
       "durationMinutes": 4
     }
   ],
@@ -220,20 +151,12 @@
       "ingredientIds": [
         "rindfleisch",
         "kokosmilch",
-        "kokosraspeln",
-        "zwiebel",
-        "knoblauch",
-        "ingwer",
-        "galgant",
-        "zitronengras",
         "limettenblaetter",
-        "kurkuma",
-        "chili",
         "tamarinde",
         "bruehe",
-        "oel",
         "salz",
-        "zucker"
+        "zucker",
+        "paste"
       ],
       "equipmentIds": [
         "messer",
@@ -256,102 +179,6 @@
     }
   ],
   "steps": [
-    {
-      "id": "paste-mahlen",
-      "phaseId": "vorbereiten",
-      "title": "Gewürzpaste herstellen",
-      "instruction": "Schalotten, Knoblauch, Ingwer, Galgant, Zitronengras und Chili fein schneiden und im Mixer zu einer Paste mahlen. Kokosraspeln trocken in einer Pfanne goldbraun rösten.",
-      "durationMinutes": 15,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "mixer",
-        "pfanne",
-        "herd"
-      ],
-      "ingredients": [
-        {
-          "id": "zwiebel",
-          "form": "Schalotten"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
-          "id": "galgant",
-          "form": "Galgant (frisch)"
-        },
-        {
-          "id": "zitronengras",
-          "form": "Zitronengras"
-        },
-        {
-          "id": "chili",
-          "form": "Chilischote"
-        },
-        {
-          "id": "kokosraspeln",
-          "form": "Kokosraspeln"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Gewürzpaste anrösten."
-    },
-    {
-      "id": "paste-anbraten",
-      "phaseId": "garen",
-      "title": "Gewürzpaste anrösten",
-      "instruction": "Öl im Topf erhitzen. Gewürzpaste, Kurkuma und geröstete Kokosraspeln 5 Minuten bei mittlerer Hitze anrösten, bis sie dunkler wird und duftet.",
-      "durationMinutes": 6,
-      "equipmentIds": [
-        "topf",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze",
-      "ingredients": [
-        {
-          "id": "oel",
-          "form": "Öl"
-        },
-        {
-          "id": "zwiebel",
-          "form": "Schalotten"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
-          "id": "galgant",
-          "form": "Galgant (frisch)"
-        },
-        {
-          "id": "zitronengras",
-          "form": "Zitronengras"
-        },
-        {
-          "id": "chili",
-          "form": "Chilischote"
-        },
-        {
-          "id": "kurkuma",
-          "form": "Kurkuma"
-        },
-        {
-          "id": "kokosraspeln",
-          "form": "Kokosraspeln"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Rendang einkochen."
-    },
     {
       "id": "rendang-schmoren",
       "phaseId": "garen",

@@ -1,0 +1,127 @@
+{
+  "id": "basis-marinade-bulgogi",
+  "title": "Bulgogi-Marinade",
+  "description": "Basisrezept für Bulgogi-Marinade. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-marinade-bulgogi.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 5,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "birne",
+      "name": "Birne",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "alternatives": [
+        "Apfel"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "gochujang",
+      "catalogId": "gochujang",
+      "name": "Gochujang",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "marinade",
+      "name": "Marinade",
+      "startMinute": 0,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "marinade-anruehren",
+      "phaseId": "marinade",
+      "title": "Bulgogi-Marinade anrühren",
+      "instruction": "Sojasauce, Sesamöl, Zucker, geriebene Birne, Knoblauch, Ingwer und Gochujang zu einer Marinade verrühren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "sojasauce"
+        },
+        {
+          "id": "sesamoel"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "birne"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "gochujang"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

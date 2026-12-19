@@ -1,0 +1,126 @@
+{
+  "id": "basis-dressing-kartoffelsalat",
+  "title": "Dressing für Kartoffelsalat",
+  "description": "Basisrezept für Dressing für Kartoffelsalat. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-dressing-kartoffelsalat.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Apfelessig",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Rapsöl"
+      ]
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": false
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": false
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "dressing",
+      "phaseId": "dressing",
+      "title": "Dressing anrühren",
+      "instruction": "Apfelessig, Olivenöl, Senf und Gemüsebrühe in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "essig",
+          "form": "Apfelessig"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
+    }
+  ]
+}

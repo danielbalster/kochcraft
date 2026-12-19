@@ -1,0 +1,82 @@
+{
+  "id": "basis-sauce-cacio-e-pepe",
+  "title": "Cacio-e-Pepe-Sauce",
+  "description": "Basisrezept für Cacio-e-Pepe-Sauce. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-sauce-cacio-e-pepe.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 8,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "pecorino",
+      "name": "Pecorino Romano",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "vegetarischer Hartkäse"
+      ]
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarze Pfefferkörner",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Sauce kochen",
+      "startMinute": 0,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "sauce",
+      "phaseId": "sauce",
+      "title": "Sauce ansetzen",
+      "instruction": "Pfefferkörner grob zerstoßen und in einer Pfanne ohne Fett kurz rösten, bis sie duften. Pecorino fein reiben und mit etwas lauwarmem Kochwasser zu einer glatten Paste verrühren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "pecorino",
+          "form": "Pecorino Romano"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Schwarze Pfefferkörner"
+        }
+      ],
+      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
+    }
+  ]
+}

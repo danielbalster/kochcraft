@@ -1,0 +1,119 @@
+{
+  "id": "basis-pesto",
+  "title": "Grünes Pesto",
+  "description": "Basisrezept für grünes Basilikumpesto.",
+  "images": [
+    "media/recipes/basis-pesto.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 8,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "basilikum",
+      "name": "Basilikum",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "pinienkerne",
+      "name": "Pinienkerne",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "parmesan",
+      "name": "Parmesan",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "mixer",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "pesto",
+      "name": "Pesto",
+      "startMinute": 0,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "pesto-anruehren",
+      "phaseId": "pesto",
+      "title": "Pesto anrühren",
+      "instruction": "Basilikum, Pinienkerne, Knoblauch und Parmesan fein hacken oder pürieren, Olivenöl einrühren und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 8,
+      "ingredients": [
+        {
+          "id": "basilikum"
+        },
+        {
+          "id": "pinienkerne"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "parmesan"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "mixer"
+      ]
+    }
+  ]
+}

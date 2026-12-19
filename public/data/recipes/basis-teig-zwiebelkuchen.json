@@ -1,0 +1,110 @@
+{
+  "id": "basis-teig-zwiebelkuchen",
+  "title": "Hefeteig für Zwiebelkuchen",
+  "description": "Basisrezept für Hefeteig für Zwiebelkuchen. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-teig-zwiebelkuchen.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl Type 550",
+      "mandatory": true,
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "id": "hefe",
+      "catalogId": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": true,
+      "amount": 21,
+      "unit": "g",
+      "alternatives": [
+        "1 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Lauwarme Milch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Weiche Butter",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "alternatives": [
+        "Margarine"
+      ]
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "teig-zubereiten",
+      "phaseId": "teig",
+      "title": "Teig zubereiten",
+      "instruction": "Mehl, Hefe, lauwarme Milch, weiche Butter und Zucker zu einem geschmeidigen Hefeteig verkneten und gehen lassen.",
+      "durationMinutes": 15,
+      "ingredients": [
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "hefe"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zucker"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

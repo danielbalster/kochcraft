@@ -4,6 +4,7 @@ export type SeasonTag = Season | 'all';
 export interface Ingredient {
   id: string;
   catalogId?: string;
+  subRecipeId?: string;
   name: string;
   amount?: number;
   unit?: string;
@@ -249,4 +250,5 @@ export interface RecipeState {
   preparationDone?: Record<string, boolean>;
   cooking?: CookingProgress;
   compilerSelection?: Record<string, string[]>;
+  includedSubRecipes?: string[];
 }

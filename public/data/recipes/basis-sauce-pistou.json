@@ -1,0 +1,156 @@
+{
+  "id": "basis-sauce-pistou",
+  "title": "Pistou-Sauce",
+  "description": "Basisrezept für Pistou-Sauce. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-sauce-pistou.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 8,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "basilikum",
+      "catalogId": "basilikum",
+      "name": "Basilikum",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "tomate",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "alternatives": [
+        "4 reife Tomaten, gewürfelt"
+      ]
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "EL"
+    },
+    {
+      "id": "parmesan",
+      "catalogId": "parmesan",
+      "name": "Parmesan",
+      "mandatory": false,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Hefeflocken (vegan)"
+      ]
+    },
+    {
+      "id": "pinienkerne",
+      "name": "Pinienkerne",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Sonnenblumenkerne"
+      ]
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Sauce kochen",
+      "startMinute": 0,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "sauce",
+      "phaseId": "sauce",
+      "title": "Sauce ansetzen",
+      "instruction": "Knoblauch, Basilikum, Parmesan und Pinienkerne mit dem Olivenöl zu einem groben Pistou zerdrücken. Tomaten in einem Topf mit Salz und Pfeffer 8 Minuten köcheln lassen. Zucchini optional in Scheiben anbraten und zugeben.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "basilikum",
+          "form": "Basilikum"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "parmesan",
+          "form": "Parmesan"
+        },
+        {
+          "id": "pinienkerne",
+          "form": "Pinienkerne"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
+    }
+  ]
+}

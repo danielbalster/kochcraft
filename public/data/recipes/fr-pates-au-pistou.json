@@ -16,7 +16,7 @@
     "Pasta",
     "Sommer"
   ],
-  "totalMinutes": 30,
+  "totalMinutes": 22,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -28,60 +28,12 @@
       "unit": "g"
     },
     {
-      "id": "tomate",
-      "catalogId": "passierte-tomaten",
-      "name": "Passierte Tomaten",
-      "mandatory": true,
-      "amount": 400,
-      "unit": "ml",
-      "alternatives": [
-        "4 reife Tomaten, gewürfelt"
-      ]
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Zehen"
-    },
-    {
-      "id": "basilikum",
-      "catalogId": "basilikum",
-      "name": "Basilikum",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Bund"
-    },
-    {
-      "id": "oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 6,
-      "unit": "EL"
-    },
-    {
-      "id": "parmesan",
-      "catalogId": "parmesan",
-      "name": "Parmesan",
-      "mandatory": false,
-      "amount": 50,
-      "unit": "g",
-      "alternatives": [
-        "Hefeflocken (vegan)"
-      ]
-    },
-    {
-      "id": "pinienkerne",
-      "name": "Pinienkerne",
-      "mandatory": false,
-      "amount": 30,
-      "unit": "g",
-      "alternatives": [
-        "Sonnenblumenkerne"
-      ]
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-pistou",
+      "name": "Pistou-Sauce",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "zucchini",
@@ -90,18 +42,6 @@
       "mandatory": false,
       "amount": 1,
       "unit": "Stk."
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer-schwarz",
-      "name": "Pfeffer",
-      "mandatory": true
     }
   ],
   "equipment": [
@@ -142,15 +82,9 @@
       "durationMinutes": 16
     },
     {
-      "id": "sauce",
-      "name": "Sauce kochen",
-      "startMinute": 16,
-      "durationMinutes": 8
-    },
-    {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 24,
+      "startMinute": 16,
       "durationMinutes": 6
     }
   ],
@@ -162,15 +96,8 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "penne",
-        "tomate",
-        "knoblauch",
-        "basilikum",
-        "oel",
-        "parmesan",
-        "pinienkerne",
         "zucchini",
-        "salz",
-        "pfeffer"
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -225,53 +152,6 @@
       "alertText": "Die Pasta ist al dente. Jetzt abgießen und mit der Sauce verbinden."
     },
     {
-      "id": "sauce",
-      "phaseId": "sauce",
-      "title": "Sauce ansetzen",
-      "instruction": "Knoblauch, Basilikum, Parmesan und Pinienkerne mit dem Olivenöl zu einem groben Pistou zerdrücken. Tomaten in einem Topf mit Salz und Pfeffer 8 Minuten köcheln lassen. Zucchini optional in Scheiben anbraten und zugeben.",
-      "durationMinutes": 8,
-      "equipmentIds": [
-        "pfanne",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze",
-      "ingredients": [
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "basilikum",
-          "form": "Basilikum"
-        },
-        {
-          "id": "tomate",
-          "form": "Passierte Tomaten"
-        },
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "parmesan",
-          "form": "Parmesan"
-        },
-        {
-          "id": "pinienkerne",
-          "form": "Pinienkerne"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
-    },
-    {
       "id": "verbinden",
       "phaseId": "fertig",
       "title": "Pasta und Sauce verbinden",
@@ -281,16 +161,6 @@
         "pfanne",
         "herd"
       ],
-      "ingredients": [
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
       "alertText": "Alles ist cremig verbunden. Jetzt anrichten."
     },
     {
@@ -299,12 +169,6 @@
       "title": "Anrichten und servieren",
       "instruction": "Pasta auf vorgewärmten Tellern anrichten. Mit Basilikum bestreuen So heiß wie möglich servieren.",
       "durationMinutes": 2,
-      "ingredients": [
-        {
-          "id": "basilikum",
-          "form": "Basilikum"
-        }
-      ],
       "alertText": "Fertig! Pasta servieren."
     }
   ]

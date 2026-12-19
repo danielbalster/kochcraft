@@ -3047,3 +3047,69 @@ ol {
     max-height: 260px;
   }
 }
+
+.subrecipe-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.subrecipe-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.subrecipe-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-elevated);
+}
+
+.subrecipe-item-included {
+  border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+  background: color-mix(in srgb, var(--primary) 8%, var(--surface));
+}
+
+.subrecipe-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.subrecipe-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.subrecipe-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.subrecipe-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.subrecipe-toggle {
+  flex-shrink: 0;
+}
+
+@media (max-width: 620px) {
+  .subrecipe-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

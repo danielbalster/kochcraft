@@ -1,0 +1,133 @@
+{
+  "id": "basis-sauce-puttanesca",
+  "title": "Puttanesca-Sauce",
+  "description": "Basisrezept für eine würzige Puttanesca-Sauce mit Oliven und Kapern.",
+  "images": [
+    "media/recipes/basis-sauce-puttanesca.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 10,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sauce",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "oliven",
+      "name": "Oliven",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "kapern",
+      "name": "Kapern",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "sardellen",
+      "name": "Sardellenfilets",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "alternatives": [
+        "Oliven (vegetarisch)"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "startMinute": 0,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "puttanesca-anruehren",
+      "phaseId": "sauce",
+      "title": "Puttanesca-Sauce ansetzen",
+      "instruction": "Knoblauch in Olivenöl anbraten, Tomaten, Oliven, Kapern und Sardellen zugeben und etwa 10 Minuten offen köcheln lassen. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 10,
+      "ingredients": [
+        {
+          "id": "sauce"
+        },
+        {
+          "id": "oliven"
+        },
+        {
+          "id": "kapern"
+        },
+        {
+          "id": "sardellen"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ]
+    }
+  ]
+}

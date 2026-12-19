@@ -1,0 +1,109 @@
+{
+  "id": "basis-dressing-kraeuter-joghurt",
+  "title": "Kräuter-Joghurt-Dressing",
+  "description": "Basisrezept für Kräuter-Joghurt-Dressing.",
+  "images": [
+    "media/recipes/basis-dressing-kraeuter-joghurt.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kraeuter",
+      "name": "Frische Kräuter",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kraeuter-dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Kräuter-Joghurt-Dressing anrühren",
+      "instruction": "Joghurt mit Zitronensaft, Senf und gehackten Kräutern verrühren und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "joghurt"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "kraeuter"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

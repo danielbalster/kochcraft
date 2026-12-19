@@ -18,7 +18,7 @@
     "Kürbis",
     "Erdnuss"
   ],
-  "totalMinutes": 49,
+  "totalMinutes": 44,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -55,11 +55,12 @@
       "unit": "ml"
     },
     {
-      "id": "massaman",
-      "name": "Massaman-Currypaste",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
+      "id": "paste",
+      "subRecipeId": "basis-gewuerzpaste-massaman",
+      "name": "Massaman-Gewürzpaste",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "erdnuesse",
@@ -67,30 +68,6 @@
       "name": "Erdnüsse",
       "mandatory": true,
       "amount": 60,
-      "unit": "g"
-    },
-    {
-      "id": "zwiebel",
-      "catalogId": "zwiebel-rot",
-      "name": "Rote Zwiebel",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "Zehen"
-    },
-    {
-      "id": "ingwer",
-      "catalogId": "ingwer",
-      "name": "Frischer Ingwer",
-      "mandatory": true,
-      "amount": 15,
       "unit": "g"
     },
     {
@@ -160,13 +137,6 @@
       "unit": "Stk."
     },
     {
-      "id": "oel",
-      "name": "Öl",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "EL"
-    },
-    {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
@@ -226,12 +196,12 @@
       "id": "garen",
       "name": "Garen",
       "startMinute": 15,
-      "durationMinutes": 29
+      "durationMinutes": 24
     },
     {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 44,
+      "startMinute": 39,
       "durationMinutes": 5
     }
   ],
@@ -246,11 +216,7 @@
         "kartoffeln",
         "kichererbsen",
         "kokosmilch",
-        "massaman",
         "erdnuesse",
-        "zwiebel",
-        "knoblauch",
-        "ingwer",
         "zimt",
         "sternanis",
         "kardamom",
@@ -259,8 +225,8 @@
         "zucker",
         "sojasauce",
         "limette",
-        "oel",
-        "salz"
+        "salz",
+        "paste"
       ],
       "equipmentIds": [
         "messer",
@@ -306,58 +272,11 @@
           "form": "Kartoffeln"
         },
         {
-          "id": "zwiebel",
-          "form": "Rote Zwiebel"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
           "id": "kichererbsen",
           "form": "Kichererbsen (Konserve)"
         }
       ],
       "alertText": "Alles erledigt. Weiter mit: Currypaste anrösten."
-    },
-    {
-      "id": "paste-anroesten",
-      "phaseId": "garen",
-      "title": "Currypaste anrösten",
-      "instruction": "Öl im Topf erhitzen. Massaman-Currypaste 2 Minuten bei mittlerer Hitze anrösten, bis sie duftet. Zwiebel, Knoblauch und Ingwer zugeben und 2 Minuten mitbraten.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "topf",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze",
-      "ingredients": [
-        {
-          "id": "oel",
-          "form": "Öl"
-        },
-        {
-          "id": "massaman",
-          "form": "Massaman-Currypaste"
-        },
-        {
-          "id": "zwiebel",
-          "form": "Rote Zwiebel"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Curry kochen."
     },
     {
       "id": "curry-koecheln",

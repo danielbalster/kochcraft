@@ -18,7 +18,7 @@
     "Kokos",
     "Tofu"
   ],
-  "totalMinutes": 49,
+  "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -47,52 +47,12 @@
       "unit": "g"
     },
     {
-      "id": "schalotte",
-      "catalogId": "schalotte",
-      "name": "Schalotten",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Stk."
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Zehen"
-    },
-    {
-      "id": "zitronengras",
-      "catalogId": "zitronengras",
-      "name": "Zitronengras",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stange"
-    },
-    {
-      "id": "galgant",
-      "catalogId": "galgant",
-      "name": "Galgant (frisch)",
-      "mandatory": true,
-      "amount": 15,
-      "unit": "g"
-    },
-    {
-      "id": "kurkuma",
-      "catalogId": "kurkuma",
-      "name": "Kurkuma",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "chili",
-      "catalogId": "chilischote",
-      "name": "Chilischote",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
+      "id": "paste",
+      "subRecipeId": "basis-gewuerzpaste-amok",
+      "name": "Amok-Gewürzpaste",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "limettenblaetter",
@@ -199,21 +159,15 @@
   ],
   "phases": [
     {
-      "id": "vorbereiten",
-      "name": "Vorbereiten",
-      "startMinute": 0,
-      "durationMinutes": 18
-    },
-    {
       "id": "garen",
       "name": "Garen",
-      "startMinute": 18,
+      "startMinute": 0,
       "durationMinutes": 27
     },
     {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 45,
+      "startMinute": 27,
       "durationMinutes": 4
     }
   ],
@@ -227,12 +181,6 @@
         "kokosmilch",
         "tofu",
         "kuerbis",
-        "schalotte",
-        "knoblauch",
-        "zitronengras",
-        "galgant",
-        "kurkuma",
-        "chili",
         "limettenblaetter",
         "koriander",
         "bruehe",
@@ -240,7 +188,8 @@
         "limette",
         "zucker",
         "oel",
-        "salz"
+        "salz",
+        "paste"
       ],
       "equipmentIds": [
         "messer",
@@ -264,54 +213,6 @@
     }
   ],
   "steps": [
-    {
-      "id": "paste-mischen",
-      "phaseId": "vorbereiten",
-      "title": "Gewürzpaste herstellen",
-      "instruction": "Schalotten, Knoblauch, Zitronengras, Galgant, Kurkuma und Chili fein hacken und im Mixer zu einer Paste verarbeiten. Kürbis schälen und würfeln, Tofu würfeln.",
-      "durationMinutes": 18,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "mixer",
-        "schaeler"
-      ],
-      "ingredients": [
-        {
-          "id": "schalotte",
-          "form": "Schalotten"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "zitronengras",
-          "form": "Zitronengras"
-        },
-        {
-          "id": "galgant",
-          "form": "Galgant (frisch)"
-        },
-        {
-          "id": "kurkuma",
-          "form": "Kurkuma"
-        },
-        {
-          "id": "chili",
-          "form": "Chilischote"
-        },
-        {
-          "id": "kuerbis",
-          "form": "Butternusskürbis"
-        },
-        {
-          "id": "tofu",
-          "form": "Tofu (fest)"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Kokosbasis kochen."
-    },
     {
       "id": "curry-basis",
       "phaseId": "garen",

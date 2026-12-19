@@ -16,7 +16,7 @@
     "Schnell",
     "Pasta"
   ],
-  "totalMinutes": 28,
+  "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -32,40 +32,12 @@
       ]
     },
     {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 5,
-      "unit": "Zehen"
-    },
-    {
-      "id": "chili",
-      "catalogId": "chilischote",
-      "name": "Chilischote",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 80,
-      "unit": "ml"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-aglio-e-olio",
+      "name": "Aglio-e-Olio-Sauce",
+      "amount": 1.0,
+      "unit": "Rezept",
       "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer-schwarz",
-      "name": "Pfeffer",
-      "mandatory": false
     },
     {
       "id": "petersilie",
@@ -125,15 +97,9 @@
       "durationMinutes": 14
     },
     {
-      "id": "sauce",
-      "name": "Sauce kochen",
-      "startMinute": 14,
-      "durationMinutes": 8
-    },
-    {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 22,
+      "startMinute": 14,
       "durationMinutes": 6
     }
   ],
@@ -145,13 +111,9 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "spaghetti",
-        "knoblauch",
-        "chili",
-        "oel",
-        "salz",
-        "pfeffer",
         "petersilie",
-        "parmesan"
+        "parmesan",
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -206,41 +168,6 @@
       "alertText": "Die Pasta ist al dente. Jetzt abgießen und mit der Sauce verbinden."
     },
     {
-      "id": "sauce",
-      "phaseId": "sauce",
-      "title": "Sauce ansetzen",
-      "instruction": "Knoblauch in feine Scheiben schneiden. Knoblauch und Chili im kalten Olivenöl langsam bei mittlerer Hitze goldgelb ziehen lassen, bis das Öl duftet. Nicht braun werden lassen.",
-      "durationMinutes": 8,
-      "equipmentIds": [
-        "pfanne",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze",
-      "ingredients": [
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "chili",
-          "form": "Chilischote"
-        },
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
-    },
-    {
       "id": "verbinden",
       "phaseId": "fertig",
       "title": "Pasta und Sauce verbinden",
@@ -249,16 +176,6 @@
       "equipmentIds": [
         "pfanne",
         "herd"
-      ],
-      "ingredients": [
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
       ],
       "alertText": "Alles ist cremig verbunden. Jetzt anrichten."
     },

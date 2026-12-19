@@ -1,0 +1,213 @@
+{
+  "id": "basis-teig-vollkorn",
+  "title": "Vollkornteig",
+  "description": "Basisrezept für Vollkornteig. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-teig-vollkorn.svg"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 115,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "weizenvollkorn",
+      "name": "Weizenvollkornmehl",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "roggenvollkorn",
+      "name": "Roggenvollkornmehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "alternatives": [
+        "Buttermilch"
+      ]
+    },
+    {
+      "id": "hefe",
+      "catalogId": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": true,
+      "amount": 21,
+      "unit": "g",
+      "alternatives": [
+        "1 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "honig",
+      "catalogId": "honig",
+      "name": "Honig",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Zuckerrübensirup (vegan)"
+      ]
+    },
+    {
+      "id": "koerner",
+      "name": "Sonnenblumen- und Leinsamen",
+      "mandatory": false,
+      "amount": 60,
+      "unit": "g"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "dampfgarer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 105
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 105,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Teig ansetzen und kneten",
+      "instruction": "Hefe in lauwarmem Wasser mit Honig auflösen. Mit beiden Mehlen, Salz und Körnern zu einem Teig verkneten und 8–10 Minuten kräftig kneten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "weizenvollkorn",
+          "form": "Weizenvollkornmehl"
+        },
+        {
+          "id": "roggenvollkorn",
+          "form": "Roggenvollkornmehl"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koerner",
+          "form": "Sonnenblumen- und Leinsamen"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Weizenvollkornmehl und Roggenvollkornmehl, Lauwarmes Wasser, Frische Hefe und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Stufe zu einem glatten, geschmeidigen Teig kneten. Sonnenblumen- und Leinsamen zum Schluss kurz unterkneten.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ist geschmeidig. Jetzt gehen lassen."
+    },
+    {
+      "id": "gehen",
+      "phaseId": "teig",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt 90 Minuten gehen lassen, bis er sich deutlich vergrößert hat.",
+      "durationMinutes": 90,
+      "ingredients": [
+        {
+          "id": "weizenvollkorn",
+          "form": "Weizenvollkornmehl"
+        },
+        {
+          "id": "roggenvollkorn",
+          "form": "Roggenvollkornmehl"
+        }
+      ],
+      "variants": {
+        "dampfgarer": {
+          "instruction": "Den Teig in einer Schüssel im Dampfgarer bei 38 °C und geschlossenem Deckel 75 Minuten gehen lassen, bis er sich sichtbar vergrößert hat.",
+          "durationMinutes": 75,
+          "equipmentState": "Dampfgarer: 38 °C zum Gehenlassen"
+        }
+      },
+      "alertText": "Der Teig ist gegangen. Jetzt formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Teig formen",
+      "instruction": "Teig zu einem runden Laib formen, auf das Backblech legen und leicht bemehlen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "weizenvollkorn",
+          "form": "Weizenvollkornmehl"
+        },
+        {
+          "id": "roggenvollkorn",
+          "form": "Roggenvollkornmehl"
+        }
+      ],
+      "alertText": "Der Teigling ist geformt. Jetzt in den Ofen schieben."
+    }
+  ]
+}

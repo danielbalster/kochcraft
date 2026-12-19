@@ -1,0 +1,99 @@
+{
+  "id": "basis-vinaigrette",
+  "title": "Vinaigrette",
+  "description": "Basisrezept für Vinaigrette.",
+  "images": [
+    "media/recipes/basis-vinaigrette.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "balsamico",
+      "name": "Balsamicoessig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "vinaigrette-anruehren",
+      "phaseId": "dressing",
+      "title": "Vinaigrette anrühren",
+      "instruction": "Olivenöl, Balsamicoessig und Senf verrühren und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "balsamico"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

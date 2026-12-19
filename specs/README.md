@@ -39,6 +39,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | [install-qr](install-qr/spec.md) | implemented | pending user approval | QR install page, native prompt, platform guidance, printable poster |
 | [food-compiler](food-compiler/spec.md) | implemented | pending user approval | Configurable recipe slots, presets, guidance and compiled cooking flow |
 | [development-workflow](development-workflow/spec.md) | implemented | pending user approval | Spec-driven skill, approval gate and session handover |
+| [sub-recipes](sub-recipes/spec.md) | implemented | pending user approval | Reusable component recipes referenced from parent ingredients, optional full include |
 
 ## Current Snapshot
 
@@ -53,4 +54,5 @@ A feature is final only after explicit user approval. Completed implementation i
 - Recipe editor is implemented, including Food Compiler authoring, automatic ids, browser-hosted ingredient/equipment/processing/unit databases, JSON import/export with conflict branching, and the `window.deepCuisine` machine interface.
 - Home screen presents a randomized discovery carousel and shuffled, finite-paginated browsing.
 - Food Compiler is implemented with eight German seed compiler recipes, including a bread compiler.
+- Sub-recipes are implemented: first-class `Basisrezepte` recipes referenced from parent ingredients, pre-made by default and optionally merged into the parent flow; dressings, sauces, doughs, marinades, pastes and bases are extracted across the recipe collection and compiler options.
 - See `HANDOVER.md` for current focus and next steps.

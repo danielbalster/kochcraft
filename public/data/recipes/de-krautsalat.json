@@ -16,7 +16,7 @@
     "Beilage",
     "Schnell"
   ],
-  "totalMinutes": 18,
+  "totalMinutes": 14,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -36,54 +36,11 @@
       "unit": "Stk."
     },
     {
-      "id": "essig",
-      "catalogId": "essig",
-      "name": "Weißweinessig",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
-    },
-    {
-      "id": "oel",
-      "name": "Öl",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
-    },
-    {
-      "id": "senf",
-      "catalogId": "senf",
-      "name": "Senf",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "zucker",
-      "catalogId": "zucker",
-      "name": "Zucker",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "kuemmel",
-      "catalogId": "kuemmel",
-      "name": "Kümmel",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer-schwarz",
-      "name": "Pfeffer",
+      "id": "dressing",
+      "subRecipeId": "basis-dressing-krautsalat",
+      "name": "Krautsalat-Dressing",
+      "amount": 1.0,
+      "unit": "Rezept",
       "mandatory": true
     }
   ],
@@ -113,15 +70,9 @@
       "durationMinutes": 10
     },
     {
-      "id": "dressing",
-      "name": "Dressing",
-      "startMinute": 10,
-      "durationMinutes": 4
-    },
-    {
       "id": "fertig",
       "name": "Mischen und Anrichten",
-      "startMinute": 14,
+      "startMinute": 10,
       "durationMinutes": 4
     }
   ],
@@ -134,13 +85,7 @@
       "ingredientIds": [
         "weisskohl",
         "zwiebel",
-        "essig",
-        "oel",
-        "senf",
-        "zucker",
-        "kuemmel",
-        "salz",
-        "pfeffer"
+        "dressing"
       ],
       "equipmentIds": [
         "messer",
@@ -182,48 +127,6 @@
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
-    },
-    {
-      "id": "dressing",
-      "phaseId": "dressing",
-      "title": "Dressing anrühren",
-      "instruction": "Weißweinessig, Öl, Senf und Zucker in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
-      "durationMinutes": 4,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ],
-      "ingredients": [
-        {
-          "id": "essig",
-          "form": "Weißweinessig"
-        },
-        {
-          "id": "oel",
-          "form": "Öl"
-        },
-        {
-          "id": "senf",
-          "form": "Senf"
-        },
-        {
-          "id": "zucker",
-          "form": "Zucker"
-        },
-        {
-          "id": "kuemmel",
-          "form": "Kümmel"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
     },
     {
       "id": "mischen",

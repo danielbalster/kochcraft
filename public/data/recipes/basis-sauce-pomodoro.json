@@ -1,0 +1,127 @@
+{
+  "id": "basis-sauce-pomodoro",
+  "title": "Tomatensauce Pomodoro",
+  "description": "Basisrezept für Tomatensauce Pomodoro. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-sauce-pomodoro.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 8,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "tomate",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "alternatives": [
+        "Dosentomaten, püriert"
+      ]
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Sauce kochen",
+      "startMinute": 0,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "sauce",
+      "phaseId": "sauce",
+      "title": "Sauce ansetzen",
+      "instruction": "Knoblauch fein hacken und im Olivenöl bei mittlerer Hitze 1 Minute andünsten. Passierte Tomaten zugeben, mit Salz, Pfeffer und eventuell einer Prise Zucker würzen und 6–8 Minuten offen einkochen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
+    }
+  ]
+}

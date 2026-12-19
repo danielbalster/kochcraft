@@ -16,7 +16,7 @@
     "Schnell",
     "Meal Prep"
   ],
-  "totalMinutes": 18,
+  "totalMinutes": 14,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -29,32 +29,12 @@
       "unit": "Dose (400 g)"
     },
     {
-      "id": "joghurt",
-      "catalogId": "joghurt",
-      "name": "Naturjoghurt",
-      "mandatory": true,
-      "amount": 150,
-      "unit": "g",
-      "alternatives": [
-        "Sojajoghurt (vegan)"
-      ]
-    },
-    {
-      "id": "currypulver",
-      "name": "Currypulver",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "TL"
-    },
-    {
-      "id": "mango-chutney",
-      "name": "Mango-Chutney",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL",
-      "alternatives": [
-        "Mango-Chutney-Ersatz aus Mango und Senf"
-      ]
+      "id": "dressing",
+      "subRecipeId": "basis-dressing-curry-joghurt",
+      "name": "Curry-Joghurt-Dressing",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "apfel",
@@ -91,25 +71,6 @@
       "mandatory": true,
       "amount": 40,
       "unit": "g"
-    },
-    {
-      "id": "zitrone",
-      "name": "Zitrone",
-      "mandatory": true,
-      "amount": 0.5,
-      "unit": "Stk."
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer-schwarz",
-      "name": "Pfeffer",
-      "mandatory": true
     }
   ],
   "equipment": [
@@ -142,15 +103,9 @@
       "durationMinutes": 10
     },
     {
-      "id": "dressing",
-      "name": "Dressing",
-      "startMinute": 10,
-      "durationMinutes": 4
-    },
-    {
       "id": "fertig",
       "name": "Mischen und Anrichten",
-      "startMinute": 14,
+      "startMinute": 10,
       "durationMinutes": 4
     }
   ],
@@ -162,17 +117,12 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "kichererbsen",
-        "joghurt",
-        "currypulver",
-        "mango-chutney",
         "apfel",
         "sellerie",
         "fruehlingszwiebel",
         "salat",
         "mandeln",
-        "zitrone",
-        "salz",
-        "pfeffer"
+        "dressing"
       ],
       "equipmentIds": [
         "messer",
@@ -222,44 +172,6 @@
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
-    },
-    {
-      "id": "dressing",
-      "phaseId": "dressing",
-      "title": "Dressing anrühren",
-      "instruction": "Naturjoghurt, Currypulver, Mango-Chutney und Zitrone in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
-      "durationMinutes": 4,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ],
-      "ingredients": [
-        {
-          "id": "joghurt",
-          "form": "Naturjoghurt"
-        },
-        {
-          "id": "currypulver",
-          "form": "Currypulver"
-        },
-        {
-          "id": "mango-chutney",
-          "form": "Mango-Chutney"
-        },
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
     },
     {
       "id": "mischen",

@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { SubRecipePanel } from '../components/SubRecipePanel';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import { ingredientAmountLabel } from '../lib/recipes';
 import type { Ingredient, IngredientCheck } from '../lib/types';
@@ -8,7 +9,16 @@ import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function IngredientCheckinPage() {
   const { id } = useParams();
-  const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
+  const {
+    recipe,
+    state,
+    loaded,
+    update,
+    ready,
+    missingSlots,
+    subRecipeRefs,
+    toggleSubRecipe,
+  } = useFlowRecipe(id);
 
   if (!loaded) {
     return (
@@ -106,6 +116,13 @@ export function IngredientCheckinPage() {
         </div>
       </section>
 
+      <SubRecipePanel
+        references={subRecipeRefs}
+        servings={recipe.servings}
+        portions={portions}
+        onToggle={toggleSubRecipe}
+      />
+
       <ul className="ingredient-list">
         {recipe.ingredients.map((ingredient) => {
           const entry = checks[ingredient.id];
@@ -128,6 +145,7 @@ export function IngredientCheckinPage() {
                   <span className="ingredient-name-line">
                     <span className="ingredient-name">{displayName}</span>
                     {activeAlternative ? <span className="pill pill-soft">Alternative</span> : null}
+                    {ingredient.subRecipeId ? <span className="pill pill-soft">Basisrezept</span> : null}
                     <span className={`pill ${ingredient.mandatory ? 'pill-mandatory' : 'pill-optional'}`}>
                       {ingredient.mandatory ? 'Pflicht' : 'Optional'}
                     </span>

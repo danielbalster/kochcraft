@@ -17,7 +17,7 @@
     "Papaya",
     "Scharf"
   ],
-  "totalMinutes": 24,
+  "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -62,30 +62,12 @@
       "unit": "Stk."
     },
     {
-      "id": "limette",
-      "name": "Limette",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "Stk."
-    },
-    {
-      "id": "zucker",
-      "catalogId": "zucker",
-      "name": "Palmzucker",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "EL",
-      "alternatives": [
-        "Brauner Zucker"
-      ]
-    },
-    {
-      "id": "sojasauce",
-      "catalogId": "sojasauce",
-      "name": "Sojasauce",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL"
+      "id": "dressing",
+      "subRecipeId": "basis-dressing-som-tam",
+      "name": "Som-Tam-Dressing",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "erdnuesse",
@@ -102,12 +84,6 @@
       "mandatory": true,
       "amount": 0.5,
       "unit": "Bund"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
     }
   ],
   "equipment": [
@@ -151,7 +127,7 @@
       "id": "fertig",
       "name": "Fertigstellen",
       "startMinute": 15,
-      "durationMinutes": 9
+      "durationMinutes": 5
     }
   ],
   "preparation": [
@@ -166,12 +142,9 @@
         "bohnen",
         "knoblauch",
         "chili",
-        "limette",
-        "zucker",
-        "sojasauce",
         "erdnuesse",
         "koriander",
-        "salz"
+        "dressing"
       ],
       "equipmentIds": [
         "messer",
@@ -227,36 +200,6 @@
         }
       ],
       "alertText": "Alles erledigt. Weiter mit: Dressing herstellen."
-    },
-    {
-      "id": "dressing-mischen",
-      "phaseId": "fertig",
-      "title": "Dressing herstellen",
-      "instruction": "Limettensaft, Zucker, Sojasauce und Salz mischen, bis sich der Zucker löst.",
-      "durationMinutes": 4,
-      "equipmentIds": [
-        "zitruspresse",
-        "schuessel"
-      ],
-      "ingredients": [
-        {
-          "id": "limette",
-          "form": "Limette"
-        },
-        {
-          "id": "zucker",
-          "form": "Palmzucker"
-        },
-        {
-          "id": "sojasauce",
-          "form": "Sojasauce"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Salat mischen und anrichten."
     },
     {
       "id": "salat-stampfen",

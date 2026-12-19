@@ -16,7 +16,7 @@
     "Koreanisch",
     "Fermentieren"
   ],
-  "totalMinutes": 150,
+  "totalMinutes": 135,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -46,53 +46,12 @@
       "note": "zum Wässern"
     },
     {
-      "id": "reismehl",
-      "catalogId": "reismehl",
-      "name": "Reismehl",
-      "amount": 30,
-      "unit": "g",
-      "mandatory": true,
-      "alternatives": [
-        "Klebreismehl"
-      ]
-    },
-    {
-      "id": "gochugaru",
-      "catalogId": "gochugaru",
-      "name": "Gochugaru (koreanisches Chilipulver)",
-      "amount": 80,
-      "unit": "g",
-      "mandatory": true,
-      "alternatives": [
-        "Chiliflocken mit 1 TL Paprikapulver edelsüß"
-      ]
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauch",
-      "amount": 6,
-      "unit": "Zehe",
+      "id": "paste",
+      "subRecipeId": "basis-kimchi-paste",
+      "name": "Kimchi-Paste",
+      "amount": 1.0,
+      "unit": "Rezept",
       "mandatory": true
-    },
-    {
-      "id": "ingwer",
-      "catalogId": "ingwer",
-      "name": "Ingwer",
-      "amount": 30,
-      "unit": "g",
-      "mandatory": true
-    },
-    {
-      "id": "apfel",
-      "name": "Apfel",
-      "amount": 1,
-      "unit": "Stk.",
-      "mandatory": true,
-      "note": "säuerlich, z. B. Boskop",
-      "alternatives": [
-        "Birne"
-      ]
     },
     {
       "id": "fruehlingszwiebel",
@@ -109,25 +68,6 @@
       "amount": 200,
       "unit": "g",
       "mandatory": true
-    },
-    {
-      "id": "sojasauce",
-      "catalogId": "sojasauce",
-      "name": "Sojasauce",
-      "amount": 2,
-      "unit": "EL",
-      "mandatory": true,
-      "alternatives": [
-        "Fischsauce (traditionell)"
-      ]
-    },
-    {
-      "id": "zucker",
-      "catalogId": "zucker",
-      "name": "Zucker",
-      "amount": 1,
-      "unit": "EL",
-      "mandatory": false
     }
   ],
   "equipment": [
@@ -176,21 +116,15 @@
       "durationMinutes": 110
     },
     {
-      "id": "paste",
-      "name": "Paste rühren",
-      "startMinute": 110,
-      "durationMinutes": 15
-    },
-    {
       "id": "mischen",
       "name": "Würzen & Mischen",
-      "startMinute": 125,
+      "startMinute": 110,
       "durationMinutes": 15
     },
     {
       "id": "fertig",
       "name": "Fermentieren",
-      "startMinute": 140,
+      "startMinute": 125,
       "durationMinutes": 10
     }
   ],
@@ -204,15 +138,9 @@
         "chinakohl",
         "salz",
         "wasser",
-        "reismehl",
-        "gochugaru",
-        "knoblauch",
-        "ingwer",
-        "apfel",
         "fruehlingszwiebel",
         "daikon",
-        "sojasauce",
-        "zucker"
+        "paste"
       ],
       "equipmentIds": [
         "messer",
@@ -270,18 +198,6 @@
         {
           "id": "fruehlingszwiebel",
           "form": "in Ringen"
-        },
-        {
-          "id": "apfel",
-          "form": "geschält, fein gerieben"
-        },
-        {
-          "id": "ingwer",
-          "form": "geschält, fein gerieben"
-        },
-        {
-          "id": "knoblauch",
-          "form": "gepresst"
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt den Kohl einsalzen."
@@ -337,50 +253,6 @@
       "alertText": "Der Kohl ist abgetropft. Jetzt die Paste vorbereiten."
     },
     {
-      "id": "paste-ruehren",
-      "phaseId": "paste",
-      "title": "Kimchi-Paste kochen",
-      "instruction": "Reismehl mit 200 ml Wasser glatt rühren, unter ständigem Rühren aufkochen und 2 bis 3 Minuten zu einem zähen Kleister kochen. Vom Herd nehmen und abkühlen lassen. Abgekühlt mit Gochugaru, Knoblauch, Ingwer, Apfel, Sojasauce und Zucker zu einer Paste verrühren.",
-      "durationMinutes": 10,
-      "equipmentIds": [
-        "topf",
-        "herd",
-        "schuessel"
-      ],
-      "equipmentState": "Mittlere Hitze, ständig rühren",
-      "ingredients": [
-        {
-          "id": "reismehl",
-          "form": "mit 200 ml Wasser angerührt"
-        },
-        {
-          "id": "gochugaru",
-          "form": "80 g"
-        },
-        {
-          "id": "knoblauch",
-          "form": "gepresst"
-        },
-        {
-          "id": "ingwer",
-          "form": "fein gerieben"
-        },
-        {
-          "id": "apfel",
-          "form": "fein gerieben"
-        },
-        {
-          "id": "sojasauce",
-          "form": "2 EL"
-        },
-        {
-          "id": "zucker",
-          "form": "1 EL, optional"
-        }
-      ],
-      "alertText": "Die Paste ist angerührt. Jetzt das Kimchi würzen."
-    },
-    {
       "id": "kimchi-mischen",
       "phaseId": "mischen",
       "title": "Kimchi würzen und mischen",
@@ -419,10 +291,6 @@
         "fermentationsglas"
       ],
       "ingredients": [
-        {
-          "id": "gochugaru",
-          "form": "als Teil der Paste"
-        },
         {
           "id": "chinakohl",
           "form": "fermentiert"

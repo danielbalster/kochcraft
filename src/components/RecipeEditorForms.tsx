@@ -7,6 +7,7 @@ import type {
   Ingredient,
   Phase,
   PreparationTask,
+  Recipe,
   RecipeEquipment,
   StepVariant,
   StoredIngredient,
@@ -206,6 +207,8 @@ type IngredientEditorProps = {
   onChange: (next: Ingredient[]) => void;
   ingredientCatalog?: StoredIngredient[];
   units?: string[];
+  recipes?: Recipe[];
+  currentRecipeId?: string;
 };
 
 export function IngredientListEditor({
@@ -213,6 +216,8 @@ export function IngredientListEditor({
   onChange,
   ingredientCatalog = [],
   units = [],
+  recipes = [],
+  currentRecipeId,
 }: IngredientEditorProps) {
   const update = (index: number, patch: Partial<Ingredient>) => {
     onChange(ingredients.map((item, itemIndex) => (itemIndex === index ? { ...item, ...patch } : item)));
@@ -224,6 +229,9 @@ export function IngredientListEditor({
       { id: makeId('zutat'), name: '', mandatory: true },
     ]);
   const catalogById = new Map(ingredientCatalog.map((item) => [item.id, item]));
+  const subRecipeOptions = recipes
+    .filter((recipe) => recipe.id !== currentRecipeId)
+    .map((recipe) => ({ id: recipe.id, title: recipe.title || recipe.id }));
   const selectCatalog = (index: number, catalogId: string) => {
     if (!catalogId) {
       update(index, { catalogId: undefined });
@@ -236,6 +244,21 @@ export function IngredientListEditor({
       catalogId: entry.id,
       name: entry.name,
       unit: ingredient.unit || entry.defaultUnit,
+    });
+  };
+  const selectSubRecipe = (index: number, subRecipeId: string) => {
+    if (!subRecipeId) {
+      update(index, { subRecipeId: undefined });
+      return;
+    }
+    const target = recipes.find((recipe) => recipe.id === subRecipeId);
+    if (!target) return;
+    const ingredient = ingredients[index];
+    update(index, {
+      subRecipeId: target.id,
+      name: ingredient.name || target.title,
+      unit: ingredient.unit || 'Rezept',
+      amount: ingredient.amount ?? 1,
     });
   };
   return (
@@ -268,6 +291,27 @@ export function IngredientListEditor({
                       </option>
                     ))}
                   </select>
+                </label>
+                <label className="field field-wide">
+                  <span>Basisrezept verknüpfen</span>
+                  <select
+                    className="select"
+                    value={ingredient.subRecipeId ?? ''}
+                    onChange={(event) => selectSubRecipe(index, event.target.value)}
+                  >
+                    <option value="">– kein Basisrezept –</option>
+                    {ingredient.subRecipeId && !subRecipeOptions.some((option) => option.id === ingredient.subRecipeId) ? (
+                      <option value={ingredient.subRecipeId}>{ingredient.subRecipeId} (unbekannt)</option>
+                    ) : null}
+                    {subRecipeOptions.map((option) => (
+                      <option key={option.id} value={option.id}>
+                        {option.title}
+                      </option>
+                    ))}
+                  </select>
+                  <span className="fine-print">
+                    Standardmäßig gilt das Basisrezept als fertig vorbereitet; im Rezept kann es mitgekocht werden.
+                  </span>
                 </label>
                 <label className="field">
                   <span>Name</span>

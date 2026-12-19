@@ -1,0 +1,122 @@
+{
+  "id": "basis-dressing-granatapfel-sumach",
+  "title": "Granatapfel-Sumach-Dressing",
+  "description": "Basisrezept für Granatapfel-Sumach-Dressing. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-dressing-granatapfel-sumach.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "granatapfelsirup",
+      "catalogId": "granatapfelsirup",
+      "name": "Granatapfelsirup",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "sumach",
+      "catalogId": "sumach",
+      "name": "Sumach",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "dressing-mischen",
+      "phaseId": "fertig",
+      "title": "Dressing anrühren",
+      "instruction": "Zitrone auspressen, mit Olivenöl, Granatapfelsirup, Sumach, Salz und Pfeffer verrühren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "granatapfelsirup",
+          "form": "Granatapfelsirup"
+        },
+        {
+          "id": "sumach",
+          "form": "Sumach"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat anrichten."
+    }
+  ]
+}

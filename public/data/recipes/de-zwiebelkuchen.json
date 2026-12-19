@@ -21,50 +21,12 @@
   "bufferMinutes": 5,
   "ingredients": [
     {
-      "id": "mehl",
-      "catalogId": "weizenmehl",
-      "name": "Weizenmehl Type 550",
-      "mandatory": true,
-      "amount": 350,
-      "unit": "g"
-    },
-    {
-      "id": "hefe",
-      "catalogId": "hefe",
-      "name": "Frische Hefe",
-      "mandatory": true,
-      "amount": 21,
-      "unit": "g",
-      "alternatives": [
-        "1 Päckchen Trockenhefe"
-      ]
-    },
-    {
-      "id": "milch",
-      "catalogId": "milch",
-      "name": "Lauwarme Milch",
-      "mandatory": true,
-      "amount": 150,
-      "unit": "ml"
-    },
-    {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Weiche Butter",
-      "mandatory": true,
-      "amount": 60,
-      "unit": "g",
-      "alternatives": [
-        "Margarine"
-      ]
-    },
-    {
-      "id": "zucker",
-      "catalogId": "zucker",
-      "name": "Zucker",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
+      "id": "teig",
+      "subRecipeId": "basis-teig-zwiebelkuchen",
+      "name": "Hefeteig",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "zwiebel",
@@ -187,18 +149,14 @@
       "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
       "durationMinutes": 10,
       "ingredientIds": [
-        "mehl",
-        "hefe",
-        "milch",
-        "butter",
-        "zucker",
         "zwiebel",
         "sahne",
         "eier",
         "kuemmel",
         "salz",
         "pfeffer",
-        "muskat"
+        "muskat",
+        "teig"
       ],
       "equipmentIds": [
         "messer",
@@ -239,10 +197,6 @@
           "form": "Kümmel"
         },
         {
-          "id": "mehl",
-          "form": "Weizenmehl Type 550"
-        },
-        {
           "id": "sahne",
           "form": "Sahne"
         },
@@ -263,10 +217,6 @@
         "backblech"
       ],
       "ingredients": [
-        {
-          "id": "mehl",
-          "form": "Weizenmehl Type 550"
-        },
         {
           "id": "zwiebel",
           "form": "Zwiebeln"

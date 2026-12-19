@@ -933,16 +933,10 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Tahini",
-                "amount": 3,
-                "unit": "EL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-zitrone",
-                "name": "Zitrone",
+                "subRecipeId": "basis-dressing-tahini-zitrone",
+                "name": "Tahini-Zitrone",
                 "amount": 1,
-                "unit": "Stk.",
+                "unit": "Rezept",
                 "mandatory": true
               }
             ]
@@ -954,17 +948,11 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Naturjoghurt",
-                "amount": 150,
-                "unit": "g",
+                "subRecipeId": "basis-dressing-kraeuter-joghurt",
+                "name": "Joghurt-Kräuter",
+                "amount": 1,
+                "unit": "Rezept",
                 "mandatory": true
-              },
-              {
-                "id": "dressing-kraeuter",
-                "name": "Frische Kräuter",
-                "amount": 0.5,
-                "unit": "Bund",
-                "mandatory": false
               }
             ]
           },
@@ -975,24 +963,11 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Sojasauce",
-                "amount": 2,
-                "unit": "EL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-ingwer",
-                "name": "Frischer Ingwer",
-                "amount": 15,
-                "unit": "g",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-limette",
-                "name": "Limette",
+                "subRecipeId": "basis-dressing-soja-ingwer",
+                "name": "Soja-Ingwer",
                 "amount": 1,
-                "unit": "Stk.",
-                "mandatory": false
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           },
@@ -1003,23 +978,10 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Erdnussmus",
-                "amount": 2,
-                "unit": "EL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-limette",
-                "name": "Limette",
+                "subRecipeId": "basis-dressing-erdnuss-limette",
+                "name": "Erdnuss-Limette",
                 "amount": 1,
-                "unit": "Stk.",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-sojasauce",
-                "name": "Sojasauce",
-                "amount": 1,
-                "unit": "EL",
+                "unit": "Rezept",
                 "mandatory": true
               }
             ]
@@ -1031,20 +993,11 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Miso-Paste",
-                "mandatory": true,
-                "amount": 2,
-                "unit": "EL",
-                "alternatives": [
-                  "Sojasauce"
-                ]
-              },
-              {
-                "id": "dressing-ingwer",
-                "name": "Frischer Ingwer",
-                "mandatory": true,
-                "amount": 10,
-                "unit": "g"
+                "subRecipeId": "basis-dressing-miso-ingwer",
+                "name": "Miso-Ingwer",
+                "amount": 1,
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           },
@@ -1055,20 +1008,11 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Naturjoghurt",
-                "mandatory": true,
-                "amount": 150,
-                "unit": "g",
-                "alternatives": [
-                  "Sojajoghurt (vegan)"
-                ]
-              },
-              {
-                "id": "dressing-wasabi",
-                "name": "Wasabi",
-                "mandatory": true,
+                "subRecipeId": "basis-dressing-wasabi-joghurt",
+                "name": "Wasabi-Joghurt",
                 "amount": 1,
-                "unit": "TL"
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           }

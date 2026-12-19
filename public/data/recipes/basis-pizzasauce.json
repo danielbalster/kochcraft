@@ -1,0 +1,97 @@
+{
+  "id": "basis-pizzasauce",
+  "title": "Tomatensauce für Pizza",
+  "description": "Basisrezept für eine schlanke Tomatensauce auf der Pizza.",
+  "images": [
+    "media/recipes/basis-pizzasauce.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sauce",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "oregano",
+      "name": "Getrockneter Oregano",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "pizzasauce-anruehren",
+      "phaseId": "sauce",
+      "title": "Tomatensauce anrühren",
+      "instruction": "Passierte Tomaten mit Oregano, gepresstem Knoblauch und Olivenöl verrühren und mit Salz abschmecken.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "sauce"
+        },
+        {
+          "id": "oregano"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

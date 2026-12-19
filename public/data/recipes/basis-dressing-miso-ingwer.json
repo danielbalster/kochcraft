@@ -1,0 +1,101 @@
+{
+  "id": "basis-dressing-miso-ingwer",
+  "title": "Miso-Ingwer-Dressing",
+  "description": "Basisrezept für Miso-Ingwer-Dressing.",
+  "images": [
+    "media/recipes/basis-dressing-miso-ingwer.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "miso",
+      "name": "Miso-Paste",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "essig",
+      "name": "Reisessig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "miso-dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Miso-Ingwer-Dressing anrühren",
+      "instruction": "Miso-Paste mit Sesamöl, Reisessig und geriebenem Ingwer glatt rühren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "miso"
+        },
+        {
+          "id": "sesamoel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

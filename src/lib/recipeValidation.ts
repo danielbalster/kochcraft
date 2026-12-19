@@ -1,4 +1,5 @@
-import type { Recipe } from './types';
+import { findSubRecipeCycle } from './subRecipes.ts';
+import type { Ingredient, Recipe } from './types';
 
 export type ValidationSection =
   | 'basics'
@@ -18,6 +19,7 @@ export interface ValidationIssue {
 export interface ValidationOptions {
   equipmentIds?: Set<string>;
   missingImages?: string[];
+  recipesById?: Map<string, Recipe>;
 }
 
 export const validationSectionLabels: Record<ValidationSection, string> = {
@@ -71,11 +73,35 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
   for (const duplicate of findDuplicates(recipe.ingredients.map((ingredient) => ingredient.id))) {
     add('ingredients', `Zutaten-ID "${duplicate}" wird mehrfach verwendet.`);
   }
+  const recipesById = options.recipesById;
+  const validateSubRecipeReference = (ingredient: Ingredient, context: ValidationSection, label: string) => {
+    if (ingredient.subRecipeId === undefined) return;
+    if (!isNonEmpty(ingredient.subRecipeId)) {
+      add(context, `${label} hat eine leere Basisrezept-Referenz.`);
+      return;
+    }
+    if (ingredient.subRecipeId === recipe.id) {
+      add(context, `${label} verweist mit dem Basisrezept "${ingredient.subRecipeId}" auf sich selbst.`);
+      return;
+    }
+    if (recipesById && !recipesById.has(ingredient.subRecipeId)) {
+      add(context, `${label} verweist auf ein unbekanntes Basisrezept "${ingredient.subRecipeId}".`);
+    }
+  };
   for (const ingredient of recipe.ingredients) {
     if (!isNonEmpty(ingredient.id)) add('ingredients', 'Eine Zutat hat keine ID.');
     if (!isNonEmpty(ingredient.name)) add('ingredients', `Zutat "${ingredient.id || 'ohne ID'}" hat keinen Namen.`);
     if (!isNonNegative(ingredient.amount)) {
       add('ingredients', `Menge von "${ingredient.name || ingredient.id}" darf nicht negativ sein.`);
+    }
+    validateSubRecipeReference(ingredient, 'ingredients', `Zutat "${ingredient.name || ingredient.id}"`);
+  }
+  if (recipesById) {
+    const graph = new Map(recipesById);
+    graph.set(recipe.id, recipe);
+    const cycle = findSubRecipeCycle(recipe.id, graph);
+    if (cycle && !(cycle.length === 2 && cycle[0] === cycle[1])) {
+      add('ingredients', `Basisrezept-Zyklus: ${cycle.join(' → ')}.`);
     }
   }
 
@@ -147,7 +173,7 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
   }
 
   if (recipe.compiler) {
-    validateCompiler(recipe, add, catalogIds);
+    validateCompiler(recipe, add, catalogIds, recipesById, recipe);
   }
 
   return issues;
@@ -157,6 +183,8 @@ function validateCompiler(
   recipe: Recipe,
   add: (section: ValidationSection, message: string) => void,
   catalogIds: Set<string> | undefined,
+  recipesById: Map<string, Recipe> | undefined,
+  currentRecipe: Recipe,
 ): void {
   const config = recipe.compiler!;
   if (config.slots.length === 0) {
@@ -229,6 +257,15 @@ function validateCompiler(
         }
         if (!isNonNegative(ingredient.amount)) {
           add('compiler', `Menge in Option "${option.name || option.id}" darf nicht negativ sein.`);
+        }
+        if (ingredient.subRecipeId !== undefined) {
+          if (!isNonEmpty(ingredient.subRecipeId)) {
+            add('compiler', `Zutat in Option "${option.name || option.id}" hat eine leere Basisrezept-Referenz.`);
+          } else if (ingredient.subRecipeId === currentRecipe.id) {
+            add('compiler', `Zutat in Option "${option.name || option.id}" verweist auf das Rezept selbst.`);
+          } else if (recipesById && !recipesById.has(ingredient.subRecipeId)) {
+            add('compiler', `Zutat in Option "${option.name || option.id}" verweist auf ein unbekanntes Basisrezept "${ingredient.subRecipeId}".`);
+          }
         }
       }
       for (const item of option.equipment ?? []) {

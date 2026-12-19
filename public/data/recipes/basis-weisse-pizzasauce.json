@@ -1,0 +1,87 @@
+{
+  "id": "basis-weisse-pizzasauce",
+  "title": "Weiße Pizzasauce",
+  "description": "Basisrezept für eine cremige weiße Sauce auf der Pizza.",
+  "images": [
+    "media/recipes/basis-weisse-pizzasauce.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sauce",
+      "name": "Crème fraîche",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitronensaft",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "weisse-sauce-anruehren",
+      "phaseId": "sauce",
+      "title": "Weiße Sauce anrühren",
+      "instruction": "Crème fraîche mit gepresstem Knoblauch und Zitronensaft verrühren und mit Salz abschmecken.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "sauce"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

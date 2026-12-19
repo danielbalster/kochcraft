@@ -1,0 +1,91 @@
+{
+  "id": "basis-dressing-erdnuss-limette",
+  "title": "Erdnuss-Limette-Dressing",
+  "description": "Basisrezept für Erdnuss-Limette-Dressing.",
+  "images": [
+    "media/recipes/basis-dressing-erdnuss-limette.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "erdnussbutter",
+      "name": "Erdnussbutter",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "erdnuss-dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Erdnuss-Limette-Dressing anrühren",
+      "instruction": "Erdnussbutter mit Limettensaft und Sojasauce glatt rühren und bei Bedarf mit etwas Wasser verdünnen.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "erdnussbutter"
+        },
+        {
+          "id": "limette"
+        },
+        {
+          "id": "sojasauce"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

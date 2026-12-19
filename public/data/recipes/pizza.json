@@ -16,67 +16,20 @@
     "Food Compiler",
     "Pizza"
   ],
-  "totalMinutes": 108,
+  "totalMinutes": 23,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
     {
-      "id": "teig-mehl",
-      "catalogId": "weizenmehl",
-      "name": "Weizenmehl Type 00",
-      "amount": 500,
-      "unit": "g",
-      "mandatory": true,
-      "alternatives": [
-        "Weizenmehl Type 550"
-      ],
-      "note": "plus etwas Mehl zum Bestäuben"
-    },
-    {
-      "id": "teig-wasser",
-      "name": "Lauwarmes Wasser",
-      "amount": 325,
-      "unit": "ml",
-      "mandatory": true,
-      "note": "lauwarm, nicht heiß",
-      "alternatives": [
-        "Milch (für einen weicheren Teig)"
-      ]
-    },
-    {
-      "id": "teig-hefe",
-      "catalogId": "hefe",
-      "name": "Frische Hefe",
-      "amount": 7,
-      "unit": "g",
-      "mandatory": true,
-      "alternatives": [
-        "1 Päckchen Trockenhefe"
-      ],
-      "note": "kann durch 1 Päckchen Trockenhefe ersetzt werden"
-    },
-    {
-      "id": "teig-salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "amount": 10,
-      "unit": "g",
-      "mandatory": true
-    },
-    {
-      "id": "teig-oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "amount": 2,
-      "unit": "EL",
+      "id": "pizzateig",
+      "subRecipeId": "pizzateig",
+      "name": "Pizzateig",
+      "amount": 1.0,
+      "unit": "Rezept",
       "mandatory": true
     }
   ],
   "equipment": [
-    {
-      "id": "waage",
-      "mandatory": true
-    },
     {
       "id": "messer",
       "mandatory": true
@@ -98,66 +51,29 @@
       "mandatory": false
     },
     {
-      "id": "kuechenmaschine",
-      "mandatory": false
-    },
-    {
       "id": "airfryer",
       "mandatory": false
     },
     {
       "id": "schuessel",
       "mandatory": false
-    },
-    {
-      "id": "messbecher",
-      "mandatory": false
     }
   ],
   "phases": [
     {
-      "id": "teig",
-      "name": "Teig zubereiten",
-      "startMinute": 0,
-      "durationMinutes": 15
-    },
-    {
-      "id": "gehen",
-      "name": "Teig gehen lassen",
-      "startMinute": 15,
-      "durationMinutes": 60
-    },
-    {
       "id": "formen",
       "name": "Formen und belegen",
-      "startMinute": 75,
-      "durationMinutes": 18
+      "startMinute": 0,
+      "durationMinutes": 8
     },
     {
       "id": "backen",
       "name": "Backen und servieren",
-      "startMinute": 93,
+      "startMinute": 8,
       "durationMinutes": 15
     }
   ],
   "preparation": [
-    {
-      "id": "teigzutaten-bereitstellen",
-      "title": "Teigzutaten abwiegen",
-      "description": "Mehl, Wasser, Hefe, Salz und Olivenöl abwiegen und bereitstellen. Das Wasser sollte lauwarm sein, damit die Hefe aktiv wird.",
-      "durationMinutes": 5,
-      "ingredientIds": [
-        "teig-mehl",
-        "teig-wasser",
-        "teig-hefe",
-        "teig-salz",
-        "teig-oel"
-      ],
-      "equipmentIds": [
-        "waage",
-        "messbecher"
-      ]
-    },
     {
       "id": "ofen-vorheizen",
       "title": "Ofen und Backblech vorheizen",
@@ -170,107 +86,6 @@
     }
   ],
   "steps": [
-    {
-      "id": "teig-hefe",
-      "phaseId": "teig",
-      "title": "Hefe im Wasser auflösen",
-      "instruction": "Frische Hefe in den lauwarmen 325 ml Wasser zerbröseln und mit einer Gabel einrühren. 5 Minuten stehen lassen, bis die Flüssigkeit leicht schaumig wird. Bei Trockenhefe diese direkt mit dem Mehl mischen.",
-      "durationMinutes": 3,
-      "equipmentIds": [
-        "messbecher"
-      ],
-      "ingredients": [
-        {
-          "id": "teig-hefe",
-          "form": "zerbröselt"
-        },
-        {
-          "id": "teig-wasser",
-          "form": "325 ml, lauwarm"
-        }
-      ],
-      "alertText": "Die Hefe ist aktiv. Jetzt Mehl, Salz und Öl zugeben."
-    },
-    {
-      "id": "teig-kneten",
-      "phaseId": "teig",
-      "title": "Teig kneten",
-      "instruction": "Mehl, Salz und Olivenöl zur Hefemischung geben und alles zu einem glatten Teig verkneten. Auf bemehlter Fläche 8–10 Minuten kräftig kneten, bis der Teig geschmeidig und elastisch ist und sich leicht vom Rand löst. Bei Bedarf einen Esslöffel Wasser oder Mehl ergänzen.",
-      "durationMinutes": 12,
-      "equipmentIds": [
-        "schneidebrett",
-        "waage"
-      ],
-      "equipmentState": "Arbeitsfläche bemehlt",
-      "ingredients": [
-        {
-          "id": "teig-mehl",
-          "form": "zum Kneten, plus etwas zum Bestäuben"
-        },
-        {
-          "id": "teig-salz",
-          "form": "10 g"
-        },
-        {
-          "id": "teig-oel",
-          "form": "2 EL"
-        }
-      ],
-      "variants": {
-        "kuechenmaschine": {
-          "instruction": "Alle Teigzutaten in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Knetstufe zu einem glatten, geschmeidigen Teig kneten.",
-          "durationMinutes": 8,
-          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
-        }
-      },
-      "alertText": "Der Teig ist glatt geknetet. Jetzt abgedeckt gehen lassen."
-    },
-    {
-      "id": "teig-gehen",
-      "phaseId": "gehen",
-      "title": "Teig gehen lassen",
-      "instruction": "Den Teig zu einer Kugel formen, dünn mit Olivenöl einreiben, abdecken und bei Zimmertemperatur mindestens 60 Minuten gehen lassen, bis sich das Volumen deutlich vergrößert hat. In dieser Zeit den Ofen vorheizen.",
-      "durationMinutes": 60,
-      "backgroundTimer": {
-        "label": "Pizzateig gehen lassen",
-        "minutes": 60,
-        "alertText": "Der Teig ist aufgegangen. Jetzt ausrollen, belegen und backen."
-      },
-      "equipmentIds": [
-        "schneidebrett"
-      ],
-      "ingredients": [
-        {
-          "id": "teig-oel",
-          "form": "dünn für die Teigkugel"
-        }
-      ],
-      "nextHint": "Ofen auf 250 °C vorheizen und das Backblech mit erhitzen.",
-      "alertText": "Der Teig ist aufgegangen. Jetzt ausrollen und belegen."
-    },
-    {
-      "id": "teig-ausrollen",
-      "phaseId": "formen",
-      "title": "Teig ausrollen",
-      "instruction": "Den gegangenen Teig auf bemehlter Fläche vorsichtig zu zwei runden Pizzen ausrollen. Den Rand etwa 1 cm breiter und etwas dicker lassen, damit er knusprig aufgeht. Den Teig nicht zu fest drücken.",
-      "durationMinutes": 10,
-      "equipmentIds": [
-        "schneidebrett",
-        "waage"
-      ],
-      "equipmentState": "Arbeitsfläche bemehlt",
-      "ingredients": [
-        {
-          "id": "teig-mehl",
-          "form": "zum Bestäuben"
-        },
-        {
-          "id": "teig-oel",
-          "form": "dünn auf den Rand"
-        }
-      ],
-      "alertText": "Der Teig ist ausgerollt. Jetzt Sauce und Käse verteilen."
-    },
     {
       "id": "sauce-verteilen",
       "phaseId": "formen",
@@ -536,18 +351,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Passierte Tomaten",
-                "amount": 200,
-                "unit": "ml",
-                "mandatory": true
-              },
-              {
-                "id": "oregano",
-                "catalogId": "oregano",
-                "name": "Getrockneter Oregano",
+                "subRecipeId": "basis-pizzasauce",
+                "name": "Tomatensauce",
                 "amount": 1,
-                "unit": "TL",
-                "mandatory": false
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           },
@@ -558,25 +366,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Crème fraîche",
-                "amount": 200,
-                "unit": "g",
-                "mandatory": true
-              },
-              {
-                "id": "knoblauch",
-                "catalogId": "knoblauch",
-                "name": "Knoblauchzehe",
+                "subRecipeId": "basis-weisse-pizzasauce",
+                "name": "Weiße Sauce",
                 "amount": 1,
-                "unit": "Stk.",
+                "unit": "Rezept",
                 "mandatory": true
-              },
-              {
-                "id": "sauce-zitrone",
-                "name": "Zitronensaft",
-                "amount": 1,
-                "unit": "EL",
-                "mandatory": false
               }
             ],
             "tip": "Passt besonders gut zu Spinat und Pilzen."
@@ -588,17 +382,11 @@
             "ingredients": [
               {
                 "id": "sauce",
+                "subRecipeId": "basis-pesto",
                 "name": "Grünes Pesto",
-                "amount": 150,
-                "unit": "g",
+                "amount": 1,
+                "unit": "Rezept",
                 "mandatory": true
-              },
-              {
-                "id": "pinienkerne",
-                "name": "Pinienkerne",
-                "amount": 2,
-                "unit": "EL",
-                "mandatory": false
               }
             ],
             "tip": "Pesto nur dünn verteilen, damit der Boden knusprig bleibt."
@@ -747,7 +535,7 @@
             "steps": [
               {
                 "id": "pilze-braten",
-                "afterStepId": "teig-ausrollen",
+                "afterStepId": "sauce-verteilen",
                 "phaseId": "formen",
                 "title": "Pilze anbraten",
                 "instruction": "Champignons in Scheiben schneiden und in einer trockenen Pfanne kräftig anbraten, bis sie ihr Wasser verlieren. Kurz beiseitestellen.",

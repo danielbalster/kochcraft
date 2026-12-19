@@ -1,0 +1,109 @@
+{
+  "id": "basis-dressing-honig-senf",
+  "title": "Honig-Senf-Dressing",
+  "description": "Basisrezept für Honig-Senf-Dressing.",
+  "images": [
+    "media/recipes/basis-dressing-honig-senf.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "essig",
+      "name": "Apfelessig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "honig",
+      "name": "Honig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "honig-senf-dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Honig-Senf-Dressing anrühren",
+      "instruction": "Olivenöl, Essig, Senf und Honig verrühren und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "honig"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

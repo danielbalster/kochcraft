@@ -1,0 +1,198 @@
+{
+  "id": "basis-teig-sauerteig",
+  "title": "Sauerteig-Teig",
+  "description": "Basisrezept für Sauerteig-Teig. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-teig-sauerteig.svg"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 145,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "roggenmehl",
+      "name": "Roggenmehl",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Roggenvollkornmehl"
+      ]
+    },
+    {
+      "id": "weizenmehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl Type 550",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "sauerteig",
+      "name": "Aktiver Sauerteig",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Sauerteigpulver nach Packungsangabe"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "brotgewuerz",
+      "name": "Brotgewürz",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "dampfgarer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 135
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 135,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Teig ansetzen und kneten",
+      "instruction": "Roggenmehl, Weizenmehl, aktiven Sauerteig, Wasser, Salz und Brotgewürz zu einem Teig verkneten. Etwa 5 Minuten kräftig kneten, bis der Teig geschmeidig ist.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "roggenmehl",
+          "form": "Roggenmehl"
+        },
+        {
+          "id": "weizenmehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "sauerteig",
+          "form": "Aktiver Sauerteig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Roggenmehl und Weizenmehl Type 550, Lauwarmes Wasser, Aktiver Sauerteig und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Stufe zu einem glatten, geschmeidigen Teig kneten.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ist geschmeidig. Jetzt gehen lassen."
+    },
+    {
+      "id": "gehen",
+      "phaseId": "teig",
+      "title": "Teig gehen lassen",
+      "instruction": "Den Teig abgedeckt 2 Stunden an einem warmen Ort gehen lassen, bis er sich deutlich vergrößert hat.",
+      "durationMinutes": 120,
+      "ingredients": [
+        {
+          "id": "roggenmehl",
+          "form": "Roggenmehl"
+        },
+        {
+          "id": "weizenmehl",
+          "form": "Weizenmehl Type 550"
+        }
+      ],
+      "variants": {
+        "dampfgarer": {
+          "instruction": "Den Teig in einer Schüssel im Dampfgarer bei 38 °C und geschlossenem Deckel 105 Minuten gehen lassen, bis er sich sichtbar vergrößert hat.",
+          "durationMinutes": 105,
+          "equipmentState": "Dampfgarer: 38 °C zum Gehenlassen"
+        }
+      },
+      "alertText": "Der Teig ist gegangen. Jetzt formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Teig formen",
+      "instruction": "Den Teig auf bemehlter Fläche rund formen und in ein bemehltes Gärkörbchen oder auf das Backblech legen. Abgedeckt nochmals 30 Minuten ruhen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "roggenmehl",
+          "form": "Roggenmehl"
+        },
+        {
+          "id": "weizenmehl",
+          "form": "Weizenmehl Type 550"
+        }
+      ],
+      "alertText": "Der Teigling ist geformt. Jetzt in den Ofen schieben."
+    }
+  ]
+}

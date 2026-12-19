@@ -53,34 +53,12 @@
       ]
     },
     {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Butter",
-      "mandatory": true,
-      "amount": 30,
-      "unit": "g",
-      "alternatives": [
-        "Margarine (vegan)"
-      ]
-    },
-    {
-      "id": "mehl",
-      "catalogId": "weizenmehl",
-      "name": "Mehl",
-      "mandatory": true,
-      "amount": 20,
-      "unit": "g"
-    },
-    {
-      "id": "milch",
-      "catalogId": "milch",
-      "name": "Milch",
-      "mandatory": true,
-      "amount": 250,
-      "unit": "ml",
-      "alternatives": [
-        "Hafermilch (vegan)"
-      ]
+      "id": "bechamel",
+      "subRecipeId": "basis-bechamel",
+      "name": "Béchamel",
+      "amount": 0.5,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "senf",
@@ -183,14 +161,12 @@
         "brot",
         "schinken",
         "kaese",
-        "butter",
-        "mehl",
-        "milch",
         "senf",
         "muskat",
         "salz",
         "pfeffer",
-        "schnittlauch"
+        "schnittlauch",
+        "bechamel"
       ],
       "equipmentIds": [
         "messer",
@@ -248,12 +224,6 @@
         "herd"
       ],
       "equipmentState": "Mittlere bis hohe Hitze",
-      "ingredients": [
-        {
-          "id": "butter",
-          "form": "Butter"
-        }
-      ],
       "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
     },
     {
@@ -279,18 +249,6 @@
         {
           "id": "kaese",
           "form": "Geriebener Käse"
-        },
-        {
-          "id": "butter",
-          "form": "Butter"
-        },
-        {
-          "id": "mehl",
-          "form": "Mehl"
-        },
-        {
-          "id": "milch",
-          "form": "Milch"
         }
       ],
       "variants": {

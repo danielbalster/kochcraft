@@ -16,7 +16,7 @@
     "Indonesisch",
     "Sättigend"
   ],
-  "totalMinutes": 38,
+  "totalMinutes": 34,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -67,46 +67,12 @@
       ]
     },
     {
-      "id": "erdnussbutter",
-      "name": "Erdnussbutter",
-      "mandatory": true,
-      "amount": 100,
-      "unit": "g"
-    },
-    {
-      "id": "kokosmilch",
-      "catalogId": "kokosmilch",
-      "name": "Kokosmilch",
-      "mandatory": false,
-      "amount": 100,
-      "unit": "ml",
-      "alternatives": [
-        "Wasser"
-      ]
-    },
-    {
-      "id": "kecap-manis",
-      "name": "Kecap Manis",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL",
-      "alternatives": [
-        "Sojasauce mit 1 TL Zucker"
-      ]
-    },
-    {
-      "id": "limette",
-      "name": "Limette",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "sambal",
-      "name": "Sambal Oelek",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "EL"
+      "id": "dressing",
+      "subRecipeId": "basis-sauce-erdnuss",
+      "name": "Erdnusssauce",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "knoblauch",
@@ -129,12 +95,6 @@
       "mandatory": false,
       "amount": 30,
       "unit": "g"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
     }
   ],
   "equipment": [
@@ -187,15 +147,9 @@
       "durationMinutes": 30
     },
     {
-      "id": "dressing",
-      "name": "Dressing",
-      "startMinute": 30,
-      "durationMinutes": 4
-    },
-    {
       "id": "fertig",
       "name": "Mischen und Anrichten",
-      "startMinute": 34,
+      "startMinute": 30,
       "durationMinutes": 4
     }
   ],
@@ -212,15 +166,10 @@
         "gurke",
         "sprossen",
         "tempeh",
-        "erdnussbutter",
-        "kokosmilch",
-        "kecap-manis",
-        "limette",
-        "sambal",
         "knoblauch",
         "oel",
         "erdnuesse",
-        "salz"
+        "dressing"
       ],
       "equipmentIds": [
         "messer",
@@ -326,44 +275,6 @@
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
-    },
-    {
-      "id": "dressing",
-      "phaseId": "dressing",
-      "title": "Dressing anrühren",
-      "instruction": "Erdnussbutter, Kokosmilch, Kecap Manis, Limette und Sambal Oelek in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
-      "durationMinutes": 4,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ],
-      "ingredients": [
-        {
-          "id": "erdnussbutter",
-          "form": "Erdnussbutter"
-        },
-        {
-          "id": "kokosmilch",
-          "form": "Kokosmilch"
-        },
-        {
-          "id": "kecap-manis",
-          "form": "Kecap Manis"
-        },
-        {
-          "id": "limette",
-          "form": "Limette"
-        },
-        {
-          "id": "sambal",
-          "form": "Sambal Oelek"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        }
-      ],
-      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
     },
     {
       "id": "mischen",

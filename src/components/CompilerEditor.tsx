@@ -24,6 +24,7 @@ export function CompilerEditor({
   ingredientCatalog = [],
   units = [],
   processing = [],
+  recipes = [],
   onChange,
 }: {
   recipe: Recipe;
@@ -31,6 +32,7 @@ export function CompilerEditor({
   ingredientCatalog?: StoredIngredient[];
   units?: string[];
   processing?: StoredProcessingItem[];
+  recipes?: Recipe[];
   onChange: (next: Recipe) => void;
 }) {
   if (!recipe.compiler) {
@@ -364,6 +366,8 @@ export function CompilerEditor({
                             }
                             ingredientCatalog={ingredientCatalog}
                             units={units}
+                            recipes={recipes}
+                            currentRecipeId={recipe.id}
                           />
                         </details>
 

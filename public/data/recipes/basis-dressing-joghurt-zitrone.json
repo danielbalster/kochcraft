@@ -1,0 +1,89 @@
+{
+  "id": "basis-dressing-joghurt-zitrone",
+  "title": "Joghurt-Zitrone-Dressing",
+  "description": "Basisrezept für Joghurt-Zitrone-Dressing.",
+  "images": [
+    "media/recipes/basis-dressing-joghurt-zitrone.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "joghurt-dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Joghurt-Zitrone-Dressing anrühren",
+      "instruction": "Naturjoghurt glatt rühren, mit Zitronensaft, Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "joghurt"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

@@ -233,7 +233,10 @@ export function createMachineInterface(): DeepCuisineMachineApi {
     async validate(recipe: Recipe) {
       const database = await ensureEditorDatabase();
       const equipmentIds = new Set(database.equipment.map((item) => item.id));
-      return validateRecipe(recipe, { equipmentIds });
+      const catalogRecipes = await loadRecipes().catch(() => [] as Recipe[]);
+      const recipesById = new Map(catalogRecipes.map((item) => [item.id, item]));
+      recipesById.set(recipe.id, recipe);
+      return validateRecipe(recipe, { equipmentIds, recipesById });
     },
   };
   return api;

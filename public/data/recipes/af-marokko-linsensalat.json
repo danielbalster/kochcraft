@@ -17,7 +17,7 @@
     "Linsen",
     "Leicht"
   ],
-  "totalMinutes": 43,
+  "totalMinutes": 38,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -86,46 +86,11 @@
       "unit": "Bund"
     },
     {
-      "id": "zitrone",
-      "name": "Zitrone",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "olivenoel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
-    },
-    {
-      "id": "kreuzkuemmel",
-      "catalogId": "kreuzkuemmel",
-      "name": "Kreuzkümmel",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "harissa",
-      "catalogId": "harissa",
-      "name": "Harissa",
-      "mandatory": false,
-      "amount": 0.5,
-      "unit": "TL"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer",
-      "name": "Pfeffer",
+      "id": "dressing",
+      "subRecipeId": "basis-dressing-harissa-zitrone",
+      "name": "Harissa-Zitronen-Dressing",
+      "amount": 1.0,
+      "unit": "Rezept",
       "mandatory": true
     }
   ],
@@ -178,7 +143,7 @@
       "id": "fertig",
       "name": "Fertigstellen",
       "startMinute": 34,
-      "durationMinutes": 9
+      "durationMinutes": 4
     }
   ],
   "preparation": [
@@ -196,12 +161,7 @@
         "tomaten",
         "zwiebel",
         "minze",
-        "zitrone",
-        "olivenoel",
-        "kreuzkuemmel",
-        "harissa",
-        "salz",
-        "pfeffer"
+        "dressing"
       ],
       "equipmentIds": [
         "messer",
@@ -240,10 +200,6 @@
         {
           "id": "linsen",
           "form": "Belugalinsen"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
         }
       ],
       "alertText": "Alles erledigt. Weiter mit: Salat und Gemüse vorbereiten."
@@ -290,44 +246,6 @@
         }
       ],
       "alertText": "Alles erledigt. Weiter mit: Dressing anrühren."
-    },
-    {
-      "id": "dressing-mischen",
-      "phaseId": "fertig",
-      "title": "Dressing anrühren",
-      "instruction": "Zitrone auspressen. Olivenöl, Zitronensaft, Kreuzkümmel, Harissa, Salz und Pfeffer in einer Schüssel verrühren.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "zitruspresse",
-        "schuessel"
-      ],
-      "ingredients": [
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
-        },
-        {
-          "id": "olivenoel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "kreuzkuemmel",
-          "form": "Kreuzkümmel"
-        },
-        {
-          "id": "harissa",
-          "form": "Harissa"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Salat mischen und servieren."
     },
     {
       "id": "salat-mischen",

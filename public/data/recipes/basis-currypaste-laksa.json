@@ -1,0 +1,203 @@
+{
+  "id": "basis-currypaste-laksa",
+  "title": "Laksa-Currypaste",
+  "description": "Basisrezept für Laksa-Currypaste. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-currypaste-laksa.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 23,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zwiebel",
+      "catalogId": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "galgant",
+      "catalogId": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "zitronengras",
+      "catalogId": "zitronengras",
+      "name": "Zitronengras",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 18,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "paste-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Currypaste vorbereiten",
+      "instruction": "Schalotten, Knoblauch, Ingwer, Galgant, Zitronengras und Chili fein schneiden. Pilze in Scheiben, Tofu in Würfel schneiden. Pak Choi waschen und schneiden.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Currypaste anbraten."
+    },
+    {
+      "id": "paste-anbraten",
+      "phaseId": "garen",
+      "title": "Currypaste anbraten",
+      "instruction": "Öl im Topf erhitzen. Schalotten, Knoblauch, Ingwer, Galgant, Zitronengras, Chili und Kurkuma 4 Minuten bei mittlerer Hitze anbraten, bis alles duftet.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Brühe mit Kokosmilch kochen."
+    }
+  ]
+}

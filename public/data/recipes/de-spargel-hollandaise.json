@@ -16,7 +16,7 @@
     "Frühling",
     "Dampfgarer"
   ],
-  "totalMinutes": 32,
+  "totalMinutes": 27,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -36,59 +36,12 @@
       "unit": "g"
     },
     {
-      "id": "butter",
-      "catalogId": "butter",
-      "name": "Butter",
-      "mandatory": true,
-      "amount": 150,
-      "unit": "g",
-      "alternatives": [
-        "Pflanzengartbutter (vegan)"
-      ]
-    },
-    {
-      "id": "eigelb",
-      "name": "Eigelb",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Stk."
-    },
-    {
-      "id": "zitrone",
-      "name": "Zitrone",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "sahne",
-      "catalogId": "sahne",
-      "name": "Sahne",
-      "mandatory": false,
-      "amount": 2,
-      "unit": "EL"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-hollandaise",
+      "name": "Sauce Hollandaise",
+      "amount": 1.0,
+      "unit": "Rezept",
       "mandatory": true
-    },
-    {
-      "id": "zucker",
-      "catalogId": "zucker",
-      "name": "Zucker",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Prise"
-    },
-    {
-      "id": "muskat",
-      "catalogId": "muskatnuss",
-      "name": "Muskatnuss",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "Prise"
     },
     {
       "id": "petersilie",
@@ -162,7 +115,7 @@
       "id": "fertig",
       "name": "Fertigstellen",
       "startMinute": 24,
-      "durationMinutes": 8
+      "durationMinutes": 3
     }
   ],
   "preparation": [
@@ -174,14 +127,8 @@
       "ingredientIds": [
         "spargel",
         "kartoffeln",
-        "butter",
-        "eigelb",
-        "zitrone",
-        "sahne",
-        "salz",
-        "zucker",
-        "muskat",
-        "petersilie"
+        "petersilie",
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -260,48 +207,6 @@
         }
       },
       "alertText": "Alles ist bissfest gegart. Jetzt Sauce und Garnitur vorbereiten."
-    },
-    {
-      "id": "sauce",
-      "phaseId": "fertig",
-      "title": "Sauce anrühren",
-      "instruction": "Butter schmelzen. Eigelb mit 1 EL Wasser und Zitronensaft über einem warmen Wasserbad schaumig schlagen, die flüssige Butter langsam einrühren und die Sauce mit Salz, Zucker und Muskat abschmecken.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ],
-      "ingredients": [
-        {
-          "id": "butter",
-          "form": "Butter"
-        },
-        {
-          "id": "eigelb",
-          "form": "Eigelb"
-        },
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
-        },
-        {
-          "id": "sahne",
-          "form": "Sahne"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "zucker",
-          "form": "Zucker"
-        },
-        {
-          "id": "muskat",
-          "form": "Muskatnuss"
-        }
-      ],
-      "alertText": "Die Sauce ist fertig. Jetzt anrichten."
     },
     {
       "id": "servieren",

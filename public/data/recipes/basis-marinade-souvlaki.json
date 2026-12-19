@@ -1,0 +1,103 @@
+{
+  "id": "basis-marinade-souvlaki",
+  "title": "Souvlaki-Marinade",
+  "description": "Basisrezept für Souvlaki-Marinade. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-marinade-souvlaki.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 5,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "oregano",
+      "catalogId": "oregano",
+      "name": "Getrockneter Oregano",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "marinade",
+      "name": "Marinade",
+      "startMinute": 0,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "marinade-anruehren",
+      "phaseId": "marinade",
+      "title": "Souvlaki-Marinade anrühren",
+      "instruction": "Olivenöl, Zitronensaft, Knoblauch, Oregano und Thymian zu einer Marinade verrühren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "oregano"
+        },
+        {
+          "id": "thymian"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

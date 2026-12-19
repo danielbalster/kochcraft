@@ -1,0 +1,91 @@
+{
+  "id": "basis-dressing-tahini-zitrone",
+  "title": "Tahini-Zitrone-Dressing",
+  "description": "Basisrezept für Tahini-Zitrone-Dressing.",
+  "images": [
+    "media/recipes/basis-dressing-tahini-zitrone.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 4,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tahini",
+      "name": "Tahini",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "tahini-dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Tahini-Zitrone-Dressing anrühren",
+      "instruction": "Tahini mit Zitronensaft und Wasser cremig rühren und mit Salz abschmecken.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "tahini"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "wasser"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ]
+}

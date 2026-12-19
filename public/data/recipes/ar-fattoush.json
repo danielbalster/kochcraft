@@ -17,7 +17,7 @@
     "Sumach",
     "Sommer"
   ],
-  "totalMinutes": 33,
+  "totalMinutes": 29,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -78,35 +78,12 @@
       "unit": "Bund"
     },
     {
-      "id": "sumach",
-      "catalogId": "sumach",
-      "name": "Sumach",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "TL"
-    },
-    {
-      "id": "granatapfelsirup",
-      "catalogId": "granatapfelsirup",
-      "name": "Granatapfelsirup",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "EL"
-    },
-    {
-      "id": "zitrone",
-      "name": "Zitrone",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "olivenoel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 4,
-      "unit": "EL"
+      "id": "dressing",
+      "subRecipeId": "basis-dressing-granatapfel-sumach",
+      "name": "Granatapfel-Sumach-Dressing",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "fladenbrot",
@@ -122,18 +99,6 @@
       "mandatory": false,
       "amount": 80,
       "unit": "g"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer",
-      "name": "Pfeffer",
-      "mandatory": true
     }
   ],
   "equipment": [
@@ -187,7 +152,7 @@
       "id": "fertig",
       "name": "Fertigstellen",
       "startMinute": 25,
-      "durationMinutes": 8
+      "durationMinutes": 4
     }
   ],
   "preparation": [
@@ -204,14 +169,9 @@
         "fruehlingszwiebel",
         "minze",
         "petersilie",
-        "sumach",
-        "granatapfelsirup",
-        "zitrone",
-        "olivenoel",
         "fladenbrot",
         "feta",
-        "salz",
-        "pfeffer"
+        "dressing"
       ],
       "equipmentIds": [
         "messer",
@@ -298,44 +258,6 @@
         }
       ],
       "alertText": "Alles erledigt. Weiter mit: Dressing anrühren."
-    },
-    {
-      "id": "dressing-mischen",
-      "phaseId": "fertig",
-      "title": "Dressing anrühren",
-      "instruction": "Zitrone auspressen, mit Olivenöl, Granatapfelsirup, Sumach, Salz und Pfeffer verrühren.",
-      "durationMinutes": 4,
-      "equipmentIds": [
-        "zitruspresse",
-        "schuessel"
-      ],
-      "ingredients": [
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
-        },
-        {
-          "id": "olivenoel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "granatapfelsirup",
-          "form": "Granatapfelsirup"
-        },
-        {
-          "id": "sumach",
-          "form": "Sumach"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Salat anrichten."
     },
     {
       "id": "salat-mischen",

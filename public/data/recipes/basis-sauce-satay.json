@@ -1,0 +1,141 @@
+{
+  "id": "basis-sauce-satay",
+  "title": "Satay-Erdnusssauce",
+  "description": "Basisrezept für Satay-Erdnusssauce. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-sauce-satay.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 8,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "erdnussbutter",
+      "name": "Erdnussbutter",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "kokosmilch",
+      "catalogId": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "kecap-manis",
+      "name": "Kecap Manis",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Sojasauce mit 1 TL braunem Zucker"
+      ]
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sambal",
+      "name": "Sambal Oelek",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "startMinute": 0,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "satay-sauce-anruehren",
+      "phaseId": "sauce",
+      "title": "Satay-Sauce anrühren",
+      "instruction": "Erdnussbutter mit Kokosmilch, Kecap Manis, Ingwer, Knoblauch, Limette, Sambal und Sojasauce glatt rühren.",
+      "durationMinutes": 8,
+      "ingredients": [
+        {
+          "id": "erdnussbutter"
+        },
+        {
+          "id": "kokosmilch"
+        },
+        {
+          "id": "kecap-manis"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "limette"
+        },
+        {
+          "id": "sambal"
+        },
+        {
+          "id": "sojasauce"
+        }
+      ],
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ]
+    }
+  ]
+}

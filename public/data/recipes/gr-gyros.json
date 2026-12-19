@@ -41,51 +41,12 @@
       "unit": "Stk."
     },
     {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Zehen"
-    },
-    {
-      "id": "oregano",
-      "catalogId": "oregano",
-      "name": "Getrockneter Oregano",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "TL"
-    },
-    {
-      "id": "kreuzkuemmel",
-      "catalogId": "kreuzkuemmel",
-      "name": "Kreuzkümmel",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "paprikapulver",
-      "catalogId": "paprikapulver-edelsuess",
-      "name": "Paprikapulver",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
-    },
-    {
-      "id": "zitrone",
-      "name": "Zitrone",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
+      "id": "marinade",
+      "subRecipeId": "basis-marinade-gyros",
+      "name": "Gyros-Marinade",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "pita",
@@ -98,8 +59,9 @@
       "id": "tzatziki",
       "name": "Tzatziki",
       "mandatory": false,
-      "amount": 150,
-      "unit": "g"
+      "amount": 0.375,
+      "unit": "Rezept",
+      "subRecipeId": "basis-tzatziki"
     },
     {
       "id": "tomate",
@@ -189,17 +151,12 @@
       "ingredientIds": [
         "fleisch",
         "zwiebel",
-        "knoblauch",
-        "oregano",
-        "kreuzkuemmel",
-        "paprikapulver",
-        "oel",
-        "zitrone",
         "pita",
         "tzatziki",
         "tomate",
         "salz",
-        "pfeffer"
+        "pfeffer",
+        "marinade"
       ],
       "equipmentIds": [
         "messer",
@@ -238,22 +195,6 @@
         {
           "id": "zwiebel",
           "form": "Zwiebeln"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "oregano",
-          "form": "Getrockneter Oregano"
-        },
-        {
-          "id": "kreuzkuemmel",
-          "form": "Kreuzkümmel"
-        },
-        {
-          "id": "paprikapulver",
-          "form": "Paprikapulver"
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
@@ -269,12 +210,6 @@
         "herd"
       ],
       "equipmentState": "Mittlere bis hohe Hitze",
-      "ingredients": [
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        }
-      ],
       "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
     },
     {
@@ -296,30 +231,6 @@
         {
           "id": "zwiebel",
           "form": "Zwiebeln"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "oregano",
-          "form": "Getrockneter Oregano"
-        },
-        {
-          "id": "kreuzkuemmel",
-          "form": "Kreuzkümmel"
-        },
-        {
-          "id": "paprikapulver",
-          "form": "Paprikapulver"
-        },
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
         }
       ],
       "variants": {

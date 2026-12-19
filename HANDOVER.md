@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler and the expanded German recipe collection are implemented and build successfully. All features await user review and approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature and the expanded German recipe collection are implemented and build successfully. All features await user review and approval.
 
 ## Feature Status
 
@@ -27,6 +27,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Install QR](specs/install-qr/state.md) | implemented | pending user approval | QR install page, native prompt, platform guidance, printable poster |
 | [Food Compiler](specs/food-compiler/state.md) | implemented | pending user approval | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring |
 | [Development Workflow](specs/development-workflow/state.md) | implemented | pending user approval | Skill, specs, approval gate, handover |
+| [Sub-Recipes](specs/sub-recipes/state.md) | implemented | pending user approval | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
 
 ## What Exists
 
@@ -41,9 +42,10 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Existing recipes link ingredients to the ingredient reference database and list only accessories and appliances that match their content.
 - Food Compiler configurator on recipe pages with slots, presets, guidance and compiled recipe summary.
 - German seed compiler recipes with images: Pizza, Pasta, Bowl, Salat, Curry, Belegte Brote & Schnittchen, Sushi and Hefebrot Grundrezept (Brot backen), extended with cuisine-specific options and presets.
-- Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping, topping and baking.
+- Sub-recipe refactor covers pizza and bread doughs, pastry and flatbread doughs, pasta and base sauces, dressings, marinades, spice pastes, tzatziki, béchamel, potato purée and apple sauce, with parent recipes and compiler options referencing them.
 - Persisted compiler selections that compile into the existing check-in, time plan, equipment, preparation and cooking flow.
-- Recipe Editor at `/editor` with drafts, structured forms, automatic ids, filterable catalog recipe picker, compiler authoring, image handling, German validation, import and export.
+- Sub-recipes as first-class `Basisrezepte` recipes: parent ingredients reference them by id, default to pre-made/available, and offer `Selbst zubereiten` to merge scaled ingredients, equipment, preparation, phases, steps and sequential time into the parent flow; recipe detail and ingredient check-in expose links and toggles; base recipes have their own catalog category and stay out of daily suggestion and discovery.
+- Recipe Editor at `/editor` with drafts, structured forms, automatic ids, filterable catalog recipe picker, compiler authoring, sub-recipe linking, image handling, German validation, import and export.
 - Browser-hosted reference databases in IndexedDB for ingredients, equipment, processing and units, seeded from static JSON, with ingredient knowledge fields, JSON export, merge import and branch-on-conflict seed updates.
 - Machine interface at `window.deepCuisine` for databases, catalog recipes, drafts, validation, merge and JSON exchange.
 - Ingredient check-in with scaled amounts, mandatory/optional tags and alternatives.
@@ -66,13 +68,14 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Open Points Needing User Input
 
+- Review and approve the implemented Sub-Recipes feature and the refactored recipes and compiler options.
 - Review and approve the implemented features, including the expanded recipe content, the bread baking section, the install QR onboarding, the Recipe Editor with local databases and machine interface, the new home discovery behavior and the Food Compiler.
 - Review the Food Compiler recipes, presets and bread compiler configuration.
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
 
 ## Next Steps
 
-1. User reviews the implemented features and confirms approval or requests changes.
+1. User reviews the implemented features, including Sub-Recipes and the refactored recipe content, and confirms approval or requests changes.
 2. Refine individual recipes, categories or presets based on user feedback.
 3. Replace generated recipe illustrations with photographs when available.
 4. Review the editor databases, the JSON merge/branch behavior and the `window.deepCuisine` machine interface.

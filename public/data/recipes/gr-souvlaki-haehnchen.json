@@ -33,43 +33,12 @@
       ]
     },
     {
-      "id": "oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
-    },
-    {
-      "id": "zitrone",
-      "name": "Zitrone",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "Zehen"
-    },
-    {
-      "id": "oregano",
-      "catalogId": "oregano",
-      "name": "Getrockneter Oregano",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "TL"
-    },
-    {
-      "id": "thymian",
-      "catalogId": "thymian",
-      "name": "Thymian",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "TL"
+      "id": "marinade",
+      "subRecipeId": "basis-marinade-souvlaki",
+      "name": "Souvlaki-Marinade",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "pita",
@@ -82,8 +51,9 @@
       "id": "tzatziki",
       "name": "Tzatziki",
       "mandatory": false,
-      "amount": 150,
-      "unit": "g"
+      "amount": 0.375,
+      "unit": "Rezept",
+      "subRecipeId": "basis-tzatziki"
     },
     {
       "id": "tomate",
@@ -188,17 +158,13 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "haehnchen",
-        "oel",
-        "zitrone",
-        "knoblauch",
-        "oregano",
-        "thymian",
         "pita",
         "tzatziki",
         "tomate",
         "zwiebel",
         "salz",
-        "pfeffer"
+        "pfeffer",
+        "marinade"
       ],
       "equipmentIds": [
         "messer",
@@ -224,8 +190,7 @@
       "durationMinutes": 30,
       "ingredientIds": [
         "haehnchen",
-        "oel",
-        "zitrone"
+        "marinade"
       ]
     }
   ],
@@ -244,18 +209,6 @@
         {
           "id": "haehnchen",
           "form": "Hähnchenbrust"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "oregano",
-          "form": "Getrockneter Oregano"
-        },
-        {
-          "id": "thymian",
-          "form": "Thymian"
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
@@ -271,12 +224,6 @@
         "herd"
       ],
       "equipmentState": "Mittlere bis hohe Hitze",
-      "ingredients": [
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        }
-      ],
       "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
     },
     {
@@ -294,26 +241,6 @@
         {
           "id": "haehnchen",
           "form": "Hähnchenbrust"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "oregano",
-          "form": "Getrockneter Oregano"
-        },
-        {
-          "id": "thymian",
-          "form": "Thymian"
-        },
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
         }
       ],
       "variants": {

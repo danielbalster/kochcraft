@@ -32,56 +32,12 @@
       ]
     },
     {
-      "id": "sojasauce",
-      "catalogId": "sojasauce",
-      "name": "Sojasauce",
-      "mandatory": true,
-      "amount": 4,
-      "unit": "EL"
-    },
-    {
-      "id": "mirin",
-      "name": "Mirin",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL",
-      "alternatives": [
-        "Apfelsaft mit 1 Prise Salz"
-      ]
-    },
-    {
-      "id": "sake",
-      "name": "Sake",
-      "mandatory": false,
-      "amount": 2,
-      "unit": "EL",
-      "alternatives": [
-        "Gemüsebrühe"
-      ]
-    },
-    {
-      "id": "zucker",
-      "catalogId": "zucker",
-      "name": "Zucker",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "EL"
-    },
-    {
-      "id": "ingwer",
-      "catalogId": "ingwer",
-      "name": "Frischer Ingwer",
-      "mandatory": true,
-      "amount": 10,
-      "unit": "g"
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehe",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Zehe"
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-teriyaki",
+      "name": "Teriyaki-Sauce",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "oel",
@@ -172,15 +128,10 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "haehnchen",
-        "sojasauce",
-        "mirin",
-        "sake",
-        "zucker",
-        "ingwer",
-        "knoblauch",
         "oel",
         "fruehlingszwiebel",
-        "sesam"
+        "sesam",
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -215,14 +166,6 @@
         {
           "id": "haehnchen",
           "form": "Hähnchenbrust"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehe"
         }
       ],
       "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
@@ -261,30 +204,6 @@
         {
           "id": "haehnchen",
           "form": "Hähnchenbrust"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehe"
-        },
-        {
-          "id": "sojasauce",
-          "form": "Sojasauce"
-        },
-        {
-          "id": "mirin",
-          "form": "Mirin"
-        },
-        {
-          "id": "sake",
-          "form": "Sake"
-        },
-        {
-          "id": "zucker",
-          "form": "Zucker"
         }
       ],
       "variants": {
@@ -313,14 +232,6 @@
       "instruction": "Hähnchen in Scheiben schneiden, mit der Teriyaki-Sauce übergießen und mit Frühlingszwiebeln und Sesam bestreut servieren.",
       "durationMinutes": 3,
       "ingredients": [
-        {
-          "id": "sojasauce",
-          "form": "Sojasauce"
-        },
-        {
-          "id": "zucker",
-          "form": "Zucker"
-        },
         {
           "id": "fruehlingszwiebel",
           "form": "Frühlingszwiebeln"

@@ -86,8 +86,9 @@
       "id": "apfelmus",
       "name": "Apfelmus",
       "mandatory": false,
-      "amount": 200,
-      "unit": "g"
+      "amount": 0.5,
+      "unit": "Rezept",
+      "subRecipeId": "basis-apfelmus"
     },
     {
       "id": "sauerrahm",

@@ -1,0 +1,137 @@
+{
+  "id": "basis-gewuerzpaste-amok",
+  "title": "Amok-Gewürzpaste",
+  "description": "Basisrezept für Amok-Gewürzpaste. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-gewuerzpaste-amok.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 18,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "schalotte",
+      "catalogId": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zitronengras",
+      "catalogId": "zitronengras",
+      "name": "Zitronengras",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "id": "galgant",
+      "catalogId": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "paste-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Gewürzpaste herstellen",
+      "instruction": "Schalotten, Knoblauch, Zitronengras, Galgant, Kurkuma und Chili fein hacken und im Mixer zu einer Paste verarbeiten. Kürbis schälen und würfeln, Tofu würfeln.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "mixer",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "schalotte",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kokosbasis kochen."
+    }
+  ]
+}

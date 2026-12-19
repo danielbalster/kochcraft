@@ -22,11 +22,12 @@ test('all recipes are valid and reference existing media', () => {
   const equipmentIds = new Set(equipmentCatalog.equipment.map((item) => item.id));
   const images = new Set(readdirSync(mediaDir));
   const { recipes, files } = loadRecipes();
+  const recipesById = new Map(recipes.map((recipe) => [recipe.id, recipe]));
   const onDisk = readdirSync(recipeDir).filter((file) => file.endsWith('.json') && file !== 'index.json');
   assert.deepEqual([...files].sort(), onDisk.sort(), 'every recipe file is listed in index.json');
 
   for (const recipe of recipes) {
-    const issues = validateRecipe(recipe, { equipmentIds });
+    const issues = validateRecipe(recipe, { equipmentIds, recipesById });
     assert.deepEqual(issues, [], `${recipe.id} should be valid: ${JSON.stringify(issues)}`);
     assert.ok(recipe.images.length > 0, `${recipe.id} should have an image`);
     for (const image of recipe.images) {
@@ -37,7 +38,9 @@ test('all recipes are valid and reference existing media', () => {
 
 test('every requested category has the required recipe count with 3/4 vegetarian and 1/4 meat or fish', () => {
   const { recipes } = loadRecipes();
-  const required = recipeCategories.filter((category) => category.id !== 'more' && category.id !== 'bread');
+  const required = recipeCategories.filter(
+    (category) => category.id !== 'more' && category.id !== 'bread' && category.id !== 'base-recipes',
+  );
   for (const category of required) {
     const inCategory = recipes.filter((recipe) => recipeCategory(recipe).id === category.id);
     const minimum = category.id === 'world' ? 10 : 20;
@@ -77,15 +80,22 @@ test('fish and meat ingredients provide replacement alternatives', () => {
   }
 });
 
-test('pizza includes dough preparation steps and appliances are brand-neutral', () => {
+test('pizza references a dough sub-recipe with dough preparation steps and appliances are brand-neutral', () => {
   const { recipes } = loadRecipes();
   const pizza = recipes.find((recipe) => recipe.id === 'pizza');
   assert.ok(pizza, 'pizza recipe should exist');
-  const stepIds = pizza.steps.map((step) => step.id);
-  assert.ok(stepIds.includes('teig-hefe'), 'pizza should dissolve the yeast');
-  assert.ok(stepIds.includes('teig-kneten'), 'pizza should knead the dough');
-  assert.ok(stepIds.includes('teig-gehen'), 'pizza should let the dough rise');
-  assert.equal(pizza.steps.find((step) => step.id === 'teig-kneten')?.variants?.kuechenmaschine !== undefined, true);
+  const doughReference = pizza.ingredients.find((ingredient) => ingredient.subRecipeId);
+  assert.ok(doughReference?.subRecipeId, 'pizza should reference its dough as a sub-recipe');
+  assert.ok(pizza.tags.includes('Food Compiler'));
+  assert.equal(pizza.steps.some((step) => step.id.startsWith('teig-')), false, 'dough steps belong to the sub-recipe');
+  const dough = recipes.find((recipe) => recipe.id === doughReference.subRecipeId);
+  assert.ok(dough, 'pizza dough sub-recipe should exist');
+  assert.ok(dough.tags.includes('Basisrezepte'));
+  const stepIds = dough.steps.map((step) => step.id);
+  assert.ok(stepIds.includes('teig-hefe'), 'dough sub-recipe should dissolve the yeast');
+  assert.ok(stepIds.includes('teig-kneten'), 'dough sub-recipe should knead the dough');
+  assert.ok(stepIds.includes('teig-gehen'), 'dough sub-recipe should let the dough rise');
+  assert.equal(dough.steps.find((step) => step.id === 'teig-kneten')?.variants?.kuechenmaschine !== undefined, true);
 
   const equipment = JSON.parse(
     readFileSync(join(process.cwd(), 'public', 'data', 'equipment.json'), 'utf8'),

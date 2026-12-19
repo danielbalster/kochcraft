@@ -1,0 +1,170 @@
+{
+  "id": "basis-teig-manakish",
+  "title": "Manakish-Teig",
+  "description": "Basisrezept für Manakish-Teig. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-teig-manakish.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 82,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "hefe",
+      "catalogId": "hefe",
+      "name": "Trockenhefe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Päckchen"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 240,
+      "unit": "ml"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 82
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "hefe-aktivieren",
+      "phaseId": "vorbereiten",
+      "title": "Hefe aktivieren",
+      "instruction": "Hefe und Zucker in lauwarmem Wasser auflösen und 5 Minuten stehen lassen, bis sich Bläschen bilden.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hefe",
+          "form": "Trockenhefe"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Teig kneten."
+    },
+    {
+      "id": "teig-kneten",
+      "phaseId": "vorbereiten",
+      "title": "Teig kneten",
+      "instruction": "Mehl und Salz mischen, Hefewasser und 1 EL Olivenöl zugeben und 8 Minuten zu einem glatten Teig kneten. Abgedeckt 60 Minuten gehen lassen, bis sich der Teig verdoppelt hat.",
+      "durationMinutes": 68,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "equipmentState": "Teigruhe bei Raumtemperatur",
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "hefe",
+          "form": "Trockenhefe"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Teig formen."
+    },
+    {
+      "id": "teig-formen",
+      "phaseId": "vorbereiten",
+      "title": "Teig formen",
+      "instruction": "Teig in vier Portionen teilen, rund schleifen und zu flachen Fladen von etwa 18 cm Durchmesser ausrollen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Manakish backen."
+    }
+  ]
+}

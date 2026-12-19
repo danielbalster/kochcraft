@@ -1,0 +1,157 @@
+{
+  "id": "basis-kimchi-paste",
+  "title": "Kimchi-Paste",
+  "description": "Basisrezept für Kimchi-Paste. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-kimchi-paste.svg"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 10,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reismehl",
+      "catalogId": "reismehl",
+      "name": "Reismehl",
+      "amount": 30,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Klebreismehl"
+      ]
+    },
+    {
+      "id": "gochugaru",
+      "catalogId": "gochugaru",
+      "name": "Gochugaru (koreanisches Chilipulver)",
+      "amount": 80,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Chiliflocken mit 1 TL Paprikapulver edelsüß"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "amount": 6,
+      "unit": "Zehe",
+      "mandatory": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Ingwer",
+      "amount": 30,
+      "unit": "g",
+      "mandatory": true
+    },
+    {
+      "id": "apfel",
+      "name": "Apfel",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "note": "säuerlich, z. B. Boskop",
+      "alternatives": [
+        "Birne"
+      ]
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "alternatives": [
+        "Fischsauce (traditionell)"
+      ]
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": false
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "paste",
+      "name": "Paste rühren",
+      "startMinute": 0,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "paste-ruehren",
+      "phaseId": "paste",
+      "title": "Kimchi-Paste kochen",
+      "instruction": "Reismehl mit 200 ml Wasser glatt rühren, unter ständigem Rühren aufkochen und 2 bis 3 Minuten zu einem zähen Kleister kochen. Vom Herd nehmen und abkühlen lassen. Abgekühlt mit Gochugaru, Knoblauch, Ingwer, Apfel, Sojasauce und Zucker zu einer Paste verrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schuessel"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "reismehl",
+          "form": "mit 200 ml Wasser angerührt"
+        },
+        {
+          "id": "gochugaru",
+          "form": "80 g"
+        },
+        {
+          "id": "knoblauch",
+          "form": "gepresst"
+        },
+        {
+          "id": "ingwer",
+          "form": "fein gerieben"
+        },
+        {
+          "id": "apfel",
+          "form": "fein gerieben"
+        },
+        {
+          "id": "sojasauce",
+          "form": "2 EL"
+        },
+        {
+          "id": "zucker",
+          "form": "1 EL, optional"
+        }
+      ],
+      "alertText": "Die Paste ist angerührt. Jetzt das Kimchi würzen."
+    }
+  ]
+}

@@ -935,23 +935,10 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Olivenöl",
-                "amount": 3,
-                "unit": "EL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-essig",
-                "name": "Balsamicoessig",
+                "subRecipeId": "basis-vinaigrette",
+                "name": "Vinaigrette",
                 "amount": 1,
-                "unit": "EL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-senf",
-                "name": "Senf",
-                "amount": 1,
-                "unit": "TL",
+                "unit": "Rezept",
                 "mandatory": true
               }
             ]
@@ -963,16 +950,10 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Naturjoghurt",
-                "amount": 150,
-                "unit": "g",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-zitrone",
-                "name": "Zitrone",
-                "amount": 0.5,
-                "unit": "Stk.",
+                "subRecipeId": "basis-dressing-joghurt-zitrone",
+                "name": "Joghurt-Zitrone",
+                "amount": 1,
+                "unit": "Rezept",
                 "mandatory": true
               }
             ]
@@ -984,30 +965,10 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Olivenöl",
-                "amount": 3,
-                "unit": "EL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-essig",
-                "name": "Apfelessig",
+                "subRecipeId": "basis-dressing-honig-senf",
+                "name": "Honig-Senf",
                 "amount": 1,
-                "unit": "EL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-senf",
-                "name": "Senf",
-                "amount": 1,
-                "unit": "TL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-honig",
-                "name": "Honig",
-                "amount": 1,
-                "unit": "TL",
+                "unit": "Rezept",
                 "mandatory": true
               }
             ]
@@ -1019,16 +980,10 @@
             "ingredients": [
               {
                 "id": "dressing",
+                "subRecipeId": "basis-dressing-caesar",
                 "name": "Caesar-Dressing",
-                "amount": 4,
-                "unit": "EL",
-                "mandatory": true
-              },
-              {
-                "id": "dressing-zitrone",
-                "name": "Zitrone",
-                "amount": 0.5,
-                "unit": "Stk.",
+                "amount": 1,
+                "unit": "Rezept",
                 "mandatory": true
               }
             ]
@@ -1040,27 +995,11 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Miso-Paste",
-                "mandatory": true,
-                "amount": 2,
-                "unit": "EL",
-                "alternatives": [
-                  "Sojasauce"
-                ]
-              },
-              {
-                "id": "dressing-oel",
-                "name": "Sesamöl",
-                "mandatory": true,
-                "amount": 2,
-                "unit": "EL"
-              },
-              {
-                "id": "dressing-essig",
-                "name": "Reisessig",
-                "mandatory": true,
+                "subRecipeId": "basis-dressing-miso-ingwer",
+                "name": "Miso-Ingwer",
                 "amount": 1,
-                "unit": "EL"
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           },
@@ -1071,24 +1010,11 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Erdnussbutter",
-                "mandatory": true,
-                "amount": 3,
-                "unit": "EL"
-              },
-              {
-                "id": "dressing-limette",
-                "name": "Limette",
-                "mandatory": true,
+                "subRecipeId": "basis-dressing-erdnuss-limette",
+                "name": "Erdnuss-Limette",
                 "amount": 1,
-                "unit": "Stk."
-              },
-              {
-                "id": "dressing-sojasauce",
-                "name": "Sojasauce",
-                "mandatory": true,
-                "amount": 1,
-                "unit": "EL"
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           },
@@ -1099,27 +1025,11 @@
             "ingredients": [
               {
                 "id": "dressing",
-                "name": "Naturjoghurt",
-                "mandatory": true,
-                "amount": 150,
-                "unit": "g",
-                "alternatives": [
-                  "Sojajoghurt (vegan)"
-                ]
-              },
-              {
-                "id": "dressing-zitrone",
-                "name": "Zitrone",
-                "mandatory": true,
-                "amount": 0.5,
-                "unit": "Stk."
-              },
-              {
-                "id": "dressing-senf",
-                "name": "Senf",
-                "mandatory": true,
+                "subRecipeId": "basis-dressing-kraeuter-joghurt",
+                "name": "Kräuter-Joghurt",
                 "amount": 1,
-                "unit": "TL"
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           }

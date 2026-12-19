@@ -1,0 +1,99 @@
+{
+  "id": "basis-apfelmus",
+  "title": "Apfelmus",
+  "description": "Basisrezept für Apfelmus aus Äpfeln mit etwas Zucker und Zitrone.",
+  "images": [
+    "media/recipes/basis-apfelmus.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "aepfel",
+      "name": "Äpfel",
+      "amount": 600,
+      "unit": "g",
+      "mandatory": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": false
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitronensaft",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": false
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "amount": 50,
+      "unit": "ml",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 0,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "apfelmus-kochen",
+      "phaseId": "kochen",
+      "title": "Apfelmus kochen",
+      "instruction": "Äpfel schälen, entkernen und würfeln. Mit Wasser und Zucker etwa 15 Minuten weich kochen, Zitronensaft zugeben und fein pürieren.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "aepfel"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "wasser"
+        }
+      ]
+    }
+  ]
+}

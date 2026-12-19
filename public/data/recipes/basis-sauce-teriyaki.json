@@ -1,0 +1,124 @@
+{
+  "id": "basis-sauce-teriyaki",
+  "title": "Teriyaki-Sauce",
+  "description": "Basisrezept für Teriyaki-Sauce. Lässt sich fertig vorbereitet verwenden oder im Hauptrezept mitkochen.",
+  "images": [
+    "media/recipes/basis-sauce-teriyaki.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 8,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "mirin",
+      "name": "Mirin",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Apfelsaft mit 1 Prise Salz"
+      ]
+    },
+    {
+      "id": "sake",
+      "name": "Sake",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Gemüsebrühe"
+      ]
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "startMinute": 0,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "teriyaki-anruehren",
+      "phaseId": "sauce",
+      "title": "Teriyaki-Sauce anrühren",
+      "instruction": "Sojasauce, Mirin, Sake, Zucker, Ingwer und Knoblauch verrühren und kurz sirupartig einkochen lassen.",
+      "durationMinutes": 8,
+      "ingredients": [
+        {
+          "id": "sojasauce"
+        },
+        {
+          "id": "mirin"
+        },
+        {
+          "id": "sake"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ],
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ]
+    }
+  ]
+}

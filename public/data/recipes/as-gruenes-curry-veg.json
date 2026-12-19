@@ -32,8 +32,9 @@
       "id": "currypaste",
       "name": "Grüne Currypaste",
       "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
+      "amount": 1,
+      "unit": "Rezept",
+      "subRecipeId": "basis-gruene-currypaste"
     },
     {
       "id": "tofu",

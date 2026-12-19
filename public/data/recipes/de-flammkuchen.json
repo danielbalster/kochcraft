@@ -21,38 +21,12 @@
   "bufferMinutes": 5,
   "ingredients": [
     {
-      "id": "mehl",
-      "catalogId": "weizenmehl",
-      "name": "Weizenmehl Type 550",
-      "mandatory": true,
-      "amount": 300,
-      "unit": "g",
-      "alternatives": [
-        "Dinkelmehl Type 630"
-      ]
-    },
-    {
-      "id": "wasser",
-      "name": "Lauwarmes Wasser",
-      "mandatory": true,
-      "amount": 150,
-      "unit": "ml"
-    },
-    {
-      "id": "oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL"
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
+      "id": "teig",
+      "subRecipeId": "basis-teig-flammkuchen",
+      "name": "Teig",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "schmand",
@@ -170,16 +144,13 @@
       "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
       "durationMinutes": 10,
       "ingredientIds": [
-        "mehl",
-        "wasser",
-        "oel",
-        "salz",
         "schmand",
         "creme-fraiche",
         "zwiebel",
         "pfeffer",
         "muskat",
-        "schnittlauch"
+        "schnittlauch",
+        "teig"
       ],
       "equipmentIds": [
         "messer",
@@ -216,10 +187,6 @@
           "form": "Zwiebeln"
         },
         {
-          "id": "mehl",
-          "form": "Weizenmehl Type 550"
-        },
-        {
           "id": "schmand",
           "form": "Schmand"
         }
@@ -236,10 +203,6 @@
         "backblech"
       ],
       "ingredients": [
-        {
-          "id": "mehl",
-          "form": "Weizenmehl Type 550"
-        },
         {
           "id": "schmand",
           "form": "Schmand"
@@ -278,10 +241,6 @@
       "instruction": "Flammkuchen mit Schnittlauch bestreut heiß servieren.",
       "durationMinutes": 5,
       "ingredients": [
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
         {
           "id": "pfeffer",
           "form": "Pfeffer"

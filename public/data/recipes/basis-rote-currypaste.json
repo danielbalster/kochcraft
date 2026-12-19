@@ -1,0 +1,213 @@
+{
+  "id": "basis-rote-currypaste",
+  "title": "Rote Currypaste",
+  "description": "Basisrezept für eine kräftige rote Currypaste.",
+  "images": [
+    "media/recipes/basis-rote-currypaste.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "zitronengras",
+      "name": "Zitronengras",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "id": "chili",
+      "name": "Rote Chilischote",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "paprikapulver",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "limettenblaetter",
+      "name": "Limettenblätter",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "moerser",
+      "mandatory": false
+    },
+    {
+      "id": "mixer",
+      "mandatory": false
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "paste-mahlen",
+      "name": "Paste mahlen",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "paste-anbraten",
+      "name": "Paste anbraten",
+      "startMinute": 10,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "rote-paste-mahlen",
+      "phaseId": "paste-mahlen",
+      "title": "Rote Currypaste mahlen",
+      "instruction": "Schalotten, Knoblauch, Ingwer, Galgant, Zitronengras, Chili und Gewürze fein hacken und zu einer Paste zerstampfen oder pürieren.",
+      "durationMinutes": 10,
+      "ingredients": [
+        {
+          "id": "schalotte"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "galgant"
+        },
+        {
+          "id": "zitronengras"
+        },
+        {
+          "id": "chili"
+        },
+        {
+          "id": "paprikapulver"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "kurkuma"
+        },
+        {
+          "id": "limettenblaetter"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "moerser",
+        "mixer"
+      ]
+    },
+    {
+      "id": "rote-paste-anbraten",
+      "phaseId": "paste-anbraten",
+      "title": "Rote Currypaste anbraten",
+      "instruction": "Öl in der Pfanne erhitzen und die Currypaste einige Minuten aromatisch anbraten.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Puttanesca-Sauce">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33291a"/>
+      <stop offset="1" stop-color="#16120a"/>
+    </linearGradient>
+    <radialGradient id="dish" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#f2dfae"/>
+      <stop offset="1" stop-color="#c69a43"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="270" r="185" fill="url(#dish)" opacity="0.92"/>
+  <circle cx="400" cy="270" r="135" fill="none" stroke="#16120a" stroke-width="10" opacity="0.35"/>
+  <text x="400" y="545" text-anchor="middle" font-family="Georgia, serif" font-size="34" fill="#ffffff" opacity="0.92">Puttanesca-Sauce</text>
+</svg>

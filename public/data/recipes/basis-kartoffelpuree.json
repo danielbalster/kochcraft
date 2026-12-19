@@ -1,0 +1,132 @@
+{
+  "id": "basis-kartoffelpuree",
+  "title": "Kartoffelpüree",
+  "description": "Basisrezept für cremiges Kartoffelpüree mit Butter und Milch.",
+  "images": [
+    "media/recipes/basis-kartoffelpuree.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "amount": 800,
+      "unit": "g",
+      "mandatory": true,
+      "note": "mehligkochend"
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "amount": 45,
+      "unit": "g",
+      "mandatory": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "amount": 110,
+      "unit": "ml",
+      "mandatory": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "kartoffelpresse",
+      "mandatory": false
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "stampfen",
+      "name": "Pürieren",
+      "startMinute": 20,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "kochen",
+      "title": "Kartoffeln kochen",
+      "instruction": "Kartoffeln schälen, in Würfel schneiden und in Salzwasser etwa 20 Minuten weich kochen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "puerieren",
+      "phaseId": "stampfen",
+      "title": "Kartoffelpüree stampfen",
+      "instruction": "Kartoffeln abgießen, Butter und warme Milch zugeben und zu einem cremigen Püree stampfen. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "kartoffelpresse",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    }
+  ]
+}

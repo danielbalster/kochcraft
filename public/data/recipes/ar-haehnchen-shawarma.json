@@ -17,7 +17,7 @@
     "Grill",
     "Joghurt"
   ],
-  "totalMinutes": 91,
+  "totalMinutes": 83,
   "leadTimeMinutes": 60,
   "bufferMinutes": 5,
   "ingredients": [
@@ -41,75 +41,12 @@
       "unit": "g"
     },
     {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 4,
-      "unit": "Zehen"
-    },
-    {
-      "id": "zitrone",
-      "name": "Zitrone",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "baharat",
-      "catalogId": "baharat",
-      "name": "Baharat",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "TL"
-    },
-    {
-      "id": "piment",
-      "catalogId": "piment",
-      "name": "Piment (Nelkenpfeffer)",
-      "mandatory": true,
-      "amount": 0.5,
-      "unit": "TL"
-    },
-    {
-      "id": "paprika",
-      "catalogId": "paprikapulver-edelsuess",
-      "name": "Paprikapulver edelsüß",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "kreuzkuemmel",
-      "catalogId": "kreuzkuemmel",
-      "name": "Kreuzkümmel",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "zimt",
-      "catalogId": "zimt",
-      "name": "Zimt",
-      "mandatory": true,
-      "amount": 0.25,
-      "unit": "TL"
-    },
-    {
-      "id": "essig",
-      "catalogId": "essig",
-      "name": "Essig",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "EL"
-    },
-    {
-      "id": "olivenoel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL"
+      "id": "marinade",
+      "subRecipeId": "basis-marinade-shawarma",
+      "name": "Shawarma-Marinade",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "eisbergsalat",
@@ -126,18 +63,6 @@
       "mandatory": true,
       "amount": 2,
       "unit": "Stk."
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer",
-      "name": "Pfeffer",
-      "mandatory": true
     }
   ],
   "equipment": [
@@ -183,18 +108,18 @@
       "id": "vorbereiten",
       "name": "Vorbereiten",
       "startMinute": 0,
-      "durationMinutes": 70
+      "durationMinutes": 62
     },
     {
       "id": "garen",
       "name": "Garen",
-      "startMinute": 70,
+      "startMinute": 62,
       "durationMinutes": 11
     },
     {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 81,
+      "startMinute": 73,
       "durationMinutes": 10
     }
   ],
@@ -207,19 +132,9 @@
       "ingredientIds": [
         "haehnchen",
         "joghurt",
-        "knoblauch",
-        "zitrone",
-        "baharat",
-        "piment",
-        "paprika",
-        "kreuzkuemmel",
-        "zimt",
-        "essig",
-        "olivenoel",
         "eisbergsalat",
         "tomaten",
-        "salz",
-        "pfeffer"
+        "marinade"
       ],
       "equipmentIds": [
         "messer",
@@ -255,65 +170,6 @@
     }
   ],
   "steps": [
-    {
-      "id": "marinade-anruehren",
-      "phaseId": "vorbereiten",
-      "title": "Marinade anrühren",
-      "instruction": "Knoblauch pressen, Zitrone auspressen. Olivenöl, Baharat, Piment, Paprikapulver, Kreuzkümmel, Zimt, Essig, Zitronensaft, Salz und Pfeffer verrühren.",
-      "durationMinutes": 8,
-      "equipmentIds": [
-        "knoblauchpresse",
-        "zitruspresse",
-        "schuessel"
-      ],
-      "ingredients": [
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
-        },
-        {
-          "id": "olivenoel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "baharat",
-          "form": "Baharat"
-        },
-        {
-          "id": "piment",
-          "form": "Piment (Nelkenpfeffer)"
-        },
-        {
-          "id": "paprika",
-          "form": "Paprikapulver edelsüß"
-        },
-        {
-          "id": "kreuzkuemmel",
-          "form": "Kreuzkümmel"
-        },
-        {
-          "id": "zimt",
-          "form": "Zimt"
-        },
-        {
-          "id": "essig",
-          "form": "Essig"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Hähnchen marinieren."
-    },
     {
       "id": "haehnchen-marinieren",
       "phaseId": "vorbereiten",
@@ -369,18 +225,6 @@
         {
           "id": "joghurt",
           "form": "Joghurt"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "zitrone",
-          "form": "Zitrone"
         },
         {
           "id": "eisbergsalat",

@@ -16,7 +16,7 @@
     "Pasta",
     "Sonntag"
   ],
-  "totalMinutes": 29,
+  "totalMinutes": 21,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -31,93 +31,11 @@
       ]
     },
     {
-      "id": "hack",
-      "name": "Rinderhackfleisch",
-      "mandatory": true,
-      "amount": 400,
-      "unit": "g",
-      "alternatives": [
-        "Sojagranulat (vegan)",
-        "Braune Linsen (vegetarisch)"
-      ]
-    },
-    {
-      "id": "tomate",
-      "catalogId": "passierte-tomaten",
-      "name": "Passierte Tomaten",
-      "mandatory": true,
-      "amount": 400,
-      "unit": "ml"
-    },
-    {
-      "id": "zwiebel",
-      "catalogId": "zwiebel-gelb",
-      "name": "Zwiebel",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "Zehen"
-    },
-    {
-      "id": "karotte",
-      "catalogId": "moehre",
-      "name": "Karotte",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "sellerie",
-      "name": "Selleriestange",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "oel",
-      "catalogId": "olivenoel",
-      "name": "Olivenöl",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL"
-    },
-    {
-      "id": "rotwein",
-      "name": "Rotwein",
-      "mandatory": false,
-      "amount": 100,
-      "unit": "ml",
-      "alternatives": [
-        "Traubensaft (alkoholfrei)"
-      ]
-    },
-    {
-      "id": "bruehe",
-      "name": "Rinderbrühe",
-      "mandatory": true,
-      "amount": 200,
-      "unit": "ml",
-      "alternatives": [
-        "Gemüsebrühe"
-      ]
-    },
-    {
-      "id": "salz",
-      "catalogId": "salz",
-      "name": "Salz",
-      "mandatory": true
-    },
-    {
-      "id": "pfeffer",
-      "catalogId": "pfeffer-schwarz",
-      "name": "Pfeffer",
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-bolognese",
+      "name": "Bolognese-Sauce",
+      "amount": 1.0,
+      "unit": "Rezept",
       "mandatory": true
     },
     {
@@ -178,15 +96,9 @@
       "durationMinutes": 15
     },
     {
-      "id": "sauce",
-      "name": "Sauce kochen",
-      "startMinute": 15,
-      "durationMinutes": 8
-    },
-    {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 23,
+      "startMinute": 15,
       "durationMinutes": 6
     }
   ],
@@ -198,19 +110,9 @@
       "durationMinutes": 10,
       "ingredientIds": [
         "spaghetti",
-        "hack",
-        "tomate",
-        "zwiebel",
-        "knoblauch",
-        "karotte",
-        "sellerie",
-        "oel",
-        "rotwein",
-        "bruehe",
-        "salz",
-        "pfeffer",
         "basilikum",
-        "parmesan"
+        "parmesan",
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -265,65 +167,6 @@
       "alertText": "Die Pasta ist al dente. Jetzt abgießen und mit der Sauce verbinden."
     },
     {
-      "id": "sauce",
-      "phaseId": "sauce",
-      "title": "Sauce ansetzen",
-      "instruction": "Zwiebel, Knoblauch, Karotte und Sellerie fein würfeln und im Olivenöl 5 Minuten anschwitzen. Hack zugeben und kräftig anbraten, bis es krümelig ist. Mit Rotwein ablöschen, Tomaten und Brühe zugeben und 25 Minuten köcheln lassen. Mit Salz und Pfeffer abschmecken.",
-      "durationMinutes": 8,
-      "equipmentIds": [
-        "pfanne",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze",
-      "ingredients": [
-        {
-          "id": "zwiebel",
-          "form": "Zwiebel"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "karotte",
-          "form": "Karotte"
-        },
-        {
-          "id": "sellerie",
-          "form": "Selleriestange"
-        },
-        {
-          "id": "hack",
-          "form": "Rinderhackfleisch"
-        },
-        {
-          "id": "tomate",
-          "form": "Passierte Tomaten"
-        },
-        {
-          "id": "rotwein",
-          "form": "Rotwein"
-        },
-        {
-          "id": "bruehe",
-          "form": "Rinderbrühe"
-        },
-        {
-          "id": "oel",
-          "form": "Olivenöl"
-        },
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
-      ],
-      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
-    },
-    {
       "id": "verbinden",
       "phaseId": "fertig",
       "title": "Pasta und Sauce verbinden",
@@ -332,16 +175,6 @@
       "equipmentIds": [
         "pfanne",
         "herd"
-      ],
-      "ingredients": [
-        {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        }
       ],
       "alertText": "Alles ist cremig verbunden. Jetzt anrichten."
     },

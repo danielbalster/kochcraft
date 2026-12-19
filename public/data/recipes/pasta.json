@@ -482,17 +482,10 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Passierte Tomaten",
-                "amount": 400,
-                "unit": "ml",
-                "mandatory": true
-              },
-              {
-                "id": "knoblauch",
-                "catalogId": "knoblauch",
-                "name": "Knoblauch",
-                "amount": 2,
-                "unit": "Zehen",
+                "subRecipeId": "basis-sauce-pomodoro",
+                "name": "Tomatensauce",
+                "amount": 1,
+                "unit": "Rezept",
                 "mandatory": true
               }
             ]
@@ -504,28 +497,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Eier",
-                "amount": 4,
-                "unit": "Stk.",
+                "subRecipeId": "basis-sauce-carbonara",
+                "name": "Carbonara-Sauce",
+                "amount": 0.5,
+                "unit": "Rezept",
                 "mandatory": true
-              },
-              {
-                "id": "sauce-parmesan",
-                "name": "Parmesan",
-                "amount": 80,
-                "unit": "g",
-                "mandatory": true
-              },
-              {
-                "id": "speck",
-                "name": "Guanciale oder Speck",
-                "amount": 120,
-                "unit": "g",
-                "mandatory": false,
-                "alternatives": [
-                  "Räuchertofu (vegan)",
-                  "Champignons (vegetarisch)"
-                ]
               }
             ],
             "tip": "Die Eier erst bei ausgeschalteter Hitze unterheben, sonst gerinnen sie."
@@ -537,17 +513,11 @@
             "ingredients": [
               {
                 "id": "sauce",
+                "subRecipeId": "basis-pesto",
                 "name": "Grünes Pesto",
-                "amount": 150,
-                "unit": "g",
+                "amount": 1,
+                "unit": "Rezept",
                 "mandatory": true
-              },
-              {
-                "id": "sauce-pinienkerne",
-                "name": "Pinienkerne",
-                "amount": 2,
-                "unit": "EL",
-                "mandatory": false
               }
             ],
             "tip": "Pesto nicht mitkochen – erst mit dem Kochwasser cremig rühren."
@@ -559,18 +529,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Knoblauchzehen",
-                "amount": 4,
-                "unit": "Zehen",
-                "mandatory": true
-              },
-              {
-                "id": "chili",
-                "catalogId": "chilischote",
-                "name": "Chilischote",
+                "subRecipeId": "basis-sauce-aglio-e-olio",
+                "name": "Aglio-e-Olio-Sauce",
                 "amount": 1,
-                "unit": "Stk.",
-                "mandatory": false
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           },
@@ -581,29 +544,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Passierte Tomaten",
-                "mandatory": true,
-                "amount": 400,
-                "unit": "ml"
-              },
-              {
-                "id": "knoblauch",
-                "catalogId": "knoblauch",
-                "name": "Knoblauch",
-                "mandatory": true,
-                "amount": 2,
-                "unit": "Zehen"
-              },
-              {
-                "id": "chili",
-                "catalogId": "chilischote",
-                "name": "Chilischote",
-                "mandatory": false,
-                "amount": 1,
-                "unit": "Stk.",
-                "alternatives": [
-                  "1 TL Chiliflocken"
-                ]
+                "subRecipeId": "basis-sauce-arrabbiata",
+                "name": "Arrabbiata-Sauce",
+                "amount": 0.5,
+                "unit": "Rezept",
+                "mandatory": true
               }
             ],
             "tip": "Die Schärfe kommt aus der Chili – sparsam beginnen und abschmecken."
@@ -615,35 +560,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Passierte Tomaten",
-                "mandatory": true,
-                "amount": 400,
-                "unit": "ml"
-              },
-              {
-                "id": "oliven",
-                "name": "Oliven",
-                "mandatory": true,
-                "amount": 80,
-                "unit": "g"
-              },
-              {
-                "id": "kapern",
-                "name": "Kapern",
-                "mandatory": true,
-                "amount": 2,
-                "unit": "EL"
-              },
-              {
-                "id": "sardellen",
-                "name": "Sardellenfilets",
-                "mandatory": true,
-                "amount": 4,
-                "unit": "Stk.",
-                "alternatives": [
-                  "eingelegte Kapern (vegan)",
-                  "Oliven (vegetarisch)"
-                ]
+                "subRecipeId": "basis-sauce-puttanesca",
+                "name": "Puttanesca-Sauce",
+                "amount": 1,
+                "unit": "Rezept",
+                "mandatory": true
               }
             ],
             "tip": "Sardellen in Öl zerfallen lassen – sie geben der Sauce den salzigen Tiefgang."
@@ -655,35 +576,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Rinderhackfleisch",
-                "mandatory": true,
-                "amount": 300,
-                "unit": "g",
-                "alternatives": [
-                  "Sojagranulat (vegan)",
-                  "Braune Linsen (vegetarisch)"
-                ]
-              },
-              {
-                "id": "sauce-tomate",
-                "name": "Passierte Tomaten",
-                "mandatory": true,
-                "amount": 400,
-                "unit": "ml"
-              },
-              {
-                "id": "sauce-karotte",
-                "name": "Karotte",
-                "mandatory": true,
-                "amount": 1,
-                "unit": "Stk."
-              },
-              {
-                "id": "sauce-sellerie",
-                "name": "Selleriestange",
-                "mandatory": false,
-                "amount": 1,
-                "unit": "Stk."
+                "subRecipeId": "basis-sauce-bolognese",
+                "name": "Bolognese-Sauce",
+                "amount": 0.5,
+                "unit": "Rezept",
+                "mandatory": true
               }
             ],
             "tip": "Sauce 20 Minuten offen einkochen lassen, damit sie sämig wird."
@@ -695,20 +592,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Pecorino Romano",
-                "mandatory": true,
-                "amount": 120,
-                "unit": "g",
-                "alternatives": [
-                  "vegetarischer Hartkäse"
-                ]
-              },
-              {
-                "id": "sauce-pfeffer",
-                "name": "Schwarzer Pfeffer",
-                "mandatory": true,
-                "amount": 2,
-                "unit": "TL"
+                "subRecipeId": "basis-sauce-cacio-e-pepe",
+                "name": "Cacio-e-Pepe-Sauce",
+                "amount": 0.5,
+                "unit": "Rezept",
+                "mandatory": true
               }
             ],
             "tip": "Käse und Kochwasser erst bei lauwarmer Hitze vermengen, sonst klumpt die Sauce."
@@ -720,27 +608,11 @@
             "ingredients": [
               {
                 "id": "sauce",
-                "name": "Aubergine",
-                "mandatory": true,
-                "amount": 1,
-                "unit": "Stk."
-              },
-              {
-                "id": "sauce-tomate",
-                "name": "Passierte Tomaten",
-                "mandatory": true,
-                "amount": 400,
-                "unit": "ml"
-              },
-              {
-                "id": "sauce-ricotta",
-                "name": "Ricotta salata",
-                "mandatory": true,
-                "amount": 60,
-                "unit": "g",
-                "alternatives": [
-                  "veganer Hartkäse"
-                ]
+                "subRecipeId": "basis-sauce-alla-norma",
+                "name": "Sauce alla Norma",
+                "amount": 0.5,
+                "unit": "Rezept",
+                "mandatory": true
               }
             ],
             "tip": "Aubergine vor dem Schmoren in Öl goldbraun braten."

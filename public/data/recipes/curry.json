@@ -566,13 +566,11 @@
               },
               {
                 "id": "sauce-currypaste",
+                "subRecipeId": "basis-rote-currypaste",
                 "name": "Rote Currypaste",
-                "mandatory": true,
-                "amount": 3,
-                "unit": "EL",
-                "alternatives": [
-                  "2 TL rote Currypulver-Mischung"
-                ]
+                "amount": 1,
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           },
@@ -590,13 +588,11 @@
               },
               {
                 "id": "sauce-currypaste",
+                "subRecipeId": "basis-gruene-currypaste",
                 "name": "Grüne Currypaste",
-                "mandatory": true,
-                "amount": 3,
-                "unit": "EL",
-                "alternatives": [
-                  "2 TL grüne Currypulver-Mischung"
-                ]
+                "amount": 1,
+                "unit": "Rezept",
+                "mandatory": true
               }
             ]
           },

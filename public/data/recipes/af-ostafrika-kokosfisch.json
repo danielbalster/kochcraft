@@ -17,7 +17,7 @@
     "Kokos",
     "Eintopf"
   ],
-  "totalMinutes": 40,
+  "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -33,28 +33,12 @@
       ]
     },
     {
-      "id": "kokosmilch",
-      "catalogId": "kokosmilch",
-      "name": "Kokosmilch",
-      "mandatory": true,
-      "amount": 400,
-      "unit": "ml"
-    },
-    {
-      "id": "tomaten",
-      "catalogId": "tomate",
-      "name": "Tomaten",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Stk."
-    },
-    {
-      "id": "passierte-tomaten",
-      "catalogId": "passierte-tomaten",
-      "name": "Passierte Tomaten",
-      "mandatory": true,
-      "amount": 300,
-      "unit": "ml"
+      "id": "sauce",
+      "subRecipeId": "basis-sauce-kokos-tomate",
+      "name": "Kokos-Tomaten-Sauce",
+      "amount": 1.0,
+      "unit": "Rezept",
+      "mandatory": true
     },
     {
       "id": "spinat",
@@ -63,46 +47,6 @@
       "mandatory": true,
       "amount": 200,
       "unit": "g"
-    },
-    {
-      "id": "zwiebel",
-      "catalogId": "zwiebel-gelb",
-      "name": "Gelbe Zwiebel",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "Stk."
-    },
-    {
-      "id": "knoblauch",
-      "catalogId": "knoblauch",
-      "name": "Knoblauchzehen",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Zehen"
-    },
-    {
-      "id": "ingwer",
-      "catalogId": "ingwer",
-      "name": "Frischer Ingwer",
-      "mandatory": true,
-      "amount": 15,
-      "unit": "g"
-    },
-    {
-      "id": "kurkuma",
-      "catalogId": "kurkuma",
-      "name": "Kurkuma",
-      "mandatory": true,
-      "amount": 1,
-      "unit": "TL"
-    },
-    {
-      "id": "chili",
-      "catalogId": "chilischote",
-      "name": "Chilischote",
-      "mandatory": false,
-      "amount": 1,
-      "unit": "Stk."
     },
     {
       "id": "limette",
@@ -118,13 +62,6 @@
       "mandatory": true,
       "amount": 0.5,
       "unit": "Bund"
-    },
-    {
-      "id": "oel",
-      "name": "Öl",
-      "mandatory": true,
-      "amount": 2,
-      "unit": "EL"
     },
     {
       "id": "salz",
@@ -184,12 +121,12 @@
       "id": "garen",
       "name": "Garen",
       "startMinute": 15,
-      "durationMinutes": 21
+      "durationMinutes": 12
     },
     {
       "id": "fertig",
       "name": "Fertigstellen",
-      "startMinute": 36,
+      "startMinute": 27,
       "durationMinutes": 4
     }
   ],
@@ -201,20 +138,12 @@
       "durationMinutes": 8,
       "ingredientIds": [
         "fisch",
-        "kokosmilch",
-        "tomaten",
-        "passierte-tomaten",
         "spinat",
-        "zwiebel",
-        "knoblauch",
-        "ingwer",
-        "kurkuma",
-        "chili",
         "limette",
         "koriander",
-        "oel",
         "salz",
-        "pfeffer"
+        "pfeffer",
+        "sauce"
       ],
       "equipmentIds": [
         "messer",
@@ -253,26 +182,6 @@
           "form": "Fischfilet (Weißfisch)"
         },
         {
-          "id": "tomaten",
-          "form": "Tomaten"
-        },
-        {
-          "id": "zwiebel",
-          "form": "Gelbe Zwiebel"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
-          "id": "chili",
-          "form": "Chilischote"
-        },
-        {
           "id": "limette",
           "form": "Limette"
         },
@@ -282,53 +191,6 @@
         }
       ],
       "alertText": "Alles erledigt. Weiter mit: Kokos-Tomaten-Sauce ansetzen."
-    },
-    {
-      "id": "sauce-ansetzen",
-      "phaseId": "garen",
-      "title": "Kokos-Tomaten-Sauce ansetzen",
-      "instruction": "Öl im Topf erhitzen. Zwiebel, Knoblauch, Ingwer und Chili 3 Minuten andünsten. Kurkuma zugeben, dann Tomaten und passierte Tomaten einrühren und 5 Minuten einkochen.",
-      "durationMinutes": 9,
-      "equipmentIds": [
-        "topf",
-        "herd"
-      ],
-      "equipmentState": "Mittlere Hitze",
-      "ingredients": [
-        {
-          "id": "oel",
-          "form": "Öl"
-        },
-        {
-          "id": "zwiebel",
-          "form": "Gelbe Zwiebel"
-        },
-        {
-          "id": "knoblauch",
-          "form": "Knoblauchzehen"
-        },
-        {
-          "id": "ingwer",
-          "form": "Frischer Ingwer"
-        },
-        {
-          "id": "chili",
-          "form": "Chilischote"
-        },
-        {
-          "id": "kurkuma",
-          "form": "Kurkuma"
-        },
-        {
-          "id": "tomaten",
-          "form": "Tomaten"
-        },
-        {
-          "id": "passierte-tomaten",
-          "form": "Passierte Tomaten"
-        }
-      ],
-      "alertText": "Alles erledigt. Weiter mit: Fisch in der Sauce garen."
     },
     {
       "id": "fisch-garen",
@@ -342,10 +204,6 @@
       ],
       "equipmentState": "Kleine Hitze, Deckel drauf",
       "ingredients": [
-        {
-          "id": "kokosmilch",
-          "form": "Kokosmilch"
-        },
         {
           "id": "limette",
           "form": "Limette"

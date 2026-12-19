@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerPanel } from '../components/CompilerPanel';
+import { SubRecipePanel } from '../components/SubRecipePanel';
 import { ChefIcon, ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, UsersIcon } from '../components/Icons';
 import {
   assetUrl,
@@ -25,6 +26,8 @@ export function RecipePage() {
     missingSlots,
     isCompiler,
     updateSelection,
+    subRecipeRefs,
+    toggleSubRecipe,
   } = useFlowRecipe(id);
   const portions = recipe ? state.portions ?? recipe.servings : 1;
 
@@ -192,6 +195,15 @@ export function RecipePage() {
           ready={ready}
           missingSlots={missingSlots}
           onSelectionChange={updateSelection}
+        />
+      ) : null}
+
+      {ready ? (
+        <SubRecipePanel
+          references={subRecipeRefs}
+          servings={recipe.servings}
+          portions={portions}
+          onToggle={toggleSubRecipe}
         />
       ) : null}
 
