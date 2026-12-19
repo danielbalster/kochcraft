@@ -79,3 +79,51 @@ Status: Accepted
 Decision: Export downloads the recipe JSON plus each image file individually instead of a zip archive; catalog recipes can be loaded directly into a draft without a separate import step.
 
 Consequences: No archive dependency or server is needed, and authors can start editing existing catalog recipes in one step.
+
+## D-011: Automatic ids only
+
+Status: Accepted
+
+Decision: Generate recipe, ingredient, phase, preparation, step, slot, option, preset and guidance ids automatically and remove editable id fields; show the recipe id read-only.
+
+Consequences: Authors cannot create duplicate or malformed ids by accident; existing catalog and imported recipes keep their ids.
+
+## D-012: Browser-hosted reference databases
+
+Status: Accepted
+
+Decision: Store ingredient, equipment, processing and unit databases in IndexedDB, seeded from static JSON files under `public/data/`, and edit them in a dedicated editor view.
+
+Consequences: The reference data works offline in the browser and can be exported as a portable JSON document without a backend.
+
+## D-013: Merge with branch-on-conflict
+
+Status: Accepted
+
+Decision: Merge imported databases and new app seed versions by id. Equal items stay unchanged, unmodified seed items update, new items are added, and same-id conflicts keep the local item while adding the incoming item as a branched variant.
+
+Consequences: User edits are never overwritten, conflicts stay visible as variant entries, and app database updates can be delivered with a new seed version.
+
+## D-014: Ingredient knowledge fields
+
+Status: Accepted
+
+Decision: Ingredient database entries store preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies and background text alongside name, category, default unit and tags.
+
+Consequences: Recipe authors can reuse structured ingredient knowledge and display it while editing recipes.
+
+## D-015: Machine interface in the browser
+
+Status: Accepted
+
+Decision: Expose a typed asynchronous API at `window.deepCuisine` for databases, catalog recipes, drafts, validation and JSON import/export.
+
+Consequences: AI agents and automation can work with the editor data through browser evaluation without a separate server or protocol; all changes persist to IndexedDB.
+
+## D-016: Filterable catalog recipe picker
+
+Status: Accepted
+
+Decision: Replace the unfiltered catalog recipe dropdown with a picker filtered by name, category and tag, applied through a search button.
+
+Consequences: The picker stays usable as the catalog grows.

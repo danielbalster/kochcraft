@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { BackLink } from '../components/AppShell';
+import { CatalogRecipePicker } from '../components/CatalogRecipePicker';
 import { CompilerEditor } from '../components/CompilerEditor';
+import { DatabaseManager } from '../components/DatabaseManager';
 import { EditIcon } from '../components/Icons';
 import {
   EquipmentPicker,
@@ -11,6 +13,11 @@ import {
   IngredientListEditor,
 } from '../components/RecipeEditorForms';
 import { deleteRecipeDraft, listRecipeDrafts, putRecipeDraft } from '../lib/db';
+import {
+  databaseUnitLabels,
+  ensureEditorDatabase,
+  saveEditorDatabase,
+} from '../lib/editorDatabase';
 import {
   createDraftFromRecipe,
   createEmptyRecipe,
@@ -28,8 +35,8 @@ import {
 } from '../lib/recipeEditor';
 import { assetUrl, formatMinutes } from '../lib/recipes';
 import { validateRecipe, validationSectionLabels, type ValidationIssue, type ValidationSection } from '../lib/recipeValidation';
-import type { Recipe, SeasonTag } from '../lib/types';
-import { useEquipment, useRecipes } from '../lib/useRecipes';
+import type { EditorDatabase, Recipe, SeasonTag } from '../lib/types';
+import { useRecipes } from '../lib/useRecipes';
 
 const sourceLabels: Record<RecipeDraft['source'], string> = {
   new: 'Neu',
@@ -59,26 +66,46 @@ function ImagePreview({ image }: { image: DraftImage }) {
 
 export function EditorPage() {
   const { recipes } = useRecipes();
-  const catalog = useEquipment();
   const [drafts, setDrafts] = useState<RecipeDraft[]>([]);
   const [draftsLoaded, setDraftsLoaded] = useState(false);
+  const [database, setDatabase] = useState<EditorDatabase | null>(null);
+  const [databaseLoaded, setDatabaseLoaded] = useState(false);
+  const [view, setView] = useState<'recipes' | 'database'>('recipes');
   const [activeId, setActiveId] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
-  const [catalogPick, setCatalogPick] = useState('');
 
   useEffect(() => {
     let mounted = true;
-    listRecipeDrafts<RecipeDraft>().then((entries) => {
+    const loadDrafts = () =>
+      listRecipeDrafts<RecipeDraft>().then((entries) => {
+        if (!mounted) return;
+        const loaded = entries
+          .map((entry) => entry.value)
+          .filter((draft): draft is RecipeDraft => Boolean(draft && draft.id && draft.recipe))
+          .sort((a, b) => b.updatedAt - a.updatedAt);
+        setDrafts(loaded);
+        setDraftsLoaded(true);
+      });
+    void loadDrafts();
+    ensureEditorDatabase().then((loadedDatabase) => {
       if (!mounted) return;
-      const loaded = entries
-        .map((entry) => entry.value)
-        .filter((draft): draft is RecipeDraft => Boolean(draft && draft.id && draft.recipe))
-        .sort((a, b) => b.updatedAt - a.updatedAt);
-      setDrafts(loaded);
-      setDraftsLoaded(true);
+      setDatabase(loadedDatabase);
+      setDatabaseLoaded(true);
     });
+    const handleDatabaseChanged = () => {
+      void ensureEditorDatabase().then((loadedDatabase) => {
+        if (mounted) setDatabase(loadedDatabase);
+      });
+    };
+    const handleDraftsChanged = () => {
+      void loadDrafts();
+    };
+    window.addEventListener('deepcuisine:database-changed', handleDatabaseChanged);
+    window.addEventListener('deepcuisine:drafts-changed', handleDraftsChanged);
     return () => {
       mounted = false;
+      window.removeEventListener('deepcuisine:database-changed', handleDatabaseChanged);
+      window.removeEventListener('deepcuisine:drafts-changed', handleDraftsChanged);
     };
   }, []);
 
@@ -88,6 +115,14 @@ export function EditorPage() {
       void putRecipeDraft(draft.id, draft);
     }
   }, [drafts, draftsLoaded]);
+
+  useEffect(() => {
+    if (!databaseLoaded || !database) return;
+    void saveEditorDatabase(database);
+  }, [database, databaseLoaded]);
+
+  const catalog = database?.equipment ?? [];
+  const unitLabels = database ? databaseUnitLabels(database) : [];
 
   const active = drafts.find((draft) => draft.id === activeId) ?? null;
 
@@ -119,13 +154,13 @@ export function EditorPage() {
   };
 
   const loadCatalogRecipe = (recipeId: string) => {
-    setCatalogPick('');
     if (!recipeId) return;
     const recipe = recipes?.find((item) => item.id === recipeId);
     if (!recipe) return;
     const draft = createDraftFromRecipe(recipe, 'catalog');
     setDrafts((current) => [draft, ...current]);
     setActiveId(draft.id);
+    setView('recipes');
     setMessage(`"${recipe.title}" als Entwurf geladen.`);
   };
 
@@ -215,7 +250,10 @@ export function EditorPage() {
     () => (active ? active.images.filter((image) => image.missing && !image.blob).map((image) => image.fileName) : []),
     [active],
   );
-  const equipmentIds = useMemo(() => (catalog ? new Set(catalog.map((item) => item.id)) : undefined), [catalog]);
+  const equipmentIds = useMemo(
+    () => (databaseLoaded ? new Set(catalog.map((item) => item.id)) : undefined),
+    [catalog, databaseLoaded],
+  );
   const issues = useMemo(
     () => (active ? validateRecipe(active.recipe, { equipmentIds, missingImages }) : []),
     [active, equipmentIds, missingImages],
@@ -290,6 +328,35 @@ export function EditorPage() {
         </div>
       ) : null}
 
+      <nav className="editor-view-tabs" aria-label="Editor-Bereiche">
+        <button
+          type="button"
+          className={`category-chip${view === 'recipes' ? ' active' : ''}`}
+          onClick={() => setView('recipes')}
+        >
+          Rezepte
+        </button>
+        <button
+          type="button"
+          className={`category-chip${view === 'database' ? ' active' : ''}`}
+          onClick={() => setView('database')}
+        >
+          Datenbanken
+          {database ? (
+            <span className="category-chip-count">
+              {database.ingredients.length + database.equipment.length + database.processing.length + database.units.length}
+            </span>
+          ) : null}
+        </button>
+      </nav>
+
+      {view === 'database' ? (
+        database ? (
+          <DatabaseManager database={database} onChange={setDatabase} onMessage={setMessage} />
+        ) : (
+          <p className="status-note">Datenbank wird geladen ...</p>
+        )
+      ) : (
       <div className="editor-workspace">
         <aside className="editor-sidebar">
           <section className="card editor-sidebar-card" aria-labelledby="draft-list-heading">
@@ -313,22 +380,9 @@ export function EditorPage() {
                   }}
                 />
               </label>
-              <label className="field">
-                <span>Katalogrezept laden</span>
-                <select
-                  className="select"
-                  value={catalogPick}
-                  onChange={(event) => loadCatalogRecipe(event.target.value)}
-                >
-                  <option value="">Auswählen ...</option>
-                  {(recipes ?? []).map((recipe) => (
-                    <option key={recipe.id} value={recipe.id}>
-                      {recipe.title}
-                    </option>
-                  ))}
-                </select>
-              </label>
             </div>
+
+            <CatalogRecipePicker recipes={recipes ?? []} onPick={loadCatalogRecipe} />
 
             {!draftsLoaded ? <p className="fine-print">Entwürfe werden geladen ...</p> : null}
             {draftsLoaded && drafts.length === 0 ? (
@@ -375,12 +429,8 @@ export function EditorPage() {
                 {renderIssues('basics')}
                 <div className="form-grid">
                   <label className="field">
-                    <span>Rezept-ID</span>
-                    <input
-                      className="input"
-                      value={active.recipe.id}
-                      onChange={(event) => setRecipe({ id: event.target.value })}
-                    />
+                    <span>Rezept-ID (automatisch)</span>
+                    <input className="input" value={active.recipe.id} readOnly />
                   </label>
                   <label className="field">
                     <span>Titel</span>
@@ -564,6 +614,8 @@ export function EditorPage() {
                 <IngredientListEditor
                   ingredients={active.recipe.ingredients}
                   onChange={(ingredients) => setRecipe({ ingredients })}
+                  ingredientCatalog={database?.ingredients ?? []}
+                  units={unitLabels}
                 />
               </section>
 
@@ -572,7 +624,7 @@ export function EditorPage() {
                 {renderIssues('equipment')}
                 <EquipmentPicker
                   value={active.recipe.equipment}
-                  catalog={catalog ?? []}
+                  catalog={catalog}
                   onChange={(equipment) => setRecipe({ equipment })}
                 />
               </section>
@@ -590,7 +642,7 @@ export function EditorPage() {
                   tasks={active.recipe.preparation}
                   onChange={(preparation) => setRecipe({ preparation })}
                   ingredientOptions={ingredientOptions}
-                  catalog={catalog ?? []}
+                  catalog={catalog}
                 />
               </section>
 
@@ -602,7 +654,8 @@ export function EditorPage() {
                   onChange={(steps) => setRecipe({ steps })}
                   phases={active.recipe.phases}
                   ingredients={active.recipe.ingredients}
-                  catalog={catalog ?? []}
+                  catalog={catalog}
+                  processing={database?.processing ?? []}
                 />
               </section>
 
@@ -614,7 +667,10 @@ export function EditorPage() {
                 {renderIssues('compiler')}
                 <CompilerEditor
                   recipe={active.recipe}
-                  catalog={catalog ?? []}
+                  catalog={catalog}
+                  ingredientCatalog={database?.ingredients ?? []}
+                  units={unitLabels}
+                  processing={database?.processing ?? []}
                   onChange={(nextRecipe) =>
                     updateDraft(active.id, (draft) => ({ ...draft, recipe: nextRecipe }))
                   }
@@ -690,6 +746,7 @@ export function EditorPage() {
           )}
         </div>
       </div>
+      )}
     </div>
   );
 }

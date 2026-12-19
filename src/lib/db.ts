@@ -14,10 +14,14 @@ interface DeepCuisineDB extends DBSchema {
     key: string;
     value: unknown;
   };
+  editorDatabase: {
+    key: string;
+    value: unknown;
+  };
 }
 
 const DB_NAME = 'deepcuisine';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 
 let dbPromise: Promise<IDBPDatabase<DeepCuisineDB>> | null = null;
 
@@ -25,10 +29,12 @@ const memory: {
   settings: Map<string, unknown>;
   recipeState: Map<string, RecipeState>;
   recipeDrafts: Map<string, unknown>;
+  editorDatabase: Map<string, unknown>;
 } = {
   settings: new Map(),
   recipeState: new Map(),
   recipeDrafts: new Map(),
+  editorDatabase: new Map(),
 };
 
 function openDatabase(): Promise<IDBPDatabase<DeepCuisineDB>> {
@@ -43,6 +49,9 @@ function openDatabase(): Promise<IDBPDatabase<DeepCuisineDB>> {
         }
         if (!database.objectStoreNames.contains('recipeDrafts')) {
           database.createObjectStore('recipeDrafts');
+        }
+        if (!database.objectStoreNames.contains('editorDatabase')) {
+          database.createObjectStore('editorDatabase');
         }
       },
     });
@@ -148,5 +157,28 @@ export async function deleteRecipeDraft(id: string): Promise<void> {
     await database.delete('recipeDrafts', id);
   } catch {
     memory.recipeDrafts.delete(id);
+  }
+}
+
+export async function getEditorDatabaseEntry<T>(key: string): Promise<T | undefined> {
+  if (!hasIdb()) {
+    return memory.editorDatabase.get(key) as T | undefined;
+  }
+  try {
+    const database = await openDatabase();
+    return (await database.get('editorDatabase', key)) as T | undefined;
+  } catch {
+    return memory.editorDatabase.get(key) as T | undefined;
+  }
+}
+
+export async function putEditorDatabaseEntry(key: string, value: unknown): Promise<void> {
+  memory.editorDatabase.set(key, value);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('editorDatabase', value, key);
+  } catch {
+    memory.editorDatabase.set(key, value);
   }
 }

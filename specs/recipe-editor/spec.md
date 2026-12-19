@@ -11,12 +11,14 @@ The recipe editor is a standalone in-app workspace for creating and maintaining 
 - Validate recipes before export so that generated files load cleanly in the app.
 - Export recipe JSON and media files in the layout expected by the static recipe catalog.
 - Import existing recipe JSON for editing and keep drafts locally.
+- Maintain local ingredient, equipment, processing and unit databases in the browser, export and import them as JSON, and merge new app database releases with branching conflicts.
+- Expose a machine interface so AI agents can read and modify the recipe workspace and databases directly.
 
 ## Scope
 
-In scope: editor route inside the PWA, recipe draft management, structured forms, image upload and preview, validation, JSON and image export, JSON import, and local draft persistence.
+In scope: editor route inside the PWA, recipe draft management, structured forms, automatic ids, image upload and preview, validation, JSON and image export, JSON import, local draft persistence, browser-hosted reference databases with merge/import/export, a filterable catalog recipe picker, and a browser-side machine interface.
 
-Out of scope: server-side upload, automatic git commits, user accounts, and collaborative editing.
+Out of scope: server-side upload, automatic git commits, user accounts, collaborative editing, and a remote database service.
 
 ## Functional Requirements
 
@@ -29,13 +31,39 @@ Out of scope: server-side upload, automatic git commits, user accounts, and coll
 
 ### Structured recipe editing
 
-- Basic fields: id, title, description, tags, base servings, seasons, total minutes, lead time and buffer.
+- Basic fields: title, description, tags, base servings, seasons, total minutes, lead time and buffer.
+- Identifiers are generated automatically: new recipes, ingredients, phases, preparation tasks, steps, slots, options, presets and guidance receive ids without editable id fields. The recipe id is shown read-only.
 - Media: add, remove and preview recipe images; optional video references.
-- Ingredients: add, remove and reorder ingredients with name, amount, unit, mandatory flag, note and alternatives.
-- Equipment: select required recipe equipment from the shared catalog and mark items as mandatory or optional.
+- Ingredients: add, remove and reorder ingredients with name, amount, unit, mandatory flag, note, alternatives and optional link to the ingredient database. Selecting a database ingredient fills name and default unit and shows its knowledge fields.
+- Units: choose a common unit from a dropdown or enter a custom unit.
+- Equipment: select required recipe equipment from the browser-hosted equipment database and mark items as mandatory or optional. The database is seeded from the shared catalog.
 - Phases: edit phase name, start minute, duration and concurrent flag for the flow graph.
 - Preparation: add tasks with title, description, duration hint, ingredient references and equipment references.
-- Steps: add, remove and reorder steps with title, instruction, duration, phase, equipment references, equipment state, ingredient uses with prep form, alert text, next hint, background timer and appliance variants.
+- Steps: add, remove and reorder steps with title, instruction, duration, phase, equipment references, equipment state, ingredient uses with processing form, alert text, next hint, background timer and appliance variants.
+- Processing form: select a processing step from the processing database dropdown or enter a custom value.
+
+### Catalog recipe picker
+
+- The editor offers a catalog recipe picker with filters for name, category and tag plus a search button.
+- Results show the matching catalog recipes with title and category; selecting one loads it into a new draft.
+
+### Browser-hosted reference databases
+
+- The editor maintains four local databases: ingredients, equipment/devices, processing steps and units.
+- Ingredient entries carry name, category, default unit, tags, preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies and historical/informal background.
+- Equipment entries carry name, category, description, usage and care notes.
+- Processing entries carry name, category, description and notes.
+- Units can be added, renamed and removed; recipes choose units from this list or a custom value.
+- Databases are stored in IndexedDB, survive reloads and work offline.
+- Databases can be exported as one JSON document and imported with merge.
+- On conflicts (same id with different content) the import or seed merge keeps the local item and adds the incoming item as a branched item with a variant id.
+- When a new app version ships an updated database seed version, the editor merges the new seed automatically: unmodified seed items update, new items are added, modified local items are kept and conflicting seed items branch.
+
+### Machine interface
+
+- A browser-side interface at `window.deepCuisine` exposes databases, catalog recipes, drafts, validation, merge and import/export as asynchronous methods.
+- The interface documents its methods through `window.deepCuisine.help()` and a machine-interface reference next to the specification.
+- Changes made through the machine interface persist to IndexedDB and refresh an open editor.
 
 ### Compiler authoring
 
@@ -52,7 +80,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, and coll
 ### Validation
 
 - Required fields are checked before export: recipe id, title, description, base servings and at least one ingredient and step.
-- Ingredient ids and step ids are unique within a recipe.
+- Generated ids keep ingredient, phase, preparation and step ids unique within a recipe.
 - Step phase references match a defined phase.
 - Numeric timing and serving values are valid positive values.
 - Validation messages are shown in German next to the affected sections and summarized before export.
@@ -78,4 +106,9 @@ Out of scope: server-side upload, automatic git commits, user accounts, and coll
 - Drafts reopen with their data and images intact.
 - Validation prevents incomplete exports and explains what to fix in German.
 - A compiler recipe authored in the editor loads and compiles in the app.
+- Ingredient, equipment, processing and unit entries can be created, edited, exported and imported as one JSON database.
+- Importing or merging a database with conflicting ids branches the conflicting items instead of overwriting local data.
+- Units and processing steps can be selected from dropdowns or entered as custom values.
+- Catalog recipes can be filtered by name, category and tag before loading.
 - The editor works offline and in both themes.
+- `window.deepCuisine` allows an AI agent to query, modify and export databases and drafts in a running app session.

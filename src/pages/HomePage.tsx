@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRightIcon, ClockIcon, QrCodeIcon, SearchIcon, UsersIcon } from '../components/Icons';
 import { RecipeCard } from '../components/RecipeCard';
@@ -14,6 +14,7 @@ import {
   recipeSeasonsLabel,
   searchRecipes,
   seasonLabel,
+  seededShuffle,
 } from '../lib/recipes';
 import { useRecipes } from '../lib/useRecipes';
 
@@ -22,11 +23,16 @@ function activeCategoryFor(categoryId: string) {
   return recipeCategories.find((category) => category.id === categoryId) ?? null;
 }
 
+const PAGE_SIZE = 12;
+
 export function HomePage() {
   const { recipes, loading, failed } = useRecipes();
   const [query, setQuery] = useState('');
   const [categoryId, setCategoryId] = useState('all');
   const [offset, setOffset] = useState(0);
+  const [seed, setSeed] = useState(() => Math.floor(Math.random() * 1_000_000_000));
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const carouselRef = useRef<HTMLDivElement>(null);
   const today = useMemo(() => new Date(), []);
   const season = currentSeason(today);
   const searchResults = useMemo(() => (recipes ? searchRecipes(recipes, query) : []), [recipes, query]);
@@ -51,11 +57,31 @@ export function HomePage() {
   const daily = useMemo(() => (recipes ? pickDailySuggestion(recipes, today, offset) : null), [recipes, today, offset]);
   const seasonalCount = useMemo(() => (recipes ? dailySuggestionRecipes(recipes, today).length : 0), [recipes, today]);
   const searching = query.trim().length > 0;
-  const displayedRecipes = searching ? searchResults : categoryResults;
+  const discoveryPicks = useMemo(() => {
+    if (!recipes) return [];
+    return seededShuffle(recipes, seed).filter((recipe) => recipe.id !== daily?.id).slice(0, 10);
+  }, [recipes, seed, daily]);
+  const browseRecipes = useMemo(
+    () => (searching ? searchResults : seededShuffle(categoryResults, seed)),
+    [searching, searchResults, categoryResults, seed],
+  );
+  const displayedRecipes = browseRecipes.slice(0, visibleCount);
   const selectCategory = (nextCategoryId: string) => {
     setCategoryId(nextCategoryId);
     setQuery('');
   };
+  const reshuffle = () => {
+    setSeed(Math.floor(Math.random() * 1_000_000_000));
+  };
+  const scrollCarousel = (direction: -1 | 1) => {
+    const node = carouselRef.current;
+    if (!node) return;
+    node.scrollBy({ left: direction * Math.max(280, node.clientWidth * 0.75), behavior: 'smooth' });
+  };
+
+  useEffect(() => {
+    setVisibleCount(PAGE_SIZE);
+  }, [query, categoryId, seed]);
 
   return (
     <div className="page page-home">
@@ -122,6 +148,35 @@ export function HomePage() {
         </section>
       ) : null}
 
+      {!loading && !failed && !searching && discoveryPicks.length > 0 ? (
+        <section className="section discovery-section" aria-labelledby="discovery-heading">
+          <div className="section-head">
+            <div>
+              <h2 id="discovery-heading">Entdecken</h2>
+              <p className="section-note">Zufällige Auswahl aus der Rezeptsammlung – jedes Mal neu gemischt.</p>
+            </div>
+            <div className="button-row">
+              <button type="button" className="button button-small button-ghost" onClick={() => scrollCarousel(-1)} aria-label="Vorherige Rezepte">
+                ‹
+              </button>
+              <button type="button" className="button button-small button-ghost" onClick={() => scrollCarousel(1)} aria-label="Nächste Rezepte">
+                ›
+              </button>
+              <button type="button" className="button button-small button-ghost" onClick={reshuffle}>
+                Neu mischen
+              </button>
+            </div>
+          </div>
+          <div className="discovery-carousel" ref={carouselRef}>
+            {discoveryPicks.map((recipe) => (
+              <div className="discovery-slide" key={recipe.id}>
+                <RecipeCard recipe={recipe} />
+              </div>
+            ))}
+          </div>
+        </section>
+      ) : null}
+
       {!loading && !failed ? (
         <section className="section" aria-labelledby="recipe-list-heading">
           <nav className="category-filter" aria-label="Rezeptkategorien">
@@ -153,15 +208,35 @@ export function HomePage() {
             <h2 id="recipe-list-heading">
               {searching ? 'Suchergebnisse' : activeCategory ? activeCategory.label : 'Alle Rezepte'}
             </h2>
-            <span className="section-count">{displayedRecipes.length} Rezepte</span>
+            <div className="button-row">
+              <span className="section-count">{browseRecipes.length} Rezepte</span>
+              {!searching ? (
+                <button type="button" className="button button-small button-ghost" onClick={reshuffle}>
+                  Neu mischen
+                </button>
+              ) : null}
+            </div>
           </div>
           {!searching && activeCategory ? <p className="section-note">{activeCategory.description}</p> : null}
           {displayedRecipes.length > 0 ? (
-            <div className="recipe-grid">
-              {displayedRecipes.map((recipe) => (
-                <RecipeCard recipe={recipe} key={recipe.id} />
-              ))}
-            </div>
+            <>
+              <div className="recipe-grid">
+                {displayedRecipes.map((recipe) => (
+                  <RecipeCard recipe={recipe} key={recipe.id} />
+                ))}
+              </div>
+              {visibleCount < browseRecipes.length ? (
+                <div className="load-more-row">
+                  <button
+                    type="button"
+                    className="button button-ghost"
+                    onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
+                  >
+                    Weitere Rezepte anzeigen ({browseRecipes.length - visibleCount})
+                  </button>
+                </div>
+              ) : null}
+            </>
           ) : (
             <p className="empty-note">Keine passenden Rezepte gefunden. Versuche einen anderen Suchbegriff.</p>
           )}

@@ -188,6 +188,24 @@ function dateKey(date: Date): string {
   return `${year}-${month}-${day}`;
 }
 
+export function seededShuffle<T>(items: T[], seed: string | number): T[] {
+  const numericSeed = typeof seed === 'number' ? Math.floor(seed) : dateHash(seed);
+  let state = (numericSeed || 1) >>> 0;
+  const random = () => {
+    state = (state + 0x6d2b79f5) >>> 0;
+    let value = state;
+    value = Math.imul(value ^ (value >>> 15), value | 1);
+    value ^= value + Math.imul(value ^ (value >>> 7), value | 61);
+    return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+  };
+  const copy = [...items];
+  for (let index = copy.length - 1; index > 0; index -= 1) {
+    const target = Math.floor(random() * (index + 1));
+    [copy[index], copy[target]] = [copy[target], copy[index]];
+  }
+  return copy;
+}
+
 export function dailySuggestionRecipes(recipes: Recipe[], date: Date = new Date()): Recipe[] {
   const season = currentSeason(date);
   const eligible = recipes.filter((recipe) => recipe.seasons.includes('all') || recipe.seasons.includes(season));

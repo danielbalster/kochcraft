@@ -53,9 +53,17 @@ Cooking step fields: `id`, `phaseId`, `title`, `instruction`, optional `duration
 - `pickDailySuggestion()` combines a date key hash with an offset and indexes into the eligible list.
 - `HomePage` holds the offset state and increments it when the user requests another suggestion.
 
+## Discovery and Pagination
+
+- `seededShuffle(items, seed)` in `src/lib/recipes.ts` performs a deterministic Fisher-Yates shuffle with a seeded PRNG.
+- `HomePage` keeps a random numeric `seed` per visit; `seededShuffle` drives the discovery carousel (first ten recipes excluding the daily suggestion) and unfiltered/category browsing.
+- Search results bypass the shuffle and keep `searchRecipes()` order.
+- The grid shows `PAGE_SIZE` (twelve) recipes with a "Weitere Rezepte anzeigen" button; the count resets when query, category or seed changes. No infinite scrolling is used.
+- The discovery carousel uses horizontal scroll-snap slides with previous/next scroll buttons and a "Neu mischen" button; it is hidden while searching.
+
 ## Pages and Components
 
-- `HomePage` — hero, search field, category filters, daily suggestion card, results grid and loading/error notes.
+- `HomePage` — hero, search field, category filters, daily suggestion card, discovery carousel, shuffled paginated results grid, load-more button and loading/error notes.
 - `RecipeCard` — image, tags, title, description and metadata.
 - `RecipePage` — back link, media gallery, description, metadata, lead-time hint, portion stepper and numbered flow links.
 - `formatMinutes()` renders German duration labels; `ingredientAmountLabel()` renders scaled amounts for check-in and cooking.

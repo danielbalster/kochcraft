@@ -42,7 +42,7 @@ export function safeFileSlug(value: string): string {
 
 export function createEmptyRecipe(): Recipe {
   return {
-    id: '',
+    id: makeId('rezept'),
     title: '',
     description: '',
     images: [],
@@ -54,7 +54,7 @@ export function createEmptyRecipe(): Recipe {
     bufferMinutes: 5,
     ingredients: [],
     equipment: [],
-    phases: [{ id: 'kochen', name: 'Kochen', startMinute: 0, durationMinutes: 30 }],
+    phases: [{ id: makeId('phase'), name: 'Kochen', startMinute: 0, durationMinutes: 30 }],
     preparation: [],
     steps: [],
   };
@@ -82,6 +82,7 @@ export function createDraftFromRecipe(recipe: Recipe, source: RecipeDraft['sourc
 
 export function duplicateDraft(draft: RecipeDraft): RecipeDraft {
   const clonedRecipe = structuredClone(draft.recipe);
+  clonedRecipe.id = makeId('rezept');
   const id = makeId('draft');
   return {
     id,

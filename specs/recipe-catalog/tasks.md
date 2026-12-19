@@ -13,4 +13,7 @@
 - [x] Link recipe detail to all flow screens.
 - [x] Add category tags and home screen category filters with counts and descriptions.
 - [x] Add the bread baking section to the catalog.
+- [x] Add seeded shuffle helper and home discovery carousel with previous/next and reshuffle controls.
+- [x] Add shuffled browsing with finite batch loading and load-more button.
+- [x] Add tests for deterministic recipe shuffling.
 - [ ] Review and approve the recipe catalog feature with the user.

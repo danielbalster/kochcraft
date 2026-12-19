@@ -9,21 +9,21 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor, the Food Compiler and the expanded German recipe collection are implemented and build successfully. All features await user review and approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler and the expanded German recipe collection are implemented and build successfully. All features await user review and approval.
 
 ## Feature Status
 
 | Feature | Status | Approval | Notes |
 | --- | --- | --- | --- |
 | [App Shell](specs/app-shell/state.md) | implemented | pending user approval | PWA, themes, routing, IndexedDB, hosting |
-| [Recipe Catalog](specs/recipe-catalog/state.md) | implemented | pending user approval | Search, category filters, seasonal daily suggestion, detail |
+| [Recipe Catalog](specs/recipe-catalog/state.md) | implemented | pending user approval | Search, category filters, daily suggestion, discovery carousel, shuffled pagination, detail |
 | [Recipe Content](specs/recipe-content/state.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
 | [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | pending user approval | Scaled checklist, mandatory/optional, alternatives |
 | [Time Management](specs/time-management/state.md) | implemented | pending user approval | Summary cards, lead time, buffer, compact flow graph |
 | [Equipment Mode](specs/equipment-mode/state.md) | implemented | pending user approval | Generic catalog, mandatory pre-selection, appliance variants |
 | [Preparation Mode](specs/preparation-mode/state.md) | implemented | pending user approval | Relaxed advance-task checklist |
 | [Cooking Mode](specs/cooking-mode/state.md) | implemented | pending user approval | Step flow, timers, parallel timers, alerts, resume |
-| [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, structured forms, images, validation, export, import, compiler authoring |
+| [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, auto ids, local reference databases, merge/branch, machine interface, validation, export, compiler authoring |
 | [Install QR](specs/install-qr/state.md) | implemented | pending user approval | QR install page, native prompt, platform guidance, printable poster |
 | [Food Compiler](specs/food-compiler/state.md) | implemented | pending user approval | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring |
 | [Development Workflow](specs/development-workflow/state.md) | implemented | pending user approval | Skill, specs, approval gate, handover |
@@ -33,14 +33,16 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Live deployment at https://danielbalster.github.io/deepcuisine/ through GitHub Pages Actions.
 - Installable, offline-capable German PWA built with Vite, React and TypeScript.
 - Bright and dark theme with persisted preference.
-- Home screen with search, category filters with counts and descriptions, and season-based daily suggestion.
+- Home screen with search, category filters with counts and descriptions, season-based daily suggestion, randomized discovery carousel and shuffled, finite-paginated recipe browsing.
 - Expanded German recipe collection: Deutsche Klassiker, Italienische Evergreens, Französische Klassiker, Asiatische Küche, Indische Küche, Britische Küche, Griechische Küche, Baltische & Nordische Küche, each with at least 20 recipes in a 3/4 vegetarian and 1/4 fish or meat balance, plus a Brot backen section with twelve bread recipes.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
 - Food Compiler configurator on recipe pages with slots, presets, guidance and compiled recipe summary.
 - German seed compiler recipes with images: Pizza, Pasta, Bowl, Salat, Curry, Belegte Brote & Schnittchen, Sushi and Hefebrot Grundrezept (Brot backen), extended with cuisine-specific options and presets.
 - Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping, topping and baking.
 - Persisted compiler selections that compile into the existing check-in, time plan, equipment, preparation and cooking flow.
-- Recipe Editor at `/editor` with drafts, structured forms, compiler authoring, image handling, German validation, import and export.
+- Recipe Editor at `/editor` with drafts, structured forms, automatic ids, filterable catalog recipe picker, compiler authoring, image handling, German validation, import and export.
+- Browser-hosted reference databases in IndexedDB for ingredients, equipment, processing and units, seeded from static JSON, with ingredient knowledge fields, JSON export, merge import and branch-on-conflict seed updates.
+- Machine interface at `window.deepCuisine` for databases, catalog recipes, drafts, validation, merge and JSON exchange.
 - Ingredient check-in with scaled amounts, mandatory/optional tags and alternatives.
 - Time plan with total, lead, buffer, start-before-serving and compact concurrent flow graph.
 - Equipment selection with mandatory pre-ticking and appliance-specific step variants for kitchen machine with cooking function, air fryer, steamer, sous-vide unit and plancha; catalog uses generic names without brands.
@@ -61,7 +63,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Open Points Needing User Input
 
-- Review and approve the implemented features, including the expanded recipe content, the bread baking section, the install QR onboarding, the Recipe Editor and the Food Compiler.
+- Review and approve the implemented features, including the expanded recipe content, the bread baking section, the install QR onboarding, the Recipe Editor with local databases and machine interface, the new home discovery behavior and the Food Compiler.
 - Review the Food Compiler recipes, presets and bread compiler configuration.
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
 
@@ -70,7 +72,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 1. User reviews the implemented features and confirms approval or requests changes.
 2. Refine individual recipes, categories or presets based on user feedback.
 3. Replace generated recipe illustrations with photographs when available.
-4. Continue using the spec-driven-development skill for new features, changes and session close.
+4. Review the editor databases, the JSON merge/branch behavior and the `window.deepCuisine` machine interface.
+5. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 

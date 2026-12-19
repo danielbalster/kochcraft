@@ -28,14 +28,14 @@ A feature is final only after explicit user approval. Completed implementation i
 | Feature | Status | Approval | Summary |
 | --- | --- | --- | --- |
 | [app-shell](app-shell/spec.md) | implemented | pending user approval | Installable German PWA, themes, routing, persistence, hosting |
-| [recipe-catalog](recipe-catalog/spec.md) | implemented | pending user approval | Static recipes, search, categories, seasonal daily suggestion, detail |
+| [recipe-catalog](recipe-catalog/spec.md) | implemented | pending user approval | Static recipes, search, categories, daily suggestion, discovery carousel, shuffled pagination, detail |
 | [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
 | [ingredient-checkin](ingredient-checkin/spec.md) | implemented | pending user approval | Scaled ingredient checklist with tags and alternatives |
 | [time-management](time-management/spec.md) | implemented | pending user approval | Timing summary and compact concurrent flow graph |
 | [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection and appliance-aware step variants |
 | [preparation-mode](preparation-mode/spec.md) | implemented | pending user approval | Relaxed checklist for non-time-critical tasks |
 | [cooking-mode](cooking-mode/spec.md) | implemented | pending user approval | Step-by-step cooking with timers, alerts and resume |
-| [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app workspace with images, validation, export and compiler authoring |
+| [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app workspace, auto ids, local reference databases with merge/branch, machine interface, export and compiler authoring |
 | [install-qr](install-qr/spec.md) | implemented | pending user approval | QR install page, native prompt, platform guidance, printable poster |
 | [food-compiler](food-compiler/spec.md) | implemented | pending user approval | Configurable recipe slots, presets, guidance and compiled cooking flow |
 | [development-workflow](development-workflow/spec.md) | implemented | pending user approval | Spec-driven skill, approval gate and session handover |
@@ -48,6 +48,7 @@ A feature is final only after explicit user approval. Completed implementation i
 - Recipe catalog offers category browsing with a dedicated bread baking section.
 - Recipe content covers eight cuisine categories, a bread section, vegetarian/meat balance, replacement alternatives and generic appliance variants.
 - QR-based install onboarding, native install prompt handling and a print-ready poster are implemented.
-- Recipe editor is implemented, including Food Compiler authoring.
+- Recipe editor is implemented, including Food Compiler authoring, automatic ids, browser-hosted ingredient/equipment/processing/unit databases, JSON import/export with conflict branching, and the `window.deepCuisine` machine interface.
+- Home screen presents a randomized discovery carousel and shuffled, finite-paginated browsing.
 - Food Compiler is implemented with eight German seed compiler recipes, including a bread compiler.
 - See `HANDOVER.md` for current focus and next steps.

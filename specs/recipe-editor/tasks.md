@@ -14,4 +14,13 @@
 - [x] Build compiler section for slots, options, presets and guidance authoring.
 - [x] Add compiler validation rules and German messages.
 - [x] Add editor entry link to application navigation.
+- [x] Generate recipe, ingredient, phase, preparation, step and compiler ids automatically and remove editable id fields.
+- [x] Add IndexedDB store, seed data and merge/branch logic for ingredient, equipment, processing and unit databases.
+- [x] Build database manager for browsing, editing, filtering, adding and removing database entries.
+- [x] Add ingredient knowledge fields and ingredient database selection in recipe ingredients.
+- [x] Add unit and processing dropdowns with custom value support.
+- [x] Add filterable catalog recipe picker with name, category, tag and search button.
+- [x] Implement database JSON export, import and conflict branching merge.
+- [x] Implement machine interface at `window.deepCuisine` with documentation.
+- [x] Add tests for merge/branch behavior and seeded recipe shuffling.
 - [ ] Review and approve the recipe editor feature with the user.

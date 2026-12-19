@@ -65,3 +65,53 @@ As the recipe owner, I want the editor in German so that content creation matche
 Acceptance criteria:
 - Labels, buttons, hints and validation messages are German.
 - The editor supports bright and dark themes and offline use.
+
+## US-8: Work with automatic ids
+
+As the recipe owner, I want the editor to generate ids so that I never have to invent or repair identifiers.
+
+Acceptance criteria:
+- New recipes and new ingredients, phases, preparation tasks, steps, slots, options, presets and guidance receive generated ids.
+- No editable id fields are shown; the recipe id is read-only.
+- Duplicating a draft assigns a new recipe id.
+- Validation and export continue to work with generated ids.
+
+## US-9: Maintain reference databases
+
+As the recipe owner, I want browser-hosted ingredient, equipment, processing and unit databases so that I can reuse structured knowledge while authoring recipes.
+
+Acceptance criteria:
+- I can switch to a databases view with tabs for ingredients, equipment, processing and units.
+- Ingredient entries include preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies and background fields.
+- I can add, edit, filter and remove entries; ids are generated automatically.
+- Selecting an ingredient from the database fills recipe ingredient name and default unit and shows its knowledge details.
+- Common units and processing steps are available via dropdowns, with custom entry alternatives.
+
+## US-10: Import, export and merge databases
+
+As the recipe owner, I want to move the database as JSON and merge new app database versions so that my local edits survive updates.
+
+Acceptance criteria:
+- Export downloads one JSON document containing all four collections.
+- Import merges into the local database and reports added, updated and branched counts.
+- Conflicting ids keep the local entry and add the incoming entry as a branched variant.
+- A new app seed version is merged on load using the same branch-on-conflict rule.
+
+## US-11: Find catalog recipes quickly
+
+As the recipe owner, I want to filter catalog recipes by name, category and tag and trigger a search so that I can find a base recipe in a large collection.
+
+Acceptance criteria:
+- The picker offers a name field, category select, tag select and search button.
+- Results show matching recipes with title and category.
+- Selecting a result loads it into a new draft.
+
+## US-12: Use the machine interface
+
+As an AI agent, I want a direct browser interface to databases and drafts so that I can read, change and export recipe data programmatically.
+
+Acceptance criteria:
+- `window.deepCuisine` exposes database, recipes, drafts and validation methods.
+- `window.deepCuisine.help()` lists the available methods and exchange format.
+- Changes persist to IndexedDB and refresh an open editor.
+- The machine-interface reference documents the API and JSON format.

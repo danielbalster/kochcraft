@@ -1,5 +1,14 @@
 import { makeId } from '../lib/recipeEditor';
-import type { CompilerConfig, CompilerOption, CompilerPreset, CompilerSlot, EquipmentItem, Recipe } from '../lib/types';
+import type {
+  CompilerConfig,
+  CompilerOption,
+  CompilerPreset,
+  CompilerSlot,
+  EquipmentItem,
+  Recipe,
+  StoredIngredient,
+  StoredProcessingItem,
+} from '../lib/types';
 import {
   EquipmentPicker,
   IdCheckboxPicker,
@@ -12,10 +21,16 @@ import {
 export function CompilerEditor({
   recipe,
   catalog,
+  ingredientCatalog = [],
+  units = [],
+  processing = [],
   onChange,
 }: {
   recipe: Recipe;
   catalog: EquipmentItem[];
+  ingredientCatalog?: StoredIngredient[];
+  units?: string[];
+  processing?: StoredProcessingItem[];
   onChange: (next: Recipe) => void;
 }) {
   if (!recipe.compiler) {
@@ -174,10 +189,6 @@ export function CompilerEditor({
                 </div>
                 <div className="form-grid form-grid-compact">
                   <label className="field">
-                    <span>ID</span>
-                    <input className="input" value={slot.id} onChange={(e) => updateSlot(slotIndex, { id: e.target.value })} />
-                  </label>
-                  <label className="field">
                     <span>Name</span>
                     <input className="input" value={slot.name} onChange={(e) => updateSlot(slotIndex, { name: e.target.value })} />
                   </label>
@@ -317,14 +328,6 @@ export function CompilerEditor({
                         </div>
                         <div className="form-grid form-grid-compact">
                           <label className="field">
-                            <span>ID</span>
-                            <input
-                              className="input"
-                              value={option.id}
-                              onChange={(e) => updateOption(slotIndex, optionIndex, { id: e.target.value })}
-                            />
-                          </label>
-                          <label className="field">
                             <span>Name</span>
                             <input
                               className="input"
@@ -359,6 +362,8 @@ export function CompilerEditor({
                             onChange={(ingredients) =>
                               updateOption(slotIndex, optionIndex, { ingredients: ingredients.length ? ingredients : undefined })
                             }
+                            ingredientCatalog={ingredientCatalog}
+                            units={units}
                           />
                         </details>
 
@@ -407,6 +412,7 @@ export function CompilerEditor({
                             phases={combinedPhases}
                             ingredients={stepIngredientOptions}
                             catalog={catalog}
+                            processing={processing}
                             anchors={anchorOptions}
                           />
                         </details>
@@ -468,10 +474,6 @@ export function CompilerEditor({
                 </button>
               </div>
               <div className="form-grid form-grid-compact">
-                <label className="field">
-                  <span>ID</span>
-                  <input className="input" value={preset.id} onChange={(e) => updatePreset(index, { id: e.target.value })} />
-                </label>
                 <label className="field">
                   <span>Name</span>
                   <input className="input" value={preset.name} onChange={(e) => updatePreset(index, { name: e.target.value })} />
@@ -539,10 +541,6 @@ export function CompilerEditor({
           {(config.guidance ?? []).map((entry, index) => (
             <div className="editor-row-card" key={index}>
               <div className="form-grid form-grid-compact">
-                <label className="field">
-                  <span>ID</span>
-                  <input className="input" value={entry.id} onChange={(e) => updateGuidance(index, { id: e.target.value })} />
-                </label>
                 <label className="field">
                   <span>Titel</span>
                   <input className="input" value={entry.title} onChange={(e) => updateGuidance(index, { title: e.target.value })} />

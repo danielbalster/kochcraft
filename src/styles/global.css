@@ -2363,6 +2363,8 @@ ol {
   display: flex;
   flex-direction: column;
   gap: 14px;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
 }
 
 .editor-sidebar-card {
@@ -2850,9 +2852,198 @@ ol {
 
   .editor-sidebar {
     position: static;
+    max-height: none;
+    overflow: visible;
   }
 
   .editor-inline-row {
     grid-template-columns: 1fr;
+  }
+}
+
+/* Discovery carousel */
+.discovery-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.discovery-carousel {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 4px 2px 12px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.discovery-slide {
+  flex: 0 0 min(280px, 78vw);
+  scroll-snap-align: start;
+  display: flex;
+}
+
+.discovery-slide .recipe-card {
+  width: 100%;
+}
+
+.load-more-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Editor view tabs and catalog picker */
+.editor-view-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.catalog-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px dashed var(--border);
+  padding-top: 10px;
+}
+
+.catalog-picker-filters {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.catalog-picker-filters .button {
+  justify-self: start;
+}
+
+.catalog-picker-results {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.catalog-picker-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  cursor: pointer;
+}
+
+.catalog-picker-item:hover {
+  border-color: color-mix(in srgb, var(--primary) 45%, var(--border));
+  background: color-mix(in srgb, var(--primary) 6%, var(--surface));
+}
+
+.editor-facts {
+  display: grid;
+  grid-template-columns: minmax(110px, auto) minmax(0, 1fr);
+  gap: 4px 12px;
+  margin: 0;
+  font-size: 0.82rem;
+}
+
+.editor-facts dt {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.editor-facts dd {
+  margin: 0;
+}
+
+.field .editor-inline-row,
+.editor-inline-row .editor-inline-row {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+/* Database manager */
+.database-manager {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.database-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.database-layout {
+  display: grid;
+  grid-template-columns: minmax(200px, 270px) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.database-list-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.database-list-column .editor-subhead .input {
+  flex: 1;
+  min-width: 0;
+}
+
+.database-item-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 520px;
+  overflow-y: auto;
+  padding-right: 2px;
+}
+
+.database-item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  cursor: pointer;
+}
+
+.database-item:hover {
+  border-color: color-mix(in srgb, var(--primary) 40%, var(--border));
+}
+
+.database-item-active {
+  border-color: color-mix(in srgb, var(--primary) 55%, var(--border));
+  background: color-mix(in srgb, var(--primary) 8%, var(--surface));
+}
+
+.database-edit-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+@media (max-width: 820px) {
+  .database-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .database-item-list {
+    max-height: 260px;
   }
 }

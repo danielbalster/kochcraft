@@ -28,13 +28,36 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 
 ## Editor Workspace
 
-- Route `/editor` renders a draft list and an editor panel in `src/pages/EditorPage.tsx`.
-- Draft list actions: create, open, duplicate, delete, load catalog recipe and import JSON.
+- Route `/editor` renders a draft list and an editor panel in `src/pages/EditorPage.tsx`, with a view switch between recipes and databases.
+- Draft list actions: create, open, duplicate, delete, import JSON and pick a catalog recipe through `CatalogRecipePicker`.
+- Catalog recipe picker filters by name, category and tag; the search button applies the filters and selecting a result loads the recipe into a draft.
 - Editor panel sections: basics, media, ingredients, equipment, phases, preparation, steps, variants, compiler and validation summary.
-- Shared form components live in `src/components/RecipeEditorForms.tsx`; compiler authoring lives in `src/components/CompilerEditor.tsx`.
+- Shared form components live in `src/components/RecipeEditorForms.tsx`; compiler authoring lives in `src/components/CompilerEditor.tsx`; database management lives in `src/components/DatabaseManager.tsx`.
 - Draft helpers live in `src/lib/recipeEditor.ts`; validation lives in `src/lib/recipeValidation.ts`.
 - `listRecipeDrafts` and `deleteRecipeDraft` extend `src/lib/db.ts` for the draft workspace.
 - Autosave persists all changed drafts through an effect watching the draft list.
+- Recipe, ingredient, phase, preparation, step, compiler slot, option, preset and guidance ids are generated automatically; no editable id inputs are rendered.
+- Ingredient editing selects from the ingredient database, fills name and default unit, and displays knowledge fields.
+- Units use `UnitField` with the database unit list and a custom option; step ingredient processing uses `ProcessingField` with the processing database and a custom option.
+
+## Reference Databases
+
+- `src/lib/editorDatabase.ts` defines the stored model and merge logic.
+- IndexedDB database `deepcuisine` (version 2) adds an `editorDatabase` object store holding the full database document under key `main`.
+- Seed files live under `public/data/editor/`: `version.json`, `ingredients.json`, `processing.json` and `units.json`; equipment seeds from `public/data/equipment.json`.
+- Each stored item carries metadata `updatedAt`, `origin` (`seed`, `local`, `import`, `branch`), `modified` and optional `branchedFrom`.
+- `ensureEditorDatabase()` creates the database from the seed on first run and merges a new seed version when `seedVersion` or `schemaVersion` changes.
+- `mergeEditorDatabases(local, incoming, seedMode)` compares item signatures without metadata. Unmodified seed items update in seed mode; same-id conflicts keep the local item and add the incoming item with id `<id>-variante-<n>`, `branchedFrom` and a variant suffix in the name or label.
+- Database export uses format `deep-cuisine-editor-database` with `schemaVersion`, `seedVersion`, `exportedAt` and the four collections. Import parses this document and merges it with branch-on-conflict.
+- Ingredient entries store `preparation`, `storage`, `stock`, `freshness`, `cooling`, `nutrition`, `allergies`, `background`, `category`, `defaultUnit` and `tags`.
+- Recipe ingredients store an optional `catalogId` referencing an ingredient database entry.
+
+## Machine Interface
+
+- `src/lib/machineInterface.ts` installs `window.deepCuisine` at startup and documents its methods through `help()`.
+- API groups: `database` (get, exportJson, importJson, merge, list, upsert, remove), `recipes` (list with search/category/tag filters, get), `drafts` (list, get, save, create, delete, exportJson) and `validate`.
+- Mutating calls persist to IndexedDB and dispatch `deepcuisine:database-changed` or `deepcuisine:drafts-changed`; the editor reloads its state on these events.
+- The machine-interface contract is documented in `specs/recipe-editor/machine-interface.md`.
 
 ## Compiler Section
 

@@ -10,6 +10,7 @@ The recipe catalog provides the recipe database, search and seasonal discovery t
 - Show a clear recipe introduction with images, description, timing and portion selection before the flow begins.
 - Let users browse recipes by cuisine category, including a dedicated bread baking section.
 - Keep recipe data and media static so the app needs no backend.
+- Offer a varied home page with a randomized discovery carousel and shuffled, paginated browsing instead of listing all recipes in one fixed order.
 
 ## Scope
 
@@ -31,7 +32,7 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 - The home screen offers a search field for recipe names, descriptions, tags, ingredients and ingredient alternatives.
 - Search ignores letter case and accents and matches all query terms.
 - Results update as the user types and appear as recipe cards.
-- An empty query shows the full recipe collection.
+- An empty query shows the shuffled, paginated collection and the discovery carousel.
 
 ### Categories
 
@@ -46,6 +47,14 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 - All-year recipes are eligible in every season.
 - Selection is deterministic for the current date, so reloading the app shows the same suggestion.
 - A button offers another suggestion from the eligible set.
+
+### Home discovery and browsing
+
+- The home screen shows a discovery carousel with a random selection of recipes, with previous/next controls and a reshuffle action.
+- The recipe grid shows the selected category or search results in batches with a finite "load more" action instead of infinite scrolling.
+- Unfiltered and category browsing use a seeded shuffle so the default order changes on reload and on reshuffle.
+- Search results keep their token-search order so relevant matches stay together.
+- The discovery carousel is hidden while a search is active.
 
 ### Recipe cards
 
@@ -62,6 +71,7 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 ## Success Criteria
 
 - Searching for a recipe or ingredient finds matching recipes and shows live results.
+- The home page shows a random discovery carousel and shuffled, paginated recipe browsing with a reshuffle action.
 - Category filters show the expected recipes and counts, including the bread baking section.
 - The daily suggestion matches the current season and stays stable during a day.
 - Requesting another suggestion cycles through other seasonal recipes.

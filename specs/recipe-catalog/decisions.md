@@ -63,3 +63,11 @@ Status: Accepted
 Decision: Store the category as the first recipe tag and map known tags to filterable sections on the home screen, with uncategorized recipes grouped under Weitere Rezepte.
 
 Consequences: No schema change is needed, recipes remain searchable and editable, and new sections appear automatically when tagged.
+
+## D-009: Discovery carousel and shuffled finite pagination
+
+Status: Accepted
+
+Decision: Present a randomized discovery carousel and a seeded-shuffle recipe grid loaded in finite batches of twelve with a load-more button and reshuffle action; avoid infinite scrolling.
+
+Consequences: The home page does not dump every recipe in the same order on every visit, users keep control over loading more, and search results remain in relevance order.

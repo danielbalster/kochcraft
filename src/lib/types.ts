@@ -3,6 +3,7 @@ export type SeasonTag = Season | 'all';
 
 export interface Ingredient {
   id: string;
+  catalogId?: string;
   name: string;
   amount?: number;
   unit?: string;
@@ -20,10 +21,76 @@ export interface EquipmentItem {
   id: string;
   name: string;
   category: string;
+  description?: string;
+  usage?: string;
+  notes?: string;
 }
 
 export interface EquipmentCatalog {
   equipment: EquipmentItem[];
+}
+
+export interface IngredientCatalogItem {
+  id: string;
+  name: string;
+  category?: string;
+  defaultUnit?: string;
+  preparation?: string;
+  storage?: string;
+  stock?: string;
+  freshness?: string;
+  cooling?: string;
+  nutrition?: string;
+  allergies?: string;
+  background?: string;
+  tags?: string[];
+}
+
+export interface ProcessingItem {
+  id: string;
+  name: string;
+  category?: string;
+  description?: string;
+  note?: string;
+}
+
+export interface UnitItem {
+  id: string;
+  label: string;
+}
+
+export type EditorCollection = 'ingredients' | 'equipment' | 'processing' | 'units';
+
+export type DatabaseItemOrigin = 'seed' | 'local' | 'import' | 'branch';
+
+export interface DatabaseItemMeta {
+  updatedAt: number;
+  origin: DatabaseItemOrigin;
+  modified?: boolean;
+  branchedFrom?: string;
+}
+
+export type StoredIngredient = IngredientCatalogItem & DatabaseItemMeta;
+export type StoredEquipmentItem = EquipmentItem & DatabaseItemMeta;
+export type StoredProcessingItem = ProcessingItem & DatabaseItemMeta;
+export type StoredUnitItem = UnitItem & DatabaseItemMeta;
+
+export interface MergeSummary {
+  added: number;
+  updated: number;
+  unchanged: number;
+  branched: string[];
+}
+
+export interface EditorDatabase {
+  schemaVersion: number;
+  seedVersion: string;
+  updatedAt: number;
+  lastMerge?: MergeSummary;
+  ingredients: StoredIngredient[];
+  equipment: StoredEquipmentItem[];
+  processing: StoredProcessingItem[];
+  units: StoredUnitItem[];
 }
 
 export interface PreparationTask {

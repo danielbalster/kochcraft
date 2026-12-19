@@ -9,7 +9,11 @@ import type {
   PreparationTask,
   RecipeEquipment,
   StepVariant,
+  StoredIngredient,
+  StoredProcessingItem,
 } from '../lib/types';
+
+const CUSTOM_OPTION = '__custom__';
 
 export function CommaListField({
   value,
@@ -45,6 +49,122 @@ export function CommaListField({
         onChange(parsed);
       }}
     />
+  );
+}
+
+export function UnitField({
+  value,
+  units,
+  onChange,
+}: {
+  value: string | undefined;
+  units: string[];
+  onChange: (next: string | undefined) => void;
+}) {
+  const current = value ?? '';
+  const isCustomValue = current !== '' && !units.includes(current);
+  const [customMode, setCustomMode] = useState(isCustomValue);
+  if (!customMode && !isCustomValue) {
+    return (
+      <select
+        className="select"
+        value={current}
+        onChange={(event) => {
+          if (event.target.value === CUSTOM_OPTION) {
+            onChange(undefined);
+            setCustomMode(true);
+            return;
+          }
+          onChange(event.target.value || undefined);
+        }}
+      >
+        <option value="">– keine Einheit –</option>
+        {units.map((unit) => (
+          <option key={unit} value={unit}>
+            {unit}
+          </option>
+        ))}
+        <option value={CUSTOM_OPTION}>Benutzerdefiniert …</option>
+      </select>
+    );
+  }
+  return (
+    <div className="editor-inline-row">
+      <input
+        className="input"
+        placeholder="Eigene Einheit"
+        value={current}
+        onChange={(event) => onChange(event.target.value || undefined)}
+      />
+      <button
+        type="button"
+        className="button button-small button-ghost"
+        onClick={() => {
+          if (current && !units.includes(current)) onChange(undefined);
+          setCustomMode(false);
+        }}
+      >
+        Aus Liste
+      </button>
+    </div>
+  );
+}
+
+export function ProcessingField({
+  value,
+  options,
+  onChange,
+}: {
+  value: string | undefined;
+  options: string[];
+  onChange: (next: string | undefined) => void;
+}) {
+  const current = value ?? '';
+  const isCustomValue = current !== '' && !options.includes(current);
+  const [customMode, setCustomMode] = useState(isCustomValue);
+  if (!customMode && !isCustomValue) {
+    return (
+      <select
+        className="select"
+        value={current}
+        onChange={(event) => {
+          if (event.target.value === CUSTOM_OPTION) {
+            onChange(undefined);
+            setCustomMode(true);
+            return;
+          }
+          onChange(event.target.value || undefined);
+        }}
+      >
+        <option value="">– keine Verarbeitung –</option>
+        {options.map((option) => (
+          <option key={option} value={option}>
+            {option}
+          </option>
+        ))}
+        <option value={CUSTOM_OPTION}>Benutzerdefiniert …</option>
+      </select>
+    );
+  }
+  return (
+    <div className="editor-inline-row">
+      <input
+        className="input"
+        placeholder="Eigene Verarbeitung"
+        value={current}
+        onChange={(event) => onChange(event.target.value || undefined)}
+      />
+      <button
+        type="button"
+        className="button button-small button-ghost"
+        onClick={() => {
+          if (current && !options.includes(current)) onChange(undefined);
+          setCustomMode(false);
+        }}
+      >
+        Aus Liste
+      </button>
+    </div>
   );
 }
 
@@ -84,9 +204,16 @@ export function IdCheckboxPicker({
 type IngredientEditorProps = {
   ingredients: Ingredient[];
   onChange: (next: Ingredient[]) => void;
+  ingredientCatalog?: StoredIngredient[];
+  units?: string[];
 };
 
-export function IngredientListEditor({ ingredients, onChange }: IngredientEditorProps) {
+export function IngredientListEditor({
+  ingredients,
+  onChange,
+  ingredientCatalog = [],
+  units = [],
+}: IngredientEditorProps) {
   const update = (index: number, patch: Partial<Ingredient>) => {
     onChange(ingredients.map((item, itemIndex) => (itemIndex === index ? { ...item, ...patch } : item)));
   };
@@ -96,6 +223,21 @@ export function IngredientListEditor({ ingredients, onChange }: IngredientEditor
       ...ingredients,
       { id: makeId('zutat'), name: '', mandatory: true },
     ]);
+  const catalogById = new Map(ingredientCatalog.map((item) => [item.id, item]));
+  const selectCatalog = (index: number, catalogId: string) => {
+    if (!catalogId) {
+      update(index, { catalogId: undefined });
+      return;
+    }
+    const entry = catalogById.get(catalogId);
+    if (!entry) return;
+    const ingredient = ingredients[index];
+    update(index, {
+      catalogId: entry.id,
+      name: entry.name,
+      unit: ingredient.unit || entry.defaultUnit,
+    });
+  };
   return (
     <div className="editor-subsection">
       <div className="editor-subhead">
@@ -106,58 +248,126 @@ export function IngredientListEditor({ ingredients, onChange }: IngredientEditor
       </div>
       {ingredients.length === 0 ? <p className="fine-print">Noch keine Zutaten.</p> : null}
       <div className="editor-list">
-        {ingredients.map((ingredient, index) => (
-          <div className="editor-row-card" key={index}>
-            <div className="form-grid form-grid-compact">
-              <label className="field">
-                <span>ID</span>
-                <input className="input" value={ingredient.id} onChange={(e) => update(index, { id: e.target.value })} />
-              </label>
-              <label className="field">
-                <span>Name</span>
-                <input className="input" value={ingredient.name} onChange={(e) => update(index, { name: e.target.value })} />
-              </label>
-              <label className="field">
-                <span>Menge</span>
-                <input
-                  className="input"
-                  type="number"
-                  step="any"
-                  value={ingredient.amount ?? ''}
-                  onChange={(e) =>
-                    update(index, { amount: e.target.value === '' ? undefined : Number(e.target.value) })
-                  }
-                />
-              </label>
-              <label className="field">
-                <span>Einheit</span>
-                <input className="input" value={ingredient.unit ?? ''} onChange={(e) => update(index, { unit: e.target.value })} />
-              </label>
-              <label className="field field-wide">
-                <span>Alternative (Komma-getrennt)</span>
-                <CommaListField
-                  value={ingredient.alternatives ?? []}
-                  onChange={(alternatives) => update(index, { alternatives: alternatives.length ? alternatives : undefined })}
-                />
-              </label>
-              <label className="field field-wide">
-                <span>Hinweis</span>
-                <input className="input" value={ingredient.note ?? ''} onChange={(e) => update(index, { note: e.target.value })} />
-              </label>
-              <label className="checkbox-inline">
-                <input
-                  type="checkbox"
-                  checked={ingredient.mandatory}
-                  onChange={(e) => update(index, { mandatory: e.target.checked })}
-                />
-                <span>Pflichtzutat</span>
-              </label>
-              <button type="button" className="button button-small button-ghost editor-remove" onClick={() => remove(index)}>
-                Entfernen
-              </button>
+        {ingredients.map((ingredient, index) => {
+          const catalogEntry = ingredient.catalogId ? catalogById.get(ingredient.catalogId) : undefined;
+          return (
+            <div className="editor-row-card" key={ingredient.id}>
+              <div className="form-grid form-grid-compact">
+                <label className="field field-wide">
+                  <span>Aus der Zutaten-Datenbank</span>
+                  <select
+                    className="select"
+                    value={ingredient.catalogId ?? ''}
+                    onChange={(event) => selectCatalog(index, event.target.value)}
+                  >
+                    <option value="">– eigene Zutat –</option>
+                    {ingredientCatalog.map((entry) => (
+                      <option key={entry.id} value={entry.id}>
+                        {entry.name}
+                        {entry.category ? ` · ${entry.category}` : ''}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className="field">
+                  <span>Name</span>
+                  <input className="input" value={ingredient.name} onChange={(e) => update(index, { name: e.target.value })} />
+                </label>
+                <label className="field">
+                  <span>Menge</span>
+                  <input
+                    className="input"
+                    type="number"
+                    step="any"
+                    value={ingredient.amount ?? ''}
+                    onChange={(e) =>
+                      update(index, { amount: e.target.value === '' ? undefined : Number(e.target.value) })
+                    }
+                  />
+                </label>
+                <label className="field">
+                  <span>Einheit</span>
+                  <UnitField
+                    value={ingredient.unit}
+                    units={units}
+                    onChange={(unit) => update(index, { unit })}
+                  />
+                </label>
+                <label className="field field-wide">
+                  <span>Alternative (Komma-getrennt)</span>
+                  <CommaListField
+                    value={ingredient.alternatives ?? []}
+                    onChange={(alternatives) => update(index, { alternatives: alternatives.length ? alternatives : undefined })}
+                  />
+                </label>
+                <label className="field field-wide">
+                  <span>Hinweis</span>
+                  <input className="input" value={ingredient.note ?? ''} onChange={(e) => update(index, { note: e.target.value })} />
+                </label>
+                <label className="checkbox-inline">
+                  <input
+                    type="checkbox"
+                    checked={ingredient.mandatory}
+                    onChange={(e) => update(index, { mandatory: e.target.checked })}
+                  />
+                  <span>Pflichtzutat</span>
+                </label>
+                <button type="button" className="button button-small button-ghost editor-remove" onClick={() => remove(index)}>
+                  Entfernen
+                </button>
+              </div>
+              {catalogEntry ? (
+                <details className="editor-details">
+                  <summary>Datenbankwissen zu {catalogEntry.name}</summary>
+                  <dl className="editor-facts">
+                    {catalogEntry.category ? (
+                      <>
+                        <dt>Kategorie</dt>
+                        <dd>{catalogEntry.category}</dd>
+                      </>
+                    ) : null}
+                    {catalogEntry.preparation ? (
+                      <>
+                        <dt>Zubereitung</dt>
+                        <dd>{catalogEntry.preparation}</dd>
+                      </>
+                    ) : null}
+                    {catalogEntry.storage ? (
+                      <>
+                        <dt>Lagerung</dt>
+                        <dd>{catalogEntry.storage}</dd>
+                      </>
+                    ) : null}
+                    {catalogEntry.freshness ? (
+                      <>
+                        <dt>Frische &amp; Haltbarkeit</dt>
+                        <dd>{catalogEntry.freshness}</dd>
+                      </>
+                    ) : null}
+                    {catalogEntry.cooling ? (
+                      <>
+                        <dt>Kühlung</dt>
+                        <dd>{catalogEntry.cooling}</dd>
+                      </>
+                    ) : null}
+                    {catalogEntry.allergies ? (
+                      <>
+                        <dt>Allergene</dt>
+                        <dd>{catalogEntry.allergies}</dd>
+                      </>
+                    ) : null}
+                    {catalogEntry.background ? (
+                      <>
+                        <dt>Hintergrund</dt>
+                        <dd>{catalogEntry.background}</dd>
+                      </>
+                    ) : null}
+                  </dl>
+                </details>
+              ) : null}
             </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
     </div>
   );
@@ -257,10 +467,6 @@ export function PhaseListEditor({
           <div className="editor-row-card" key={index}>
             <div className="form-grid form-grid-compact">
               <label className="field">
-                <span>ID</span>
-                <input className="input" value={phase.id} onChange={(e) => update(index, { id: e.target.value })} />
-              </label>
-              <label className="field">
                 <span>Name</span>
                 <input className="input" value={phase.name} onChange={(e) => update(index, { name: e.target.value })} />
               </label>
@@ -335,10 +541,6 @@ export function PreparationListEditor({
           <div className="editor-row-card" key={index}>
             <div className="form-grid form-grid-compact">
               <label className="field">
-                <span>ID</span>
-                <input className="input" value={task.id} onChange={(e) => update(index, { id: e.target.value })} />
-              </label>
-              <label className="field">
                 <span>Titel</span>
                 <input className="input" value={task.title} onChange={(e) => update(index, { title: e.target.value })} />
               </label>
@@ -403,6 +605,7 @@ export function StepListEditor({
   phases,
   ingredients,
   catalog,
+  processing = [],
   anchors,
 }: {
   steps: CompilerOptionStep[];
@@ -410,6 +613,7 @@ export function StepListEditor({
   phases: Phase[];
   ingredients: { id: string; name: string }[];
   catalog: EquipmentItem[];
+  processing?: StoredProcessingItem[];
   anchors?: { id: string; title: string }[];
 }) {
   const update = (index: number, patch: Partial<CompilerOptionStep>) =>
@@ -435,6 +639,7 @@ export function StepListEditor({
 
   const ingredientOptions = ingredients.map((ingredient) => ({ id: ingredient.id, label: `${ingredient.name || ingredient.id}` }));
   const equipmentOptions = catalog.map((item) => ({ id: item.id, label: item.name }));
+  const processingOptions = processing.map((item) => item.name);
 
   return (
     <div className="editor-subsection">
@@ -508,10 +713,6 @@ export function StepListEditor({
                 </div>
               </div>
               <div className="form-grid form-grid-compact">
-                <label className="field">
-                  <span>ID</span>
-                  <input className="input" value={step.id} onChange={(e) => update(index, { id: e.target.value })} />
-                </label>
                 <label className="field">
                   <span>Phase</span>
                   <select className="select" value={step.phaseId} onChange={(e) => update(index, { phaseId: e.target.value })}>
@@ -605,11 +806,10 @@ export function StepListEditor({
                           </option>
                         ))}
                       </select>
-                      <input
-                        className="input"
-                        placeholder="Form, z. B. fein gehackt"
-                        value={use.form ?? ''}
-                        onChange={(e) => updateUse(useIndex, { form: e.target.value })}
+                      <ProcessingField
+                        value={use.form}
+                        options={processingOptions}
+                        onChange={(form) => updateUse(useIndex, { form })}
                       />
                       <button type="button" className="button button-small button-ghost" onClick={() => removeUse(useIndex)}>
                         Entfernen

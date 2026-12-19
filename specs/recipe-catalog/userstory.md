@@ -40,6 +40,17 @@ Acceptance criteria:
 - A dedicated `Brot backen` section lists bread recipes.
 - Searching across the whole collection still works from any category.
 
+## US-6: Discover recipes without a fixed long list
+
+As a home cook, I want the home page to suggest varied recipes instead of one long fixed list so that I see something new.
+
+Acceptance criteria:
+- The home screen shows a discovery carousel with a random selection and previous/next controls.
+- A reshuffle button changes the selection and the order of the browse grid.
+- The browse grid shows recipes in finite batches with a load-more button, not infinite scrolling.
+- Search results stay in search order.
+- The discovery carousel is hidden while searching.
+
 ## US-4: Work with German content
 
 As a German-speaking home cook, I want the interface and recipe content in German so that the app reads naturally.
