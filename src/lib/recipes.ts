@@ -1,0 +1,236 @@
+import type {
+  CookingStep,
+  EquipmentCatalog,
+  EquipmentItem,
+  Ingredient,
+  Phase,
+  Recipe,
+  RecipeIndex,
+  ResolvedStep,
+  Season,
+  SeasonTag,
+} from './types';
+
+const baseUrl = import.meta.env.BASE_URL;
+
+export function assetUrl(path: string): string {
+  if (/^(https?:|data:|blob:)/.test(path)) return path;
+  return `${baseUrl}${path.replace(/^\/+/, '')}`;
+}
+
+async function fetchJson<T>(path: string): Promise<T> {
+  const response = await fetch(assetUrl(path));
+  if (!response.ok) {
+    throw new Error(`Request failed: ${path}`);
+  }
+  return (await response.json()) as T;
+}
+
+let recipesPromise: Promise<Recipe[]> | null = null;
+let equipmentPromise: Promise<EquipmentItem[]> | null = null;
+
+export function loadRecipes(): Promise<Recipe[]> {
+  if (!recipesPromise) {
+    recipesPromise = fetchJson<RecipeIndex>('data/recipes/index.json').then((index) =>
+      Promise.all(index.recipes.map((file) => fetchJson<Recipe>(`data/recipes/${file}`))),
+    );
+  }
+  return recipesPromise;
+}
+
+export function loadEquipment(): Promise<EquipmentItem[]> {
+  if (!equipmentPromise) {
+    equipmentPromise = fetchJson<EquipmentCatalog>('data/equipment.json').then((catalog) => catalog.equipment);
+  }
+  return equipmentPromise;
+}
+
+export function normalizeText(value: string): string {
+  return value
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
+export function searchRecipes(recipes: Recipe[], query: string): Recipe[] {
+  const tokens = normalizeText(query).split(/\s+/).filter(Boolean);
+  if (tokens.length === 0) return recipes;
+  return recipes.filter((recipe) => {
+    const haystack = normalizeText(
+      [
+        recipe.title,
+        recipe.description,
+        ...recipe.tags,
+        ...recipe.ingredients.map((ingredient) => `${ingredient.name} ${(ingredient.alternatives ?? []).join(' ')}`),
+      ].join(' '),
+    );
+    return tokens.every((token) => haystack.includes(token));
+  });
+}
+
+export function currentSeason(date: Date = new Date()): Season {
+  const month = date.getMonth();
+  if (month >= 2 && month <= 4) return 'spring';
+  if (month >= 5 && month <= 7) return 'summer';
+  if (month >= 8 && month <= 10) return 'autumn';
+  return 'winter';
+}
+
+export function seasonLabel(season: SeasonTag): string {
+  switch (season) {
+    case 'spring':
+      return 'Frühling';
+    case 'summer':
+      return 'Sommer';
+    case 'autumn':
+      return 'Herbst';
+    case 'winter':
+      return 'Winter';
+    default:
+      return 'Ganzjährig';
+  }
+}
+
+export function recipeSeasonsLabel(recipe: Recipe): string {
+  if (recipe.seasons.includes('all')) return 'Ganzjährig';
+  return recipe.seasons.map(seasonLabel).join(', ');
+}
+
+function dateHash(value: string): number {
+  let hash = 0;
+  for (let i = 0; i < value.length; i += 1) {
+    hash = (hash * 31 + value.charCodeAt(i)) >>> 0;
+  }
+  return hash;
+}
+
+function dateKey(date: Date): string {
+  const year = date.getFullYear();
+  const month = `${date.getMonth() + 1}`.padStart(2, '0');
+  const day = `${date.getDate()}`.padStart(2, '0');
+  return `${year}-${month}-${day}`;
+}
+
+export function dailySuggestionRecipes(recipes: Recipe[], date: Date = new Date()): Recipe[] {
+  const season = currentSeason(date);
+  const eligible = recipes.filter((recipe) => recipe.seasons.includes('all') || recipe.seasons.includes(season));
+  return eligible.length > 0 ? eligible : recipes;
+}
+
+export function pickDailySuggestion(recipes: Recipe[], date: Date = new Date(), offset = 0): Recipe | null {
+  const eligible = dailySuggestionRecipes(recipes, date);
+  if (eligible.length === 0) return null;
+  const index = (dateHash(dateKey(date)) + offset) % eligible.length;
+  return eligible[index];
+}
+
+export function formatMinutes(totalMinutes: number): string {
+  if (totalMinutes < 60) return `${totalMinutes} Min.`;
+  const hours = Math.floor(totalMinutes / 60);
+  const minutes = totalMinutes % 60;
+  return minutes === 0 ? `${hours} Std.` : `${hours} Std. ${minutes} Min.`;
+}
+
+export function formatClock(remainingMs: number): string {
+  const totalSeconds = Math.max(0, Math.ceil(remainingMs / 1000));
+  const hours = Math.floor(totalSeconds / 3600);
+  const minutes = Math.floor((totalSeconds % 3600) / 60);
+  const seconds = totalSeconds % 60;
+  const mm = `${minutes}`.padStart(2, '0');
+  const ss = `${seconds}`.padStart(2, '0');
+  if (hours > 0) {
+    return `${hours}:${mm}:${ss}`;
+  }
+  return `${mm}:${ss}`;
+}
+
+const amountFormatter = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 1 });
+const preciseAmountFormatter = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
+
+export function formatAmount(value: number): string {
+  return (Math.abs(value) < 1 ? preciseAmountFormatter : amountFormatter).format(value);
+}
+
+export function scaleAmount(ingredient: Ingredient, baseServings: number, portions: number): number | undefined {
+  if (ingredient.amount === undefined) return undefined;
+  return (ingredient.amount * portions) / baseServings;
+}
+
+export function ingredientAmountLabel(ingredient: Ingredient, baseServings: number, portions: number): string {
+  const scaled = scaleAmount(ingredient, baseServings, portions);
+  if (scaled === undefined) return ingredient.unit ?? 'nach Bedarf';
+  const unit = ingredient.unit ? ` ${ingredient.unit}` : '';
+  return `${formatAmount(scaled)}${unit}`;
+}
+
+export function getIngredient(recipe: Recipe, id: string): Ingredient | undefined {
+  return recipe.ingredients.find((ingredient) => ingredient.id === id);
+}
+
+export function getMandatoryEquipmentIds(recipe: Recipe): string[] {
+  return recipe.equipment.filter((item) => item.mandatory).map((item) => item.id);
+}
+
+export function getSelectedEquipment(recipe: Recipe, stored?: string[]): string[] {
+  if (!stored) return getMandatoryEquipmentIds(recipe);
+  const mandatory = getMandatoryEquipmentIds(recipe);
+  return Array.from(new Set([...mandatory, ...stored]));
+}
+
+export function equipmentName(catalog: EquipmentItem[], id: string): string {
+  return catalog.find((item) => item.id === id)?.name ?? id;
+}
+
+export function resolveStep(step: CookingStep, equipmentIds: string[]): ResolvedStep {
+  if (step.variants) {
+    const variantKey = Object.keys(step.variants).find((key) => equipmentIds.includes(key));
+    if (variantKey) {
+      const variant = step.variants[variantKey];
+      return {
+        ...step,
+        instruction: variant.instruction,
+        durationMinutes: variant.durationMinutes ?? step.durationMinutes,
+        equipmentState: variant.equipmentState ?? step.equipmentState,
+        variantEquipmentId: variantKey,
+      };
+    }
+  }
+  return { ...step };
+}
+
+export interface PhaseLane {
+  phase: Phase;
+  lane: number;
+}
+
+export function layoutPhaseLanes(phases: Phase[]): { lanes: PhaseLane[]; laneCount: number; totalMinutes: number } {
+  const sorted = [...phases].sort((a, b) => a.startMinute - b.startMinute || b.durationMinutes - a.durationMinutes);
+  const laneEnds: number[] = [];
+  const lanes: PhaseLane[] = [];
+  let totalMinutes = 0;
+  for (const phase of sorted) {
+    let lane = laneEnds.findIndex((end) => end <= phase.startMinute);
+    if (lane === -1) {
+      lane = laneEnds.length;
+      laneEnds.push(0);
+    }
+    laneEnds[lane] = phase.startMinute + phase.durationMinutes;
+    lanes.push({ phase, lane });
+    totalMinutes = Math.max(totalMinutes, phase.startMinute + phase.durationMinutes);
+  }
+  return { lanes, laneCount: Math.max(1, laneEnds.length), totalMinutes };
+}
+
+export function recipeHasVariants(recipe: Recipe): boolean {
+  return recipe.steps.some((step) => step.variants && Object.keys(step.variants).length > 0);
+}
+
+export function variantEquipmentIds(recipe: Recipe): string[] {
+  const ids = new Set<string>();
+  for (const step of recipe.steps) {
+    if (step.variants) {
+      Object.keys(step.variants).forEach((key) => ids.add(key));
+    }
+  }
+  return Array.from(ids);
+}

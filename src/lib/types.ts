@@ -1,0 +1,133 @@
+export type Season = 'spring' | 'summer' | 'autumn' | 'winter';
+export type SeasonTag = Season | 'all';
+
+export interface Ingredient {
+  id: string;
+  name: string;
+  amount?: number;
+  unit?: string;
+  mandatory: boolean;
+  alternatives?: string[];
+  note?: string;
+}
+
+export interface RecipeEquipment {
+  id: string;
+  mandatory: boolean;
+}
+
+export interface EquipmentItem {
+  id: string;
+  name: string;
+  category: string;
+}
+
+export interface EquipmentCatalog {
+  equipment: EquipmentItem[];
+}
+
+export interface PreparationTask {
+  id: string;
+  title: string;
+  description?: string;
+  durationMinutes?: number;
+  ingredientIds?: string[];
+  equipmentIds?: string[];
+}
+
+export interface StepIngredient {
+  id: string;
+  form?: string;
+}
+
+export interface BackgroundTimerDefinition {
+  label: string;
+  minutes: number;
+  alertText?: string;
+}
+
+export interface StepVariant {
+  instruction: string;
+  durationMinutes?: number;
+  equipmentState?: string;
+}
+
+export interface CookingStep {
+  id: string;
+  phaseId: string;
+  title: string;
+  instruction: string;
+  durationMinutes?: number;
+  concurrent?: boolean;
+  backgroundTimer?: BackgroundTimerDefinition;
+  equipmentIds?: string[];
+  equipmentState?: string;
+  ingredients?: StepIngredient[];
+  variants?: Record<string, StepVariant>;
+  alertText?: string;
+  nextHint?: string;
+}
+
+export interface Phase {
+  id: string;
+  name: string;
+  startMinute: number;
+  durationMinutes: number;
+  concurrent?: boolean;
+}
+
+export interface Recipe {
+  id: string;
+  title: string;
+  description: string;
+  images: string[];
+  videos?: string[];
+  servings: number;
+  seasons: SeasonTag[];
+  tags: string[];
+  totalMinutes: number;
+  leadTimeMinutes: number;
+  bufferMinutes: number;
+  ingredients: Ingredient[];
+  equipment: RecipeEquipment[];
+  phases: Phase[];
+  preparation: PreparationTask[];
+  steps: CookingStep[];
+}
+
+export interface RecipeIndex {
+  recipes: string[];
+}
+
+export interface ResolvedStep extends CookingStep {
+  variantEquipmentId?: string;
+}
+
+export interface IngredientCheck {
+  checked: boolean;
+  alternative?: string;
+}
+
+export interface RunningTimer {
+  id: string;
+  label: string;
+  endsAt: number;
+  alertText?: string;
+  notified?: boolean;
+}
+
+export interface CookingProgress {
+  stepIndex: number;
+  stepTimerEndsAt?: number;
+  stepTimerAlerted?: boolean;
+  backgroundTimers: RunningTimer[];
+  finished: boolean;
+}
+
+export interface RecipeState {
+  portions?: number;
+  ingredients?: Record<string, IngredientCheck>;
+  equipment?: string[];
+  preparationDone?: Record<string, boolean>;
+  cooking?: CookingProgress;
+}

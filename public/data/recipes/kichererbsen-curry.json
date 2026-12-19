@@ -1,0 +1,131 @@
+{
+  "id": "kichererbsen-curry",
+  "title": "Kichererbsen-Curry",
+  "description": "Würziges Curry mit eingeweichten Kichererbsen, Tomaten und Kokosmilch. Die Kichererbsen weichen über Nacht ein, das eigentliche Kochen gelingt danach in gut einer halben Stunde.",
+  "images": ["media/recipes/kichererbsen-curry.svg"],
+  "servings": 4,
+  "seasons": ["all"],
+  "tags": ["Hauptgericht", "Vegetarisch", "Vegan", "Curry", "Meal Prep"],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 720,
+  "bufferMinutes": 10,
+  "ingredients": [
+    { "id": "kichererbsen", "name": "Kichererbsen (trocken)", "amount": 250, "unit": "g", "mandatory": true, "alternatives": ["2 Dosen Kichererbsen (je 400 g)"] },
+    { "id": "kokosmilch", "name": "Kokosmilch", "amount": 400, "unit": "ml", "mandatory": true },
+    { "id": "tomaten", "name": "Passierte Tomaten", "amount": 400, "unit": "ml", "mandatory": true },
+    { "id": "zwiebel", "name": "Zwiebeln", "amount": 2, "unit": "Stk.", "mandatory": true },
+    { "id": "knoblauch", "name": "Knoblauch", "amount": 3, "unit": "Zehen", "mandatory": true },
+    { "id": "ingwer", "name": "Frischer Ingwer", "amount": 20, "unit": "g", "mandatory": true, "alternatives": ["Ingwerpulver (1 TL)"] },
+    { "id": "currypulver", "name": "Currypulver", "amount": 3, "unit": "EL", "mandatory": true, "alternatives": ["Currypaste (2 EL)"] },
+    { "id": "oel", "name": "Öl", "amount": 2, "unit": "EL", "mandatory": true, "alternatives": ["Kokosöl"] },
+    { "id": "salz", "name": "Salz", "mandatory": true },
+    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true },
+    { "id": "limette", "name": "Limette", "amount": 1, "unit": "Stk.", "mandatory": false },
+    { "id": "koriander", "name": "Koriander", "amount": 0.5, "unit": "Bund", "mandatory": false, "alternatives": ["Petersilie"] },
+    { "id": "chili", "name": "Chili", "amount": 1, "unit": "Stk.", "mandatory": false }
+  ],
+  "equipment": [
+    { "id": "messer", "mandatory": true },
+    { "id": "schneidebrett", "mandatory": true },
+    { "id": "topf", "mandatory": true },
+    { "id": "herd", "mandatory": true },
+    { "id": "sieb", "mandatory": true },
+    { "id": "thermomix", "mandatory": false },
+    { "id": "waage", "mandatory": false }
+  ],
+  "phases": [
+    { "id": "anbraten", "name": "Aromen anbraten", "startMinute": 0, "durationMinutes": 5 },
+    { "id": "koecheln", "name": "Curry köcheln", "startMinute": 5, "durationMinutes": 25 },
+    { "id": "abschmecken", "name": "Abschmecken", "startMinute": 30, "durationMinutes": 5 }
+  ],
+  "preparation": [
+    {
+      "id": "kichererbsen-einweichen",
+      "title": "Kichererbsen über Nacht einweichen",
+      "description": "Kichererbsen in reichlich kaltem Wasser 8 bis 12 Stunden einweichen. Am Kochtag abgießen und abspülen. Bei Dosen-Kichererbsen entfällt dieser Schritt.",
+      "durationMinutes": 720,
+      "ingredientIds": ["kichererbsen"],
+      "equipmentIds": ["topf"]
+    },
+    {
+      "id": "gemuese-vorbereiten",
+      "title": "Zwiebeln, Knoblauch und Ingwer vorbereiten",
+      "description": "Zwiebeln schälen und fein würfeln. Knoblauch und Ingwer schälen und fein hacken. Kokosmilch und Tomaten bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": ["zwiebel", "knoblauch", "ingwer", "kokosmilch", "tomaten"],
+      "equipmentIds": ["messer", "schneidebrett"]
+    },
+    {
+      "id": "kichererbsen-abgiessen",
+      "title": "Kichererbsen abgießen",
+      "description": "Eingeweichte Kichererbsen in ein Sieb geben, gründlich abspülen und abtropfen lassen.",
+      "durationMinutes": 3,
+      "ingredientIds": ["kichererbsen"],
+      "equipmentIds": ["sieb"]
+    }
+  ],
+  "steps": [
+    {
+      "id": "aromen-anbraten",
+      "phaseId": "anbraten",
+      "title": "Zwiebeln und Gewürze anbraten",
+      "instruction": "Zwiebeln in Öl glasig andünsten. Knoblauch, Ingwer und Currypulver zugeben und 1 Minute unter Rühren mitrösten, bis es duftet.",
+      "durationMinutes": 5,
+      "equipmentIds": ["topf", "herd"],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        { "id": "zwiebel", "form": "fein gewürfelt" },
+        { "id": "knoblauch", "form": "fein gehackt" },
+        { "id": "ingwer", "form": "fein gehackt" },
+        { "id": "currypulver", "form": "3 EL" },
+        { "id": "oel", "form": "2 EL in den Topf" }
+      ],
+      "variants": {
+        "thermomix": {
+          "instruction": "Zwiebeln, Knoblauch, Ingwer und Öl in den Mixtopf geben und 3 Minuten bei 120 °C auf Linkslauf andünsten. Currypulver zugeben und 1 Minute bei 120 °C auf Linkslauf mitrösten.",
+          "durationMinutes": 5,
+          "equipmentState": "Thermomix: 120 °C, Linkslauf, Stufe 1"
+        }
+      },
+      "alertText": "Aromen sind geröstet. Jetzt Kichererbsen und Tomaten zugeben."
+    },
+    {
+      "id": "curry-koecheln",
+      "phaseId": "koecheln",
+      "title": "Curry köcheln lassen",
+      "instruction": "Kichererbsen, passierte Tomaten, Kokosmilch, 100 ml Wasser und 1 TL Salz zugeben. Aufkochen und bei kleiner Hitze 25 Minuten offen köcheln lassen, bis die Kichererbsen weich sind. Gelegentlich umrühren.",
+      "durationMinutes": 25,
+      "equipmentIds": ["topf", "herd"],
+      "equipmentState": "Kleine Hitze, offener Topf",
+      "ingredients": [
+        { "id": "kichererbsen", "form": "abgetropft" },
+        { "id": "tomaten", "form": "400 ml" },
+        { "id": "kokosmilch", "form": "400 ml" },
+        { "id": "salz", "form": "1 TL" }
+      ],
+      "variants": {
+        "thermomix": {
+          "instruction": "Kichererbsen, passierte Tomaten, Kokosmilch, 100 ml Wasser und Salz in den Mixtopf geben. 25 Minuten bei 100 °C auf Linkslauf garen.",
+          "durationMinutes": 25,
+          "equipmentState": "Thermomix: 100 °C, Linkslauf, Stufe 1"
+        }
+      },
+      "alertText": "Curry ist fertig gegart. Jetzt abschmecken."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "abschmecken",
+      "title": "Abschmecken und servieren",
+      "instruction": "Curry mit Salz, Pfeffer und optional Limettensaft abschmecken. Mit Koriander und optional Chili bestreut servieren. Dazu passt Reis.",
+      "durationMinutes": 5,
+      "ingredients": [
+        { "id": "salz", "form": "nach Geschmack" },
+        { "id": "pfeffer", "form": "nach Geschmack" },
+        { "id": "limette", "form": "optional, ausgepresst" },
+        { "id": "koriander", "form": "optional, grob gehackt" },
+        { "id": "chili", "form": "optional, in Ringe geschnitten" }
+      ],
+      "alertText": "Fertig! Curry anrichten und servieren."
+    }
+  ]
+}

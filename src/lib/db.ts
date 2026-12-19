@@ -1,0 +1,125 @@
+import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
+import type { RecipeState } from './types';
+
+interface DeepCuisineDB extends DBSchema {
+  settings: {
+    key: string;
+    value: unknown;
+  };
+  recipeState: {
+    key: string;
+    value: RecipeState;
+  };
+  recipeDrafts: {
+    key: string;
+    value: unknown;
+  };
+}
+
+const DB_NAME = 'deepcuisine';
+const DB_VERSION = 1;
+
+let dbPromise: Promise<IDBPDatabase<DeepCuisineDB>> | null = null;
+
+const memory: {
+  settings: Map<string, unknown>;
+  recipeState: Map<string, RecipeState>;
+  recipeDrafts: Map<string, unknown>;
+} = {
+  settings: new Map(),
+  recipeState: new Map(),
+  recipeDrafts: new Map(),
+};
+
+function openDatabase(): Promise<IDBPDatabase<DeepCuisineDB>> {
+  if (!dbPromise) {
+    dbPromise = openDB<DeepCuisineDB>(DB_NAME, DB_VERSION, {
+      upgrade(database) {
+        if (!database.objectStoreNames.contains('settings')) {
+          database.createObjectStore('settings');
+        }
+        if (!database.objectStoreNames.contains('recipeState')) {
+          database.createObjectStore('recipeState');
+        }
+        if (!database.objectStoreNames.contains('recipeDrafts')) {
+          database.createObjectStore('recipeDrafts');
+        }
+      },
+    });
+  }
+  return dbPromise;
+}
+
+function hasIdb(): boolean {
+  return typeof indexedDB !== 'undefined';
+}
+
+export async function getSetting<T>(key: string, fallback: T): Promise<T> {
+  if (!hasIdb()) {
+    return memory.settings.has(key) ? (memory.settings.get(key) as T) : fallback;
+  }
+  try {
+    const database = await openDatabase();
+    const value = await database.get('settings', key);
+    return value === undefined ? fallback : (value as T);
+  } catch {
+    return memory.settings.has(key) ? (memory.settings.get(key) as T) : fallback;
+  }
+}
+
+export async function setSetting(key: string, value: unknown): Promise<void> {
+  memory.settings.set(key, value);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('settings', value, key);
+  } catch {
+    memory.settings.set(key, value);
+  }
+}
+
+export async function getRecipeState(recipeId: string): Promise<RecipeState> {
+  if (!hasIdb()) {
+    return memory.recipeState.get(recipeId) ?? {};
+  }
+  try {
+    const database = await openDatabase();
+    return (await database.get('recipeState', recipeId)) ?? {};
+  } catch {
+    return memory.recipeState.get(recipeId) ?? {};
+  }
+}
+
+export async function putRecipeState(recipeId: string, state: RecipeState): Promise<void> {
+  memory.recipeState.set(recipeId, state);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('recipeState', state, recipeId);
+  } catch {
+    memory.recipeState.set(recipeId, state);
+  }
+}
+
+export async function getRecipeDraft<T>(id: string): Promise<T | undefined> {
+  if (!hasIdb()) {
+    return memory.recipeDrafts.get(id) as T | undefined;
+  }
+  try {
+    const database = await openDatabase();
+    return (await database.get('recipeDrafts', id)) as T | undefined;
+  } catch {
+    return memory.recipeDrafts.get(id) as T | undefined;
+  }
+}
+
+export async function putRecipeDraft(id: string, value: unknown): Promise<void> {
+  memory.recipeDrafts.set(id, value);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('recipeDrafts', value, id);
+  } catch {
+    memory.recipeDrafts.set(id, value);
+  }
+}

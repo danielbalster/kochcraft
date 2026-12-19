@@ -1,0 +1,62 @@
+# Spec: Recipe Catalog
+
+## Purpose
+
+The recipe catalog provides the recipe database, search and seasonal discovery that start every cooking flow.
+
+## Goals
+
+- Help the user choose a recipe through free-text search or a seasonal daily suggestion.
+- Show a clear recipe introduction with images, description, timing and portion selection before the flow begins.
+- Keep recipe data and media static so the app needs no backend.
+
+## Scope
+
+In scope: static recipe files and media, recipe loading, search, daily suggestion by season, recipe cards, and the recipe detail screen.
+
+Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accounts, and remote recipe feeds.
+
+## Functional Requirements
+
+### Recipe data
+
+- Recipes are stored as individual JSON files listed in a recipe index.
+- Recipe media is stored under the public media directory and referenced by relative path.
+- A recipe defines identity, title, description, images, optional videos, base servings, seasons, tags, total time, lead time, buffer, ingredients, equipment, phases, preparation tasks and cooking steps.
+- Seasons are spring, summer, autumn, winter, or all-year.
+
+### Search
+
+- The home screen offers a search field for recipe names, descriptions, tags, ingredients and ingredient alternatives.
+- Search ignores letter case and accents and matches all query terms.
+- Results update as the user types and appear as recipe cards.
+- An empty query shows the full recipe collection.
+
+### Daily suggestion
+
+- The home screen presents one daily suggestion chosen from recipes suitable for the current season.
+- The current season is derived from the date using meteorological seasons.
+- All-year recipes are eligible in every season.
+- Selection is deterministic for the current date, so reloading the app shows the same suggestion.
+- A button offers another suggestion from the eligible set.
+
+### Recipe cards
+
+- A card shows cover image, tags, title, description, total time and base portions.
+- Cards link to the recipe detail screen.
+
+### Recipe detail
+
+- The detail screen shows description, images, optional video playback, tags, total time, lead time and season label.
+- The user chooses the number of portions with a stepper; the selected value persists per recipe.
+- A lead-time hint surfaces preparation tasks that require long advance work.
+- The detail screen links into the cooking flow: ingredient check-in, time plan, equipment selection, preparation and cooking mode.
+
+## Success Criteria
+
+- Searching for a recipe or ingredient finds matching recipes and shows live results.
+- The daily suggestion matches the current season and stays stable during a day.
+- Requesting another suggestion cycles through other seasonal recipes.
+- Opening a recipe shows its description and images, and portion changes persist.
+- Every recipe card and flow link opens the expected screen.
+- Recipe JSON and media load from the project base path in development, preview and production.

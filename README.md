@@ -1,0 +1,89 @@
+# Deep Cuisine
+
+Deep Cuisine is a German progressive web app for relaxed, guided cooking. It helps you choose a recipe, check ingredients and equipment, plan timing, prepare in advance and cook step by step with large timers and clear alerts.
+
+The app runs entirely in the browser, works offline after the first visit, stores progress locally and is published as a static site on GitHub Pages.
+
+## Features
+
+- Seasonal daily recipe suggestion and full-text search across titles, tags and ingredients
+- Recipe detail with images, description, timing and portion selection
+- Ingredient check-in with scaled amounts, mandatory and optional badges and alternatives
+- Time plan with total time, lead time, buffer and a compact concurrent flow graph
+- Equipment selection with mandatory pre-selection and appliance-specific step variants
+- Preparation checklist for relaxed, non-time-critical advance work
+- Cooking mode with step-by-step instructions, large countdown, one-minute extension, concurrent background timers, confirmations, acoustic and visual alerts, system notifications and resume support
+- Recipe editor specification for an in-app authoring workspace with images and JSON export
+
+The application interface and recipe content are German. Engineering documentation and code are English.
+
+## Tech Stack
+
+- Vite with React and TypeScript
+- React Router with hash routing for static hosting
+- IndexedDB through `idb` for settings, per-recipe progress and editor drafts
+- `vite-plugin-pwa` for the manifest and offline service worker
+- Plain CSS with custom-property design tokens for bright and dark themes
+- Web Audio, Vibration, Notification and Screen Wake Lock APIs for cooking feedback
+- GitHub Actions for CI, GitHub Pages deployment and releases
+
+## Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+The development server serves the app under the project base path `/deepcuisine/`.
+
+Other commands:
+
+```bash
+npm run typecheck
+npm run build
+npm run preview
+```
+
+`npm run build` performs TypeScript checks and creates the production PWA in `dist/`. `npm run preview` serves that build at the project base path.
+
+## Project Structure
+
+```text
+.github/workflows/     CI, Pages deployment and release workflows
+.kilo/skills/          Skill loader entries
+.skills/               Canonical development skills
+public/data/           Equipment catalog and recipe JSON
+public/media/          Recipe images and media
+public/icons/          PWA, maskable and Apple icons
+specs/                 Feature specifications and handover index
+src/components/        Shared UI components
+src/lib/               Data access, recipe helpers, theme, audio, notifications
+src/pages/             Routed application screens
+src/styles/            Global styles and design tokens
+AGENTS.md              Agent rules and project entry point
+HANDOVER.md            Current project state for fresh sessions
+```
+
+## Recipe Data
+
+Recipes are static JSON files under `public/data/recipes/` listed in `public/data/recipes/index.json`. Media lives under `public/media/` and is referenced by relative path. Each recipe defines German content, timing, ingredients, equipment, phases, preparation tasks and cooking steps, including optional background timers and equipment variants.
+
+The equipment catalog lives in `public/data/equipment.json`.
+
+## Progressive Web App and Hosting
+
+- The manifest declares German metadata, standalone display, theme colours and standard, maskable and Apple icons.
+- The service worker precaches the app shell, recipe data and media so the app works offline after the first visit.
+- Pushing to `main` builds and deploys the app to GitHub Pages through `deploy.yml`.
+- Pull requests run type checking and a production build through `ci.yml`.
+- Pushing a `v*` tag builds the app and attaches a zipped PWA build to a GitHub Release through `release.yml`.
+
+## Spec-Driven Development
+
+Every feature is documented in `specs/<feature>/` with `spec.md`, `decisions.md`, `state.md`, `techdesign.md`, `userstory.md` and `tasks.md`. The workflow is defined in the `spec-driven-development` skill at `.skills/spec-driven-development/SKILLS.md` and summarized in `AGENTS.md`.
+
+Features are marked final only after explicit user approval. Session state is kept current in `HANDOVER.md` and `specs/README.md` so a fresh session can resume quickly.
+
+## License
+
+MIT — see `LICENSE`.

@@ -1,0 +1,173 @@
+import { useMemo } from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { BackLink } from '../components/AppShell';
+import { CheckIcon, ChevronRightIcon } from '../components/Icons';
+import { ingredientAmountLabel } from '../lib/recipes';
+import type { Ingredient, IngredientCheck } from '../lib/types';
+import { useRecipes } from '../lib/useRecipes';
+import { useRecipeState } from '../lib/useRecipeState';
+
+export function IngredientCheckinPage() {
+  const { id } = useParams();
+  const { recipes, loading } = useRecipes();
+  const recipe = useMemo(() => recipes?.find((item) => item.id === id), [recipes, id]);
+  const { state, loaded, update } = useRecipeState(id);
+
+  if (loading || !loaded) {
+    return (
+      <div className="page">
+        <p className="status-note">Zutaten werden geladen ...</p>
+      </div>
+    );
+  }
+
+  if (!recipe) {
+    return (
+      <div className="page">
+        <BackLink to="/">Zur Startseite</BackLink>
+        <h1>Rezept nicht gefunden</h1>
+      </div>
+    );
+  }
+
+  const portions = state.portions ?? recipe.servings;
+  const checks = state.ingredients ?? {};
+  const isChecked = (entry: IngredientCheck | undefined) => Boolean(entry?.checked || entry?.alternative);
+  const checkedCount = recipe.ingredients.filter((ingredient) => isChecked(checks[ingredient.id])).length;
+  const missingMandatory = recipe.ingredients.filter(
+    (ingredient) => ingredient.mandatory && !isChecked(checks[ingredient.id]),
+  ).length;
+  const optionalCount = recipe.ingredients.filter((ingredient) => !ingredient.mandatory).length;
+
+  const toggleIngredient = (ingredient: Ingredient) => {
+    update((current) => {
+      const currentChecks = current.ingredients ?? {};
+      const existing = currentChecks[ingredient.id];
+      const wasChecked = Boolean(existing?.checked || existing?.alternative);
+      return {
+        ...current,
+        ingredients: {
+          ...currentChecks,
+          [ingredient.id]: wasChecked ? { checked: false } : { checked: true },
+        },
+      };
+    });
+  };
+
+  const chooseAlternative = (ingredient: Ingredient, alternative: string) => {
+    update((current) => {
+      const currentChecks = current.ingredients ?? {};
+      const existing = currentChecks[ingredient.id];
+      if (existing?.alternative === alternative) {
+        return {
+          ...current,
+          ingredients: { ...currentChecks, [ingredient.id]: { checked: false } },
+        };
+      }
+      return {
+        ...current,
+        ingredients: { ...currentChecks, [ingredient.id]: { checked: true, alternative } },
+      };
+    });
+  };
+
+  return (
+    <div className="page page-checkin">
+      <BackLink to={`/rezept/${recipe.id}`}>Zurück zum Rezept</BackLink>
+
+      <header className="page-heading">
+        <span className="eyebrow">Einkauf & Vorrat</span>
+        <h1>Zutaten prüfen</h1>
+        <p>
+          {recipe.title} für {portions} {portions === 1 ? 'Portion' : 'Portionen'}. Hake ab, was du zu Hause hast –
+          Alternativen sind direkt auswählbar.
+        </p>
+      </header>
+
+      <section className="checkin-summary" aria-label="Fortschritt Zutatencheck">
+        <div className="checkin-progress">
+          <div className="checkin-progress-head">
+            <strong>
+              {checkedCount} von {recipe.ingredients.length} vorhanden
+            </strong>
+            <span>{missingMandatory === 0 ? 'Alle Pflichtzutaten dabei' : `${missingMandatory} Pflichtzutaten fehlen`}</span>
+          </div>
+          <div className="progress-track">
+            <div
+              className="progress-fill"
+              style={{ width: `${(checkedCount / Math.max(recipe.ingredients.length, 1)) * 100}%` }}
+            />
+          </div>
+        </div>
+        <div className="summary-chips">
+          <span className="pill">Pflicht</span>
+          <span className="pill pill-soft">{optionalCount} optional</span>
+        </div>
+      </section>
+
+      <ul className="ingredient-list">
+        {recipe.ingredients.map((ingredient) => {
+          const entry = checks[ingredient.id];
+          const checked = isChecked(entry);
+          const activeAlternative = entry?.alternative;
+          const displayName = activeAlternative ?? ingredient.name;
+          return (
+            <li key={ingredient.id} className={`ingredient-item${checked ? ' ingredient-item-checked' : ''}`}>
+              <label className="ingredient-main">
+                <input
+                  type="checkbox"
+                  className="checkbox-input"
+                  checked={checked}
+                  onChange={() => toggleIngredient(ingredient)}
+                />
+                <span className="checkbox-box" aria-hidden="true">
+                  <CheckIcon width={15} height={15} />
+                </span>
+                <span className="ingredient-copy">
+                  <span className="ingredient-name-line">
+                    <span className="ingredient-name">{displayName}</span>
+                    {activeAlternative ? <span className="pill pill-soft">Alternative</span> : null}
+                    <span className={`pill ${ingredient.mandatory ? 'pill-mandatory' : 'pill-optional'}`}>
+                      {ingredient.mandatory ? 'Pflicht' : 'Optional'}
+                    </span>
+                  </span>
+                  <span className="ingredient-meta">
+                    <span className="ingredient-amount">{ingredientAmountLabel(ingredient, recipe.servings, portions)}</span>
+                    {ingredient.note ? <span>{ingredient.note}</span> : null}
+                  </span>
+                </span>
+              </label>
+
+              {ingredient.alternatives && ingredient.alternatives.length > 0 ? (
+                <div className="alternative-row">
+                  <span className="alternative-label">Alternative:</span>
+                  {ingredient.alternatives.map((alternative) => (
+                    <button
+                      type="button"
+                      key={alternative}
+                      className={`chip-button${activeAlternative === alternative ? ' chip-button-active' : ''}`}
+                      aria-pressed={activeAlternative === alternative}
+                      onClick={() => chooseAlternative(ingredient, alternative)}
+                    >
+                      {alternative}
+                    </button>
+                  ))}
+                </div>
+              ) : null}
+            </li>
+          );
+        })}
+      </ul>
+
+      <div className="page-actions">
+        <Link to={`/rezept/${recipe.id}`} className="button button-ghost">
+          Zurück
+        </Link>
+        <Link to={`/rezept/${recipe.id}/zeit`} className="button button-primary">
+          Weiter zum Zeitplan
+          <ChevronRightIcon width={18} height={18} />
+        </Link>
+      </div>
+    </div>
+  );
+}

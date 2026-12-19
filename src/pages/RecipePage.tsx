@@ -1,0 +1,217 @@
+import { useMemo } from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { BackLink } from '../components/AppShell';
+import { ChefIcon, ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, UsersIcon } from '../components/Icons';
+import {
+  assetUrl,
+  formatMinutes,
+  getMandatoryEquipmentIds,
+  recipeSeasonsLabel,
+} from '../lib/recipes';
+import { primeAudio } from '../lib/audio';
+import { requestNotificationPermission } from '../lib/notifications';
+import { useRecipes } from '../lib/useRecipes';
+import { useRecipeState } from '../lib/useRecipeState';
+
+export function RecipePage() {
+  const { id } = useParams();
+  const { recipes, loading } = useRecipes();
+  const recipe = useMemo(() => recipes?.find((item) => item.id === id), [recipes, id]);
+  const { state, loaded, update } = useRecipeState(id);
+  const portions = recipe ? state.portions ?? recipe.servings : 1;
+
+  if (loading || !loaded) {
+    return (
+      <div className="page">
+        <p className="status-note">Rezept wird geladen ...</p>
+      </div>
+    );
+  }
+
+  if (!recipe) {
+    return (
+      <div className="page">
+        <BackLink to="/">Zur Startseite</BackLink>
+        <h1>Rezept nicht gefunden</h1>
+        <p>Dieses Rezept ist nicht in der Sammlung vorhanden.</p>
+      </div>
+    );
+  }
+
+  const mandatoryEquipment = getMandatoryEquipmentIds(recipe);
+  const equipmentCount = mandatoryEquipment.length;
+  const hasLeadTime = recipe.leadTimeMinutes > 0;
+  const leadPrep = recipe.preparation.filter((task) => (task.durationMinutes ?? 0) >= 60);
+
+  const changePortions = (delta: number) => {
+    if (!loaded) return;
+    update({ portions: Math.max(1, Math.min(12, portions + delta)) });
+  };
+
+  const prepareCooking = () => {
+    primeAudio();
+    void requestNotificationPermission();
+  };
+
+  const flowLinks = [
+    {
+      to: `/rezept/${recipe.id}/zutaten`,
+      number: 1,
+      title: 'Zutaten prüfen',
+      text: 'Mengen auf deine Portionen anpassen und Vorhandenes abhaken.',
+      icon: <ChefIcon width={20} height={20} />,
+    },
+    {
+      to: `/rezept/${recipe.id}/zeit`,
+      number: 2,
+      title: 'Zeitplan ansehen',
+      text: 'Ablauf, Vorlauf und Puffer kompakt im Blick.',
+      icon: <TimerIcon width={20} height={20} />,
+    },
+    {
+      to: `/rezept/${recipe.id}/geraete`,
+      number: 3,
+      title: 'Geräte wählen',
+      text: 'Pflichtgeräte sind vorausgewählt. Weitere Geräte passen Schritte an.',
+      icon: <ChefIcon width={20} height={20} />,
+    },
+    {
+      to: `/rezept/${recipe.id}/vorbereitung`,
+      number: 4,
+      title: 'Vorbereitung',
+      text: 'Unkritische Aufgaben entspannt vorziehen.',
+      icon: <ChefIcon width={20} height={20} />,
+    },
+    {
+      to: `/rezept/${recipe.id}/kochen`,
+      number: 5,
+      title: 'Kochen starten',
+      text: 'Schritt für Schritt mit großem Timer und Hinweisen.',
+      icon: <TimerIcon width={20} height={20} />,
+      primary: true,
+      onClick: prepareCooking,
+    },
+  ];
+
+  return (
+    <div className="page page-recipe">
+      <BackLink to="/">Alle Rezepte</BackLink>
+
+      <article className="recipe-detail">
+        <div className="recipe-gallery">
+          {recipe.images.map((image, index) => (
+            <img
+              key={image}
+              src={assetUrl(image)}
+              alt={`${recipe.title} – Bild ${index + 1}`}
+              className="recipe-hero-image"
+              loading={index === 0 ? 'eager' : 'lazy'}
+            />
+          ))}
+          {recipe.videos?.map((video) => (
+            <video key={video} src={assetUrl(video)} controls playsInline className="recipe-video" />
+          ))}
+        </div>
+
+        <div className="recipe-intro">
+          <div className="tag-row">
+            {recipe.tags.map((tag) => (
+              <span className="tag" key={tag}>
+                {tag}
+              </span>
+            ))}
+          </div>
+          <h1>{recipe.title}</h1>
+          <p className="recipe-description">{recipe.description}</p>
+
+          <div className="meta-row meta-row-large">
+            <span>
+              <ClockIcon width={18} height={18} />
+              {formatMinutes(recipe.totalMinutes)}
+            </span>
+            <span>
+              <TimerIcon width={18} height={18} />
+              {hasLeadTime ? `Vorlauf ${formatMinutes(recipe.leadTimeMinutes)}` : 'Kein Vorlauf'}
+            </span>
+            <span>{recipeSeasonsLabel(recipe)}</span>
+          </div>
+
+          {hasLeadTime && leadPrep.length > 0 ? (
+            <div className="info-box">
+              <strong>Vorlauf einplanen:</strong>{' '}
+              {leadPrep.map((task) => task.title).join(', ')}
+            </div>
+          ) : null}
+
+          <section className="portion-box" aria-labelledby="portion-heading">
+            <div>
+              <h2 id="portion-heading">Portionen</h2>
+              <p className="fine-print">Alle Mengen passen sich automatisch an.</p>
+            </div>
+            <div className="stepper">
+              <button
+                type="button"
+                className="stepper-button"
+                onClick={() => changePortions(-1)}
+                aria-label="Portion verringern"
+                disabled={portions <= 1}
+              >
+                <MinusIcon width={18} height={18} />
+              </button>
+              <span className="stepper-value" aria-live="polite">
+                {portions}
+              </span>
+              <button
+                type="button"
+                className="stepper-button"
+                onClick={() => changePortions(1)}
+                aria-label="Portion erhöhen"
+                disabled={portions >= 12}
+              >
+                <PlusIcon width={18} height={18} />
+              </button>
+            </div>
+          </section>
+        </div>
+      </article>
+
+      <section className="section" aria-labelledby="flow-heading">
+        <div className="section-head">
+          <h2 id="flow-heading">So läuft das Kochen</h2>
+          <span className="section-count">
+            {recipe.ingredients.length} Zutaten · {equipmentCount} Pflichtgeräte
+          </span>
+        </div>
+        <ol className="flow-steps">
+          {flowLinks.map((item) => (
+            <li key={item.to}>
+              <Link
+                to={item.to}
+                className={`flow-step-card${item.primary ? ' flow-step-card-primary' : ''}`}
+                onClick={item.onClick}
+              >
+                <span className="flow-step-number">{item.number}</span>
+                <span className="flow-step-icon" aria-hidden="true">
+                  {item.icon}
+                </span>
+                <span className="flow-step-copy">
+                  <strong>{item.title}</strong>
+                  <span>{item.text}</span>
+                </span>
+                <ChevronRightIcon width={18} height={18} />
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      <div className="recipe-footnote">
+        <UsersIcon width={17} height={17} />
+        <span>
+          Grundrezept für {recipe.servings} Portionen. Aktuell ausgewählt: {portions}{' '}
+          {portions === 1 ? 'Portion' : 'Portionen'}.
+        </span>
+      </div>
+    </div>
+  );
+}

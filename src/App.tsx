@@ -1,0 +1,38 @@
+import { useEffect } from 'react';
+import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
+import { AppShell } from './components/AppShell';
+import { CookingPage } from './pages/CookingPage';
+import { EquipmentPage } from './pages/EquipmentPage';
+import { HomePage } from './pages/HomePage';
+import { IngredientCheckinPage } from './pages/IngredientCheckinPage';
+import { PreparationPage } from './pages/PreparationPage';
+import { RecipePage } from './pages/RecipePage';
+import { TimePlanPage } from './pages/TimePlanPage';
+
+function ScrollToTop() {
+  const location = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location.pathname]);
+  return null;
+}
+
+export default function App() {
+  return (
+    <HashRouter>
+      <ScrollToTop />
+      <AppShell>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/rezept/:id" element={<RecipePage />} />
+          <Route path="/rezept/:id/zutaten" element={<IngredientCheckinPage />} />
+          <Route path="/rezept/:id/zeit" element={<TimePlanPage />} />
+          <Route path="/rezept/:id/geraete" element={<EquipmentPage />} />
+          <Route path="/rezept/:id/vorbereitung" element={<PreparationPage />} />
+          <Route path="/rezept/:id/kochen" element={<CookingPage />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
+      </AppShell>
+    </HashRouter>
+  );
+}

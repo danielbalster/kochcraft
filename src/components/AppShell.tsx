@@ -1,0 +1,48 @@
+import type { ReactNode } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { assetUrl } from '../lib/recipes';
+import { useTheme } from '../lib/useTheme';
+import { MoonIcon, SunIcon } from './Icons';
+
+export function AppShell({ children }: { children: ReactNode }) {
+  const { theme, toggleTheme } = useTheme();
+  const location = useLocation();
+  const isHome = location.pathname === '/';
+
+  return (
+    <div className="app-shell">
+      <header className="app-header">
+        <div className="app-header-inner">
+          <Link to="/" className="brand" aria-label="Deep Cuisine – Startseite">
+            <img src={assetUrl('icons/icon.svg')} alt="" className="brand-mark" width={38} height={38} />
+            <span className="brand-text">
+              <span className="brand-name">Deep Cuisine</span>
+              <span className="brand-tagline">Entspannt kochen</span>
+            </span>
+          </Link>
+          <button
+            type="button"
+            className="icon-button"
+            onClick={toggleTheme}
+            aria-label={theme === 'dark' ? 'Zum hellen Design wechseln' : 'Zum dunklen Design wechseln'}
+            title={theme === 'dark' ? 'Helles Design' : 'Dunkles Design'}
+          >
+            {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
+          </button>
+        </div>
+      </header>
+      <main className={isHome ? 'app-main' : 'app-main app-main-sub'}>{children}</main>
+    </div>
+  );
+}
+
+export function BackLink({ to, children }: { to: string; children: ReactNode }) {
+  return (
+    <Link to={to} className="back-link">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <path d="M19 12H5M11 18l-6-6 6-6" />
+      </svg>
+      <span>{children}</span>
+    </Link>
+  );
+}

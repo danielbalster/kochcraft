@@ -1,0 +1,145 @@
+{
+  "id": "kuerbissuppe-mit-ingwer",
+  "title": "Kürbissuppe mit Ingwer",
+  "description": "Cremige Hokkaido-Kürbissuppe mit frischem Ingwer und Kokosmilch. Wärmend an kühlen Herbst- und Wintertagen und dank der Thermomix-Variante auch fast ohne Aufwand zuzubereiten.",
+  "images": ["media/recipes/kuerbissuppe-mit-ingwer.svg"],
+  "servings": 4,
+  "seasons": ["autumn", "winter"],
+  "tags": ["Suppe", "Vegetarisch", "Herbst", "Winter"],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    { "id": "kuerbis", "name": "Hokkaido-Kürbis", "amount": 1000, "unit": "g", "mandatory": true, "alternatives": ["Butternut-Kürbis"] },
+    { "id": "zwiebel", "name": "Zwiebel", "amount": 1, "unit": "Stk.", "mandatory": true },
+    { "id": "knoblauch", "name": "Knoblauch", "amount": 2, "unit": "Zehen", "mandatory": true },
+    { "id": "ingwer", "name": "Frischer Ingwer", "amount": 20, "unit": "g", "mandatory": true, "alternatives": ["Ingwerpulver (1 TL)"] },
+    { "id": "oel", "name": "Olivenöl", "amount": 2, "unit": "EL", "mandatory": true, "alternatives": ["Rapsöl"] },
+    { "id": "bruehe", "name": "Gemüsebrühe", "amount": 800, "unit": "ml", "mandatory": true },
+    { "id": "kokosmilch", "name": "Kokosmilch", "amount": 200, "unit": "ml", "mandatory": true, "alternatives": ["Sahne"] },
+    { "id": "salz", "name": "Salz", "mandatory": true },
+    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true },
+    { "id": "kerne", "name": "Kürbiskerne", "amount": 2, "unit": "EL", "mandatory": false, "alternatives": ["Sonnenblumenkerne"] },
+    { "id": "chili", "name": "Chiliflocken", "amount": 1, "unit": "Prise", "mandatory": false }
+  ],
+  "equipment": [
+    { "id": "messer", "mandatory": true },
+    { "id": "schneidebrett", "mandatory": true },
+    { "id": "topf", "mandatory": true },
+    { "id": "herd", "mandatory": true },
+    { "id": "stabmixer", "mandatory": true },
+    { "id": "thermomix", "mandatory": false },
+    { "id": "waage", "mandatory": false }
+  ],
+  "phases": [
+    { "id": "anbraten", "name": "Gemüse andünsten", "startMinute": 0, "durationMinutes": 4 },
+    { "id": "kochen", "name": "Köcheln lassen", "startMinute": 4, "durationMinutes": 20 },
+    { "id": "puerieren", "name": "Pürieren und servieren", "startMinute": 24, "durationMinutes": 6 }
+  ],
+  "preparation": [
+    {
+      "id": "kuerbis-vorbereiten",
+      "title": "Kürbis vorbereiten",
+      "description": "Hokkaido-Kürbis waschen, halbieren, die Kerne mit einem Löffel entfernen und das Fruchtfleisch in etwa 3 cm große Würfel schneiden. Die Schale kann dranbleiben.",
+      "durationMinutes": 10,
+      "ingredientIds": ["kuerbis"],
+      "equipmentIds": ["messer", "schneidebrett"]
+    },
+    {
+      "id": "zwiebel-ingwer",
+      "title": "Zwiebel, Knoblauch und Ingwer vorbereiten",
+      "description": "Zwiebel und Knoblauch schälen und fein würfeln. Ingwer schälen und fein reiben.",
+      "durationMinutes": 5,
+      "ingredientIds": ["zwiebel", "knoblauch", "ingwer"],
+      "equipmentIds": ["messer", "schneidebrett"]
+    },
+    {
+      "id": "kerne-roesten",
+      "title": "Kürbiskerne rösten",
+      "description": "Kürbiskerne in einer trockenen Pfanne leicht anrösten, bis sie duften.",
+      "durationMinutes": 4,
+      "ingredientIds": ["kerne"],
+      "equipmentIds": ["pfanne", "herd"]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "anbraten",
+      "title": "Gemüse andünsten",
+      "instruction": "Zwiebel, Knoblauch und Ingwer im Topf mit Öl 2 Minuten andünsten. Kürbiswürfel zugeben und weitere 2 Minuten mitbraten.",
+      "durationMinutes": 4,
+      "equipmentIds": ["topf", "herd"],
+      "equipmentState": "Herd auf mittlerer Stufe",
+      "ingredients": [
+        { "id": "zwiebel", "form": "fein gewürfelt" },
+        { "id": "knoblauch", "form": "fein gehackt" },
+        { "id": "ingwer", "form": "fein gerieben" },
+        { "id": "oel", "form": "2 EL in den Topf" },
+        { "id": "kuerbis", "form": "gewürfelt, mit Schale" }
+      ],
+      "variants": {
+        "thermomix": {
+          "instruction": "Zwiebel, Knoblauch, Ingwer und Kürbiswürfel in den Mixtopf geben und 8 Sekunden auf Stufe 5 zerkleinern. Öl zugeben und 4 Minuten bei 120 °C auf Linkslauf andünsten.",
+          "durationMinutes": 4,
+          "equipmentState": "Thermomix: 120 °C, Linkslauf, Stufe 1"
+        }
+      },
+      "alertText": "Gemüse ist angedünstet. Jetzt die Brühe zugeben."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Kürbissuppe köcheln lassen",
+      "instruction": "Brühe und 1 TL Salz zugeben. Alles aufkochen und bei mittlerer Hitze 20 Minuten zugedeckt köcheln lassen, bis der Kürbis weich ist.",
+      "durationMinutes": 20,
+      "equipmentIds": ["topf", "herd"],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "ingredients": [
+        { "id": "bruehe", "form": "800 ml einfüllen" },
+        { "id": "salz", "form": "1 TL" }
+      ],
+      "variants": {
+        "thermomix": {
+          "instruction": "Brühe und Salz zugeben. 20 Minuten bei 100 °C auf Linkslauf garen.",
+          "durationMinutes": 20,
+          "equipmentState": "Thermomix: 100 °C, Linkslauf, Stufe 1"
+        }
+      },
+      "alertText": "Kürbis ist weich. Jetzt pürieren."
+    },
+    {
+      "id": "puerieren",
+      "phaseId": "puerieren",
+      "title": "Kokosmilch zugeben und pürieren",
+      "instruction": "Kokosmilch zugeben und die Suppe mit dem Pürierstab fein pürieren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": ["stabmixer", "topf"],
+      "equipmentState": "Pürierstab im Topf",
+      "ingredients": [
+        { "id": "kokosmilch", "form": "200 ml einfüllen" },
+        { "id": "pfeffer", "form": "nach Geschmack" }
+      ],
+      "variants": {
+        "thermomix": {
+          "instruction": "Kokosmilch zugeben und 30 Sekunden auf Stufe 10 pürieren. Mit Salz und Pfeffer abschmecken.",
+          "durationMinutes": 4,
+          "equipmentState": "Thermomix: Stufe 10"
+        }
+      },
+      "alertText": "Suppe ist cremig. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "puerieren",
+      "title": "Anrichten und servieren",
+      "instruction": "Suppe in vorgewärmte Schalen füllen, mit Kürbiskernen und optional Chiliflocken bestreuen und heiß servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        { "id": "kerne", "form": "optional zum Bestreuen" },
+        { "id": "chili", "form": "optional zum Bestreuen" }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

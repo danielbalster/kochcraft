@@ -1,0 +1,161 @@
+{
+  "id": "steak-mit-kartoffeln",
+  "title": "Steak mit Kartoffeln",
+  "description": "Saftiges Rindersteak mit goldbraunen Salzkartoffeln, schnell gebraten und entspannt in 30 Minuten auf den Tisch gebracht. Die Kartoffeln kochen parallel, während die Pfanne heiß wird.",
+  "images": ["media/recipes/steak-mit-kartoffeln.svg"],
+  "servings": 2,
+  "seasons": ["all"],
+  "tags": ["Hauptgericht", "Fleisch", "Schnell"],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    { "id": "kartoffeln", "name": "Kartoffeln", "amount": 600, "unit": "g", "mandatory": true, "note": "festkochend" },
+    { "id": "rindersteak", "name": "Rindersteaks", "amount": 2, "unit": "Stk.", "mandatory": true, "alternatives": ["Wildschweinsteaks", "Blumenkohlsteaks (vegetarisch)"] },
+    { "id": "salz", "name": "Salz", "mandatory": true },
+    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true },
+    { "id": "oel", "name": "Öl", "amount": 2, "unit": "EL", "mandatory": true, "alternatives": ["Butterschmalz"] },
+    { "id": "butter", "name": "Butter", "amount": 1, "unit": "EL", "mandatory": false, "alternatives": ["Pflanzenmargarine"] },
+    { "id": "knoblauch", "name": "Knoblauchzehe", "amount": 1, "unit": "Stk.", "mandatory": false },
+    { "id": "thymian", "name": "Thymian", "amount": 2, "unit": "Zweige", "mandatory": false, "alternatives": ["Rosmarin"] },
+    { "id": "chili", "name": "Chiliflocken", "amount": 1, "unit": "Prise", "mandatory": false }
+  ],
+  "equipment": [
+    { "id": "messer", "mandatory": true },
+    { "id": "schneidebrett", "mandatory": true },
+    { "id": "schaeler", "mandatory": true },
+    { "id": "topf", "mandatory": true },
+    { "id": "herd", "mandatory": true },
+    { "id": "pfanne", "mandatory": true },
+    { "id": "waage", "mandatory": false }
+  ],
+  "phases": [
+    { "id": "kartoffeln", "name": "Kartoffeln kochen", "startMinute": 0, "durationMinutes": 30, "concurrent": true },
+    { "id": "vorbereiten", "name": "Steak vorbereiten", "startMinute": 0, "durationMinutes": 17 },
+    { "id": "pfanne", "name": "Pfanne erhitzen", "startMinute": 17, "durationMinutes": 3 },
+    { "id": "braten", "name": "Steak anbraten", "startMinute": 20, "durationMinutes": 6 },
+    { "id": "ruhen", "name": "Steak ruhen", "startMinute": 26, "durationMinutes": 4 }
+  ],
+  "preparation": [
+    {
+      "id": "kartoffeln-schaelen",
+      "title": "Kartoffeln schälen und schneiden",
+      "description": "Kartoffeln schälen, waschen und in etwa 3 cm große Würfel schneiden.",
+      "durationMinutes": 10,
+      "ingredientIds": ["kartoffeln"],
+      "equipmentIds": ["messer", "schneidebrett", "schaeler"]
+    },
+    {
+      "id": "steak-tupfen",
+      "title": "Steak vorbereiten",
+      "description": "Steaks mit Küchenpapier trocken tupfen und kühl lagern, bis sie in die Pfanne kommen.",
+      "durationMinutes": 2,
+      "ingredientIds": ["rindersteak"],
+      "equipmentIds": ["schneidebrett"]
+    },
+    {
+      "id": "gewuerze-bereitstellen",
+      "title": "Gewürze und Butter bereitstellen",
+      "description": "Salz, Pfeffer, Öl, Butter und optional Knoblauch und Thymian abwiegen und griffbereit hinstellen.",
+      "durationMinutes": 3,
+      "ingredientIds": ["salz", "pfeffer", "oel", "butter", "knoblauch", "thymian"],
+      "equipmentIds": ["waage"]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-aufsetzen",
+      "phaseId": "kartoffeln",
+      "title": "Kartoffeln aufsetzen",
+      "instruction": "Die geschälten Kartoffelwürfel in den Topf geben, mit 2 l Wasser und 1 TL Salz aufsetzen und zum Kochen bringen. Danach bei mittlerer Hitze köcheln lassen.",
+      "concurrent": true,
+      "backgroundTimer": {
+        "label": "Kartoffeln kochen",
+        "minutes": 30,
+        "alertText": "Kartoffeln sind gar. Topf vom Herd nehmen und abgießen."
+      },
+      "equipmentIds": ["topf", "herd"],
+      "equipmentState": "Herd auf mittlerer Stufe",
+      "ingredients": [
+        { "id": "kartoffeln", "form": "geschält, gewürfelt" },
+        { "id": "salz", "form": "1 TL ins Kochwasser" }
+      ],
+      "nextHint": "Während die Kartoffeln kochen, das Steak vorbereiten."
+    },
+    {
+      "id": "steak-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Steak vorbereiten und warten",
+      "instruction": "Steaks trocken tupfen, rundherum salzen und pfeffern. Knoblauch, Thymian und Butter bereitlegen. Die Kartoffeln in Ruhe weiterköcheln lassen.",
+      "durationMinutes": 17,
+      "equipmentIds": ["schneidebrett"],
+      "equipmentState": "Arbeitsfläche vorbereiten",
+      "ingredients": [
+        { "id": "rindersteak", "form": "trocken getupft, gewürzt" },
+        { "id": "salz", "form": "rundherum" },
+        { "id": "pfeffer", "form": "frisch gemahlen" },
+        { "id": "knoblauch", "form": "angedrückt" },
+        { "id": "thymian", "form": "ganze Zweige" }
+      ],
+      "alertText": "Zeit für die Pfanne. Die Kartoffeln brauchen noch etwa 13 Minuten.",
+      "nextHint": "Die letzten 10 Minuten: Pfanne erhitzen und das Steak anbraten."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "pfanne",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne auf hoher Stufe erhitzen. 1 EL Öl zugeben und kurz heiß werden lassen.",
+      "durationMinutes": 3,
+      "equipmentIds": ["pfanne", "herd"],
+      "equipmentState": "Herd auf hoher Stufe, Pfanne heiß",
+      "ingredients": [
+        { "id": "oel", "form": "1 EL in die heiße Pfanne" }
+      ],
+      "alertText": "Pfanne ist heiß. Jetzt das Steak einlegen."
+    },
+    {
+      "id": "steak-seite-1",
+      "phaseId": "braten",
+      "title": "Steak anbraten – Seite 1",
+      "instruction": "Steak in die heiße Pfanne legen und ohne Bewegen scharf anbraten. Butter, Knoblauch und Thymian dazugeben und das Steak mit dem austretenden Fett übergießen.",
+      "durationMinutes": 3,
+      "equipmentIds": ["pfanne", "herd"],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        { "id": "rindersteak", "form": "in die heiße Pfanne" },
+        { "id": "butter", "form": "1 EL in die Pfanne" },
+        { "id": "knoblauch", "form": "mit in die Pfanne" },
+        { "id": "thymian", "form": "mit in die Pfanne" }
+      ],
+      "alertText": "Steak jetzt wenden."
+    },
+    {
+      "id": "steak-seite-2",
+      "phaseId": "braten",
+      "title": "Steak wenden und Seite 2 anbraten",
+      "instruction": "Steak wenden und die zweite Seite scharf anbraten. Danach die Hitze ausschalten und die Pfanne vom Herd nehmen.",
+      "durationMinutes": 3,
+      "equipmentIds": ["pfanne", "herd"],
+      "equipmentState": "Hohe Hitze, danach ausschalten",
+      "ingredients": [
+        { "id": "rindersteak", "form": "gewendet" }
+      ],
+      "alertText": "Hitze aus, Pfanne beiseite. Das Steak ruht jetzt."
+    },
+    {
+      "id": "steak-ruhen",
+      "phaseId": "ruhen",
+      "title": "Steak ruhen lassen und anrichten",
+      "instruction": "Steak aus der Pfanne nehmen, kurz auf einem Brett ruhen lassen und in Scheiben schneiden. Kartoffeln abgießen und mit dem Steak servieren. Optional mit Chiliflocken bestreuen.",
+      "durationMinutes": 4,
+      "equipmentIds": ["schneidebrett"],
+      "equipmentState": "Ruhen bei Raumtemperatur",
+      "ingredients": [
+        { "id": "rindersteak", "form": "in Scheiben geschnitten" },
+        { "id": "chili", "form": "optional zum Bestreuen" }
+      ],
+      "alertText": "Fertig! Kartoffeln abgießen, anrichten und servieren.",
+      "nextHint": "Kartoffeln abgießen und anrichten."
+    }
+  ]
+}

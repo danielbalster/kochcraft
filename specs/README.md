@@ -1,0 +1,46 @@
+# Specs — Deep Cuisine
+
+This directory contains the spec-driven documentation for every feature of Deep Cuisine. Each feature folder keeps the same six documents:
+
+- `spec.md` — purpose, goals, scope, functional requirements and success criteria
+- `decisions.md` — accepted decisions with consequences
+- `state.md` — current status, approval status, implemented state, open questions and next steps
+- `techdesign.md` — architecture, data, helpers and interactions
+- `userstory.md` — user stories with acceptance criteria
+- `tasks.md` — checkbox task list
+
+## Working With Specs
+
+Use the `spec-driven-development` skill at `.skills/spec-driven-development/SKILLS.md` to:
+
+- run a questionnaire for a new feature,
+- modify an existing feature and update all its documents,
+- implement tasks from a spec,
+- check status,
+- close a session and update handover files.
+
+## Approval Rule
+
+A feature is final only after explicit user approval. Completed implementation is marked `implemented` with `Approval: pending user approval`. Approval changes are recorded in the feature's `state.md` and in the table below.
+
+## Feature Index
+
+| Feature | Status | Approval | Summary |
+| --- | --- | --- | --- |
+| [app-shell](app-shell/spec.md) | implemented | pending user approval | Installable German PWA, themes, routing, persistence, hosting |
+| [recipe-catalog](recipe-catalog/spec.md) | implemented | pending user approval | Static recipes, search, seasonal daily suggestion, detail |
+| [ingredient-checkin](ingredient-checkin/spec.md) | implemented | pending user approval | Scaled ingredient checklist with tags and alternatives |
+| [time-management](time-management/spec.md) | implemented | pending user approval | Timing summary and compact concurrent flow graph |
+| [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection and appliance-aware step variants |
+| [preparation-mode](preparation-mode/spec.md) | implemented | pending user approval | Relaxed checklist for non-time-critical tasks |
+| [cooking-mode](cooking-mode/spec.md) | implemented | pending user approval | Step-by-step cooking with timers, alerts and resume |
+| [recipe-editor](recipe-editor/spec.md) | specified | pending user approval | In-app standalone recipe workspace with images and export |
+| [development-workflow](development-workflow/spec.md) | implemented | pending user approval | Spec-driven skill, approval gate and session handover |
+
+## Current Snapshot
+
+- Application and content language: German.
+- Engineering documentation language: English.
+- Core cooking flow is implemented across the recipe catalog and cooking features.
+- Recipe editor is specified and ready for implementation.
+- See `HANDOVER.md` for current focus and next steps.

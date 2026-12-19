@@ -1,0 +1,54 @@
+# Technical Design: Recipe Catalog
+
+## Data Files
+
+- `public/data/recipes/index.json` — `{ "recipes": ["file.json", ...] }`
+- `public/data/recipes/<file>.json` — one recipe object
+- `public/media/recipes/` — recipe images and media referenced from recipe JSON
+
+## Recipe Schema
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| `id` | string | Stable recipe identifier used in routes and state keys |
+| `title` | string | German recipe title |
+| `description` | string | German introduction |
+| `images` | string[] | Relative media paths |
+| `videos` | string[]? | Optional relative video paths |
+| `servings` | number | Base portions for ingredient amounts |
+| `seasons` | SeasonTag[] | `spring`, `summer`, `autumn`, `winter`, `all` |
+| `tags` | string[] | German category labels |
+| `totalMinutes` | number | Active cooking flow duration |
+| `leadTimeMinutes` | number | Required advance time before cooking starts |
+| `bufferMinutes` | number | Timing buffer |
+| `ingredients` | Ingredient[] | Ingredient definitions |
+| `equipment` | RecipeEquipment[] | Required and optional equipment ids |
+| `phases` | Phase[] | Timeline entries for the flow graph |
+| `preparation` | PreparationTask[] | Non-time-critical tasks |
+| `steps` | CookingStep[] | Ordered cooking instructions |
+
+Ingredient fields: `id`, `name`, optional `amount`, optional `unit`, `mandatory`, optional `alternatives`, optional `note`.
+
+Cooking step fields: `id`, `phaseId`, `title`, `instruction`, optional `durationMinutes`, optional `concurrent`, optional `backgroundTimer`, optional `equipmentIds`, optional `equipmentState`, optional `ingredients`, optional `variants`, optional `alertText`, optional `nextHint`.
+
+## Loading
+
+`src/lib/recipes.ts` loads the index once, fetches all recipe files in parallel and caches the resulting promise. `loadEquipment()` does the same for the equipment catalog. `assetUrl()` prefixes relative paths with `import.meta.env.BASE_URL`.
+
+## Search
+
+`normalizeText()` lowercases text, decomposes accents and strips combining marks. `searchRecipes()` splits the query into tokens and keeps recipes whose combined searchable text contains every token.
+
+## Seasonal Suggestion
+
+- `currentSeason()` maps months to meteorological seasons.
+- `dailySuggestionRecipes()` filters recipes where `seasons` includes `all` or the current season.
+- `pickDailySuggestion()` combines a date key hash with an offset and indexes into the eligible list.
+- `HomePage` holds the offset state and increments it when the user requests another suggestion.
+
+## Pages and Components
+
+- `HomePage` — hero, search field, daily suggestion card, results grid and loading/error notes.
+- `RecipeCard` — image, tags, title, description and metadata.
+- `RecipePage` — back link, media gallery, description, metadata, lead-time hint, portion stepper and numbered flow links.
+- `formatMinutes()` renders German duration labels; `ingredientAmountLabel()` renders scaled amounts for check-in and cooking.
