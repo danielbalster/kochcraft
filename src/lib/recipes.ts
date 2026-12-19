@@ -137,6 +137,12 @@ export const recipeCategories: RecipeCategory[] = [
     description: 'Internationale Klassiker von Mac and Cheese bis Baklava.',
   },
   {
+    id: 'blitzschnell',
+    label: 'Blitzschnell',
+    tag: 'Blitzschnell',
+    description: 'Schnelle Gerichte mit Mikrowelle, Pfanne oder Ofen – in wenigen Minuten auf dem Tisch.',
+  },
+  {
     id: 'bread',
     label: 'Brot backen',
     tag: 'Brot backen',

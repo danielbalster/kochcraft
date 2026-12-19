@@ -1,0 +1,255 @@
+{
+  "id": "fr-gougere",
+  "title": "Gougère",
+  "description": "Herzhafte Käsewindbeutel aus Brandteig mit Gruyère – außen knusprig, innen luftig, der Klassiker aus Burgund.",
+  "images": [
+    "media/recipes/fr-gougere.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Backen",
+    "Snack",
+    "Klassiker"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Gruyère",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Brandteig",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 25,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 50,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Backblech mit Backpapier belegen und Backofen vorheizen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "backblech",
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "brandteig-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Brandteig aufkochen",
+      "instruction": "Wasser, Butter, Salz und Muskat aufkochen. Mehl auf einmal einrühren und die Masse unter Rühren 3 Minuten auf dem Herd abrösten, bis sie sich als Klumpen vom Topf löst.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "wasser",
+          "form": "aufgekocht"
+        },
+        {
+          "id": "mehl",
+          "form": "eingestreut"
+        }
+      ]
+    },
+    {
+      "id": "eier-einarbeiten",
+      "phaseId": "vorbereiten",
+      "title": "Eier und Käse einarbeiten",
+      "instruction": "Teig etwas abkühlen lassen. Eier einzeln mit dem Kochlöffel einarbeiten, bis der Teig glänzt und zäh vom Löffel fällt. Geriebenen Käse unterheben.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "muskatreibe"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "einzeln eingearbeitet"
+        },
+        {
+          "id": "kaese",
+          "form": "gerieben"
+        }
+      ]
+    },
+    {
+      "id": "kleckse-setzen",
+      "phaseId": "vorbereiten",
+      "title": "Kleckse auf das Blech setzen",
+      "instruction": "Mit zwei Löffeln etwa zwölf Kleckse auf das Backpapier setzen und mit etwas abgeriebenem Käse bestreuen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "kaese",
+          "form": "darüber gestreut"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Gougères backen",
+      "instruction": "Im vorgeheizten Backofen bei 200 °C Ober-/Unterhitze 20–25 Minuten backen, bis die Gougères goldbraun und aufgegangen sind. Ofentür während der Backzeit nicht öffnen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "alertText": "Gougères sind goldbraun. Kurz abkühlen lassen."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Lauwarm servieren",
+      "instruction": "Gougères kurz abkühlen lassen und lauwarm servieren.",
+      "durationMinutes": 5,
+      "alertText": "Fertig! Gougères lauwarm servieren."
+    }
+  ]
+}

@@ -20,10 +20,14 @@ Approval: pending user approval
 - A vegetarian Kimchi recipe with ingredients, equipment, step timing and illustration is included.
 - Existing recipes and compiler option ingredients link to ingredient database entries via `catalogId`; recipe equipment lists include only tools and accessories that the recipe content actually uses, and variant appliances match declared step variants.
 - All catalog ingredients and all recipe and compiler option ingredients carry vegan, vegetarian, halal and kosher flags; all equipment entries carry hygiene notes and the catalog provides general hygiene rules.
+- A `Blitzschnell` category provides `Brokkoli aus der Mikrowelle` with the microwave and microwave-safe lidded dish added to the equipment catalog.
+- An `Auflauf` Food Compiler configures noodle or potato bases, five sauces, six cheeses, ten vegetables and protein options with presets and guidance.
+- German and French culinary-training standards are complemented by Bratkartoffeln, Kartoffelklöße, Sauerkraut, Gurkensalat, Apfelkuchen, Käsekuchen, Schweinebraten, Rindergulasch, Frikadellen, Omelette aux fines herbes, Soufflé au fromage, Pommes frites, Crème caramel, Gougère, Piperade, Pot-au-feu, Blanquette de veau, Bouillabaisse, Cassoulet and the classic sauces Velouté, Espagnole and Béarnaise.
+- All new recipes have incrementally generated pixel-art preview images.
 
 ## Open Questions
 
-- Whether real photographs should replace the generated SVG illustrations later.
+- Whether real photographs should replace the generated pixel-art illustrations later.
 
 ## Next Steps
 

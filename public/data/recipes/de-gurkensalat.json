@@ -1,0 +1,216 @@
+{
+  "id": "de-gurkensalat",
+  "title": "Gurkensalat",
+  "description": "Frischer Gurkensalat mit Dill, Essig und Öl – schnell gemacht und die perfekte kühle Beilage.",
+  "images": [
+    "media/recipes/de-gurkensalat.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Beilage",
+    "Salat",
+    "Schnell"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurken",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Sonnenblumenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "ziehen",
+      "name": "Ziehen lassen",
+      "startMinute": 10,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gurken-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gurken in dünne Scheiben schneiden",
+      "instruction": "Gurken waschen und in sehr dünne Scheiben hobeln oder schneiden. Zwiebel nach Belieben fein würfeln. Dill hacken.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "gurke",
+          "form": "in dünnen Scheiben"
+        },
+        {
+          "id": "dill",
+          "form": "gehackt"
+        }
+      ]
+    },
+    {
+      "id": "dressing-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Dressing anrühren",
+      "instruction": "Essig, Öl, Senf, Zucker, Salz und Pfeffer in einer Schüssel verrühren. Gurken und Zwiebel dazugeben und alles vorsichtig mischen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "essig",
+          "form": "Dressing"
+        },
+        {
+          "id": "senf",
+          "form": "Dressing"
+        }
+      ]
+    },
+    {
+      "id": "ziehen",
+      "phaseId": "ziehen",
+      "title": "Kurz durchziehen lassen",
+      "instruction": "Gurkensalat zugedeckt etwa 10 Minuten kühl durchziehen lassen und nochmals abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Gurkensalat gut gekühlt servieren."
+    }
+  ]
+}

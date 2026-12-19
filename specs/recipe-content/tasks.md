@@ -33,3 +33,7 @@
 - [x] Expand the ingredient database with Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln.
 - [x] Add frisch geraspelte Rote Bete, Mango, Sprossen, karamellisierte Zwiebeln and Mais to the Bowl and Salat compilers.
 - [x] Generate pixel-art preview images for all new recipes with the pixel-previews script and verify tests, type check and build.
+- [x] Introduce the Blitzschnell category and add Brokkoli aus der Mikrowelle plus microwave equipment with hygiene notes.
+- [x] Add the Auflauf Food Compiler with noodle/potato bases, sauce, cheese, vegetable and protein slots and presets.
+- [x] Add missing German and French culinary-training standards and the classic base sauces Velouté, Espagnole and Béarnaise.
+- [x] Generate pixel-art preview images incrementally for all new recipes and verify tests, type check and build.

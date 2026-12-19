@@ -1,0 +1,250 @@
+{
+  "id": "fr-piperade",
+  "title": "Piperade",
+  "description": "Baskische Piperade mit Paprika, Tomaten, Zwiebeln und Eiern – schnell, bunt und herzhaft.",
+  "images": [
+    "media/recipes/fr-piperade.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Eier",
+    "Schnell"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Paprika (rot und gelb)",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment (Nelkenpfeffer)",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 8,
+      "durationMinutes": 18
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 26,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Paprika, Tomaten und Zwiebeln schneiden",
+      "instruction": "Paprika in Streifen, Tomaten in Würfel und Zwiebeln in feine Streifen schneiden. Knoblauch fein hacken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika",
+          "form": "in Streifen"
+        },
+        {
+          "id": "tomaten",
+          "form": "gewürfelt"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-schmoren",
+      "phaseId": "garen",
+      "title": "Gemüse schmoren",
+      "instruction": "Olivenöl in der Pfanne erhitzen. Zwiebeln und Paprika 8 Minuten anbraten, Tomaten und Knoblauch dazugeben und weitere 6 Minuten schmoren, bis das Gemüse weich ist.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika",
+          "form": "weich"
+        },
+        {
+          "id": "tomaten",
+          "form": "zerfallen"
+        }
+      ]
+    },
+    {
+      "id": "eier-einarbeiten",
+      "phaseId": "garen",
+      "title": "Eier unterheben",
+      "instruction": "Eier in einer Schüssel verquirlen, salzen und pfeffern. Über das Gemüse gießen und unter langsamem Rühren stocken lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel",
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "verquirlt, gestockt"
+        }
+      ]
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Piperade mit Salz, Pfeffer und Piment abschmecken und sofort servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "piment",
+          "form": "optional"
+        }
+      ],
+      "alertText": "Fertig! Piperade heiß servieren."
+    }
+  ]
+}

@@ -21,7 +21,7 @@ In scope:
 - Configurator on the recipe detail page for compiler recipes.
 - Flow integration using the compiled recipe under the base recipe id.
 - Selection persistence and reset of derived flow state on selection change.
-- Seed compiler recipes: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote/Schnittchen, Sushi and Hefebrot (bread baking).
+- Seed compiler recipes: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote/Schnittchen, Sushi, Hefebrot (bread baking), Couscous-Salat and Auflauf.
 - Recipe Editor support for authoring compiler recipes.
 
 Out of scope:
@@ -95,4 +95,4 @@ Out of scope:
 - Changing the selection resets conflicting flow progress and keeps portions.
 - Normal recipes remain unaffected.
 - The Recipe Editor can author a compiler recipe that loads and compiles in the app.
-- All eight seed compiler recipes are available in German in the catalog, including the bread compiler.
+- All eleven seed compiler recipes are available in German in the catalog, including the bread compiler and the Auflauf compiler with noodle/potato bases, sauces, cheeses, vegetables and proteins.

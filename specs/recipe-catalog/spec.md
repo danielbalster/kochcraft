@@ -36,7 +36,7 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 
 ### Categories
 
-- Recipes carry a cuisine or content category tag, including a `Brot backen` section.
+- Recipes carry a cuisine or content category tag, including a `Blitzschnell` section for quick microwave recipes and a `Brot backen` section.
 - The home screen offers category filters with recipe counts and a short category description.
 - Selecting a category filters the recipe grid to that section; searching covers the whole collection.
 

@@ -1,0 +1,275 @@
+{
+  "id": "de-bratkartoffeln",
+  "title": "Bratkartoffeln",
+  "description": "Knusprige Bratkartoffeln mit Zwiebeln, Majoran und Petersilie – direkt aus der Pfanne.",
+  "images": [
+    "media/recipes/de-bratkartoffeln.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Beilage",
+    "Klassiker",
+    "Pfanne"
+  ],
+  "totalMinutes": 50,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "kg",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Butterschmalz",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Majoran",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 20,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 45,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln waschen, Zwiebeln schälen und alles bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln vorkochen",
+      "instruction": "Kartoffeln gründlich waschen und mit Schale in Salzwasser etwa 20 Minuten kochen, bis sie fast weich sind. Abgießen und kurz ausdampfen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "fast weich gekocht"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln und Zwiebeln schneiden",
+      "instruction": "Kartoffeln pellen und in dicke Scheiben schneiden. Zwiebeln in feine Ringe oder Würfel schneiden.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "in Scheiben"
+        },
+        {
+          "id": "zwiebel",
+          "form": "gewürfelt"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln-braten",
+      "phaseId": "braten",
+      "title": "Kartoffeln goldbraun braten",
+      "instruction": "Butter in einer großen Pfanne erhitzen. Kartoffelscheiben auslegen und bei mittlerer bis hoher Hitze 15 Minuten goldbraun und knusprig braten, nur selten wenden.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "goldbraun"
+        }
+      ],
+      "alertText": "Kartoffeln sind goldbraun. Jetzt die Zwiebeln dazugeben."
+    },
+    {
+      "id": "zwiebeln-braten",
+      "phaseId": "braten",
+      "title": "Zwiebeln und Gewürze ergänzen",
+      "instruction": "Zwiebeln dazugeben und 8 Minuten mitbraten, bis sie weich und leicht gebräunt sind. Mit Salz, Pfeffer, Paprika und Majoran würzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "weich gebraten"
+        },
+        {
+          "id": "majoran",
+          "form": "untergemischt"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Petersilie servieren",
+      "instruction": "Petersilie hacken, über die Bratkartoffeln streuen und sofort servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        }
+      ],
+      "alertText": "Fertig! Bratkartoffeln heiß servieren."
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "id": "de-apfelkuchen",
+  "title": "Apfelkuchen",
+  "description": "Saftiger gedeckter Apfelkuchen mit Mürbeteig, Zimt und Zitronensaft – der Klassiker aus dem Backofen.",
+  "images": [
+    "media/recipes/de-apfelkuchen.png"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Kuchen",
+    "Backen",
+    "Süß"
+  ],
+  "totalMinutes": 97,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Päckchen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "aepfel",
+      "name": "Äpfel",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "note": "säuerlich, z. B. Boskoop",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig und Füllung",
+      "startMinute": 0,
+      "durationMinutes": 32
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 32,
+      "durationMinutes": 55
+    },
+    {
+      "id": "fertig",
+      "name": "Abkühlen",
+      "startMinute": 87,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten bereitstellen",
+      "description": "Butter weich werden lassen, Äpfel waschen und die Form bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "butter",
+        "aepfel"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Mürbeteig kneten",
+      "instruction": "Mehl, Butter, Zucker, Eier, Backpulver und Salz zu einem glatten Teig verarbeiten. Zur Hälfte in die gefettete Form drücken und kalt stellen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Teig"
+        },
+        {
+          "id": "butter",
+          "form": "weich"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Mehl, Butter, Zucker, Eier, Backpulver und Salz in der Küchenmaschine zu einem glatten Teig kneten. Zur Hälfte in die gefettete Form drücken und kalt stellen.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine: Knetstufe"
+        }
+      }
+    },
+    {
+      "id": "aepfel-vorbereiten",
+      "phaseId": "teig",
+      "title": "Äpfel vorbereiten",
+      "instruction": "Äpfel schälen, entkernen und in Spalten schneiden. Mit Zitronensaft und Zimt mischen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "aepfel",
+          "form": "in Spalten"
+        },
+        {
+          "id": "zitrone",
+          "form": "Saft"
+        },
+        {
+          "id": "zimt",
+          "form": "über die Äpfel"
+        }
+      ]
+    },
+    {
+      "id": "belegen",
+      "phaseId": "teig",
+      "title": "Kuchen belegen",
+      "instruction": "Äpfel auf dem Teigboden verteilen und die zweite Teighälfte als Deckel oder Streusel darüber geben.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "aepfel",
+          "form": "belegt"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Apfelkuchen backen",
+      "instruction": "Im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze etwa 55 Minuten backen, bis der Kuchen goldbraun ist und ein Holzstäbchen sauber herauskommt.",
+      "durationMinutes": 55,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "alertText": "Apfelkuchen ist fertig gebacken. Kurz abkühlen lassen."
+    },
+    {
+      "id": "abkuehlen",
+      "phaseId": "fertig",
+      "title": "Abkühlen lassen und anschneiden",
+      "instruction": "Kuchen in der Form etwas abkühlen lassen, dann vorsichtig lösen und in Stücke schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer"
+      ],
+      "alertText": "Fertig! Apfelkuchen warm oder kalt servieren."
+    }
+  ]
+}

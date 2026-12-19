@@ -1,0 +1,212 @@
+{
+  "id": "fr-omelette-fines-herbes",
+  "title": "Omelette aux fines herbes",
+  "description": "Französische Kräuteromelette: cremig-stockend gerollt, mit Petersilie, Schnittlauch und Estragon.",
+  "images": [
+    "media/recipes/fr-omelette-fines-herbes.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Eier",
+    "Schnell"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "catalogId": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "estragon",
+      "catalogId": "estragon",
+      "name": "Estragon",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 7
+    },
+    {
+      "id": "braten",
+      "name": "Stocken lassen",
+      "startMinute": 7,
+      "durationMinutes": 6
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 13,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kraeuter-hacken",
+      "phaseId": "vorbereiten",
+      "title": "Kräuter hacken",
+      "instruction": "Petersilie, Schnittlauch und Estragon fein hacken.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "schnittlauch",
+          "form": "fein geschnitten"
+        }
+      ]
+    },
+    {
+      "id": "eier-verquirlen",
+      "phaseId": "vorbereiten",
+      "title": "Eier verquirlen",
+      "instruction": "Eier mit Salz und Pfeffer verquirlen, ohne zu schaumig zu schlagen. Gehackte Kräuter unterheben.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "verquirlt"
+        }
+      ]
+    },
+    {
+      "id": "omelette-stocken",
+      "phaseId": "braten",
+      "title": "Omelette cremig stocken lassen",
+      "instruction": "Butter in einer beschichteten Pfanne bei mittlerer Hitze schmelzen. Eimasse hineingeben und mit einem Teigschaber unter Rühren für 30 Sekunden bewegen, dann 2 Minuten ruhen lassen, bis die Oberfläche fast fest ist.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze"
+    },
+    {
+      "id": "falten",
+      "phaseId": "fertig",
+      "title": "Omelette falten und servieren",
+      "instruction": "Omelette vorsichtig zusammenklappen, auf einen Teller gleiten lassen und sofort servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "alertText": "Fertig! Omelette sofort servieren."
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": "de-kartoffelkloesse",
+  "title": "Kartoffelklöße",
+  "description": "Fluffige Kartoffelklöße aus gekochten Kartoffeln, Ei und etwas Mehl – klassisch als Beilage zu Braten und Sauce.",
+  "images": [
+    "media/recipes/de-kartoffelkloesse.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Beilage",
+    "Klassiker",
+    "Kartoffel"
+  ],
+  "totalMinutes": 70,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "kg",
+      "note": "mehligkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 30,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 45,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 65,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen, waschen und in gleich große Stücke schneiden.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln weich kochen",
+      "instruction": "Kartoffeln in Salzwasser etwa 20 Minuten weich kochen, abgießen und gut ausdampfen lassen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "weich gekocht"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln-pressen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln pressen und Teig mischen",
+      "instruction": "Warme Kartoffeln durch die Kartoffelpresse drücken. Mit Mehl, Eiern, Muskat und Salz zu einem glatten Teig verarbeiten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "kartoffelpresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gepresst"
+        },
+        {
+          "id": "eier",
+          "form": "untergemischt"
+        },
+        {
+          "id": "mehl",
+          "form": "untergearbeitet"
+        }
+      ]
+    },
+    {
+      "id": "kloesse-formen",
+      "phaseId": "formen",
+      "title": "Klöße formen",
+      "instruction": "Mit feuchten Händen acht gleich große Klöße formen und leicht rund rollen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "zu Klößen geformt"
+        }
+      ],
+      "nextHint": "Wasserbad vorbereiten und Klöße vorsichtig einlegen."
+    },
+    {
+      "id": "kloesse-ziehen",
+      "phaseId": "garen",
+      "title": "In Salzwasser ziehen lassen",
+      "instruction": "Reichlich Salzwasser in einem weiten Topf erhitzen und die Klöße vorsichtig einlegen. Bei milder Hitze 15–20 Minuten ziehen lassen, nicht stark kochen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "milde Hitze, nicht kochend",
+      "alertText": "Klöße sind fertig, wenn sie an der Oberfläche schwimmen."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abtropfen und servieren",
+      "instruction": "Klöße mit der Schaumkelle herausheben, kurz abtropfen lassen und nach Belieben mit etwas zerlassener Butter servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "zerlassen, optional"
+        }
+      ],
+      "alertText": "Fertig! Kartoffelklöße heiß servieren."
+    }
+  ]
+}

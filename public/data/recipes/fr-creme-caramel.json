@@ -1,0 +1,267 @@
+{
+  "id": "fr-creme-caramel",
+  "title": "Crème caramel",
+  "description": "Französischer Karamellpudding mit dunklem Karamell und cremiger Vanille-Eiermasse, langsam im Wasserbad gebacken.",
+  "images": [
+    "media/recipes/fr-creme-caramel.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Dessert",
+    "Süß",
+    "Ofen"
+  ],
+  "totalMinutes": 65,
+  "leadTimeMinutes": 240,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eigelb",
+      "name": "Eigelb",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "vanille",
+      "catalogId": "vanilleschote",
+      "name": "Vanilleschote",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "backen",
+      "name": "Im Wasserbad backen",
+      "startMinute": 20,
+      "durationMinutes": 40
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 60,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten bereitstellen und Förmchen bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "zucker",
+        "eier",
+        "milch",
+        "sahne"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    },
+    {
+      "id": "kuehlen",
+      "title": "Karamellpudding kühlen",
+      "description": "Den fertig gebackenen Crème caramel mindestens 4 Stunden kalt stellen, damit er fest wird und sich gut stürzen lässt.",
+      "durationMinutes": 240
+    }
+  ],
+  "steps": [
+    {
+      "id": "karamell-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Karamell kochen",
+      "instruction": "100 g Zucker in einem Topf bei mittlerer Hitze ohne Rühren schmelzen und goldbraun karamellisieren. Sofort in die Förmchen füllen und diese schwenken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zucker",
+          "form": "Karamell"
+        }
+      ],
+      "alertText": "Karamell ist fertig. Vorsichtig weiterarbeiten, er ist sehr heiß."
+    },
+    {
+      "id": "eimasse-ruehren",
+      "phaseId": "vorbereiten",
+      "title": "Eimasse verrühren",
+      "instruction": "Milch, Sahne, Vanilleschote und restlichen Zucker (100 g) erhitzen, ohne zu kochen. Eier und Eigelbe in einer Schüssel verrühren und die warme Milch langsam einrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "milch",
+          "form": "erwärmt"
+        },
+        {
+          "id": "eier",
+          "form": "verquirlt"
+        },
+        {
+          "id": "vanille",
+          "form": "ausgekratzt"
+        }
+      ]
+    },
+    {
+      "id": "abseihen",
+      "phaseId": "vorbereiten",
+      "title": "Masse abseihen und einfüllen",
+      "instruction": "Masse durch ein Sieb in die Förmchen gießen. Förmchen in eine Auflaufform mit heißem Wasser stellen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "sieb",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "sahne",
+          "form": "eingefüllt"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Wasserbad backen",
+      "instruction": "Im vorgeheizten Backofen bei 150 °C Ober-/Unterhitze etwa 40 Minuten im Wasserbad backen, bis die Creme stockt und in der Mitte noch leicht wackelt.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "150 °C Ober-/Unterhitze, Wasserbad",
+      "alertText": "Crème caramel ist gestockt. Aus dem Wasserbad nehmen und abkühlen lassen."
+    },
+    {
+      "id": "stuerzen",
+      "phaseId": "fertig",
+      "title": "Kühlen und stürzen",
+      "instruction": "Nach dem Abkühlen für mindestens 4 Stunden in den Kühlschrank stellen. Vor dem Servieren mit einem Messer lösen und auf Teller stürzen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer"
+      ],
+      "alertText": "Fertig! Crème caramel gestürzt servieren."
+    }
+  ]
+}

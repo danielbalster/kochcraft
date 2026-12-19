@@ -1,0 +1,288 @@
+{
+  "id": "basis-sauce-espagnole",
+  "title": "Sauce Espagnole",
+  "description": "Französische braune Grundsauce (Muttersauce) aus brauner Mehlschwitze, Rinderbrühe, Gemüse und Kräutern – kräftige Basis für dunkle Saucen.",
+  "images": [
+    "media/recipes/basis-sauce-espagnole.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-stange",
+      "name": "Staudensellerie",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "name": "Rinderbrühe",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfefferkörner",
+      "mandatory": true,
+      "amount": 8,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "bratgemuese",
+      "name": "Bratgemüse",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "startMinute": 12,
+      "durationMinutes": 33
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebeln, Möhre und Sellerie fein würfeln.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "zwiebel",
+        "moehren",
+        "sellerie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "bratgemuese-anbraten",
+      "phaseId": "bratgemuese",
+      "title": "Bratgemüse goldbraun anbraten",
+      "instruction": "Butter im Topf schmelzen und die gewürfelten Zwiebeln, Möhre und Sellerie 8 Minuten goldbraun anbraten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "goldbraun"
+        },
+        {
+          "id": "moehren",
+          "form": "goldbraun"
+        }
+      ]
+    },
+    {
+      "id": "braune-mehlschwitze",
+      "phaseId": "bratgemuese",
+      "title": "Braune Mehlschwitze herstellen",
+      "instruction": "Mehl über das Gemüse stäuben und unter Rühren etwa 4 Minuten zu einer nussbraunen Mehlschwitze rösten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "nussbraun geröstet"
+        }
+      ]
+    },
+    {
+      "id": "ablöschen",
+      "phaseId": "sauce",
+      "title": "Ablöschen und reduzieren",
+      "instruction": "Rinderbrühe und passierte Tomaten angießen, Lorbeer, Thymian und Pfefferkörner dazugeben. Sauce etwa 30 Minuten bei kleiner Hitze reduzieren lassen.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "eingerührt"
+        },
+        {
+          "id": "tomaten",
+          "form": "eingerührt"
+        }
+      ],
+      "alertText": "Sauce ist reduziert. Durch ein Sieb passieren und abschmecken."
+    },
+    {
+      "id": "passieren",
+      "phaseId": "sauce",
+      "title": "Passieren und abschmecken",
+      "instruction": "Sauce durch ein Sieb streichen, mit Salz und Pfeffer abschmecken und bei Bedarf etwas einkochen lassen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "topf",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Sauce Espagnole ist fertig."
+    }
+  ]
+}

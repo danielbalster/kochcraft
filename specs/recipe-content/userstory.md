@@ -74,3 +74,14 @@ Acceptance criteria:
 - `Weltklassiker` offers 10 international classic recipes.
 - Additional pepper, lentil, salad and vegetable varieties are available in the ingredient database and used in recipes.
 - Every ingredient in the seed database is used in at least one recipe or compiler option.
+
+## US-9: Cook quick microwave dishes, configurable casseroles and training classics
+
+As a home cook, I want a quick microwave category, a configurable casserole compiler and the core German and French training dishes so that the catalog covers fast everyday meals and culinary basics.
+
+Acceptance criteria:
+- A `Blitzschnell` category offers broccoli cooked in the microwave at 800–1000 watts for about five minutes with a lidded microwave-safe dish.
+- The `Auflauf` compiler lets me pick noodles or potatoes, sauces, cheese, many vegetables including broccoli, cauliflower, tomatoes and onions, and optional minced meat, chicken, ham, tofu or no protein.
+- German standards such as Bratkartoffeln, Kartoffelklöße, Sauerkraut, Schweinebraten, Rindergulasch and Frikadellen are available.
+- French standards such as Omelette aux fines herbes, Soufflé au fromage, Pot-au-feu, Blanquette de veau, Bouillabaisse and Cassoulet are available, alongside Velouté, Espagnole and Béarnaise base sauces.
+- Every new recipe has a generated pixel-art preview image.

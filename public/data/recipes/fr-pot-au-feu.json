@@ -1,0 +1,350 @@
+{
+  "id": "fr-pot-au-feu",
+  "title": "Pot-au-feu",
+  "description": "Französischer Eintopf aus Rindfleisch, Markknochen und Suppengemüse, langsam gekocht und mit Brühe und Senf serviert.",
+  "images": [
+    "media/recipes/fr-pot-au-feu.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Eintopf",
+    "Klassiker"
+  ],
+  "totalMinutes": 160,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rindfleisch",
+      "name": "Rindfleisch (Brust oder Schulter)",
+      "mandatory": true,
+      "amount": 1.2,
+      "unit": "kg",
+      "alternatives": [
+        "Seitanbraten (vegan)",
+        "Tempeh (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "markknochen",
+      "name": "Markknochen",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "Gemüseknochen (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lauch",
+      "catalogId": "lauch",
+      "name": "Lauch",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Knollensellerie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfefferkörner",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf zum Servieren",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "kochen",
+      "name": "Sanft kochen",
+      "startMinute": 25,
+      "durationMinutes": 125
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 150,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Fleisch abspülen, Gemüse putzen und in gleichmäßige Stücke schneiden.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "rindfleisch",
+        "moehren",
+        "lauch",
+        "sellerie",
+        "kartoffeln"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fleisch-ansetzen",
+      "phaseId": "vorbereiten",
+      "title": "Fleisch mit kaltem Wasser ansetzen",
+      "instruction": "Rindfleisch in einen großen Topf mit kaltem Wasser legen, langsam erhitzen und den Schaum abschöpfen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "rindfleisch",
+          "form": "im Sud"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-zubereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Zwiebeln halbieren und mit den Schnittflächen nach unten kurz anrösten. Möhren, Lauch, Sellerie und Knoblauch grob schneiden und in den Topf geben.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "moehren",
+          "form": "grob geschnitten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "geröstet"
+        }
+      ]
+    },
+    {
+      "id": "sanft-kochen",
+      "phaseId": "kochen",
+      "title": "Sanft 2 Stunden kochen",
+      "instruction": "Lorbeer, Thymian und Pfefferkörner dazugeben. Bei milder Hitze 2 Stunden sanft kochen lassen, bis das Fleisch weich ist. Schaum regelmäßig abschöpfen.",
+      "durationMinutes": 110,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "rindfleisch",
+          "form": "weich gekocht"
+        }
+      ],
+      "alertText": "Fleisch ist weich. Kartoffeln ergänzen und abschmecken."
+    },
+    {
+      "id": "kartoffeln-garen",
+      "phaseId": "kochen",
+      "title": "Kartoffeln mitgaren",
+      "instruction": "Kartoffeln in großen Stücken dazugeben und in den letzten 15 Minuten weich kochen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "weich gekocht"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Fleisch und Gemüse separat anrichten",
+      "instruction": "Fleisch in Scheiben schneiden, mit Gemüse und Kartoffeln anrichten, die klare Brühe abschmecken und mit Senf servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "senf",
+          "form": "zum Servieren"
+        }
+      ],
+      "alertText": "Fertig! Pot-au-feu heiß servieren."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "fr-pommes-frites",
+  "title": "Pommes frites",
+  "description": "Knusprige französische Pommes frites nach dem Zweiphasen-Prinzip: erst bei 160 °C vorgegart, dann bei 180 °C goldbraun und knusprig frittiert.",
+  "images": [
+    "media/recipes/fr-pommes-frites.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Beilage",
+    "Fritteuse",
+    "Klassiker"
+  ],
+  "totalMinutes": 50,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "kg",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl zum Frittieren",
+      "mandatory": true,
+      "note": "ca. 2 l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "frittieren",
+      "name": "Frittieren",
+      "startMinute": 20,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 45,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und in gleichmäßige Stifte schneiden.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "kartoffeln"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln in Stifte schneiden",
+      "instruction": "Kartoffeln in etwa 1 cm dicke Stifte schneiden und in kaltem Wasser gründlich von Stärke befreien. Anschließend sehr gut trocken tupfen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Stifte, gut getrocknet"
+        }
+      ]
+    },
+    {
+      "id": "vorfrittieren",
+      "phaseId": "frittieren",
+      "title": "Bei 160 °C vorfrittieren",
+      "instruction": "Öl in der Fritteuse auf 160 °C erhitzen. Kartoffelstifte in Portionen 5 Minuten vorfrittieren, bis sie weich sind, aber noch hell bleiben. Herausnehmen und abkühlen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "fritteuse"
+      ],
+      "equipmentState": "160 °C",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Frittieröl"
+        }
+      ],
+      "alertText": "Pommes sind vorgegart. Vor dem zweiten Durchgang etwas abkühlen lassen."
+    },
+    {
+      "id": "fertig-frittieren",
+      "phaseId": "frittieren",
+      "title": "Bei 180 °C goldbraun frittieren",
+      "instruction": "Öl auf 180 °C erhitzen und die Pommes in Portionen 3 Minuten goldbraun und knusprig frittieren. Auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "fritteuse"
+      ],
+      "equipmentState": "180 °C",
+      "alertText": "Pommes sind goldbraun und knusprig. Sofort salzen."
+    },
+    {
+      "id": "salzen",
+      "phaseId": "fertig",
+      "title": "Salzen und servieren",
+      "instruction": "Pommes frites direkt nach dem Frittieren mit Salz bestreuen und heiß servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "großzügig"
+        }
+      ],
+      "alertText": "Fertig! Pommes frites salzen und heiß servieren."
+    }
+  ]
+}

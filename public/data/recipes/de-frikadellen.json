@@ -1,0 +1,280 @@
+{
+  "id": "de-frikadellen",
+  "title": "Frikadellen",
+  "description": "Klassische Frikadellen (Buletten) aus Hackfleisch, Zwiebeln, Ei und eingeweichtem Brötchen – außen knusprig, innen saftig.",
+  "images": [
+    "media/recipes/de-frikadellen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Pfanne",
+    "Klassiker"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Hackfleisch (gemischt)",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "broetchen",
+      "name": "Altes Brötchen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Weizenmehl (vegan)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Ei",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Majoran",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 20,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 40,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Brötchen in Wasser einweichen, Zwiebel fein schneiden und Petersilie hacken.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "broetchen",
+        "zwiebel",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fleischteig-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Frikadellenteig mischen",
+      "instruction": "Brötchen gut ausdrücken und mit Hackfleisch, Ei, Zwiebel, Senf, Majoran, Salz und Pfeffer zu einem glatten Teig verkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Frikadellenteig"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        }
+      ]
+    },
+    {
+      "id": "frikadellen-formen",
+      "phaseId": "vorbereiten",
+      "title": "Frikadellen formen",
+      "instruction": "Mit feuchten Händen acht gleichmäßige, flache Frikadellen formen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "geformt"
+        }
+      ]
+    },
+    {
+      "id": "frikadellen-braten",
+      "phaseId": "braten",
+      "title": "Von beiden Seiten goldbraun braten",
+      "instruction": "Butter in einer Pfanne erhitzen und die Frikadellen bei mittlerer Hitze etwa 8 Minuten pro Seite goldbraun durchbraten.",
+      "durationMinutes": 16,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze, ca. 8 Minuten pro Seite",
+      "alertText": "Frikadellen sind goldbraun. Mit der Gabel prüfen, ob sie durchgegart sind."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Frikadellen auf Küchenpapier kurz abtropfen lassen und mit Petersilie bestreut servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt, optional"
+        }
+      ],
+      "alertText": "Fertig! Frikadellen heiß oder kalt servieren."
+    }
+  ]
+}

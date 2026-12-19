@@ -1,0 +1,281 @@
+{
+  "id": "de-kaesekuchen",
+  "title": "Käsekuchen",
+  "description": "Cremiger Käsekuchen mit Mürbeteig, Quark, Eiern und einem Hauch Zitrone – klassisch gebacken im Ofen.",
+  "images": [
+    "media/recipes/de-kaesekuchen.png"
+  ],
+  "servings": 12,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Kuchen",
+    "Backen",
+    "Süß"
+  ],
+  "totalMinutes": 100,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "muerbeteig",
+      "subRecipeId": "basis-muerbeteig",
+      "name": "Mürbeteig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Rezept",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "quark",
+      "name": "Speisequark",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "kg",
+      "note": "20 % Fett",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 220,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "vanille",
+      "catalogId": "vanilleschote",
+      "name": "Vanilleschote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 25,
+      "durationMinutes": 65
+    },
+    {
+      "id": "fertig",
+      "name": "Abkühlen",
+      "startMinute": 90,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten bereitstellen",
+      "description": "Alle Zutaten für die Quarkmasse abwiegen und auf Zimmertemperatur bringen. Backform einfetten.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "quark",
+        "eier",
+        "sahne",
+        "zucker"
+      ],
+      "equipmentIds": [
+        "backblech",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-auslegen",
+      "phaseId": "vorbereiten",
+      "title": "Mürbeteig in die Form geben",
+      "instruction": "Mürbeteig in eine gefettete Springform drücken und einen Rand von etwa 3 cm hochziehen. Kalt stellen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "muerbeteig",
+          "form": "in die Form gedrückt"
+        }
+      ]
+    },
+    {
+      "id": "quarkmasse-ruehren",
+      "phaseId": "vorbereiten",
+      "title": "Quarkmasse anrühren",
+      "instruction": "Quark, Zucker, Eier, Sahne, Zitronensaft und Zitronenschale mit dem Mixer glatt rühren. Mehl unterheben und nach Belieben das Mark der Vanilleschote dazugeben.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "schuessel",
+        "mixer",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "quark",
+          "form": "Quarkmasse"
+        },
+        {
+          "id": "zitrone",
+          "form": "Saft und Abrieb"
+        }
+      ]
+    },
+    {
+      "id": "fuellen",
+      "phaseId": "vorbereiten",
+      "title": "Füllung einfüllen",
+      "instruction": "Quarkmasse auf den Mürbeteig geben und glatt streichen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "quark",
+          "form": "geglättet"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Käsekuchen backen",
+      "instruction": "Im vorgeheizten Backofen bei 160 °C Ober-/Unterhitze etwa 65 Minuten backen. Nach 40 Minuten bei Bedarf mit Backpapier abdecken.",
+      "durationMinutes": 65,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "160 °C Ober-/Unterhitze",
+      "alertText": "Käsekuchen ist fertig, wenn der Rand fest und die Mitte noch leicht wackelig ist."
+    },
+    {
+      "id": "abkuehlen",
+      "phaseId": "fertig",
+      "title": "Langsam abkühlen lassen",
+      "instruction": "Ofen ausschalten, Kuchen bei leicht geöffneter Tür 10 Minuten ruhen lassen und anschließend vollständig abkühlen lassen, damit er nicht einreißt.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ],
+      "alertText": "Fertig! Käsekuchen gut gekühlt servieren."
+    }
+  ]
+}

@@ -39,7 +39,11 @@ test('all recipes are valid and reference existing media', () => {
 test('every requested category has the required recipe count with 3/4 vegetarian and 1/4 meat or fish', () => {
   const { recipes } = loadRecipes();
   const required = recipeCategories.filter(
-    (category) => category.id !== 'more' && category.id !== 'bread' && category.id !== 'base-recipes',
+    (category) =>
+      category.id !== 'more' &&
+      category.id !== 'bread' &&
+      category.id !== 'base-recipes' &&
+      category.id !== 'blitzschnell',
   );
   for (const category of required) {
     const inCategory = recipes.filter((recipe) => recipeCategory(recipe).id === category.id);
@@ -119,6 +123,34 @@ test('bread section exists and provides a compiler recipe', () => {
   assert.ok(bread.length >= 10, 'bread section should contain a set of bread recipes');
   const compilerBread = bread.find((recipe) => recipe.id === 'brot-backen');
   assert.ok(compilerBread?.compiler, 'bread recipes should include a Food Compiler');
+});
+
+test('Blitzschnell category provides microwave broccoli and equipment catalog lists the microwave', () => {
+  const { recipes } = loadRecipes();
+  const category = recipeCategories.find((entry) => entry.id === 'blitzschnell');
+  assert.ok(category, 'Blitzschnell category should exist');
+  const quick = recipes.filter((recipe) => recipeCategory(recipe).id === 'blitzschnell');
+  const broccoli = quick.find((recipe) => recipe.id === 'blitzschnell-brokkoli');
+  assert.ok(broccoli, 'microwave broccoli recipe should exist');
+  assert.ok(broccoli.equipment.some((item) => item.id === 'mikrowelle'), 'broccoli should use the microwave');
+  const equipment = JSON.parse(
+    readFileSync(join(process.cwd(), 'public', 'data', 'equipment.json'), 'utf8'),
+  ) as { equipment: { id: string; name: string }[] };
+  assert.ok(equipment.equipment.some((item) => item.id === 'mikrowelle'));
+  assert.ok(equipment.equipment.some((item) => item.id === 'mikrowellengeschirr'));
+});
+
+test('Auflauf compiler offers noodle and potato bases with sauce, cheese, vegetables and protein options', () => {
+  const { recipes } = loadRecipes();
+  const auflauf = recipes.find((recipe) => recipe.id === 'auflauf');
+  assert.ok(auflauf?.compiler, 'Auflauf compiler should exist');
+  const slots = new Map(auflauf.compiler.slots.map((slot) => [slot.id, slot]));
+  assert.deepEqual(slots.get('base')?.options.map((option) => option.id), ['nudeln', 'kartoffeln']);
+  assert.ok((slots.get('sauce')?.options.length ?? 0) >= 4, 'sauce variations should be available');
+  assert.ok((slots.get('cheese')?.options.length ?? 0) >= 4, 'cheese variations should be available');
+  assert.ok((slots.get('vegetables')?.options.length ?? 0) >= 8, 'many vegetable options should be available');
+  assert.ok(slots.get('protein')?.options.some((option) => option.id === 'hackfleisch'));
+  assert.ok(slots.get('protein')?.options.some((option) => option.id === 'tofu'));
 });
 
 test('referenced recipe equipment is declared and part of the recipe equipment set', () => {

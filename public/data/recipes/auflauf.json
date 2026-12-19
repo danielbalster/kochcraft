@@ -1,0 +1,1273 @@
+{
+  "id": "auflauf",
+  "title": "Auflauf",
+  "description": "Auflauf nach Baukasten: Nudeln oder Kartoffeln, cremige, fruchtige oder käsebasierte Sauce, Käse nach Wahl und beliebig viele Gemüse- und Proteinzutaten – alles im Ofen überbacken.",
+  "images": [
+    "media/recipes/auflauf.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weitere Rezepte",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Food Compiler",
+    "Auflauf",
+    "Ofen"
+  ],
+  "totalMinutes": 90,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 40
+    },
+    {
+      "id": "schichten",
+      "name": "Schichten",
+      "startMinute": 40,
+      "durationMinutes": 10
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 50,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 85,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle gewählten Zutaten waschen, schälen und wie beschrieben zuschneiden. Auflaufform und Schneidebrett bereitstellen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backblech"
+      ]
+    },
+    {
+      "id": "ofen-vorheizen",
+      "title": "Backofen vorheizen",
+      "description": "Backofen auf 180 °C Ober-/Unterhitze vorheizen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "ofen-vorheizen",
+      "phaseId": "vorbereiten",
+      "title": "Backofen vorheizen",
+      "instruction": "Backofen auf 180 °C Ober-/Unterhitze vorheizen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze"
+    },
+    {
+      "id": "form-fetten",
+      "phaseId": "vorbereiten",
+      "title": "Auflaufform einfetten",
+      "instruction": "Auflaufform mit Butter einfetten.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "zum Einfetten"
+        }
+      ]
+    },
+    {
+      "id": "sauce-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Auflaufsauce anrühren",
+      "instruction": "Die gewählte Sauce zubereiten beziehungsweise anrühren und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "zum Abschmecken"
+        },
+        {
+          "id": "pfeffer",
+          "form": "zum Abschmecken"
+        }
+      ]
+    },
+    {
+      "id": "schichten",
+      "phaseId": "schichten",
+      "title": "Auflauf schichten",
+      "instruction": "Vorbereitete Basis in die Form geben, mit gewähltem Gemüse und optionalem Protein mischen, Sauce gleichmäßig darüber verteilen und mit Käse bestreuen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "basis",
+          "form": "vorbereitet"
+        },
+        {
+          "id": "kaese",
+          "form": "gerieben oder zerbröselt"
+        }
+      ],
+      "nextHint": "Auflauf zügig in den heißen Ofen geben."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Goldbraun überbacken",
+      "instruction": "Auflauf im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze etwa 35 Minuten backen, bis die Oberfläche goldbraun ist und die Sauce blubbert.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Auflauf in einer passenden Form im Korb der Heißluftfritteuse bei 170 °C etwa 25 Minuten backen, bis die Oberfläche goldbraun ist.",
+          "durationMinutes": 25,
+          "equipmentState": "Heißluftfritteuse: 170 °C"
+        }
+      },
+      "alertText": "Auflauf ist goldbraun. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "ruhen-servieren",
+      "phaseId": "fertig",
+      "title": "Ruhen lassen und servieren",
+      "instruction": "Auflauf 5 Minuten ruhen lassen, in Portionen schneiden und heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer"
+      ],
+      "alertText": "Fertig! Auflauf heiß servieren."
+    }
+  ],
+  "compiler": {
+    "guidance": [
+      {
+        "id": "auflauf-sauce",
+        "title": "Die Sauce bindet den Auflauf",
+        "text": "Sahne- und Käsesauce machen den Auflauf cremig, Tomatensauce bleibt fruchtiger und leichter. Sauce erst kurz vor dem Schichten anrühren.",
+        "slotId": "sauce"
+      },
+      {
+        "id": "auflauf-gemuese",
+        "title": "Feuchtes Gemüse vorbereiten",
+        "text": "Brokkoli und Blumenkohl in kleine Röschen teilen, damit sie in der Backzeit gar werden. Champignons und Zucchini vorher gut abtropfen lassen.",
+        "slotId": "vegetables"
+      },
+      {
+        "id": "auflauf-kaese",
+        "title": "Käse für die Kruste",
+        "text": "Milde Sorten wie Gouda und Mozzarella schmelzen gleichmäßig, Gruyère gibt mehr Würze. Ein Teil des Käses kann in die Sauce, der Rest kommt obenauf.",
+        "slotId": "cheese"
+      },
+      {
+        "id": "auflauf-protein",
+        "title": "Protein vorher anbraten",
+        "text": "Hackfleisch, Hähnchen und Tofu vor dem Schichten anbraten. So bleiben sie saftig und bekommen Röstaromen.",
+        "slotId": "protein"
+      }
+    ],
+    "presets": [
+      {
+        "id": "auflauf-nudel-hack",
+        "name": "Nudelauflauf mit Hackfleisch",
+        "description": "Nudeln, Tomatensauce, Gouda, Zwiebeln und Tomaten mit Hackfleisch.",
+        "selection": {
+          "base": [
+            "nudeln"
+          ],
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "gouda"
+          ],
+          "vegetables": [
+            "zwiebeln",
+            "tomaten"
+          ],
+          "protein": [
+            "hackfleisch"
+          ]
+        }
+      },
+      {
+        "id": "auflauf-kartoffel-brokkoli",
+        "name": "Kartoffel-Brokkoli-Auflauf",
+        "description": "Kartoffelscheiben mit Brokkoli in Sahnesauce, überbacken mit Gouda.",
+        "selection": {
+          "base": [
+            "kartoffeln"
+          ],
+          "sauce": [
+            "sahne"
+          ],
+          "cheese": [
+            "gouda"
+          ],
+          "vegetables": [
+            "brokkoli"
+          ],
+          "protein": [
+            "keine"
+          ]
+        }
+      },
+      {
+        "id": "auflauf-blumenkohl",
+        "name": "Blumenkohlauflauf",
+        "description": "Blumenkohl und Kartoffeln mit Béchamel und Emmentaler.",
+        "selection": {
+          "base": [
+            "kartoffeln"
+          ],
+          "sauce": [
+            "bechamel"
+          ],
+          "cheese": [
+            "emmentaler"
+          ],
+          "vegetables": [
+            "blumenkohl"
+          ],
+          "protein": [
+            "keine"
+          ]
+        }
+      },
+      {
+        "id": "auflauf-vegan",
+        "name": "Vegane Auflaufform",
+        "description": "Nudeln mit Tomatensauce, Brokkoli, Tomaten, Zwiebeln und pflanzlichem Reibekäse.",
+        "selection": {
+          "base": [
+            "nudeln"
+          ],
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "vegan"
+          ],
+          "vegetables": [
+            "brokkoli",
+            "tomaten",
+            "zwiebeln"
+          ],
+          "protein": [
+            "keine"
+          ]
+        }
+      },
+      {
+        "id": "auflauf-haehnchen-brokkoli",
+        "name": "Hähnchen-Brokkoli-Auflauf",
+        "description": "Nudeln, Sahnesauce, Mozzarella, Brokkoli und Hähnchenbrust.",
+        "selection": {
+          "base": [
+            "nudeln"
+          ],
+          "sauce": [
+            "sahne"
+          ],
+          "cheese": [
+            "mozzarella"
+          ],
+          "vegetables": [
+            "brokkoli"
+          ],
+          "protein": [
+            "haehnchen"
+          ]
+        }
+      },
+      {
+        "id": "auflauf-pilzrahm",
+        "name": "Pilzrahm-Auflauf",
+        "description": "Penne mit Champignons, Zwiebeln, Sahnesauce und Gruyère.",
+        "selection": {
+          "base": [
+            "nudeln"
+          ],
+          "sauce": [
+            "sahne"
+          ],
+          "cheese": [
+            "gruyere"
+          ],
+          "vegetables": [
+            "champignons",
+            "zwiebeln"
+          ],
+          "protein": [
+            "keine"
+          ]
+        }
+      }
+    ],
+    "slots": [
+      {
+        "id": "base",
+        "name": "Basis",
+        "description": "Nudeln oder Kartoffeln bilden das Fundament des Auflaufs.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": [
+          "nudeln"
+        ],
+        "options": [
+          {
+            "id": "nudeln",
+            "name": "Nudeln",
+            "description": "Kurze Nudeln wie Penne, Fusilli oder Rigatoni – al dente vorgekocht.",
+            "ingredients": [
+              {
+                "id": "basis",
+                "catalogId": "pasta",
+                "name": "Nudeln",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "topf",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              },
+              {
+                "id": "sieb",
+                "mandatory": false
+              }
+            ],
+            "steps": [
+              {
+                "id": "nudeln-kochen",
+                "phaseId": "vorbereiten",
+                "title": "Nudeln vorkochen",
+                "instruction": "Nudeln in reichlich Salzwasser al dente kochen, in ein Sieb abgießen und kurz abtropfen lassen.",
+                "durationMinutes": 10,
+                "equipmentIds": [
+                  "topf",
+                  "herd",
+                  "sieb"
+                ],
+                "ingredients": [
+                  {
+                    "id": "basis",
+                    "form": "al dente gekocht"
+                  }
+                ]
+              }
+            ],
+            "tip": "Nudeln etwas kürzer als al dente kochen – sie garen im Ofen noch nach."
+          },
+          {
+            "id": "kartoffeln",
+            "name": "Kartoffeln",
+            "description": "Kartoffelscheiben, die im Ofen schön weich werden.",
+            "ingredients": [
+              {
+                "id": "basis",
+                "catalogId": "kartoffel",
+                "name": "Kartoffeln",
+                "mandatory": true,
+                "amount": 800,
+                "unit": "g",
+                "note": "mehligkochend",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "schaeler",
+                "mandatory": true
+              },
+              {
+                "id": "topf",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "kartoffeln-vorkochen",
+                "phaseId": "vorbereiten",
+                "title": "Kartoffeln vorbereiten",
+                "instruction": "Kartoffeln schälen, in dünne Scheiben schneiden und 5 Minuten in Salzwasser vorkochen, dann abgießen.",
+                "durationMinutes": 15,
+                "equipmentIds": [
+                  "schaeler",
+                  "messer",
+                  "schneidebrett",
+                  "topf",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "basis",
+                    "form": "geschält, in Scheiben geschnitten"
+                  }
+                ]
+              }
+            ],
+            "tip": "Mehligkochende Kartoffeln nehmen die Sauce besonders gut auf."
+          }
+        ]
+      },
+      {
+        "id": "sauce",
+        "name": "Auflauf-Sauce",
+        "description": "Die Sauce durchzieht alle Zutaten und hält den Auflauf saftig.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": [
+          "sahne"
+        ],
+        "options": [
+          {
+            "id": "sahne",
+            "name": "Sahnesauce",
+            "description": "Cremige Sauce aus Sahne und Milch mit Muskat.",
+            "ingredients": [
+              {
+                "id": "sahne",
+                "catalogId": "sahne",
+                "name": "Sahne",
+                "mandatory": true,
+                "amount": 250,
+                "unit": "ml",
+                "alternatives": [
+                  "Hafercreme (vegan)"
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "milch",
+                "catalogId": "milch",
+                "name": "Milch",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "ml",
+                "alternatives": [
+                  "Hafermilch (vegan)"
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "muskat",
+                "catalogId": "muskatnuss",
+                "name": "Muskatnuss",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Prise",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "tip": "Mit etwas Knoblauch wird die Sahnesauce würziger."
+          },
+          {
+            "id": "tomate",
+            "name": "Tomatensauce",
+            "description": "Fruchtige Auflaufsauce aus passierten Tomaten mit Knoblauch und Oregano.",
+            "ingredients": [
+              {
+                "id": "passierte-tomaten",
+                "catalogId": "passierte-tomaten",
+                "name": "Passierte Tomaten",
+                "mandatory": true,
+                "amount": 500,
+                "unit": "ml",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "knoblauch",
+                "catalogId": "knoblauch",
+                "name": "Knoblauch",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "Zehen",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "oregano",
+                "catalogId": "oregano",
+                "name": "Oregano",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "TL",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "EL",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "tip": "Tomatensauce passt besonders gut zu Hackfleisch und Zucchini."
+          },
+          {
+            "id": "kaese",
+            "name": "Käsesauce",
+            "description": "Sämige Käsesauce als Basisrezept – cremig und kräftig.",
+            "ingredients": [
+              {
+                "id": "sauce",
+                "subRecipeId": "basis-sauce-kaese",
+                "name": "Käsesauce",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "Rezept",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "tip": "Etwas Reibekäse obenauf macht die Kruste knuspriger."
+          },
+          {
+            "id": "bechamel",
+            "name": "Béchamel",
+            "description": "Klassische helle Mehlschwitze mit Milch und Muskat.",
+            "ingredients": [
+              {
+                "id": "sauce",
+                "subRecipeId": "basis-bechamel",
+                "name": "Béchamel",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "Rezept",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "tip": "Béchamel ist neutral und nimmt den Geschmack von Gemüse und Käse besonders gut auf."
+          },
+          {
+            "id": "paprika",
+            "name": "Paprika-Sahnesauce",
+            "description": "Cremige Sauce mit frischer Paprika und geräuchertem Paprikapulver.",
+            "ingredients": [
+              {
+                "id": "sahne",
+                "catalogId": "sahne",
+                "name": "Sahne",
+                "mandatory": true,
+                "amount": 250,
+                "unit": "ml",
+                "alternatives": [
+                  "Hafercreme (vegan)"
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "paprika",
+                "catalogId": "paprika",
+                "name": "Paprika",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "paprikapulver",
+                "catalogId": "paprikapulver-edelsuess",
+                "name": "Paprikapulver edelsüß",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "TL",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "paprikapulver-geraeuchert",
+                "catalogId": "paprikapulver-geraeuchert",
+                "name": "Paprikapulver geräuchert",
+                "mandatory": true,
+                "amount": 0.5,
+                "unit": "TL",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cheese",
+        "name": "Käse",
+        "description": "Damit wird der Auflauf oben goldbraun überbacken.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": [
+          "gouda"
+        ],
+        "options": [
+          {
+            "id": "gouda",
+            "name": "Gouda",
+            "description": "Milder Käse, der gleichmäßig schmilzt.",
+            "ingredients": [
+              {
+                "id": "kaese",
+                "catalogId": "kaese",
+                "name": "Gouda",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "g",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "emmentaler",
+            "name": "Emmentaler",
+            "description": "Nussig-mild und elastisch beim Schmelzen.",
+            "ingredients": [
+              {
+                "id": "kaese",
+                "catalogId": "kaese",
+                "name": "Emmentaler",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "g",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "gruyere",
+            "name": "Gruyère",
+            "description": "Kräftiger Alpenkäse für eine würzige Kruste.",
+            "ingredients": [
+              {
+                "id": "kaese",
+                "catalogId": "kaese",
+                "name": "Gruyère",
+                "mandatory": true,
+                "amount": 180,
+                "unit": "g",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "tip": "Gruyère brennt schneller – in der zweiten Hälfte der Backzeit mit Folie abdecken."
+          },
+          {
+            "id": "mozzarella",
+            "name": "Mozzarella",
+            "description": "Cremig-weich, ideal für milder gewürzte Aufläufe.",
+            "ingredients": [
+              {
+                "id": "kaese",
+                "catalogId": "kaese",
+                "name": "Mozzarella",
+                "mandatory": true,
+                "amount": 250,
+                "unit": "g",
+                "note": "abgetropft",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "feta",
+            "name": "Feta",
+            "description": "Salzig-würzig, passt gut zu Tomaten und Gemüse.",
+            "ingredients": [
+              {
+                "id": "kaese",
+                "catalogId": "kaese",
+                "name": "Feta",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "g",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "vegan",
+            "name": "Pflanzlicher Reibekäse",
+            "description": "Vegane Käsealternative, die im Ofen schmilzt.",
+            "ingredients": [
+              {
+                "id": "kaese",
+                "catalogId": "kaese",
+                "name": "Pflanzlicher Reibekäse",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vegetables",
+        "name": "Gemüse",
+        "description": "Beliebiges Gemüse – wähle bis zu fünf Zutaten.",
+        "selection": "multi",
+        "required": true,
+        "minSelections": 1,
+        "maxSelections": 5,
+        "defaultOptionIds": [
+          "brokkoli"
+        ],
+        "options": [
+          {
+            "id": "brokkoli",
+            "name": "Brokkoli",
+            "description": "Zutat für den Auflauf: brokkoli.",
+            "ingredients": [
+              {
+                "id": "brokkoli",
+                "catalogId": "brokkoli",
+                "name": "Brokkoli",
+                "mandatory": true,
+                "amount": 500,
+                "unit": "g",
+                "note": "frisch, in Röschen",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "blumenkohl",
+            "name": "Blumenkohl",
+            "description": "Zutat für den Auflauf: blumenkohl.",
+            "ingredients": [
+              {
+                "id": "blumenkohl",
+                "catalogId": "blumenkohl",
+                "name": "Blumenkohl",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "g",
+                "note": "frisch, in Röschen",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "tomaten",
+            "name": "Tomaten",
+            "description": "Zutat für den Auflauf: tomaten.",
+            "ingredients": [
+              {
+                "id": "tomaten",
+                "catalogId": "tomate",
+                "name": "Tomaten",
+                "mandatory": true,
+                "amount": 3,
+                "unit": "Stk.",
+                "note": "gewürfelt oder in Scheiben",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "zwiebeln",
+            "name": "Zwiebeln",
+            "description": "Zutat für den Auflauf: zwiebeln.",
+            "ingredients": [
+              {
+                "id": "zwiebeln",
+                "catalogId": "zwiebel-gelb",
+                "name": "Zwiebeln",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "Stk.",
+                "note": "in Streifen oder Würfeln",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "champignons",
+            "name": "Champignons",
+            "description": "Zutat für den Auflauf: champignons.",
+            "ingredients": [
+              {
+                "id": "champignons",
+                "catalogId": "champignon",
+                "name": "Champignons",
+                "mandatory": true,
+                "amount": 250,
+                "unit": "g",
+                "note": "in Scheiben",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "paprika",
+            "name": "Paprika",
+            "description": "Zutat für den Auflauf: paprika.",
+            "ingredients": [
+              {
+                "id": "paprika",
+                "catalogId": "paprika",
+                "name": "Paprika",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "Stk.",
+                "note": "in Streifen",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "zucchini",
+            "name": "Zucchini",
+            "description": "Zutat für den Auflauf: zucchini.",
+            "ingredients": [
+              {
+                "id": "zucchini",
+                "catalogId": "zucchini",
+                "name": "Zucchini",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "Stk.",
+                "note": "in Scheiben",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "spinat",
+            "name": "Blattspinat",
+            "description": "Zutat für den Auflauf: blattspinat.",
+            "ingredients": [
+              {
+                "id": "spinat",
+                "catalogId": "spinat",
+                "name": "Blattspinat",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "g",
+                "note": "frisch oder aufgetaut, gut abgetropft",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "erbsen",
+            "name": "Erbsen",
+            "description": "Zutat für den Auflauf: erbsen.",
+            "ingredients": [
+              {
+                "id": "erbsen",
+                "catalogId": "erbsen-tiefkuehl",
+                "name": "Erbsen",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "note": "tiefgekühlt",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "moehren",
+            "name": "Möhren",
+            "description": "Zutat für den Auflauf: möhren.",
+            "ingredients": [
+              {
+                "id": "moehren",
+                "catalogId": "moehre",
+                "name": "Möhren",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "Stk.",
+                "note": "in Scheiben",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "protein",
+        "name": "Protein",
+        "description": "Optionaler Fleisch- oder Tofubelag.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": [
+          "keine"
+        ],
+        "options": [
+          {
+            "id": "keine",
+            "name": "Ohne Fleisch",
+            "description": "Vegetarischer Auflauf ohne zusätzliches Protein."
+          },
+          {
+            "id": "hackfleisch",
+            "name": "Hackfleisch",
+            "description": "Angebratenes Hackfleisch für den deftigen Auflauf.",
+            "ingredients": [
+              {
+                "id": "hackfleisch",
+                "name": "Hackfleisch",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "g",
+                "alternatives": [
+                  "Pflanzliches Hack (vegan)",
+                  "Tofu (vegan)"
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "hackfleisch-anbraten",
+                "phaseId": "vorbereiten",
+                "title": "Hackfleisch anbraten",
+                "instruction": "Hackfleisch in der Pfanne krümelig und kräftig anbraten, mit Salz und Pfeffer würzen und beiseitestellen.",
+                "durationMinutes": 6,
+                "equipmentIds": [
+                  "pfanne",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "hackfleisch",
+                    "form": "krümelig angebraten"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "haehnchen",
+            "name": "Hähnchenbrust",
+            "description": "Gebratene Hähnchenstreifen für einen leichteren Auflauf.",
+            "ingredients": [
+              {
+                "id": "haehnchen",
+                "name": "Hähnchenbruststreifen",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "g",
+                "alternatives": [
+                  "Pflanzliche Hähnchenalternative (vegan)",
+                  "Tofu (vegan)"
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "haehnchen-anbraten",
+                "phaseId": "vorbereiten",
+                "title": "Hähnchen anbraten",
+                "instruction": "Hähnchenbruststreifen in der Pfanne rundherum anbraten, leicht salzen und beiseitestellen.",
+                "durationMinutes": 6,
+                "equipmentIds": [
+                  "pfanne",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "haehnchen",
+                    "form": "angebraten"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "schinken",
+            "name": "Schinkenwürfel",
+            "description": "Herzhafte Schinkenwürfel, direkt untergemischt.",
+            "ingredients": [
+              {
+                "id": "schinken",
+                "name": "Schinkenwürfel",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Räuchertofu (vegan)"
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ]
+          },
+          {
+            "id": "tofu",
+            "name": "Tofu",
+            "description": "Angebratener Tofu für die vegane Variante.",
+            "ingredients": [
+              {
+                "id": "tofu",
+                "catalogId": "tofu",
+                "name": "Tofu (fest)",
+                "mandatory": true,
+                "amount": 300,
+                "unit": "g",
+                "note": "gewürfelt",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "tofu-anbraten",
+                "phaseId": "vorbereiten",
+                "title": "Tofu anbraten",
+                "instruction": "Tofu-Würfel in der Pfanne goldbraun anbraten und leicht salzen.",
+                "durationMinutes": 6,
+                "equipmentIds": [
+                  "pfanne",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "tofu",
+                    "form": "goldbraun angebraten"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

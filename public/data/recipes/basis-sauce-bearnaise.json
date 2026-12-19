@@ -1,0 +1,251 @@
+{
+  "id": "basis-sauce-bearnaise",
+  "title": "Sauce Béarnaise",
+  "description": "Französische Butter-Eigelb-Sauce mit Estragon, Schalotten und Weißweinessig – die klassische Begleitung zu Steaks und gegrilltem Fisch.",
+  "images": [
+    "media/recipes/basis-sauce-bearnaise.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eigelb",
+      "name": "Eigelb",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schalotten",
+      "catalogId": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "estragon",
+      "catalogId": "estragon",
+      "name": "Estragon",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weißweinessig",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfefferkörner",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "reduktion",
+      "name": "Reduktion",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "startMinute": 8,
+      "durationMinutes": 17
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "reduktion-ansetzen",
+      "phaseId": "reduktion",
+      "title": "Estragon-Reduktion ansetzen",
+      "instruction": "Schalotten, Estragonstiele und Pfefferkörner fein hacken und mit Weißweinessig in einem kleinen Topf etwa 5 Minuten einkochen, bis fast keine Flüssigkeit mehr übrig ist.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "schalotten",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "essig",
+          "form": "eingekocht"
+        }
+      ]
+    },
+    {
+      "id": "butter-klären",
+      "phaseId": "sauce",
+      "title": "Butter schmelzen",
+      "instruction": "Butter langsam schmelzen und warm halten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "geschmolzen"
+        }
+      ]
+    },
+    {
+      "id": "eigelb-aufschlagen",
+      "phaseId": "sauce",
+      "title": "Eigelb mit Reduktion aufschlagen",
+      "instruction": "Reduktion durch ein Sieb geben, abkühlen lassen und mit den Eigelben in einer Schüssel über milder Hitze cremig aufschlagen, bis die Masse hell und dicklich ist.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "equipmentState": "milde Hitze, nicht über 65 °C",
+      "ingredients": [
+        {
+          "id": "eigelb",
+          "form": "cremig aufgeschlagen"
+        }
+      ]
+    },
+    {
+      "id": "butter-einarbeiten",
+      "phaseId": "sauce",
+      "title": "Warme Butter einarbeiten und abschmecken",
+      "instruction": "Geschmolzene Butter langsam in dünnem Strahl unter kräftigem Rühren einarbeiten. Gehackten Estragon und Petersilie unterheben, mit Salz und Zitronensaft abschmecken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "estragon",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "petersilie",
+          "form": "fein gehackt"
+        }
+      ],
+      "alertText": "Sauce Béarnaise ist fertig. Lauwarm servieren."
+    }
+  ]
+}

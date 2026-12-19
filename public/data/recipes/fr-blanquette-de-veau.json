@@ -1,0 +1,384 @@
+{
+  "id": "fr-blanquette-de-veau",
+  "title": "Blanquette de veau",
+  "description": "Zartes Kalb in weißer Brühe mit Champignons, Möhren und cremiger Sauce – der französische Klassiker der weißen Küche.",
+  "images": [
+    "media/recipes/fr-blanquette-de-veau.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Schmortopf",
+    "Klassiker"
+  ],
+  "totalMinutes": 100,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kalbfleisch",
+      "name": "Kalbfleisch (Schulter)",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "kg",
+      "alternatives": [
+        "Pilze (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "champignons",
+      "catalogId": "champignon",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eigelb",
+      "name": "Eigelb",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "weisswein",
+      "name": "Weißwein",
+      "mandatory": false,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe (alkoholfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 20,
+      "durationMinutes": 55
+    },
+    {
+      "id": "sauce",
+      "name": "Sauce binden",
+      "startMinute": 75,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 95,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kalbfleisch in gleichmäßige Würfel schneiden, Gemüse putzen und schneiden.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "kalbfleisch",
+        "moehren",
+        "champignons",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kalb-blanchieren",
+      "phaseId": "vorbereiten",
+      "title": "Kalbfleisch blanchieren",
+      "instruction": "Kalbfleisch in kaltem Wasser aufsetzen, langsam erhitzen und kurz aufkochen. Abgießen, abspülen und den Topf sauber ausspülen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kalbfleisch",
+          "form": "blanchiert"
+        }
+      ]
+    },
+    {
+      "id": "bruehe-ziehen",
+      "phaseId": "garen",
+      "title": "Kalbfleisch sanft garen",
+      "instruction": "Kalbfleisch mit Gemüsebrühe, Weißwein, Möhren, Zwiebeln, Knoblauch, Lorbeer und Thymian aufsetzen und bei kleiner Hitze 45–50 Minuten sanft ziehen lassen. Champignons nach 30 Minuten dazugeben.",
+      "durationMinutes": 50,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kalbfleisch",
+          "form": "weich gegart"
+        },
+        {
+          "id": "champignons",
+          "form": "mitgegart"
+        }
+      ],
+      "alertText": "Kalbfleisch ist weich. Brühe abgießen und Sauce binden."
+    },
+    {
+      "id": "sauce-binden",
+      "phaseId": "sauce",
+      "title": "Sauce binden",
+      "instruction": "Butter schmelzen, Mehl einrühren und etwas von der Kochbrühe angießen, bis eine glatte Sauce entsteht. Sahne und Eigelbe verquirlen und unter die Sauce rühren, ohne sie kochen zu lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Mehlbutter"
+        },
+        {
+          "id": "mehl",
+          "form": "eingerührt"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahnemischung"
+        }
+      ]
+    },
+    {
+      "id": "zusammenfuehren",
+      "phaseId": "sauce",
+      "title": "Fleisch und Gemüse in der Sauce erwärmen",
+      "instruction": "Kalbfleisch, Möhren und Champignons in die Sauce geben, sanft erwärmen und mit Salz, Pfeffer und Zitronensaft abschmecken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Saft"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Blanquette auf vorgewärmten Tellern anrichten und sofort servieren.",
+      "durationMinutes": 5,
+      "alertText": "Fertig! Blanquette de veau heiß servieren."
+    }
+  ]
+}

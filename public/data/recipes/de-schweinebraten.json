@@ -1,0 +1,385 @@
+{
+  "id": "de-schweinebraten",
+  "title": "Schweinebraten",
+  "description": "Saftiger Schweinebraten aus der Keule oder Schulter mit kräftiger Sauce, Zwiebeln, Möhren und dunklem Bier.",
+  "images": [
+    "media/recipes/de-schweinebraten.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Ofen",
+    "Klassiker"
+  ],
+  "totalMinutes": 130,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "schweinebraten",
+      "name": "Schweinebraten",
+      "mandatory": true,
+      "amount": 1.2,
+      "unit": "kg",
+      "note": "aus der Keule oder Schulter",
+      "alternatives": [
+        "Seitanbraten (vegan)",
+        "Tempehbraten (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Schmalz",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bier",
+      "name": "Dunkelbier",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe (alkoholfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "bruehe",
+      "name": "Rinderbrühe",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kuemmel",
+      "catalogId": "kuemmel",
+      "name": "Kümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Majoran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 20,
+      "durationMinutes": 90
+    },
+    {
+      "id": "sauce",
+      "name": "Sauce",
+      "startMinute": 110,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 125,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Braten trocken tupfen, Gemüse putzen und schälen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "schweinebraten",
+        "zwiebel",
+        "moehren"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "ofen-vorheizen",
+      "title": "Backofen vorheizen",
+      "description": "Backofen auf 160 °C Ober-/Unterhitze vorheizen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "braten-wuerzen",
+      "phaseId": "vorbereiten",
+      "title": "Braten würzen",
+      "instruction": "Schweinebraten mit Salz, Pfeffer, Paprika, Kümmel und Majoran rundum einreiben.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schweinebraten",
+          "form": "gewürzt"
+        }
+      ]
+    },
+    {
+      "id": "braten-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Braten scharf anbraten",
+      "instruction": "Butter in einer Pfanne erhitzen und den Braten rundum kräftig anbraten. In die Auflaufform geben.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "schweinebraten",
+          "form": "rundum angebraten"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse anbraten",
+      "instruction": "Zwiebeln, Möhren und Knoblauch in der Pfanne kurz anbraten und um den Braten verteilen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "angebraten"
+        },
+        {
+          "id": "moehren",
+          "form": "angebraten"
+        }
+      ]
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Braten im Ofen schmoren",
+      "instruction": "Dunkelbier und Rinderbrühe angießen, Lorbeerblatt dazugeben. Im vorgeheizten Ofen bei 160 °C etwa 90 Minuten schmoren, dabei alle 30 Minuten etwas Flüssigkeit nachgießen.",
+      "durationMinutes": 90,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "160 °C Ober-/Unterhitze",
+      "alertText": "Braten ist weich geschmort. Jetzt die Sauce zubereiten."
+    },
+    {
+      "id": "sauce-zubereiten",
+      "phaseId": "sauce",
+      "title": "Sauce herstellen",
+      "instruction": "Braten herausnehmen und warm halten. Bratensatz mit Gemüse durch ein Sieb passieren, Flüssigkeit aufkochen und nach Belieben mit etwas Mehl binden. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "optional zum Binden"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Braten aufschneiden und servieren",
+      "instruction": "Braten in Scheiben schneiden und mit der Sauce servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "alertText": "Fertig! Schweinebraten heiß servieren."
+    }
+  ]
+}

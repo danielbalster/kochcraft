@@ -1,0 +1,347 @@
+{
+  "id": "de-rindergulasch",
+  "title": "Rindergulasch",
+  "description": "Herzhaftes Rindergulasch mit viel Zwiebel, Paprikapulver und Kartoffeln – langsam geschmort bis das Fleisch zerfällt.",
+  "images": [
+    "media/recipes/de-rindergulasch.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Schmortopf",
+    "Klassiker"
+  ],
+  "totalMinutes": 115,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rindfleisch",
+      "name": "Rindergulasch",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Seitan-Gulasch (vegan)",
+        "Tempeh-Gulasch (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver-scharf",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver rosenscharf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "name": "Rinderbrühe",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kuemmel",
+      "catalogId": "kuemmel",
+      "name": "Kümmel",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Majoran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 20,
+      "durationMinutes": 75
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 95,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Fleisch trocken tupfen und in große Würfel schneiden. Zwiebeln und Knoblauch bereitstellen.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "rindfleisch",
+        "zwiebel",
+        "knoblauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zwiebeln-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Zwiebeln goldbraun anbraten",
+      "instruction": "Öl im Topf erhitzen und die Zwiebeln bei mittlerer Hitze 8 Minuten goldbraun anbraten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "goldbraun"
+        }
+      ]
+    },
+    {
+      "id": "fleisch-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Fleisch scharf anbraten",
+      "instruction": "Fleischwürfel in Portionen kräftig anbraten, bis sie rundum braun sind. Knoblauch und Paprikapulver kurz mitrösten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "rindfleisch",
+          "form": "angebraten"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "kurz mitgeröstet"
+        }
+      ]
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Gulasch schmoren",
+      "instruction": "Mit Brühe und Essig ablöschen, Kümmel, Majoran, Lorbeer, Salz und Pfeffer dazugeben. Zugedeckt bei kleiner Hitze 60 Minuten schmoren.",
+      "durationMinutes": 60,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "rindfleisch",
+          "form": "geschmort"
+        }
+      ],
+      "alertText": "Fleisch ist weich. Jetzt die Kartoffeln ergänzen."
+    },
+    {
+      "id": "kartoffeln-garen",
+      "phaseId": "fertig",
+      "title": "Kartoffeln ergänzen",
+      "instruction": "Kartoffeln schälen, würfeln und in den Gulasch geben. Weitere 15 Minuten garen, bis die Kartoffeln weich sind.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gewürfelt, weich gegart"
+        }
+      ]
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Lorbeer entfernen, Gulasch mit Salz, Pfeffer und Essig abschmecken und heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Rindergulasch heiß servieren."
+    }
+  ]
+}

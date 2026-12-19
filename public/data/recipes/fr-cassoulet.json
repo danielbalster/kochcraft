@@ -1,0 +1,411 @@
+{
+  "id": "fr-cassoulet",
+  "title": "Cassoulet",
+  "description": "Südwestfranzösischer Bohneneintopf mit confierten Entenkeulen, Speck und Kräutern – langsam geschmort und im Ofen vollendet.",
+  "images": [
+    "media/recipes/fr-cassoulet.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Eintopf",
+    "Ofen"
+  ],
+  "totalMinutes": 170,
+  "leadTimeMinutes": 720,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "name": "Weiße Bohnen (getrocknet)",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Weiße Bohnen aus der Dose (vegan)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ente",
+      "name": "Entenkeulen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "Räuchertofu (vegan)",
+        "Pilzkeulen (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "speck",
+      "name": "Durchwachsener Speck",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "wurst",
+      "name": "Toulouse-Würstchen",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "Vegetarische Bratwurst (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "weisswein",
+      "name": "Weißwein",
+      "mandatory": false,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe (alkoholfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rosmarin",
+      "catalogId": "rosmarin-frisch",
+      "name": "Rosmarin",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zweig",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 40
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 40,
+      "durationMinutes": 75
+    },
+    {
+      "id": "backen",
+      "name": "Im Ofen vollenden",
+      "startMinute": 115,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 160,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "bohnen-einweichen",
+      "title": "Bohnen einweichen",
+      "description": "Weiße Bohnen über Nacht in reichlich kaltem Wasser einweichen.",
+      "durationMinutes": 720,
+      "ingredientIds": [
+        "bohnen"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Gemüse putzen und schneiden, Speck und Entenkeulen bereitstellen.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "zwiebel",
+        "moehren",
+        "tomaten",
+        "speck"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "bohnen-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Bohnen vorkochen",
+      "instruction": "Eingeweichte Bohnen abgießen und in frischem Wasser mit Lorbeer und Thymian etwa 40 Minuten vorkochen, bis sie fast weich sind. Abgießen, Brühe auffangen.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen",
+          "form": "vorgekocht"
+        }
+      ]
+    },
+    {
+      "id": "ente-und-speck-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Ente und Speck anbraten",
+      "instruction": "Olivenöl in einem großen Topf erhitzen. Entenkeulen und Speck rundum kräftig anbraten, herausnehmen. Zwiebeln, Knoblauch, Möhren und Tomaten im Bratfett anbraten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "ente",
+          "form": "angebraten"
+        },
+        {
+          "id": "speck",
+          "form": "angebraten"
+        }
+      ]
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Cassoulet schmoren",
+      "instruction": "Passierte Tomaten dazugeben, mit Weißwein ablöschen und Gemüsebrühe angießen. Vorgekochte Bohnen, Entenkeulen, Speck und Würstchen dazugeben, mit Rosmarin, Salz und Pfeffer würzen und zugedeckt 75 Minuten sanft schmoren.",
+      "durationMinutes": 75,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen",
+          "form": "geschmort"
+        },
+        {
+          "id": "ente",
+          "form": "zart geschmort"
+        }
+      ],
+      "alertText": "Cassoulet ist kräftig geschmort. Jetzt im Ofen vollenden."
+    },
+    {
+      "id": "im-ofen-vollenden",
+      "phaseId": "backen",
+      "title": "Im Ofen vollenden",
+      "instruction": "Cassoulet in eine Auflaufform geben und im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze etwa 45 Minuten backen, bis die Oberfläche goldbraun ist.",
+      "durationMinutes": 45,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "alertText": "Cassoulet ist goldbraun. Kurz ruhen lassen."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Kräuter entfernen, Cassoulet abschmecken und heiß in tiefen Tellern servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Cassoulet heiß servieren."
+    }
+  ]
+}

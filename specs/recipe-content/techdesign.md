@@ -26,7 +26,7 @@
 
 - Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote and Sushi gain additional slot options, presets and replacement alternatives.
 - `brot-backen` adds slots for flour, leavening, additions and shape; shape options omit the base shaping step and contribute their own shaping step.
-- Compiler validation runs for all ten compiler recipes and compilation is tested with default selections.
+- Compiler validation runs for all eleven compiler recipes and compilation is tested with default selections.
 
 ## Verification
 
@@ -70,3 +70,15 @@
 - `public/data/editor/ingredients.json` adds Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln with dietary flags and German usage notes; `public/data/editor/version.json` advances the seed version.
 - `bowl.json` and `salad.json` extend their vegetable slots and presets with geraspelte Rote Bete, Mango, Avocado, Sprossen, karamellisierte Zwiebeln and Mais; compiler option ingredients reference the new catalog entries.
 - New recipe illustrations are generated incrementally via `npm run pixel-previews -- --only <ids>` and stored as pixel-art PNGs.
+
+## Blitzschnell, Auflauf Compiler and Training Standards
+
+- `src/lib/recipes.ts` adds the `blitzschnell` category mapped to the `Blitzschnell` tag.
+- `public/data/equipment.json` adds `mikrowelle` (`Mikrowelle`) and `mikrowellengeschirr` (`Mikrowellengeeignetes Gefäß mit Deckel`) with hygiene notes; `public/data/editor/version.json` advances the seed version.
+- `public/data/recipes/blitzschnell-brokkoli.json` uses the microwave and microwave-safe lidded dish, with optional butter and the 800–1000 watt, five-minute rule.
+- `public/data/recipes/auflauf.json` is a Food Compiler with slots `base` (Nudeln, Kartoffeln), `sauce` (Sahnesauce, Tomatensauce, Käsesauce, Béchamel, Paprika-Sahnesauce), `cheese` (Gouda, Emmentaler, Gruyère, Mozzarella, Feta, Pflanzlicher Reibekäse), `vegetables` (multi-select of ten vegetables) and `protein` (Ohne Fleisch, Hackfleisch, Hähnchenbrust, Schinkenwürfel, Tofu), plus presets and guidance. Käsesauce and Béchamel reference the existing base recipes.
+- German standards: `de-bratkartoffeln`, `de-kartoffelkloesse`, `de-sauerkraut`, `de-gurkensalat`, `de-apfelkuchen`, `de-kaesekuchen` (with `basis-muerbeteig`), `de-schweinebraten`, `de-rindergulasch`, `de-frikadellen`.
+- French standards: `fr-omelette-fines-herbes`, `fr-souffle-au-fromage`, `fr-pommes-frites`, `fr-creme-caramel`, `fr-gougere`, `fr-piperade`, `fr-pot-au-feu`, `fr-blanquette-de-veau`, `fr-bouillabaisse`, `fr-cassoulet`.
+- Base sauces: `basis-sauce-veloute`, `basis-sauce-espagnole`, `basis-sauce-bearnaise`.
+- `tests/recipeContent.test.ts` excludes the quick category from the cuisine minimum-count rule and checks the Blitzschnell/microwave setup and the Auflauf compiler slots; `tests/foodCompiler.test.ts` expects eleven seed compilers.
+- All new PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.

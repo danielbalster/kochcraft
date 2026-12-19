@@ -49,12 +49,12 @@ A feature is final only after explicit user approval. Completed implementation i
 - Core cooking flow is implemented across the recipe catalog and cooking features.
 - Recipe catalog offers category browsing with a dedicated bread baking section.
 - Equipment screens show only recipe-relevant equipment, with curated recipe equipment lists.
-- Recipe content covers eleven regional cuisine categories, world classics, a bread section, everyday dishes and soups, Korma/Kadai/Palak variants, vegetarian/meat balance, replacement alternatives and generic appliance variants.
+- Recipe content covers eleven regional cuisine categories, world classics, a `Blitzschnell` quick section, a bread section, everyday dishes and soups, Korma/Kadai/Palak variants, German and French culinary-training standards, vegetarian/meat balance, replacement alternatives and generic appliance variants.
 - The ingredient database covers German-available pepper, lentil, salad and vegetable varieties plus bowl and salad ingredients such as Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln; every seed ingredient is used by at least one recipe or compiler option.
 - QR-based install onboarding, native install prompt handling and a print-ready poster are implemented.
 - Recipe editor is implemented, including Food Compiler authoring, automatic ids, browser-hosted ingredient/equipment/processing/unit databases, JSON import/export with conflict branching, and the `window.kochcraft` machine interface.
 - Home screen presents a randomized discovery carousel and shuffled, finite-paginated browsing.
-- Food Compiler is implemented with eight German seed compiler recipes, including a bread compiler.
+- Food Compiler is implemented with eleven German seed compiler recipes, including a bread compiler, Couscous-Salat and the Auflauf compiler for noodle or potato bases, sauces, cheeses, vegetables and proteins.
 - Sub-recipes are implemented: first-class `Basisrezepte` recipes referenced from parent ingredients, pre-made by default and optionally merged into the parent flow; dressings, sauces, doughs, marinades, pastes and bases are extracted across the recipe collection and compiler options.
 - Dietary flags (vegan, vegetarian, halal, kosher) cover all ingredients, a persisted global filter applies strictly to recipes, compiler options, check-in and the editor database, and equipment entries carry kitchen hygiene notes with general hygiene rules.
 - See `HANDOVER.md` for current focus and next steps.

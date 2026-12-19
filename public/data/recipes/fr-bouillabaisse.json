@@ -1,0 +1,364 @@
+{
+  "id": "fr-bouillabaisse",
+  "title": "Bouillabaisse",
+  "description": "Provenzalischer Fischeintopf mit Tomaten, Fenchel, Safran und Kräutern – der Klassiker aus Marseille.",
+  "images": [
+    "media/recipes/fr-bouillabaisse.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Fisch",
+    "Hauptgericht",
+    "Eintopf",
+    "Klassiker"
+  ],
+  "totalMinutes": 75,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fisch",
+      "name": "Fischfilets (Kabeljau, Rotbarsch)",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Herzhaftes Gemüse-Pilz-Ragout (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muscheln",
+      "name": "Miesmuscheln",
+      "mandatory": false,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Austernseitlinge (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "fenchel",
+      "catalogId": "fenchelknolle",
+      "name": "Fenchelknolle",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-stange",
+      "name": "Staudensellerie",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhre",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "safran",
+      "catalogId": "safran",
+      "name": "Safran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "weissbrot",
+      "name": "Weißbrot zum Servieren",
+      "mandatory": false,
+      "amount": 4,
+      "unit": "Scheiben",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 20,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fisch",
+      "name": "Fisch garen",
+      "startMinute": 55,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 67,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Gemüse putzen und schneiden, Fischfilets kalt stellen und in große Stücke schneiden.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "tomaten",
+        "zwiebel",
+        "fenchel",
+        "sellerie",
+        "fisch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse anbraten",
+      "instruction": "Olivenöl in einem großen Topf erhitzen. Zwiebeln, Knoblauch, Fenchel, Sellerie und Möhre 8 Minuten anschwitzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "fenchel",
+          "form": "in Streifen"
+        },
+        {
+          "id": "zwiebel",
+          "form": "angeschwitzt"
+        }
+      ]
+    },
+    {
+      "id": "tomaten-einkochen",
+      "phaseId": "kochen",
+      "title": "Tomaten und Gewürze ergänzen",
+      "instruction": "Tomaten dazugeben und 5 Minuten einkochen lassen. Safran, Lorbeer, Thymian, Salz und Pfeffer dazugeben und mit etwa 800 ml Wasser auffüllen.",
+      "durationMinutes": 28,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "eingekocht"
+        },
+        {
+          "id": "safran",
+          "form": "eingeweicht"
+        }
+      ],
+      "alertText": "Brühe ist kräftig eingekocht. Jetzt den Fisch einlegen."
+    },
+    {
+      "id": "fisch-garen",
+      "phaseId": "fisch",
+      "title": "Fisch und Muscheln garen",
+      "instruction": "Fischstücke in die kochende Brühe legen und bei milder Hitze 8 Minuten ziehen lassen. Muscheln dazugeben und garen, bis sich die Schalen öffnen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "fisch",
+          "form": "gar gezogen"
+        }
+      ],
+      "alertText": "Fisch ist gar und die Muscheln sind geöffnet."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Bouillabaisse mit Petersilie bestreuen, abschmecken und mit geröstetem Weißbrot servieren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        },
+        {
+          "id": "weissbrot",
+          "form": "geröstet, optional"
+        }
+      ],
+      "alertText": "Fertig! Bouillabaisse heiß servieren."
+    }
+  ]
+}

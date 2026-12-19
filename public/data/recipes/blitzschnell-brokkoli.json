@@ -1,0 +1,172 @@
+{
+  "id": "blitzschnell-brokkoli",
+  "title": "Brokkoli aus der Mikrowelle",
+  "description": "Superschneller Brokkoli aus der Mikrowelle: nur waschen, teilen, salzen und bei 800–1000 Watt etwa 5 Minuten garen. Noch tropfnass in das Gefäß geben und optional mit Butter verfeinern – die beste Art, Brokkoli schnell zu kochen.",
+  "images": [
+    "media/recipes/blitzschnell-brokkoli.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Blitzschnell",
+    "Vegetarisch",
+    "Beilage",
+    "Mikrowelle",
+    "Schnell"
+  ],
+  "totalMinutes": 10,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 2,
+  "ingredients": [
+    {
+      "id": "brokkoli",
+      "catalogId": "brokkoli",
+      "name": "Brokkoli",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Kopf",
+      "note": "frisch, ca. 500 g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "note": "etwas",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "note": "walnussgroß, optional",
+      "alternatives": [
+        "Olivenöl (vegan)",
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "mikrowelle",
+      "mandatory": true
+    },
+    {
+      "id": "mikrowellengeschirr",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 4
+    },
+    {
+      "id": "garen",
+      "name": "Mikrowelle",
+      "startMinute": 4,
+      "durationMinutes": 5
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 9,
+      "durationMinutes": 1
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Mikrowellengefäß bereitstellen",
+      "description": "Mikrowellengeeignetes Gefäß mit Deckel und den frischen Brokkoli bereitlegen.",
+      "durationMinutes": 1,
+      "equipmentIds": [
+        "mikrowellengeschirr"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "brokkoli-teilen",
+      "phaseId": "vorbereiten",
+      "title": "Brokkoli teilen und abbrausen",
+      "instruction": "Brokkoli waschen, in gleichmäßige Röschen brechen oder schneiden und abbrausen. Noch tropfnass in das mikrowellengeeignete Gefäß geben.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "mikrowellengeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "brokkoli",
+          "form": "in Röschen, tropfnass"
+        }
+      ],
+      "alertText": "Brokkoli liegt tropfnass im Gefäß. Jetzt salzen."
+    },
+    {
+      "id": "wuerzen",
+      "phaseId": "vorbereiten",
+      "title": "Salzen und optional buttern",
+      "instruction": "Etwas Salz über den Brokkoli streuen. Nach Belieben ein walnussgroßes Stück Butter darauflegen – mit Butter wird alles besser. Das Gefäß mit dem Deckel schließen.",
+      "durationMinutes": 1,
+      "equipmentIds": [
+        "mikrowellengeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "etwas"
+        },
+        {
+          "id": "butter",
+          "form": "optional, walnussgroß"
+        }
+      ],
+      "nextHint": "Gefäß in die Mikrowelle stellen und starten."
+    },
+    {
+      "id": "garen",
+      "phaseId": "garen",
+      "title": "Bei 800–1000 Watt garen",
+      "instruction": "Gefäß mit geschlossenem Deckel bei 800–1000 Watt etwa 5 Minuten in die Mikrowelle geben. Wenn der Deckel vom Gefäß abspringt, ist der Brokkoli meist fertig – sonst mit einer Gabel prüfen, ob er bissfest ist.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "mikrowelle"
+      ],
+      "equipmentState": "800–1000 Watt, ca. 5 Minuten",
+      "alertText": "Brokkoli prüfen: bissfest und leuchtend grün ist perfekt."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Vorsichtig öffnen, Brokkoli nach Bedarf nachsalzen und sofort servieren.",
+      "durationMinutes": 1,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Brokkoli heiß servieren."
+    }
+  ]
+}

@@ -79,3 +79,11 @@ Status: Accepted
 Decision: Extend the catalog with German soups and stews, party classics, Smash Burger, pancakes, Mexican tortilla dishes, `Fenchel mit Red Snapper`, vegetarian Schwarzbrot-Lasagne, Korma/Kadai/Palak variants with paneer, chicken, fish, lamb or vegetables, and a Couscous-Salat Food Compiler. Add matching seed ingredients for paneer, fish, meat, bread, tortillas and bowl/salad toppings; offer freshly grated Rote Bete, Mango, Sprossen, karamellisierte Zwiebeln and Mais in the Bowl and Salat compilers.
 
 Consequences: Every new recipe has a food-compiler-compatible structure, dietary flags, alternatives for animal proteins and an incrementally generated pixel-art preview. The extra compiler recipe raises the tested compiler count to ten and all cuisines retain their vegetarian balance.
+
+## D-011: Blitzschnell category, microwave equipment, Auflauf compiler and training standards
+
+Status: Accepted
+
+Decision: Add a `Blitzschnell` category with microwave broccoli as its first recipe, add `Mikrowelle` and `Mikrowellengeeignetes Gefäß mit Deckel` to the equipment catalog, add an `Auflauf` Food Compiler with noodle/potato bases, sauce, cheese, vegetable and protein slots, and fill the remaining German and French culinary-training standards with recipes and classic base sauces.
+
+Consequences: The catalog gains a quick microwave entry point and a configurable casserole compiler while German and French sections cover core training dishes; equipment seed version advances so editor databases merge the microwave entries.

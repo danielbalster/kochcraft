@@ -92,3 +92,13 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - Recipes use ingredients that can be purchased in Germany through supermarkets, Asian and African shops or well-stocked spice retailers.
 - The ingredient database expands pepper varieties (`Langer Pfeffer`, `Kubebenpfeffer`, `Paradieskörner`, `Aleppo-Pfeffer`), lentil varieties (`Rote Linsen`, `Grüne Linsen`, `Belugalinsen`, `Puy-Linsen`, `Gelbe Linsen`, `Braune Linsen`, `Schwarzaugenbohnen`, `Favabohnen`), salad and leaf vegetables (`Kopfsalat`, `Römersalat`, `Rucola`, `Feldsalat`, `Eisbergsalat`, `Endivie`, `Radicchio`) and further vegetables such as aubergine, broccoli, pak choi, okra, squashes and root vegetables.
 - Every ingredient in the seed database is referenced by at least one recipe ingredient or compiler option.
+
+### Blitzschnell, Aufläufe and German/French training standards
+
+- A `Blitzschnell` catalog category offers microwave-quick recipes, starting with `Brokkoli aus der Mikrowelle`: fresh broccoli broken into florets, rinsed and still wet in a microwave-safe lidded dish, salted and optionally buttered, cooked at 800–1000 watts for about five minutes until the lid jumps off or the broccoli is tender-crisp.
+- The equipment catalog includes `Mikrowelle` and `Mikrowellengeeignetes Gefäß mit Deckel` with hygiene notes so microwave recipes appear with recipe-relevant equipment.
+- An `Auflauf` Food Compiler provides noodle or potato bases, five sauce variations (Sahnesauce, Tomatensauce, Käsesauce, Béchamel, Paprika-Sahnesauce), six cheese options including plant-based grated cheese, multi-select vegetables covering broccoli, cauliflower, tomatoes, onions, mushrooms, paprika, zucchini, spinach, peas and carrots, and protein options including minced meat, chicken, ham, tofu or none, with curated presets.
+- Missing German culinary-training standards are added: Bratkartoffeln, Kartoffelklöße, Sauerkraut, Gurkensalat, Apfelkuchen, Käsekuchen, Schweinebraten, Rindergulasch and Frikadellen.
+- Missing French culinary-training standards are added: Omelette aux fines herbes, Soufflé au fromage, Pommes frites, Crème caramel, Gougère, Piperade, Pot-au-feu, Blanquette de veau, Bouillabaisse and Cassoulet, plus the classic sauces Velouté, Espagnole and Béarnaise as base recipes.
+- The German and French categories retain their vegetarian and fish or meat balance after the additions.
+- Every new recipe ships with a pixel-art preview image generated incrementally with the `pixel-previews` script.
