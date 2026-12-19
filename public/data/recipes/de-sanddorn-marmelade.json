@@ -1,0 +1,236 @@
+{
+  "id": "de-sanddorn-marmelade",
+  "title": "Sanddorn-Marmelade mit Vanille",
+  "description": "Fruchtige, leicht säuerliche Marmelade aus Sanddornbeeren mit Vanille und einem Spritzer Zitrone. Hält sich gekühlt mehrere Wochen und passt zu Brot, Joghurt und Käse.",
+  "images": [
+    "media/recipes/de-sanddorn-marmelade.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Frühstück",
+    "Aufstrich",
+    "Sanddorn",
+    "Einkochen",
+    "Vegan"
+  ],
+  "totalMinutes": 50,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sanddorn",
+      "catalogId": "sanddorn",
+      "name": "Sanddornbeeren (frisch oder tiefgekühlt)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "vanilleschote",
+      "catalogId": "vanilleschote",
+      "name": "Vanilleschote",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "fermentationsglas",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 10,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Abfüllen",
+      "startMinute": 40,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Sanddornbeeren verlesen, waschen und abtropfen lassen. Zitrone auspressen, Vanilleschote aufschlitzen und das Mark auskratzen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "sanddorn",
+        "zucker",
+        "zitrone",
+        "vanilleschote"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "schuessel",
+        "zitruspresse",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Beeren und Vanille vorbereiten",
+      "instruction": "Sanddornbeeren verlesen, waschen und gut abtropfen lassen. Zitrone auspressen. Vanilleschote längs aufschlitzen und das Mark auskratzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "schuessel",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "sanddorn"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "vanilleschote"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Marmelade aufsetzen."
+    },
+    {
+      "id": "aufkochen",
+      "phaseId": "kochen",
+      "title": "Sanddorn mit Zucker aufkochen",
+      "instruction": "Sanddornbeeren mit Zucker, Zitronensaft, Vanillemark und Vanilleschote in einem Topf aufkochen. 20 Minuten bei mittlerer Hitze unter gelegentlichem Rühren köcheln lassen, bis die Beeren zerfallen und die Masse dicklich wird.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "sanddorn"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "vanilleschote"
+        }
+      ],
+      "alertText": "Die Masse ist dicklich. Jetzt die Gelierprobe machen."
+    },
+    {
+      "id": "gelierprobe",
+      "phaseId": "kochen",
+      "title": "Gelierprobe machen",
+      "instruction": "Einen Teelöffel Marmelade auf einen kalten Teller geben. Zieht sie schnell an und zerläuft nicht, ist sie fertig; sonst weitere 5 Minuten einkochen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "alertText": "Die Marmelade ist fertig zum Abfüllen."
+    },
+    {
+      "id": "abfuellen",
+      "phaseId": "fertig",
+      "title": "Heiß abfüllen",
+      "instruction": "Vanilleschote entfernen. Marmelade in saubere Gläser füllen, fest verschließen und 10 Minuten auf den Kopf stellen. Vollständig abkühlen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "fermentationsglas"
+      ],
+      "alertText": "Fertig! Die Sanddorn-Marmelade ist abgefüllt."
+    }
+  ]
+}

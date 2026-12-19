@@ -1,0 +1,331 @@
+{
+  "id": "ba-daenemark-roedkaal",
+  "title": "Rødkål (dänischer Rotkohl)",
+  "description": "Süß-sauer geschmorter Rotkohl mit Apfel, Essig, Zucker und Gewürzen. Klassische Beilage zu Fleischgerichten und dänischen Weihnachtsessen.",
+  "images": [
+    "media/recipes/ba-daenemark-roedkaal.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Beilage",
+    "Dänemark",
+    "Herbst",
+    "Winter",
+    "Vegan"
+  ],
+  "totalMinutes": 70,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rotkohl",
+      "name": "Rotkohl",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "apfel",
+      "name": "Säuerlicher Apfel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "apfelsaft",
+      "name": "Apfelsaft",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Blatt",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "nelken",
+      "catalogId": "nelken",
+      "name": "Nelken",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment (Nelkenpfeffer)",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 15,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 60,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Rotkohl, Zwiebel und Apfel wie in den Schritten beschrieben zuschneiden und alle Mengen abwiegen.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "rotkohl",
+        "zwiebel",
+        "apfel",
+        "essig",
+        "zucker",
+        "apfelsaft",
+        "oel",
+        "lorbeer",
+        "nelken",
+        "piment",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten schneiden",
+      "instruction": "Rotkohl in feine Streifen schneiden. Zwiebel würfeln. Apfel schälen und in Spalten schneiden.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "rotkohl"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "apfel"
+        }
+      ],
+      "alertText": "Alles ist geschnitten. Jetzt Zwiebeln andünsten."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "schmoren",
+      "title": "Zwiebeln andünsten",
+      "instruction": "Öl im Topf erhitzen. Zwiebel darin glasig dünsten. Zucker darüberstreuen und leicht karamellisieren lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "zucker"
+        }
+      ],
+      "alertText": "Die Zwiebeln sind goldbraun. Jetzt den Rotkohl schmoren."
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Rotkohl schmoren",
+      "instruction": "Rotkohl, Apfel, Essig, Apfelsaft, Lorbeerblatt, Nelken, Piment und Salz zugeben. Zugedeckt bei kleiner Hitze etwa 35 Minuten schmoren, bis der Kohl weich ist.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "rotkohl"
+        },
+        {
+          "id": "apfel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "apfelsaft"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "nelken"
+        },
+        {
+          "id": "piment"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Der Rotkohl ist weich. Jetzt abschmecken."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Rotkohl nochmals mit Salz, Zucker und Essig abschmecken und warm servieren.",
+      "durationMinutes": 10,
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "essig"
+        }
+      ],
+      "alertText": "Fertig! Rødkål warm servieren."
+    }
+  ]
+}

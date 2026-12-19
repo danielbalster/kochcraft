@@ -43,3 +43,8 @@
 - [x] Add Waldorfsalat, Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen as German classic recipes.
 - [x] Generate pixel-art previews incrementally for the new recipes with the pixel-previews script.
 - [x] Verify tests, type check and build after the Waldorfsalat and fruit pancake additions.
+- [x] Add Sanddorn recipes to the German classics.
+- [x] Add Inlagd sill, Senapssill, Rentier recipes and vegetarian Nordic companions to the Baltic and Nordic cuisine.
+- [x] Add typical Balkan recipes to the world classics and add Sanddorn, Preiselbeeren and Rentierfleisch to the ingredient database.
+- [x] Generate pixel-art previews incrementally for the new recipes with the pixel-previews script and advance the editor seed version.
+- [x] Verify tests, type check and build after the Sill, Sanddorn, Balkan and Rentier additions.

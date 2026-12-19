@@ -1,0 +1,362 @@
+{
+  "id": "wk-balkan-pljeskavica",
+  "title": "Pljeskavica (Balkan-Hacksteak)",
+  "description": "Großes, würziges Hacksteak vom Grill oder aus der Pfanne, mit Zwiebelringen und Ajvar serviert. Der Balkan-Klassiker für den Grillabend.",
+  "images": [
+    "media/recipes/wk-balkan-pljeskavica.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Fleisch",
+    "Balkan",
+    "Grill",
+    "Hauptgericht"
+  ],
+  "totalMinutes": 65,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Hackfleisch (Rind und Lamm)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-edelsuess",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-geraeuchert",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mineralwasser",
+      "name": "Mineralwasser",
+      "mandatory": false,
+      "amount": 50,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel-rot",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebeln",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ajvar",
+      "name": "Ajvar",
+      "mandatory": false,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "ruhen",
+      "name": "Ruhen lassen",
+      "startMinute": 20,
+      "durationMinutes": 30
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 50,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebeln und Knoblauch schälen, Hackfleisch und Gewürze abwiegen und die Arbeitsfläche bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "hackfleisch",
+        "zwiebel",
+        "knoblauch",
+        "paprika-edelsuess",
+        "paprika-geraeuchert",
+        "backpulver",
+        "mineralwasser",
+        "oel",
+        "salz",
+        "pfeffer",
+        "zwiebel-rot",
+        "ajvar"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "masse-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Fleischmasse mischen",
+      "instruction": "Hackfleisch mit fein gehackter Zwiebel, Knoblauch, Paprikapulvern, Backpulver, Mineralwasser, Salz und Pfeffer kräftig verkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika-edelsuess"
+        },
+        {
+          "id": "paprika-geraeuchert"
+        },
+        {
+          "id": "backpulver"
+        },
+        {
+          "id": "mineralwasser"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Masse ist gemischt. Jetzt kühl ruhen lassen."
+    },
+    {
+      "id": "ruhen",
+      "phaseId": "ruhen",
+      "title": "Masse ruhen lassen",
+      "instruction": "Masse zugedeckt 30 Minuten kühl ruhen lassen, damit sie sich gut formen lässt.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "alertText": "Die Masse ist durchgezogen. Jetzt die Steaks formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "vorbereiten",
+      "title": "Pljeskavica formen",
+      "instruction": "Mit feuchten Händen vier große, flache Hacksteaks formen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch"
+        }
+      ],
+      "alertText": "Die Steaks sind geformt. Jetzt braten."
+    },
+    {
+      "id": "braten",
+      "phaseId": "braten",
+      "title": "Pljeskavica braten",
+      "instruction": "Öl in der Pfanne erhitzen und die Pljeskavica bei mittlerer bis hoher Hitze von beiden Seiten jeweils etwa 5 Minuten durchgaren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "hackfleisch"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha auf mittlere bis hohe Hitze vorheizen und die Pljeskavica von beiden Seiten jeweils etwa 5 Minuten grillen.",
+          "durationMinutes": 10,
+          "equipmentState": "Plancha: mittlere bis hohe Hitze"
+        }
+      },
+      "alertText": "Die Pljeskavica sind goldbraun und durchgegart."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "braten",
+      "title": "Mit Zwiebeln und Ajvar servieren",
+      "instruction": "Mit fein geschnittenen roten Zwiebelringen und Ajvar servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel-rot"
+        },
+        {
+          "id": "ajvar"
+        }
+      ],
+      "alertText": "Fertig! Pljeskavica heiß servieren."
+    }
+  ]
+}

@@ -103,3 +103,15 @@ Acceptance criteria:
 - Waldorfsalat with Staudensellerie, Äpfeln, Walnüssen, Mayonnaise and Sahne is available.
 - Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with fresh fruit, Zimt and Puderzucker are available.
 - Every new recipe has a generated pixel-art preview image.
+
+## US-12: Cook with sill, Sanddorn, Balkan classics and Rentier
+
+As a home cook, I want Swedish sill, Sanddorn recipes, typical Balkan dishes and Rentier recipes so that I can explore these specialties from one catalog.
+
+Acceptance criteria:
+- Inlagd sill and Senapssill are available as Swedish pickled herring recipes.
+- Sanddorn-Marmelade, Sanddorn-Quark, Sanddorn-Pfannkuchen and Sanddorn-Hähnchen mit Kartoffelstampf are available in the German classics.
+- Poronkäristys and Bidos are available as Rentier dishes, alongside vegetarian Nordic companions that keep the category balanced.
+- Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma are available as Balkan recipes.
+- Sanddorn, Preiselbeeren and Rentierfleisch are available in the ingredient database.
+- Every new recipe has a generated pixel-art preview image.

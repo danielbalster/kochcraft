@@ -1,0 +1,321 @@
+{
+  "id": "ba-schweden-senapssill",
+  "title": "Senapssill (Senfhering)",
+  "description": "Schwedischer Hering in cremiger Senfsauce mit Dill und einem Hauch Zucker. Kalt mit Salzkartoffeln oder als Teil eines Smörgåsbord servieren.",
+  "images": [
+    "media/recipes/ba-schweden-senapssill.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Fisch",
+    "Vorspeise",
+    "Schweden",
+    "Sill",
+    "Eingelegt"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 720,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hering",
+      "catalogId": "hering",
+      "name": "Heringsfilets (in Lake)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf (scharf)",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senfkoerner",
+      "catalogId": "senfkoerner",
+      "name": "Senfkörner",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weißer Essig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "fermentationsglas",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "sauce",
+      "name": "Senfsauce rühren",
+      "startMinute": 10,
+      "durationMinutes": 10
+    },
+    {
+      "id": "einlegen",
+      "name": "Einlegen",
+      "startMinute": 20,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Heringsfilets abtropfen, Dill waschen und fein hacken, alle Mengen abwiegen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "hering",
+        "senf",
+        "senfkoerner",
+        "essig",
+        "zucker",
+        "oel",
+        "dill",
+        "sahne",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "waage",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "durchziehen-lassen",
+      "title": "Im Kühlschrank durchziehen lassen",
+      "description": "Hering in der Senfsauce zugedeckt mindestens 12 Stunden, besser über Nacht, kalt ziehen lassen.",
+      "durationMinutes": 720,
+      "ingredientIds": [
+        "hering",
+        "senf"
+      ],
+      "equipmentIds": [
+        "fermentationsglas"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "hering-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Hering und Dill vorbereiten",
+      "instruction": "Heringsfilets abtropfen, trocken tupfen und in mundgerechte Stücke schneiden. Dill fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "hering"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Der Hering ist vorbereitet. Jetzt die Senfsauce rühren."
+    },
+    {
+      "id": "senfsauce-ruehren",
+      "phaseId": "sauce",
+      "title": "Senfsauce rühren",
+      "instruction": "Senf, Senfkörner, Essig, Zucker, Öl, Sahne und Dill in einer Schüssel glatt rühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "senf"
+        },
+        {
+          "id": "senfkoerner"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "oel"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "dill"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Senfsauce ist fertig. Jetzt den Hering einlegen."
+    },
+    {
+      "id": "einlegen",
+      "phaseId": "einlegen",
+      "title": "Hering einlegen",
+      "instruction": "Heringsstücke in eine Schüssel geben, mit der Senfsauce vermengen und in ein sauberes Glas füllen. Mindestens zwölf Stunden kalt ziehen lassen, vor dem Servieren mit Dill garnieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "fermentationsglas",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hering"
+        },
+        {
+          "id": "senf"
+        }
+      ],
+      "alertText": "Fertig! Senapssill nach dem Durchziehen kalt servieren."
+    }
+  ]
+}

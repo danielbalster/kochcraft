@@ -1,0 +1,358 @@
+{
+  "id": "ba-schweden-inlagd-sill",
+  "title": "Inlagd sill (schwedischer eingelegter Hering)",
+  "description": "Schwedischer Klassiker: Heringsfilets in einer süß-sauren Essiglake mit Zwiebeln, Dill und Gewürzen. Mindestens zwölf Stunden durchziehen lassen, dann kalt mit Kartoffeln oder als Vorspeise servieren.",
+  "images": [
+    "media/recipes/ba-schweden-inlagd-sill.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Fisch",
+    "Vorspeise",
+    "Schweden",
+    "Sill",
+    "Eingelegt"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 720,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hering",
+      "catalogId": "hering",
+      "name": "Heringsfilets (in Lake)",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weißer Essig",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblätter",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Blatt",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment (Nelkenpfeffer)",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senfkoerner",
+      "catalogId": "senfkoerner",
+      "name": "Senfkörner",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "fermentationsglas",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "einlegen",
+      "name": "Einlegen",
+      "startMinute": 15,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 25,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Heringsfilets abtropfen, Zwiebeln schälen, Dill waschen und alle Mengen abwiegen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "hering",
+        "zwiebel",
+        "essig",
+        "zucker",
+        "wasser",
+        "dill",
+        "lorbeer",
+        "piment",
+        "senfkoerner",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "waage",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "durchziehen-lassen",
+      "title": "Im Kühlschrank durchziehen lassen",
+      "description": "Heringsfilets mit Lake, Zwiebeln und Dill zugedeckt mindestens 12 Stunden, besser über Nacht, im Kühlschrank ziehen lassen.",
+      "durationMinutes": 720,
+      "ingredientIds": [
+        "hering",
+        "zwiebel",
+        "dill"
+      ],
+      "equipmentIds": [
+        "fermentationsglas"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "lake-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Essiglake kochen",
+      "instruction": "Essig, Wasser, Zucker, Lorbeerblätter, Piment und Senfkörner in einem Topf aufkochen, bis sich der Zucker löst. Vom Herd nehmen und vollständig abkühlen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "essig"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "wasser"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "piment"
+        },
+        {
+          "id": "senfkoerner"
+        }
+      ],
+      "alertText": "Die Lake ist abgekühlt. Jetzt den Hering vorbereiten."
+    },
+    {
+      "id": "hering-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Hering und Zwiebeln vorbereiten",
+      "instruction": "Heringsfilets abtropfen und in mundgerechte Stücke schneiden. Rote Zwiebeln in feine Ringe schneiden. Dill grob hacken.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hering"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Alles ist geschnitten. Jetzt schichten und einlegen."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "einlegen",
+      "title": "Schichten und einlegen",
+      "instruction": "Heringsstücke, Zwiebelringe und Dill abwechselnd in ein sauberes Glas schichten. Mit der abgekühlten Lake vollständig bedecken und fest verschließen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "fermentationsglas",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hering"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Der Hering ist eingelegt. Jetzt mindestens zwölf Stunden durchziehen lassen."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Nach dem Durchziehen die Sill kalt abschmecken und mit frischem Dill bestreut servieren. Dazu passen Salzkartoffeln oder dunkles Brot.",
+      "durationMinutes": 10,
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Fertig! Inlagd sill kalt servieren."
+    }
+  ]
+}

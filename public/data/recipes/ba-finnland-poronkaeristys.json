@@ -1,0 +1,364 @@
+{
+  "id": "ba-finnland-poronkaeristys",
+  "title": "Poronkäristys (Rentier-Schmorfleisch)",
+  "description": "Finnischer Klassiker aus dünnen Rentierfleischstreifen, geschmort in Butter und Brühe, serviert mit Kartoffelpüree und Preiselbeeren.",
+  "images": [
+    "media/recipes/ba-finnland-poronkaeristys.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Finnland",
+    "Rentier",
+    "Winter"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rentier",
+      "catalogId": "rentier",
+      "name": "Rentierfleisch (in Streifen)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Rindfleisch (Alternative)",
+        "Tempeh (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "preiselbeeren",
+      "catalogId": "preiselbeeren",
+      "name": "Preiselbeeren (im Glas)",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und vierteln, Zwiebel fein hacken, Rentierstreifen trocken tupfen und alle Mengen abwiegen.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "rentier",
+        "butter",
+        "zwiebel",
+        "bruehe",
+        "sahne",
+        "kartoffeln",
+        "milch",
+        "preiselbeeren",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "garen",
+      "title": "Kartoffeln kochen",
+      "instruction": "Kartoffeln in Salzwasser etwa 18 Minuten weich kochen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Die Kartoffeln sind weich. Jetzt das Rentierfleisch anbraten."
+    },
+    {
+      "id": "rentier-anbraten",
+      "phaseId": "garen",
+      "title": "Rentierfleisch anbraten",
+      "instruction": "Rentierfleischstreifen in der heißen Butter portionsweise kräftig anbraten. Zwiebel fein hacken und kurz mitbraten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "rentier"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        }
+      ],
+      "alertText": "Das Fleisch ist angebraten. Jetzt sanft schmoren."
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "garen",
+      "title": "Sanft schmoren",
+      "instruction": "Mit Brühe und Sahne ablöschen und bei kleiner Hitze 10–12 Minuten sanft schmoren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "rentier"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Das Rentier ist zart geschmort. Jetzt das Kartoffelpüree machen."
+    },
+    {
+      "id": "kartoffelpueree",
+      "phaseId": "fertig",
+      "title": "Kartoffelpüree zubereiten",
+      "instruction": "Kartoffeln abgießen und mit Butter und Milch durch die Kartoffelpresse drücken. Mit Salz abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "kartoffelpresse"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Das Püree ist cremig. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten",
+      "instruction": "Rentierfleisch mit Kartoffelpüree und Preiselbeeren auf Tellern anrichten und heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "rentier"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "preiselbeeren"
+        }
+      ],
+      "alertText": "Fertig! Poronkäristys heiß servieren."
+    }
+  ]
+}

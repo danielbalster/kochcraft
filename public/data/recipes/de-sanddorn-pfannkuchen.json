@@ -1,0 +1,363 @@
+{
+  "id": "de-sanddorn-pfannkuchen",
+  "title": "Sanddorn-Pfannkuchen",
+  "description": "Goldbraune Pfannkuchen mit Sanddornkompott und Sahne. Die säuerlich-fruchtige Beere gibt den süßen Pfannkuchen eine besondere Note.",
+  "images": [
+    "media/recipes/de-sanddorn-pfannkuchen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Süß",
+    "Pfannkuchen",
+    "Sanddorn"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sanddorn",
+      "catalogId": "sanddorn",
+      "name": "Sanddornbeeren (frisch oder tiefgekühlt)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "honig",
+      "catalogId": "honig",
+      "name": "Honig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Teig vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Kompott kochen",
+      "startMinute": 10,
+      "durationMinutes": 10
+    },
+    {
+      "id": "backen",
+      "name": "Pfannkuchen backen",
+      "startMinute": 20,
+      "durationMinutes": 18
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 38,
+      "durationMinutes": 7
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten abwiegen, Sanddorn verlesen und abtropfen lassen, Zitrone auspressen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "mehl",
+        "milch",
+        "eier",
+        "zucker",
+        "backpulver",
+        "salz",
+        "butter",
+        "sanddorn",
+        "honig",
+        "zitrone",
+        "sahne"
+      ],
+      "equipmentIds": [
+        "schuessel",
+        "sieb",
+        "waage",
+        "messbecher",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-ruehren",
+      "phaseId": "vorbereiten",
+      "title": "Pfannkuchenteig rühren",
+      "instruction": "Mehl, Backpulver, Zucker und Salz in einer Schüssel mischen. Milch und Eier hinzugeben und zu einem glatten Teig verrühren. Teig 5 Minuten quellen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "backpulver"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Der Teig ist fertig. Jetzt das Sanddornkompott kochen."
+    },
+    {
+      "id": "kompott-kochen",
+      "phaseId": "kochen",
+      "title": "Sanddornkompott kochen",
+      "instruction": "Sanddornbeeren mit Honig und Zitronensaft 8 Minuten sanft köcheln lassen, bis die Beeren weich sind. Warm halten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "sanddorn"
+        },
+        {
+          "id": "honig"
+        },
+        {
+          "id": "zitrone"
+        }
+      ],
+      "alertText": "Das Kompott ist fertig. Jetzt die Pfannkuchen backen."
+    },
+    {
+      "id": "pfannkuchen-backen",
+      "phaseId": "backen",
+      "title": "Pfannkuchen backen",
+      "instruction": "Butter in der Pfanne schmelzen. Portionsweise Teig hineingeben und bei mittlerer Hitze von beiden Seiten goldbraun backen. Die fertigen Pfannkuchen warm halten.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "mehl"
+        }
+      ],
+      "alertText": "Die Pfannkuchen sind goldbraun. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Sanddornkompott servieren",
+      "instruction": "Pfannkuchen auf Teller verteilen, mit Sanddornkompott und einem Klecks Sahne servieren.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "sanddorn"
+        },
+        {
+          "id": "sahne"
+        }
+      ],
+      "alertText": "Fertig! Sanddorn-Pfannkuchen warm servieren."
+    }
+  ]
+}

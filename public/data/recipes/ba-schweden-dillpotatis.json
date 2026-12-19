@@ -1,0 +1,291 @@
+{
+  "id": "ba-schweden-dillpotatis",
+  "title": "Dillpotatis (Dillkartoffeln mit Senf-Dill-Dressing)",
+  "description": "Warme Salzkartoffeln mit Dillbutter und einer frischen Senf-Dill-Vinaigrette. Schwedische Beilage zu Fisch, Fleischbällchen oder als leichte Mahlzeit.",
+  "images": [
+    "media/recipes/ba-schweden-dillpotatis.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Beilage",
+    "Schweden",
+    "Sommer",
+    "Kartoffel"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weißer Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 10,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 30,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln waschen, Dill fein hacken und alle Mengen abwiegen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kartoffeln",
+        "butter",
+        "dill",
+        "senf",
+        "essig",
+        "zucker",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "dillbutter",
+      "phaseId": "vorbereiten",
+      "title": "Dillbutter vorbereiten",
+      "instruction": "Dill fein hacken. Butter in einem kleinen Topf schmelzen und die Hälfte des Dills unterrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "dill"
+        },
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Die Dillbutter ist fertig. Jetzt die Kartoffeln kochen."
+    },
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "kochen",
+      "title": "Kartoffeln kochen",
+      "instruction": "Kartoffeln gründlich waschen und in Salzwasser etwa 18 Minuten weich kochen. Abgießen und leicht abkühlen lassen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Die Kartoffeln sind gar. Jetzt das Dressing anrühren."
+    },
+    {
+      "id": "dressing-und-servieren",
+      "phaseId": "fertig",
+      "title": "Dressing rühren und servieren",
+      "instruction": "Senf, Essig, Zucker, Öl, restlichen Dill, Salz und Pfeffer verrühren. Kartoffeln halbieren oder ganz lassen, mit Dillbutter vermengen und mit dem Dressing servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "senf"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "oel"
+        },
+        {
+          "id": "dill"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Fertig! Dillpotatis warm servieren."
+    }
+  ]
+}

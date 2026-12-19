@@ -1,0 +1,247 @@
+{
+  "id": "ba-norwegen-risgroet",
+  "title": "Risgrøt (norwegischer Milchreis)",
+  "description": "Cremiger Milchreis aus Rundkornreis, langsam in Milch gegart und mit Butter, Zimt und Zucker serviert. Wärmendes Winterdessert und norwegischer Weihnachtsklassiker.",
+  "images": [
+    "media/recipes/ba-norwegen-risgroet.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "winter"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Dessert",
+    "Norwegen",
+    "Winter",
+    "Süß"
+  ],
+  "totalMinutes": 60,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "catalogId": "reis-rundkorn",
+      "name": "Rundkornreis",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "vanilleschote",
+      "catalogId": "vanilleschote",
+      "name": "Vanilleschote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 5,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 50,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Milch, Reis, Butter, Zucker und Zimt abwiegen und bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "reis",
+        "milch",
+        "butter",
+        "zucker",
+        "zimt",
+        "vanilleschote",
+        "salz"
+      ],
+      "equipmentIds": [
+        "waage",
+        "messbecher",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "aufsetzen",
+      "phaseId": "kochen",
+      "title": "Milchreis aufsetzen",
+      "instruction": "Reis mit Milch und einer Prise Salz in einem Topf aufkochen. Hitze reduzieren und bei kleiner Hitze 35–40 Minuten unter häufigem Rühren quellen lassen, bis der Reis cremig weich ist.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reis"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Der Reis ist weich. Jetzt mit Vanille und Butter verfeinern."
+    },
+    {
+      "id": "verfeinern",
+      "phaseId": "kochen",
+      "title": "Verfeinern",
+      "instruction": "Vanilleschote längs aufschlitzen und das Mark in den Milchreis rühren. Butter unterheben und den Reis noch 5 Minuten ziehen lassen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "vanilleschote"
+        },
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Der Milchreis ist cremig. Jetzt servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Milchreis auf Schalen verteilen, mit Zimt und Zucker bestreuen und mit einem Stück Butter servieren.",
+      "durationMinutes": 10,
+      "ingredients": [
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "zimt"
+        },
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Fertig! Risgrøt warm servieren."
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "id": "wk-balkan-prebranac",
+  "title": "Prebranac (geschmorte Bohnen)",
+  "description": "Herzhafter serbischer Bohneneintopf aus weißen Bohnen, viel Zwiebel, Paprikapulver und Knoblauch, langsam im Ofen gebacken.",
+  "images": [
+    "media/recipes/wk-balkan-prebranac.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Balkan",
+    "Eintopf",
+    "Ofen",
+    "Vegan"
+  ],
+  "totalMinutes": 75,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "name": "Weiße Bohnen (Konserve)",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-edelsuess",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-geraeuchert",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Blatt",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Majoran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anbraten",
+      "name": "Anbraten",
+      "startMinute": 15,
+      "durationMinutes": 15
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 30,
+      "durationMinutes": 40
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 70,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Bohnen abgießen, Zwiebeln und Knoblauch schälen, alle Mengen abwiegen und die Auflaufform bereitstellen.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "bohnen",
+        "zwiebel",
+        "knoblauch",
+        "olivenoel",
+        "paprika-edelsuess",
+        "paprika-geraeuchert",
+        "lorbeer",
+        "majoran",
+        "wasser",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Bohnen abgießen und abspülen. Zwiebeln in feine Ringe schneiden. Knoblauch fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Zwiebeln anbraten."
+    },
+    {
+      "id": "zwiebeln-anbraten",
+      "phaseId": "anbraten",
+      "title": "Zwiebeln goldbraun braten",
+      "instruction": "Olivenöl in der Pfanne erhitzen. Zwiebeln 10 Minuten bei mittlerer Hitze goldbraun braten. Knoblauch, Paprikapulver und Majoran kurz mitrösten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika-edelsuess"
+        },
+        {
+          "id": "paprika-geraeuchert"
+        },
+        {
+          "id": "majoran"
+        }
+      ],
+      "alertText": "Die Zwiebeln sind goldbraun. Jetzt alles in die Form geben."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "anbraten",
+      "title": "In die Auflaufform geben",
+      "instruction": "Zwiebelmischung mit den Bohnen in eine Auflaufform geben, Lorbeerblatt und Wasser zugeben und mit Salz und Pfeffer würzen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "wasser"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles ist in der Form. Jetzt backen."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Prebranac bei 200 °C Ober-/Unterhitze etwa 35–40 Minuten backen, bis die Oberfläche leicht gebräunt ist und die Flüssigkeit gebunden ist.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen"
+        }
+      ],
+      "alertText": "Prebranac ist fertig gebacken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Vor dem Servieren das Lorbeerblatt entfernen und Prebranac mit Majoran bestreut warm servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "majoran"
+        }
+      ],
+      "alertText": "Fertig! Prebranac warm servieren."
+    }
+  ]
+}

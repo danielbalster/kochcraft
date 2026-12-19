@@ -29,7 +29,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | --- | --- | --- | --- |
 | [app-shell](app-shell/spec.md) | implemented | approved | Installable German PWA, themes, routing, persistence, hosting |
 | [recipe-catalog](recipe-catalog/spec.md) | implemented | approved | Static recipes, search, categories, daily suggestion, discovery carousel, shuffled pagination, detail |
-| [recipe-content](recipe-content/spec.md) | implemented | approved | Cuisine categories, bread section, alternatives, appliances, compiler content |
+| [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
 | [ingredient-checkin](ingredient-checkin/spec.md) | implemented | approved | Scaled ingredient checklist with tags and alternatives |
 | [time-management](time-management/spec.md) | implemented | approved | Timing summary and compact concurrent flow graph |
 | [equipment-mode](equipment-mode/spec.md) | implemented | approved | Equipment selection and appliance-aware step variants |
@@ -51,7 +51,8 @@ A feature is final only after explicit user approval. Completed implementation i
 - Core cooking flow is implemented across the recipe catalog and cooking features.
 - Recipe catalog offers category browsing with a dedicated bread baking section.
 - Equipment screens show only recipe-relevant equipment, with curated recipe equipment lists.
-- Recipe content covers eleven regional cuisine categories, world classics, a `Blitzschnell` quick section, a bread section, everyday dishes and soups, Korma/Kadai/Palak variants, German and French culinary-training standards, vegetarian/meat balance, replacement alternatives and generic appliance variants.
+- Recipe content covers eleven regional cuisine categories, world classics, a `Blitzschnell` quick section, a bread section, everyday dishes and soups, Korma/Kadai/Palak variants, German and French culinary-training standards, Sanddorn, sill and Rentier specialties, typical Balkan recipes, vegetarian/meat balance, replacement alternatives and generic appliance variants.
+- The ingredient database includes Sanddorn, Preiselbeeren and Rentierfleisch with German usage notes and dietary flags.
 - The ingredient database covers German-available pepper, lentil, salad and vegetable varieties plus bowl and salad ingredients such as Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln; every seed ingredient is used by at least one recipe or compiler option.
 - QR-based install onboarding, native install prompt handling and a print-ready poster are implemented.
 - Recipe editor is implemented, including Food Compiler authoring, automatic ids, browser-hosted ingredient/equipment/processing/unit databases, JSON import/export with conflict branching, and the `window.kochcraft` machine interface.

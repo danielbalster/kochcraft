@@ -1,0 +1,323 @@
+{
+  "id": "wk-balkan-ajvar",
+  "title": "Ajvar (Paprika-Auberginen-Paste)",
+  "description": "Würzige Balkan-Paste aus gerösteten roten Paprikaschoten, Aubergine, Knoblauch und Olivenöl. Schmeckt als Aufstrich, Dip oder Beilage zu Gegrilltem.",
+  "images": [
+    "media/recipes/wk-balkan-ajvar.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "autumn"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Balkan",
+    "Aufstrich",
+    "Vorrat",
+    "Vegan"
+  ],
+  "totalMinutes": 90,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprikaschoten",
+      "mandatory": true,
+      "amount": 1500,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "aubergine",
+      "catalogId": "aubergine",
+      "name": "Aubergine",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chiliflocken",
+      "catalogId": "chiliflocken",
+      "name": "Chiliflocken",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "roesten",
+      "name": "Rösten",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 30,
+      "durationMinutes": 15
+    },
+    {
+      "id": "einkochen",
+      "name": "Einkochen",
+      "startMinute": 45,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Abfüllen",
+      "startMinute": 80,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Paprika und Aubergine waschen, Knoblauch schälen, alle Mengen abwiegen und das Backblech bereitlegen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "paprika",
+        "aubergine",
+        "knoblauch",
+        "olivenoel",
+        "essig",
+        "chiliflocken",
+        "zucker",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-roesten",
+      "phaseId": "roesten",
+      "title": "Gemüse rösten",
+      "instruction": "Backofen auf 220 °C Ober-/Unterhitze vorheizen. Paprika und Aubergine halbieren, auf ein Backblech legen und 25–30 Minuten rösten, bis die Haut dunkel wird und Blasen wirft.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "aubergine"
+        }
+      ],
+      "alertText": "Das Gemüse ist geröstet. Jetzt abkühlen lassen und häuten."
+    },
+    {
+      "id": "haeuten-hacken",
+      "phaseId": "vorbereiten",
+      "title": "Häuten und zerkleinern",
+      "instruction": "Geröstetes Gemüse kurz abkühlen lassen, häuten und grob zerkleinern. Knoblauch fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "aubergine"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ],
+      "alertText": "Alles ist zerkleinert. Jetzt die Paste einkochen."
+    },
+    {
+      "id": "einkochen",
+      "phaseId": "einkochen",
+      "title": "Ajvar einkochen",
+      "instruction": "Gemüse mit Knoblauch, Olivenöl, Essig, Zucker, Chiliflocken, Salz und Pfeffer in einen Topf geben. Bei mittlerer Hitze 30–35 Minuten unter Rühren einkochen, bis die Paste dick und aromatisch ist.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "aubergine"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "chiliflocken"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Paste ist dick und aromatisch. Jetzt abschmecken und abfüllen."
+    },
+    {
+      "id": "abfuellen",
+      "phaseId": "fertig",
+      "title": "Fein pürieren und abfüllen",
+      "instruction": "Ajvar nach Wunsch mit dem Stabmixer fein pürieren, nochmals abschmecken und heiß in saubere Gläser füllen. Alternativ warm als Dip servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel",
+        "stabmixer",
+        "topf"
+      ],
+      "alertText": "Fertig! Ajvar ist eingekocht und abgefüllt."
+    }
+  ]
+}

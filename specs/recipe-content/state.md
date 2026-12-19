@@ -5,6 +5,14 @@ Approval: pending user approval
 
 ## Current State
 
+- The German classics add Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen and Sanddorn-Hähnchen mit Kartoffelstampf.
+- The Baltic and Nordic cuisine adds Inlagd sill, Senapssill, Poronkäristys, Bidos, Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål and Risgrøt.
+- The world classics add Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma with the `Balkan` tag.
+- The ingredient database adds Sanddorn, Preiselbeeren and Rentierfleisch with dietary flags and German usage notes; `public/data/editor/version.json` advances the seed version.
+- All new recipes carry incrementally generated pixel-art preview images under `public/media/recipes/`.
+
+## Existing State
+
 - Eleven regional cuisine categories each provide at least 20 recipes: Deutsche Klassiker, Italienische Evergreens, Französische Klassiker, Asiatische Küche, Indische Küche, Britische Küche, Griechische Küche, Baltische & Nordische Küche, Afrikanische Küche, Arabische Küche and Südostasiatische Küche; Weltklassiker provides 10 recipes.
 - Each cuisine category carries roughly 3/4 vegetarian recipes and 1/4 fish or meat recipes with replacement alternatives.
 - The ingredient database adds German-available pepper, lentil, salad and vegetable varieties; every seed ingredient is used in at least one recipe or compiler option.

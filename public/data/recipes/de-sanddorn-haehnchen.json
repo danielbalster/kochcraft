@@ -1,0 +1,408 @@
+{
+  "id": "de-sanddorn-haehnchen",
+  "title": "Sanddorn-Hähnchen mit Kartoffelstampf",
+  "description": "Zartes Hähnchenbrustfilet in cremiger Sanddornsauce mit Honig und Senf, dazu lockerer Kartoffelstampf. Fruchtig-säuerlich und herzhaft zugleich.",
+  "images": [
+    "media/recipes/de-sanddorn-haehnchen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Sanddorn",
+    "Pfanne"
+  ],
+  "totalMinutes": 50,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchenbrust",
+      "name": "Hähnchenbrustfilet",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Kichererbsen (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "sanddorn",
+      "catalogId": "sanddorn",
+      "name": "Sanddornbeeren (frisch oder tiefgekühlt)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schalotte",
+      "catalogId": "schalotte",
+      "name": "Schalotte",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "honig",
+      "catalogId": "honig",
+      "name": "Honig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und vierteln, Schalotten fein würfeln, Hähnchen trocken tupfen und alle Mengen abwiegen.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "haehnchenbrust",
+        "sanddorn",
+        "kartoffeln",
+        "butter",
+        "milch",
+        "schalotte",
+        "bruehe",
+        "sahne",
+        "honig",
+        "senf",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "garen",
+      "title": "Kartoffeln kochen",
+      "instruction": "Kartoffeln in Salzwasser etwa 18 Minuten weich kochen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Die Kartoffeln sind weich. Jetzt das Hähnchen braten."
+    },
+    {
+      "id": "haehnchen-braten",
+      "phaseId": "garen",
+      "title": "Hähnchenbrust braten",
+      "instruction": "Hähnchenbrustfilets trocken tupfen, salzen, pfeffern und im heißen Öl von beiden Seiten jeweils 4 Minuten goldbraun braten. Herausnehmen und warm halten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchenbrust"
+        },
+        {
+          "id": "oel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Das Hähnchen ist goldbraun. Jetzt die Sanddornsauce kochen."
+    },
+    {
+      "id": "sauce-kochen",
+      "phaseId": "garen",
+      "title": "Sanddornsauce kochen",
+      "instruction": "Schalotten in der Pfanne glasig dünsten. Sanddorn, Brühe, Sahne, Honig und Senf zugeben, 5 Minuten einköcheln lassen und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "schalotte"
+        },
+        {
+          "id": "sanddorn"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "honig"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Sauce ist fertig. Jetzt den Kartoffelstampf machen."
+    },
+    {
+      "id": "kartoffelstampf",
+      "phaseId": "fertig",
+      "title": "Kartoffelstampf zubereiten",
+      "instruction": "Kartoffeln abgießen und mit Butter und Milch durch die Kartoffelpresse drücken. Mit Salz abschmecken.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "kartoffelpresse"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Der Stampf ist cremig. Jetzt das Hähnchen zurück in die Sauce geben."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten",
+      "instruction": "Hähnchen zurück in die Sauce legen, kurz erwärmen und mit dem Kartoffelstampf anrichten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchenbrust"
+        },
+        {
+          "id": "kartoffeln"
+        }
+      ],
+      "alertText": "Fertig! Sanddorn-Hähnchen heiß servieren."
+    }
+  ]
+}

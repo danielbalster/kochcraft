@@ -1,0 +1,392 @@
+{
+  "id": "wk-balkan-punjena-paprika",
+  "title": "Punjena Paprika (gefüllte Paprika mit Reis)",
+  "description": "Geschmorte Paprikaschoten gefüllt mit würzigem Reis, Gemüse und Tomate in einer leichten Paprikasoße. Ein herzhaftes Balkan-Gericht.",
+  "images": [
+    "media/recipes/wk-balkan-punjena-paprika.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Balkan",
+    "Reis",
+    "Schmoren",
+    "Vegan"
+  ],
+  "totalMinutes": 80,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprikaschoten",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis-rundkorn",
+      "name": "Rundkornreis",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-edelsuess",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Blatt",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fuellen",
+      "name": "Füllen",
+      "startMinute": 20,
+      "durationMinutes": 15
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 35,
+      "durationMinutes": 40
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 75,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Paprika, Zwiebeln, Möhren und Knoblauch vorbereiten und alle Mengen abwiegen.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "paprika",
+        "reis",
+        "zwiebel",
+        "moehre",
+        "knoblauch",
+        "passierte-tomaten",
+        "bruehe",
+        "olivenoel",
+        "paprika-edelsuess",
+        "lorbeer",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "paprika-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Paprika aushöhlen",
+      "instruction": "Von den Paprikaschoten einen Deckel abschneiden, Kerne und Trennwände entfernen und die Schoten innen sauber ausspülen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika"
+        }
+      ],
+      "alertText": "Die Paprika sind vorbereitet. Jetzt die Reisfüllung machen."
+    },
+    {
+      "id": "reisfuellung",
+      "phaseId": "vorbereiten",
+      "title": "Reisfüllung anbraten",
+      "instruction": "Öl in einer Pfanne erhitzen. Zwiebel, Möhre und Knoblauch fein gewürfelt 5 Minuten andünsten. Reis, Paprikapulver, Salz und Pfeffer zugeben und kurz mitrösten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "reis"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "paprika-edelsuess"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Reismischung ist fertig. Jetzt die Paprika füllen."
+    },
+    {
+      "id": "fuellen",
+      "phaseId": "fuellen",
+      "title": "Paprika füllen",
+      "instruction": "Reismischung in die Paprikaschoten füllen, die Deckel wieder aufsetzen und die Schoten dicht nebeneinander in einen Topf stellen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "reis"
+        }
+      ],
+      "alertText": "Die Paprika stehen im Topf. Jetzt schmoren."
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Schmoren",
+      "instruction": "Passierte Tomaten und Gemüsebrühe angießen, Lorbeerblatt zugeben und mit Salz und Pfeffer würzen. Zugedeckt bei kleiner Hitze 35–40 Minuten schmoren, bis Reis und Paprika weich sind.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "passierte-tomaten"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die gefüllten Paprika sind weich. Jetzt servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Lorbeerblatt entfernen, Sauce abschmecken und die gefüllten Paprika mit gehackter Petersilie bestreut servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Punjena Paprika heiß servieren."
+    }
+  ]
+}

@@ -98,3 +98,12 @@
 - German additions: `de-waldorfsalat`, `de-apfel-pfannkuchen`, `de-birnen-pfannkuchen`, `de-pflaumen-pfannkuchen`.
 - The recipes reference existing seed ingredients such as `sellerie-stange`, `walnuss`, `kopfsalat`, `sahne`, `weizenmehl`, `milch`, `eier`, `butter`, `zucker`, `backpulver`, `zimt` and `honig` via `catalogId`; fresh fruit, lemon, mayonnaise, vanilla sugar and powdered sugar are recipe ingredients without a seed entry.
 - All four PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+
+## Sill, Sanddorn, Balkan and Rentier Repertoire
+
+- German additions: `de-sanddorn-marmelade`, `de-sanddorn-quark`, `de-sanddorn-pfannkuchen`, `de-sanddorn-haehnchen`.
+- Baltic and Nordic additions: `ba-schweden-inlagd-sill`, `ba-schweden-senapssill`, `ba-finnland-poronkaeristys`, `ba-schweden-bidos`, `ba-schweden-pressgurka`, `ba-schweden-dillpotatis`, `ba-schweden-roedbetssallad`, `ba-finnland-sienisalaatti`, `ba-daenemark-roedkaal`, `ba-norwegen-risgroet`.
+- World additions: `wk-balkan-ajvar`, `wk-balkan-sopska-salat`, `wk-balkan-prebranac`, `wk-balkan-sirnica`, `wk-balkan-punjena-paprika`, `wk-balkan-djuvec`, `wk-balkan-pljeskavica`, `wk-balkan-sarma`.
+- `public/data/editor/ingredients.json` adds `sanddorn`, `preiselbeeren` and `rentier` with full German knowledge fields and dietary flags; `public/data/editor/version.json` advances the seed version so editor databases merge the entries.
+- Fish and meat ingredients carry replacement alternatives; ingredient catalog references point to the seed database where matching entries exist.
+- All new PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.

@@ -1,0 +1,402 @@
+{
+  "id": "wk-balkan-sarma",
+  "title": "Sarma (Krautrouladen)",
+  "description": "Balkan-Klassiker aus eingelegten Krautblättern, gefüllt mit Hackfleisch, Reis, Zwiebel und Paprikapulver, langsam geschmort.",
+  "images": [
+    "media/recipes/wk-balkan-sarma.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Fleisch",
+    "Balkan",
+    "Schmoren",
+    "Hauptgericht",
+    "Winter"
+  ],
+  "totalMinutes": 110,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sauerkrautblaetter",
+      "name": "Sauerkrautblätter (eingelegt)",
+      "mandatory": true,
+      "amount": 12,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "hackfleisch",
+      "name": "Hackfleisch (Rind und Schwein)",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis-rundkorn",
+      "name": "Rundkornreis",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-edelsuess",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-geraeuchert",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblätter",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Blatt",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fuellen",
+      "name": "Füllen und Rollen",
+      "startMinute": 25,
+      "durationMinutes": 25
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 50,
+      "durationMinutes": 55
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 105,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Krautblätter abspülen, Zwiebeln und Knoblauch schälen, alle Mengen abwiegen und den Topf bereitstellen.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "sauerkrautblaetter",
+        "hackfleisch",
+        "reis",
+        "zwiebel",
+        "knoblauch",
+        "paprika-edelsuess",
+        "paprika-geraeuchert",
+        "oel",
+        "passierte-tomaten",
+        "bruehe",
+        "lorbeer",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Sauerkrautblätter kurz abspülen und dicke Rippen flach schneiden. Zwiebeln und Knoblauch fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "sauerkrautblaetter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Füllung mischen."
+    },
+    {
+      "id": "fuellung",
+      "phaseId": "vorbereiten",
+      "title": "Füllung mischen",
+      "instruction": "Hackfleisch mit Reis, Zwiebel, Knoblauch, Paprikapulvern, Salz und Pfeffer gründlich verkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch"
+        },
+        {
+          "id": "reis"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika-edelsuess"
+        },
+        {
+          "id": "paprika-geraeuchert"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Füllung ist fertig. Jetzt die Rouladen rollen."
+    },
+    {
+      "id": "rollen",
+      "phaseId": "fuellen",
+      "title": "Sarma rollen",
+      "instruction": "Je einen Esslöffel Füllung auf ein Krautblatt geben, die Seiten einklappen und fest aufrollen. Mit den restlichen Blättern wiederholen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "sauerkrautblaetter"
+        },
+        {
+          "id": "hackfleisch"
+        }
+      ],
+      "alertText": "Alle Sarma sind gerollt. Jetzt schmoren."
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Sarma schmoren",
+      "instruction": "Öl im Topf erhitzen. Sarma-Rollen darin kurz anbraten. Passierte Tomaten und Brühe angießen, Lorbeerblätter zugeben und mit Salz und Pfeffer würzen. Zugedeckt bei kleiner Hitze etwa 55 Minuten schmoren.",
+      "durationMinutes": 55,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "passierte-tomaten"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "sauerkrautblaetter"
+        },
+        {
+          "id": "hackfleisch"
+        }
+      ],
+      "alertText": "Die Sarma sind weich geschmort."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Sarma auf Teller verteilen, Sauce abschmecken und heiß servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Sarma heiß servieren."
+    }
+  ]
+}

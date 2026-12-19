@@ -1,0 +1,267 @@
+{
+  "id": "wk-balkan-sopska-salat",
+  "title": "Šopska-Salat",
+  "description": "Erfrischender Balkan-Salat aus Tomaten, Gurke, Paprika und roten Zwiebeln, großzügig mit geriebenem Feta und Olivenöl garniert.",
+  "images": [
+    "media/recipes/wk-balkan-sopska-salat.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Balkan",
+    "Salat",
+    "Sommer",
+    "Feta"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salatgurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Grüne Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "feta",
+      "catalogId": "feta-schaf",
+      "name": "Feta (Schafsmilch)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weißer Essig",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 12,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Gemüse waschen, Petersilie hacken und alle Zutaten abwiegen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "tomate",
+        "salatgurke",
+        "paprika",
+        "zwiebel",
+        "feta",
+        "olivenoel",
+        "essig",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse schneiden",
+      "instruction": "Tomaten in Spalten, Gurke in halbe Scheiben und Paprika in feine Streifen schneiden. Rote Zwiebel in Ringe schneiden und Petersilie hacken. Alles in einer Schüssel locker mischen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "salatgurke"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Das Gemüse ist geschnitten. Jetzt anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "anrichten",
+      "title": "Mit Feta anrichten",
+      "instruction": "Salat mit Salz, Pfeffer, Essig und Olivenöl abschmecken. Feta grob darüber reiben, mit Petersilie bestreuen und sofort servieren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "feta"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Šopska-Salat sofort servieren."
+    }
+  ]
+}

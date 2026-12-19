@@ -1,0 +1,307 @@
+{
+  "id": "ba-schweden-roedbetssallad",
+  "title": "Rödbetssallad (Rote-Bete-Salat mit Apfel)",
+  "description": "Cremiger schwedischer Salat aus gekochter Roter Bete, Apfel und Zwiebel mit Joghurt, Dill und Walnüssen.",
+  "images": [
+    "media/recipes/ba-schweden-roedbetssallad.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Salat",
+    "Schweden",
+    "Herbst",
+    "Rote Bete"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rote-bete",
+      "catalogId": "rote-bete",
+      "name": "Rote Bete (gekocht)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "apfel",
+      "name": "Säuerlicher Apfel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weißer Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "walnuss",
+      "catalogId": "walnuss",
+      "name": "Walnüsse",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 12,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Rote Bete, Apfel, Zwiebel, Walnüsse und Dill wie in den Schritten beschrieben zuschneiden und abwiegen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "rote-bete",
+        "apfel",
+        "zwiebel",
+        "joghurt",
+        "senf",
+        "essig",
+        "zucker",
+        "dill",
+        "walnuss",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten schneiden",
+      "instruction": "Rote Bete und Apfel in kleine Würfel schneiden. Zwiebel fein hacken. Walnüsse grob zerhacken und Dill fein schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "rote-bete"
+        },
+        {
+          "id": "apfel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "walnuss"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Alles ist geschnitten. Jetzt das Dressing rühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "vorbereiten",
+      "title": "Dressing rühren",
+      "instruction": "Joghurt, Essig, Senf, Zucker, Salz und Pfeffer glatt rühren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "joghurt"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Das Dressing ist fertig. Jetzt den Salat mischen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Salat mischen",
+      "instruction": "Alle Zutaten mit dem Dressing vorsichtig mischen und 5 Minuten durchziehen lassen. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "rote-bete"
+        },
+        {
+          "id": "apfel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "walnuss"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Fertig! Rödbetssallad servieren."
+    }
+  ]
+}

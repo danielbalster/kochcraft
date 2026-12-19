@@ -103,3 +103,11 @@ Status: Accepted
 Decision: Add Waldorfsalat, Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen as German classic recipes with German descriptions, ingredient flags, equipment, timings, preparation and cooking steps, and incremental pixel-art previews generated with the `pixel-previews` script.
 
 Consequences: The German section covers the requested salad and fruit pancake repertoire while retaining its vegetarian and fish or meat balance.
+
+## D-014: Sill, Sanddorn, Balkan and Rentier additions
+
+Status: Accepted
+
+Decision: Add Sanddorn dishes to the German classics, sill (Inlagd sill, Senapssill) and Rentier dishes (Poronkäristys, Bidos) with vegetarian Nordic companions to the Baltic and Nordic cuisine, and typical Balkan dishes to the world classics. Add Sanddorn, Preiselbeeren and Rentierfleisch to the ingredient seed database and advance the editor seed version.
+
+Consequences: The catalog covers the requested themes while preserving the vegetarian and fish or meat balance in every regional category; every new recipe has an incrementally generated pixel-art preview.

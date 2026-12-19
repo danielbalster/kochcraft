@@ -1,0 +1,313 @@
+{
+  "id": "ba-schweden-bidos",
+  "title": "Bidos (samischer Rentier-Eintopf)",
+  "description": "Samischer Eintopf aus Rentierfleisch, Kartoffeln, Möhren und Zwiebeln, langsam in Brühe geschmort und mit Preiselbeeren serviert.",
+  "images": [
+    "media/recipes/ba-schweden-bidos.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Fleisch",
+    "Eintopf",
+    "Schweden",
+    "Rentier",
+    "Winter"
+  ],
+  "totalMinutes": 75,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rentier",
+      "catalogId": "rentier",
+      "name": "Rentierfleisch (gewürfelt)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Rindfleisch (Alternative)",
+        "Pilzragout (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "preiselbeeren",
+      "catalogId": "preiselbeeren",
+      "name": "Preiselbeeren (im Glas)",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 15,
+      "durationMinutes": 50
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 65,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Rentierfleisch, Kartoffeln, Möhren und Zwiebeln wie in den Schritten beschrieben zuschneiden und abwiegen.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "rentier",
+        "kartoffeln",
+        "moehre",
+        "zwiebel",
+        "butter",
+        "bruehe",
+        "preiselbeeren",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten schneiden",
+      "instruction": "Rentierfleisch in mundgerechte Würfel schneiden. Kartoffeln und Möhren schälen und in Stücke schneiden. Zwiebeln fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "rentier"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "zwiebel"
+        }
+      ],
+      "alertText": "Alles ist geschnitten. Jetzt Fleisch und Zwiebeln anbraten."
+    },
+    {
+      "id": "anbraten",
+      "phaseId": "schmoren",
+      "title": "Fleisch anbraten",
+      "instruction": "Butter im Topf schmelzen. Rentierfleisch und Zwiebeln kräftig anbraten und mit Salz und Pfeffer würzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "rentier"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Das Fleisch ist angebraten. Jetzt Brühe und Gemüse zugeben."
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Langsam schmoren",
+      "instruction": "Brühe angießen, Kartoffeln und Möhren zugeben und zugedeckt bei kleiner Hitze etwa 35 Minuten schmoren, bis Fleisch und Gemüse weich sind.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "moehre"
+        }
+      ],
+      "alertText": "Fleisch und Gemüse sind weich. Jetzt abschmecken und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Eintopf nochmals mit Salz und Pfeffer abschmecken und mit einem Löffel Preiselbeeren servieren.",
+      "durationMinutes": 10,
+      "ingredients": [
+        {
+          "id": "preiselbeeren"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Bidos heiß servieren."
+    }
+  ]
+}

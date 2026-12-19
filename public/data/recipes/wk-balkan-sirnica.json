@@ -1,0 +1,304 @@
+{
+  "id": "wk-balkan-sirnica",
+  "title": "Sirnica (Käse-Burek)",
+  "description": "Knusprige Balkan-Pita aus dünnen Filoteigschichten mit einer herzhaften Füllung aus Feta, Eiern und Joghurt.",
+  "images": [
+    "media/recipes/wk-balkan-sirnica.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Balkan",
+    "Backen",
+    "Käse"
+  ],
+  "totalMinutes": 70,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "filoteig",
+      "catalogId": "filoteig",
+      "name": "Filoteig",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "feta",
+      "catalogId": "feta-schaf",
+      "name": "Feta (Schafsmilch)",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter (geschmolzen)",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mineralwasser",
+      "name": "Mineralwasser",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 20,
+      "durationMinutes": 40
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 60,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Filoteig, Feta, Eier, Joghurt und Butter abwiegen und das Backblech bereitstellen.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "filoteig",
+        "feta",
+        "eier",
+        "joghurt",
+        "butter",
+        "mineralwasser",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "waage",
+        "messbecher",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fuellung-ruehren",
+      "phaseId": "vorbereiten",
+      "title": "Füllung rühren",
+      "instruction": "Feta zerbröseln und mit Eiern, Joghurt, Mineralwasser, Salz und Pfeffer zu einer glatten Füllung verrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "feta"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "joghurt"
+        },
+        {
+          "id": "mineralwasser"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Füllung ist fertig. Jetzt den Teig auslegen."
+    },
+    {
+      "id": "teig-schichten",
+      "phaseId": "vorbereiten",
+      "title": "Teigblätter auslegen",
+      "instruction": "Backblech einfetten. Filoteigblätter halbieren und die Hälfte davon lagenweise in das Blech legen, dabei jede Schicht mit geschmolzener Butter bestreichen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backblech",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "filoteig"
+        }
+      ],
+      "alertText": "Die unteren Teigschichten liegen. Jetzt füllen."
+    },
+    {
+      "id": "fuellen",
+      "phaseId": "vorbereiten",
+      "title": "Füllen und bedecken",
+      "instruction": "Füllung gleichmäßig auf den Teigschichten verteilen. Restliche Filoteigblätter darüberlegen und ebenfalls mit Butter bestreichen. Die oberste Schicht leicht einschneiden.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "backblech",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "filoteig"
+        },
+        {
+          "id": "feta"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "joghurt"
+        }
+      ],
+      "alertText": "Die Sirnica ist vorbereitet. Jetzt in den Ofen geben."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Backen",
+      "instruction": "Sirnica bei 200 °C Ober-/Unterhitze etwa 35–40 Minuten backen, bis sie goldbraun und knusprig ist.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "filoteig"
+        }
+      ],
+      "alertText": "Die Sirnica ist goldbraun. Jetzt kurz abkühlen lassen."
+    },
+    {
+      "id": "schneiden",
+      "phaseId": "fertig",
+      "title": "Schneiden und servieren",
+      "instruction": "Aus dem Ofen nehmen, 10 Minuten abkühlen lassen und in Portionsstücke schneiden. Warm servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backblech"
+      ],
+      "alertText": "Fertig! Sirnica warm servieren."
+    }
+  ]
+}

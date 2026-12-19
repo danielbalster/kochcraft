@@ -119,3 +119,13 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - The German classics add Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with fresh fruit, Pfannkuchenteig, Zimt and Puderzucker.
 - Recipes already covered in the catalog stay unchanged.
 - Every new recipe ships with a pixel-art preview image generated incrementally with the `pixel-previews` script.
+
+### Sill, Sanddorn, Balkan and Rentier repertoire
+
+- The German classics add Sanddorn recipes: Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen and Sanddorn-Hähnchen mit Kartoffelstampf.
+- The Baltic and Nordic cuisine adds Swedish sill recipes: Inlagd sill (schwedischer eingelegter Hering) and Senapssill (Senfhering).
+- The Baltic and Nordic cuisine adds Rentier recipes: Poronkäristys (Rentier-Schmorfleisch) and Bidos (samischer Rentier-Eintopf).
+- The Baltic and Nordic cuisine adds the vegetarian companions Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål and Risgrøt so the category keeps its vegetarian and fish or meat balance.
+- The world classics add typical Balkan recipes with the `Balkan` tag: Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma.
+- The ingredient database adds Sanddorn, Preiselbeeren and Rentierfleisch with German descriptions, dietary flags and usage notes, and the editor seed version advances.
+- Every new recipe ships with a pixel-art preview image generated incrementally with the `pixel-previews` script.

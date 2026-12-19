@@ -17,7 +17,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | --- | --- | --- | --- |
 | [App Shell](specs/app-shell/state.md) | implemented | approved | PWA, themes, routing, IndexedDB, hosting |
 | [Recipe Catalog](specs/recipe-catalog/state.md) | implemented | approved | Search, category filters, dietary filters, daily suggestion, discovery carousel, shuffled pagination, detail |
-| [Recipe Content](specs/recipe-content/state.md) | implemented | approved | Cuisine categories, bread section, alternatives, appliances, compiler content, dietary flags, hygiene notes |
+| [Recipe Content](specs/recipe-content/state.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content, dietary flags, hygiene notes, Sanddorn, sill, Balkan and Rentier recipes |
 | [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | approved | Scaled checklist, mandatory/optional, alternatives, dietary filtering and badges |
 | [Time Management](specs/time-management/state.md) | implemented | approved | Summary cards, lead time, buffer, compact flow graph |
 | [Equipment Mode](specs/equipment-mode/state.md) | implemented | approved | Generic catalog, mandatory pre-selection, recipe-relevant equipment, appliance variants, hygiene notes |
@@ -39,7 +39,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Bright and dark theme with persisted preference.
 - Home screen with search, category filters with counts and descriptions, season-based daily suggestion, randomized discovery carousel and shuffled, finite-paginated recipe browsing.
 - Expanded German recipe collection: Deutsche Klassiker, Italienische Evergreens, Französische Klassiker, Asiatische Küche, Indische Küche, Britische Küche, Griechische Küche, Baltische & Nordische Küche, Afrikanische Küche, Arabische Küche and Südostasiatische Küche, each with at least 20 recipes in a 3/4 vegetarian and 1/4 fish or meat balance, plus Weltklassiker, a `Blitzschnell` quick section, a Brot backen section and a vegetarian Kimchi recipe. Added everyday dishes: Smash Burger, Pancakes, Tortillas, Quesadillas, Burritos, Enchiladas, Fenchel mit Red Snapper, Mettigel, Heringssalat, Matjessalat, Schwarzbrot-Lasagne, Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf, a Couscous-Salat compiler, Korma/Kadai/Palak variants, a microwave broccoli recipe, the Auflauf Food Compiler, German training classics (Bratkartoffeln, Kartoffelklöße, Sauerkraut, Gurkensalat, Apfelkuchen, Käsekuchen, Schweinebraten, Rindergulasch, Frikadellen) and French training classics (Omelette aux fines herbes, Soufflé au fromage, Pommes frites, Crème caramel, Gougère, Piperade, Pot-au-feu, Blanquette de veau, Bouillabaisse, Cassoulet and the base sauces Velouté, Espagnole, Béarnaise).
-- Ingredient database expanded with detailed vegetarian base ingredients: chili and paprika grades, onion and garlic varieties, grains, potato types, feta varieties, pepper types, lentil, salad and vegetable varieties, herbs, spices and mushrooms, plus Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln; every seed ingredient is used in at least one recipe or compiler option.
+- Ingredient database expanded with detailed vegetarian base ingredients: chili and paprika grades, onion and garlic varieties, grains, potato types, feta varieties, pepper types, lentil, salad and vegetable varieties, herbs, spices and mushrooms, plus Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen, karamellisierte Zwiebeln, Sanddorn, Preiselbeeren and Rentierfleisch; every seed ingredient is used in at least one recipe or compiler option.
+- Added Sanddorn recipes (Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen, Sanddorn-Hähnchen mit Kartoffelstampf), Swedish sill recipes (Inlagd sill, Senapssill), Rentier recipes (Poronkäristys, Bidos) with vegetarian Nordic companions (Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål, Risgrøt), and typical Balkan recipes (Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica, Sarma), each with an incrementally generated pixel-art preview.
 - Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl, fermentation glass, microwave and microwave-safe lidded dish.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
 - Existing recipes link ingredients to the ingredient reference database and list only accessories and appliances that match their content.
@@ -75,6 +76,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 ## Open Points Needing User Input
 
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
+- Review and approve the Sanddorn, sill, Balkan and Rentier recipe additions.
 - Collect feedback on recipes, categories, presets and compiler options for refinement.
 - Review dietary classifications on request (for example animal-rennet cheeses, wine-derived vinegars, Worcestersauce and processed alternatives).
 

@@ -4704,5 +4704,77 @@
     "vegetarian": true,
     "halal": true,
     "kosher": true
+  },
+  {
+    "id": "sanddorn",
+    "name": "Sanddorn",
+    "category": "Obst",
+    "defaultUnit": "g",
+    "preparation": "Beeren verlesen, vorsichtig waschen und von Stielen befreien. Frisch oder tiefgekühlt für Kompott, Marmelade und Saucen verwenden; wegen der zarten Kerne nur kurz garen und bei Bedarf passieren.",
+    "storage": "Frisch im Kühlschrank lagern, tiefgekühlt länger haltbar.",
+    "stock": "Herbstfrucht für Marmelade, Desserts, Getränke und fruchtige Saucen.",
+    "freshness": "Frisch etwa eine Woche haltbar, tiefgekühlt mehrere Monate.",
+    "cooling": "Im Kühlschrank lagern; nicht zu lange in Wasser legen.",
+    "nutrition": "Reich an Vitamin C, Carotinoiden und Fettsäuren; sehr sauer.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Sanddorn wächst an den Küsten Nordeuropas und in Asien; die orangefarbenen Beeren sind sehr säurereich und werden in der Küche meist gesüßt oder mit Honig kombiniert.",
+    "tags": [
+      "Obst",
+      "Herbst",
+      "Sanddorn",
+      "Saucen"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
+  },
+  {
+    "id": "preiselbeeren",
+    "name": "Preiselbeeren",
+    "category": "Obst",
+    "defaultUnit": "g",
+    "preparation": "Frisch verlesen und waschen; als Konfitüre oder Kompott leicht gesüßt zubereiten. Aus dem Glas direkt als Beilage oder Sauce verwenden.",
+    "storage": "Frisch kühl lagern, verarbeitet im Glas im Kühlschrank.",
+    "stock": "Rotfrucht für Wild-, Rentier- und nordische Gerichte.",
+    "freshness": "Frisch einige Tage haltbar, im Glas lange.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Vitamin C, Anthocyane und Ballaststoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Preiselbeeren wachsen auf sauren Böden im Norden Europas und werden dort klassisch zu Wild, Rentier und Kartoffelgerichten serviert.",
+    "tags": [
+      "Obst",
+      "Beilage",
+      "Nordisch",
+      "Herbst"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
+  },
+  {
+    "id": "rentier",
+    "name": "Rentierfleisch",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Vor dem Braten trocken tupfen und in dünne Streifen oder Würfel schneiden. Kurz kräftig anbraten und nur sanft weitergaren, damit es nicht zäh wird.",
+    "storage": "Gekühlt lagern oder einfrieren.",
+    "stock": "Wildfleisch für nordische Schmorgerichte und Eintöpfe.",
+    "freshness": "Frisch innerhalb von 2 Tagen verarbeiten.",
+    "cooling": "Bei 0–4 °C lagern; einfrierbar bei −18 °C.",
+    "nutrition": "Mager und eiweißreich mit Eisen, Zink und Vitamin B12.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Rentierfleisch prägt die samische und finnische Küche; es wird traditionell als dünnes Schmorfleisch mit Kartoffelpüree und Preiselbeeren gegessen.",
+    "tags": [
+      "Tierisch",
+      "Fleisch",
+      "Nordisch",
+      "Wild"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false
   }
 ]

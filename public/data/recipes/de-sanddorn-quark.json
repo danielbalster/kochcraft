@@ -1,0 +1,235 @@
+{
+  "id": "de-sanddorn-quark",
+  "title": "Sanddorn-Quark mit Haferflocken",
+  "description": "Cremiger Quark mit warmem Sanddornkompott, Haferflocken und einem Hauch Honig. Ein schnelles Frühstück oder Dessert mit fruchtiger Säure.",
+  "images": [
+    "media/recipes/de-sanddorn-quark.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Frühstück",
+    "Dessert",
+    "Sanddorn",
+    "Schnell"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sanddorn",
+      "catalogId": "sanddorn",
+      "name": "Sanddornbeeren (frisch oder tiefgekühlt)",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "quark",
+      "name": "Quark (20 % Fett)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "haferflocken",
+      "catalogId": "haferflocken",
+      "name": "Haferflocken",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "honig",
+      "catalogId": "honig",
+      "name": "Honig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "walnuss",
+      "catalogId": "walnuss",
+      "name": "Walnüsse",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "kochen",
+      "name": "Kompott kochen",
+      "startMinute": 5,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 13,
+      "durationMinutes": 7
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Sanddorn verlesen, Zitrone auspressen, Walnüsse grob hacken und alle Mengen abwiegen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "sanddorn",
+        "quark",
+        "haferflocken",
+        "honig",
+        "zitrone",
+        "walnuss"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "quark-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Quark anrühren",
+      "instruction": "Quark in einer Schüssel glatt rühren und kurz kalt stellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "quark"
+        }
+      ],
+      "alertText": "Der Quark ist glatt gerührt. Jetzt das Sanddornkompott kochen."
+    },
+    {
+      "id": "kompott-kochen",
+      "phaseId": "kochen",
+      "title": "Sanddornkompott kochen",
+      "instruction": "Sanddornbeeren mit Honig und Zitronensaft bei kleiner Hitze 5 Minuten aufkochen, bis die Beeren aufplatzen. Abkühlen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "sanddorn"
+        },
+        {
+          "id": "honig"
+        },
+        {
+          "id": "zitrone"
+        }
+      ],
+      "alertText": "Das Kompott ist fertig und etwas abgekühlt. Jetzt anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten",
+      "instruction": "Quark in Schalen oder Gläser schichten, Sanddornkompott darübergeben und mit Haferflocken und gehackten Walnüssen bestreuen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "quark"
+        },
+        {
+          "id": "sanddorn"
+        },
+        {
+          "id": "haferflocken"
+        },
+        {
+          "id": "walnuss"
+        }
+      ],
+      "alertText": "Fertig! Sanddorn-Quark sofort servieren."
+    }
+  ]
+}

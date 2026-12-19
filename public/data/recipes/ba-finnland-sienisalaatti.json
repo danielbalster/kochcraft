@@ -1,0 +1,324 @@
+{
+  "id": "ba-finnland-sienisalaatti",
+  "title": "Sienisalaatti (finnischer Pilzsalat)",
+  "description": "Herzhafter finnischer Salat aus gebratenen Champignons mit roter Zwiebel, Dill und einer cremigen Senf-Joghurt-Sauce.",
+  "images": [
+    "media/recipes/ba-finnland-sienisalaatti.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Salat",
+    "Finnland",
+    "Herbst",
+    "Pilze"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "champignon",
+      "catalogId": "champignon",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 10,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 20,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Champignons putzen, Zwiebel schälen, Dill waschen und alle Mengen abwiegen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "champignon",
+        "zwiebel",
+        "joghurt",
+        "senf",
+        "essig",
+        "zucker",
+        "dill",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pilze-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten schneiden",
+      "instruction": "Champignons putzen und in Scheiben schneiden. Rote Zwiebel fein würfeln. Dill fein hacken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "champignon"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Alles ist geschnitten. Jetzt die Pilze braten."
+    },
+    {
+      "id": "pilze-braten",
+      "phaseId": "braten",
+      "title": "Pilze braten",
+      "instruction": "Öl in der Pfanne erhitzen. Champignons darin bei hoher Hitze 6–8 Minuten goldbraun braten, salzen und pfeffern. Abkühlen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "champignon"
+        },
+        {
+          "id": "oel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Pilze sind gebraten und abgekühlt. Jetzt die Sauce anrühren."
+    },
+    {
+      "id": "dressing-anruehren",
+      "phaseId": "fertig",
+      "title": "Sauce anrühren",
+      "instruction": "Joghurt, Senf, Essig, Zucker, Dill, Salz und Pfeffer zu einer Sauce verrühren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "joghurt"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "dill"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Sauce ist fertig. Jetzt den Salat mischen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Salat mischen",
+      "instruction": "Abgekühlte Pilze und Zwiebeln mit der Sauce mischen und den Salat vor dem Servieren kurz durchziehen lassen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "champignon"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Fertig! Sienisalaatti servieren."
+    }
+  ]
+}
