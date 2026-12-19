@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "as-haehnchen-teriyaki",
+    "basis-marinade-bulgogi",
+    "basis-kimchi-paste",
+    "basis-marinade-adobo"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "af-marokko-linsensalat",
+    "af-tunesien-shakshuka",
+    "basis-marinade-shawarma",
+    "ar-foul-mudammas"
+  ],
   "totalMinutes": 5,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

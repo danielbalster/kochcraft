@@ -17,6 +17,12 @@
     "Bohnen",
     "Avocado"
   ],
+  "relatedRecipeIds": [
+    "wk-mexikanisch-burritos",
+    "wk-mexikanisch-enchiladas",
+    "wk-mexikanisch-fish-tacos",
+    "wk-mexikanisch-quesadillas"
+  ],
   "totalMinutes": 34,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

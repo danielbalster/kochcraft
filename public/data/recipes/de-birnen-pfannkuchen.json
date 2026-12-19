@@ -18,6 +18,12 @@
     "Pfanne",
     "Herbst"
   ],
+  "relatedRecipeIds": [
+    "de-pflaumen-pfannkuchen",
+    "de-apfel-pfannkuchen",
+    "de-sanddorn-pfannkuchen",
+    "de-struwen"
+  ],
   "totalMinutes": 39,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "de-kaesekuchen",
+    "fr-quiche-legumes",
+    "fr-crepes-pilzrahm",
+    "wk-amerikanisch-pancakes"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

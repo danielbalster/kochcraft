@@ -16,6 +16,12 @@
     "Chinesisch",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "as-nasi-goreng-veg",
+    "as-chinesisch-fruehlingsrollen",
+    "as-reisblatt-fruehlingsrollen",
+    "as-gemuese-ramen"
+  ],
   "totalMinutes": 36,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

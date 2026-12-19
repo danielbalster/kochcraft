@@ -17,6 +17,12 @@
     "Schmortopf",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "af-ethiopisch-misir-wot",
+    "af-westafrika-jollof-reis-veg",
+    "af-westafrika-rindereintopf",
+    "in-chicken-tikka-masala"
+  ],
   "totalMinutes": 69,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Gemüse",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "in-aloo-gobi",
+    "in-matar-paneer",
+    "in-kadai-gemuese",
+    "in-kadai-paneer"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

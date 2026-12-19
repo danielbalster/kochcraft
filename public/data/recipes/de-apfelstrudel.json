@@ -17,6 +17,12 @@
     "Ofen",
     "Herbst"
   ],
+  "relatedRecipeIds": [
+    "de-birnen-pfannkuchen",
+    "de-pflaumen-pfannkuchen",
+    "de-struwen",
+    "de-apfel-pfannkuchen"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

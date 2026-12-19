@@ -15,6 +15,12 @@
     "Salat",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelsalat-essig-oel",
+    "de-kartoffelsalat-mayonnaise",
+    "de-kartoffelomelett",
+    "de-bratkartoffeln"
+  ],
   "totalMinutes": 34,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

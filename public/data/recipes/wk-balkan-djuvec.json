@@ -18,6 +18,12 @@
     "Reis",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "ar-dolma-hackfleisch",
+    "wk-balkan-punjena-paprika",
+    "wk-tuerkisch-huenkar-begendi",
+    "gr-gemista"
+  ],
   "totalMinutes": 60,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

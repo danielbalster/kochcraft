@@ -16,6 +16,12 @@
     "Beilage",
     "Cremig"
   ],
+  "relatedRecipeIds": [
+    "gr-gigantes-plaki",
+    "gr-fasolakia",
+    "gr-gemista",
+    "gr-psari-plaki"
+  ],
   "totalMinutes": 57,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

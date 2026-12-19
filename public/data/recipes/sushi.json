@@ -17,6 +17,12 @@
     "Food Compiler",
     "Sushi"
   ],
+  "relatedRecipeIds": [
+    "as-bibimbap-veg",
+    "as-glasnudel-algensalat",
+    "as-kung-pao-haehnchen",
+    "curry"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Curry",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "kichererbsen-curry",
+    "as-gebratener-reis",
+    "sea-vietnam-bun-cha",
+    "as-chinesisch-fruehlingsrollen"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 10,

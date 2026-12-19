@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "in-goan-fish-curry",
+    "in-aloo-gobi",
+    "in-baingan-bharta",
+    "in-chana-masala"
+  ],
   "totalMinutes": 9,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

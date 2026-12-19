@@ -16,6 +16,12 @@
     "Brotzeit",
     "Heringssalat"
   ],
+  "relatedRecipeIds": [
+    "de-matjessalat",
+    "de-kartoffelsalat-essig-oel",
+    "de-kartoffelsalat-mayonnaise",
+    "ba-schweden-roedbetssallad"
+  ],
   "totalMinutes": 46,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

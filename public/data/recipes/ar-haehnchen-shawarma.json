@@ -17,6 +17,12 @@
     "Grill",
     "Joghurt"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-hamburger",
+    "ar-koefte-lamm",
+    "ar-lamm-mansaf",
+    "in-chicken-korma"
+  ],
   "totalMinutes": 83,
   "leadTimeMinutes": 60,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Frühstück",
     "Mezze"
   ],
+  "relatedRecipeIds": [
+    "ar-koefte-lamm",
+    "af-tunesien-shakshuka",
+    "ar-falafel",
+    "ar-weinblaetter"
+  ],
   "totalMinutes": 19,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

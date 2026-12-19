@@ -17,6 +17,12 @@
     "Finnland",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "de-erbsensuppe",
+    "de-moehreneintopf",
+    "de-gruenkohleintopf",
+    "ba-norwegen-lapskaus-veg"
+  ],
   "totalMinutes": 62,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

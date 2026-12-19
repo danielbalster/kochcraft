@@ -16,6 +16,12 @@
     "Hülsenfrüchte",
     "Cremig"
   ],
+  "relatedRecipeIds": [
+    "in-matar-paneer",
+    "in-rajma",
+    "in-butter-chicken",
+    "in-korma-gemuese"
+  ],
   "totalMinutes": 69,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

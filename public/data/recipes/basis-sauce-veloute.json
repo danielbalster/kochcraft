@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-sauce-espagnole",
+    "basis-sauce-bearnaise",
+    "basis-bechamel",
+    "basis-sauce-hollandaise"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

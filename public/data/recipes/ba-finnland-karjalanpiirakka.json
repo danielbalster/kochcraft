@@ -16,6 +16,12 @@
     "Finnland",
     "Herzhaft"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-kanelbullar",
+    "ba-russland-blini",
+    "fr-crepes-pilzrahm",
+    "ba-norwegen-pannekaker"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

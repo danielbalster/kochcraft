@@ -16,6 +16,12 @@
     "Dessert",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "de-birnen-pfannkuchen",
+    "de-pflaumen-pfannkuchen",
+    "de-struwen",
+    "de-apfelkuchen"
+  ],
   "totalMinutes": 37,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

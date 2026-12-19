@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Westfälisch"
   ],
+  "relatedRecipeIds": [
+    "de-braunkohl-mit-pinkel",
+    "de-rindergulasch",
+    "de-sauerbraten",
+    "de-schweine-suelze"
+  ],
   "totalMinutes": 85,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

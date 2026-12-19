@@ -16,6 +16,12 @@
     "Süß",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "de-apfel-pfannkuchen",
+    "de-birnen-pfannkuchen",
+    "de-pflaumen-pfannkuchen",
+    "de-struwen"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

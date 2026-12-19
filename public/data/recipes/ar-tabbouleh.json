@@ -17,6 +17,12 @@
     "Bulgur",
     "Leicht"
   ],
+  "relatedRecipeIds": [
+    "ar-fattoush",
+    "ar-batata-salata",
+    "ar-weinblaetter",
+    "wk-tuerkisch-hirtensalat"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

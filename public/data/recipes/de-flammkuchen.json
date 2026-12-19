@@ -16,6 +16,12 @@
     "Ofen",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelomelett",
+    "de-kaesespaetzle",
+    "de-zwiebelkuchen",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 42,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

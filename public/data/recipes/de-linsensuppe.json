@@ -18,6 +18,12 @@
     "Winter",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "de-gemueseeintopf",
+    "de-moehreneintopf",
+    "de-wurzelgemuese-eintopf",
+    "ba-russland-borschtsch-veg"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

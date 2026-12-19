@@ -17,6 +17,12 @@
     "Sommer",
     "Kartoffel"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-roedbetssallad",
+    "ba-schweden-pressgurka",
+    "ba-schweden-senapssill",
+    "ba-finnland-sienisalaatti"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

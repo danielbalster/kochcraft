@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Kokos"
   ],
+  "relatedRecipeIds": [
+    "in-dal-tadka",
+    "in-fisch-kadai",
+    "in-aloo-gobi",
+    "in-baingan-bharta"
+  ],
   "totalMinutes": 42,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

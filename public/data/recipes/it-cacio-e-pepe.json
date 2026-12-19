@@ -16,6 +16,12 @@
     "Schnell",
     "Pasta"
   ],
+  "relatedRecipeIds": [
+    "it-gnocchi-salbeibutter",
+    "pasta",
+    "it-lasagne-schwarzbrot",
+    "it-lasagne-verdure"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "gr-briam",
+    "gr-lamm-kleftiko",
+    "gr-gemista",
+    "gr-fasolakia"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

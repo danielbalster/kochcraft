@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-sauce-pistou",
+    "basis-dressing-harissa-zitrone",
+    "basis-sauce-aglio-e-olio",
+    "basis-tzatziki"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -15,6 +15,12 @@
     "Vorspeise",
     "Bayerisch"
   ],
+  "relatedRecipeIds": [
+    "de-schweinebraten",
+    "de-bratkartoffeln",
+    "de-kartoffelomelett",
+    "de-kaesespaetzle"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

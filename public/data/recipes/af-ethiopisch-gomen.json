@@ -18,6 +18,12 @@
     "Grünkohl",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "af-marokko-harira-veg",
+    "af-ethiopisch-kik-alicha",
+    "af-westafrika-erdnuss-eintopf-veg",
+    "af-marokko-tajine-haehnchen"
+  ],
   "totalMinutes": 46,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

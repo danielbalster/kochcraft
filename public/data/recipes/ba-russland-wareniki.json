@@ -16,6 +16,12 @@
     "Russland",
     "Teigtaschen"
   ],
+  "relatedRecipeIds": [
+    "ba-russland-blini",
+    "ba-russland-pelmeni",
+    "ba-russland-boeuf-stroganoff",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 46,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "gr-gyros",
+    "wk-amerikanisch-chili-con-carne",
+    "wk-amerikanisch-chili-sin-carne",
+    "basis-marinade-shawarma"
+  ],
   "totalMinutes": 5,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

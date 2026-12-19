@@ -18,6 +18,12 @@
     "Türkisch",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-sopska-salat",
+    "wk-tuerkisch-huenkar-begendi",
+    "wk-balkan-djuvec",
+    "gr-gemista"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

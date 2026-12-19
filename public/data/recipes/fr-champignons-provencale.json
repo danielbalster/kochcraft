@@ -16,6 +16,12 @@
     "Vorspeise",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "fr-boeuf-bourguignon",
+    "fr-coq-au-vin",
+    "fr-crepes-pilzrahm",
+    "fr-galette-bretonne"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

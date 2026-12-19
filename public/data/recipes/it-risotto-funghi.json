@@ -16,6 +16,12 @@
     "Cremig",
     "Reis"
   ],
+  "relatedRecipeIds": [
+    "it-risotto-milanese",
+    "wk-balkan-djuvec",
+    "gr-gemista",
+    "wk-balkan-punjena-paprika"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

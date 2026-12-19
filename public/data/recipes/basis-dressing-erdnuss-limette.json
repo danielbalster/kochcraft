@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-dressing-tahini-zitrone",
+    "basis-sauce-satay",
+    "basis-sauce-erdnuss",
+    "basis-dressing-miso-ingwer"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

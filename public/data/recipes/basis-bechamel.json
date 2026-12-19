@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "fr-croque-monsieur",
+    "gr-moussaka-veg",
+    "uk-cauliflower-cheese",
+    "it-lasagne-bolognese"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

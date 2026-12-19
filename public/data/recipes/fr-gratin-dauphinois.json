@@ -16,6 +16,12 @@
     "Ofen",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelgratin",
+    "ba-finnland-lanttulaatikko",
+    "uk-potato-leek-soup",
+    "fr-souffle-au-fromage"
+  ],
   "totalMinutes": 78,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

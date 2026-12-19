@@ -17,6 +17,12 @@
     "Käse",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-pancakes",
+    "wk-balkan-djuvec",
+    "wk-mexikanisch-enchiladas",
+    "wk-amerikanisch-key-lime-pie"
+  ],
   "totalMinutes": 32,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Indisch",
     "Korma"
   ],
+  "relatedRecipeIds": [
+    "in-chicken-korma",
+    "in-korma-paneer",
+    "in-korma-gemuese",
+    "in-chicken-tikka-masala"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

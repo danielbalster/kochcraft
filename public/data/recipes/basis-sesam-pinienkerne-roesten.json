@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-schnitzelpanade",
+    "basis-garam-masala",
+    "basis-pesto",
+    "basis-dressing-tahini-zitrone"
+  ],
   "totalMinutes": 12,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

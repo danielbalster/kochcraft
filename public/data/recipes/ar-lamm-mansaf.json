@@ -17,6 +17,12 @@
     "Lamm",
     "Reis"
   ],
+  "relatedRecipeIds": [
+    "ar-gemuese-makloubeh",
+    "ar-fisch-sayadieh",
+    "ar-mujaddara",
+    "in-chicken-korma"
+  ],
   "totalMinutes": 84,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

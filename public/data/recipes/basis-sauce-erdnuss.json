@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "as-gado-gado",
+    "basis-sauce-aglio-e-olio",
+    "sea-kambodscha-amok-veg",
+    "basis-sauce-arrabbiata"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

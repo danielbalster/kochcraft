@@ -17,6 +17,12 @@
     "Rindfleisch",
     "Streetfood"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-hamburger",
+    "wk-tuerkisch-huenkar-begendi",
+    "wk-mexikanisch-quesadillas-haehnchen",
+    "wk-mexikanisch-enchiladas"
+  ],
   "totalMinutes": 23,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

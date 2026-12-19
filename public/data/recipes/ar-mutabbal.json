@@ -17,6 +17,12 @@
     "Aubergine",
     "Mezze"
   ],
+  "relatedRecipeIds": [
+    "ar-gemuese-makloubeh",
+    "ar-hummus",
+    "ar-foul-mudammas",
+    "ar-lubia-btahini"
+  ],
   "totalMinutes": 44,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

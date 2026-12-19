@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "gr-souvlaki-haehnchen",
+    "gr-briam",
+    "basis-marinade-gyros",
+    "gr-lamm-kleftiko"
+  ],
   "totalMinutes": 5,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

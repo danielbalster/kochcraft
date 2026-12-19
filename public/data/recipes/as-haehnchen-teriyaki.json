@@ -16,6 +16,12 @@
     "Japanisch",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "as-bulgogi",
+    "as-gebratener-reis",
+    "as-kung-pao-haehnchen",
+    "as-miso-suppe"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

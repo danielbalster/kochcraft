@@ -16,6 +16,12 @@
     "Gemüse",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "gr-gigantes-plaki",
+    "gr-psari-plaki",
+    "gr-gemista",
+    "gr-moussaka-veg"
+  ],
   "totalMinutes": 59,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

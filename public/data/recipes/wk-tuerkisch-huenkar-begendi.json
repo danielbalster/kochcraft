@@ -16,6 +16,12 @@
     "Türkisch",
     "Aubergine"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-chili-sin-carne",
+    "ar-dolma-hackfleisch",
+    "wk-balkan-djuvec",
+    "wk-amerikanisch-chili-con-carne"
+  ],
   "totalMinutes": 70,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

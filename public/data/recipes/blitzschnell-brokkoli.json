@@ -16,6 +16,12 @@
     "Mikrowelle",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "fr-champignons-provencale",
+    "uk-mushy-peas",
+    "de-bratkartoffeln",
+    "blitzschnell-camping-fisch-im-folienpaket"
+  ],
   "totalMinutes": 10,
   "leadTimeMinutes": 0,
   "bufferMinutes": 2,

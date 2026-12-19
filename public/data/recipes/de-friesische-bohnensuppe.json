@@ -16,6 +16,12 @@
     "Friesisch",
     "Norddeutsch"
   ],
+  "relatedRecipeIds": [
+    "de-norddeutsche-graupensuppe",
+    "de-norderneyer-fischsuppe",
+    "de-birnen-bohnen-und-speck",
+    "de-gemueseeintopf"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

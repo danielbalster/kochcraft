@@ -16,6 +16,12 @@
     "Sommer",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "wk-tuerkisch-hirtensalat",
+    "wk-balkan-sopska-salat",
+    "gr-gemista",
+    "gr-lamm-kleftiko"
+  ],
   "totalMinutes": 14,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

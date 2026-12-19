@@ -16,6 +16,12 @@
     "Klassiker",
     "Eintopf"
   ],
+  "relatedRecipeIds": [
+    "de-rotkohl",
+    "de-wurzelgemuese-eintopf",
+    "de-braunkohl-mit-pinkel",
+    "de-friesische-bohnensuppe"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

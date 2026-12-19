@@ -17,6 +17,12 @@
     "Sommer",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-dillpotatis",
+    "ba-schweden-roedbetssallad",
+    "de-gurkensalat",
+    "ba-finnland-sienisalaatti"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Schnitzel",
     "Sellerie"
   ],
+  "relatedRecipeIds": [
+    "de-gemueseschnitzel",
+    "de-zucchini-schnitzel",
+    "fr-crepes-pilzrahm",
+    "de-haehnchen-schnitzel"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Schnell",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "as-glasnudel-algensalat",
+    "ar-batata-salata",
+    "ar-fattoush",
+    "uk-full-english-veg"
+  ],
   "totalMinutes": 14,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -18,6 +18,12 @@
     "Zucchini",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-gemueseschnitzel",
+    "de-haehnchen-schnitzel",
+    "de-sellerie-schnitzel",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 25,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

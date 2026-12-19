@@ -16,6 +16,12 @@
     "Indisch",
     "Kadai"
   ],
+  "relatedRecipeIds": [
+    "in-fisch-kadai",
+    "in-kadai-gemuese",
+    "in-kadai-paneer",
+    "in-chicken-korma"
+  ],
   "totalMinutes": 44,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

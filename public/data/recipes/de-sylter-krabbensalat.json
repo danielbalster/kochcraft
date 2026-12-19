@@ -16,6 +16,12 @@
     "Nordsee",
     "Sylt"
   ],
+  "relatedRecipeIds": [
+    "de-norderneyer-fischsuppe",
+    "ba-schweden-senapssill",
+    "de-leber-terrine",
+    "ba-finnland-lohikeitto"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

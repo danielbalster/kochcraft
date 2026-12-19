@@ -16,6 +16,12 @@
     "Süß",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "fr-clafoutis",
+    "fr-mousse-au-chocolat",
+    "ba-norwegen-pannekaker",
+    "de-sanddorn-pfannkuchen"
+  ],
   "totalMinutes": 65,
   "leadTimeMinutes": 240,
   "bufferMinutes": 5,

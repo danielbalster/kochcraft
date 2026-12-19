@@ -15,6 +15,12 @@
     "Beilage",
     "Thüringer"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelgratin",
+    "de-kartoffelkloesse",
+    "de-dresdner-stollen",
+    "de-friesische-bohnensuppe"
+  ],
   "totalMinutes": 80,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

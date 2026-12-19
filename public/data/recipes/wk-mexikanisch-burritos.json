@@ -16,6 +16,12 @@
     "Burrito",
     "Bohnen"
   ],
+  "relatedRecipeIds": [
+    "wk-mexikanisch-enchiladas",
+    "wk-mexikanisch-quesadillas-haehnchen",
+    "wk-mexikanisch-quesadillas",
+    "wk-mexikanisch-tacos-bohnen"
+  ],
   "totalMinutes": 46,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

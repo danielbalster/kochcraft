@@ -16,6 +16,12 @@
     "Schmortopf",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-coq-au-vin",
+    "fr-boeuf-bourguignon",
+    "fr-cassoulet",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 100,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

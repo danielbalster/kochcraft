@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "as-gruenes-curry-veg",
+    "basis-marinade-adobo",
+    "basis-sauce-aglio-e-olio",
+    "basis-gewuerzpaste-amok"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

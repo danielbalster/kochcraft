@@ -17,6 +17,12 @@
     "Hackfleisch",
     "Tomatensauce"
   ],
+  "relatedRecipeIds": [
+    "ar-dolma-hackfleisch",
+    "ar-fisch-sayadieh",
+    "ar-gemuese-makloubeh",
+    "ar-mujaddara"
+  ],
   "totalMinutes": 51,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

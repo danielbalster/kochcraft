@@ -17,6 +17,12 @@
     "Scharf",
     "Beilage"
   ],
+  "relatedRecipeIds": [
+    "ar-foul-mudammas",
+    "ar-bamya-okra",
+    "ar-koshari",
+    "in-palak-tofu"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

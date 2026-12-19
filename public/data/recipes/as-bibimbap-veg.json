@@ -16,6 +16,12 @@
     "Koreanisch",
     "Reis"
   ],
+  "relatedRecipeIds": [
+    "as-gebratener-reis",
+    "as-nasi-goreng-veg",
+    "as-gemuese-ramen",
+    "as-reisblatt-fruehlingsrollen"
+  ],
   "totalMinutes": 42,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

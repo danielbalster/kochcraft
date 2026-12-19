@@ -16,6 +16,12 @@
     "Nordsee",
     "Norderney"
   ],
+  "relatedRecipeIds": [
+    "de-norddeutsche-graupensuppe",
+    "de-friesische-bohnensuppe",
+    "de-kartoffelsuppe",
+    "ba-finnland-lohikeitto"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

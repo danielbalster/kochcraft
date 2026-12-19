@@ -17,6 +17,12 @@
     "Schmortopf",
     "Kokos"
   ],
+  "relatedRecipeIds": [
+    "sea-kambodscha-amok-veg",
+    "sea-malaysia-nasi-lemak-veg",
+    "sea-indonesien-sayur-asem",
+    "sea-malaysia-laksa-veg"
+  ],
   "totalMinutes": 66,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

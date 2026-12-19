@@ -16,6 +16,12 @@
     "Japanisch",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "as-glasnudel-algensalat",
+    "as-tteokbokki",
+    "as-gemuese-ramen",
+    "as-kimchi"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

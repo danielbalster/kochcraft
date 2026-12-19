@@ -16,6 +16,12 @@
     "Sanddorn",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "ba-finnland-poronkaeristys",
+    "de-sanddorn-pfannkuchen",
+    "de-kartoffelsuppe",
+    "ba-schweden-koettbullar"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

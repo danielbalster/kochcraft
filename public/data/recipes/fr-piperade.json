@@ -16,6 +16,12 @@
     "Eier",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "fr-ratatouille",
+    "gr-briam",
+    "wk-amerikanisch-chili-sin-carne",
+    "gr-gemista"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

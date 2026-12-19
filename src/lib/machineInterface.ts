@@ -100,7 +100,7 @@ export function createMachineInterface(): KochcraftMachineApi {
         'database.exportJson() -> serialized JSON (format: kochcraft-editor-database)',
         'database.importJson(json) / database.merge(data) -> merge with conflict branching, returns MergeSummary',
         'database.list(collection, { dietary? }) -> items of ingredients | equipment | processing | units; dietary strictly filters ingredients',
-        'database.upsert(collection, item) -> create (id auto-generated) or patch existing item (ingredients accept vegan/vegetarian/halal/kosher booleans, equipment accepts hygiene and heatUpMinutes)',
+        'database.upsert(collection, item) -> create (id auto-generated) or patch existing item (ingredients accept vegan/vegetarian/halal/kosher booleans, similarIds, replacesIds; equipment accepts hygiene, heatUpMinutes, similarIds, replacesIds, processingIds)',
         'database.remove(collection, id) -> delete item, returns boolean',
         'recipes.list({ search, category, tag, dietary? }) -> catalog recipes (category = id or label; dietary = vegan | vegetarian | halal | kosher, strict)',
         'recipes.get(id) -> catalog recipe',
@@ -247,6 +247,7 @@ export function createMachineInterface(): KochcraftMachineApi {
           images: recipe?.images ?? base.images,
           seasons: recipe?.seasons ?? base.seasons,
           tags: recipe?.tags ?? base.tags,
+          relatedRecipeIds: recipe?.relatedRecipeIds ?? base.relatedRecipeIds,
         };
         const draft = createDraftFromRecipe(normalizeImportedRecipe(next), 'new');
         await putRecipeDraft(draft.id, draft);

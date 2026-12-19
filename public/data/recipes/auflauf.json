@@ -17,6 +17,12 @@
     "Auflauf",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "bowl",
+    "salad",
+    "fr-souffle-au-fromage",
+    "gr-tiropita"
+  ],
   "totalMinutes": 90,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

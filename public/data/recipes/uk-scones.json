@@ -16,6 +16,12 @@
     "Tea Time",
     "Süß"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-pancakes",
+    "uk-victoria-sponge",
+    "de-apfel-pfannkuchen",
+    "de-birnen-pfannkuchen"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

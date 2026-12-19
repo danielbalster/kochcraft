@@ -16,6 +16,12 @@
     "Schnitzel",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-wiener-schnitzel",
+    "de-zucchini-schnitzel",
+    "de-gemueseschnitzel",
+    "de-koenigsberger-klopse"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

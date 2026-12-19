@@ -16,6 +16,12 @@
     "Eier",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-omelett",
+    "de-kartoffelomelett",
+    "fr-omelette-fines-herbes",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 12,
   "leadTimeMinutes": 0,
   "bufferMinutes": 2,

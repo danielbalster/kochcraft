@@ -17,6 +17,12 @@
     "Finnland",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "fr-gratin-dauphinois",
+    "de-kartoffelgratin",
+    "de-kartoffelomelett",
+    "ba-finnland-lohikeitto"
+  ],
   "totalMinutes": 68,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

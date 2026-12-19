@@ -16,6 +16,12 @@
     "Klassiker",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "de-erbsensuppe",
+    "de-moehreneintopf",
+    "de-frikadellen",
+    "de-kartoffelomelett"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

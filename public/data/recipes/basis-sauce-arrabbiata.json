@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-sauce-pomodoro",
+    "basis-sauce-aglio-e-olio",
+    "basis-sauce-bolognese",
+    "wk-amerikanisch-chili-con-carne"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

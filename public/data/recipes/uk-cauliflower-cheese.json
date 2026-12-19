@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "uk-mushroom-wellington",
+    "fr-souffle-au-fromage",
+    "uk-beef-wellington",
+    "uk-veg-bangers-mash"
+  ],
   "totalMinutes": 53,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

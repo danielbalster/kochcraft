@@ -16,6 +16,12 @@
     "Sonntag",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-sauerbraten",
+    "de-frikadellen",
+    "de-koenigsberger-klopse",
+    "de-leber-terrine"
+  ],
   "totalMinutes": 109,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

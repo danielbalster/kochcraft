@@ -16,6 +16,12 @@
     "Sommer",
     "Knusprig"
   ],
+  "relatedRecipeIds": [
+    "gr-kolokithokeftedes",
+    "gr-gemista",
+    "gemuese-muffins",
+    "wk-tuerkisch-hirtensalat"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Scharf",
     "Pasta"
   ],
+  "relatedRecipeIds": [
+    "it-spaghetti-aglio-e-olio",
+    "it-risotto-funghi",
+    "it-spaghetti-vongole",
+    "it-cacio-e-pepe"
+  ],
   "totalMinutes": 22,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

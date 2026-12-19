@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "de-flammkuchen",
+    "basis-teig-ciabatta",
+    "basis-teig-focaccia",
+    "basis-teig-kartoffelbrot"
+  ],
   "totalMinutes": 10,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

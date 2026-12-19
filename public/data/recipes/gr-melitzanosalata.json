@@ -16,6 +16,12 @@
     "Vorspeise",
     "Rauchig"
   ],
+  "relatedRecipeIds": [
+    "gr-tzatziki",
+    "gr-fasolakia",
+    "gr-gemista",
+    "gr-gigantes-plaki"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

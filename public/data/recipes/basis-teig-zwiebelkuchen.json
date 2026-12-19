@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "de-zwiebelkuchen",
+    "de-bayrische-dampfnudeln",
+    "ba-russland-blini"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

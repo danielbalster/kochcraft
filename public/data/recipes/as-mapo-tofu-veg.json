@@ -16,6 +16,12 @@
     "Chinesisch",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "as-gebratener-reis",
+    "as-gemuese-ramen",
+    "as-kung-pao-haehnchen",
+    "as-chinesisch-fruehlingsrollen"
+  ],
   "totalMinutes": 44,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

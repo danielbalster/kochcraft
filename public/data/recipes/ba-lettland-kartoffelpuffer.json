@@ -16,6 +16,12 @@
     "Lettland",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "ba-russland-blini",
+    "ba-russland-wareniki",
+    "de-kartoffelpuffer",
+    "ba-russland-pelmeni"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

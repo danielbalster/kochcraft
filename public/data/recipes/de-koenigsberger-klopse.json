@@ -16,6 +16,12 @@
     "Klassiker",
     "Ostpreußen"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "de-semmelknoedel-pilzrahm",
+    "ba-daenemark-frikadeller",
+    "de-frikadellen"
+  ],
   "totalMinutes": 52,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

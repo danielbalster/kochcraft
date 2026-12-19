@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "brot-laungenbrezeln",
+    "basis-teig-baguette",
+    "basis-teig-bauernbrot",
+    "de-bayrische-dampfnudeln"
+  ],
   "totalMinutes": 70,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

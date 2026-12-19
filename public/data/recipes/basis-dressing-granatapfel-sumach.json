@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "ar-fattoush",
+    "basis-dressing-harissa-zitrone",
+    "ar-haehnchen-musakhan",
+    "ar-mutabbal"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

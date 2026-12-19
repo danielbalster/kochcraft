@@ -15,6 +15,12 @@
     "Salat",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "it-caprese",
+    "gr-bauernsalat",
+    "wk-tuerkisch-hirtensalat",
+    "af-ostafrika-kachumbari"
+  ],
   "totalMinutes": 22,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

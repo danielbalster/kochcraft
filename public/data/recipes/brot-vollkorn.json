@@ -16,6 +16,12 @@
     "Vollkorn",
     "Hefeteig"
   ],
+  "relatedRecipeIds": [
+    "brot-baguette",
+    "brot-bauernbrot",
+    "brot-ciabatta",
+    "brot-dinkel"
+  ],
   "totalMinutes": 60,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

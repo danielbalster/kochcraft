@@ -17,6 +17,12 @@
     "Kokos",
     "Eintopf"
   ],
+  "relatedRecipeIds": [
+    "af-westafrika-erdnuss-eintopf-veg",
+    "af-ostafrika-ugali-bohnen",
+    "af-ostafrika-kachumbari",
+    "af-westafrika-okra-eintopf-veg"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

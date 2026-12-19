@@ -16,6 +16,12 @@
     "Japanisch",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "as-gemuese-ramen",
+    "as-mapo-tofu-veg",
+    "as-gebratener-reis",
+    "as-glasnudel-algensalat"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Tomate",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "wk-spanisch-paella-vegetariana",
+    "wk-balkan-sopska-salat",
+    "ar-koshari",
+    "wk-amerikanisch-veggie-burger"
+  ],
   "totalMinutes": 53,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

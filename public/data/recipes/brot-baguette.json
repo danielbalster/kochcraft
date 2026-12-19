@@ -16,6 +16,12 @@
     "Frankreich",
     "Hefeteig"
   ],
+  "relatedRecipeIds": [
+    "brot-bauernbrot",
+    "brot-ciabatta",
+    "brot-dinkel",
+    "brot-focaccia"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

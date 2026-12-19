@@ -15,6 +15,12 @@
     "Vorspeise",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-djuvec",
+    "fr-ratatouille",
+    "ar-dolma-hackfleisch",
+    "gr-briam"
+  ],
   "totalMinutes": 120,
   "leadTimeMinutes": 0,
   "bufferMinutes": 10,

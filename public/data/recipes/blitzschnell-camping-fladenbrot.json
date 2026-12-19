@@ -15,6 +15,12 @@
     "Beilage",
     "Camping"
   ],
+  "relatedRecipeIds": [
+    "blitzschnell-camping-nudeln-mit-tomatensauce",
+    "fr-crepes-pilzrahm",
+    "gemuese-muffins",
+    "wk-tuerkisch-huenkar-begendi"
+  ],
   "totalMinutes": 25,
   "leadTimeMinutes": 0,
   "bufferMinutes": 3,

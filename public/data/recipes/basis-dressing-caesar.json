@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-dressing-mayonnaise-senf",
+    "basis-dressing-joghurt-zitrone",
+    "basis-dressing-kraeuter-joghurt",
+    "basis-vinaigrette"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

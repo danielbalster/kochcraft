@@ -16,6 +16,12 @@
     "Hauptgericht",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "in-palak-tofu",
+    "in-aloo-gobi",
+    "in-bhindi-masala",
+    "in-chana-masala"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

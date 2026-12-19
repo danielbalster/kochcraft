@@ -16,6 +16,12 @@
     "Ofen",
     "Gefüllt"
   ],
+  "relatedRecipeIds": [
+    "ar-dolma-hackfleisch",
+    "wk-balkan-djuvec",
+    "gr-lamm-kleftiko",
+    "gr-psari-plaki"
+  ],
   "totalMinutes": 73,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

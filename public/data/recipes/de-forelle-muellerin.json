@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "de-koenigsberger-klopse",
+    "de-semmelknoedel-pilzrahm",
+    "fr-sole-meuniere"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

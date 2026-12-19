@@ -16,6 +16,12 @@
     "Suppe",
     "Finnland"
   ],
+  "relatedRecipeIds": [
+    "de-norderneyer-fischsuppe",
+    "ba-norwegen-lapskaus-veg",
+    "ba-lettland-graupensuppe",
+    "ba-finnland-poronkaeristys"
+  ],
   "totalMinutes": 38,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Vorspeise",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "gr-melitzanosalata",
+    "gr-fava",
+    "gr-fasolakia",
+    "gr-gemista"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

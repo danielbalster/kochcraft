@@ -17,6 +17,12 @@
     "Russland",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "ba-lettland-graupensuppe",
+    "de-linsensuppe",
+    "de-gemueseeintopf",
+    "it-minestrone"
+  ],
   "totalMinutes": 53,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Balkan",
     "Grill"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-pljeskavica",
+    "wk-balkan-sarma",
+    "wk-amerikanisch-chili-con-carne",
+    "wk-amerikanisch-pulled-pork"
+  ],
   "totalMinutes": 65,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

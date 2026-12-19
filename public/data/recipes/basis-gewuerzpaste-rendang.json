@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-currypaste-laksa",
+    "basis-gewuerzpaste-amok",
+    "sea-indonesien-rendang",
+    "basis-sauce-kokos-tomate"
+  ],
   "totalMinutes": 21,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

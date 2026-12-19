@@ -16,6 +16,12 @@
     "Italien",
     "Hefeteig"
   ],
+  "relatedRecipeIds": [
+    "brot-backen",
+    "brot-laungenbrezeln",
+    "brot-ciabatta",
+    "in-aloo-gobi"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

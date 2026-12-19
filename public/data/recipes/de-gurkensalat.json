@@ -16,6 +16,12 @@
     "Salat",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelsalat-essig-oel",
+    "de-kartoffelsalat-mayonnaise",
+    "ba-schweden-dillpotatis",
+    "ba-schweden-pressgurka"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

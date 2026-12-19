@@ -16,6 +16,12 @@
     "Gemüse",
     "Knusprig"
   ],
+  "relatedRecipeIds": [
+    "gr-tomatokeftedes",
+    "gemuese-muffins",
+    "gr-spanakopita",
+    "gemuese-bratlinge"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

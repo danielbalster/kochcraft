@@ -16,6 +16,12 @@
     "Süß",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-mousse-au-chocolat",
+    "de-struwen",
+    "de-apfel-pfannkuchen",
+    "de-birnen-pfannkuchen"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 240,
   "bufferMinutes": 5,

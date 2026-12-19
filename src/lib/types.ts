@@ -46,6 +46,9 @@ export interface EquipmentItem {
   notes?: string;
   hygiene?: string;
   heatUpMinutes?: number;
+  similarIds?: string[];
+  replacesIds?: string[];
+  processingIds?: string[];
 }
 
 export interface EquipmentCatalog {
@@ -67,6 +70,8 @@ export interface IngredientCatalogItem extends DietFlags {
   allergies?: string;
   background?: string;
   tags?: string[];
+  similarIds?: string[];
+  replacesIds?: string[];
 }
 
 export interface ProcessingItem {
@@ -260,6 +265,7 @@ export interface Recipe {
   servings: number;
   seasons: SeasonTag[];
   tags: string[];
+  relatedRecipeIds?: string[];
   totalMinutes: number;
   leadTimeMinutes: number;
   bufferMinutes: number;

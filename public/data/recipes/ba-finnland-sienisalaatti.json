@@ -17,6 +17,12 @@
     "Herbst",
     "Pilze"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-roedbetssallad",
+    "ba-schweden-dillpotatis",
+    "de-matjessalat",
+    "de-gurkensalat"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

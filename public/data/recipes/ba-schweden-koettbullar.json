@@ -16,6 +16,12 @@
     "Schweden",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "ba-daenemark-frikadeller",
+    "ba-russland-boeuf-stroganoff",
+    "fr-crepes-pilzrahm",
+    "ba-finnland-poronkaeristys"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

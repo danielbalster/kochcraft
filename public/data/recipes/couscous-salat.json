@@ -19,6 +19,12 @@
     "Couscous",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "bowl",
+    "wk-tuerkisch-hirtensalat",
+    "wk-balkan-sopska-salat",
+    "wk-balkan-ajvar"
+  ],
   "totalMinutes": 22,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

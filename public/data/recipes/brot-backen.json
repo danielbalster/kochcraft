@@ -16,6 +16,12 @@
     "Hefeteig",
     "Grundrezept"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "de-dresdner-stollen",
+    "ba-schweden-kanelbullar",
+    "de-bayrische-dampfnudeln"
+  ],
   "totalMinutes": 135,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

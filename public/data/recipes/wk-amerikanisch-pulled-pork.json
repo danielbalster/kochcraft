@@ -16,6 +16,12 @@
     "Ofen",
     "Amerikanisch"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-chili-con-carne",
+    "wk-balkan-sarma",
+    "wk-amerikanisch-chili-sin-carne",
+    "ar-dolma-hackfleisch"
+  ],
   "totalMinutes": 210,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

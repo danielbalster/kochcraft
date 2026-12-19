@@ -17,6 +17,12 @@
     "Schmoren",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-djuvec",
+    "ar-dolma-hackfleisch",
+    "wk-balkan-sarma",
+    "wk-amerikanisch-chili-sin-carne"
+  ],
   "totalMinutes": 80,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

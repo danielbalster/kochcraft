@@ -16,6 +16,12 @@
     "Snack",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "fr-souffle-au-fromage",
+    "gemuese-muffins",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Linsen",
     "Cremig"
   ],
+  "relatedRecipeIds": [
+    "ar-gemuese-makloubeh",
+    "af-marokko-harira-veg",
+    "ar-dolma-hackfleisch",
+    "ar-koefte-lamm"
+  ],
   "totalMinutes": 43,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

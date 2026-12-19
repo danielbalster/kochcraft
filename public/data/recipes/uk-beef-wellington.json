@@ -16,6 +16,12 @@
     "Ofen",
     "Festlich"
   ],
+  "relatedRecipeIds": [
+    "uk-mushroom-wellington",
+    "uk-steak-ale-pie",
+    "uk-roast-chicken",
+    "uk-shepherds-pie"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

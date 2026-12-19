@@ -16,6 +16,12 @@
     "Sommer",
     "Provenz"
   ],
+  "relatedRecipeIds": [
+    "it-minestrone",
+    "fr-ratatouille",
+    "fr-cassoulet",
+    "gr-lamm-kleftiko"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

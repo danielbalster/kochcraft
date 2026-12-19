@@ -16,6 +16,12 @@
     "Pfanne",
     "Bretagne"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "de-semmelknoedel-pilzrahm",
+    "ba-russland-blini",
+    "fr-boeuf-bourguignon"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

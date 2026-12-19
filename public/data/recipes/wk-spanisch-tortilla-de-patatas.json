@@ -16,6 +16,12 @@
     "Spanisch",
     "Eier"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelomelett",
+    "gr-fasolakia",
+    "wk-tuerkisch-huenkar-begendi",
+    "gr-moussaka-veg"
+  ],
   "totalMinutes": 60,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Ofen",
     "Herbst"
   ],
+  "relatedRecipeIds": [
+    "de-semmelknoedel-pilzrahm",
+    "fr-quiche-legumes",
+    "de-kartoffelomelett",
+    "de-leber-terrine"
+  ],
   "totalMinutes": 68,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

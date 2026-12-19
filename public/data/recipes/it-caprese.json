@@ -16,6 +16,12 @@
     "Sommer",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "it-panzanella",
+    "de-gemuese-terrine",
+    "fr-soupe-au-pistou",
+    "it-spaghetti-pomodoro"
+  ],
   "totalMinutes": 14,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

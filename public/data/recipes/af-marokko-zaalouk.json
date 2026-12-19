@@ -17,6 +17,12 @@
     "Aubergine",
     "Mezze"
   ],
+  "relatedRecipeIds": [
+    "af-tunesien-shakshuka",
+    "ar-bamya-okra",
+    "ar-dolma-hackfleisch",
+    "af-marokko-harira-veg"
+  ],
   "totalMinutes": 44,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

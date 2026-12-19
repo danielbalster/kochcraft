@@ -16,6 +16,12 @@
     "Beilage",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelsalat-essig-oel",
+    "de-gurkensalat",
+    "de-kartoffelsalat-mayonnaise",
+    "de-sanddorn-pfannkuchen"
+  ],
   "totalMinutes": 25,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

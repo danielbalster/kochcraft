@@ -16,6 +16,12 @@
     "Koreanisch",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "as-bibimbap-veg",
+    "as-gemuese-ramen",
+    "as-mapo-tofu-veg",
+    "as-tom-kha-veg"
+  ],
   "totalMinutes": 46,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

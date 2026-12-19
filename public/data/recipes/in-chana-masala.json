@@ -16,6 +16,12 @@
     "Hülsenfrüchte",
     "Indisch"
   ],
+  "relatedRecipeIds": [
+    "in-aloo-gobi",
+    "in-kadai-gemuese",
+    "in-kadai-paneer",
+    "in-matar-paneer"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

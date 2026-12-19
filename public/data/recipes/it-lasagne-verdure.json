@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "it-lasagne-schwarzbrot",
+    "it-minestrone",
+    "it-lasagne-bolognese",
+    "it-melanzane-alla-parmigiana"
+  ],
   "totalMinutes": 73,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

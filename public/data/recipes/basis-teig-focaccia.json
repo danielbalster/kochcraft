@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "brot-focaccia",
+    "basis-teig-kartoffelbrot",
+    "basis-teig-ciabatta",
+    "basis-teig-manakish"
+  ],
   "totalMinutes": 115,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

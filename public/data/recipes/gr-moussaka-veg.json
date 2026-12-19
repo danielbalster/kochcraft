@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "gr-fasolakia",
+    "gr-briam",
+    "gr-gigantes-plaki",
+    "it-lasagne-schwarzbrot"
+  ],
   "totalMinutes": 73,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Schmortopf",
     "Sonntag"
   ],
+  "relatedRecipeIds": [
+    "fr-coq-au-vin",
+    "fr-blanquette-de-veau",
+    "fr-bouillabaisse",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 154,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "ofengemuese-mit-feta",
+    "uk-roast-chicken",
+    "de-wurzelgemuese-eintopf",
+    "de-braunkohl-mit-pinkel"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

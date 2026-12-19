@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-dressing-joghurt-zitrone",
+    "basis-dressing-kraeuter-joghurt",
+    "basis-dressing-curry-joghurt",
+    "basis-dressing-miso-ingwer"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

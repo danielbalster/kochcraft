@@ -16,6 +16,12 @@
     "Indonesisch",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "as-gebratener-reis",
+    "as-chinesisch-fruehlingsrollen",
+    "as-reisblatt-fruehlingsrollen",
+    "as-bibimbap-veg"
+  ],
   "totalMinutes": 36,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Ofen",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-rindergulasch",
+    "fr-blanquette-de-veau",
+    "fr-coq-au-vin",
+    "fr-boeuf-bourguignon"
+  ],
   "totalMinutes": 130,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

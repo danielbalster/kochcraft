@@ -16,6 +16,12 @@
     "Pasta",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "fr-provenzalisches-ofengemuese",
+    "fr-quiche-legumes",
+    "fr-ratatouille",
+    "fr-soupe-au-pistou"
+  ],
   "totalMinutes": 22,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

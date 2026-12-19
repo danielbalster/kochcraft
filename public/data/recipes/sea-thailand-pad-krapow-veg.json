@@ -17,6 +17,12 @@
     "Tofu",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-banh-mi-tofu",
+    "sea-singapur-mie-goreng",
+    "sea-malaysia-char-kway-teow-veg",
+    "sea-philippinen-pancit"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Indisch",
     "Cremig"
   ],
+  "relatedRecipeIds": [
+    "in-chicken-tikka-masala",
+    "in-paneer-tikka-masala",
+    "in-chicken-korma",
+    "in-lamm-korma"
+  ],
   "totalMinutes": 59,
   "leadTimeMinutes": 30,
   "bufferMinutes": 5,

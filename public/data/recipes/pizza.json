@@ -16,6 +16,12 @@
     "Food Compiler",
     "Pizza"
   ],
+  "relatedRecipeIds": [
+    "pasta",
+    "it-pizza-margherita",
+    "it-cacio-e-pepe",
+    "it-gnocchi-salbeibutter"
+  ],
   "totalMinutes": 23,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

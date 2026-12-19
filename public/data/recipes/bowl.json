@@ -17,6 +17,12 @@
     "Bowl",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "couscous-salat",
+    "auflauf",
+    "gemuese-bratlinge",
+    "gemuese-muffins"
+  ],
   "totalMinutes": 25,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

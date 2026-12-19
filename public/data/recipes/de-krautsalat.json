@@ -16,6 +16,12 @@
     "Beilage",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-gurkensalat",
+    "de-kartoffelsalat-essig-oel",
+    "de-kartoffelsalat-mayonnaise",
+    "de-bratkartoffeln"
+  ],
   "totalMinutes": 14,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

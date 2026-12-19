@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "ba-lettland-kartoffelpuffer",
+    "fr-crepes-pilzrahm",
+    "de-kartoffelomelett",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

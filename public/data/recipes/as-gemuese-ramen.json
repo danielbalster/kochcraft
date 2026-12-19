@@ -16,6 +16,12 @@
     "Japanisch",
     "Nudeln"
   ],
+  "relatedRecipeIds": [
+    "as-gebratener-reis",
+    "as-reisblatt-fruehlingsrollen",
+    "as-bibimbap-veg",
+    "as-chinesisch-fruehlingsrollen"
+  ],
   "totalMinutes": 41,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

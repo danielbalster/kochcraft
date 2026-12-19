@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "fr-cassoulet",
+    "basis-gemuesebruehe",
+    "gr-gigantes-plaki",
+    "it-lasagne-bolognese"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

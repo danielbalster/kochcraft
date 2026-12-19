@@ -16,6 +16,12 @@
     "Dänemark",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "ba-lettland-kartoffelpuffer",
+    "fr-omelette-fines-herbes",
+    "de-ruehrei",
+    "ba-russland-blini"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

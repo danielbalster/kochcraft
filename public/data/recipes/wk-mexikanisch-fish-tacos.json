@@ -17,6 +17,12 @@
     "Fisch",
     "Limette"
   ],
+  "relatedRecipeIds": [
+    "wk-mexikanisch-tacos-bohnen",
+    "wk-mexikanisch-burritos",
+    "wk-mexikanisch-enchiladas",
+    "wk-mexikanisch-quesadillas-haehnchen"
+  ],
   "totalMinutes": 41,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

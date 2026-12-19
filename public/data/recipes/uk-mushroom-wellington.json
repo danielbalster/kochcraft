@@ -16,6 +16,12 @@
     "Ofen",
     "Festlich"
   ],
+  "relatedRecipeIds": [
+    "uk-beef-wellington",
+    "uk-veg-shepherds-pie",
+    "uk-roast-chicken",
+    "uk-steak-ale-pie"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

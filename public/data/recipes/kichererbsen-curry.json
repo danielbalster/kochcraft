@@ -17,6 +17,12 @@
     "Curry",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "in-chana-masala",
+    "in-suesskartoffel-kichererbsen-curry",
+    "in-goan-fish-curry",
+    "in-aloo-gobi"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 720,
   "bufferMinutes": 10,

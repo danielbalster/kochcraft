@@ -16,6 +16,12 @@
     "Indisch",
     "Schmortopf"
   ],
+  "relatedRecipeIds": [
+    "in-chicken-korma",
+    "in-chicken-tikka-masala",
+    "in-lamm-korma",
+    "in-korma-gemuese"
+  ],
   "totalMinutes": 79,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

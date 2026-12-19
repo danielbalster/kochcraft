@@ -16,6 +16,12 @@
     "Indisch",
     "Kadai"
   ],
+  "relatedRecipeIds": [
+    "in-kadai-gemuese",
+    "in-fisch-kadai",
+    "in-kadai-chicken",
+    "in-aloo-gobi"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

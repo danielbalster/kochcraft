@@ -16,6 +16,12 @@
     "Hauptgericht",
     "Norddeutsch"
   ],
+  "relatedRecipeIds": [
+    "de-friesische-bohnensuppe",
+    "de-norddeutsche-graupensuppe",
+    "de-braunkohl-mit-pinkel",
+    "de-norderneyer-fischsuppe"
+  ],
   "totalMinutes": 75,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

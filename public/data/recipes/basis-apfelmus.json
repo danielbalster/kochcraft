@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "de-westfaelischer-pickert",
+    "de-kartoffelpuffer",
+    "basis-marinade-adobo",
+    "basis-sauce-arrabbiata"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

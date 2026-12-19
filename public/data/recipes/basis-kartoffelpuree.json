@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "uk-veg-bangers-mash",
+    "uk-veg-shepherds-pie",
+    "basis-bechamel",
+    "fr-gratin-dauphinois"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

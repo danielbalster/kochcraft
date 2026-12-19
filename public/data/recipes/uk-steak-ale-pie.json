@@ -16,6 +16,12 @@
     "Ofen",
     "Pub-Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-blanquette-de-veau",
+    "fr-boeuf-bourguignon",
+    "fr-coq-au-vin",
+    "uk-roast-chicken"
+  ],
   "totalMinutes": 68,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

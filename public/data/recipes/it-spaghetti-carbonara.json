@@ -16,6 +16,12 @@
     "Klassiker",
     "Pasta"
   ],
+  "relatedRecipeIds": [
+    "it-saltimbocca",
+    "it-cacio-e-pepe",
+    "it-lasagne-bolognese",
+    "pasta"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

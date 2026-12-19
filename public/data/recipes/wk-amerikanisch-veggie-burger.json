@@ -17,6 +17,12 @@
     "Pilze",
     "Vegetarisch"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-pulled-pork",
+    "wk-spanisch-gazpacho",
+    "af-tunesien-shakshuka",
+    "wk-mexikanisch-tacos-bohnen"
+  ],
   "totalMinutes": 70,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

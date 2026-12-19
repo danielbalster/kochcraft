@@ -23,7 +23,7 @@ import type {
   StoredProcessingItem,
   StoredUnitItem,
 } from '../lib/types';
-import { CommaListField, UnitField } from './RecipeEditorForms';
+import { CommaListField, IdCheckboxPicker, UnitField } from './RecipeEditorForms';
 
 const collections: EditorCollection[] = ['ingredients', 'equipment', 'processing', 'units'];
 
@@ -162,6 +162,20 @@ export function DatabaseManager({
   };
 
   const lastMerge = database.lastMerge;
+  const ingredientRelationOptions = selected
+    ? database.ingredients
+        .filter((item) => item.id !== selected.id)
+        .map((item) => ({ id: item.id, label: item.name || item.id }))
+    : [];
+  const equipmentRelationOptions = selected
+    ? database.equipment
+        .filter((item) => item.id !== selected.id)
+        .map((item) => ({ id: item.id, label: item.name || item.id }))
+    : [];
+  const processingRelationOptions = database.processing.map((item) => ({
+    id: item.id,
+    label: `${item.name || item.id}${item.action ? ` (${item.action})` : ''}`,
+  }));
 
   return (
     <div className="database-manager">
@@ -466,6 +480,30 @@ export function DatabaseManager({
                           onChange={(event) => patchSelected({ background: event.target.value || undefined })}
                         />
                       </label>
+                      <div className="field field-wide">
+                        <span>Ähnliche Zutaten</span>
+                        <IdCheckboxPicker
+                          searchable
+                          searchPlaceholder="Ähnliche Zutat suchen ..."
+                          options={ingredientRelationOptions}
+                          value={(selected as StoredIngredient).similarIds ?? []}
+                          onChange={(similarIds) =>
+                            patchSelected({ similarIds: similarIds.length ? similarIds : undefined })
+                          }
+                        />
+                      </div>
+                      <div className="field field-wide">
+                        <span>Ersetzt Zutaten</span>
+                        <IdCheckboxPicker
+                          searchable
+                          searchPlaceholder="Ersetzbare Zutat suchen ..."
+                          options={ingredientRelationOptions}
+                          value={(selected as StoredIngredient).replacesIds ?? []}
+                          onChange={(replacesIds) =>
+                            patchSelected({ replacesIds: replacesIds.length ? replacesIds : undefined })
+                          }
+                        />
+                      </div>
                     </div>
                   ) : null}
 
@@ -537,6 +575,42 @@ export function DatabaseManager({
                           onChange={(event) => patchSelected({ hygiene: event.target.value || undefined })}
                         />
                       </label>
+                      <div className="field field-wide">
+                        <span>Ähnliche Geräte</span>
+                        <IdCheckboxPicker
+                          searchable
+                          searchPlaceholder="Ähnliches Gerät suchen ..."
+                          options={equipmentRelationOptions}
+                          value={(selected as StoredEquipmentItem).similarIds ?? []}
+                          onChange={(similarIds) =>
+                            patchSelected({ similarIds: similarIds.length ? similarIds : undefined })
+                          }
+                        />
+                      </div>
+                      <div className="field field-wide">
+                        <span>Ersetzt Geräte</span>
+                        <IdCheckboxPicker
+                          searchable
+                          searchPlaceholder="Ersetzbares Gerät suchen ..."
+                          options={equipmentRelationOptions}
+                          value={(selected as StoredEquipmentItem).replacesIds ?? []}
+                          onChange={(replacesIds) =>
+                            patchSelected({ replacesIds: replacesIds.length ? replacesIds : undefined })
+                          }
+                        />
+                      </div>
+                      <div className="field field-wide">
+                        <span>Mögliche Verarbeitungen</span>
+                        <IdCheckboxPicker
+                          searchable
+                          searchPlaceholder="Processing suchen ..."
+                          options={processingRelationOptions}
+                          value={(selected as StoredEquipmentItem).processingIds ?? []}
+                          onChange={(processingIds) =>
+                            patchSelected({ processingIds: processingIds.length ? processingIds : undefined })
+                          }
+                        />
+                      </div>
                     </div>
                   ) : null}
 

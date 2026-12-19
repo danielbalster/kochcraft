@@ -16,6 +16,12 @@
     "Beilage",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-gurkensalat",
+    "de-kartoffelsalat-mayonnaise",
+    "de-rotkohl",
+    "de-gemuese-suelze"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

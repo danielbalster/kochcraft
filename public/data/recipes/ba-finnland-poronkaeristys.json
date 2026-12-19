@@ -18,6 +18,12 @@
     "Rentier",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-bidos",
+    "de-sanddorn-haehnchen",
+    "ba-schweden-koettbullar",
+    "de-kartoffelsuppe"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Südindisch",
     "Fermentiert"
   ],
+  "relatedRecipeIds": [
+    "in-goan-fish-curry",
+    "in-aloo-gobi",
+    "in-dal-tadka",
+    "in-korma-gemuese"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

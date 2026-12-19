@@ -45,6 +45,7 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 - A persisted global multi-select filter for Vegan, Vegetarisch, Halal and Kosher filters the catalog strictly: an entry must explicitly confirm every active criterion.
 - The filter applies to search results, category counts, category browsing, the daily suggestion and the discovery carousel.
 - Recipe cards and the recipe detail screen show dietary badges and the detail screen notes when a recipe does not match active criteria.
+- Related recipe cards are drawn from the catalog regardless of active dietary filters.
 
 ### Daily suggestion
 
@@ -73,6 +74,7 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 - The user chooses the number of portions with a stepper; the selected value persists per recipe.
 - A lead-time hint surfaces preparation tasks that require long advance work.
 - The detail screen links into the cooking flow: ingredient check-in, time plan, equipment selection, preparation and cooking mode.
+- The detail screen shows an `Ähnliche Rezepte` section with related recipe cards, preferring curated related recipe ids and falling back to deterministic suggestions based on category, tags and ingredients.
 
 ## Success Criteria
 

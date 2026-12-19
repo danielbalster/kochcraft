@@ -16,6 +16,12 @@
     "Vietnamesisch",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-banh-mi-tofu",
+    "sea-vietnam-goi-cuon",
+    "sea-myanmar-mohinga",
+    "as-glasnudel-algensalat"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

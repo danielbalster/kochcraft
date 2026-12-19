@@ -16,6 +16,12 @@
     "Indisch",
     "Korma"
   ],
+  "relatedRecipeIds": [
+    "in-korma-paneer",
+    "in-chicken-korma",
+    "in-lamm-korma",
+    "in-kadai-gemuese"
+  ],
   "totalMinutes": 47,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

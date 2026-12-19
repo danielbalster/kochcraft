@@ -17,6 +17,12 @@
     "Schmortopf",
     "Sojasauce"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-bun-cha",
+    "sea-philippinen-pancit",
+    "sea-philippinen-sinigang",
+    "fr-blanquette-de-veau"
+  ],
   "totalMinutes": 59,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

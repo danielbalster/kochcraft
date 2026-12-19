@@ -16,6 +16,12 @@
     "Eier",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-weichgekochtes-ei",
+    "de-omelett",
+    "de-ruehrei",
+    "de-spiegelei"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 2,

@@ -16,6 +16,12 @@
     "Thai",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "as-kung-pao-haehnchen",
+    "sea-thailand-pad-krapow-veg",
+    "as-tom-kha-veg",
+    "as-mapo-tofu-veg"
+  ],
   "totalMinutes": 52,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

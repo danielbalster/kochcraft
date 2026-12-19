@@ -16,6 +16,12 @@
     "Klassiker",
     "Käse"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelomelett",
+    "de-semmelknoedel-pilzrahm",
+    "de-kartoffelsuppe",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

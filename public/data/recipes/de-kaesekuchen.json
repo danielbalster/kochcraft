@@ -16,6 +16,12 @@
     "Backen",
     "Süß"
   ],
+  "relatedRecipeIds": [
+    "de-apfelkuchen",
+    "de-sanddorn-pfannkuchen",
+    "de-struwen",
+    "de-dresdner-stollen"
+  ],
   "totalMinutes": 100,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

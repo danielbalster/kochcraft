@@ -16,6 +16,12 @@
     "Japanisch",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-bun-cha",
+    "sea-vietnam-banh-mi-tofu",
+    "as-chinesisch-fruehlingsrollen",
+    "sea-vietnam-goi-cuon"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

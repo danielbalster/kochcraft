@@ -3,6 +3,7 @@ import { AddToMenuPanel } from '../components/AddToMenuPanel';
 import { BackLink } from '../components/AppShell';
 import { CompilerPanel } from '../components/CompilerPanel';
 import { DietBadges } from '../components/DietBadges';
+import { RecipeCard } from '../components/RecipeCard';
 import { SubRecipePanel } from '../components/SubRecipePanel';
 import { ChefIcon, ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, UsersIcon } from '../components/Icons';
 import {
@@ -15,14 +16,16 @@ import {
 import { primeAudio } from '../lib/audio';
 import { recipeDietFlags, recipeMatchesDiet } from '../lib/dietary';
 import { effectiveLeadTimeMinutes, leadTimeTasks } from '../lib/prepRequirements';
+import { resolveRelatedRecipes } from '../lib/relations';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
 import { requestNotificationPermission } from '../lib/notifications';
-import { useEquipmentCatalog } from '../lib/useRecipes';
+import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function RecipePage() {
   const { id } = useParams();
   const catalogData = useEquipmentCatalog();
+  const { recipes: allRecipes } = useRecipes();
   const { activeFlags, hasActiveFilters, clearFlags } = useDietaryFilters();
   const {
     recipe,
@@ -74,6 +77,7 @@ export function RecipePage() {
   const ingredientRequirements = recipe.ingredients.filter(
     (ingredient) => Boolean(ingredient.prepRequirement?.label?.trim()),
   );
+  const relatedRecipes = allRecipes ? resolveRelatedRecipes(source, allRecipes) : [];
 
   const changePortions = (delta: number) => {
     if (!loaded) return;
@@ -295,6 +299,20 @@ export function RecipePage() {
               </li>
             ))}
           </ol>
+        </section>
+      ) : null}
+
+      {relatedRecipes.length > 0 ? (
+        <section className="section related-recipes" aria-labelledby="related-recipes-heading">
+          <div className="section-head">
+            <h2 id="related-recipes-heading">Ähnliche Rezepte</h2>
+            <span className="section-count">{relatedRecipes.length} Vorschläge</span>
+          </div>
+          <div className="recipe-grid">
+            {relatedRecipes.map((related) => (
+              <RecipeCard key={related.id} recipe={related} />
+            ))}
+          </div>
         </section>
       ) : null}
 

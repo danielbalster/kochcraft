@@ -16,6 +16,12 @@
     "Koreanisch",
     "Fermentieren"
   ],
+  "relatedRecipeIds": [
+    "as-chinesisch-fruehlingsrollen",
+    "as-reisblatt-fruehlingsrollen",
+    "as-kimchi-pancake",
+    "as-gebratener-reis"
+  ],
   "totalMinutes": 135,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

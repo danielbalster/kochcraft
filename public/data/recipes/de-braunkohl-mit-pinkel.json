@@ -17,6 +17,12 @@
     "Winter",
     "Norddeutsch"
   ],
+  "relatedRecipeIds": [
+    "de-gruenkohleintopf",
+    "de-wurzelgemuese-eintopf",
+    "de-gemueseeintopf",
+    "de-leber-terrine"
+  ],
   "totalMinutes": 90,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

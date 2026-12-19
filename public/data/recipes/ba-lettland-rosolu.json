@@ -16,6 +16,12 @@
     "Lettland",
     "Festlich"
   ],
+  "relatedRecipeIds": [
+    "ba-lettland-kartoffelpuffer",
+    "ba-lettland-graupensuppe",
+    "ba-russland-blini",
+    "ba-russland-borschtsch-veg"
+  ],
   "totalMinutes": 34,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

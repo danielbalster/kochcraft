@@ -17,6 +17,12 @@
     "Pfanne",
     "Frühstück"
   ],
+  "relatedRecipeIds": [
+    "af-marokko-harira-veg",
+    "af-marokko-zaalouk",
+    "af-westafrika-jollof-reis-veg",
+    "af-suedafrika-bobotie"
+  ],
   "totalMinutes": 42,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

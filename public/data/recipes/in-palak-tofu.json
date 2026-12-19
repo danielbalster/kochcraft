@@ -16,6 +16,12 @@
     "Indisch",
     "Palak"
   ],
+  "relatedRecipeIds": [
+    "in-kadai-gemuese",
+    "in-kadai-paneer",
+    "in-palak-paneer",
+    "in-fisch-kadai"
+  ],
   "totalMinutes": 43,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

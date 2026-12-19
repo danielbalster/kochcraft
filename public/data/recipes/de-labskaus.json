@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Norddeutsch"
   ],
+  "relatedRecipeIds": [
+    "de-frikadellen",
+    "de-koenigsberger-klopse",
+    "de-birnen-bohnen-und-speck",
+    "de-kartoffelomelett"
+  ],
   "totalMinutes": 60,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

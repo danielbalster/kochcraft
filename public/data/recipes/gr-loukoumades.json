@@ -16,6 +16,12 @@
     "Süß",
     "Gebäck"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "de-birnen-pfannkuchen",
+    "ba-schweden-kanelbullar",
+    "de-apfel-pfannkuchen"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 60,
   "bufferMinutes": 5,

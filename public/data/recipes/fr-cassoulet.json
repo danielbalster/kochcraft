@@ -16,6 +16,12 @@
     "Eintopf",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "fr-bouillabaisse",
+    "gr-lamm-kleftiko",
+    "uk-shepherds-pie",
+    "fr-blanquette-de-veau"
+  ],
   "totalMinutes": 170,
   "leadTimeMinutes": 720,
   "bufferMinutes": 5,

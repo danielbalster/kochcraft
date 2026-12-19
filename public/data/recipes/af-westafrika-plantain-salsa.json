@@ -17,6 +17,12 @@
     "Beilage",
     "Salsa"
   ],
+  "relatedRecipeIds": [
+    "af-westafrika-jollof-reis-veg",
+    "af-westafrika-erdnuss-eintopf-veg",
+    "af-westafrika-okra-eintopf-veg",
+    "af-ostafrika-kachumbari"
+  ],
   "totalMinutes": 29,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

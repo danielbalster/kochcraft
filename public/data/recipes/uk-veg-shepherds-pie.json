@@ -16,6 +16,12 @@
     "Ofen",
     "Comfort Food"
   ],
+  "relatedRecipeIds": [
+    "fr-cassoulet",
+    "uk-roast-chicken",
+    "uk-shepherds-pie",
+    "fr-blanquette-de-veau"
+  ],
   "totalMinutes": 58,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

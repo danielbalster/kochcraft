@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "fr-blanquette-de-veau",
+    "fr-boeuf-bourguignon",
+    "fr-coq-au-vin",
+    "wk-mediterran-fenchel-red-snapper"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

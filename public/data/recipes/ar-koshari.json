@@ -17,6 +17,12 @@
     "Reis",
     "Nudeln"
   ],
+  "relatedRecipeIds": [
+    "af-westafrika-jollof-reis-veg",
+    "ar-bamya-okra",
+    "af-tunesien-shakshuka",
+    "ar-koefte-lamm"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Klassiker",
     "Reis"
   ],
+  "relatedRecipeIds": [
+    "it-risotto-funghi",
+    "it-minestrone",
+    "wk-balkan-djuvec",
+    "gr-gemista"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

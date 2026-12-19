@@ -16,6 +16,12 @@
     "Grill",
     "Hauptgericht"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-chevapcici",
+    "wk-balkan-sarma",
+    "wk-amerikanisch-pulled-pork",
+    "wk-balkan-prebranac"
+  ],
   "totalMinutes": 65,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

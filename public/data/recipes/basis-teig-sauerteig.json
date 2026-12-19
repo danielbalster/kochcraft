@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "brot-sauerteig",
+    "basis-teig-baguette",
+    "basis-teig-bauernbrot",
+    "basis-bechamel"
+  ],
   "totalMinutes": 145,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

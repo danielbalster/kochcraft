@@ -16,6 +16,12 @@
     "Ofen",
     "Blätterteig"
   ],
+  "relatedRecipeIds": [
+    "gr-spanakopita",
+    "gr-moussaka-veg",
+    "gr-gemista",
+    "gr-kolokithokeftedes"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

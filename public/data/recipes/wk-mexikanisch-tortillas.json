@@ -16,6 +16,12 @@
     "Tortillas",
     "Fladenbrot"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-pancakes",
+    "de-apfel-pfannkuchen",
+    "de-apfelkuchen",
+    "de-birnen-pfannkuchen"
+  ],
   "totalMinutes": 52,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

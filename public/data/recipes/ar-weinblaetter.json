@@ -17,6 +17,12 @@
     "Mezze",
     "Weinblätter"
   ],
+  "relatedRecipeIds": [
+    "ar-dolma-hackfleisch",
+    "ar-foul-mudammas",
+    "gr-gemista",
+    "ar-koefte-lamm"
+  ],
   "totalMinutes": 92,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

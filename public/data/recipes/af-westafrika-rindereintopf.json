@@ -17,6 +17,12 @@
     "Eintopf",
     "Okra"
   ],
+  "relatedRecipeIds": [
+    "af-westafrika-okra-eintopf-veg",
+    "af-westafrika-erdnuss-eintopf-veg",
+    "af-westafrika-jollof-reis-veg",
+    "af-marokko-harira-veg"
+  ],
   "totalMinutes": 71,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

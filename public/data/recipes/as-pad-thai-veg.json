@@ -16,6 +16,12 @@
     "Thai",
     "Nudeln"
   ],
+  "relatedRecipeIds": [
+    "as-gebratener-reis",
+    "as-gemuese-ramen",
+    "as-nasi-goreng-veg",
+    "as-bibimbap-veg"
+  ],
   "totalMinutes": 34,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

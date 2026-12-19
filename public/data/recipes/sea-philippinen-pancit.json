@@ -17,6 +17,12 @@
     "Tofu",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "sea-singapur-mie-goreng",
+    "sea-malaysia-char-kway-teow-veg",
+    "sea-vietnam-banh-mi-tofu",
+    "sea-myanmar-mohinga"
+  ],
   "totalMinutes": 32,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

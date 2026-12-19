@@ -17,6 +17,12 @@
     "Vorrat",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-djuvec",
+    "wk-tuerkisch-huenkar-begendi",
+    "wk-balkan-punjena-paprika",
+    "wk-balkan-sopska-salat"
+  ],
   "totalMinutes": 90,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

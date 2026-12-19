@@ -16,6 +16,12 @@
     "Backen",
     "Sächsisch"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "de-bayrische-dampfnudeln",
+    "de-westfaelischer-pickert",
+    "ba-schweden-kanelbullar"
+  ],
   "totalMinutes": 180,
   "leadTimeMinutes": 0,
   "bufferMinutes": 10,

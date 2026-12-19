@@ -17,6 +17,12 @@
     "Norwegen",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "de-wurzelgemuese-eintopf",
+    "de-gemueseeintopf",
+    "ba-finnland-hernekeitto",
+    "de-moehreneintopf"
+  ],
   "totalMinutes": 64,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

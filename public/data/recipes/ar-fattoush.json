@@ -17,6 +17,12 @@
     "Sumach",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "ar-tabbouleh",
+    "ar-batata-salata",
+    "wk-tuerkisch-hirtensalat",
+    "ar-weinblaetter"
+  ],
   "totalMinutes": 29,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

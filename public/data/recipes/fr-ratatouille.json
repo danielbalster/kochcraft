@@ -17,6 +17,12 @@
     "Gemüse",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "gr-briam",
+    "gr-lamm-kleftiko",
+    "fr-soupe-au-pistou",
+    "fr-cassoulet"
+  ],
   "totalMinutes": 68,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

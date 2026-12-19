@@ -17,6 +17,12 @@
     "Schnittchen",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-gurkensalat",
+    "de-hartgekochtes-ei",
+    "de-kartoffelpuffer",
+    "de-omelett"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

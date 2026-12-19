@@ -16,6 +16,12 @@
     "Schmortopf",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-schweinebraten",
+    "de-linsensuppe",
+    "de-moehreneintopf",
+    "de-westfaelischer-pfefferpotthast"
+  ],
   "totalMinutes": 115,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

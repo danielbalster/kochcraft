@@ -18,6 +18,12 @@
     "Ofengemüse",
     "Herbst"
   ],
+  "relatedRecipeIds": [
+    "af-marokko-harira-veg",
+    "af-marokko-tajine-haehnchen",
+    "ar-gemuese-makloubeh",
+    "ar-aegypten-linsensuppe"
+  ],
   "totalMinutes": 64,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

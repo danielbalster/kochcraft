@@ -25,7 +25,9 @@ Out of scope: editing catalog entries outside the Recipe Editor, recipe lists on
 - Each equipment database entry is reachable at `/geraet/:id`.
 - Info pages load from the browser-hosted editor database (seed plus local edits, imports and branches).
 - Ingredient pages show name, category, dietary badges, tags, default unit, preparation, storage, stock, freshness, cooling, nutrition, allergies and background when present.
+- Ingredient pages show linked `Ähnliche Zutaten`, `Ersetzt` and `Kann ersetzt werden durch` relation entries when present.
 - Equipment pages show name, category, description, usage, notes, heat-up time and hygiene/cleaning note when present.
+- Equipment pages show linked `Ähnliche Geräte`, `Ersetzt` and `Kann ersetzt werden durch` relation entries plus `Mögliche Verarbeitungen` tags for supported processings when present.
 - Unknown ids show a German not-found state with a link back to the home screen.
 - The pages follow bright and dark themes and use German UI labels.
 

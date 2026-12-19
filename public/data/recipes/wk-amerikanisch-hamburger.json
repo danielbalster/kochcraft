@@ -17,6 +17,12 @@
     "Rindfleisch",
     "Grill"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-smash-burger",
+    "wk-amerikanisch-veggie-burger",
+    "wk-mexikanisch-tacos-bohnen",
+    "wk-tuerkisch-huenkar-begendi"
+  ],
   "totalMinutes": 33,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

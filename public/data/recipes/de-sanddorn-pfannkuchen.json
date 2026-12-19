@@ -16,6 +16,12 @@
     "Pfannkuchen",
     "Sanddorn"
   ],
+  "relatedRecipeIds": [
+    "de-birnen-pfannkuchen",
+    "de-apfel-pfannkuchen",
+    "de-pflaumen-pfannkuchen",
+    "de-struwen"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -31,7 +31,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 
 ### Structured recipe editing
 
-- Basic fields: title, description, tags, base servings, seasons, total minutes, lead time and buffer.
+- Basic fields: title, description, tags, related recipes, base servings, seasons, total minutes, lead time and buffer.
 - Identifiers are generated automatically: new recipes, ingredients, phases, preparation tasks, steps, slots, options, presets and guidance receive ids without editable id fields. The recipe id is shown read-only.
 - Media: add, remove and preview recipe images; optional video references.
 - Ingredients: add, remove and reorder ingredients with name, amount, unit, mandatory flag, note, alternatives, dietary flags and optional link to the ingredient database. Selecting a database ingredient fills name, default unit and dietary flags and shows its knowledge fields. Selecting a sub-recipe copies its derived dietary flags. Each dietary flag can be unverified, yes or no.
@@ -52,8 +52,8 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 ### Browser-hosted reference databases
 
 - The editor maintains four local databases: ingredients, equipment/devices, processing steps and units.
-- Ingredient entries carry name, category, default unit, tags, preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies, historical/informal background and vegan, vegetarian, halal and kosher flags.
-- Equipment entries carry name, category, description, usage, care notes and hygiene/cleaning notes.
+- Ingredient entries carry name, category, default unit, tags, preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies, historical/informal background, similar and replacement ingredient relations and vegan, vegetarian, halal and kosher flags.
+- Equipment entries carry name, category, description, usage, care notes, hygiene/cleaning notes, similar and replacement equipment relations and supported processing references.
 - Processing entries carry name, category, action verb, description and notes; the collection is labeled `Processings`.
 - Units can be added, renamed and removed; recipes choose units from this list or a custom value.
 - Databases are stored in IndexedDB, survive reloads and work offline.
@@ -87,6 +87,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - Preparation subtasks have a title, non-negative durations and only reference processings defined in the database.
 - Tests have a non-empty id and label, unique ids within their step or task and non-negative target values.
 - Numeric timing and serving values are valid positive values.
+- Related recipe ids are checked for empty, duplicate, self-referencing and unknown entries.
 - Validation messages are shown in German next to the affected sections and summarized before export.
 
 ### Drafts and persistence

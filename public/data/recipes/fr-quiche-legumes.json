@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "gemuese-muffins",
+    "fr-ratatouille",
+    "fr-souffle-au-fromage"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

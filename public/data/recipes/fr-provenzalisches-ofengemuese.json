@@ -17,6 +17,12 @@
     "Ofen",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "fr-ratatouille",
+    "ofengemuese-mit-feta",
+    "gr-briam",
+    "wk-balkan-djuvec"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

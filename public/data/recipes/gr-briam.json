@@ -17,6 +17,12 @@
     "Ofen",
     "Gemüse"
   ],
+  "relatedRecipeIds": [
+    "gr-lamm-kleftiko",
+    "gr-psari-plaki",
+    "fr-ratatouille",
+    "gr-gemista"
+  ],
   "totalMinutes": 68,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

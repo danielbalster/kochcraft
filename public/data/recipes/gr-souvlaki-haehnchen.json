@@ -16,6 +16,12 @@
     "Plancha",
     "Griechisch"
   ],
+  "relatedRecipeIds": [
+    "gr-gyros",
+    "gr-lamm-kleftiko",
+    "gr-briam",
+    "gr-gemista"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 30,
   "bufferMinutes": 5,

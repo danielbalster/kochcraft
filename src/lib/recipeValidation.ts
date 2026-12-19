@@ -124,6 +124,23 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
   if (!isNonNegative(recipe.totalMinutes)) add('basics', 'Gesamtzeit darf nicht negativ sein.');
   if (!isNonNegative(recipe.leadTimeMinutes)) add('basics', 'Vorlauf darf nicht negativ sein.');
   if (!isNonNegative(recipe.bufferMinutes)) add('basics', 'Puffer darf nicht negativ sein.');
+  const relatedRecipeIds = Array.isArray(recipe.relatedRecipeIds) ? recipe.relatedRecipeIds : [];
+  for (const duplicate of findDuplicates(relatedRecipeIds)) {
+    add('basics', `Ähnliches-Rezept-ID "${duplicate}" wird mehrfach verwendet.`);
+  }
+  for (const relatedId of relatedRecipeIds) {
+    if (!isNonEmpty(relatedId)) {
+      add('basics', 'Ein ähnliches Rezept hat eine leere ID-Referenz.');
+      continue;
+    }
+    if (relatedId === recipe.id) {
+      add('basics', `Ähnliches Rezept "${relatedId}" verweist auf das Rezept selbst.`);
+      continue;
+    }
+    if (options.recipesById && !options.recipesById.has(relatedId)) {
+      add('basics', `Ähnliches Rezept "${relatedId}" ist im Katalog nicht vorhanden.`);
+    }
+  }
 
   if (options.missingImages && options.missingImages.length > 0) {
     add('media', `Fehlende Bilddateien: ${options.missingImages.join(', ')}.`);

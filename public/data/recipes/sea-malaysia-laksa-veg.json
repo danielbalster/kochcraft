@@ -17,6 +17,12 @@
     "Kokos",
     "Reisnudeln"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-pho-chay",
+    "sea-kambodscha-amok-veg",
+    "sea-myanmar-mohinga",
+    "sea-vietnam-pho-bo"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

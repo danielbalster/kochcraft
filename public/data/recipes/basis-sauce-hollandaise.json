@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "de-spargel-hollandaise",
+    "basis-bechamel",
+    "de-dresdner-stollen",
+    "fr-gratin-dauphinois"
+  ],
   "totalMinutes": 5,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

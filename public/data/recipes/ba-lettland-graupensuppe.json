@@ -17,6 +17,12 @@
     "Lettland",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "ba-russland-borschtsch-veg",
+    "ba-finnland-hernekeitto",
+    "de-linsensuppe",
+    "de-gemueseeintopf"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

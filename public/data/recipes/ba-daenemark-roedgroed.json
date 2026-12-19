@@ -16,6 +16,12 @@
     "Dänemark",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "ba-norwegen-pannekaker",
+    "de-apfelstrudel",
+    "fr-creme-brulee",
+    "fr-creme-caramel"
+  ],
   "totalMinutes": 33,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

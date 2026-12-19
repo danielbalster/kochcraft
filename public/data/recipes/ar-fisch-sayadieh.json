@@ -17,6 +17,12 @@
     "Reis",
     "Zwiebeln"
   ],
+  "relatedRecipeIds": [
+    "ar-gemuese-makloubeh",
+    "ar-mujaddara",
+    "ar-koefte-lamm",
+    "ar-aegypten-linsensuppe"
+  ],
   "totalMinutes": 49,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

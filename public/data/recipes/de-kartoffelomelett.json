@@ -16,6 +16,12 @@
     "Eier",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "de-semmelknoedel-pilzrahm",
+    "de-bratkartoffeln",
+    "de-frikadellen",
+    "de-kaesespaetzle"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

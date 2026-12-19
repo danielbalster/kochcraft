@@ -16,6 +16,12 @@
     "Eintopf",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-cassoulet",
+    "fr-coq-au-vin",
+    "fr-boeuf-bourguignon",
+    "fr-pot-au-feu"
+  ],
   "totalMinutes": 75,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

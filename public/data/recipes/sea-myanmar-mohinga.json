@@ -17,6 +17,12 @@
     "Fisch",
     "Reisnudeln"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-pho-bo",
+    "sea-vietnam-pho-chay",
+    "sea-philippinen-sinigang",
+    "sea-vietnam-bun-cha"
+  ],
   "totalMinutes": 52,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

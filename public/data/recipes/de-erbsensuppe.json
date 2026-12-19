@@ -17,6 +17,12 @@
     "Winter",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "de-moehreneintopf",
+    "de-linsensuppe",
+    "de-gemueseeintopf",
+    "ba-finnland-hernekeitto"
+  ],
   "totalMinutes": 62,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

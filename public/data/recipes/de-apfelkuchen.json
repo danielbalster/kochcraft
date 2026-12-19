@@ -16,6 +16,12 @@
     "Backen",
     "Süß"
   ],
+  "relatedRecipeIds": [
+    "de-apfel-pfannkuchen",
+    "de-birnen-pfannkuchen",
+    "de-pflaumen-pfannkuchen",
+    "de-struwen"
+  ],
   "totalMinutes": 97,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

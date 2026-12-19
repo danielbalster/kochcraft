@@ -16,6 +16,12 @@
     "Klassiker",
     "Mett"
   ],
+  "relatedRecipeIds": [
+    "de-heringssalat",
+    "de-obatzter",
+    "ofengemuese-mit-feta",
+    "de-rindergulasch"
+  ],
   "totalMinutes": 46,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

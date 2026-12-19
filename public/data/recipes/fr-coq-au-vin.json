@@ -16,6 +16,12 @@
     "Schmortopf",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-boeuf-bourguignon",
+    "fr-blanquette-de-veau",
+    "fr-bouillabaisse",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 84,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

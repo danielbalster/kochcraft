@@ -16,6 +16,12 @@
     "Schnitzel",
     "Gemüse"
   ],
+  "relatedRecipeIds": [
+    "de-sellerie-schnitzel",
+    "de-zucchini-schnitzel",
+    "fr-crepes-pilzrahm",
+    "de-haehnchen-schnitzel"
+  ],
   "totalMinutes": 38,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

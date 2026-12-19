@@ -16,6 +16,12 @@
     "Süß",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-creme-caramel",
+    "uk-sticky-toffee-pudding",
+    "fr-creme-brulee",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 180,
   "bufferMinutes": 5,

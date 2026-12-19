@@ -16,6 +16,12 @@
     "Klassiker",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-sauerkraut",
+    "ba-schweden-dillpotatis",
+    "uk-full-english-veg",
+    "uk-ploughmans-lunch"
+  ],
   "totalMinutes": 59,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

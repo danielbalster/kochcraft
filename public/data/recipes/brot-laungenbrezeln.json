@@ -16,6 +16,12 @@
     "Laugengebäck",
     "Hefeteig"
   ],
+  "relatedRecipeIds": [
+    "brot-focaccia",
+    "brot-backen",
+    "brot-baguette",
+    "brot-bauernbrot"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

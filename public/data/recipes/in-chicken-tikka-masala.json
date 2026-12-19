@@ -16,6 +16,12 @@
     "Indisch",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "in-butter-chicken",
+    "in-chicken-korma",
+    "in-lamm-korma",
+    "in-korma-gemuese"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 60,
   "bufferMinutes": 5,

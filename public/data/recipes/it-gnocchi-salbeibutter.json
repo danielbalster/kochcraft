@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "it-risotto-funghi",
+    "it-risotto-milanese",
+    "it-saltimbocca",
+    "it-lasagne-schwarzbrot"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

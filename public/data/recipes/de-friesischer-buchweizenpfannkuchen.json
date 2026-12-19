@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Friesisch"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "de-apfel-pfannkuchen",
+    "de-bayrische-dampfnudeln",
+    "de-birnen-pfannkuchen"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

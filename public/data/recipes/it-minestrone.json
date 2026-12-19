@@ -16,6 +16,12 @@
     "Gemüse",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "fr-soupe-au-pistou",
+    "it-lasagne-schwarzbrot",
+    "it-lasagne-verdure",
+    "de-gemueseeintopf"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

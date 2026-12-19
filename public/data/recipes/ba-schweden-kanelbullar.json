@@ -16,6 +16,12 @@
     "Schweden",
     "Süß"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "ba-russland-blini",
+    "de-dresdner-stollen",
+    "de-apfel-pfannkuchen"
+  ],
   "totalMinutes": 43,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -1,9 +1,11 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { DietBadges } from '../components/DietBadges';
-import { catalogInfoKindLabel, type CatalogInfoKind } from '../lib/catalogInfo';
+import { catalogInfoKindLabel, catalogInfoPath, type CatalogInfoKind } from '../lib/catalogInfo';
+import { resolveCatalogRelations, resolveEquipmentProcessings } from '../lib/relations';
 import { formatMinutes } from '../lib/recipes';
 import { useEditorDatabase } from '../lib/useEditorDatabase';
+import type { ProcessingItem } from '../lib/types';
 
 interface InfoRow {
   label: string;
@@ -24,6 +26,54 @@ function InfoGrid({ rows }: { rows: InfoRow[] }) {
         </div>
       ))}
     </dl>
+  );
+}
+
+function RelationLinks({
+  title,
+  items,
+  kind,
+}: {
+  title: string;
+  items: { id: string; name: string; category?: string }[];
+  kind: CatalogInfoKind;
+}) {
+  if (items.length === 0) return null;
+  return (
+    <div className="info-relation-group">
+      <h2>{title}</h2>
+      <ul className="info-relation-list">
+        {items.map((item) => (
+          <li key={item.id}>
+            <Link to={catalogInfoPath(kind, item.id)} className="info-relation-link">
+              <span>{item.name}</span>
+              {item.category ? <span className="fine-print">{item.category}</span> : null}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function ProcessingTags({ processings }: { processings: ProcessingItem[] }) {
+  if (processings.length === 0) return null;
+  return (
+    <div className="info-relation-group">
+      <h2>Mögliche Verarbeitungen</h2>
+      <div className="tag-row">
+        {processings.map((processing) => (
+          <span
+            className="tag tag-outline"
+            key={processing.id}
+            title={processing.description ?? processing.category ?? processing.name}
+          >
+            {processing.name}
+            {processing.action && processing.action !== processing.name ? ` (${processing.action})` : ''}
+          </span>
+        ))}
+      </div>
+    </div>
   );
 }
 
@@ -99,6 +149,11 @@ export function CatalogInfoPage({ kind }: { kind: CatalogInfoKind }) {
       ];
 
   const tags = ingredient?.tags ?? [];
+  const ingredientRelations = ingredient ? resolveCatalogRelations(ingredient, database!.ingredients) : null;
+  const equipmentRelations = equipment ? resolveCatalogRelations(equipment, database!.equipment) : null;
+  const equipmentProcessings = equipment
+    ? resolveEquipmentProcessings(equipment, database!.processing)
+    : [];
 
   return (
     <div className="page page-catalog-info">
@@ -122,6 +177,29 @@ export function CatalogInfoPage({ kind }: { kind: CatalogInfoKind }) {
 
       <section className="card info-card" aria-label={`Informationen zu ${entry.name}`}>
         <InfoGrid rows={rows} />
+        {ingredientRelations ? (
+          <div className="info-relations">
+            <RelationLinks title="Ähnliche Zutaten" items={ingredientRelations.similar} kind="ingredient" />
+            <RelationLinks title="Ersetzt" items={ingredientRelations.replaces} kind="ingredient" />
+            <RelationLinks
+              title="Kann ersetzt werden durch"
+              items={ingredientRelations.replacedBy}
+              kind="ingredient"
+            />
+          </div>
+        ) : null}
+        {equipmentRelations ? (
+          <div className="info-relations">
+            <RelationLinks title="Ähnliche Geräte" items={equipmentRelations.similar} kind="equipment" />
+            <RelationLinks title="Ersetzt" items={equipmentRelations.replaces} kind="equipment" />
+            <RelationLinks
+              title="Kann ersetzt werden durch"
+              items={equipmentRelations.replacedBy}
+              kind="equipment"
+            />
+            <ProcessingTags processings={equipmentProcessings} />
+          </div>
+        ) : null}
       </section>
     </div>
   );

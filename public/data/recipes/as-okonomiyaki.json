@@ -16,6 +16,12 @@
     "Japanisch",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "as-kimchi-pancake",
+    "as-gebratener-reis",
+    "as-nasi-goreng-veg",
+    "as-chinesisch-fruehlingsrollen"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

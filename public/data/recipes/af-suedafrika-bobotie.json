@@ -17,6 +17,12 @@
     "Hackfleisch",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "af-tunesien-shakshuka",
+    "wk-amerikanisch-pulled-pork",
+    "ar-koefte-lamm",
+    "wk-amerikanisch-veggie-burger"
+  ],
   "totalMinutes": 61,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

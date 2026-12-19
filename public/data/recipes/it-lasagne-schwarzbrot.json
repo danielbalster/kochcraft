@@ -16,6 +16,12 @@
     "Ofen",
     "Lasagne"
   ],
+  "relatedRecipeIds": [
+    "it-lasagne-bolognese",
+    "it-lasagne-verdure",
+    "it-minestrone",
+    "it-melanzane-alla-parmigiana"
+  ],
   "totalMinutes": 85,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -184,30 +184,59 @@ export function IdCheckboxPicker({
   value,
   onChange,
   emptyLabel = 'Keine Auswahl',
+  searchable = false,
+  searchPlaceholder = 'Suchen ...',
 }: {
   options: { id: string; label: string }[];
   value: string[];
   onChange: (next: string[]) => void;
   emptyLabel?: string;
+  searchable?: boolean;
+  searchPlaceholder?: string;
 }) {
+  const [filter, setFilter] = useState('');
   if (options.length === 0) {
     return <p className="fine-print">{emptyLabel}</p>;
   }
+  const query = filter.trim().toLowerCase();
+  const filteredOptions = searchable && query
+    ? options.filter((option) => option.label.toLowerCase().includes(query))
+    : options;
+  const visibleOptions = searchable ? filteredOptions.slice(0, 60) : filteredOptions;
+  const hiddenCount = filteredOptions.length - visibleOptions.length;
   return (
-    <div className="check-picker">
-      {options.map((option) => {
-        const checked = value.includes(option.id);
-        return (
-          <label className="check-picker-item" key={option.id}>
-            <input
-              type="checkbox"
-              checked={checked}
-              onChange={() => onChange(checked ? value.filter((id) => id !== option.id) : [...value, option.id])}
-            />
-            <span>{option.label}</span>
-          </label>
-        );
-      })}
+    <div className="id-picker">
+      {searchable ? (
+        <input
+          className="input id-picker-search"
+          type="search"
+          placeholder={searchPlaceholder}
+          aria-label={searchPlaceholder}
+          value={filter}
+          onChange={(event) => setFilter(event.target.value)}
+        />
+      ) : null}
+      <div className="check-picker">
+        {visibleOptions.map((option) => {
+          const checked = value.includes(option.id);
+          return (
+            <label className="check-picker-item" key={option.id}>
+              <input
+                type="checkbox"
+                checked={checked}
+                onChange={() => onChange(checked ? value.filter((id) => id !== option.id) : [...value, option.id])}
+              />
+              <span>{option.label}</span>
+            </label>
+          );
+        })}
+        {visibleOptions.length === 0 ? <p className="fine-print">Keine Treffer.</p> : null}
+        {hiddenCount > 0 ? (
+          <p className="fine-print">
+            {hiddenCount} weitere Treffer – Suche eingrenzen, um sie anzuzeigen.
+          </p>
+        ) : null}
+      </div>
     </div>
   );
 }

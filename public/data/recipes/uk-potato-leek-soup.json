@@ -17,6 +17,12 @@
     "Comfort Food",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelsuppe",
+    "de-gemueseeintopf",
+    "ba-norwegen-lapskaus-veg",
+    "uk-shepherds-pie"
+  ],
   "totalMinutes": 47,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

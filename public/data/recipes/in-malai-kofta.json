@@ -16,6 +16,12 @@
     "Indisch",
     "Festlich"
   ],
+  "relatedRecipeIds": [
+    "in-korma-gemuese",
+    "in-kadai-gemuese",
+    "in-matar-paneer",
+    "in-korma-paneer"
+  ],
   "totalMinutes": 49,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

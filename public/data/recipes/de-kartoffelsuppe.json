@@ -17,6 +17,12 @@
     "Winter",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-wurzelgemuese-eintopf",
+    "de-moehreneintopf",
+    "de-norddeutsche-graupensuppe",
+    "de-erbsensuppe"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

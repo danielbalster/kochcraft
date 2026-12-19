@@ -16,6 +16,12 @@
     "Eier",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-omelett",
+    "de-ruehrei",
+    "de-kartoffelomelett",
+    "fr-omelette-fines-herbes"
+  ],
   "totalMinutes": 10,
   "leadTimeMinutes": 0,
   "bufferMinutes": 2,

@@ -17,6 +17,12 @@
     "Street Food",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "wk-mexikanisch-enchiladas",
+    "wk-mexikanisch-burritos",
+    "wk-mexikanisch-tacos-bohnen",
+    "wk-mexikanisch-fish-tacos"
+  ],
   "totalMinutes": 25,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

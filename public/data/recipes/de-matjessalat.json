@@ -16,6 +16,12 @@
     "Norddeutsch",
     "Matjes"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-roedbetssallad",
+    "ba-finnland-sienisalaatti",
+    "de-heringssalat",
+    "de-gurkensalat"
+  ],
   "totalMinutes": 32,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -14,6 +14,12 @@
     "Panade",
     "Schnitzel"
   ],
+  "relatedRecipeIds": [
+    "basis-sauce-veloute",
+    "basis-sesam-pinienkerne-roesten",
+    "de-wiener-schnitzel",
+    "basis-gemuesebruehe"
+  ],
   "totalMinutes": 5,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

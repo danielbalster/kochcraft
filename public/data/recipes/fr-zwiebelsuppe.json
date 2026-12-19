@@ -17,6 +17,12 @@
     "Klassiker",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "fr-blanquette-de-veau",
+    "de-wurzelgemuese-eintopf",
+    "fr-coq-au-vin",
+    "fr-boeuf-bourguignon"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

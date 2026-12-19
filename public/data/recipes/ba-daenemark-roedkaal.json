@@ -19,6 +19,12 @@
     "Winter",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "de-rotkohl",
+    "ba-russland-borschtsch-veg",
+    "ba-schweden-inlagd-sill",
+    "de-sauerbraten"
+  ],
   "totalMinutes": 70,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

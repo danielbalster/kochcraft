@@ -16,6 +16,12 @@
     "Frühling",
     "Dampfgarer"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelomelett",
+    "de-bratkartoffeln",
+    "de-erbsensuppe",
+    "de-gemueseeintopf"
+  ],
   "totalMinutes": 27,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

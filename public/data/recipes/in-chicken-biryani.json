@@ -16,6 +16,12 @@
     "Reis",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "in-vegetable-biryani",
+    "in-butter-chicken",
+    "in-chicken-korma",
+    "in-chicken-tikka-masala"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

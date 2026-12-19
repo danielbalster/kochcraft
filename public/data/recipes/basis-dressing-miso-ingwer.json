@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-dressing-soja-ingwer",
+    "basis-dressing-tahini-zitrone",
+    "basis-dressing-erdnuss-limette",
+    "basis-dressing-wasabi-joghurt"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

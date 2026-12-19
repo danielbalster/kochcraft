@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "it-lasagne-bolognese",
+    "it-lasagne-schwarzbrot",
+    "it-lasagne-verdure",
+    "it-melanzane-alla-parmigiana"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

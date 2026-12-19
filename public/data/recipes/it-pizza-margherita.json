@@ -16,6 +16,12 @@
     "Ofen",
     "Pizza"
   ],
+  "relatedRecipeIds": [
+    "it-melanzane-alla-parmigiana",
+    "it-lasagne-schwarzbrot",
+    "it-lasagne-verdure",
+    "it-lasagne-bolognese"
+  ],
   "totalMinutes": 22,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

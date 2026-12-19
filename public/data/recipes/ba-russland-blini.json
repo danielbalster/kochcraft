@@ -16,6 +16,12 @@
     "Russland",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "ba-russland-wareniki",
+    "ba-russland-pelmeni",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 60,
   "bufferMinutes": 5,

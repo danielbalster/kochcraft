@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "sea-philippinen-chicken-adobo",
+    "sea-vietnam-bun-cha",
+    "ba-russland-borschtsch-veg",
+    "wk-balkan-ajvar"
+  ],
   "totalMinutes": 5,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

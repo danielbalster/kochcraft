@@ -16,6 +16,12 @@
     "Ofen",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "fr-souffle-au-fromage",
+    "fr-clafoutis",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

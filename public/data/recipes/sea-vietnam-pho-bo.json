@@ -17,6 +17,12 @@
     "Rindfleisch",
     "Reisnudeln"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-pho-chay",
+    "sea-myanmar-mohinga",
+    "sea-malaysia-laksa-veg",
+    "sea-philippinen-sinigang"
+  ],
   "totalMinutes": 41,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

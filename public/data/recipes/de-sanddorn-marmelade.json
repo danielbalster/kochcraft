@@ -19,6 +19,12 @@
     "Einkochen",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "de-sanddorn-pfannkuchen",
+    "de-kaesekuchen",
+    "de-sanddorn-quark",
+    "de-struwen"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

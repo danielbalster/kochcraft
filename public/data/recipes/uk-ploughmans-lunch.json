@@ -16,6 +16,12 @@
     "Brett",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "uk-welsh-rarebit",
+    "uk-full-english-veg",
+    "uk-mushy-peas",
+    "ba-russland-boeuf-stroganoff"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Ofengemüse",
     "Blumenkohl"
   ],
+  "relatedRecipeIds": [
+    "ar-fisch-sayadieh",
+    "ar-mujaddara",
+    "ar-aegypten-linsensuppe",
+    "ar-koefte-lamm"
+  ],
   "totalMinutes": 86,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

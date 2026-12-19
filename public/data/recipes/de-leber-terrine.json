@@ -15,6 +15,12 @@
     "Vorspeise",
     "Festlich"
   ],
+  "relatedRecipeIds": [
+    "fr-blanquette-de-veau",
+    "de-braunkohl-mit-pinkel",
+    "de-kartoffelsuppe",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 180,
   "leadTimeMinutes": 0,
   "bufferMinutes": 10,

@@ -17,6 +17,12 @@
     "Backen",
     "Zaatar"
   ],
+  "relatedRecipeIds": [
+    "ar-batata-harra",
+    "ar-batata-salata",
+    "ar-falafel",
+    "ar-fattoush"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 90,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Linsen",
     "Leicht"
   ],
+  "relatedRecipeIds": [
+    "wk-tuerkisch-hirtensalat",
+    "af-ostafrika-kachumbari",
+    "ar-tabbouleh",
+    "ar-fattoush"
+  ],
   "totalMinutes": 38,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Winter",
     "Grünkohl"
   ],
+  "relatedRecipeIds": [
+    "de-moehreneintopf",
+    "de-braunkohl-mit-pinkel",
+    "ba-finnland-hernekeitto",
+    "de-wirsingeintopf"
+  ],
   "totalMinutes": 57,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

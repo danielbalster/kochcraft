@@ -17,6 +17,12 @@
     "Papaya",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "sea-indonesien-sayur-asem",
+    "af-westafrika-erdnuss-eintopf-veg",
+    "sea-vietnam-goi-cuon",
+    "sea-malaysia-nasi-lemak-veg"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

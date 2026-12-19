@@ -17,6 +17,12 @@
     "Fingerfood",
     "Mezze"
   ],
+  "relatedRecipeIds": [
+    "in-chana-masala",
+    "ar-foul-mudammas",
+    "af-marokko-harira-veg",
+    "wk-tuerkisch-huenkar-begendi"
+  ],
   "totalMinutes": 43,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

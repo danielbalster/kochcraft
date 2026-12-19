@@ -16,6 +16,12 @@
     "Süß",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-creme-caramel",
+    "fr-mousse-au-chocolat",
+    "de-kaesekuchen",
+    "ba-norwegen-risgroet"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

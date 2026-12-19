@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-dressing-erdnuss-limette",
+    "basis-dressing-miso-ingwer",
+    "basis-dressing-harissa-zitrone",
+    "basis-dressing-zitrone-olivenoel"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Eintopf",
     "Mexikanisch"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-chili-sin-carne",
+    "ar-dolma-hackfleisch",
+    "ar-bamya-okra",
+    "wk-tuerkisch-huenkar-begendi"
+  ],
   "totalMinutes": 75,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

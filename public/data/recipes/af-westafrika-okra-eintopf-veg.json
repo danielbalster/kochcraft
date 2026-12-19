@@ -17,6 +17,12 @@
     "Okra",
     "Mais"
   ],
+  "relatedRecipeIds": [
+    "af-westafrika-erdnuss-eintopf-veg",
+    "af-westafrika-rindereintopf",
+    "af-marokko-harira-veg",
+    "af-westafrika-jollof-reis-veg"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

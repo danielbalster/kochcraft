@@ -16,6 +16,12 @@
     "Thai",
     "Kokos"
   ],
+  "relatedRecipeIds": [
+    "sea-thailand-tom-yum-gung",
+    "sea-kambodscha-amok-veg",
+    "as-tteokbokki",
+    "sea-malaysia-laksa-veg"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

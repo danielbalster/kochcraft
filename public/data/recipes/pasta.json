@@ -16,6 +16,12 @@
     "Food Compiler",
     "Pasta"
   ],
+  "relatedRecipeIds": [
+    "it-lasagne-schwarzbrot",
+    "it-lasagne-verdure",
+    "it-melanzane-alla-parmigiana",
+    "it-risotto-funghi"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Klassiker",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-haehnchen-schnitzel",
+    "de-koenigsberger-klopse",
+    "fr-crepes-pilzrahm",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

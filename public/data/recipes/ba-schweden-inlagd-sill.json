@@ -17,6 +17,12 @@
     "Sill",
     "Eingelegt"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-senapssill",
+    "ba-schweden-roedbetssallad",
+    "ba-finnland-sienisalaatti",
+    "ba-russland-borschtsch-veg"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 720,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Eier",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-ruehrei",
+    "de-semmelknoedel-pilzrahm",
+    "de-spiegelei",
+    "de-kartoffelomelett"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 3,

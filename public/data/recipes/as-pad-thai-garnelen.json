@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Thai"
   ],
+  "relatedRecipeIds": [
+    "as-pad-thai-veg",
+    "as-gebratener-reis",
+    "as-nasi-goreng-veg",
+    "as-gemuese-ramen"
+  ],
   "totalMinutes": 34,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

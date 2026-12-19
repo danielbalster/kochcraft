@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "brot-vollkorn",
+    "basis-teig-baguette",
+    "basis-teig-bauernbrot",
+    "basis-teig-ciabatta"
+  ],
   "totalMinutes": 115,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

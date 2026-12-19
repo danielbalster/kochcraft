@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Thüringer"
   ],
+  "relatedRecipeIds": [
+    "de-frikadellen",
+    "de-rinderrouladen",
+    "de-braunkohl-mit-pinkel",
+    "de-leber-terrine"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

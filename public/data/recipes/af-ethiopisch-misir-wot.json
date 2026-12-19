@@ -17,6 +17,12 @@
     "Scharf",
     "Hülsenfrüchte"
   ],
+  "relatedRecipeIds": [
+    "af-ethiopisch-doro-wot",
+    "af-westafrika-jollof-reis-veg",
+    "af-westafrika-erdnuss-eintopf-veg",
+    "af-marokko-harira-veg"
+  ],
   "totalMinutes": 53,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

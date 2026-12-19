@@ -16,6 +16,12 @@
     "Schnell",
     "Pasta"
   ],
+  "relatedRecipeIds": [
+    "it-risotto-funghi",
+    "it-spaghetti-pomodoro",
+    "it-gnocchi-salbeibutter",
+    "it-penne-arrabbiata"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

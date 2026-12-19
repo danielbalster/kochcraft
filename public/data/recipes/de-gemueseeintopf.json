@@ -17,6 +17,12 @@
     "Winter",
     "Meal Prep"
   ],
+  "relatedRecipeIds": [
+    "de-linsensuppe",
+    "de-wurzelgemuese-eintopf",
+    "de-moehreneintopf",
+    "it-minestrone"
+  ],
   "totalMinutes": 59,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

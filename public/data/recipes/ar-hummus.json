@@ -17,6 +17,12 @@
     "Kichererbsen",
     "Mezze"
   ],
+  "relatedRecipeIds": [
+    "ar-mutabbal",
+    "ar-falafel",
+    "ar-bamya-okra",
+    "wk-amerikanisch-chili-sin-carne"
+  ],
   "totalMinutes": 18,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

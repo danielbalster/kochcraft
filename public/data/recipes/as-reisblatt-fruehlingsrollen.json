@@ -16,6 +16,12 @@
     "Snack",
     "Frühlingsrollen"
   ],
+  "relatedRecipeIds": [
+    "as-chinesisch-fruehlingsrollen",
+    "as-gebratener-reis",
+    "as-gemuese-ramen",
+    "as-glasnudel-algensalat"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

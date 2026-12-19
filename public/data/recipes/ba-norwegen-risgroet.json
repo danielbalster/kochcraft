@@ -17,6 +17,12 @@
     "Winter",
     "Süß"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-kanelbullar",
+    "de-struwen",
+    "de-apfel-pfannkuchen",
+    "de-birnen-pfannkuchen"
+  ],
   "totalMinutes": 60,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Koreanisch",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "as-tteokbokki",
+    "as-haehnchen-teriyaki",
+    "as-bibimbap-veg",
+    "as-gebratener-reis"
+  ],
   "totalMinutes": 24,
   "leadTimeMinutes": 120,
   "bufferMinutes": 5,

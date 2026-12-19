@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-sauce-arrabbiata",
+    "basis-sauce-bolognese",
+    "gr-fasolakia",
+    "gr-gigantes-plaki"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

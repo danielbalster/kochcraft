@@ -16,6 +16,12 @@
     "Balkan",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "wk-tuerkisch-huenkar-begendi",
+    "wk-balkan-djuvec",
+    "wk-balkan-punjena-paprika",
+    "wk-amerikanisch-chili-sin-carne"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

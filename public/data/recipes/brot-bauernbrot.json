@@ -16,6 +16,12 @@
     "Hefeteig",
     "Roggen"
   ],
+  "relatedRecipeIds": [
+    "brot-baguette",
+    "brot-ciabatta",
+    "brot-dinkel",
+    "brot-focaccia"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

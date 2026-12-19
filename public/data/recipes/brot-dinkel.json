@@ -16,6 +16,12 @@
     "Dinkel",
     "Hefeteig"
   ],
+  "relatedRecipeIds": [
+    "brot-baguette",
+    "brot-bauernbrot",
+    "brot-ciabatta",
+    "brot-focaccia"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

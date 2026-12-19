@@ -16,6 +16,12 @@
     "Koreanisch",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "as-okonomiyaki",
+    "as-chinesisch-fruehlingsrollen",
+    "as-glasnudel-algensalat",
+    "as-gebratener-reis"
+  ],
   "totalMinutes": 26,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

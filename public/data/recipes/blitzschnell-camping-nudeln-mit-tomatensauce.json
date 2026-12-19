@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Camping"
   ],
+  "relatedRecipeIds": [
+    "it-lasagne-schwarzbrot",
+    "blitzschnell-camping-bohnen-chili",
+    "wk-amerikanisch-chili-sin-carne",
+    "it-lasagne-verdure"
+  ],
   "totalMinutes": 25,
   "leadTimeMinutes": 0,
   "bufferMinutes": 3,

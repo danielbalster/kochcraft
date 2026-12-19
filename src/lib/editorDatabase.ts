@@ -1,6 +1,7 @@
 import { getEditorDatabaseEntry, putEditorDatabaseEntry } from './db.ts';
 import { assetUrl } from './recipes.ts';
 import { makeId } from './recipeEditor.ts';
+import { normalizeRelationIds } from './relations.ts';
 import type {
   DatabaseItemMeta,
   EditorCollection,
@@ -218,7 +219,7 @@ export function loadSeedDatabase(): Promise<SeedDatabase> {
   if (!seedPromise) {
     seedPromise = (async () => {
       const [meta, ingredients, equipment, processing, units] = await Promise.all([
-        fetchOptional<SeedFile>('data/editor/version.json', { seedVersion: '2026-12-19.12', schemaVersion: 1 }),
+        fetchOptional<SeedFile>('data/editor/version.json', { seedVersion: '2026-12-19.14', schemaVersion: 1 }),
         fetchOptional<IngredientCatalogItem[]>('data/editor/ingredients.json', []),
         fetchOptional<{ equipment?: EquipmentItem[] }>('data/equipment.json', { equipment: [] }),
         fetchOptional<ProcessingItem[]>('data/editor/processing.json', []),
@@ -340,6 +341,8 @@ function normalizeCollectionItem<T extends StoredItem>(
       allergies: typeof record.allergies === 'string' ? record.allergies : undefined,
       background: typeof record.background === 'string' ? record.background : undefined,
       tags: tags && tags.length ? tags : undefined,
+      similarIds: normalizeRelationIds(record.similarIds),
+      replacesIds: normalizeRelationIds(record.replacesIds),
       vegan: dietFlag('vegan'),
       vegetarian: dietFlag('vegetarian'),
       halal: dietFlag('halal'),
@@ -361,6 +364,9 @@ function normalizeCollectionItem<T extends StoredItem>(
         typeof record.heatUpMinutes === 'number' && Number.isFinite(record.heatUpMinutes)
           ? record.heatUpMinutes
           : undefined,
+      similarIds: normalizeRelationIds(record.similarIds),
+      replacesIds: normalizeRelationIds(record.replacesIds),
+      processingIds: normalizeRelationIds(record.processingIds),
       ...meta,
     };
     return item as T;

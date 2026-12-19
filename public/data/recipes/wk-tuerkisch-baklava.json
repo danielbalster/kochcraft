@@ -17,6 +17,12 @@
     "Walnuss",
     "Backen"
   ],
+  "relatedRecipeIds": [
+    "de-birnen-pfannkuchen",
+    "wk-amerikanisch-key-lime-pie",
+    "de-struwen",
+    "wk-amerikanisch-pancakes"
+  ],
   "totalMinutes": 182,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

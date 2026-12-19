@@ -17,6 +17,12 @@
     "Ofen",
     "Sumach"
   ],
+  "relatedRecipeIds": [
+    "ar-koefte-lamm",
+    "ar-batata-salata",
+    "ar-foul-mudammas",
+    "ar-weinblaetter"
+  ],
   "totalMinutes": 71,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

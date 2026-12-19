@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Bayerisch"
   ],
+  "relatedRecipeIds": [
+    "de-rinderrouladen",
+    "de-sauerbraten",
+    "fr-boeuf-bourguignon",
+    "fr-coq-au-vin"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

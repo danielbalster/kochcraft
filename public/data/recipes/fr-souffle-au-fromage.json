@@ -16,6 +16,12 @@
     "Hauptgericht",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "fr-gougere",
+    "de-semmelknoedel-pilzrahm",
+    "ba-daenemark-frikadeller"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

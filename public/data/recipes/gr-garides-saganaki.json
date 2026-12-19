@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Pfanne"
   ],
+  "relatedRecipeIds": [
+    "gr-gemista",
+    "gr-lamm-kleftiko",
+    "gr-psari-plaki",
+    "gr-briam"
+  ],
   "totalMinutes": 26,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Dänemark",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "de-semmelknoedel-pilzrahm",
+    "ba-russland-blini",
+    "de-koenigsberger-klopse"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

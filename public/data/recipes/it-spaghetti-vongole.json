@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Pasta"
   ],
+  "relatedRecipeIds": [
+    "it-penne-arrabbiata",
+    "it-spaghetti-aglio-e-olio",
+    "it-risotto-funghi",
+    "fr-bouillabaisse"
+  ],
   "totalMinutes": 21,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

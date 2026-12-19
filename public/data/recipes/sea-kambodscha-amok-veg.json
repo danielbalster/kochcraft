@@ -18,6 +18,12 @@
     "Kokos",
     "Tofu"
   ],
+  "relatedRecipeIds": [
+    "sea-malaysia-laksa-veg",
+    "sea-vietnam-banh-mi-tofu",
+    "sea-vietnam-pho-chay",
+    "sea-indonesien-rendang"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

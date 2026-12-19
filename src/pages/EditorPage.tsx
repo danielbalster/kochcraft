@@ -7,6 +7,7 @@ import { EditIcon } from '../components/Icons';
 import {
   EquipmentPicker,
   CommaListField,
+  IdCheckboxPicker,
   PhaseListEditor,
   PreparationListEditor,
   StepListEditor,
@@ -261,9 +262,12 @@ export function EditorPage() {
   const recipesById = useMemo(() => {
     if (!recipes && !active) return undefined;
     const map = new Map((recipes ?? []).map((recipe) => [recipe.id, recipe]));
+    for (const draft of drafts) {
+      if (draft.recipe.id && !map.has(draft.recipe.id)) map.set(draft.recipe.id, draft.recipe);
+    }
     if (active) map.set(active.recipe.id, active.recipe);
     return map;
-  }, [recipes, active]);
+  }, [recipes, drafts, active]);
   const issues = useMemo(
     () =>
       active
@@ -321,6 +325,19 @@ export function EditorPage() {
   const ingredientOptions = active
     ? active.recipe.ingredients.map((ingredient) => ({ id: ingredient.id, label: ingredient.name || ingredient.id }))
     : [];
+  const relatedRecipeOptions = useMemo(() => {
+    if (!active) return [];
+    const currentId = active.recipe.id;
+    const options = new Map<string, string>();
+    for (const recipe of recipes ?? []) options.set(recipe.id, recipe.title || recipe.id);
+    for (const draft of drafts) {
+      if (draft.recipe.id) options.set(draft.recipe.id, draft.recipe.title || draft.recipe.id);
+    }
+    return Array.from(options.entries())
+      .filter(([id]) => id !== currentId)
+      .map(([id, label]) => ({ id, label }))
+      .sort((a, b) => a.label.localeCompare(b.label, 'de') || a.id.localeCompare(b.id));
+  }, [active, recipes, drafts]);
 
   return (
     <div className="page page-editor">
@@ -466,6 +483,18 @@ export function EditorPage() {
                     <span>Tags (Komma-getrennt)</span>
                     <CommaListField value={active.recipe.tags} onChange={(tags) => setRecipe({ tags })} />
                   </label>
+                  <div className="field field-wide">
+                    <span>Ähnliche Rezepte</span>
+                    <IdCheckboxPicker
+                      searchable
+                      searchPlaceholder="Ähnliches Rezept suchen ..."
+                      options={relatedRecipeOptions}
+                      value={active.recipe.relatedRecipeIds ?? []}
+                      onChange={(relatedRecipeIds) =>
+                        setRecipe({ relatedRecipeIds: relatedRecipeIds.length ? relatedRecipeIds : undefined })
+                      }
+                    />
+                  </div>
                   <label className="field">
                     <span>Portionen (Basis)</span>
                     <input

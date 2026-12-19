@@ -16,6 +16,12 @@
     "Gemüse",
     "Indisch"
   ],
+  "relatedRecipeIds": [
+    "in-kadai-gemuese",
+    "in-kadai-paneer",
+    "in-fisch-kadai",
+    "in-kadai-chicken"
+  ],
   "totalMinutes": 36,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Klassiker",
     "Kartoffel"
   ],
+  "relatedRecipeIds": [
+    "de-semmelknoedel-pilzrahm",
+    "de-dresdner-stollen",
+    "de-kartoffelomelett",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 70,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Tomate",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "af-westafrika-plantain-salsa",
+    "af-westafrika-jollof-reis-veg",
+    "af-westafrika-erdnuss-eintopf-veg",
+    "af-westafrika-okra-eintopf-veg"
+  ],
   "totalMinutes": 19,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

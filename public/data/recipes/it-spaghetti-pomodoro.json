@@ -16,6 +16,12 @@
     "Schnell",
     "Pasta"
   ],
+  "relatedRecipeIds": [
+    "it-lasagne-schwarzbrot",
+    "it-lasagne-verdure",
+    "it-melanzane-alla-parmigiana",
+    "it-spaghetti-aglio-e-olio"
+  ],
   "totalMinutes": 21,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

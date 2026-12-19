@@ -18,6 +18,12 @@
     "Tofu",
     "Leicht"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-banh-mi-tofu",
+    "sea-vietnam-bun-cha",
+    "sea-singapur-mie-goreng",
+    "as-glasnudel-algensalat"
+  ],
   "totalMinutes": 43,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

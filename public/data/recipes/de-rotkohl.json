@@ -17,6 +17,12 @@
     "Herbst",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "de-linsensuppe",
+    "de-kartoffelsalat-essig-oel",
+    "ba-daenemark-roedkaal",
+    "de-sauerbraten"
+  ],
   "totalMinutes": 64,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

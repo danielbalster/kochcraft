@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "ar-tabbouleh",
+    "basis-dressing-granatapfel-sumach",
+    "basis-dressing-harissa-zitrone",
+    "basis-marinade-shawarma"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

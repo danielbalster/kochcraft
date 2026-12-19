@@ -16,6 +16,12 @@
     "Hülsenfrüchte",
     "Sättigend"
   ],
+  "relatedRecipeIds": [
+    "in-matar-paneer",
+    "in-chana-masala",
+    "in-dal-makhani",
+    "in-bhindi-masala"
+  ],
   "totalMinutes": 64,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

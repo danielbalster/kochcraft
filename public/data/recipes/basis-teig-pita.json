@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-teig-manakish",
+    "brot-pita",
+    "basis-teig-baguette",
+    "basis-teig-ciabatta"
+  ],
   "totalMinutes": 85,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

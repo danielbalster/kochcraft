@@ -16,6 +16,12 @@
     "Heißluftfritteuse",
     "Snack"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-chili-sin-carne",
+    "wk-balkan-djuvec",
+    "wk-tuerkisch-huenkar-begendi",
+    "wk-balkan-prebranac"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

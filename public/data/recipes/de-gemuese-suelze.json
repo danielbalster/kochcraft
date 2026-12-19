@@ -15,6 +15,12 @@
     "Vorspeise",
     "Kalt"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelsalat-essig-oel",
+    "de-linsensuppe",
+    "de-norddeutsche-graupensuppe",
+    "de-rotkohl"
+  ],
   "totalMinutes": 240,
   "leadTimeMinutes": 0,
   "bufferMinutes": 10,

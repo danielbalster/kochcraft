@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "fr-souffle-au-fromage",
+    "basis-bechamel",
+    "fr-crepes-pilzrahm",
+    "wk-tuerkisch-huenkar-begendi"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

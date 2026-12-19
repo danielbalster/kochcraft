@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Indonesisch"
   ],
+  "relatedRecipeIds": [
+    "as-nasi-goreng-veg",
+    "as-bibimbap-veg",
+    "curry",
+    "as-gebratener-reis"
+  ],
   "totalMinutes": 26,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

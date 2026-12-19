@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "as-satay-ayam",
+    "basis-marinade-bulgogi",
+    "basis-kimchi-paste",
+    "basis-sauce-kokos-tomate"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

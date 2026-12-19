@@ -15,6 +15,12 @@
     "Süß",
     "Sächsisch"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "de-westfaelischer-pickert",
+    "de-dresdner-stollen",
+    "de-apfel-pfannkuchen"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

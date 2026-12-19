@@ -16,6 +16,12 @@
     "Brunch",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "ba-russland-blini",
+    "fr-crepes-pilzrahm",
+    "fr-galette-bretonne",
+    "uk-kedgeree"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelsalat",
+    "de-gemuese-suelze",
+    "basis-dressing-griechisch",
+    "de-gruenkohleintopf"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -18,6 +18,12 @@
     "Sommer",
     "Herbst"
   ],
+  "relatedRecipeIds": [
+    "gr-lamm-kleftiko",
+    "gr-briam",
+    "fr-provenzalisches-ofengemuese",
+    "fr-ratatouille"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

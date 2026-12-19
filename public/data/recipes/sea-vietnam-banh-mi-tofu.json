@@ -17,6 +17,12 @@
     "Tofu",
     "Pickles"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-goi-cuon",
+    "sea-vietnam-bun-cha",
+    "sea-singapur-mie-goreng",
+    "sea-thailand-pad-krapow-veg"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

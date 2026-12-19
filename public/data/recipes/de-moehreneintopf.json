@@ -18,6 +18,12 @@
     "Herbst",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "de-erbsensuppe",
+    "de-wirsingeintopf",
+    "de-linsensuppe",
+    "de-gemueseeintopf"
+  ],
   "totalMinutes": 49,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Reis",
     "Hauptgericht"
   ],
+  "relatedRecipeIds": [
+    "ar-gemuese-makloubeh",
+    "ar-fisch-sayadieh",
+    "ar-koefte-lamm",
+    "ar-aegypten-linsensuppe"
+  ],
   "totalMinutes": 52,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

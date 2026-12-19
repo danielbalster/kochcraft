@@ -16,6 +16,12 @@
     "Indisch",
     "Cremig"
   ],
+  "relatedRecipeIds": [
+    "in-butter-chicken",
+    "in-chicken-tikka-masala",
+    "in-korma-gemuese",
+    "in-matar-paneer"
+  ],
   "totalMinutes": 49,
   "leadTimeMinutes": 30,
   "bufferMinutes": 5,

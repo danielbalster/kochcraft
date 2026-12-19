@@ -16,6 +16,12 @@
     "Chinesisch",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-bun-cha",
+    "as-gebratener-reis",
+    "as-glasnudel-algensalat",
+    "as-chinesisch-fruehlingsrollen"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

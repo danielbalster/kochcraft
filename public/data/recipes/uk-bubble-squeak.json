@@ -16,6 +16,12 @@
     "Pfanne",
     "Resteessen"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelomelett",
+    "uk-potato-leek-soup",
+    "uk-shepherds-pie",
+    "uk-kedgeree"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

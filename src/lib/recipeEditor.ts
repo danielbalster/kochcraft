@@ -1,3 +1,4 @@
+import { normalizeRelationIds } from './relations.ts';
 import type {
   CookingStep,
   IngredientPrepRequirement,
@@ -283,6 +284,7 @@ export function normalizeImportedRecipe(recipe: Recipe): Recipe {
     images: Array.isArray(recipe.images) ? recipe.images : [],
     seasons: Array.isArray(recipe.seasons) && recipe.seasons.length > 0 ? recipe.seasons : ['all'],
     tags: Array.isArray(recipe.tags) ? recipe.tags : [],
+    relatedRecipeIds: normalizeRelationIds(recipe.relatedRecipeIds),
     videos: recipe.videos,
     servings: Number.isFinite(recipe.servings) ? recipe.servings : 2,
     totalMinutes: Number.isFinite(recipe.totalMinutes) ? recipe.totalMinutes : 0,

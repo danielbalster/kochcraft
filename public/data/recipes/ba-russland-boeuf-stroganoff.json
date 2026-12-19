@@ -16,6 +16,12 @@
     "Russland",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "de-semmelknoedel-pilzrahm",
+    "fr-blanquette-de-veau",
+    "ba-russland-blini"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

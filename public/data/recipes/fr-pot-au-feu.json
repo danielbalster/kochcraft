@@ -16,6 +16,12 @@
     "Eintopf",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-blanquette-de-veau",
+    "fr-bouillabaisse",
+    "fr-cassoulet",
+    "fr-coq-au-vin"
+  ],
   "totalMinutes": 160,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

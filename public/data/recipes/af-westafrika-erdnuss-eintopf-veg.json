@@ -17,6 +17,12 @@
     "Eintopf",
     "Süßkartoffel"
   ],
+  "relatedRecipeIds": [
+    "af-westafrika-okra-eintopf-veg",
+    "af-westafrika-rindereintopf",
+    "af-marokko-harira-veg",
+    "af-westafrika-jollof-reis-veg"
+  ],
   "totalMinutes": 65,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

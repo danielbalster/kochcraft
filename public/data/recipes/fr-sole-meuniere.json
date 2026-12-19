@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "fr-boeuf-bourguignon",
+    "fr-coq-au-vin",
+    "de-forelle-muellerin"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

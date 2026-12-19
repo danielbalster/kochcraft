@@ -16,6 +16,12 @@
     "Indonesisch",
     "Sättigend"
   ],
+  "relatedRecipeIds": [
+    "as-nasi-goreng-veg",
+    "as-tempeh-manis",
+    "ar-aegypten-linsensuppe",
+    "in-aloo-gobi"
+  ],
   "totalMinutes": 34,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

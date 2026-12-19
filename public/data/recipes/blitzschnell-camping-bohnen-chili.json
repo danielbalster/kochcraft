@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Camping"
   ],
+  "relatedRecipeIds": [
+    "wk-mexikanisch-enchiladas",
+    "wk-mexikanisch-burritos",
+    "blitzschnell-camping-nudeln-mit-tomatensauce",
+    "wk-amerikanisch-chili-sin-carne"
+  ],
   "totalMinutes": 25,
   "leadTimeMinutes": 0,
   "bufferMinutes": 3,

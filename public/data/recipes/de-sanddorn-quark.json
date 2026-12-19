@@ -17,6 +17,12 @@
     "Sanddorn",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-sanddorn-pfannkuchen",
+    "de-sanddorn-haehnchen",
+    "de-sanddorn-marmelade",
+    "wk-tuerkisch-baklava"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

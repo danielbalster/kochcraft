@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "ba-daenemark-frikadeller",
+    "de-koenigsberger-klopse",
+    "ba-russland-blini"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

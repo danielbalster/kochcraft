@@ -15,6 +15,12 @@
     "Vorspeise",
     "Westfälisch"
   ],
+  "relatedRecipeIds": [
+    "de-westfaelischer-pfefferpotthast",
+    "de-braunkohl-mit-pinkel",
+    "de-gemuese-suelze",
+    "de-sauerbraten"
+  ],
   "totalMinutes": 300,
   "leadTimeMinutes": 0,
   "bufferMinutes": 10,

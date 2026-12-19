@@ -17,6 +17,12 @@
     "Sommer",
     "Feta"
   ],
+  "relatedRecipeIds": [
+    "wk-tuerkisch-hirtensalat",
+    "wk-balkan-djuvec",
+    "wk-spanisch-gazpacho",
+    "gr-gemista"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Schnell",
     "Käse"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "uk-ploughmans-lunch",
+    "fr-souffle-au-fromage",
+    "fr-gougere"
+  ],
   "totalMinutes": 26,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

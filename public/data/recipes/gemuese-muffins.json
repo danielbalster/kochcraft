@@ -16,6 +16,12 @@
     "Snack",
     "Gemüse"
   ],
+  "relatedRecipeIds": [
+    "gemuese-bratlinge",
+    "gr-kolokithokeftedes",
+    "fr-crepes-pilzrahm",
+    "wk-tuerkisch-huenkar-begendi"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

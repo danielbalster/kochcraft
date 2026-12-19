@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "de-krautsalat",
+    "ba-schweden-dillpotatis",
+    "basis-dressing-kartoffelsalat",
+    "de-gemuese-suelze"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

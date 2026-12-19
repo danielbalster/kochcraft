@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "it-pizza-margherita",
+    "basis-teig-baguette",
+    "basis-teig-bauernbrot",
+    "basis-teig-ciabatta"
+  ],
   "totalMinutes": 85,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Reisnudeln",
     "Pilze"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-pho-bo",
+    "sea-myanmar-mohinga",
+    "sea-malaysia-laksa-veg",
+    "sea-thailand-tom-yum-gung"
+  ],
   "totalMinutes": 54,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "af-suedafrika-bobotie",
+    "ar-dolma-hackfleisch",
+    "ar-gemuese-makloubeh",
+    "ar-haehnchen-shawarma"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

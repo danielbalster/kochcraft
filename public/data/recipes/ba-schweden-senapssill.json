@@ -17,6 +17,12 @@
     "Sill",
     "Eingelegt"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-inlagd-sill",
+    "ba-schweden-dillpotatis",
+    "ba-schweden-roedbetssallad",
+    "ba-finnland-sienisalaatti"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 720,
   "bufferMinutes": 5,

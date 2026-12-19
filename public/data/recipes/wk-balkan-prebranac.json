@@ -18,6 +18,12 @@
     "Ofen",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-punjena-paprika",
+    "wk-balkan-djuvec",
+    "wk-balkan-sarma",
+    "wk-amerikanisch-chili-sin-carne"
+  ],
   "totalMinutes": 75,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

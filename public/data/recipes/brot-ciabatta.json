@@ -16,6 +16,12 @@
     "Italien",
     "Hefeteig"
   ],
+  "relatedRecipeIds": [
+    "brot-focaccia",
+    "brot-baguette",
+    "brot-bauernbrot",
+    "brot-dinkel"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

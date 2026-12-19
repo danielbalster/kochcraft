@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Indisch"
   ],
+  "relatedRecipeIds": [
+    "in-kadai-gemuese",
+    "in-kadai-paneer",
+    "in-palak-tofu",
+    "in-fisch-kadai"
+  ],
   "totalMinutes": 49,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

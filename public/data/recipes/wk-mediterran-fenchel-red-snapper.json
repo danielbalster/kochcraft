@@ -18,6 +18,12 @@
     "Fenchel",
     "Red Snapper"
   ],
+  "relatedRecipeIds": [
+    "fr-bouillabaisse",
+    "wk-tuerkisch-huenkar-begendi",
+    "fr-moules-marinieres",
+    "wk-balkan-djuvec"
+  ],
   "totalMinutes": 37,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

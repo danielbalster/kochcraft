@@ -18,6 +18,12 @@
     "Herbst",
     "Rote Bete"
   ],
+  "relatedRecipeIds": [
+    "ba-finnland-sienisalaatti",
+    "ba-schweden-dillpotatis",
+    "ba-schweden-inlagd-sill",
+    "de-matjessalat"
+  ],
   "totalMinutes": 20,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

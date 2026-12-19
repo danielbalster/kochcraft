@@ -16,6 +16,12 @@
     "Plancha",
     "Griechisch"
   ],
+  "relatedRecipeIds": [
+    "gr-lamm-kleftiko",
+    "gr-souvlaki-haehnchen",
+    "gr-briam",
+    "gr-gemista"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Norwegen",
     "Süß"
   ],
+  "relatedRecipeIds": [
+    "ba-schweden-kanelbullar",
+    "de-sanddorn-pfannkuchen",
+    "de-struwen",
+    "wk-amerikanisch-pancakes"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

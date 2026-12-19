@@ -16,6 +16,12 @@
     "Pfanne",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-semmelknoedel-pilzrahm",
+    "fr-galette-bretonne",
+    "ba-russland-blini",
+    "fr-souffle-au-fromage"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

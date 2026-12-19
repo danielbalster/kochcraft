@@ -16,6 +16,12 @@
     "Eier",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-hartgekochtes-ei",
+    "de-omelett",
+    "de-ruehrei",
+    "de-spiegelei"
+  ],
   "totalMinutes": 12,
   "leadTimeMinutes": 0,
   "bufferMinutes": 2,

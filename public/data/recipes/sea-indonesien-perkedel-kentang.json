@@ -17,6 +17,12 @@
     "Fingerfood",
     "Beilage"
   ],
+  "relatedRecipeIds": [
+    "ar-falafel",
+    "af-tunesien-shakshuka",
+    "wk-mexikanisch-fish-tacos",
+    "sea-myanmar-mohinga"
+  ],
   "totalMinutes": 49,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

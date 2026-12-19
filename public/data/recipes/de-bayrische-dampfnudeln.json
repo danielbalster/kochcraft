@@ -15,6 +15,12 @@
     "Süß",
     "Bayerisch"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "de-dresdner-stollen",
+    "de-westfaelischer-pickert",
+    "de-apfel-pfannkuchen"
+  ],
   "totalMinutes": 90,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

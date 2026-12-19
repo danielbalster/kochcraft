@@ -16,6 +16,12 @@
     "Sauerteig",
     "Roggen"
   ],
+  "relatedRecipeIds": [
+    "brot-bauernbrot",
+    "brot-baguette",
+    "brot-ciabatta",
+    "brot-dinkel"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

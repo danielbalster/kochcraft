@@ -17,6 +17,12 @@
     "Safran",
     "Vegetarisch"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-djuvec",
+    "wk-balkan-punjena-paprika",
+    "wk-amerikanisch-chili-sin-carne",
+    "af-marokko-harira-veg"
+  ],
   "totalMinutes": 48,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

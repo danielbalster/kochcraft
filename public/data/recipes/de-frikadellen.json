@@ -16,6 +16,12 @@
     "Pfanne",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-koenigsberger-klopse",
+    "de-bratkartoffeln",
+    "de-kartoffelomelett",
+    "de-semmelknoedel-pilzrahm"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

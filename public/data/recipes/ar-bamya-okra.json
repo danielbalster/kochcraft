@@ -16,6 +16,12 @@
     "Orient",
     "Vegan"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-chili-sin-carne",
+    "ar-dolma-hackfleisch",
+    "wk-amerikanisch-chili-con-carne",
+    "af-marokko-zaalouk"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

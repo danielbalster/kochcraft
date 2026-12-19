@@ -16,6 +16,12 @@
     "Sonntagsbraten",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "uk-shepherds-pie",
+    "fr-cassoulet",
+    "gr-lamm-kleftiko",
+    "uk-steak-ale-pie"
+  ],
   "totalMinutes": 103,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

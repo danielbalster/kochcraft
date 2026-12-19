@@ -15,6 +15,12 @@
     "Beilage",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "fr-gratin-dauphinois",
+    "de-kartoffelsuppe",
+    "ba-finnland-lanttulaatikko",
+    "uk-potato-leek-soup"
+  ],
   "totalMinutes": 73,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

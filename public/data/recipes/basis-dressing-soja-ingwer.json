@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-dressing-miso-ingwer",
+    "basis-dressing-som-tam",
+    "basis-marinade-adobo",
+    "basis-dressing-erdnuss-limette"
+  ],
   "totalMinutes": 4,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

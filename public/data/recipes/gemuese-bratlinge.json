@@ -16,6 +16,12 @@
     "Pfanne",
     "Snack"
   ],
+  "relatedRecipeIds": [
+    "gemuese-muffins",
+    "gr-kolokithokeftedes",
+    "de-moehreneintopf",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

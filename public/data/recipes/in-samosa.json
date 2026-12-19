@@ -16,6 +16,12 @@
     "Indisch",
     "Knusprig"
   ],
+  "relatedRecipeIds": [
+    "in-aloo-gobi",
+    "in-korma-gemuese",
+    "in-kadai-gemuese",
+    "in-chana-masala"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

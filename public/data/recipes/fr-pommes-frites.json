@@ -16,6 +16,12 @@
     "Fritteuse",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-gratin-dauphinois",
+    "de-bratkartoffeln",
+    "de-kartoffelkloesse",
+    "de-kartoffelsalat-essig-oel"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

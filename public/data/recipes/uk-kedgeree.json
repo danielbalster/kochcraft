@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Frühstück"
   ],
+  "relatedRecipeIds": [
+    "ba-daenemark-frikadeller",
+    "de-kartoffelomelett",
+    "de-semmelknoedel-pilzrahm",
+    "uk-bubble-squeak"
+  ],
   "totalMinutes": 42,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

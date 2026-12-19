@@ -16,6 +16,12 @@
     "Karfreitag",
     "Gebäck"
   ],
+  "relatedRecipeIds": [
+    "de-apfel-pfannkuchen",
+    "de-bayrische-dampfnudeln",
+    "de-birnen-pfannkuchen",
+    "de-dresdner-stollen"
+  ],
   "totalMinutes": 90,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

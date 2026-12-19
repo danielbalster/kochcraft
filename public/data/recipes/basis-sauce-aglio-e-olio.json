@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-sauce-arrabbiata",
+    "it-spaghetti-aglio-e-olio",
+    "basis-sauce-vongole",
+    "basis-sauce-bolognese"
+  ],
   "totalMinutes": 8,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -17,6 +17,12 @@
     "Kartoffeln",
     "Leicht"
   ],
+  "relatedRecipeIds": [
+    "ar-weinblaetter",
+    "ar-foul-mudammas",
+    "ar-tabbouleh",
+    "ar-fattoush"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

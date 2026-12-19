@@ -17,6 +17,12 @@
     "Hülsenfrüchte",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "gr-gigantes-plaki",
+    "af-marokko-harira-veg",
+    "wk-balkan-punjena-paprika",
+    "fr-cassoulet"
+  ],
   "totalMinutes": 58,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

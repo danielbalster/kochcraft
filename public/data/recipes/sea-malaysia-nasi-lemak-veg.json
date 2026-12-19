@@ -17,6 +17,12 @@
     "Kokos",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "sea-indonesien-sayur-asem",
+    "sea-thailand-pad-krapow-veg",
+    "sea-vietnam-banh-mi-tofu",
+    "sea-vietnam-goi-cuon"
+  ],
   "totalMinutes": 58,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

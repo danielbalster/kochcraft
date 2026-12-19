@@ -17,6 +17,12 @@
     "Tamarinde",
     "Gemüse"
   ],
+  "relatedRecipeIds": [
+    "sea-malaysia-nasi-lemak-veg",
+    "sea-philippinen-sinigang",
+    "af-westafrika-erdnuss-eintopf-veg",
+    "sea-myanmar-mohinga"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

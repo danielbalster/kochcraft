@@ -16,6 +16,12 @@
     "Beilage",
     "Mayonnaise"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelsalat-essig-oel",
+    "de-gurkensalat",
+    "de-kartoffelomelett",
+    "de-leber-terrine"
+  ],
   "totalMinutes": 45,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

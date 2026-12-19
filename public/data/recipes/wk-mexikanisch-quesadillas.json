@@ -16,6 +16,12 @@
     "Quesadilla",
     "Käse"
   ],
+  "relatedRecipeIds": [
+    "wk-mexikanisch-enchiladas",
+    "wk-mexikanisch-burritos",
+    "wk-mexikanisch-quesadillas-haehnchen",
+    "wk-mexikanisch-tacos-bohnen"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

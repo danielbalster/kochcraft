@@ -16,6 +16,12 @@
     "Eier",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "de-kartoffelomelett",
+    "fr-crepes-pilzrahm",
+    "fr-galette-bretonne",
+    "de-ruehrei"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

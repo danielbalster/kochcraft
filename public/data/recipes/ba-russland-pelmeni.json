@@ -16,6 +16,12 @@
     "Russland",
     "Teigtaschen"
   ],
+  "relatedRecipeIds": [
+    "ba-russland-blini",
+    "ba-russland-wareniki",
+    "ba-daenemark-frikadeller",
+    "ba-russland-boeuf-stroganoff"
+  ],
   "totalMinutes": 46,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

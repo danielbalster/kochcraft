@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "brot-dinkel",
+    "basis-teig-ciabatta",
+    "basis-teig-focaccia",
+    "basis-teig-kartoffelbrot"
+  ],
   "totalMinutes": 85,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

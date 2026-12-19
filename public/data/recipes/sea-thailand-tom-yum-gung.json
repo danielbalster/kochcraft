@@ -17,6 +17,12 @@
     "Garnelen",
     "Scharf"
   ],
+  "relatedRecipeIds": [
+    "sea-vietnam-pho-chay",
+    "sea-myanmar-mohinga",
+    "sea-vietnam-pho-bo",
+    "sea-philippinen-sinigang"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

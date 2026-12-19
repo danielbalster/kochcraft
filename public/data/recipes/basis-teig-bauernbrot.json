@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "brot-bauernbrot",
+    "basis-teig-baguette",
+    "basis-teig-ciabatta",
+    "basis-teig-focaccia"
+  ],
   "totalMinutes": 115,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

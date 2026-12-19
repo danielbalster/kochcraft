@@ -17,6 +17,12 @@
     "Salat",
     "Schnell"
   ],
+  "relatedRecipeIds": [
+    "auflauf",
+    "bowl",
+    "couscous-salat",
+    "belegte-brote"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

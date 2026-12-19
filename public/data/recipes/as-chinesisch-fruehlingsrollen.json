@@ -17,6 +17,12 @@
     "Knusprig",
     "Snack"
   ],
+  "relatedRecipeIds": [
+    "as-reisblatt-fruehlingsrollen",
+    "as-gebratener-reis",
+    "as-glasnudel-algensalat",
+    "as-nasi-goreng-veg"
+  ],
   "totalMinutes": 55,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

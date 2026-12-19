@@ -17,6 +17,12 @@
     "Herbst",
     "Kohl"
   ],
+  "relatedRecipeIds": [
+    "de-moehreneintopf",
+    "de-gemueseeintopf",
+    "de-linsensuppe",
+    "de-wurzelgemuese-eintopf"
+  ],
   "totalMinutes": 51,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

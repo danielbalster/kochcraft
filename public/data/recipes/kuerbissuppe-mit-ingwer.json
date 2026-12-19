@@ -17,6 +17,12 @@
     "Herbst",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "de-moehreneintopf",
+    "de-gruenkohleintopf",
+    "de-linsensuppe",
+    "de-wirsingeintopf"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

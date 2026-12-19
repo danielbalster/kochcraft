@@ -16,6 +16,12 @@
     "Indonesisch",
     "Plancha"
   ],
+  "relatedRecipeIds": [
+    "as-bulgogi",
+    "as-haehnchen-teriyaki",
+    "as-kung-pao-haehnchen",
+    "as-nasi-goreng-veg"
+  ],
   "totalMinutes": 28,
   "leadTimeMinutes": 30,
   "bufferMinutes": 5,

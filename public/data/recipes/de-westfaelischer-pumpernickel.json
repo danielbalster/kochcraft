@@ -16,6 +16,12 @@
     "Roggenbrot",
     "Westfälisch"
   ],
+  "relatedRecipeIds": [
+    "brot-backen",
+    "de-westfaelischer-pickert",
+    "de-bayrische-dampfnudeln",
+    "ba-russland-blini"
+  ],
   "totalMinutes": 240,
   "leadTimeMinutes": 0,
   "bufferMinutes": 10,

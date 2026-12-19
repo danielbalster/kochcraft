@@ -16,6 +16,12 @@
     "Tea Time",
     "Süß"
   ],
+  "relatedRecipeIds": [
+    "uk-sticky-toffee-pudding",
+    "de-sanddorn-pfannkuchen",
+    "de-apfelkuchen",
+    "uk-scones"
+  ],
   "totalMinutes": 53,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

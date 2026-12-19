@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-sauce-arrabbiata",
+    "basis-sauce-pomodoro",
+    "basis-sauce-alla-norma",
+    "basis-sauce-aglio-e-olio"
+  ],
   "totalMinutes": 10,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

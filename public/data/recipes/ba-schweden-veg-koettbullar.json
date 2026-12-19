@@ -16,6 +16,12 @@
     "Schweden",
     "Comfort Food"
   ],
+  "relatedRecipeIds": [
+    "uk-potato-leek-soup",
+    "ba-schweden-koettbullar",
+    "fr-blanquette-de-veau",
+    "ba-russland-boeuf-stroganoff"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

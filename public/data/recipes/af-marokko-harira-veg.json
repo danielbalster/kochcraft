@@ -17,6 +17,12 @@
     "Hülsenfrüchte",
     "Ramadan"
   ],
+  "relatedRecipeIds": [
+    "af-marokko-tajine-haehnchen",
+    "af-marokko-couscous-gemuese",
+    "af-westafrika-erdnuss-eintopf-veg",
+    "af-westafrika-okra-eintopf-veg"
+  ],
   "totalMinutes": 52,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

@@ -16,6 +16,12 @@
     "Indisch",
     "Knusprig"
   ],
+  "relatedRecipeIds": [
+    "in-korma-gemuese",
+    "in-korma-paneer",
+    "in-samosa",
+    "in-chicken-korma"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

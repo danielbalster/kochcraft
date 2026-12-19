@@ -17,6 +17,12 @@
     "Wok",
     "Tofu"
   ],
+  "relatedRecipeIds": [
+    "sea-singapur-mie-goreng",
+    "sea-philippinen-pancit",
+    "sea-vietnam-banh-mi-tofu",
+    "sea-thailand-pad-krapow-veg"
+  ],
   "totalMinutes": 42,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

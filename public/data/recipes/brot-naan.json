@@ -16,6 +16,12 @@
     "Indien",
     "Fladenbrot"
   ],
+  "relatedRecipeIds": [
+    "in-dal-makhani",
+    "wk-mexikanisch-esquites",
+    "in-korma-gemuese",
+    "in-kadai-gemuese"
+  ],
   "totalMinutes": 18,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

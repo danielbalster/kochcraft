@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "sea-thailand-massaman-curry-veg",
+    "af-westafrika-akara",
+    "basis-marinade-bulgogi",
+    "af-ethiopisch-doro-wot"
+  ],
   "totalMinutes": 5,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

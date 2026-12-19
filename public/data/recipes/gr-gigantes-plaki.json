@@ -16,6 +16,12 @@
     "Ofen",
     "Hülsenfrüchte"
   ],
+  "relatedRecipeIds": [
+    "gr-fasolakia",
+    "gr-revithosoupa",
+    "gr-gemista",
+    "wk-balkan-punjena-paprika"
+  ],
   "totalMinutes": 73,
   "leadTimeMinutes": 480,
   "bufferMinutes": 5,

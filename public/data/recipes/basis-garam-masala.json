@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-gewuerzpaste-rendang",
+    "basis-currypaste-laksa",
+    "basis-gewuerzpaste-massaman",
+    "basis-gruene-currypaste"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

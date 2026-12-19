@@ -15,6 +15,12 @@
     "Süß",
     "Westfälisch"
   ],
+  "relatedRecipeIds": [
+    "de-struwen",
+    "de-bayrische-dampfnudeln",
+    "de-dresdner-stollen",
+    "de-apfel-pfannkuchen"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

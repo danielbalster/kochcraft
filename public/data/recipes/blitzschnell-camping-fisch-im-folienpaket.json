@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Camping"
   ],
+  "relatedRecipeIds": [
+    "de-norderneyer-fischsuppe",
+    "ba-schweden-dillpotatis",
+    "uk-kedgeree",
+    "gr-psari-plaki"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 3,

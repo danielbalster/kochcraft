@@ -12,6 +12,12 @@
   "tags": [
     "Basisrezepte"
   ],
+  "relatedRecipeIds": [
+    "basis-gewuerzpaste-rendang",
+    "basis-gewuerzpaste-amok",
+    "sea-malaysia-laksa-veg",
+    "basis-sauce-kokos-tomate"
+  ],
   "totalMinutes": 23,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

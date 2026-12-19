@@ -18,6 +18,12 @@
     "Tahin",
     "Hauptgericht"
   ],
+  "relatedRecipeIds": [
+    "ar-koefte-lamm",
+    "ar-mujaddara",
+    "ar-gemuese-makloubeh",
+    "ar-mutabbal"
+  ],
   "totalMinutes": 36,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

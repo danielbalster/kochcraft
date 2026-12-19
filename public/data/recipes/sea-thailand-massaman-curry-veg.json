@@ -18,6 +18,12 @@
     "Kürbis",
     "Erdnuss"
   ],
+  "relatedRecipeIds": [
+    "sea-malaysia-nasi-lemak-veg",
+    "sea-kambodscha-amok-veg",
+    "sea-vietnam-pho-bo",
+    "sea-vietnam-pho-chay"
+  ],
   "totalMinutes": 44,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

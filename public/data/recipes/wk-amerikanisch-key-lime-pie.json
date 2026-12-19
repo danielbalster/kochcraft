@@ -17,6 +17,12 @@
     "Limette",
     "Backen"
   ],
+  "relatedRecipeIds": [
+    "wk-amerikanisch-pancakes",
+    "uk-sticky-toffee-pudding",
+    "ba-norwegen-pannekaker",
+    "de-sanddorn-pfannkuchen"
+  ],
   "totalMinutes": 167,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

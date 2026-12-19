@@ -16,6 +16,12 @@
     "Backen",
     "Käse"
   ],
+  "relatedRecipeIds": [
+    "gr-tiropita",
+    "wk-amerikanisch-pancakes",
+    "gemuese-muffins",
+    "fr-gougere"
+  ],
   "totalMinutes": 70,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

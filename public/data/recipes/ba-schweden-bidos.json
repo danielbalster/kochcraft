@@ -18,6 +18,12 @@
     "Rentier",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "ba-finnland-poronkaeristys",
+    "ba-norwegen-lapskaus-veg",
+    "de-friesische-bohnensuppe",
+    "de-norddeutsche-graupensuppe"
+  ],
   "totalMinutes": 75,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

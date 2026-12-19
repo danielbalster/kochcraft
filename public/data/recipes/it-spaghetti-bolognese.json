@@ -16,6 +16,12 @@
     "Pasta",
     "Sonntag"
   ],
+  "relatedRecipeIds": [
+    "it-lasagne-bolognese",
+    "it-spaghetti-pomodoro",
+    "it-lasagne-schwarzbrot",
+    "it-lasagne-verdure"
+  ],
   "totalMinutes": 21,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

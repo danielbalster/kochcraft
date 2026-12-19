@@ -16,6 +16,12 @@
     "Ofen",
     "Schmortopf"
   ],
+  "relatedRecipeIds": [
+    "gr-briam",
+    "gr-gemista",
+    "gr-psari-plaki",
+    "fr-ratatouille"
+  ],
   "totalMinutes": 118,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

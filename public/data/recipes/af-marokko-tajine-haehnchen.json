@@ -18,6 +18,12 @@
     "Tajine",
     "Kürbis"
   ],
+  "relatedRecipeIds": [
+    "af-marokko-harira-veg",
+    "af-marokko-couscous-gemuese",
+    "af-ethiopisch-kik-alicha",
+    "in-suesskartoffel-kichererbsen-curry"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

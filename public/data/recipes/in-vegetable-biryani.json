@@ -16,6 +16,12 @@
     "Reis",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "in-chicken-biryani",
+    "in-korma-gemuese",
+    "in-aloo-gobi",
+    "ar-gemuese-makloubeh"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

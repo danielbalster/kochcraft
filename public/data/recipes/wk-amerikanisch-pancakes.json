@@ -17,6 +17,12 @@
     "Süß",
     "Backen"
   ],
+  "relatedRecipeIds": [
+    "de-apfel-pfannkuchen",
+    "de-birnen-pfannkuchen",
+    "de-pflaumen-pfannkuchen",
+    "de-sanddorn-pfannkuchen"
+  ],
   "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

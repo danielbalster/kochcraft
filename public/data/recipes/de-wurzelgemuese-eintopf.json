@@ -17,6 +17,12 @@
     "Winter",
     "Gemüse"
   ],
+  "relatedRecipeIds": [
+    "de-gemueseeintopf",
+    "de-kartoffelsuppe",
+    "de-linsensuppe",
+    "de-moehreneintopf"
+  ],
   "totalMinutes": 50,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

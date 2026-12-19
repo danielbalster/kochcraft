@@ -16,6 +16,12 @@
     "Sonntag",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "de-rinderrouladen",
+    "de-linsensuppe",
+    "de-rotkohl",
+    "de-westfaelischer-pfefferpotthast"
+  ],
   "totalMinutes": 124,
   "leadTimeMinutes": 2880,
   "bufferMinutes": 5,

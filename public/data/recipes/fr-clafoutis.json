@@ -16,6 +16,12 @@
     "Ofen",
     "Sommer"
   ],
+  "relatedRecipeIds": [
+    "fr-crepes-pilzrahm",
+    "de-struwen",
+    "de-apfel-pfannkuchen",
+    "de-birnen-pfannkuchen"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

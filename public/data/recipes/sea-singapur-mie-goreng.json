@@ -17,6 +17,12 @@
     "Wok",
     "Tofu"
   ],
+  "relatedRecipeIds": [
+    "sea-philippinen-pancit",
+    "sea-malaysia-char-kway-teow-veg",
+    "sea-vietnam-banh-mi-tofu",
+    "sea-vietnam-goi-cuon"
+  ],
   "totalMinutes": 31,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

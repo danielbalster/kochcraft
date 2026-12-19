@@ -16,6 +16,12 @@
     "Pub-Klassiker",
     "Comfort Food"
   ],
+  "relatedRecipeIds": [
+    "uk-shepherds-pie",
+    "ba-schweden-veg-koettbullar",
+    "uk-veg-shepherds-pie",
+    "fr-crepes-pilzrahm"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

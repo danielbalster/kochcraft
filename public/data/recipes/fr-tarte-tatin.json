@@ -17,6 +17,12 @@
     "Ofen",
     "Herbst"
   ],
+  "relatedRecipeIds": [
+    "de-apfelstrudel",
+    "de-birnen-pfannkuchen",
+    "fr-clafoutis",
+    "de-pflaumen-pfannkuchen"
+  ],
   "totalMinutes": 63,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

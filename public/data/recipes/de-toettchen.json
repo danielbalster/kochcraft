@@ -15,6 +15,12 @@
     "Hauptgericht",
     "Westfälisch"
   ],
+  "relatedRecipeIds": [
+    "fr-blanquette-de-veau",
+    "fr-crepes-pilzrahm",
+    "de-semmelknoedel-pilzrahm",
+    "ba-russland-boeuf-stroganoff"
+  ],
   "totalMinutes": 90,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

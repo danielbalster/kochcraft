@@ -16,6 +16,12 @@
     "Ofen",
     "Klassiker"
   ],
+  "relatedRecipeIds": [
+    "fr-cassoulet",
+    "uk-roast-chicken",
+    "gr-lamm-kleftiko",
+    "fr-blanquette-de-veau"
+  ],
   "totalMinutes": 80,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

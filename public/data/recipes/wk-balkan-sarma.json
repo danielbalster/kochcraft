@@ -18,6 +18,12 @@
     "Hauptgericht",
     "Winter"
   ],
+  "relatedRecipeIds": [
+    "wk-balkan-punjena-paprika",
+    "wk-amerikanisch-chili-con-carne",
+    "ar-dolma-hackfleisch",
+    "wk-amerikanisch-pulled-pork"
+  ],
   "totalMinutes": 110,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

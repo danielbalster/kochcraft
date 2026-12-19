@@ -16,6 +16,12 @@
     "Enchiladas",
     "Ofen"
   ],
+  "relatedRecipeIds": [
+    "wk-mexikanisch-burritos",
+    "wk-mexikanisch-quesadillas-haehnchen",
+    "wk-mexikanisch-quesadillas",
+    "wk-amerikanisch-chili-sin-carne"
+  ],
   "totalMinutes": 58,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,

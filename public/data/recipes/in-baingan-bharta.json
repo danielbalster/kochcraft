@@ -16,6 +16,12 @@
     "Gemüse",
     "Rauchig"
   ],
+  "relatedRecipeIds": [
+    "in-aloo-gobi",
+    "in-dal-tadka",
+    "in-kadai-gemuese",
+    "in-kadai-paneer"
+  ],
   "totalMinutes": 32,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
