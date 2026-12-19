@@ -386,6 +386,31 @@
             "crunch-sesam"
           ]
         }
+      },
+      {
+        "id": "bowl-rote-bete-mango",
+        "name": "Rote-Bete-Mango-Bowl",
+        "description": "Reis, Halloumi, geraspelte Rote Bete, Mango, Avocado und Sprossen mit Tahini und Sesam.",
+        "selection": {
+          "basis": [
+            "reis"
+          ],
+          "protein": [
+            "halloumi"
+          ],
+          "vegetables": [
+            "gemuese-rote-bete",
+            "gemuese-mango",
+            "gemuese-avocado",
+            "gemuese-sprossen"
+          ],
+          "sauce": [
+            "tahini"
+          ],
+          "crunch": [
+            "crunch-sesam"
+          ]
+        }
       }
     ],
     "slots": [
@@ -870,7 +895,8 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "catalogId": "avocado"
               }
             ],
             "tip": "Erst kurz vor dem Anrichten schneiden und mit Zitrone beträufeln."
@@ -907,7 +933,8 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "catalogId": "mais"
               }
             ]
           },
@@ -979,7 +1006,8 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "catalogId": "mango"
               }
             ]
           },
@@ -1015,6 +1043,63 @@
                 "mandatory": false,
                 "amount": 1,
                 "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "gemuese-rote-bete",
+            "name": "Frisch geraspelte Rote Bete",
+            "description": "Roh geraspelt für Farbe, Süße und Biss.",
+            "ingredients": [
+              {
+                "id": "gemuese-rote-bete",
+                "catalogId": "rote-bete",
+                "name": "Frisch geraspelte Rote Bete",
+                "mandatory": true,
+                "amount": 80,
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "gemuese-sprossen",
+            "name": "Sprossen",
+            "description": "Frischer Crunch mit feinem Eigengeschmack.",
+            "ingredients": [
+              {
+                "id": "gemuese-sprossen",
+                "catalogId": "sprossen",
+                "name": "Sprossen",
+                "mandatory": true,
+                "amount": 50,
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "gemuese-karamellisierte-zwiebeln",
+            "name": "Karamellisierte Zwiebeln",
+            "description": "Süßlich-würzige Röstnoten als Topping.",
+            "ingredients": [
+              {
+                "id": "gemuese-karamellisierte-zwiebeln",
+                "catalogId": "karamellisierte-zwiebeln",
+                "name": "Karamellisierte Zwiebeln",
+                "mandatory": true,
+                "amount": 40,
+                "unit": "g",
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,

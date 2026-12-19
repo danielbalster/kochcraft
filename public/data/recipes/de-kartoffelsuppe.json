@@ -1,0 +1,461 @@
+{
+  "id": "de-kartoffelsuppe",
+  "title": "Kartoffelsuppe mit Croutons",
+  "description": "Cremige Kartoffelsuppe mit Möhre, Sellerie und Muskat, serviert mit knusprigen Brotwürfeln und Petersilie.",
+  "images": [
+    "media/recipes/de-kartoffelsuppe.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Suppe",
+    "Winter",
+    "Klassiker"
+  ],
+  "totalMinutes": 54,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhre",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Sellerieknolle",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1.2,
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Getrockneter Majoran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "brot",
+      "name": "Weißbrot (altbacken)",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Scheiben",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Öl zum Rösten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 10,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 14
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kartoffeln",
+        "moehre",
+        "sellerie",
+        "zwiebel",
+        "knoblauch",
+        "butter",
+        "bruehe",
+        "sahne",
+        "muskat",
+        "majoran",
+        "brot",
+        "oel",
+        "salz",
+        "pfeffer",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "stabmixer",
+        "pfanne",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Kartoffeln, Möhre und Sellerie schälen und würfeln. Zwiebel und Knoblauch fein hacken. Brot in kleine Würfel schneiden. Petersilie grob hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "sellerie"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "brot"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen andünsten."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen andünsten",
+      "instruction": "Butter im Topf schmelzen. Zwiebel und Knoblauch 3 Minuten glasig dünsten, Kartoffeln, Möhre und Sellerie zugeben und 3 Minuten mitbraten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "sellerie"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aufgießen und köcheln."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Aufgießen und köcheln",
+      "instruction": "Gemüsebrühe angießen, Majoran zugeben und alles 20 Minuten zugedeckt köcheln lassen, bis das Gemüse weich ist.",
+      "durationMinutes": 24,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "majoran"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Suppe pürieren."
+    },
+    {
+      "id": "puerieren",
+      "phaseId": "fertig",
+      "title": "Suppe pürieren",
+      "instruction": "Suppe mit dem Stabmixer fein pürieren. Sahne einrühren und mit Muskatnuss, Salz und Pfeffer abschmecken. Bei Bedarf mit etwas Wasser verdünnen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "stabmixer"
+      ],
+      "ingredients": [
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Croutons rösten."
+    },
+    {
+      "id": "croutons",
+      "phaseId": "fertig",
+      "title": "Croutons rösten",
+      "instruction": "Öl in einer Pfanne erhitzen und die Brotwürfel bei mittlerer Hitze in 5 Minuten rundum goldbraun und knusprig rösten. Auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "brot"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Suppe in Schalen füllen, mit Croutons und Petersilie bestreuen und heiß servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

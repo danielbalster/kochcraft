@@ -1,0 +1,513 @@
+{
+  "id": "in-kadai-paneer",
+  "title": "Kadai Paneer",
+  "description": "Würziger Kadai Paneer mit Paprika, Zwiebeln, Tomaten und grob gestoßenen Gewürzen. Frischer Koriander und Ingwer geben dem Gericht viel Aroma.",
+  "images": [
+    "media/recipes/in-kadai-paneer.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Indisch",
+    "Kadai"
+  ],
+  "totalMinutes": 48,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "protein",
+      "catalogId": "paneer",
+      "name": "Paneer",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Ghee",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriandersamen",
+      "catalogId": "koriandersamen",
+      "name": "Koriandersamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver rosenscharf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garam",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilischote",
+      "catalogId": "chilischote",
+      "name": "Grüne Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 50,
+      "unit": "ml",
+      "alternatives": [
+        "Kokosmilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "moerser",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 16,
+      "durationMinutes": 28
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 44,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "protein",
+        "paprika",
+        "zwiebel",
+        "tomate",
+        "knoblauch",
+        "ingwer",
+        "butter",
+        "kreuzkuemmel",
+        "koriandersamen",
+        "paprikapulver",
+        "kurkuma",
+        "garam",
+        "chilischote",
+        "sahne",
+        "koriander",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "moerser",
+        "pfanne",
+        "herd",
+        "topf",
+        "sieb",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zwiebeln würfeln, Knoblauch und Ingwer hacken. Tomaten würfeln, Paprika in Streifen schneiden. Paneer in Würfel schneiden.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "moerser"
+      ],
+      "ingredients": [
+        {
+          "id": "protein"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "koriandersamen"
+        },
+        {
+          "id": "koriander"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gewürze stoßen."
+    },
+    {
+      "id": "gewuerze",
+      "phaseId": "vorbereiten",
+      "title": "Gewürze stoßen",
+      "instruction": "Koriandersamen im Mörser grob stoßen und mit Kreuzkümmel, Paprikapulver, Kurkuma und Garam Masala mischen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "moerser"
+      ],
+      "ingredients": [
+        {
+          "id": "koriandersamen"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "paprikapulver"
+        },
+        {
+          "id": "kurkuma"
+        },
+        {
+          "id": "garam"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen anbraten."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "garen",
+      "title": "Aromen anbraten",
+      "instruction": "Butter in einer großen Pfanne erhitzen. Zwiebeln 4 Minuten andünsten. Knoblauch, Ingwer, Chilischote und die gestoßenen Gewürze zugeben und 1 Minute rösten. Tomaten zugeben und 4 Minuten einkochen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "chilischote"
+        },
+        {
+          "id": "koriandersamen"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "paprikapulver"
+        },
+        {
+          "id": "kurkuma"
+        },
+        {
+          "id": "garam"
+        },
+        {
+          "id": "tomate"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Paneer goldbraun braten."
+    },
+    {
+      "id": "paneer-anbraten",
+      "phaseId": "garen",
+      "title": "Paneer goldbraun braten",
+      "instruction": "Paneerwürfel in einer Pfanne mit 1 EL Butter rundherum goldbraun anbraten und herausnehmen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "protein"
+        },
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Paprika und Paneer in der Sauce garen."
+    },
+    {
+      "id": "gemuese-garen",
+      "phaseId": "garen",
+      "title": "Paprika und Paneer in der Sauce garen",
+      "instruction": "Paprikastreifen in die Pfanne geben und 5 Minuten mitbraten. Paneer, Sahne falls verwendet und 80 ml Wasser zugeben und 5 Minuten sanft köcheln lassen. Mit Salz abschmecken.",
+      "durationMinutes": 11,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "protein"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz abschmecken, mit Koriander bestreut und mit Reis oder Naan servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

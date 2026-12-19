@@ -1,0 +1,261 @@
+{
+  "id": "de-mettigel",
+  "title": "Mettigel",
+  "description": "Der Party-Klassiker: gewürztes Mett, geformt zum Igel und mit Zwiebelstacheln gespickt. Gut gekühlt serviert, dazu passen Brötchen oder Baguette.",
+  "images": [
+    "media/recipes/de-mettigel.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Party",
+    "Klassiker",
+    "Mett"
+  ],
+  "totalMinutes": 46,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mett",
+      "catalogId": "mett",
+      "name": "Mett (Schweinehackfleisch)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Vegane Mett-Alternative (vegan)",
+        "Linsen-Mett (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "catalogId": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": false,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 16,
+      "durationMinutes": 30
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten und Geräte vor dem Verarbeiten gut kühlen und auf saubere Hände und Arbeitsfläche achten. Mett bis zum Servieren durchgehend kalt halten.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "mett",
+        "zwiebel",
+        "paprika",
+        "salz",
+        "pfeffer",
+        "schnittlauch",
+        "gurke"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "wuerzen",
+      "phaseId": "vorbereiten",
+      "title": "Mett würzen",
+      "instruction": "Mett in eine vorgekühlte Schüssel geben. Mit Paprikapulver, Salz und Pfeffer würzen und mit einer Gabel oder sauberen Händen kurz glatt kneten. Nur kurz arbeiten, damit das Mett nicht warm wird.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "equipmentState": "Kalt arbeiten",
+      "ingredients": [
+        {
+          "id": "mett"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Igel formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "vorbereiten",
+      "title": "Igel formen",
+      "instruction": "Mett auf einem Brett zu einem ovalen Igel mit zugespitzter Schnauze formen und die Oberfläche glatt streichen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schneidebrett",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "mett"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Zwiebelstacheln setzen."
+    },
+    {
+      "id": "stacheln",
+      "phaseId": "fertig",
+      "title": "Zwiebelstacheln setzen",
+      "instruction": "Zwiebeln schälen, halbieren und in feine Spalten schneiden. Die Zwiebelspalten als Stacheln dicht in den Rücken des Igels stecken. Augen und Nase aus kleinen Zwiebel- oder Gurkenstücken setzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "gurke"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kühlen und garnieren."
+    },
+    {
+      "id": "kuehlen",
+      "phaseId": "fertig",
+      "title": "Kühlen und garnieren",
+      "instruction": "Mettigel abgedeckt 20 Minuten kalt stellen. Vor dem Servieren mit Schnittlauchröllchen bestreuen und mit Brot oder Brötchen servieren.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "equipmentState": "Kühlschrank",
+      "ingredients": [
+        {
+          "id": "schnittlauch"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

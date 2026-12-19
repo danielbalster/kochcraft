@@ -1,0 +1,385 @@
+{
+  "id": "wk-amerikanisch-smash-burger",
+  "title": "Smash Burger",
+  "description": "Dünn gepresstes Rindfleisch-Patty mit krossen Rändern, geschmolzenem Cheddar, Burgersauce und Essiggurke im getoasteten Bun. Der Patty wird in der heißen Pfanne mit einem Pfannenwender flach gedrückt.",
+  "images": [
+    "media/recipes/wk-amerikanisch-smash-burger.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Fleisch",
+    "Amerikanisch",
+    "Burger",
+    "Rindfleisch",
+    "Streetfood"
+  ],
+  "totalMinutes": 23,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Rinderhackfleisch (20 % Fett)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Patty (vegan)",
+        "Bohnen-Patty (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "broetchen",
+      "name": "Burgerbrötchen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Cheddar (Scheiben)",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Scheiben",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salat",
+      "catalogId": "eisbergsalat",
+      "name": "Eisbergsalat",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "Kopf",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Essiggurken",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "burgersauce",
+      "name": "Burgersauce",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "alternatives": [
+        "Vegane Burgersauce"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Öl zum Braten",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 8,
+      "durationMinutes": 11
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 19,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "hackfleisch",
+        "broetchen",
+        "kaese",
+        "salat",
+        "tomate",
+        "zwiebel",
+        "gurke",
+        "burgersauce",
+        "butter",
+        "salz",
+        "pfeffer",
+        "oel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "schuessel",
+        "schoepfer",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Hackfleisch in 4 lockere Kugeln teilen und bis zum Braten kalt stellen. Salat, Tomaten, Zwiebel und Essiggurken in feine Scheiben schneiden. Brötchen halbieren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch"
+        },
+        {
+          "id": "salat"
+        },
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "gurke"
+        },
+        {
+          "id": "broetchen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Brötchen toasten."
+    },
+    {
+      "id": "buns",
+      "phaseId": "garen",
+      "title": "Brötchen toasten",
+      "instruction": "Butter in einer Pfanne bei mittlerer Hitze schmelzen und die Brötchenhälften mit der Schnittfläche nach unten 2 Minuten goldbraun toasten. Herausnehmen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "broetchen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Patties smashen und braten."
+    },
+    {
+      "id": "smash",
+      "phaseId": "garen",
+      "title": "Patties smashen und braten",
+      "instruction": "Öl in einer schweren Pfanne bei hoher Hitze erhitzen. Je 2 Fleischkugeln hineingeben und sofort mit einem Pfannenwender flach zu dünnen Patties drücken. Mit Salz und Pfeffer würzen und 2–3 Minuten kräftig anbraten, bis der Rand kross ist. Wenden, je eine Käsescheibe auflegen und 1–2 Minuten fertig braten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "hackfleisch"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "kaese"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Burger schichten und servieren."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "fertig",
+      "title": "Burger schichten und servieren",
+      "instruction": "Brötchenböden mit Burgersauce bestreichen. Salat, Tomate, Patty mit Käse, Zwiebel und Essiggurke schichten, Brötchendeckel daraufsetzen und sofort servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "burgersauce"
+        },
+        {
+          "id": "salat"
+        },
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "gurke"
+        },
+        {
+          "id": "broetchen"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

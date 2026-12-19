@@ -1,0 +1,464 @@
+{
+  "id": "wk-mexikanisch-enchiladas",
+  "title": "Enchiladas mit Bohnen",
+  "description": "Überbackene Enchiladas mit Bohnenfüllung und fruchtiger Tomatensauce mit Paprika, Kreuzkümmel und Käse. Aus dem Ofen direkt auf den Tisch.",
+  "images": [
+    "media/recipes/wk-mexikanisch-enchiladas.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Mexikanisch",
+    "Enchiladas",
+    "Ofen"
+  ],
+  "totalMinutes": 58,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tortillas",
+      "catalogId": "tortilla",
+      "name": "Weizentortillas",
+      "mandatory": true,
+      "amount": 8,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bohnen",
+      "name": "Kidneybohnen (Konserve)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Käse (gerieben)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mais",
+      "catalogId": "mais",
+      "name": "Maiskolben",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilipulver",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 19
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 29,
+      "durationMinutes": 26
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 55,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "tortillas",
+        "bohnen",
+        "kaese",
+        "passierte-tomaten",
+        "zwiebel",
+        "knoblauch",
+        "paprika",
+        "mais",
+        "kreuzkuemmel",
+        "paprikapulver",
+        "chilipulver",
+        "oel",
+        "koriander",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "pfanne",
+        "herd",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zwiebel und Knoblauch fein hacken. Paprika würfeln. Maiskörner falls verwendet lösen. Bohnen abgießen und abspülen. Käse reiben.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "mais"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "kaese"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tomatensauce kochen."
+    },
+    {
+      "id": "salsa",
+      "phaseId": "garen",
+      "title": "Tomatensauce kochen",
+      "instruction": "Öl in einem Topf erhitzen. Zwiebel und Knoblauch 3 Minuten andünsten. Passierte Tomaten, Kreuzkümmel, Räucherpaprika und Chilipulver zugeben. Sauce 8 Minuten bei mittlerer Hitze offen einkochen lassen und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 11,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "passierte-tomaten"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "paprikapulver"
+        },
+        {
+          "id": "chilipulver"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Bohnenfüllung anbraten."
+    },
+    {
+      "id": "fuellung",
+      "phaseId": "garen",
+      "title": "Bohnenfüllung anbraten",
+      "instruction": "Paprika und Mais in einer Pfanne 5 Minuten anbraten. Bohnen zugeben, leicht zerdrücken und mit etwas Salz und Pfeffer abschmecken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "mais"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Enchiladas füllen und rollen."
+    },
+    {
+      "id": "rollen",
+      "phaseId": "backen",
+      "title": "Enchiladas füllen und rollen",
+      "instruction": "Tortillas kurz erwärmen. Mit der Bohnenfüllung füllen, aufrollen und nebeneinander in eine leicht geölte Auflaufform legen. Tomatensauce darüber verteilen und mit Käse bestreuen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "tortillas"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "kaese"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Überbacken."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Überbacken",
+      "instruction": "Im vorgeheizten Backofen bei 200 °C 18 Minuten backen, bis die Enchiladas heiß sind und der Käse goldbraun geschmolzen ist.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "alertText": "Alles erledigt. Weiter mit: Servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Kurz abkühlen lassen, mit Koriander bestreuen und direkt aus der Form servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

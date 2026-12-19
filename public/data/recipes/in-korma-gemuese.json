@@ -1,0 +1,550 @@
+{
+  "id": "in-korma-gemuese",
+  "title": "Gemüse-Korma",
+  "description": "Cremiges Korma mit Blumenkohl, Kartoffeln, Möhren und Erbsen in einer milden Cashew-Joghurt-Sauce. Mit warmen Gewürzen und frischem Koriander.",
+  "images": [
+    "media/recipes/in-korma-gemuese.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Indisch",
+    "Korma"
+  ],
+  "totalMinutes": 47,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "blumenkohl",
+      "catalogId": "blumenkohl",
+      "name": "Blumenkohl",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Kopf",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffel",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "erbsen",
+      "catalogId": "erbsen-tiefkuehl",
+      "name": "Tiefkühlerbsen",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "cashew",
+      "catalogId": "cashewkerne",
+      "name": "Cashewkerne",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Ghee",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Kokosmilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garam",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Grüne Kardamomkapseln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Kapseln",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimtstange",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 17
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 17,
+      "durationMinutes": 27
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 44,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "blumenkohl",
+        "kartoffel",
+        "moehre",
+        "erbsen",
+        "cashew",
+        "joghurt",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "butter",
+        "sahne",
+        "garam",
+        "kurkuma",
+        "kreuzkuemmel",
+        "kardamom",
+        "zimt",
+        "chili",
+        "salz",
+        "koriander"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "sieb",
+        "mixer",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Blumenkohl in Röschen teilen, Kartoffeln und Möhren schälen und würfeln. Zwiebeln, Knoblauch und Ingwer hacken. Cashewkerne 10 Minuten in warmem Wasser einweichen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "blumenkohl"
+        },
+        {
+          "id": "kartoffel"
+        },
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "cashew"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Cashewpaste mixen."
+    },
+    {
+      "id": "cashewpaste",
+      "phaseId": "vorbereiten",
+      "title": "Cashewpaste mixen",
+      "instruction": "Eingeweichte Cashewkerne abgießen und mit etwa 80 ml Wasser fein pürieren. Joghurt glatt rühren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "mixer",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "cashew"
+        },
+        {
+          "id": "joghurt"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Blumenkohl und Kartoffeln vorgaren."
+    },
+    {
+      "id": "vorgaren",
+      "phaseId": "garen",
+      "title": "Blumenkohl und Kartoffeln vorgaren",
+      "instruction": "Blumenkohlröschen, Kartoffel- und Möhrenwürfel in einem Topf mit Salzwasser 6 Minuten bissfest garen und abgießen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "blumenkohl"
+        },
+        {
+          "id": "kartoffel"
+        },
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen anrösten."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "garen",
+      "title": "Aromen anrösten",
+      "instruction": "Butter in einem großen Topf schmelzen. Zwiebeln, Knoblauch und Ingwer 4 Minuten andünsten. Garam Masala, Kurkuma, Kreuzkümmel, Kardamom und Chilipulver zugeben und 1 Minute rösten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "garam"
+        },
+        {
+          "id": "kurkuma"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "kardamom"
+        },
+        {
+          "id": "chili"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse in der Korma-Sauce garen."
+    },
+    {
+      "id": "sauce",
+      "phaseId": "garen",
+      "title": "Gemüse in der Korma-Sauce garen",
+      "instruction": "Cashewpaste, 150 ml Wasser und das vorgegarte Gemüse zugeben. 8 Minuten bei mittlerer Hitze garen. Joghurt und Sahne falls verwendet bei kleiner Hitze einrühren, Erbsen zugeben und 4 Minuten mitgaren. Mit Salz abschmecken.",
+      "durationMinutes": 13,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis kleine Hitze",
+      "ingredients": [
+        {
+          "id": "cashew"
+        },
+        {
+          "id": "blumenkohl"
+        },
+        {
+          "id": "kartoffel"
+        },
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "erbsen"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz abschmecken, mit Koriander bestreut und mit Reis oder Naan servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

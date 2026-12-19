@@ -72,6 +72,19 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - Unused accessories, redundant appliance duplicates and variant appliances without a matching step variant are omitted; equipment referenced in steps or preparation is declared on the recipe.
 - Recipe validation tests verify that every referenced catalog id exists in the seed database.
 
+### Everyday dishes, soups and curries
+
+- The collection includes Smash Burger, American Pancakes, homemade Weizentortillas, Quesadillas with cheese and vegetables or chicken, vegetable Burritos, bean Enchiladas, `Fenchel mit Red Snapper`, Mettigel, Heringssalat with red beet, Matjessalat, and a vegetarian lasagne with a Schwarzbrot ragù.
+- German soups and stews cover Erbsen-, Linsen-, Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf alongside Gemüseeintopf.
+- The Indian section provides Dal Makhani, Palak, Tikka Masala, Korma and Kadai dishes with paneer, chicken, fish, lamb or vegetable options.
+- A Couscous-Salat compiler offers roher roter Paprika or gegrillte Zucchini, Rucola, an Essig-Dressing and Feta from sheep or goat milk.
+- Every new recipe ships with a pixel-art preview image generated incrementally by the `pixel-previews` script.
+
+### Additional cuisine dishes and bowl ingredients
+
+- The ingredient database adds Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln.
+- The Bowl and Salat compilers offer frisch geraspelte Rote Bete, Mango, Avocado, Sprossen, karamellisierte Zwiebeln and Mais as vegetable options.
+
 ### Additional cuisines and ingredient varieties
 
 - `Afrikanische Küche`, `Arabische Küche` and `Südostasiatische Küche` each provide at least 20 recipes with a vegetarian share of about three quarters and a fish or meat share of about one quarter.

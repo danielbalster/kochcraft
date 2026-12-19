@@ -1,0 +1,322 @@
+{
+  "id": "de-matjessalat",
+  "title": "Matjessalat mit Apfel und Zwiebel",
+  "description": "Cremiger Matjessalat mit Apfel, Zwiebeln und Gewürzgurke. Nach kurzem Durchziehen schmeckt er besonders gut auf Schwarzbrot.",
+  "images": [
+    "media/recipes/de-matjessalat.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fisch",
+    "Salat",
+    "Norddeutsch",
+    "Matjes"
+  ],
+  "totalMinutes": 32,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "matjes",
+      "catalogId": "matjes",
+      "name": "Matjesfilets",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)",
+        "Avocado (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "apfel",
+      "name": "Säuerlicher Apfel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "brot",
+      "catalogId": "schwarzbrot",
+      "name": "Schwarzbrot",
+      "mandatory": false,
+      "amount": 4,
+      "unit": "Scheiben",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 14
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 14,
+      "durationMinutes": 18
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "matjes",
+        "apfel",
+        "zwiebel",
+        "gurke",
+        "joghurt",
+        "senf",
+        "essig",
+        "dill",
+        "salz",
+        "pfeffer",
+        "brot"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Matjesfilets abtropfen lassen, auf Gräten prüfen und in mundgerechte Stücke schneiden. Apfel und Gewürzgurken würfeln, Zwiebel fein hacken. Dill fein schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "matjes"
+        },
+        {
+          "id": "apfel"
+        },
+        {
+          "id": "gurke"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "dill"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Dressing anrühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "vorbereiten",
+      "title": "Dressing anrühren",
+      "instruction": "Joghurt mit Senf und Essig glatt rühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "joghurt"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat mischen und durchziehen lassen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Salat mischen und durchziehen lassen",
+      "instruction": "Matjes, Apfel, Gurken und Zwiebel mit dem Dressing vorsichtig mischen. Abgedeckt 15 Minuten im Kühlschrank durchziehen lassen, mit Dill bestreuen und mit Schwarzbrot servieren.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "equipmentState": "Kühlschrank",
+      "ingredients": [
+        {
+          "id": "matjes"
+        },
+        {
+          "id": "apfel"
+        },
+        {
+          "id": "gurke"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "dill"
+        },
+        {
+          "id": "brot"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

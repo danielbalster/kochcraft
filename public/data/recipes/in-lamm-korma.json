@@ -1,0 +1,561 @@
+{
+  "id": "in-lamm-korma",
+  "title": "Lamm Korma",
+  "description": "Aromatisches Lamm Korma mit Cashewkernen, Joghurt und warmen Gewürzen. Langsames Schmoren macht das Fleisch besonders zart.",
+  "images": [
+    "media/recipes/in-lamm-korma.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Indisch",
+    "Korma"
+  ],
+  "totalMinutes": 54,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "protein",
+      "name": "Lammfleisch (Gulasch)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Blumenkohl (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "cashew",
+      "catalogId": "cashewkerne",
+      "name": "Cashewkerne",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Ghee",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomate",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Kokosmilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garam",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Grüne Kardamomkapseln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Kapseln",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimtstange",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "nelken",
+      "catalogId": "nelken",
+      "name": "Gewürznelken",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Blatt",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 17
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 17,
+      "durationMinutes": 28
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 45,
+      "durationMinutes": 9
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "protein",
+        "cashew",
+        "joghurt",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "butter",
+        "tomate",
+        "sahne",
+        "garam",
+        "kurkuma",
+        "kreuzkuemmel",
+        "kardamom",
+        "zimt",
+        "nelken",
+        "lorbeer",
+        "chili",
+        "salz",
+        "koriander"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "pfanne",
+        "herd",
+        "mixer",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zwiebeln und Knoblauch fein hacken, Ingwer reiben. Cashewkerne 10 Minuten in warmem Wasser einweichen. Tomate würfeln. Gewürze bereitstellen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "cashew"
+        },
+        {
+          "id": "kardamom"
+        },
+        {
+          "id": "zimt"
+        },
+        {
+          "id": "nelken"
+        },
+        {
+          "id": "lorbeer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Cashewpaste mixen."
+    },
+    {
+      "id": "cashewpaste",
+      "phaseId": "vorbereiten",
+      "title": "Cashewpaste mixen",
+      "instruction": "Eingeweichte Cashewkerne abgießen und mit etwa 80 ml Wasser fein pürieren. Joghurt glatt rühren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "mixer",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "cashew"
+        },
+        {
+          "id": "joghurt"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen anrösten."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "garen",
+      "title": "Aromen anrösten",
+      "instruction": "Butter in einem Topf bei mittlerer Hitze schmelzen. Zwiebeln, Knoblauch und Ingwer 4 Minuten andünsten. Garam Masala, Kurkuma, Kreuzkümmel, Kardamom, Zimt, Nelken, Lorbeerblatt und Chilipulver zugeben und 1 Minute rösten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "ingwer"
+        },
+        {
+          "id": "garam"
+        },
+        {
+          "id": "kurkuma"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "kardamom"
+        },
+        {
+          "id": "zimt"
+        },
+        {
+          "id": "nelken"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "chili"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Korma-Sauce köcheln."
+    },
+    {
+      "id": "sauce",
+      "phaseId": "garen",
+      "title": "Korma-Sauce köcheln",
+      "instruction": "Tomate, Cashewpaste und 150 ml Wasser zugeben und 8 Minuten köcheln lassen. Joghurt bei kleiner Hitze unterrühren und weitere 5 Minuten sanft köcheln lassen, bis die Sauce cremig ist. Sahne einrühren und mit Salz abschmecken.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, gelegentlich rühren",
+      "ingredients": [
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "cashew"
+        },
+        {
+          "id": "joghurt"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Lamm anbraten."
+    },
+    {
+      "id": "protein-anbraten",
+      "phaseId": "garen",
+      "title": "Lamm anbraten",
+      "instruction": "Lammfleisch in mundgerechte Stücke schneiden und trocken tupfen. In einer Pfanne mit etwas Butter bei hoher Hitze 6 Minuten rundherum kräftig anbraten und herausnehmen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "messer",
+        "schneidebrett"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "protein"
+        },
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Protein in Sauce garen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Protein in Sauce garen",
+      "instruction": "Lammfleisch zurück in die Sauce geben und bei kleiner Hitze 8 Minuten sanft garen. Mit Salz abschmecken, mit Koriander bestreut servieren.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "protein"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

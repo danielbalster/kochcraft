@@ -1,0 +1,400 @@
+{
+  "id": "de-heringssalat",
+  "title": "Heringssalat mit roter Bete",
+  "description": "Herzhafter Heringssalat mit roter Bete, Kartoffeln, Gewürzgurken und Zwiebeln. Die rote Bete färbt den Salat kräftig und gibt ihm eine feine Süße.",
+  "images": [
+    "media/recipes/de-heringssalat.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fisch",
+    "Salat",
+    "Brotzeit",
+    "Heringssalat"
+  ],
+  "totalMinutes": 46,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hering",
+      "catalogId": "hering",
+      "name": "Heringsfilets (in Lake)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)",
+        "Kichererbsen (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rote-bete",
+      "catalogId": "rote-bete",
+      "name": "Rote Bete (gekocht)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "apfel",
+      "name": "Säuerlicher Apfel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Joghurt (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "catalogId": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 0,
+      "durationMinutes": 14
+    },
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 14,
+      "durationMinutes": 14
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 28,
+      "durationMinutes": 18
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "hering",
+        "rote-bete",
+        "kartoffeln",
+        "zwiebel",
+        "gurke",
+        "apfel",
+        "mayonnaise",
+        "essig",
+        "senf",
+        "oel",
+        "salz",
+        "pfeffer",
+        "schnittlauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "schuessel",
+        "messbecher",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln",
+      "phaseId": "kochen",
+      "title": "Kartoffeln garen",
+      "instruction": "Kartoffeln schälen, in Würfel schneiden und in Salzwasser 12 Minuten weich kochen. Abgießen und auskühlen lassen.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Zutaten vorbereiten."
+    },
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Heringsfilets abtropfen und in mundgerechte Stücke schneiden. Rote Bete, Gewürzgurken und Apfel würfeln. Zwiebel fein hacken. Schnittlauch in Röllchen schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "hering"
+        },
+        {
+          "id": "rote-bete"
+        },
+        {
+          "id": "gurke"
+        },
+        {
+          "id": "apfel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "schnittlauch"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Dressing anrühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "vorbereiten",
+      "title": "Dressing anrühren",
+      "instruction": "Mayonnaise, Essig, Senf und Olivenöl in einer Schüssel glatt rühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "mayonnaise"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "oel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat mischen und ziehen lassen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Salat mischen und ziehen lassen",
+      "instruction": "Alle vorbereiteten Zutaten mit dem Dressing vorsichtig mischen. Abgedeckt 15 Minuten durchziehen lassen, nochmals abschmecken und mit Schnittlauch bestreut servieren.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hering"
+        },
+        {
+          "id": "rote-bete"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "gurke"
+        },
+        {
+          "id": "apfel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "schnittlauch"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "id": "wk-mexikanisch-quesadillas",
+  "title": "Quesadillas mit Käse und Gemüse",
+  "description": "Knusprige Quesadillas mit geschmolzenem Käse, Paprika, Mais und Bohnen. In der Pfanne goldbraun gebacken und mit Limette und Koriander serviert.",
+  "images": [
+    "media/recipes/wk-mexikanisch-quesadillas.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Mexikanisch",
+    "Quesadilla",
+    "Käse"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tortillas",
+      "catalogId": "tortilla",
+      "name": "Weizentortillas",
+      "mandatory": true,
+      "amount": 8,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Gouda oder Cheddar (gerieben)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bohnen",
+      "name": "Kidneybohnen (Konserve)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mais",
+      "catalogId": "mais",
+      "name": "Maiskolben",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 16,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 36,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "tortillas",
+        "kaese",
+        "bohnen",
+        "paprika",
+        "mais",
+        "zwiebel",
+        "knoblauch",
+        "kreuzkuemmel",
+        "paprikapulver",
+        "oel",
+        "limette",
+        "koriander",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "pfanne",
+        "herd",
+        "schoepfer",
+        "zitruspresse",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zwiebel und Knoblauch fein hacken. Paprika in feine Streifen schneiden. Maiskörner vom Kolben lösen. Bohnen abgießen und abspülen. Käse reiben.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "mais"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "kaese"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Füllung anbraten."
+    },
+    {
+      "id": "fuellung",
+      "phaseId": "garen",
+      "title": "Füllung anbraten",
+      "instruction": "Öl in einer Pfanne erhitzen. Zwiebel und Knoblauch 2 Minuten andünsten. Paprika, Mais und Bohnen zugeben, mit Kreuzkümmel, Räucherpaprika, Salz und Pfeffer würzen und 5 Minuten unter Rühren anbraten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "mais"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "paprikapulver"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Quesadillas belegen."
+    },
+    {
+      "id": "belegen",
+      "phaseId": "vorbereiten",
+      "title": "Quesadillas belegen",
+      "instruction": "Die Hälfte jeder Tortilla mit etwas Käse, der Gemüse-Bohnen-Füllung und restlichem Käse belegen. Andere Hälfte darüberklappen und leicht andrücken.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "tortillas"
+        },
+        {
+          "id": "kaese"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "mais"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Goldbraun ausbacken."
+    },
+    {
+      "id": "backen",
+      "phaseId": "garen",
+      "title": "Goldbraun ausbacken",
+      "instruction": "Quesadillas in der trockenen Pfanne bei mittlerer Hitze je Seite 3–4 Minuten backen, bis sie goldbraun sind und der Käse geschmolzen ist. Warm halten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Mittlere Hitze, ohne Fett",
+      "alertText": "Alles erledigt. Weiter mit: Schneiden und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Schneiden und servieren",
+      "instruction": "Quesadillas in Drittel oder Hälften schneiden, mit Limettenspalten und Koriander bestreut servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "limette"
+        },
+        {
+          "id": "koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

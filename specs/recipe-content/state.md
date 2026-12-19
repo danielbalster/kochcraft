@@ -12,7 +12,9 @@ Approval: pending user approval
 - Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping and baking.
 - Equipment catalog uses generic names and covers air fryer, kitchen machine with cooking function, steamer, sous-vide and plancha.
 - Existing Food Compiler recipes are extended with cuisine-specific options and presets; the bread compiler is added.
-- Recipe illustrations are generated as SVG placeholders under `public/media/recipes/`.
+- Recipe illustrations are pixel-art previews under `public/media/recipes/`, generated incrementally with the `pixel-previews` script.
+- The collection includes Smash Burger, American Pancakes, homemade Weizentortillas, Quesadillas, Burritos, Enchiladas, `Fenchel mit Red Snapper`, Mettigel, Heringssalat, Matjessalat, a vegetarian Schwarzbrot-Lasagne, Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf, a Couscous-Salat compiler, and Korma, Kadai and Palak variants with paneer, chicken, fish, lamb or Tofu/Gemüse.
+- The ingredient database adds Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln; the Bowl and Salat compilers expose geraspelte Rote Bete, Mango, Avocado, Sprossen, karamellisierte Zwiebeln and Mais.
 - Tests validate all recipes, category counts and diet mix, alternatives, brand neutrality, pizza dough steps and the bread compiler.
 - The ingredient database covers vegetarian base ingredients in detail (chili, paprika grades, onions and alliums, grains, potato types, feta varieties, peppers, herbs, spices and mushrooms) with German usage guidance; equipment adds electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill.
 - A vegetarian Kimchi recipe with ingredients, equipment, step timing and illustration is included.

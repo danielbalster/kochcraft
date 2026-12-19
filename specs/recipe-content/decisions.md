@@ -71,3 +71,11 @@ Status: Accepted
 Decision: Add the categories `Afrikanische Küche`, `Arabische Küche`, `Südostasiatische Küche` (20 recipes each with a 3/4 vegetarian share) and `Weltklassiker` (10 recipes with an 8/2 vegetarian to fish or meat split). Expand the ingredient database with additional pepper, lentil, salad and vegetable varieties that are available in Germany, and require every ingredient in the seed database to be used in at least one recipe or compiler option.
 
 Consequences: The catalog offers four additional browsable sections with varied dishes; ingredient entries stay practical for German shopping and no seed ingredient remains unused. The recipe content test checks category counts, the world classics minimum and full ingredient usage.
+
+## D-010: Everyday dishes, Indian variants and bowl/salad ingredients
+
+Status: Accepted
+
+Decision: Extend the catalog with German soups and stews, party classics, Smash Burger, pancakes, Mexican tortilla dishes, `Fenchel mit Red Snapper`, vegetarian Schwarzbrot-Lasagne, Korma/Kadai/Palak variants with paneer, chicken, fish, lamb or vegetables, and a Couscous-Salat Food Compiler. Add matching seed ingredients for paneer, fish, meat, bread, tortillas and bowl/salad toppings; offer freshly grated Rote Bete, Mango, Sprossen, karamellisierte Zwiebeln and Mais in the Bowl and Salat compilers.
+
+Consequences: Every new recipe has a food-compiler-compatible structure, dietary flags, alternatives for animal proteins and an incrementally generated pixel-art preview. The extra compiler recipe raises the tested compiler count to ten and all cuisines retain their vegetarian balance.

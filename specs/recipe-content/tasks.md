@@ -26,3 +26,10 @@
 - [x] Expand the ingredient database with additional German-available pepper, lentil, salad and vegetable varieties.
 - [x] Use every seed ingredient in at least one recipe or compiler option and enforce this with a content test.
 - [x] Add category filters and recipe content for the new cuisines and verify tests, type check and build.
+- [x] Add Smash Burger, Pancakes, Tortillas, Quesadillas, Burritos, Enchiladas, Fenchel mit Red Snapper, Mettigel, Heringssalat, Matjessalat and Schwarzbrot-Lasagne.
+- [x] Add Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf as German soups and stews.
+- [x] Add a Couscous-Salat Food Compiler with Paprika/Zucchini and Schafs-/Ziegenfeta options.
+- [x] Add Paneer-, Chicken-, Lamm- and Fisch-Varianten für Korma und Kadai sowie Palak Tofu und Gemüse-Korma.
+- [x] Expand the ingredient database with Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln.
+- [x] Add frisch geraspelte Rote Bete, Mango, Sprossen, karamellisierte Zwiebeln and Mais to the Bowl and Salat compilers.
+- [x] Generate pixel-art preview images for all new recipes with the pixel-previews script and verify tests, type check and build.

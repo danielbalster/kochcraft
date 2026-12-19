@@ -1,0 +1,472 @@
+{
+  "id": "it-lasagne-schwarzbrot",
+  "title": "Lasagne mit Schwarzbrotragù",
+  "description": "Vegetarische Lasagne mit herzhaftem Ragù aus Schwarzbrot, Möhren, Sellerie und Tomaten, geschichtet mit Béchamel und Käse. Das Schwarzbrot macht die Sauce sämig und gibt ihr eine nussige Note.",
+  "images": [
+    "media/recipes/it-lasagne-schwarzbrot.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Ofen",
+    "Lasagne"
+  ],
+  "totalMinutes": 85,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lasagneplatten",
+      "name": "Lasagneplatten",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schwarzbrot",
+      "catalogId": "schwarzbrot",
+      "name": "Schwarzbrot (altbacken)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-stange",
+      "name": "Selleriestangen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stangen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bechamel",
+      "subRecipeId": "basis-bechamel",
+      "name": "Béchamel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Rezept",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mozzarella",
+      "catalogId": "kaese",
+      "name": "Mozzarella (gerieben)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "parmesan",
+      "catalogId": "parmesan",
+      "name": "Parmesan",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "oregano",
+      "catalogId": "oregano",
+      "name": "Oregano",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "basilikum",
+      "catalogId": "basilikum",
+      "name": "Basilikum",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 22
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 22,
+      "durationMinutes": 28
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 50,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 80,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "lasagneplatten",
+        "schwarzbrot",
+        "tomate",
+        "moehre",
+        "sellerie",
+        "zwiebel",
+        "knoblauch",
+        "oel",
+        "bechamel",
+        "mozzarella",
+        "parmesan",
+        "oregano",
+        "basilikum",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "backofen",
+        "backblech",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Möhren, Sellerie und Zwiebel fein würfeln, Knoblauch hacken. Schwarzbrot in kleine Würfel schneiden. Käse reiben. Basilikum waschen und zupfen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "sellerie"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "schwarzbrot"
+        },
+        {
+          "id": "mozzarella"
+        },
+        {
+          "id": "parmesan"
+        },
+        {
+          "id": "basilikum"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Schwarzbrot rösten."
+    },
+    {
+      "id": "brot",
+      "phaseId": "garen",
+      "title": "Schwarzbrot rösten",
+      "instruction": "Olivenöl in einem Topf erhitzen. Schwarzbrotwürfel darin bei mittlerer Hitze 5 Minuten rösten, bis sie aromatisch duften und leicht gebräunt sind.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "schwarzbrot"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Schwarzbrotragù kochen."
+    },
+    {
+      "id": "ragu",
+      "phaseId": "garen",
+      "title": "Schwarzbrotragù kochen",
+      "instruction": "Zwiebel, Knoblauch, Möhren und Sellerie zugeben und 5 Minuten andünsten. Passierte Tomaten angießen, Oregano und 100 ml Wasser einrühren und 15 Minuten bei kleiner Hitze köcheln lassen, bis das Brot weich ist und die Sauce sämig wird. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "sellerie"
+        },
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "oregano"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Lasagne schichten."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "vorbereiten",
+      "title": "Lasagne schichten",
+      "instruction": "In eine Auflaufform etwas Ragù geben. Abwechselnd Lasagneplatten, Ragù, Béchamel und Käse schichten, mit Béchamel und Käse abschließen. Zwischen den Schichten etwas Basilikum verteilen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backblech",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "lasagneplatten"
+        },
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "bechamel"
+        },
+        {
+          "id": "mozzarella"
+        },
+        {
+          "id": "parmesan"
+        },
+        {
+          "id": "basilikum"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Im Ofen backen."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Lasagne im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze 30 Minuten backen, bis die Nudelplatten weich sind und die Oberfläche goldbraun ist. Bei Bedarf in den letzten 5 Minuten auf Grillfunktion schalten.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "alertText": "Alles erledigt. Weiter mit: Ruhen lassen und servieren."
+    },
+    {
+      "id": "ruhen",
+      "phaseId": "fertig",
+      "title": "Ruhen lassen und servieren",
+      "instruction": "Lasagne 5 Minuten stehen lassen, damit sie beim Portionieren nicht zerfällt. Mit Basilikum bestreut servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "basilikum"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

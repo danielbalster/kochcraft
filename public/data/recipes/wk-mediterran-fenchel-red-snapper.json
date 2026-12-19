@@ -1,0 +1,403 @@
+{
+  "id": "wk-mediterran-fenchel-red-snapper",
+  "title": "Fenchel mit Red Snapper",
+  "description": "Gebratenes Red-Snapper-Filet auf geschmortem Fenchel mit Tomaten, Knoblauch und Zitrone. Ein helles, mediterranes Gericht mit feiner Anisnote.",
+  "images": [
+    "media/recipes/wk-mediterran-fenchel-red-snapper.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Fisch",
+    "Mediterran",
+    "Fenchel",
+    "Red Snapper"
+  ],
+  "totalMinutes": 37,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "red-snapper",
+      "catalogId": "red-snapper",
+      "name": "Red Snapper Filet (Fisch)",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Filets",
+      "alternatives": [
+        "Tofu-Steaks (vegan)",
+        "Kabeljaufilet (Fisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "fenchel",
+      "catalogId": "fenchelknolle",
+      "name": "Fenchelknollen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Knollen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schalotte",
+      "catalogId": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oliven",
+      "name": "Grüne Oliven",
+      "mandatory": false,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 23
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 33,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "red-snapper",
+        "fenchel",
+        "tomate",
+        "schalotte",
+        "knoblauch",
+        "olivenoel",
+        "zitrone",
+        "thymian",
+        "petersilie",
+        "butter",
+        "oliven",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "zitruspresse",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Fenchel waschen, halbieren, Strunk entfernen und in dünne Spalten schneiden. Tomaten würfeln, Schalotten und Knoblauch fein hacken. Zitrone in Spalten schneiden. Fischfilets trocken tupfen und leicht salzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "fenchel"
+        },
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "schalotte"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "red-snapper"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Fenchel schmoren."
+    },
+    {
+      "id": "fenchel",
+      "phaseId": "garen",
+      "title": "Fenchel schmoren",
+      "instruction": "Olivenöl in einer großen Pfanne erhitzen. Fenchelspalten 6 Minuten von beiden Seiten goldbraun anbraten. Schalotten, Knoblauch, Tomaten, Thymian und Oliven zugeben und 8 Minuten bei mittlerer Hitze schmoren, bis der Fenchel weich ist.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "fenchel"
+        },
+        {
+          "id": "schalotte"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "tomate"
+        },
+        {
+          "id": "thymian"
+        },
+        {
+          "id": "oliven"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Red Snapper braten."
+    },
+    {
+      "id": "fisch",
+      "phaseId": "garen",
+      "title": "Red Snapper braten",
+      "instruction": "Fischfilets in einer zweiten Pfanne mit etwas Öl bei mittlerer bis hoher Hitze je nach Dicke 3–4 Minuten pro Seite goldbraun braten. Gegen Ende Butter und einen Spritzer Zitronensaft zugeben und die Filets damit übergießen.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "zitruspresse"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "red-snapper"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten und servieren."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Geschmorten Fenchel auf Tellern verteilen, Fischfilets daraufsetzen. Mit dem Pfannensaft beträufeln, mit Petersilie bestreuen und mit Zitronenspalten servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

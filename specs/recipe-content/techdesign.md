@@ -26,7 +26,7 @@
 
 - Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote and Sushi gain additional slot options, presets and replacement alternatives.
 - `brot-backen` adds slots for flour, leavening, additions and shape; shape options omit the base shaping step and contribute their own shaping step.
-- Compiler validation runs for all eight compiler recipes and compilation is tested with default selections.
+- Compiler validation runs for all ten compiler recipes and compilation is tested with default selections.
 
 ## Verification
 
@@ -61,5 +61,12 @@
 - `recipeCategories` in `src/lib/recipes.ts` adds `african`, `arabic`, `southeast-asian` and `world` entries with their German tags and descriptions.
 - `public/data/editor/ingredients.json` adds 70 entries across `Gewürze & Würzmittel`, `Hülsenfrüchte & Vorrat`, `Salat & Blattgemüse`, `Gemüse`, `Konserven & Vorrat`, `Getreide & Backzutaten` and `Kräuter`, including new pepper, lentil, salad and vegetable varieties with German usage notes.
 - `public/data/editor/version.json` advances the seed version so editor databases merge the new ingredient entries.
-- New recipes carry matching `catalogId` references, replacement alternatives for fish and meat ingredients and generated SVG illustrations under `public/media/recipes/`.
-- `tests/recipeContent.test.ts` requires 20 recipes for each regional category, 10 for `Weltklassiker`, the 3/4 vegetarian and 1/4 fish or meat balance, and verifies that every seed ingredient is referenced by at least one recipe.
+- New recipes carry matching `catalogId` references, replacement alternatives for fish and meat ingredients and generated pixel-art previews under `public/media/recipes/`.
+- `tests/recipeContent.test.ts` requires at least 20 recipes for each regional category and the 3/4 vegetarian and 1/4 fish or meat balance, and verifies that every seed ingredient is referenced by at least one recipe.
+
+## Everyday Dishes, Indian Variants and Bowl Ingredients
+
+- `public/data/recipes/` adds German soups and stews (`de-moehreneintopf`, `de-kartoffelsuppe`, `de-gruenkohleintopf`, `de-wirsingeintopf`), `de-mettigel`, `de-heringssalat`, `de-matjessalat`, world classics and Mexican dishes (`wk-amerikanisch-smash-burger`, `wk-amerikanisch-pancakes`, `wk-mexikanisch-tortillas`, `wk-mexikanisch-quesadillas`, `wk-mexikanisch-quesadillas-haehnchen`, `wk-mexikanisch-burritos`, `wk-mexikanisch-enchiladas`, `wk-mediterran-fenchel-red-snapper`), `it-lasagne-schwarzbrot`, Indian Korma/Kadai/Palak variants and the `couscous-salat` Food Compiler.
+- `public/data/editor/ingredients.json` adds Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln with dietary flags and German usage notes; `public/data/editor/version.json` advances the seed version.
+- `bowl.json` and `salad.json` extend their vegetable slots and presets with geraspelte Rote Bete, Mango, Avocado, Sprossen, karamellisierte Zwiebeln and Mais; compiler option ingredients reference the new catalog entries.
+- New recipe illustrations are generated incrementally via `npm run pixel-previews -- --only <ids>` and stored as pixel-art PNGs.

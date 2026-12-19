@@ -1,0 +1,353 @@
+{
+  "id": "wk-amerikanisch-pancakes",
+  "title": "Amerikanische Pancakes",
+  "description": "Fluffige amerikanische Pfannkuchen mit Backpulver, Milch und Butter. Gestapelt mit Ahornsirup und Beeren serviert.",
+  "images": [
+    "media/recipes/wk-amerikanisch-pancakes.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Amerikanisch",
+    "Frühstück",
+    "Süß",
+    "Backen"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Geschmolzene Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "beeren",
+      "name": "Beeren (frisch oder tiefgekühlt)",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ahornsirup",
+      "name": "Ahornsirup",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "alternatives": [
+        "Honig"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Öl zum Ausbacken",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 13
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 13,
+      "durationMinutes": 18
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 31,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten abwiegen und bereitstellen. Butter langsam schmelzen und etwas abkühlen lassen, damit die Eier nicht stocken.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "mehl",
+        "backpulver",
+        "zucker",
+        "salz",
+        "milch",
+        "eier",
+        "butter",
+        "beeren",
+        "ahornsirup",
+        "oel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel",
+        "pfanne",
+        "herd",
+        "schneidebrett",
+        "schoepfer",
+        "messbecher",
+        "messer",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig",
+      "phaseId": "vorbereiten",
+      "title": "Teig anrühren",
+      "instruction": "Mehl, Backpulver, Zucker und Salz in einer Schüssel mischen. Milch, Eier und geschmolzene Butter zugeben und mit dem Schneebesen nur so lange verrühren, bis keine trockenen Mehlreste mehr sichtbar sind. Teig nicht überrühren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "backpulver"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Teig quellen lassen."
+    },
+    {
+      "id": "quellen",
+      "phaseId": "vorbereiten",
+      "title": "Teig quellen lassen",
+      "instruction": "Teig 5 Minuten ruhen lassen, damit das Backpulver reagiert und der Teig etwas andickt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "nextHint": "Währenddessen die Pfanne erhitzen.",
+      "alertText": "Alles erledigt. Weiter mit: Pfanne erhitzen."
+    },
+    {
+      "id": "erhitzen",
+      "phaseId": "garen",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne bei mittlerer Hitze erhitzen und mit etwas Öl dünn ausstreichen. Ein Tropfen Wasser sollte auf der Pfanne sofort zischen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Pancakes ausbacken."
+    },
+    {
+      "id": "ausbacken",
+      "phaseId": "garen",
+      "title": "Pancakes ausbacken",
+      "instruction": "Je etwa 1 Kelle Teig in die Pfanne geben und 2–3 Minuten backen, bis sich kleine Bläschen auf der Oberfläche bilden. Wenden und 1–2 Minuten goldbraun fertig backen. Warm halten und restlichen Teig ebenso ausbacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Stapeln und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Stapeln und servieren",
+      "instruction": "Pancakes auf Teller stapeln, mit Beeren bestreuen und mit Ahornsirup beträufeln. Warm servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "beeren"
+        },
+        {
+          "id": "ahornsirup"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

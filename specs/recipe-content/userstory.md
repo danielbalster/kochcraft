@@ -54,7 +54,18 @@ Acceptance criteria:
 - The equipment catalog lists the requested preparation appliances.
 - The vegetarian Kimchi recipe provides ingredients, equipment, steps and an illustration.
 
-## US-7: Cook African, Arabic, Southeast Asian and world classic dishes
+## US-7: Cook everyday dishes, soups and Indian curries
+
+As a home cook, I want everyday meals, German soups and stews, Mexican tortilla dishes and Indian curries with varied proteins, so that I can cover weekdays and spontaneous cravings from one catalog.
+
+Acceptance criteria:
+- Smash Burger, Pancakes, Weizentortillas, Quesadillas, Burritos, Enchiladas, Mettigel, Heringssalat, Matjessalat, Fenchel mit Red Snapper and Schwarzbrot-Lasagne are available with images.
+- Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf complement Erbsen- and Linsensuppe.
+- Korma and Kadai dishes offer paneer, chicken, fish, lamb or vegetable options; Dal Makhani, Palak and Tikka Masala cover further variants.
+- The Couscous-Salat compiler lets me choose roher roter Paprika or gegrillte Zucchini and Schafs- or Ziegenfeta.
+- Bowl and Salat compilers offer geraspelte Rote Bete, Mango, Avocado, Sprossen, karamellisierte Zwiebeln and Mais.
+
+## US-8: Cook African, Arabic, Southeast Asian and world classic dishes
 
 As a home cook, I want additional regional cuisines and world classics with ingredients I can buy in Germany, so that I can discover varied dishes and shop for them locally.
 

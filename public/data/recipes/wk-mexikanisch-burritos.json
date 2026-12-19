@@ -1,0 +1,483 @@
+{
+  "id": "wk-mexikanisch-burritos",
+  "title": "Gemüse-Burritos",
+  "description": "Gefüllte Weizentortillas mit würzigem Bohnen-Reis-Gemüse, Avocado und Käse. Zum Servieren werden die Burritos in der Pfanne rundum goldbraun geröstet.",
+  "images": [
+    "media/recipes/wk-mexikanisch-burritos.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Mexikanisch",
+    "Burrito",
+    "Bohnen"
+  ],
+  "totalMinutes": 46,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tortillas",
+      "catalogId": "tortilla",
+      "name": "Große Weizentortillas",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis",
+      "name": "Langkornreis",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bohnen",
+      "name": "Kidneybohnen (Konserve)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mais",
+      "catalogId": "mais",
+      "name": "Maiskolben",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "avocado",
+      "catalogId": "avocado",
+      "name": "Avocado",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilipulver",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Käse (gerieben)",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 0,
+      "durationMinutes": 26
+    },
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 26,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 34,
+      "durationMinutes": 12
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "tortillas",
+        "reis",
+        "bohnen",
+        "paprika",
+        "mais",
+        "avocado",
+        "zwiebel",
+        "knoblauch",
+        "passierte-tomaten",
+        "kreuzkuemmel",
+        "paprikapulver",
+        "chilipulver",
+        "oel",
+        "kaese",
+        "limette",
+        "koriander",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "sieb",
+        "pfanne",
+        "schoepfer",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "reis",
+      "phaseId": "garen",
+      "title": "Reis kochen",
+      "instruction": "Reis waschen, bis das Wasser klar läuft, und in reichlich Salzwasser 12–14 Minuten garen. Abgießen und abtropfen lassen.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "reis"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Füllung anbraten."
+    },
+    {
+      "id": "fuellung",
+      "phaseId": "garen",
+      "title": "Füllung anbraten",
+      "instruction": "Öl in einer Pfanne erhitzen. Zwiebel und Knoblauch 2 Minuten andünsten. Paprika, Mais und Bohnen zugeben, mit Kreuzkümmel, Räucherpaprika und Chilipulver würzen. Passierte Tomaten einrühren und 8 Minuten unter Rühren einkochen lassen. Mit Salz und Pfeffer abschmecken, Reis unterheben.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "mais"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "paprikapulver"
+        },
+        {
+          "id": "chilipulver"
+        },
+        {
+          "id": "passierte-tomaten"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "reis"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tortillas füllen."
+    },
+    {
+      "id": "fuellen",
+      "phaseId": "vorbereiten",
+      "title": "Tortillas füllen",
+      "instruction": "Avocado schälen und in Scheiben schneiden. Tortillas kurz in einer trockenen Pfanne erwärmen. Jeweils Reis-Bohnen-Füllung, Avocado, Käse und etwas Koriander auf die untere Hälfte geben.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "avocado"
+        },
+        {
+          "id": "tortillas"
+        },
+        {
+          "id": "kaese"
+        },
+        {
+          "id": "koriander"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Burritos rollen."
+    },
+    {
+      "id": "rollen",
+      "phaseId": "fertig",
+      "title": "Burritos rollen",
+      "instruction": "Seiten der Tortillas einklappen und straff aufrollen. Enden leicht andrücken, damit sie geschlossen bleiben.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "tortillas"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Burritos goldbraun rösten."
+    },
+    {
+      "id": "roesten",
+      "phaseId": "fertig",
+      "title": "Burritos goldbraun rösten",
+      "instruction": "Burritos in der trockenen Pfanne bei mittlerer Hitze rundum 4–5 Minuten rösten, bis sie außen kross und warm sind. Mit Limettenvierteln servieren.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Mittlere Hitze, ohne Fett",
+      "ingredients": [
+        {
+          "id": "limette"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

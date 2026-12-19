@@ -1,0 +1,267 @@
+{
+  "id": "wk-mexikanisch-tortillas",
+  "title": "Weizentortillas",
+  "description": "Weiche Weizentortillas aus Mehl, Wasser und einer Prise Backpulver. Frisch aus der Pfanne sind sie biegsam und schmecken zu Tacos, Quesadillas und Wraps.",
+  "images": [
+    "media/recipes/wk-mexikanisch-tortillas.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Mexikanisch",
+    "Tortillas",
+    "Fladenbrot"
+  ],
+  "totalMinutes": 52,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Olivenöl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "wasser",
+      "name": "Warmes Wasser",
+      "mandatory": true,
+      "amount": 180,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 38
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 38,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 50,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "mehl",
+        "backpulver",
+        "salz",
+        "oel",
+        "wasser"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schneidebrett",
+        "schuessel",
+        "pfanne",
+        "herd",
+        "schoepfer",
+        "messbecher",
+        "messer",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "mischen",
+      "phaseId": "vorbereiten",
+      "title": "Teig mischen",
+      "instruction": "Mehl, Backpulver und Salz in einer Schüssel mischen. Öl und warmes Wasser zugeben und mit den Händen zu einem glatten Teig verkneten. Bei Bedarf löffelweise Wasser oder Mehl nachgeben.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "backpulver"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "oel"
+        },
+        {
+          "id": "wasser"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Teig kneten."
+    },
+    {
+      "id": "kneten",
+      "phaseId": "vorbereiten",
+      "title": "Teig kneten",
+      "instruction": "Teig auf der Arbeitsfläche 5 Minuten kräftig kneten, bis er geschmeidig ist. Abdecken und ruhen lassen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "nextHint": "Der Teig ruht nun 15 Minuten.",
+      "alertText": "Alles erledigt. Weiter mit: Teig ruhen lassen."
+    },
+    {
+      "id": "ruhen",
+      "phaseId": "vorbereiten",
+      "title": "Teig ruhen lassen",
+      "instruction": "Teig abgedeckt 15 Minuten ruhen lassen. In der Zwischenzeit die Pfanne bei mittlerer Hitze vorheizen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schneidebrett",
+        "schuessel"
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Portionieren und ausrollen."
+    },
+    {
+      "id": "portionieren",
+      "phaseId": "vorbereiten",
+      "title": "Portionieren und ausrollen",
+      "instruction": "Teig in 8 gleich große Kugeln teilen. Jede Kugel auf leicht bemehlter Fläche zu dünnen, runden Fladen von etwa 18 cm Durchmesser ausrollen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tortillas ausbacken."
+    },
+    {
+      "id": "ausbacken",
+      "phaseId": "garen",
+      "title": "Tortillas ausbacken",
+      "instruction": "Tortillas nacheinander trocken in der heißen Pfanne je Seite 30–45 Sekunden backen, bis kleine braune Flecken entstehen. Fertige Tortillas zwischen einem Tuch warm halten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze, ohne Fett",
+      "alertText": "Alles erledigt. Weiter mit: Servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Tortillas sofort warm servieren oder für Quesadillas und Burritos weiterverarbeiten.",
+      "durationMinutes": 2,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}
