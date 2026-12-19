@@ -21,6 +21,6 @@
 - [x] Add unit and processing dropdowns with custom value support.
 - [x] Add filterable catalog recipe picker with name, category, tag and search button.
 - [x] Implement database JSON export, import and conflict branching merge.
-- [x] Implement machine interface at `window.deepCuisine` with documentation.
+- [x] Implement machine interface at `window.kochcraft` with documentation.
 - [x] Add tests for merge/branch behavior and seeded recipe shuffling.
 - [ ] Review and approve the recipe editor feature with the user.

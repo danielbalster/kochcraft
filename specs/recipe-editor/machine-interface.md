@@ -1,28 +1,28 @@
 # Machine Interface: Recipe Editor
 
-The browser exposes an asynchronous API at `window.deepCuisine` once the app has started. It is intended for AI agents and automation working with the editor data through browser evaluation.
+The browser exposes an asynchronous API at `window.kochcraft` once the app has started. It is intended for AI agents and automation working with the editor data through browser evaluation.
 
 ## Discovery
 
 ```js
-await window.deepCuisine.help()
+await window.kochcraft.help()
 ```
 
 `help()` returns short method descriptions and the import/export format name.
 
 ## Databases
 
-All data is stored in IndexedDB (`deepcuisine`, store `editorDatabase`, key `main`).
+All data is stored in IndexedDB (`kochcraft`, store `editorDatabase`, key `main`).
 
 ```js
-const db = await window.deepCuisine.database.get()
-await window.deepCuisine.database.list('ingredients')
-await window.deepCuisine.database.upsert('ingredients', { name: 'Kurkuma', category: 'Gewürze', defaultUnit: 'TL' })
-await window.deepCuisine.database.upsert('ingredients', { id: 'salz', background: 'Neuer Hintergrund' })
-await window.deepCuisine.database.remove('processing', 'roh')
-await window.deepCuisine.database.merge({ ingredients: [{ id: 'salz', name: 'Meersalz' }] })
-const json = await window.deepCuisine.database.exportJson()
-const summary = await window.deepCuisine.database.importJson(json)
+const db = await window.kochcraft.database.get()
+await window.kochcraft.database.list('ingredients')
+await window.kochcraft.database.upsert('ingredients', { name: 'Kurkuma', category: 'Gewürze', defaultUnit: 'TL' })
+await window.kochcraft.database.upsert('ingredients', { id: 'salz', background: 'Neuer Hintergrund' })
+await window.kochcraft.database.remove('processing', 'roh')
+await window.kochcraft.database.merge({ ingredients: [{ id: 'salz', name: 'Meersalz' }] })
+const json = await window.kochcraft.database.exportJson()
+const summary = await window.kochcraft.database.importJson(json)
 ```
 
 Collections: `ingredients`, `equipment`, `processing`, `units`.
@@ -34,8 +34,8 @@ Collections: `ingredients`, `equipment`, `processing`, `units`.
 ## Catalog recipes
 
 ```js
-await window.deepCuisine.recipes.list({ search: 'pizza', category: 'italian', tag: 'Vegetarisch' })
-await window.deepCuisine.recipes.get('pizza')
+await window.kochcraft.recipes.list({ search: 'pizza', category: 'italian', tag: 'Vegetarisch' })
+await window.kochcraft.recipes.get('pizza')
 ```
 
 `category` accepts a category id, German label or tag name. `tag` matches a recipe tag ignoring case and accents. `search` uses the same normalized token search as the app.
@@ -43,11 +43,11 @@ await window.deepCuisine.recipes.get('pizza')
 ## Drafts
 
 ```js
-const drafts = await window.deepCuisine.drafts.list()
-const draft = await window.deepCuisine.drafts.create({ title: 'Neues Rezept', description: 'Beschreibung' })
-await window.deepCuisine.drafts.save({ ...draft, recipe: { ...draft.recipe, title: 'Geändert' } })
-await window.deepCuisine.drafts.exportJson(draft.id)
-await window.deepCuisine.drafts.delete(draft.id)
+const drafts = await window.kochcraft.drafts.list()
+const draft = await window.kochcraft.drafts.create({ title: 'Neues Rezept', description: 'Beschreibung' })
+await window.kochcraft.drafts.save({ ...draft, recipe: { ...draft.recipe, title: 'Geändert' } })
+await window.kochcraft.drafts.exportJson(draft.id)
+await window.kochcraft.drafts.delete(draft.id)
 ```
 
 Drafts are stored in the `recipeDrafts` IndexedDB store. `create(partialRecipe)` fills defaults and generates a recipe id when none is passed. `save(draft)` replaces the draft and updates `updatedAt`.
@@ -55,7 +55,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB store. `create(partialRecipe)`
 ## Validation
 
 ```js
-const issues = await window.deepCuisine.validate(recipe)
+const issues = await window.kochcraft.validate(recipe)
 ```
 
 Returns the same German `ValidationIssue[]` list used by the editor, including equipment checks against the current local equipment database.
@@ -64,18 +64,18 @@ Returns the same German `ValidationIssue[]` list used by the editor, including e
 
 Mutating calls dispatch browser events after persisting:
 
-- `deepcuisine:database-changed` after database changes
-- `deepcuisine:drafts-changed` after draft changes
+- `kochcraft:database-changed` after database changes
+- `kochcraft:drafts-changed` after draft changes
 
 An open editor listens to these events and reloads its state.
 
 ## Exchange Format
 
-Database export format name: `deep-cuisine-editor-database`.
+Database export format name: `kochcraft-editor-database`.
 
 ```json
 {
-  "format": "deep-cuisine-editor-database",
+  "format": "kochcraft-editor-database",
   "schemaVersion": 1,
   "seedVersion": "2026-12-19.1",
   "exportedAt": "2026-12-19T10:00:00.000Z",

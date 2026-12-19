@@ -61,8 +61,8 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 
 ### Machine interface
 
-- A browser-side interface at `window.deepCuisine` exposes databases, catalog recipes, drafts, validation, merge and import/export as asynchronous methods.
-- The interface documents its methods through `window.deepCuisine.help()` and a machine-interface reference next to the specification.
+- A browser-side interface at `window.kochcraft` exposes databases, catalog recipes, drafts, validation, merge and import/export as asynchronous methods.
+- The interface documents its methods through `window.kochcraft.help()` and a machine-interface reference next to the specification.
 - Changes made through the machine interface persist to IndexedDB and refresh an open editor.
 
 ### Compiler authoring
@@ -111,4 +111,4 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - Units and processing steps can be selected from dropdowns or entered as custom values.
 - Catalog recipes can be filtered by name, category and tag before loading.
 - The editor works offline and in both themes.
-- `window.deepCuisine` allows an AI agent to query, modify and export databases and drafts in a running app session.
+- `window.kochcraft` allows an AI agent to query, modify and export databases and drafts in a running app session.

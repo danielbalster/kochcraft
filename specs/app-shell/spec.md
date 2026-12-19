@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Deep Cuisine is an installable, offline-capable progressive web app for guided cooking. It runs entirely in the browser, stores user state locally, and is delivered as static files through GitHub Pages.
+Kochcraft is an installable, offline-capable progressive web app for guided cooking. It runs entirely in the browser, stores user state locally, and is delivered as static files through GitHub Pages.
 
 ## Goals
 

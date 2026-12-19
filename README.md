@@ -1,10 +1,10 @@
-# Deep Cuisine
+# Kochcraft
 
-Deep Cuisine is a German progressive web app for relaxed, guided cooking. It helps you choose a recipe, check ingredients and equipment, plan timing, prepare in advance and cook step by step with large timers and clear alerts.
+Kochcraft is a German progressive web app for relaxed, guided cooking. It helps you choose a recipe, check ingredients and equipment, plan timing, prepare in advance and cook step by step with large timers and clear alerts.
 
 The app runs entirely in the browser, works offline after the first visit, stores progress locally and is published as a static site on GitHub Pages.
 
-Live app: https://danielbalster.github.io/deepcuisine/
+Live app: https://danielbalster.github.io/kochcraft/
 
 ## Features
 
@@ -37,7 +37,7 @@ npm install
 npm run dev
 ```
 
-The development server serves the app under the project base path `/deepcuisine/`.
+The development server serves the app under the project base path `/kochcraft/`.
 
 Other commands:
 

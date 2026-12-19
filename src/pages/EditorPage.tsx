@@ -100,12 +100,12 @@ export function EditorPage() {
     const handleDraftsChanged = () => {
       void loadDrafts();
     };
-    window.addEventListener('deepcuisine:database-changed', handleDatabaseChanged);
-    window.addEventListener('deepcuisine:drafts-changed', handleDraftsChanged);
+    window.addEventListener('kochcraft:database-changed', handleDatabaseChanged);
+    window.addEventListener('kochcraft:drafts-changed', handleDraftsChanged);
     return () => {
       mounted = false;
-      window.removeEventListener('deepcuisine:database-changed', handleDatabaseChanged);
-      window.removeEventListener('deepcuisine:drafts-changed', handleDraftsChanged);
+      window.removeEventListener('kochcraft:database-changed', handleDatabaseChanged);
+      window.removeEventListener('kochcraft:drafts-changed', handleDraftsChanged);
     };
   }, []);
 

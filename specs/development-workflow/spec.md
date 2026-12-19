@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Define how Deep Cuisine is developed across many sessions with spec-driven development, clear feature documentation, explicit user approval and fast session handover.
+Define how Kochcraft is developed across many sessions with spec-driven development, clear feature documentation, explicit user approval and fast session handover.
 
 ## Goals
 

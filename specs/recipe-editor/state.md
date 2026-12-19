@@ -17,7 +17,7 @@ Approval: pending user approval
 - Catalog recipes and compiler option ingredients reference matching ingredient database entries via `catalogId`.
 - Catalog recipe picker filters by name, category and tag with a search button.
 - Database JSON export and import merge with conflict branching; new seed versions merge on load with branch-on-conflict.
-- Machine interface exposes databases, catalog recipes, drafts and validation at `window.deepCuisine`.
+- Machine interface exposes databases, catalog recipes, drafts and validation at `window.kochcraft`.
 - Image upload, preview, removal, missing-image placeholders and stable export file names are implemented.
 - German validation reports issues inline per section and summarizes them before export.
 - Recipe JSON export, individual image downloads and a copyable index entry are implemented.

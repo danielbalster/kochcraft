@@ -1,6 +1,6 @@
 ---
 name: spec-driven-development
-description: Run Deep Cuisine's spec-driven workflow — start a questionnaire for a new or existing feature, create and maintain specs/<feature>/{spec,decisions,state,techdesign,userstory,tasks}.md, enforce user approval before features are final, and handle session close handover.
+description: Run Kochcraft's spec-driven workflow — start a questionnaire for a new or existing feature, create and maintain specs/<feature>/{spec,decisions,state,techdesign,userstory,tasks}.md, enforce user approval before features are final, and handle session close handover.
 enabled: true
 version: 1.0.0
 author: dbalster
@@ -8,7 +8,7 @@ author: dbalster
 
 # Spec-Driven Development Skill
 
-Use this skill for every feature in Deep Cuisine: new features, changes to existing features, status checks, approval reviews and session close handover.
+Use this skill for every feature in Kochcraft: new features, changes to existing features, status checks, approval reviews and session close handover.
 
 ## Session Start (always)
 

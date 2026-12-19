@@ -16,7 +16,7 @@ import type {
   UnitItem,
 } from './types';
 
-export const DATABASE_FORMAT = 'deep-cuisine-editor-database';
+export const DATABASE_FORMAT = 'kochcraft-editor-database';
 export const EDITOR_DATABASE_SCHEMA_VERSION = 1;
 const EDITOR_DATABASE_KEY = 'main';
 

@@ -14,10 +14,10 @@ export function AppShell({ children }: { children: ReactNode }) {
     <div className="app-shell">
       <header className="app-header">
         <div className="app-header-inner">
-          <Link to="/" className="brand" aria-label="Deep Cuisine – Startseite">
+          <Link to="/" className="brand" aria-label="Kochcraft – Startseite">
             <img src={assetUrl('icons/icon.svg')} alt="" className="brand-mark" width={38} height={38} />
             <span className="brand-text">
-              <span className="brand-name">Deep Cuisine</span>
+              <span className="brand-name">Kochcraft</span>
               <span className="brand-tagline">Entspannt kochen</span>
             </span>
           </Link>

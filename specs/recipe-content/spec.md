@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Deep Cuisine ships a broad, German-language recipe collection that spans twelve regional and classic cuisine categories plus a dedicated bread baking section, so the catalog offers everyday variety, clearly tagged categories and vegetarian-friendly alternatives.
+Kochcraft ships a broad, German-language recipe collection that spans twelve regional and classic cuisine categories plus a dedicated bread baking section, so the catalog offers everyday variety, clearly tagged categories and vegetarian-friendly alternatives.
 
 ## Goals
 

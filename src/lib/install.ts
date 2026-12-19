@@ -1,8 +1,8 @@
 import { useSyncExternalStore } from 'react';
 
-export const INSTALL_PAGE_URL = 'https://danielbalster.github.io/deepcuisine/#/installieren';
-export const INSTALL_QR_ASSET = 'media/install/deepcuisine-install-qr.svg';
-export const INSTALL_POSTER_ASSET = 'media/install/deepcuisine-install-poster.svg';
+export const INSTALL_PAGE_URL = 'https://danielbalster.github.io/kochcraft/#/installieren';
+export const INSTALL_QR_ASSET = 'media/install/kochcraft-install-qr.svg';
+export const INSTALL_POSTER_ASSET = 'media/install/kochcraft-install-poster.svg';
 
 export type InstallPlatform = 'android' | 'ios' | 'other';
 export type InstallOutcome = 'accepted' | 'dismissed' | 'unavailable';

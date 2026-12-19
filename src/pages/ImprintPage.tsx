@@ -18,7 +18,7 @@ export function ImprintPage() {
       <header className="page-heading">
         <span className="eyebrow">Rechtliches</span>
         <h1>Impressum</h1>
-        <p>Angaben zum Anbieter von Deep Cuisine.</p>
+        <p>Angaben zum Anbieter von Kochcraft.</p>
       </header>
 
       <article className="legal-content">
@@ -40,7 +40,7 @@ export function ImprintPage() {
         <section className="card legal-section" aria-labelledby="imprint-project">
           <h2 id="imprint-project">Über dieses Projekt</h2>
           <p>
-            Deep Cuisine ist ein privates, nicht kommerzielles Spaß- und Open-Source-Projekt. Es gibt keine Werbung,
+            Kochcraft ist ein privates, nicht kommerzielles Spaß- und Open-Source-Projekt. Es gibt keine Werbung,
             keinen Verkauf, keine Accountpflicht und kein Produkt. Die App dient ausschließlich der Unterhaltung und der
             entspannten Küchenplanung.
           </p>

@@ -253,7 +253,7 @@ export function HomePage() {
           </Link>
           <div className="install-callout-copy">
             <span className="eyebrow">App installieren</span>
-            <h2 id="install-callout-heading">Deep Cuisine aufs Handy holen</h2>
+            <h2 id="install-callout-heading">Kochcraft aufs Handy holen</h2>
             <p>
               QR-Code scannen oder die Installationsanleitung für Android und iPhone öffnen – danach startet die App
               wie eine eigene Anwendung.

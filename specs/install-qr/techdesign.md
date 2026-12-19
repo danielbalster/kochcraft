@@ -2,8 +2,8 @@
 
 ## Assets
 
-- `public/media/install/deepcuisine-install-qr.svg` — QR code only, generated with `qrencode` for the install page URL.
-- `public/media/install/deepcuisine-install-poster.svg` — print poster with embedded QR content and German instructions.
+- `public/media/install/kochcraft-install-qr.svg` — QR code only, generated with `qrencode` for the install page URL.
+- `public/media/install/kochcraft-install-poster.svg` — print poster with embedded QR content and German instructions.
 
 Both assets are static and included in the PWA precache through the SVG glob pattern.
 

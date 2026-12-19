@@ -1,4 +1,4 @@
-# Handover — Deep Cuisine
+# Handover — Kochcraft
 
 ## Read Order
 
@@ -31,7 +31,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## What Exists
 
-- Live deployment at https://danielbalster.github.io/deepcuisine/ through GitHub Pages Actions.
+- Live deployment at https://danielbalster.github.io/kochcraft/ through GitHub Pages Actions.
 - Installable, offline-capable German PWA built with Vite, React and TypeScript.
 - Bright and dark theme with persisted preference.
 - Home screen with search, category filters with counts and descriptions, season-based daily suggestion, randomized discovery carousel and shuffled, finite-paginated recipe browsing.
@@ -47,7 +47,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Sub-recipes as first-class `Basisrezepte` recipes: parent ingredients reference them by id, default to pre-made/available, and offer `Selbst zubereiten` to merge scaled ingredients, equipment, preparation, phases, steps and sequential time into the parent flow; recipe detail and ingredient check-in expose links and toggles; base recipes have their own catalog category and stay out of daily suggestion and discovery.
 - Recipe Editor at `/editor` with drafts, structured forms, automatic ids, filterable catalog recipe picker, compiler authoring, sub-recipe linking, image handling, German validation, import and export.
 - Browser-hosted reference databases in IndexedDB for ingredients, equipment, processing and units, seeded from static JSON, with ingredient knowledge fields, JSON export, merge import and branch-on-conflict seed updates.
-- Machine interface at `window.deepCuisine` for databases, catalog recipes, drafts, validation, merge and JSON exchange.
+- Machine interface at `window.kochcraft` for databases, catalog recipes, drafts, validation, merge and JSON exchange.
 - Ingredient check-in with scaled amounts, mandatory/optional tags and alternatives.
 - Time plan with total, lead, buffer, start-before-serving and compact concurrent flow graph.
 - Equipment selection with mandatory pre-ticking, recipe-relevant equipment filtering and appliance-specific step variants for kitchen machine with cooking function, air fryer, steamer, sous-vide unit and plancha; catalog uses generic names without brands.
@@ -78,7 +78,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 1. User reviews the implemented features, including Sub-Recipes and the refactored recipe content, and confirms approval or requests changes.
 2. Refine individual recipes, categories or presets based on user feedback.
 3. Replace generated recipe illustrations with photographs when available.
-4. Review the editor databases, the JSON merge/branch behavior and the `window.deepCuisine` machine interface.
+4. Review the editor databases, the JSON merge/branch behavior and the `window.kochcraft` machine interface.
 5. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session

@@ -5,6 +5,6 @@ export const OWNER_CITY = 'Essen';
 export const OWNER_COUNTRY = 'Deutschland';
 export const CONTACT_EMAIL = 'dbalster+impressum@gmail.com';
 
-export const REPOSITORY_URL = 'https://github.com/danielbalster/deepcuisine';
+export const REPOSITORY_URL = 'https://github.com/danielbalster/kochcraft';
 export const GITHUB_PRIVACY_URL =
   'https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement';

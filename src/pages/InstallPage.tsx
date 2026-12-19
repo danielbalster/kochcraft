@@ -32,7 +32,7 @@ export function InstallPage() {
     platform === 'ios'
       ? 'Auf iPhone und iPad erfolgt die Installation über Safari. Scanne den QR-Code mit der Kamera und folge der Anleitung unten.'
       : platform === 'android'
-        ? 'Öffne Deep Cuisine in Chrome und tippe auf „App installieren“ – oder folge der Anleitung unten.'
+        ? 'Öffne Kochcraft in Chrome und tippe auf „App installieren“ – oder folge der Anleitung unten.'
         : 'Auf dem Desktop findest du die Installation im Browser-Menü oder in der Adressleiste.';
 
   return (
@@ -41,9 +41,9 @@ export function InstallPage() {
 
       <header className="page-heading">
         <span className="eyebrow">Installation &amp; Teilen</span>
-        <h1>Deep Cuisine als App installieren</h1>
+        <h1>Kochcraft als App installieren</h1>
         <p>
-          Installiere Deep Cuisine auf deinem Smartphone oder Tablet. Danach startet die App vom Startbildschirm wie
+          Installiere Kochcraft auf deinem Smartphone oder Tablet. Danach startet die App vom Startbildschirm wie
           eine eigene Anwendung – mit Offline-Zugriff auf Rezepte und Kochmodus.
         </p>
       </header>
@@ -54,7 +54,7 @@ export function InstallPage() {
             <CheckIcon width={28} height={28} />
           </span>
           <div>
-            <strong>Deep Cuisine ist als App installiert.</strong>
+            <strong>Kochcraft ist als App installiert.</strong>
             <span>Du kannst die App direkt vom Startbildschirm öffnen.</span>
           </div>
           <Link to="/" className="button button-primary">
@@ -83,7 +83,7 @@ export function InstallPage() {
           </div>
           {outcome === 'accepted' ? (
             <p className="install-note" role="status">
-              Die Installation wurde gestartet. Bestätige den Dialog auf deinem Gerät – danach findest du Deep Cuisine
+              Die Installation wurde gestartet. Bestätige den Dialog auf deinem Gerät – danach findest du Kochcraft
               auf dem Startbildschirm.
             </p>
           ) : null}
@@ -103,7 +103,7 @@ export function InstallPage() {
             <span className="pill pill-soft">Zum Teilen</span>
           </div>
           <div className="install-qr-frame">
-            <img src={assetUrl(INSTALL_QR_ASSET)} alt="QR-Code zur Installation von Deep Cuisine" />
+            <img src={assetUrl(INSTALL_QR_ASSET)} alt="QR-Code zur Installation von Kochcraft" />
           </div>
           <p>
             Scanne den Code mit der Kamera eines anderen Geräts. Die Installationsseite öffnet sich direkt im Browser
@@ -122,7 +122,7 @@ export function InstallPage() {
             <a
               className="button button-soft"
               href={assetUrl(INSTALL_QR_ASSET)}
-              download="deepcuisine-install-qr.svg"
+              download="kochcraft-install-qr.svg"
             >
               <QrCodeIcon width={17} height={17} />
               QR-Code speichern
@@ -164,7 +164,7 @@ export function InstallPage() {
           </div>
 
           <p className="fine-print">
-            Nach der Installation öffnet sich Deep Cuisine im eigenen App-Fenster. Die App funktioniert anschließend
+            Nach der Installation öffnet sich Kochcraft im eigenen App-Fenster. Die App funktioniert anschließend
             auch ohne Netzwerk.
           </p>
         </section>

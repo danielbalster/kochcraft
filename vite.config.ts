@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig(() => ({
-  base: '/deepcuisine/',
+  base: '/kochcraft/',
   plugins: [
     react(),
     VitePWA({
@@ -11,8 +11,8 @@ export default defineConfig(() => ({
       injectRegister: null,
       includeAssets: ['icons/icon.svg', 'icons/apple-touch-icon.png'],
       manifest: {
-        name: 'Deep Cuisine',
-        short_name: 'Deep Cuisine',
+        name: 'Kochcraft',
+        short_name: 'Kochcraft',
         description: 'Deine Koch-App für entspanntes Kochen mit klaren Schritten und Timern.',
         lang: 'de',
         dir: 'ltr',
@@ -20,8 +20,8 @@ export default defineConfig(() => ({
         background_color: '#fbf7f0',
         display: 'standalone',
         orientation: 'portrait',
-        start_url: '/deepcuisine/',
-        scope: '/deepcuisine/',
+        start_url: '/kochcraft/',
+        scope: '/kochcraft/',
         icons: [
           {
             src: 'icons/icon-192.png',

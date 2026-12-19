@@ -8,7 +8,7 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 const recipeDir = path.join(repoRoot, 'public', 'data', 'recipes');
 const mediaDir = path.join(repoRoot, 'public', 'media', 'recipes');
 const defaultComfyUrl = process.env.COMFYUI_URL ?? 'http://127.0.0.1:8188';
-const clientId = 'deepcuisine-pixel-previews';
+const clientId = 'kochcraft-pixel-previews';
 
 const options = {
   comfyUrl: defaultComfyUrl,

@@ -111,7 +111,7 @@ Acceptance criteria:
 As an AI agent, I want a direct browser interface to databases and drafts so that I can read, change and export recipe data programmatically.
 
 Acceptance criteria:
-- `window.deepCuisine` exposes database, recipes, drafts and validation methods.
-- `window.deepCuisine.help()` lists the available methods and exchange format.
+- `window.kochcraft` exposes database, recipes, drafts and validation methods.
+- `window.kochcraft.help()` lists the available methods and exchange format.
 - Changes persist to IndexedDB and refresh an open editor.
 - The machine-interface reference documents the API and JSON format.

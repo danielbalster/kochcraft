@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-Deep Cuisine uses the following direct third-party dependencies. Versions and copyright notices match the packages installed through `package.json` and `package-lock.json`. The full license texts live in `LICENSES/`.
+Kochcraft uses the following direct third-party dependencies. Versions and copyright notices match the packages installed through `package.json` and `package-lock.json`. The full license texts live in `LICENSES/`.
 
 ## Runtime dependencies
 

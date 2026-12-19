@@ -40,7 +40,7 @@ Routes are hash routes, so the static server only needs to deliver `index.html` 
 
 ## Persistence Schema
 
-IndexedDB database `deepcuisine` contains three object stores:
+IndexedDB database `kochcraft` contains three object stores:
 
 - `settings`: key/value pairs for global preferences such as `theme`.
 - `recipeState`: keyed by recipe id; stores `portions`, `ingredients`, `equipment`, `preparationDone` and `cooking`.

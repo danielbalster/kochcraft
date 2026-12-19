@@ -4,7 +4,7 @@
 
 Status: Accepted
 
-Decision: Encode `https://danielbalster.github.io/deepcuisine/#/installieren` in the QR code so scanning opens the guided install page rather than the plain home screen.
+Decision: Encode `https://danielbalster.github.io/kochcraft/#/installieren` in the QR code so scanning opens the guided install page rather than the plain home screen.
 
 Consequences: Users land directly on the install guidance, while the install page also links into the app.
 

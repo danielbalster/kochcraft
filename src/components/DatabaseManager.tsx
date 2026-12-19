@@ -115,7 +115,7 @@ export function DatabaseManager({
   const exportDatabase = () => {
     const payload = exportDatabasePayload(database);
     const blob = new Blob([JSON.stringify(payload, null, 2) + '\n'], { type: 'application/json' });
-    downloadBlob('deepcuisine-datenbank.json', blob);
+    downloadBlob('kochcraft-datenbank.json', blob);
     onMessage('Datenbank als JSON exportiert.');
   };
 
@@ -163,7 +163,7 @@ export function DatabaseManager({
             <h2>Datenbanken</h2>
             <p className="fine-print">
               Zutaten, Geräte, Verarbeitung und Einheiten liegen im Browser (IndexedDB) und lassen sich als JSON
-              exportieren und zusammenführen. Maschinenschnittstelle: <code>window.deepCuisine</code> (siehe{' '}
+              exportieren und zusammenführen. Maschinenschnittstelle: <code>window.kochcraft</code> (siehe{' '}
               <code>help()</code>).
             </p>
           </div>

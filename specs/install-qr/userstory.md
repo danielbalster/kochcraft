@@ -2,7 +2,7 @@
 
 ## US-1: Scan a QR code to install the app
 
-As a guest, I want to scan a QR code with my phone so that I reach an install page that explains how to put Deep Cuisine on my home screen.
+As a guest, I want to scan a QR code with my phone so that I reach an install page that explains how to put Kochcraft on my home screen.
 
 Acceptance criteria:
 - Scanning the QR code opens the German install page.

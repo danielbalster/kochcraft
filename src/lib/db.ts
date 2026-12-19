@@ -1,7 +1,7 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
 import type { RecipeState } from './types';
 
-interface DeepCuisineDB extends DBSchema {
+interface KochcraftDB extends DBSchema {
   settings: {
     key: string;
     value: unknown;
@@ -20,10 +20,10 @@ interface DeepCuisineDB extends DBSchema {
   };
 }
 
-const DB_NAME = 'deepcuisine';
+const DB_NAME = 'kochcraft';
 const DB_VERSION = 2;
 
-let dbPromise: Promise<IDBPDatabase<DeepCuisineDB>> | null = null;
+let dbPromise: Promise<IDBPDatabase<KochcraftDB>> | null = null;
 
 const memory: {
   settings: Map<string, unknown>;
@@ -37,9 +37,9 @@ const memory: {
   editorDatabase: new Map(),
 };
 
-function openDatabase(): Promise<IDBPDatabase<DeepCuisineDB>> {
+function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
   if (!dbPromise) {
-    dbPromise = openDB<DeepCuisineDB>(DB_NAME, DB_VERSION, {
+    dbPromise = openDB<KochcraftDB>(DB_NAME, DB_VERSION, {
       upgrade(database) {
         if (!database.objectStoreNames.contains('settings')) {
           database.createObjectStore('settings');

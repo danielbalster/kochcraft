@@ -1,6 +1,6 @@
-# Specs — Deep Cuisine
+# Specs — Kochcraft
 
-This directory contains the spec-driven documentation for every feature of Deep Cuisine. Each feature folder keeps the same six documents:
+This directory contains the spec-driven documentation for every feature of Kochcraft. Each feature folder keeps the same six documents:
 
 - `spec.md` — purpose, goals, scope, functional requirements and success criteria
 - `decisions.md` — accepted decisions with consequences
@@ -51,7 +51,7 @@ A feature is final only after explicit user approval. Completed implementation i
 - Recipe content covers eleven regional cuisine categories, world classics, a bread section, vegetarian/meat balance, replacement alternatives and generic appliance variants.
 - The ingredient database covers German-available pepper, lentil, salad and vegetable varieties, and every seed ingredient is used by at least one recipe or compiler option.
 - QR-based install onboarding, native install prompt handling and a print-ready poster are implemented.
-- Recipe editor is implemented, including Food Compiler authoring, automatic ids, browser-hosted ingredient/equipment/processing/unit databases, JSON import/export with conflict branching, and the `window.deepCuisine` machine interface.
+- Recipe editor is implemented, including Food Compiler authoring, automatic ids, browser-hosted ingredient/equipment/processing/unit databases, JSON import/export with conflict branching, and the `window.kochcraft` machine interface.
 - Home screen presents a randomized discovery carousel and shuffled, finite-paginated browsing.
 - Food Compiler is implemented with eight German seed compiler recipes, including a bread compiler.
 - Sub-recipes are implemented: first-class `Basisrezepte` recipes referenced from parent ingredients, pre-made by default and optionally merged into the parent flow; dressings, sauces, doughs, marinades, pastes and bases are extracted across the recipe collection and compiler options.

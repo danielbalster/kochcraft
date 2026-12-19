@@ -116,7 +116,7 @@ Consequences: Recipe authors can reuse structured ingredient knowledge and displ
 
 Status: Accepted
 
-Decision: Expose a typed asynchronous API at `window.deepCuisine` for databases, catalog recipes, drafts, validation and JSON import/export.
+Decision: Expose a typed asynchronous API at `window.kochcraft` for databases, catalog recipes, drafts, validation and JSON import/export.
 
 Consequences: AI agents and automation can work with the editor data through browser evaluation without a separate server or protocol; all changes persist to IndexedDB.
 

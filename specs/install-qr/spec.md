@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Provide a scannable QR code and a guided install screen so users can install Deep Cuisine as a fullscreen PWA on Android and iOS devices.
+Provide a scannable QR code and a guided install screen so users can install Kochcraft as a fullscreen PWA on Android and iOS devices.
 
 ## Goals
 
@@ -22,7 +22,7 @@ Out of scope: silent automatic installation without user confirmation, app-store
 
 ### QR code assets
 
-- A static QR code SVG encodes the production install page URL `https://danielbalster.github.io/deepcuisine/#/installieren`.
+- A static QR code SVG encodes the production install page URL `https://danielbalster.github.io/kochcraft/#/installieren`.
 - The QR code uses high error correction, a quiet zone and a dark brand-compatible foreground on a white background for reliable scanning and printing.
 - A print-ready poster SVG contains the brand header, QR code, URL, Android steps, iPhone and iPad steps and a short offline note.
 - QR assets are precached by the service worker and work offline.

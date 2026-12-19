@@ -19,7 +19,7 @@ export function PrivacyPage() {
       <header className="page-heading">
         <span className="eyebrow">Rechtliches</span>
         <h1>Datenschutzerklärung</h1>
-        <p>Wie Deep Cuisine mit Daten umgeht – kurz gesagt: Der Betreiber erhebt keine Daten.</p>
+        <p>Wie Kochcraft mit Daten umgeht – kurz gesagt: Der Betreiber erhebt keine Daten.</p>
       </header>
 
       <article className="legal-content">
@@ -43,7 +43,7 @@ export function PrivacyPage() {
           <h2 id="privacy-summary">Kurzfassung</h2>
           <ul>
             <li>
-              Deep Cuisine ist eine statische Web-App ohne Benutzerkonten, Anmeldung, Formulare, Werbung, Tracking und
+              Kochcraft ist eine statische Web-App ohne Benutzerkonten, Anmeldung, Formulare, Werbung, Tracking und
               Analyse.
             </li>
             <li>
@@ -62,7 +62,7 @@ export function PrivacyPage() {
         <section className="card legal-section" aria-labelledby="privacy-hosting">
           <h2 id="privacy-hosting">Hosting über GitHub Pages</h2>
           <p>
-            Deep Cuisine wird als statische Website über GitHub Pages bereitgestellt. Anbieter ist die GitHub, Inc. (ein
+            Kochcraft wird als statische Website über GitHub Pages bereitgestellt. Anbieter ist die GitHub, Inc. (ein
             Unternehmen der Microsoft-Gruppe), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.
           </p>
           <p>
@@ -94,7 +94,7 @@ export function PrivacyPage() {
               Im <code>localStorage</code> wird die Auswahl des hellen oder dunklen Designs zwischengespeichert.
             </li>
             <li>
-              In der IndexedDB-Datenbank <code>deepcuisine</code> werden Einstellungen, dein Fortschritt je Rezept sowie
+              In der IndexedDB-Datenbank <code>kochcraft</code> werden Einstellungen, dein Fortschritt je Rezept sowie
               im Rezept-Editor angelegte Entwürfe und Bilder gespeichert.
             </li>
             <li>

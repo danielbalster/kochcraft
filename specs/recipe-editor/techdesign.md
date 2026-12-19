@@ -43,20 +43,20 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 ## Reference Databases
 
 - `src/lib/editorDatabase.ts` defines the stored model and merge logic.
-- IndexedDB database `deepcuisine` (version 2) adds an `editorDatabase` object store holding the full database document under key `main`.
+- IndexedDB database `kochcraft` (version 2) adds an `editorDatabase` object store holding the full database document under key `main`.
 - Seed files live under `public/data/editor/`: `version.json`, `ingredients.json`, `processing.json` and `units.json`; equipment seeds from `public/data/equipment.json`.
 - Each stored item carries metadata `updatedAt`, `origin` (`seed`, `local`, `import`, `branch`), `modified` and optional `branchedFrom`.
 - `ensureEditorDatabase()` creates the database from the seed on first run and merges a new seed version when `seedVersion` or `schemaVersion` changes.
 - `mergeEditorDatabases(local, incoming, seedMode)` compares item signatures without metadata. Unmodified seed items update in seed mode; same-id conflicts keep the local item and add the incoming item with id `<id>-variante-<n>`, `branchedFrom` and a variant suffix in the name or label.
-- Database export uses format `deep-cuisine-editor-database` with `schemaVersion`, `seedVersion`, `exportedAt` and the four collections. Import parses this document and merges it with branch-on-conflict.
+- Database export uses format `kochcraft-editor-database` with `schemaVersion`, `seedVersion`, `exportedAt` and the four collections. Import parses this document and merges it with branch-on-conflict.
 - Ingredient entries store `preparation`, `storage`, `stock`, `freshness`, `cooling`, `nutrition`, `allergies`, `background`, `category`, `defaultUnit` and `tags`.
 - Recipe ingredients store an optional `catalogId` referencing an ingredient database entry.
 
 ## Machine Interface
 
-- `src/lib/machineInterface.ts` installs `window.deepCuisine` at startup and documents its methods through `help()`.
+- `src/lib/machineInterface.ts` installs `window.kochcraft` at startup and documents its methods through `help()`.
 - API groups: `database` (get, exportJson, importJson, merge, list, upsert, remove), `recipes` (list with search/category/tag filters, get), `drafts` (list, get, save, create, delete, exportJson) and `validate`.
-- Mutating calls persist to IndexedDB and dispatch `deepcuisine:database-changed` or `deepcuisine:drafts-changed`; the editor reloads its state on these events.
+- Mutating calls persist to IndexedDB and dispatch `kochcraft:database-changed` or `kochcraft:drafts-changed`; the editor reloads its state on these events.
 - The machine-interface contract is documented in `specs/recipe-editor/machine-interface.md`.
 
 ## Compiler Section

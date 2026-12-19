@@ -2,7 +2,7 @@
 
 ## US-1: Install the app on my phone
 
-As a home cook, I want to install Deep Cuisine from my mobile browser so that it opens like a regular app from my home screen.
+As a home cook, I want to install Kochcraft from my mobile browser so that it opens like a regular app from my home screen.
 
 Acceptance criteria:
 - The app provides a valid web app manifest with German name, icons and standalone display.

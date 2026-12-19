@@ -15,8 +15,8 @@ import { validateRecipe, type ValidationIssue } from './recipeValidation';
 import { loadRecipes, normalizeText, recipeCategories, recipeCategory, searchRecipes } from './recipes';
 import type { EditorCollection, EditorDatabase, MergeSummary, Recipe } from './types';
 
-export const DATABASE_CHANGED_EVENT = 'deepcuisine:database-changed';
-export const DRAFTS_CHANGED_EVENT = 'deepcuisine:drafts-changed';
+export const DATABASE_CHANGED_EVENT = 'kochcraft:database-changed';
+export const DRAFTS_CHANGED_EVENT = 'kochcraft:drafts-changed';
 
 export interface RecipeSearchFilter {
   search?: string;
@@ -24,7 +24,7 @@ export interface RecipeSearchFilter {
   tag?: string;
 }
 
-export interface DeepCuisineMachineApi {
+export interface KochcraftMachineApi {
   version: string;
   help(): string[];
   database: {
@@ -77,15 +77,15 @@ function normalizeDraft(draft: RecipeDraft): RecipeDraft {
   };
 }
 
-export function createMachineInterface(): DeepCuisineMachineApi {
-  const api: DeepCuisineMachineApi = {
+export function createMachineInterface(): KochcraftMachineApi {
+  const api: KochcraftMachineApi = {
     version: '1.0.0',
     help() {
       return [
-        'Deep Cuisine machine interface (window.deepCuisine)',
+        'Kochcraft machine interface (window.kochcraft)',
         'All methods return Promises. All data is stored in IndexedDB.',
         'database.get() -> full editor database { ingredients, equipment, processing, units }',
-        'database.exportJson() -> serialized JSON (format: deep-cuisine-editor-database)',
+        'database.exportJson() -> serialized JSON (format: kochcraft-editor-database)',
         'database.importJson(json) / database.merge(data) -> merge with conflict branching, returns MergeSummary',
         'database.list(collection) -> items of ingredients | equipment | processing | units',
         'database.upsert(collection, item) -> create (id auto-generated) or patch existing item',
@@ -244,7 +244,7 @@ export function createMachineInterface(): DeepCuisineMachineApi {
 
 export function installMachineInterface(): void {
   if (typeof window === 'undefined') return;
-  (window as unknown as { deepCuisine?: DeepCuisineMachineApi }).deepCuisine = createMachineInterface();
+  (window as unknown as { kochcraft?: KochcraftMachineApi }).kochcraft = createMachineInterface();
 }
 
 export { exportDatabasePayload };
