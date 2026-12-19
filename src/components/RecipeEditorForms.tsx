@@ -212,6 +212,8 @@ export function IdCheckboxPicker({
   );
 }
 
+type StepOption = { id: string; title: string };
+
 type IngredientEditorProps = {
   ingredients: Ingredient[];
   onChange: (next: Ingredient[]) => void;
@@ -219,6 +221,7 @@ type IngredientEditorProps = {
   units?: string[];
   recipes?: Recipe[];
   currentRecipeId?: string;
+  steps?: StepOption[];
 };
 
 export function IngredientListEditor({
@@ -228,6 +231,7 @@ export function IngredientListEditor({
   units = [],
   recipes = [],
   currentRecipeId,
+  steps = [],
 }: IngredientEditorProps) {
   const update = (index: number, patch: Partial<Ingredient>) => {
     onChange(ingredients.map((item, itemIndex) => (itemIndex === index ? { ...item, ...patch } : item)));
@@ -243,8 +247,9 @@ export function IngredientListEditor({
     const merged: IngredientPrepRequirement = { label: '', ...(current ?? {}), ...patch };
     const label = merged.label.trim();
     const description = merged.description?.trim() ? merged.description : undefined;
-    const next = label || description || merged.durationMinutes !== undefined
-      ? { label, description, durationMinutes: merged.durationMinutes }
+    const beforeStepId = merged.beforeStepId?.trim() ? merged.beforeStepId : undefined;
+    const next = label || description || merged.durationMinutes !== undefined || beforeStepId
+      ? { label, description, durationMinutes: merged.durationMinutes, beforeStepId }
       : undefined;
     update(index, { prepRequirement: next });
   };
@@ -408,6 +413,23 @@ export function IngredientListEditor({
                     onChange={(e) => updateRequirement(index, { description: e.target.value })}
                   />
                 </label>
+                <label className="field">
+                  <span>Bereit vor Schritt</span>
+                  <select
+                    className="select"
+                    value={ingredient.prepRequirement?.beforeStepId ?? ''}
+                    onChange={(e) =>
+                      updateRequirement(index, { beforeStepId: e.target.value || undefined })
+                    }
+                  >
+                    <option value="">– Rezeptstart –</option>
+                    {steps.map((step) => (
+                      <option key={step.id} value={step.id}>
+                        {step.title || step.id}
+                      </option>
+                    ))}
+                  </select>
+                </label>
                 {DIET_FLAG_ORDER.map((flag) => {
                   const value = ingredient[flag];
                   return (
@@ -502,10 +524,12 @@ export function IngredientListEditor({
 export function EquipmentPicker({
   value,
   catalog,
+  steps = [],
   onChange,
 }: {
   value: RecipeEquipment[];
   catalog: EquipmentItem[];
+  steps?: StepOption[];
   onChange: (next: RecipeEquipment[]) => void;
 }) {
   const byId = new Map(value.map((item) => [item.id, item]));
@@ -527,6 +551,13 @@ export function EquipmentPicker({
         item.id === id
           ? { ...item, heatUpMinutes: heatUpMinutes === undefined || Number.isNaN(heatUpMinutes) ? undefined : heatUpMinutes }
           : item,
+      ),
+    );
+  };
+  const setBeforeStep = (id: string, beforeStepId: string | undefined) => {
+    onChange(
+      value.map((item) =>
+        item.id === id ? { ...item, beforeStepId: beforeStepId || undefined } : item,
       ),
     );
   };
@@ -565,6 +596,21 @@ export function EquipmentPicker({
                     }
                   />
                 </label>
+                <label className="editor-inline-row editor-heatup-field">
+                  <span className="fine-print">Vorheizen vor Schritt</span>
+                  <select
+                    className="select select-small"
+                    value={selected.beforeStepId ?? ''}
+                    onChange={(event) => setBeforeStep(item.id, event.target.value || undefined)}
+                  >
+                    <option value="">– Rezeptstart –</option>
+                    {steps.map((step) => (
+                      <option key={step.id} value={step.id}>
+                        {step.title || step.id}
+                      </option>
+                    ))}
+                  </select>
+                </label>
               </>
             ) : null}
           </div>
@@ -595,6 +641,21 @@ export function EquipmentPicker({
                 setHeatUp(item.id, event.target.value === '' ? undefined : Number(event.target.value))
               }
             />
+          </label>
+          <label className="editor-inline-row editor-heatup-field">
+            <span className="fine-print">Vorheizen vor Schritt</span>
+            <select
+              className="select select-small"
+              value={item.beforeStepId ?? ''}
+              onChange={(event) => setBeforeStep(item.id, event.target.value || undefined)}
+            >
+              <option value="">– Rezeptstart –</option>
+              {steps.map((step) => (
+                <option key={step.id} value={step.id}>
+                  {step.title || step.id}
+                </option>
+              ))}
+            </select>
           </label>
         </div>
       ))}
@@ -677,12 +738,14 @@ export function PreparationListEditor({
   ingredientOptions,
   catalog,
   processings = [],
+  steps = [],
 }: {
   tasks: PreparationTask[];
   onChange: (next: PreparationTask[]) => void;
   ingredientOptions: { id: string; label: string }[];
   catalog: EquipmentItem[];
   processings?: StoredProcessingItem[];
+  steps?: StepOption[];
 }) {
   const update = (index: number, patch: Partial<PreparationTask>) =>
     onChange(tasks.map((task, itemIndex) => (itemIndex === index ? { ...task, ...patch } : task)));
@@ -754,6 +817,21 @@ export function PreparationListEditor({
                   value={task.description ?? ''}
                   onChange={(e) => update(index, { description: e.target.value })}
                 />
+              </label>
+              <label className="field">
+                <span>Bereit vor Schritt</span>
+                <select
+                  className="select"
+                  value={task.beforeStepId ?? ''}
+                  onChange={(e) => update(index, { beforeStepId: e.target.value || undefined })}
+                >
+                  <option value="">– Rezeptstart –</option>
+                  {steps.map((step) => (
+                    <option key={step.id} value={step.id}>
+                      {step.title || step.id}
+                    </option>
+                  ))}
+                </select>
               </label>
               <details className="editor-details">
                 <summary>Prüfungen ({task.tests?.length ?? 0})</summary>

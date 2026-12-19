@@ -320,6 +320,7 @@ function buildEntryBundle(
       processingIds: task.processingIds ? [...task.processingIds] : undefined,
       equipmentIds: [...task.equipmentIds],
       equipmentState: task.equipmentState,
+      beforeStepId: task.beforeStepId,
       backgroundTimer: task.backgroundTimer ? { ...task.backgroundTimer } : undefined,
       alertText: task.alertText,
       nextHint: task.nextHint,
@@ -402,9 +403,10 @@ function buildMenuDependencies(tasks: MenuTask[], entries: MenuPlanEntry[]): Dep
 
     const lastStepKey = recipeSteps.length > 0 ? stepBySource.get(recipeSteps[recipeSteps.length - 1].id)?.key : undefined;
     for (const task of entryTasks) {
-      if (task.kind === 'preparation' && firstStepKey) {
-        addDep(firstStepKey, task.key);
-      }
+      if (task.kind !== 'preparation') continue;
+      const targetKey = task.beforeStepId ? stepBySource.get(task.beforeStepId)?.key : undefined;
+      const dependencyKey = targetKey ?? firstStepKey;
+      if (dependencyKey) addDep(dependencyKey, task.key);
     }
     for (const task of entryTasks) {
       if (task.key === lastStepKey) continue;

@@ -156,6 +156,7 @@ function mergeEquipment(base: RecipeEquipment[], additions: RecipeEquipment[] | 
         ...next[index],
         mandatory: next[index].mandatory || addition.mandatory,
         heatUpMinutes: next[index].heatUpMinutes ?? addition.heatUpMinutes,
+        beforeStepId: next[index].beforeStepId ?? addition.beforeStepId,
       };
     }
   }
@@ -315,7 +316,9 @@ export function compileRecipe(recipe: Recipe, selection?: CompilerSelection): Re
     ...recipe,
     ingredients: state.ingredients,
     equipment: state.equipment,
+    phases: state.phases,
     preparation: state.preparation,
+    steps: state.steps,
   });
   return {
     ...base,

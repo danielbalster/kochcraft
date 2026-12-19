@@ -31,7 +31,9 @@ Assistant planning data:
 - `FlowGraph` positions phase bars by percentage of total span, adds a patterned overlay for concurrent phases, draws axis ticks and renders a legend.
 - `flowAxisTicks()` provides shared axis ticks for both phase graph and lane timeline.
 - `splitPreparationTask()` uses explicit subtasks when present and otherwise splits title or description clauses into action subtasks using the built-in cooking vocabulary plus `Processings` actions.
-- `scheduleAssistantTasks()` orders tasks by dependencies, earliest recipe offsets, lane availability and active time; passive waits do not block the lane.
+- `scheduleAssistantTasks()` orders tasks by dependencies, earliest recipe offsets, lane availability and active time; passive waits do not block the lane; preparation tasks with a `beforeStepId` are placed backwards from the target step start and block that step until finished.
+- `flowPhasesWithLead()` positions advance tasks at `lead + targetStart - duration` using shared step start offsets, so targeted heat-up and requirement bars sit just before their dependent step and can appear inside the active timeline when lead is zero.
+- The effective lead time derives from each advance task's overflow past its target step start, with manual lead time as floor.
 - `taskActivity()`, `taskSpanMinutes()`, `taskActiveMinutes()` and `taskWaitMinutes()` classify busy versus waiting time and background timers.
 - `deriveLaneWaits()` computes handoff wait gaps and process waits for a lane.
 - `useProcessings()` loads the editable processing reference database for plan derivation.

@@ -368,6 +368,7 @@ export function CompilerEditor({
                             units={units}
                             recipes={recipes}
                             currentRecipeId={recipe.id}
+                            steps={anchorOptions}
                           />
                         </details>
 
@@ -376,6 +377,7 @@ export function CompilerEditor({
                           <EquipmentPicker
                             value={option.equipment ?? []}
                             catalog={catalog}
+                            steps={anchorOptions}
                             onChange={(equipment) =>
                               updateOption(slotIndex, optionIndex, { equipment: equipment.length ? equipment : undefined })
                             }
@@ -394,6 +396,7 @@ export function CompilerEditor({
                             ingredientOptions={omitIngredientOptions}
                             catalog={catalog}
                             processings={processing}
+                            steps={anchorOptions}
                           />
                         </details>
 

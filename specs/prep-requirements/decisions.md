@@ -48,3 +48,17 @@ Status: Accepted
 Decision: The recipe editor forms, the editor equipment database form, import normalization, validation and the machine interface payloads handle `prepRequirement` and `heatUpMinutes`.
 
 Consequences: Users can author and exchange recipes and databases with the new fields; validation catches incomplete entries early.
+
+## D-008: Advance tasks depend on a target step and schedule backwards
+Status: Accepted
+
+Decision: `RecipeEquipment`, `IngredientPrepRequirement` and `PreparationTask` accept an optional `beforeStepId`. Generated heat-up tasks default to the first recipe step using the appliance; generated ingredient requirement tasks default to the first step using the ingredient; explicit preparation tasks default to recipe start. A targeted task is placed so it ends when the target step starts.
+
+Consequences: Preheating happens right before the appliance is actually needed instead of during earlier passive waits such as proofing. Authors can override the target step per recipe. Recipe steps are the shared action vocabulary for preparation and cooking phases; unknown references fail validation.
+
+## D-009: Lead time measures overflow past the target step start
+Status: Accepted
+
+Decision: Each advance task contributes `max(0, duration - targetStartMinutes)` to the effective lead time; untargeted tasks contribute their full duration because their target start is zero. The manual lead time remains a floor.
+
+Consequences: Advance work that fits into earlier active recipe time no longer inflates lead time. The flow graph and assistant/menu schedules use the same target offsets so all views stay consistent.

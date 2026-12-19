@@ -179,6 +179,114 @@ test('validation reports requirement and heat-up errors', () => {
   assert.match(messages, /Vorheizzeit von "backofen"/);
 });
 
+test('heat-up tasks target the first step using the equipment and schedule backwards', () => {
+  const recipe = sampleRecipe();
+  recipe.totalMinutes = 80;
+  recipe.ingredients = [{ id: 'salz', name: 'Salz', mandatory: true }];
+  recipe.equipment = [{ id: 'backofen', mandatory: true }];
+  recipe.phases = [
+    { id: 'gehen', name: 'Gehen', startMinute: 0, durationMinutes: 60 },
+    { id: 'backen', name: 'Backen', startMinute: 60, durationMinutes: 20 },
+  ];
+  recipe.steps = [
+    { id: 'gehen', phaseId: 'gehen', title: 'Teig gehen lassen', instruction: 'Gehen lassen.', durationMinutes: 60 },
+    {
+      id: 'backen',
+      phaseId: 'backen',
+      title: 'Brot backen',
+      instruction: 'Backen.',
+      durationMinutes: 20,
+      equipmentIds: ['backofen'],
+    },
+  ];
+  const tasks = heatUpTasks(recipe, catalog);
+  assert.equal(tasks.length, 1);
+  assert.equal(tasks[0].beforeStepId, 'backen');
+  assert.equal(effectiveLeadTimeMinutes(recipe, catalog), 0);
+
+  const flow = flowPhasesWithLead(recipe, leadTimeTasks(recipe, catalog), 0);
+  assert.equal(flow.totalMinutes, 80);
+  const heatUp = flow.phases.find((phase) => phase.id === 'lead:heatup:backofen');
+  assert.ok(heatUp);
+  assert.equal(heatUp.startMinute, 45);
+  assert.equal(heatUp.durationMinutes, 15);
+  assert.equal(flow.phases.find((phase) => phase.id === 'backen')?.startMinute, 60);
+});
+
+test('explicit beforeStepId overrides the target and shortens lead time', () => {
+  const recipe = sampleRecipe();
+  recipe.ingredients = [{ id: 'salz', name: 'Salz', mandatory: true }];
+  recipe.equipment = [{ id: 'backofen', mandatory: true, beforeStepId: 's2' }];
+  recipe.phases = [{ id: 'backen', name: 'Backen', startMinute: 0, durationMinutes: 40 }];
+  recipe.steps = [
+    {
+      id: 's1',
+      phaseId: 'backen',
+      title: 'Vorbereiten',
+      instruction: 'Vorbereiten.',
+      durationMinutes: 20,
+      equipmentIds: ['backofen'],
+    },
+    {
+      id: 's2',
+      phaseId: 'backen',
+      title: 'Backen',
+      instruction: 'Backen.',
+      durationMinutes: 20,
+      equipmentIds: ['backofen'],
+    },
+  ];
+  recipe.totalMinutes = 40;
+  const tasks = heatUpTasks(recipe, catalog);
+  assert.equal(tasks[0].beforeStepId, 's2');
+  assert.equal(effectiveLeadTimeMinutes(recipe, catalog), 0);
+  const flow = flowPhasesWithLead(recipe, leadTimeTasks(recipe, catalog), 0);
+  assert.equal(flow.phases.find((phase) => phase.id === 'lead:heatup:backofen')?.startMinute, 5);
+});
+
+test('ingredient requirements reverse schedule from their target step', () => {
+  const recipe = sampleRecipe();
+  recipe.equipment = [];
+  recipe.phases = [{ id: 'backen', name: 'Kochen', startMinute: 0, durationMinutes: 40 }];
+  recipe.steps = [
+    { id: 's1', phaseId: 'backen', title: 'Vorbereiten', instruction: 'Vorbereiten.', durationMinutes: 20 },
+    {
+      id: 's2',
+      phaseId: 'backen',
+      title: 'Backen',
+      instruction: 'Backen.',
+      durationMinutes: 20,
+      ingredients: [{ id: 'butter' }],
+    },
+  ];
+  recipe.totalMinutes = 40;
+  assert.equal(effectiveLeadTimeMinutes(recipe, catalog), 10);
+  const task = ingredientPrepTasks(recipe)[0];
+  assert.equal(task.beforeStepId, 's2');
+  const flow = flowPhasesWithLead(recipe, leadTimeTasks(recipe, catalog), 10);
+  const prep = flow.phases.find((phase) => phase.id === 'lead:ingredient-prep:butter');
+  assert.ok(prep);
+  assert.equal(prep.startMinute, 0);
+  assert.equal(prep.durationMinutes, 30);
+  assert.equal(flow.phases.find((phase) => phase.id === 'backen')?.startMinute, 10);
+});
+
+test('validation reports unknown beforeStepId references', () => {
+  const recipe = sampleRecipe();
+  recipe.ingredients[0].prepRequirement = {
+    label: 'Zimmertemperatur',
+    beforeStepId: 'fehlt-zutat',
+  };
+  recipe.equipment[0].beforeStepId = 'fehlt-geraet';
+  recipe.preparation[0].beforeStepId = 'fehlt-vorbereitung';
+  const messages = validateRecipe(recipe)
+    .map((issue) => issue.message)
+    .join(' | ');
+  assert.match(messages, /unbekannten Schritt "fehlt-zutat"/);
+  assert.match(messages, /unbekannten Schritt "fehlt-geraet"/);
+  assert.match(messages, /unbekannten Schritt "fehlt-vorbereitung"/);
+});
+
 test('seed catalog and recipes carry prep requirements', () => {
   const equipment = JSON.parse(
     readFileSync(join(process.cwd(), 'public', 'data', 'equipment.json'), 'utf8'),

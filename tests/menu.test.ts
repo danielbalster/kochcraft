@@ -457,6 +457,62 @@ test('per-person recipe customizations label dishes and round-trip through the p
   );
 });
 
+test('targeted advance tasks schedule backwards from their dependent step', () => {
+  const recipe: Recipe = {
+    ...recipeB(),
+    id: 'menu-bake',
+    totalMinutes: 80,
+    equipment: [{ id: 'backofen', mandatory: true }],
+    phases: [
+      { id: 'gehen', name: 'Gehen', startMinute: 0, durationMinutes: 60 },
+      { id: 'backen', name: 'Backen', startMinute: 60, durationMinutes: 20 },
+    ],
+    preparation: [],
+    steps: [
+      {
+        id: 'gehen',
+        phaseId: 'gehen',
+        title: 'Teig gehen lassen',
+        instruction: 'Teig abgedeckt gehen lassen.',
+        durationMinutes: 60,
+      },
+      {
+        id: 'backen',
+        phaseId: 'backen',
+        title: 'Brot backen',
+        instruction: 'Brot im Ofen backen.',
+        durationMinutes: 20,
+        equipmentIds: ['backofen'],
+      },
+    ],
+  };
+  const menu: Menu = {
+    id: 'menu-targeted',
+    name: 'Backmenü',
+    assistantCount: 0,
+    taskAssignments: {},
+    courses: [
+      {
+        id: 'course-bread',
+        title: 'Hauptgang',
+        entries: [{ id: 'entry-bread', recipeId: 'menu-bake', portions: 2 }],
+      },
+    ],
+  };
+  const plan = buildMenuPlan({
+    menu,
+    recipesById: new Map([['menu-bake', recipe]]),
+    catalog: [{ id: 'backofen', name: 'Backofen', category: 'Backen', heatUpMinutes: 15 }],
+  });
+  const bakeStep = plan.tasks.find((task) => task.key === 'entry-bread:step:backen');
+  const heatUp = plan.tasks.find((task) => task.key === 'entry-bread:prep:heatup:backofen');
+  assert.ok(bakeStep);
+  assert.ok(heatUp);
+  assert.ok(Math.abs(menuTaskEndOffset(heatUp) - bakeStep.startOffsetMinutes) < 0.001);
+  assert.ok(Math.abs(heatUp.startOffsetMinutes - (bakeStep.startOffsetMinutes - 15)) < 0.001);
+  assert.equal(plan.startBeforeServeMinutes, 80);
+});
+
 test('applyMenuRolePlan reproduces payload assignments and reschedules', () => {
   const plan = buildMenuPlan({ menu: sampleMenu(2), recipesById: recipesById() });
   const payload = createMenuPayload(plan, 'assist-1');

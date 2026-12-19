@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature, the Step Tests feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization, the Catalog Info Pages feature and the Menu feature are implemented and build successfully. Time Management, Assistants, Recipe Editor, Catalog Info Pages, Menu and Step Tests await user approval for their latest changes.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature with action-dependent reverse scheduling, the Step Tests feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization, the Catalog Info Pages feature and the Menu feature are implemented and build successfully. Prep Requirements, Time Management, Assistants, Recipe Editor, Catalog Info Pages, Menu and Step Tests await user approval for their latest changes.
 
 ## Feature Status
 
@@ -29,7 +29,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Development Workflow](specs/development-workflow/state.md) | implemented | approved | Skill, specs, approval gate, handover |
 | [Sub-Recipes](specs/sub-recipes/state.md) | implemented | approved | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
 | [Dietary Filters](specs/dietary-filters/state.md) | implemented | approved | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
-| [Prep Requirements](specs/prep-requirements/state.md) | implemented | approved | Heat-up times and ingredient state requirements as advance tasks, derived lead time, flow lead segment |
+| [Prep Requirements](specs/prep-requirements/state.md) | implemented | pending user approval | Action-dependent advance tasks reverse scheduled from target step, derived lead time, flow placement |
 | [Assistants](specs/assistants/state.md) | implemented | pending user approval | Auto role split with time plan assignments and processings subtasks, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
 | [Menu](specs/menu/state.md) | implemented | pending user approval | Named multi-course menus, per-entry portions and compiler config, global backward timeline from serving, solo Chef lane and team roles with QR handoff |
 | [Catalog Info Pages](specs/catalog-info-pages/state.md) | implemented | pending user approval | Ingredient and equipment info pages, labeled identity-only search results, per-item recipe flow links, enriched equipment descriptions |
@@ -89,6 +89,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
 - Review and approve the Menu feature.
 - Review and approve the updated Time Management, Assistants and Recipe Editor specifications, including assistant lanes, drag assignment, processings action verbs and preparation subtasks.
+- Review and approve the Prep Requirements action-dependent reverse scheduling changes (heat-up and ingredient-state tasks ending at their target step).
 - Review and approve the Sanddorn, sill, Balkan, Rentier, basic egg, regional German, North Sea and camping recipe additions.
 - Collect feedback on recipes, categories, presets and compiler options for refinement.
 - Review dietary classifications on request (for example animal-rennet cheeses, wine-derived vinegars, Worcestersauce and processed alternatives).

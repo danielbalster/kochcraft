@@ -342,6 +342,33 @@ export function resolveStep(step: CookingStep, equipmentIds: string[]): Resolved
   return { ...step };
 }
 
+export function stepStartOffsets(
+  recipe: Recipe,
+  equipmentIds?: string[],
+): Map<string, number> {
+  const selected = equipmentIds ?? getMandatoryEquipmentIds(recipe);
+  const offsets = new Map<string, number>();
+  const phaseCursors = new Map<string, number>();
+  for (const phase of recipe.phases) phaseCursors.set(phase.id, phase.startMinute);
+  let fallbackCursor = 0;
+  for (const step of recipe.steps) {
+    const resolved = resolveStep(step, selected);
+    const duration = resolved.durationMinutes ?? 0;
+    const phase = recipe.phases.find((entry) => entry.id === step.phaseId);
+    let startOffset = 0;
+    if (phase) {
+      const cursor = Math.max(phase.startMinute, phaseCursors.get(phase.id) ?? phase.startMinute);
+      startOffset = cursor;
+      phaseCursors.set(phase.id, cursor + duration);
+    } else {
+      startOffset = fallbackCursor;
+      fallbackCursor += duration;
+    }
+    offsets.set(step.id, startOffset);
+  }
+  return offsets;
+}
+
 export interface PhaseLane {
   phase: Phase;
   lane: number;

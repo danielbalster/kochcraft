@@ -1,6 +1,6 @@
 import { compileRecipe, hasCompiler, isCompilerSelectionReady, resolveCompilerSelection } from './foodCompiler.ts';
 import { preparationChecklist } from './prepRequirements.ts';
-import { getSelectedEquipment, normalizeText, resolveStep } from './recipes.ts';
+import { getSelectedEquipment, normalizeText, resolveStep, stepStartOffsets } from './recipes.ts';
 import { resolveSubRecipes } from './subRecipes.ts';
 import type {
   AssistantHandoff,
@@ -566,6 +566,7 @@ function buildTasks(
   for (const preparation of checklist) {
     const explicitSubtasks = Boolean(preparation.subtasks && preparation.subtasks.length > 0);
     const subtasks = splitPreparationTask(preparation, recipe, processings);
+    const beforeStepId = preparation.beforeStepId?.trim() || undefined;
     if (subtasks.length <= 1 && !explicitSubtasks) {
       const subtask = subtasks[0];
       tasks.push({
@@ -581,6 +582,7 @@ function buildTasks(
         ingredientIds: subtask.ingredientIds,
         processingIds: subtask.processings,
         equipmentIds: subtask.equipmentIds,
+        ...(beforeStepId ? { beforeStepId } : {}),
         tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
       });
       continue;
@@ -601,28 +603,17 @@ function buildTasks(
         ingredientIds: subtask.ingredientIds,
         processingIds: subtask.processings,
         equipmentIds: subtask.equipmentIds,
+        ...(beforeStepId ? { beforeStepId } : {}),
         tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
       });
     });
   }
 
-  const phaseCursors = new Map<string, number>();
-  for (const phase of recipe.phases) phaseCursors.set(phase.id, phase.startMinute);
-  let fallbackCursor = 0;
+  const stepOffsets = stepStartOffsets(recipe, selectedEquipment);
 
   for (const step of recipe.steps) {
     const resolved = resolveStep(step, selectedEquipment);
-    const duration = resolved.durationMinutes ?? 0;
-    const phase = recipe.phases.find((entry) => entry.id === step.phaseId);
-    let startOffset = 0;
-    if (phase) {
-      const cursor = Math.max(phase.startMinute, phaseCursors.get(phase.id) ?? phase.startMinute);
-      startOffset = cursor;
-      phaseCursors.set(phase.id, cursor + duration);
-    } else {
-      startOffset = fallbackCursor;
-      fallbackCursor += duration;
-    }
+    const startOffset = stepOffsets.get(step.id) ?? 0;
     const ingredientForms: Record<string, string> = {};
     for (const ingredient of step.ingredients ?? []) {
       if (ingredient.form) ingredientForms[ingredient.id] = ingredient.form;
@@ -802,6 +793,15 @@ function buildTaskDependencies(tasks: AssistantTask[]): Map<string, Set<string>>
       }
     }
   }
+  const stepBySource = new Map<string, AssistantTask>();
+  for (const task of tasks) {
+    if (task.kind === 'step') stepBySource.set(task.sourceId, task);
+  }
+  for (const task of tasks) {
+    if (task.kind !== 'preparation' || !task.beforeStepId) continue;
+    const stepTask = stepBySource.get(task.beforeStepId);
+    if (stepTask && stepTask.id !== task.id) deps.get(stepTask.id)!.add(task.id);
+  }
   const lastStepByPhase = new Map<string, AssistantTask>();
   for (const task of tasks) {
     if (task.kind !== 'step') continue;
@@ -820,9 +820,55 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
   const order = new Map(tasks.map((task, index) => [task.id, index]));
   const byId = new Map(tasks.map((task) => [task.id, task]));
   const ends = new Map<string, number>();
-  const laneCursors = new Map<string, number>();
+  const laneBusy = new Map<string, Array<{ start: number; end: number }>>();
   const remaining = new Set(tasks.map((task) => task.id));
   const limit = tasks.length * tasks.length + tasks.length + 10;
+
+  const addLaneInterval = (roleId: string, start: number, active: number) => {
+    if (active <= 0) return;
+    const list = laneBusy.get(roleId) ?? [];
+    list.push({ start, end: start + active });
+    list.sort((a, b) => a.start - b.start);
+    laneBusy.set(roleId, list);
+  };
+
+  const earliestLaneStart = (roleId: string, earliest: number, active: number): number => {
+    if (active <= 0) return earliest;
+    let start = earliest;
+    for (let guard = 0; guard < 1000; guard += 1) {
+      const conflict = (laneBusy.get(roleId) ?? []).find(
+        (interval) => start < interval.end && start + active > interval.start,
+      );
+      if (!conflict) break;
+      start = conflict.end;
+    }
+    return start;
+  };
+
+  const latestLaneStartBefore = (
+    roleId: string,
+    earliest: number,
+    latest: number,
+    active: number,
+  ): number | null => {
+    if (latest < earliest) return null;
+    if (active <= 0) return latest;
+    let start = latest;
+    for (let guard = 0; guard < 1000; guard += 1) {
+      const conflicts = (laneBusy.get(roleId) ?? []).filter(
+        (interval) => start < interval.end && start + active > interval.start,
+      );
+      if (conflicts.length === 0) break;
+      start = Math.min(...conflicts.map((interval) => interval.start - active));
+    }
+    return start >= earliest ? start : null;
+  };
+
+  const targetStep = (task: AssistantTask): AssistantTask | undefined => {
+    if (!task.beforeStepId) return undefined;
+    const stepTask = byId.get(`step:${task.beforeStepId}`);
+    return stepTask?.kind === 'step' ? stepTask : undefined;
+  };
 
   for (let step = 0; remaining.size > 0 && step < limit; step += 1) {
     let best: { task: AssistantTask; ready: number; index: number } | null = null;
@@ -842,8 +888,22 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
       if (!allDone) continue;
       const roleId = roleIds.has(task.roleId) ? task.roleId : chefId;
       const base = task.earliestStartMinutes ?? 0;
-      const laneFree = laneCursors.get(roleId) ?? 0;
-      const ready = Math.max(base, laneFree, depEnd);
+      const active = taskActiveMinutes(task);
+      const earliest = Math.max(base, depEnd, 0);
+      const target = targetStep(task);
+      let ready: number;
+      if (target) {
+        const targetEnd = target.earliestStartMinutes ?? target.startOffsetMinutes ?? 0;
+        const desiredStart = targetEnd - taskSpanMinutes(task);
+        if (desiredStart >= earliest) {
+          const latestStart = latestLaneStartBefore(roleId, earliest, desiredStart, active);
+          ready = latestStart !== null ? latestStart : earliestLaneStart(roleId, earliest, active);
+        } else {
+          ready = earliestLaneStart(roleId, earliest, active);
+        }
+      } else {
+        ready = earliestLaneStart(roleId, earliest, active);
+      }
       const index = order.get(taskId) ?? 0;
       if (!best || ready < best.ready || (ready === best.ready && index < best.index)) {
         best = { task, ready, index };
@@ -855,6 +915,7 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
       task.roleId = roleIds.has(task.roleId) ? task.roleId : chefId;
       task.startOffsetMinutes = task.earliestStartMinutes ?? 0;
       ends.set(task.id, taskEndOffset(task));
+      addLaneInterval(task.roleId, task.startOffsetMinutes, taskActiveMinutes(task));
       remaining.delete(task.id);
       continue;
     }
@@ -863,7 +924,7 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
     task.roleId = roleId;
     task.startOffsetMinutes = ready;
     ends.set(task.id, taskEndOffset(task));
-    laneCursors.set(roleId, ready + taskActiveMinutes(task));
+    addLaneInterval(roleId, ready, taskActiveMinutes(task));
     remaining.delete(task.id);
   }
 }

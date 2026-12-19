@@ -14,6 +14,7 @@ export interface IngredientPrepRequirement {
   label: string;
   description?: string;
   durationMinutes?: number;
+  beforeStepId?: string;
 }
 
 export interface Ingredient extends DietFlags {
@@ -33,6 +34,7 @@ export interface RecipeEquipment {
   id: string;
   mandatory: boolean;
   heatUpMinutes?: number;
+  beforeStepId?: string;
 }
 
 export interface EquipmentItem {
@@ -151,6 +153,7 @@ export interface PreparationTask {
   durationMinutes?: number;
   ingredientIds?: string[];
   equipmentIds?: string[];
+  beforeStepId?: string;
   subtasks?: PreparationSubtask[];
   tests?: StepTest[];
 }
@@ -331,6 +334,7 @@ export interface AssistantTask {
   processingIds?: string[];
   equipmentIds: string[];
   equipmentState?: string;
+  beforeStepId?: string;
   backgroundTimer?: BackgroundTimerDefinition;
   alertText?: string;
   nextHint?: string;
@@ -456,6 +460,7 @@ export interface MenuTask {
   processingIds?: string[];
   equipmentIds: string[];
   equipmentState?: string;
+  beforeStepId?: string;
   backgroundTimer?: BackgroundTimerDefinition;
   alertText?: string;
   nextHint?: string;

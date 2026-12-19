@@ -65,6 +65,12 @@ export function RecipePage() {
   const leadTimeMinutes = effectiveLeadTimeMinutes(recipe, catalog, selectedEquipment);
   const hasLeadTime = leadTimeMinutes > 0;
   const leadTasks = leadTimeTasks(recipe, catalog, selectedEquipment);
+  const stepTitles = new Map(recipe.steps.map((step) => [step.id, step.title]));
+  const leadTaskLabel = (task: (typeof leadTasks)[number]) => {
+    const targetTitle = task.beforeStepId ? stepTitles.get(task.beforeStepId) : undefined;
+    const target = targetTitle ? ` vor „${targetTitle}“` : '';
+    return `${task.title} (${formatMinutes(task.durationMinutes ?? 0)})${target}`;
+  };
   const ingredientRequirements = recipe.ingredients.filter(
     (ingredient) => Boolean(ingredient.prepRequirement?.label?.trim()),
   );
@@ -179,12 +185,10 @@ export function RecipePage() {
             <span>{recipeSeasonsLabel(recipe)}</span>
           </div>
 
-          {hasLeadTime && leadTasks.length > 0 ? (
+          {leadTasks.length > 0 ? (
             <div className="info-box">
-              <strong>Vorlauf einplanen:</strong>{' '}
-              {leadTasks
-                .map((task) => `${task.title} (${formatMinutes(task.durationMinutes ?? 0)})`)
-                .join(', ')}
+              <strong>{hasLeadTime ? 'Vorlauf einplanen:' : 'Rechtzeitig vorbereiten:'}</strong>{' '}
+              {leadTasks.map(leadTaskLabel).join(', ')}
             </div>
           ) : null}
 

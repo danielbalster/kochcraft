@@ -38,3 +38,14 @@
 ## Documentation
 
 - [x] Update `specs/README.md` and `HANDOVER.md` after implementation and request approval.
+
+## Action-Dependent Reverse Scheduling
+
+- [x] Add optional `beforeStepId` to recipe equipment, ingredient prep requirements, preparation tasks, assistant tasks and menu tasks.
+- [x] Add `stepStartOffsets` and target auto-detection for equipment heat-up and ingredient requirements.
+- [x] Derive lead time from advance-task overflow past the target step start.
+- [x] Position flow graph advance bars backwards from their target step, including inside the active timeline when lead is zero.
+- [x] Reverse schedule targeted tasks in assistant and menu plans.
+- [x] Add editor target step selectors, normalization and validation for step references.
+- [x] Show target step hints on recipe detail, prep checklist, time plan and flow graph context.
+- [x] Add targeted tests for target detection, lead-time overflow, flow placement, assistant and menu scheduling and validation.

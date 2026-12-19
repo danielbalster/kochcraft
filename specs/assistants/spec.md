@@ -35,7 +35,7 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
   - Work is balanced across the available role count. When fewer roles are needed than assistants selected, remaining roles receive meaningful sharing of prep and side tasks instead of staying empty.
   - Assistant role names derive from their lane; fallback names are `Assistenz 1`, `Assistenz 2` and so on.
   - Task assignments made in the recipe time plan override the automatic role split and are respected by the assistant plan and QR payload.
-  - A scheduler computes task start offsets from recipe timing, ingredient and phase dependencies, lane availability and active time; passive process waits do not block a lane.
+  - A scheduler computes task start offsets from recipe timing, ingredient and phase dependencies, lane availability and active time; passive process waits do not block a lane; advance tasks with a target step (such as preheating before the oven step) are placed backwards from that step start.
   - Busy time and waiting time (process waits and handoff waits) are distinguished so timelines show when a participant works, waits for a machine or waits for a delivery.
 - The setup preview shows each role with its name and ordered task list, including durations and ingredients, before anything is started.
 

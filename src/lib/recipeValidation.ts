@@ -129,6 +129,22 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     add('media', `Fehlende Bilddateien: ${options.missingImages.join(', ')}.`);
   }
 
+  const stepIds = new Set(recipe.steps.map((step) => step.id));
+  const validateBeforeStepId = (
+    value: string | undefined,
+    context: ValidationSection,
+    label: string,
+  ) => {
+    if (value === undefined) return;
+    if (!isNonEmpty(value)) {
+      add(context, `${label} hat eine leere Schritt-Referenz.`);
+      return;
+    }
+    if (!stepIds.has(value.trim())) {
+      add(context, `${label} verweist auf einen unbekannten Schritt "${value}".`);
+    }
+  };
+
   if (recipe.ingredients.length === 0) add('ingredients', 'Mindestens eine Zutat wird benötigt.');
   for (const duplicate of findDuplicates(recipe.ingredients.map((ingredient) => ingredient.id))) {
     add('ingredients', `Zutaten-ID "${duplicate}" wird mehrfach verwendet.`);
@@ -157,6 +173,7 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     if (!isNonNegative(requirement.durationMinutes)) {
       add(context, `Wartezeit von ${label} darf nicht negativ sein.`);
     }
+    validateBeforeStepId(requirement.beforeStepId, context, `Vorbereitungszustand von ${label}`);
   };
   for (const ingredient of recipe.ingredients) {
     if (!isNonEmpty(ingredient.id)) add('ingredients', 'Eine Zutat hat keine ID.');
@@ -185,6 +202,7 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     if (!isNonNegative(item.heatUpMinutes)) {
       add('equipment', `Vorheizzeit von "${item.id}" darf nicht negativ sein.`);
     }
+    validateBeforeStepId(item.beforeStepId, 'equipment', `Gerät "${item.id}"`);
   }
 
   const phaseIds = new Set(recipe.phases.map((phase) => phase.id));
@@ -213,6 +231,7 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     if (!isNonNegative(task.durationMinutes)) {
       add('preparation', `Dauer von "${task.title || task.id}" darf nicht negativ sein.`);
     }
+    validateBeforeStepId(task.beforeStepId, 'preparation', `Aufgabe "${task.title || task.id}"`);
     validateStepTests(task.tests, add, 'preparation', `Aufgabe "${task.title || task.id}"`);
     validatePreparationSubtasks(
       task,
@@ -336,6 +355,17 @@ function validateCompiler(
       if (!isNonEmpty(option.name)) {
         add('compiler', `Option "${option.id || 'ohne ID'}" in Slot "${slot.name || slot.id}" hat keinen Namen.`);
       }
+      const optionOwnStepIds = new Set((option.steps ?? []).map((step) => step.id));
+      const validateOptionBeforeStepId = (value: string | undefined, label: string) => {
+        if (value === undefined) return;
+        if (!isNonEmpty(value)) {
+          add('compiler', `${label} hat eine leere Schritt-Referenz.`);
+          return;
+        }
+        if (!baseStepIds.has(value.trim()) && !optionOwnStepIds.has(value.trim())) {
+          add('compiler', `${label} verweist auf einen unbekannten Schritt "${value}".`);
+        }
+      };
       for (const duplicate of findDuplicates((option.ingredients ?? []).map((ingredient) => ingredient.id))) {
         add('compiler', `Zutaten-ID "${duplicate}" wird in Option "${option.name || option.id}" mehrfach verwendet.`);
       }
@@ -357,6 +387,10 @@ function validateCompiler(
           if (!isNonNegative(ingredient.prepRequirement.durationMinutes)) {
             add('compiler', `Wartezeit einer Zutat in Option "${option.name || option.id}" darf nicht negativ sein.`);
           }
+          validateOptionBeforeStepId(
+            ingredient.prepRequirement.beforeStepId,
+            `Vorbereitungszustand einer Zutat in Option "${option.name || option.id}"`,
+          );
         }
         if (ingredient.subRecipeId !== undefined) {
           if (!isNonEmpty(ingredient.subRecipeId)) {
@@ -375,6 +409,10 @@ function validateCompiler(
         if (!isNonNegative(item.heatUpMinutes)) {
           add('compiler', `Vorheizzeit von "${item.id}" in Option "${option.name || option.id}" darf nicht negativ sein.`);
         }
+        validateOptionBeforeStepId(
+          item.beforeStepId,
+          `Gerät "${item.id}" in Option "${option.name || option.id}"`,
+        );
       }
       const optionPhaseIds = new Set(basePhaseIds);
       for (const phase of option.phases ?? []) {
@@ -446,6 +484,10 @@ function validateCompiler(
           if (!isNonNegative(task.durationMinutes)) {
             add('compiler', `Dauer einer Vorbereitungsaufgabe in Option "${option.name || option.id}" darf nicht negativ sein.`);
           }
+          validateOptionBeforeStepId(
+            task.beforeStepId,
+            `Vorbereitungsaufgabe in Option "${option.name || option.id}"`,
+          );
           validateStepTests(
             task.tests,
             add,

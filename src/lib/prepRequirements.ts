@@ -1,5 +1,10 @@
-import { equipmentName, getSelectedEquipment } from './recipes.ts';
+import {
+  equipmentName,
+  getSelectedEquipment,
+  stepStartOffsets,
+} from './recipes.ts';
 import type {
+  CookingStep,
   EquipmentItem,
   Phase,
   PreparationTask,
@@ -18,6 +23,65 @@ export function effectiveHeatUpMinutes(
   return value;
 }
 
+export function firstStepUsingEquipment(recipe: Recipe, equipmentId: string): string | undefined {
+  for (const step of recipe.steps) {
+    if (step.equipmentIds?.includes(equipmentId)) return step.id;
+    if (step.variants && Object.prototype.hasOwnProperty.call(step.variants, equipmentId)) {
+      return step.id;
+    }
+  }
+  return undefined;
+}
+
+export function firstStepUsingIngredient(recipe: Recipe, ingredientId: string): string | undefined {
+  for (const step of recipe.steps) {
+    if (step.ingredients?.some((entry) => entry.id === ingredientId)) return step.id;
+  }
+  return undefined;
+}
+
+export function prepTaskBeforeStepId(task: PreparationTask): string | undefined {
+  const value = task.beforeStepId?.trim();
+  return value ? value : undefined;
+}
+
+export function prepTaskTargetStartMinutes(
+  recipe: Recipe,
+  task: PreparationTask,
+  offsets?: Map<string, number>,
+): number {
+  const beforeStepId = prepTaskBeforeStepId(task);
+  if (!beforeStepId) return 0;
+  const map = offsets ?? stepStartOffsets(recipe);
+  return map.get(beforeStepId) ?? 0;
+}
+
+export function prepTaskTargetStep(recipe: Recipe, task: PreparationTask): CookingStep | undefined {
+  const beforeStepId = prepTaskBeforeStepId(task);
+  if (!beforeStepId) return undefined;
+  return recipe.steps.find((step) => step.id === beforeStepId);
+}
+
+export interface AdvanceTaskTiming {
+  targetStartMinutes: number;
+  startMinutes: number;
+  endMinutes: number;
+}
+
+export function advanceTaskTiming(
+  recipe: Recipe,
+  task: PreparationTask,
+  offsets?: Map<string, number>,
+): AdvanceTaskTiming {
+  const duration = Math.max(0, task.durationMinutes ?? 0);
+  const targetStartMinutes = prepTaskTargetStartMinutes(recipe, task, offsets);
+  return {
+    targetStartMinutes,
+    startMinutes: targetStartMinutes - duration,
+    endMinutes: targetStartMinutes,
+  };
+}
+
 export function ingredientPrepTasks(recipe: Recipe): PreparationTask[] {
   const tasks: PreparationTask[] = [];
   for (const ingredient of recipe.ingredients) {
@@ -25,12 +89,15 @@ export function ingredientPrepTasks(recipe: Recipe): PreparationTask[] {
     if (!requirement) continue;
     const label = requirement.label?.trim();
     if (!label) continue;
+    const beforeStepId =
+      requirement.beforeStepId?.trim() || firstStepUsingIngredient(recipe, ingredient.id);
     tasks.push({
       id: `ingredient-prep:${ingredient.id}`,
       title: `${ingredient.name}: ${label}`,
       description: requirement.description,
       durationMinutes: requirement.durationMinutes,
       ingredientIds: [ingredient.id],
+      ...(beforeStepId ? { beforeStepId } : {}),
     });
   }
   return tasks;
@@ -55,11 +122,14 @@ export function heatUpTasks(
     if (explicitHeatUps.has(entry.id)) continue;
     const minutes = effectiveHeatUpMinutes(entry, catalogById.get(entry.id));
     if (minutes === undefined) continue;
+    const beforeStepId =
+      entry.beforeStepId?.trim() || firstStepUsingEquipment(recipe, entry.id);
     tasks.push({
       id: `heatup:${entry.id}`,
       title: `${equipmentName(catalog, entry.id)} vorheizen`,
       durationMinutes: minutes,
       equipmentIds: [entry.id],
+      ...(beforeStepId ? { beforeStepId } : {}),
     });
   }
   return tasks;
@@ -90,15 +160,13 @@ export function effectiveLeadTimeMinutes(
   catalog: EquipmentItem[] = [],
   selectedEquipmentIds?: string[],
 ): number {
+  const offsets = stepStartOffsets(recipe, selectedEquipmentIds);
   let lead = Math.max(0, recipe.leadTimeMinutes);
-  for (const task of advanceTasks(recipe, catalog, selectedEquipmentIds)) {
-    lead = Math.max(lead, task.durationMinutes ?? 0);
-  }
-  for (const task of recipe.preparation) {
+  for (const task of leadTimeTasks(recipe, catalog, selectedEquipmentIds)) {
     const duration = task.durationMinutes ?? 0;
-    if (duration >= PREPARATION_HOUSEWORK_THRESHOLD_MINUTES) {
-      lead = Math.max(lead, duration);
-    }
+    if (duration <= 0) continue;
+    const target = prepTaskTargetStartMinutes(recipe, task, offsets);
+    lead = Math.max(lead, Math.max(0, duration - target));
   }
   return lead;
 }
@@ -120,24 +188,33 @@ export function flowPhasesWithLead(
   recipe: Recipe,
   advance: PreparationTask[],
   leadMinutes: number,
+  selectedEquipmentIds?: string[],
 ): { phases: Phase[]; totalMinutes: number } {
-  if (leadMinutes <= 0) {
-    return { phases: recipe.phases, totalMinutes: recipe.totalMinutes };
-  }
+  const offsets = stepStartOffsets(recipe, selectedEquipmentIds);
   const leadPhases: Phase[] = advance
     .filter((task) => (task.durationMinutes ?? 0) > 0)
-    .map((task) => ({
-      id: `lead:${task.id}`,
-      name: task.title,
-      startMinute: Math.max(0, leadMinutes - (task.durationMinutes ?? 0)),
-      durationMinutes: task.durationMinutes ?? 0,
-    }));
+    .map((task) => {
+      const timing = advanceTaskTiming(recipe, task, offsets);
+      return {
+        id: `lead:${task.id}`,
+        name: task.title,
+        startMinute: Math.max(0, leadMinutes + timing.startMinutes),
+        durationMinutes: task.durationMinutes ?? 0,
+      };
+    });
+  if (leadMinutes <= 0 && leadPhases.length === 0) {
+    return { phases: recipe.phases, totalMinutes: recipe.totalMinutes };
+  }
   const shifted = recipe.phases.map((phase) => ({
     ...phase,
     startMinute: phase.startMinute + leadMinutes,
   }));
+  const totalMinutes = Math.max(
+    leadMinutes + recipe.totalMinutes,
+    ...leadPhases.map((phase) => phase.startMinute + phase.durationMinutes),
+  );
   return {
     phases: [...leadPhases, ...shifted],
-    totalMinutes: leadMinutes + recipe.totalMinutes,
+    totalMinutes,
   };
 }

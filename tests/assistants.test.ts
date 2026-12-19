@@ -155,6 +155,54 @@ test('derived handoffs connect preparation tasks to dependent steps across roles
   assert.ok(plan.handoffs.some((handoff) => handoff.toRoleId !== handoff.fromRoleId));
 });
 
+test('targeted advance tasks reverse schedule from the dependent step', () => {
+  const recipe: Recipe = {
+    ...sampleRecipe(),
+    id: 'test-bread',
+    totalMinutes: 80,
+    equipment: [{ id: 'backofen', mandatory: true }],
+    phases: [
+      { id: 'gehen', name: 'Gehen', startMinute: 0, durationMinutes: 60 },
+      { id: 'backen', name: 'Backen', startMinute: 60, durationMinutes: 20 },
+    ],
+    preparation: [],
+    steps: [
+      {
+        id: 'gehen',
+        phaseId: 'gehen',
+        title: 'Teig gehen lassen',
+        instruction: 'Teig abgedeckt gehen lassen.',
+        durationMinutes: 60,
+      },
+      {
+        id: 'backen',
+        phaseId: 'backen',
+        title: 'Brot backen',
+        instruction: 'Brot im Ofen backen.',
+        durationMinutes: 20,
+        equipmentIds: ['backofen'],
+      },
+    ],
+  };
+  const scenario: AssistantScenario = {
+    ...sampleScenario(1),
+    recipeId: recipe.id,
+    equipmentIds: ['backofen'],
+  };
+  const plan = buildAssistantPlan({
+    recipe,
+    scenario,
+    catalog: [{ id: 'backofen', name: 'Backofen', category: 'Backen', heatUpMinutes: 15 }],
+  });
+  const bakeStep = plan.tasks.find((task) => task.id === 'step:backen');
+  const heatUp = plan.tasks.find((task) => task.id === 'prep:heatup:backofen');
+  assert.ok(bakeStep);
+  assert.ok(heatUp);
+  assert.equal(heatUp.startOffsetMinutes, 45);
+  assert.equal(heatUp.startOffsetMinutes + (heatUp.durationMinutes ?? 0), 60);
+  assert.equal(bakeStep.startOffsetMinutes, 60);
+});
+
 test('payload round-trips scenario and role plan assignments', () => {
   const recipe = sampleRecipe();
   const plan = buildAssistantPlan({ recipe, scenario: sampleScenario(2) });

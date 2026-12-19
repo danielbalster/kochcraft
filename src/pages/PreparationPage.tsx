@@ -101,6 +101,9 @@ export function PreparationPage() {
           const equipment = (task.equipmentIds ?? []).map((equipmentId) =>
             equipmentName(catalog ?? [], equipmentId),
           );
+          const targetStep = task.beforeStepId
+            ? recipe.steps.find((step) => step.id === task.beforeStepId)
+            : undefined;
           return (
             <li key={task.id} className={`card prep-card${checked ? ' prep-card-done' : ''}`}>
               <label className="prep-check">
@@ -121,6 +124,7 @@ export function PreparationPage() {
                   {task.durationMinutes ? <span className="pill pill-soft">{formatMinutes(task.durationMinutes)}</span> : null}
                 </div>
                 {task.description ? <p>{task.description}</p> : null}
+                {targetStep ? <p className="fine-print">Bereit vor Schritt „{targetStep.title}“</p> : null}
                 <StepTestChecklist tests={task.tests} />
                 {ingredients.length > 0 || equipment.length > 0 ? (
                   <div className="prep-tags">

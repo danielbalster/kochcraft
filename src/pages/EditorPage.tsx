@@ -631,6 +631,7 @@ export function EditorPage() {
                   units={unitLabels}
                   recipes={recipes ?? []}
                   currentRecipeId={active.recipe.id}
+                  steps={active.recipe.steps}
                 />
               </section>
 
@@ -640,6 +641,7 @@ export function EditorPage() {
                 <EquipmentPicker
                   value={active.recipe.equipment}
                   catalog={catalog}
+                  steps={active.recipe.steps}
                   onChange={(equipment) => setRecipe({ equipment })}
                 />
               </section>
@@ -659,6 +661,7 @@ export function EditorPage() {
                   ingredientOptions={ingredientOptions}
                   catalog={catalog}
                   processings={database?.processing ?? []}
+                  steps={active.recipe.steps}
                 />
               </section>
 

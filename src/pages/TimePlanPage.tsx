@@ -90,8 +90,14 @@ export function TimePlanPage() {
   const leadTimeMinutes = effectiveLeadTimeMinutes(recipe, catalog, selectedEquipment);
   const startBefore = leadTimeMinutes + recipe.totalMinutes;
   const leadTasks = leadTimeTasks(recipe, catalog, selectedEquipment);
-  const flow = flowPhasesWithLead(recipe, leadTasks, leadTimeMinutes);
+  const flow = flowPhasesWithLead(recipe, leadTasks, leadTimeMinutes, selectedEquipment);
   const phaseNames = new Map(recipe.phases.map((phase) => [phase.id, phase.name]));
+  const stepTitles = new Map(recipe.steps.map((step) => [step.id, step.title]));
+  const leadTaskLabel = (task: (typeof leadTasks)[number]) => {
+    const targetTitle = task.beforeStepId ? stepTitles.get(task.beforeStepId) : undefined;
+    const target = targetTitle ? ` vor „${targetTitle}“` : '';
+    return `${task.title} (${formatMinutes(task.durationMinutes ?? 0)})${target}`;
+  };
   const hasAssignments = Object.keys(state.assistantAssignments ?? {}).length > 0;
 
   const changeCount = (delta: number) => {
@@ -164,11 +170,11 @@ export function TimePlanPage() {
         </article>
       </section>
 
-      {leadTimeMinutes > 0 ? (
+      {leadTimeMinutes > 0 || leadTasks.length > 0 ? (
         <div className="info-box">
-          <strong>Vorlauf:</strong>{' '}
+          <strong>{leadTimeMinutes > 0 ? 'Vorlauf:' : 'Rechtzeitig vorbereiten:'}</strong>{' '}
           {leadTasks.length > 0
-            ? leadTasks.map((task) => `${task.title} (${formatMinutes(task.durationMinutes ?? 0)})`).join(', ')
+            ? leadTasks.map(leadTaskLabel).join(', ')
             : 'Vor dem Kochen vorbereiten und einplanen.'}
         </div>
       ) : null}

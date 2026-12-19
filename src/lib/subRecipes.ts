@@ -86,12 +86,16 @@ function roundAmount(value: number): number {
   return Math.round(value * 1000) / 1000;
 }
 
-function cloneIngredient(ingredient: Ingredient, id: string, scale: number): Ingredient {
+function cloneIngredient(ingredient: Ingredient, id: string, scale: number, idPrefix: string): Ingredient {
+  const requirement = ingredient.prepRequirement ? { ...ingredient.prepRequirement } : undefined;
+  if (requirement?.beforeStepId && idPrefix) {
+    requirement.beforeStepId = `${idPrefix}${requirement.beforeStepId}`;
+  }
   const copy: Ingredient = {
     ...ingredient,
     id,
     alternatives: ingredient.alternatives ? [...ingredient.alternatives] : undefined,
-    prepRequirement: ingredient.prepRequirement ? { ...ingredient.prepRequirement } : undefined,
+    prepRequirement: requirement,
   };
   if (ingredient.amount !== undefined) {
     copy.amount = roundAmount(ingredient.amount * scale);
@@ -106,6 +110,7 @@ function mergeEquipment(base: RecipeEquipment[], additions: RecipeEquipment[]): 
     if (existing) {
       existing.mandatory = existing.mandatory || addition.mandatory;
       existing.heatUpMinutes = existing.heatUpMinutes ?? addition.heatUpMinutes;
+      existing.beforeStepId = existing.beforeStepId ?? addition.beforeStepId;
     } else {
       next.push({ ...addition });
     }
@@ -146,7 +151,7 @@ function resolveNode(
         continue;
       }
     }
-    ingredients.push(cloneIngredient(ingredient, fullId, scale));
+    ingredients.push(cloneIngredient(ingredient, fullId, scale, idPrefix));
   }
 
   const ownEnd = recipe.phases.length > 0
@@ -213,6 +218,7 @@ function resolveNode(
             .map((id) => `${idPrefix}${id}`)
         : undefined,
       equipmentIds: task.equipmentIds ? [...task.equipmentIds] : undefined,
+      beforeStepId: task.beforeStepId ? `${idPrefix}${task.beforeStepId}` : undefined,
       tests: task.tests ? task.tests.map((test) => ({ ...test })) : undefined,
       subtasks: task.subtasks
         ? task.subtasks.map((subtask) => ({
@@ -223,7 +229,10 @@ function resolveNode(
     });
   }
 
-  let equipment = recipe.equipment.map((item) => ({ ...item }));
+  let equipment: RecipeEquipment[] = recipe.equipment.map((item) => ({
+    ...item,
+    beforeStepId: item.beforeStepId ? `${idPrefix}${item.beforeStepId}` : undefined,
+  }));
   for (const block of blocks) {
     equipment = mergeEquipment(equipment, block.equipment);
   }
@@ -232,7 +241,9 @@ function resolveNode(
     ...recipe,
     ingredients,
     equipment,
+    phases,
     preparation,
+    steps,
   });
   for (const block of blocks) {
     leadTimeMinutes = Math.max(leadTimeMinutes, block.leadTimeMinutes);

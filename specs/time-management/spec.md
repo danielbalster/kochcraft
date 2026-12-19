@@ -30,13 +30,14 @@ Out of scope: calendar integration, scheduling reminders, automatic timeline edi
 
 ### Lead-time hint
 
-- When a recipe has advance lead time, the screen lists preparation tasks that require long advance work together with their duration.
+- When a recipe has advance lead time or targeted advance tasks, the screen lists preparation tasks that require advance work together with their duration and target step.
 - Without lead time, the summary indicates that no advance start is needed.
 
 ### Compact flow graph
 
 - Without assistants, phases from the recipe timeline are plotted on a horizontal time axis.
 - Each phase bar starts at its offset and spans its duration.
+- Advance tasks such as preheating are placed backwards from their target step and appear as phase bars at that position, including inside the active timeline when no lead time is needed.
 - Overlapping phases are placed on separate lanes so concurrent work is visible at the same time.
 - Concurrent phases carry a visual pattern and a parallel label in the legend.
 - The legend lists each phase with its name, duration and parallel marker where applicable.

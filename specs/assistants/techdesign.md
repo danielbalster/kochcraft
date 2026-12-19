@@ -6,7 +6,7 @@
 
 - `AssistantTaskKind = 'preparation' | 'step'`.
 - `AssistantTaskActivity = 'busy' | 'waiting'`.
-- `AssistantTask`: `id`, `kind`, `sourceId`, optional `parentTaskId`, `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes`, optional `earliestStartMinutes`, `ingredientIds`, optional `ingredientForms`, optional `processingIds`, `equipmentIds`, optional `equipmentState`, optional `backgroundTimer`, optional `alertText`, optional `nextHint`, optional `concurrent`.
+- `AssistantTask`: `id`, `kind`, `sourceId`, optional `parentTaskId`, `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes`, optional `earliestStartMinutes`, `ingredientIds`, optional `ingredientForms`, optional `processingIds`, `equipmentIds`, optional `equipmentState`, optional `beforeStepId`, optional `backgroundTimer`, optional `alertText`, optional `nextHint`, optional `concurrent`.
 - `AssistantHandoff`: `id`, `fromRoleId`, `toRoleId`, `fromTaskId`, `toTaskId`, `label`, `deadlineOffsetMinutes` and `ingredientIds`.
 - `AssistantLaneWait`: `id`, `roleId`, `startMinutes`, `endMinutes`, `reason: 'handoff' | 'process'`, optional `taskId`, optional `handoffId`, `label`.
 - `AssistantRole`: `id`, `name`, `kind: 'chef' | 'assistant'`, ordered `taskIds`.
@@ -27,7 +27,7 @@ Pure, deterministic helpers:
 - Classification uses phase membership, concurrent flags, background timers, equipment ids (`backofen`, `airfryer`, `dampfgarer`, `herd`, `topf`, `pfanne`, `messer`, `schneidebrett`) and title/instruction keywords for preparation, stove, oven, side and sauce lanes.
 - Lane balancing assigns tasks to the chef lane and assistant lanes by cumulative duration, phase proximity and ingredient overlap, guaranteeing every task has exactly one role. Unused assistant lanes receive split preparation or side tasks; fallback names are `Assistenz N`.
 - `taskAssignments` overrides the derived task role ids for valid role ids before scheduling.
-- `scheduleAssistantTasks(tasks, roles)`: builds dependencies from ingredient producers to consuming steps and from step order within phases; schedules tasks by earliest recipe start offset, lane availability and dependency completion; advances lane occupancy by active time only, so passive waits do not block other tasks.
+- `scheduleAssistantTasks(tasks, roles)`: builds dependencies from ingredient producers to consuming steps, from preparation tasks with `beforeStepId` to the target step and from step order within phases; schedules tasks by earliest recipe start offset, lane availability and dependency completion; advances lane occupancy by active time only, so passive waits do not block other tasks. Targeted preparation tasks are placed backwards from the target step start with lane conflict handling; step starts use shared `stepStartOffsets`.
 - `taskActivity()`, `taskSpanMinutes()`, `taskActiveMinutes()` and `taskWaitMinutes()` classify busy tasks versus waiting tasks (background timers and passive process keywords) and split active from waiting portions.
 - `deriveLaneWaits(plan, roleId)`: returns process waits and handoff wait gaps for a lane.
 - `deriveHandoffs(plan)`: creates handoffs when a role's cooking step uses ingredient ids prepared by another role's task. Deadlines use the dependent task's start offset, clamped to at least the delivering task end offset.

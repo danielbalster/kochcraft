@@ -131,6 +131,10 @@ export function isRecipeLike(value: unknown): value is Recipe {
   );
 }
 
+function normalizeOptionalRef(value: unknown): string | undefined {
+  return typeof value === 'string' && value.trim() ? value.trim() : undefined;
+}
+
 function normalizePrepRequirement(value: unknown): IngredientPrepRequirement | undefined {
   if (!value || typeof value !== 'object') return undefined;
   const record = value as Record<string, unknown>;
@@ -141,8 +145,9 @@ function normalizePrepRequirement(value: unknown): IngredientPrepRequirement | u
     typeof record.durationMinutes === 'number' && Number.isFinite(record.durationMinutes)
       ? record.durationMinutes
       : undefined;
-  if (!label.trim() && !description && durationMinutes === undefined) return undefined;
-  return { label, description, durationMinutes };
+  const beforeStepId = normalizeOptionalRef(record.beforeStepId);
+  if (!label.trim() && !description && durationMinutes === undefined && !beforeStepId) return undefined;
+  return { label, description, durationMinutes, beforeStepId };
 }
 
 function normalizeHeatUp(value: unknown): number | undefined {
@@ -251,6 +256,7 @@ function normalizePreparationTask(task: PreparationTask): PreparationTask {
     : [];
   return {
     ...task,
+    beforeStepId: normalizeOptionalRef(task.beforeStepId),
     subtasks: subtasks.length ? subtasks : undefined,
     tests: normalizeStepTests(task.tests),
   };
@@ -291,6 +297,7 @@ export function normalizeImportedRecipe(recipe: Recipe): Recipe {
       ...item,
       mandatory: Boolean(item.mandatory),
       heatUpMinutes: normalizeHeatUp(item.heatUpMinutes),
+      beforeStepId: normalizeOptionalRef(item.beforeStepId),
     })),
     phases: recipe.phases ?? [],
     preparation: (recipe.preparation ?? []).map(normalizePreparationTask),
