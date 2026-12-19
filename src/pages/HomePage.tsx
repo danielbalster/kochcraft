@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRightIcon, ClockIcon, QrCodeIcon, SearchIcon, UsersIcon } from '../components/Icons';
+import { CatalogInfoCard } from '../components/CatalogInfoCard';
 import { RecipeCard } from '../components/RecipeCard';
 import { DietaryFilterBar } from '../components/DietaryFilterBar';
+import { searchCatalogInfo } from '../lib/catalogInfo';
 import { INSTALL_QR_ASSET } from '../lib/install';
 import {
   assetUrl,
@@ -20,6 +22,7 @@ import {
 } from '../lib/recipes';
 import { filterRecipesByDiet } from '../lib/dietary';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
+import { useEditorDatabase } from '../lib/useEditorDatabase';
 import { useRecipes } from '../lib/useRecipes';
 
 function activeCategoryFor(categoryId: string) {
@@ -31,15 +34,18 @@ const PAGE_SIZE = 12;
 
 export function HomePage() {
   const { recipes, loading, failed } = useRecipes();
+  const { database } = useEditorDatabase();
   const { activeFlags, hasActiveFilters } = useDietaryFilters();
   const [query, setQuery] = useState('');
   const [categoryId, setCategoryId] = useState('all');
   const [offset, setOffset] = useState(0);
   const [seed, setSeed] = useState(() => Math.floor(Math.random() * 1_000_000_000));
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
+  const [visibleInfoCount, setVisibleInfoCount] = useState(PAGE_SIZE);
   const carouselRef = useRef<HTMLDivElement>(null);
   const today = useMemo(() => new Date(), []);
   const season = currentSeason(today);
+  const searching = query.trim().length > 0;
   const filteredRecipes = useMemo(
     () => (recipes ? filterRecipesByDiet(recipes, activeFlags) : []),
     [recipes, activeFlags],
@@ -47,6 +53,10 @@ export function HomePage() {
   const searchResults = useMemo(
     () => (recipes ? searchRecipes(filteredRecipes, query) : []),
     [recipes, filteredRecipes, query],
+  );
+  const infoResults = useMemo(
+    () => (searching && database ? searchCatalogInfo(database, query, activeFlags) : []),
+    [searching, database, query, activeFlags],
   );
   const categoryCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -74,7 +84,6 @@ export function HomePage() {
     () => (recipes ? dailySuggestionRecipes(filteredRecipes, today).length : 0),
     [recipes, filteredRecipes, today],
   );
-  const searching = query.trim().length > 0;
   const discoveryPicks = useMemo(() => {
     if (!recipes) return [];
     return seededShuffle(filteredRecipes.filter((recipe) => !isBaseRecipe(recipe)), seed)
@@ -86,6 +95,7 @@ export function HomePage() {
     [searching, searchResults, categoryResults, seed],
   );
   const displayedRecipes = browseRecipes.slice(0, visibleCount);
+  const displayedInfoResults = infoResults.slice(0, visibleInfoCount);
   const selectCategory = (nextCategoryId: string) => {
     setCategoryId(nextCategoryId);
     setQuery('');
@@ -101,6 +111,7 @@ export function HomePage() {
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
+    setVisibleInfoCount(PAGE_SIZE);
   }, [query, categoryId, seed]);
 
   return (
@@ -231,7 +242,10 @@ export function HomePage() {
               {searching ? 'Suchergebnisse' : activeCategory ? activeCategory.label : 'Alle Rezepte'}
             </h2>
             <div className="button-row">
-              <span className="section-count">{browseRecipes.length} Rezepte</span>
+              <span className="section-count">
+                {browseRecipes.length} Rezepte
+                {searching && infoResults.length > 0 ? ` · ${infoResults.length} Info-Seiten` : ''}
+              </span>
               {!searching ? (
                 <button type="button" className="button button-small button-ghost" onClick={reshuffle}>
                   Neu mischen
@@ -263,9 +277,41 @@ export function HomePage() {
             <p className="empty-note">
               {hasActiveFilters
                 ? 'Keine passenden Rezepte für die aktiven Ernährungsfilter gefunden. Passe die Filter an oder setze sie zurück.'
-                : 'Keine passenden Rezepte gefunden. Versuche einen anderen Suchbegriff.'}
+                : searching && infoResults.length > 0
+                  ? 'Keine passenden Rezepte gefunden – passende Info-Seiten stehen unten.'
+                  : 'Keine passenden Rezepte gefunden. Versuche einen anderen Suchbegriff.'}
             </p>
           )}
+        </section>
+      ) : null}
+
+      {!loading && !failed && searching && infoResults.length > 0 ? (
+        <section className="section info-results-section" aria-labelledby="info-results-heading">
+          <div className="section-head">
+            <div>
+              <h2 id="info-results-heading">Zutaten &amp; Geräte</h2>
+              <p className="section-note">
+                Infoseiten erscheinen nur, wenn dein Suchbegriff direkt zu einer Zutat oder einem Gerät passt.
+              </p>
+            </div>
+            <span className="section-count">{infoResults.length} Info-Seiten</span>
+          </div>
+          <div className="info-result-grid">
+            {displayedInfoResults.map((hit) => (
+              <CatalogInfoCard key={`${hit.kind}:${hit.id}`} hit={hit} />
+            ))}
+          </div>
+          {visibleInfoCount < infoResults.length ? (
+            <div className="load-more-row">
+              <button
+                type="button"
+                className="button button-ghost"
+                onClick={() => setVisibleInfoCount((count) => count + PAGE_SIZE)}
+              >
+                Weitere Info-Seiten anzeigen ({infoResults.length - visibleInfoCount})
+              </button>
+            </div>
+          ) : null}
         </section>
       ) : null}
 

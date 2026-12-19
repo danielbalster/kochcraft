@@ -3,6 +3,7 @@ import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-d
 import { AppShell } from './components/AppShell';
 import { AssistantJoinPage } from './pages/AssistantJoinPage';
 import { AssistantsPage } from './pages/AssistantsPage';
+import { EquipmentInfoPage, IngredientInfoPage } from './pages/CatalogInfoPage';
 import { CookingPage } from './pages/CookingPage';
 import { EditorPage } from './pages/EditorPage';
 import { EquipmentPage } from './pages/EquipmentPage';
@@ -41,6 +42,8 @@ export default function App() {
           <Route path="/rezept/:id/vorbereitung" element={<PreparationPage />} />
           <Route path="/rezept/:id/assistenz" element={<AssistantsPage />} />
           <Route path="/rezept/:id/kochen" element={<CookingPage />} />
+          <Route path="/zutat/:id" element={<IngredientInfoPage />} />
+          <Route path="/geraet/:id" element={<EquipmentInfoPage />} />
           <Route path="/assistenz" element={<AssistantJoinPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>

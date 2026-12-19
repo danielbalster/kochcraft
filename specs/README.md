@@ -43,6 +43,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | [dietary-filters](dietary-filters/spec.md) | implemented | approved | Persisted global vegan/vegetarian/halal/kosher flags and filters for recipes and ingredients, kitchen hygiene notes |
 | [prep-requirements](prep-requirements/spec.md) | implemented | approved | Appliance heat-up times and ingredient state requirements as advance tasks, derived lead time and flow lead segment |
 | [assistants](assistants/spec.md) | implemented | pending user approval | Automatic role split, shared time plan assignments and processings subtasks, per-role QR handoff with full scenario payload, in-app QR scanner, parallel role views with local start, timeline and derived handoffs |
+| [catalog-info-pages](catalog-info-pages/spec.md) | implemented | pending user approval | Ingredient and equipment info pages, identity-only catalog search with labeled results, per-item recipe flow links, enriched equipment descriptions |
 
 ## Current Snapshot
 
@@ -64,4 +65,5 @@ A feature is final only after explicit user approval. Completed implementation i
 - Time plan and Assistants are implemented together: the Zeitplan adds assistants in place, shows Chef and assistant lanes with subtasks, supports drag-and-drop and role-select assignment, highlights busy work, process waits and handoff waits, and carries assignments into the shared assistant plan and QR payload.
 - Preparation subtasks derive from explicit recipe subtasks or editable `Processings` action verbs and the built-in German cooking-action vocabulary; recipe authors edit both in the Recipe Editor.
 - Assistants are implemented: automatic typical role split, QR links carrying the full scenario with self-contained in-browser QR encoding, native camera scanning with fallback, local-start role views with timeline, timers and derived `Geliefert` handoffs, plus local session persistence.
+- Catalog info pages are implemented: ingredient and equipment pages read the browser database, home search shows identity-field matches in a labeled `Zutaten & Geräte` section, and recipe ingredient and equipment rows link directly to the matching info page.
 - See `HANDOVER.md` for current focus and next steps.

@@ -4,15 +4,18 @@ import { CompilerNotice } from '../components/CompilerNotice';
 import { DietBadges } from '../components/DietBadges';
 import { DietaryFilterBar } from '../components/DietaryFilterBar';
 import { SubRecipePanel } from '../components/SubRecipePanel';
-import { CheckIcon, ChevronRightIcon } from '../components/Icons';
+import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
+import { catalogInfoPath, resolveIngredientCatalogEntry } from '../lib/catalogInfo';
 import { ingredientMatchesDiet } from '../lib/dietary';
 import { formatMinutes, ingredientAmountLabel } from '../lib/recipes';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
+import { useEditorDatabase } from '../lib/useEditorDatabase';
 import type { Ingredient, IngredientCheck } from '../lib/types';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function IngredientCheckinPage() {
   const { id } = useParams();
+  const { database } = useEditorDatabase();
   const { activeFlags, hasActiveFilters } = useDietaryFilters();
   const {
     recipe,
@@ -149,9 +152,11 @@ export function IngredientCheckinPage() {
           const checked = isChecked(entry);
           const activeAlternative = entry?.alternative;
           const displayName = activeAlternative ?? ingredient.name;
+          const catalogEntry = database ? resolveIngredientCatalogEntry(ingredient, database) : undefined;
           return (
             <li key={ingredient.id} className={`ingredient-item${checked ? ' ingredient-item-checked' : ''}`}>
-              <label className="ingredient-main">
+              <div className="ingredient-row-main">
+                <label className="ingredient-main">
                 <input
                   type="checkbox"
                   className="checkbox-input"
@@ -184,7 +189,19 @@ export function IngredientCheckinPage() {
                     {ingredient.note ? <span>{ingredient.note}</span> : null}
                   </span>
                 </span>
-              </label>
+                </label>
+                {catalogEntry ? (
+                  <Link
+                    to={catalogInfoPath('ingredient', catalogEntry.id)}
+                    className="info-link-button"
+                    aria-label={`Infoseite zu ${catalogEntry.name} öffnen`}
+                    title="Infoseite öffnen"
+                  >
+                    <InfoIcon width={16} height={16} />
+                    <span>Info</span>
+                  </Link>
+                ) : null}
+              </div>
 
               {ingredient.alternatives && ingredient.alternatives.length > 0 ? (
                 <div className="alternative-row">

@@ -4114,3 +4114,179 @@ ol {
 .editor-subtasks .editor-row-card {
   background: var(--surface-2);
 }
+
+/* Catalog info pages and search results */
+
+.info-results-section {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.info-result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+.info-result-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.18s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.info-result-card:hover {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--primary) 35%, var(--border));
+  box-shadow: var(--shadow-md);
+}
+
+.info-result-ingredient {
+  border-left: 4px solid var(--primary);
+}
+
+.info-result-equipment {
+  border-left: 4px solid var(--accent);
+}
+
+.info-result-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.info-result-category {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.info-result-name {
+  font-size: 1.05rem;
+  line-height: 1.25;
+}
+
+.info-result-preview {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.info-kind-pill {
+  border: 1px solid transparent;
+}
+
+.info-kind-ingredient {
+  border-color: color-mix(in srgb, var(--primary) 40%, transparent);
+  background: color-mix(in srgb, var(--primary) 14%, var(--surface));
+  color: var(--primary-strong);
+}
+
+.info-kind-equipment {
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.info-page-heading {
+  align-items: flex-start;
+}
+
+.info-page-category {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.info-card {
+  padding: 22px;
+}
+
+.info-definition-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+}
+
+.info-definition-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);
+  gap: 14px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.info-definition-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.info-definition-row dt {
+  margin: 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.info-definition-row dd {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.ingredient-row-main,
+.equipment-row-main {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.equipment-row-main {
+  align-items: center;
+}
+
+.ingredient-row-main .ingredient-main,
+.equipment-row-main .equipment-row {
+  flex: 1;
+  min-width: 0;
+}
+
+.info-link-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex: 0 0 auto;
+  padding: 6px 10px;
+  border: 1px solid color-mix(in srgb, var(--primary) 30%, var(--border));
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  color: var(--primary-strong);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.info-link-button:hover {
+  background: color-mix(in srgb, var(--primary) 10%, var(--surface));
+  border-color: var(--primary);
+}
+
+@media (max-width: 640px) {
+  .info-definition-row {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+}

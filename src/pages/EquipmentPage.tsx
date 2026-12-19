@@ -1,7 +1,8 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
-import { CheckIcon, ChevronRightIcon } from '../components/Icons';
+import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
+import { catalogInfoPath } from '../lib/catalogInfo';
 import {
   equipmentName,
   getMandatoryEquipmentIds,
@@ -115,21 +116,32 @@ export function EquipmentPage() {
                 const enhances = variantIds.includes(item.id);
                 return (
                   <li key={item.id}>
-                    <label className={`equipment-row${mandatory ? ' equipment-row-mandatory' : ''}`}>
-                      <input
-                        type="checkbox"
-                        className="checkbox-input"
-                        checked={checked}
-                        disabled={mandatory}
-                        onChange={() => toggleEquipment(item.id)}
-                      />
-                      <span className="checkbox-box" aria-hidden="true">
-                        <CheckIcon width={15} height={15} />
-                      </span>
-                      <span className="equipment-name">{item.name}</span>
-                      {mandatory ? <span className="pill pill-mandatory">Pflicht</span> : null}
-                      {!mandatory && enhances ? <span className="pill pill-soft">passt Schritte an</span> : null}
-                    </label>
+                    <div className="equipment-row-main">
+                      <label className={`equipment-row${mandatory ? ' equipment-row-mandatory' : ''}`}>
+                        <input
+                          type="checkbox"
+                          className="checkbox-input"
+                          checked={checked}
+                          disabled={mandatory}
+                          onChange={() => toggleEquipment(item.id)}
+                        />
+                        <span className="checkbox-box" aria-hidden="true">
+                          <CheckIcon width={15} height={15} />
+                        </span>
+                        <span className="equipment-name">{item.name}</span>
+                        {mandatory ? <span className="pill pill-mandatory">Pflicht</span> : null}
+                        {!mandatory && enhances ? <span className="pill pill-soft">passt Schritte an</span> : null}
+                      </label>
+                      <Link
+                        to={catalogInfoPath('equipment', item.id)}
+                        className="info-link-button"
+                        aria-label={`Infoseite zu ${item.name} öffnen`}
+                        title="Infoseite öffnen"
+                      >
+                        <InfoIcon width={16} height={16} />
+                        <span>Info</span>
+                      </Link>
+                    </div>
                     {item.hygiene ? (
                       <details className="equipment-hygiene">
                         <summary>Hygiene &amp; Reinigung</summary>

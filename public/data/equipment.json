@@ -4,120 +4,160 @@
       "id": "messer",
       "name": "Küchenmesser",
       "category": "Vorbereitung",
+      "description": "Scharfes Allroundmesser für die Küchenvorbereitung.",
+      "usage": "Zum Schneiden von Gemüse, Kräutern, Fleisch und Fisch; für rohe tierische Lebensmittel getrennt von verzehrfertigen Speisen einsetzen.",
       "hygiene": "Nach Kontakt mit rohem Fleisch, Fisch oder Eiern sofort gründlich mit heißem Wasser und Spülmittel reinigen, trocken lagern und nicht ungewaschen für verzehrfertige Speisen weiterverwenden."
     },
     {
       "id": "schneidebrett",
       "name": "Schneidebrett",
       "category": "Vorbereitung",
+      "description": "Robuste Unterlage zum Schneiden und Vorbereiten von Lebensmitteln.",
+      "usage": "Als stabile Arbeitsfläche unter dem Messer; für rohe tierische Lebensmittel ein eigenes Brett verwenden.",
       "hygiene": "Getrennte Bretter für rohe tierische Lebensmittel und verzehrfertige Speisen nutzen. Nach Gebrauch heiß abspülen, vollständig trocknen lassen und tiefe Risse oder Schnitte ersetzen, da sich Keime darin halten."
     },
     {
       "id": "schaeler",
       "name": "Gemüseschäler",
       "category": "Vorbereitung",
+      "description": "Handwerkzeug zum dünnen Abziehen von Schalen.",
+      "usage": "Für Kartoffeln, Möhren, Gurken und Obst, wenn die Schale entfernt werden soll.",
       "hygiene": "Nach dem Schälen roher Lebensmittel abspülen und trocknen; nach Kontakt mit rohem Fleisch, Fisch oder Eiern wie ein Messer gründlich reinigen."
     },
     {
       "id": "waage",
       "name": "Küchenwaage",
       "category": "Vorbereitung",
+      "description": "Digitale oder mechanische Küchenwaage zum exakten Abwiegen.",
+      "usage": "Zum Abwiegen von Mehl, Zucker, Gewürzen und anderen Zutaten nach Gramm.",
       "hygiene": "Waagschale nach Kontakt mit rohen Lebensmitteln reinigen und trocknen. Rohe und gegarte Speisen nicht ohne Zwischenreinigung auf derselben Fläche wiegen."
     },
     {
       "id": "messbecher",
       "name": "Messbecher",
       "category": "Vorbereitung",
+      "description": "Behälter mit Skala für Flüssigkeiten und Schüttgüter.",
+      "usage": "Zum Abmessen von Wasser, Milch, Brühe, Öl und anderen flüssigen oder rieselfähigen Zutaten.",
       "hygiene": "Nach Gebrauch mit rohen Zutaten heiß ausspülen; nach Geflügel, Fleisch oder Fisch getrennt reinigen und gut trocknen."
     },
     {
       "id": "sieb",
       "name": "Sieb",
       "category": "Vorbereitung",
+      "description": "Feinmaschiges Sieb zum Abtropfen, Abseihen und Bestäuben.",
+      "usage": "Für Pasta, Reis, gewaschene Hülsenfrüchte oder zum Abseihen von Flüssigkeiten und Bestäuben mit Puderzucker.",
       "hygiene": "Nach rohen Eiern, Fleisch oder Fisch gründlich mit heißem Wasser und Spülmittel waschen und alle Löcher gut trocknen lassen."
     },
     {
       "id": "schuessel",
       "name": "Schüssel",
       "category": "Vorbereitung",
+      "description": "Schüssel für Teige, Marinaden, Salate und Mischungen.",
+      "usage": "Zum Vermengen, Marinieren und Aufbewahren von Zutaten während der Vorbereitung.",
       "hygiene": "Getrennte Schüsseln für Marinaden mit rohem Fleisch oder Fisch verwenden und diese nicht ungewaschen für fertige Speisen weiterverwenden."
     },
     {
       "id": "moerser",
       "name": "Mörser",
       "category": "Vorbereitung",
+      "description": "Schwerer Mörser zum Zerstoßen von Gewürzen und Kräutern.",
+      "usage": "Zum feinen Zerstoßen von Pfefferkörnern, Knoblauch, Kräutern und Gewürzmischungen.",
       "hygiene": "Nach Gebrauch mit rohen Zutaten gründlich reinigen und trocknen; raue Oberflächen trocken halten, damit sich keine Keime bilden."
     },
     {
       "id": "gewuerzmuehle",
       "name": "Gewürzmühle",
       "category": "Vorbereitung",
+      "description": "Mühle zum frischen Mahlen ganzer Gewürze.",
+      "usage": "Für Pfefferkörner, Kümmel, Koriandersamen und andere Gewürze, die kurz vor der Verwendung gemahlen werden.",
       "hygiene": "Nach Gewürzen mit möglicher Kreuzkontamination reinigen; nicht mit feuchten Händen benutzen, damit Gewürze trocken und keimfrei bleiben."
     },
     {
       "id": "knoblauchpresse",
       "name": "Knoblauchpresse",
       "category": "Vorbereitung",
+      "description": "Handpresse zum Zerdrücken von Knoblauchzehen.",
+      "usage": "Für fein gepressten Knoblauch in Saucen, Marinaden, Dips und Dressings.",
       "hygiene": "Nach Gebrauch gründlich reinigen, da sich Rückstände in den Öffnungen festsetzen. Nach rohen tierischen Zutaten nicht ohne Reinigung für andere Lebensmittel nutzen."
     },
     {
       "id": "muskatreibe",
       "name": "Muskatreibe",
       "category": "Vorbereitung",
+      "description": "Feine Reibe für Muskatnuss und andere harte Zutaten.",
+      "usage": "Zum Reiben von Muskatnuss, Hartkäse oder Schokolade über fertige Gerichte.",
       "hygiene": "Nach dem Reiben von Käse oder Nüssen trocken abwischen und regelmäßig mit heißem Wasser reinigen."
     },
     {
       "id": "kartoffelpresse",
       "name": "Kartoffelpresse",
       "category": "Vorbereitung",
+      "description": "Presse zum gleichmäßigen Zerdrücken gekochter Kartoffeln.",
+      "usage": "Für lockereres Kartoffelpüree, Kartoffelklöße und Gnocchi-Teig.",
       "hygiene": "Nach rohen Kartoffeln oder Gemüse gründlich reinigen und trocknen; das Lochblech auf Rückstände prüfen."
     },
     {
       "id": "zitruspresse",
       "name": "Zitruspresse (Saftpresse für Zitronen)",
       "category": "Vorbereitung",
+      "description": "Handpresse zum Auspressen von Zitrusfrüchten.",
+      "usage": "Für Saft aus Zitronen, Limetten und Orangen in Dressings, Marinaden und Getränken.",
       "hygiene": "Nach Gebrauch Saftreste entfernen, mit heißem Wasser abspülen und trocknen; bei Kontakt mit rohen tierischen Lebensmitteln gründlich desinfizierend reinigen."
     },
     {
       "id": "topf",
       "name": "Topf",
       "category": "Kochen",
+      "description": "Hochwandiger Kochtopf für Flüssigkeiten und Schmorgerichte.",
+      "usage": "Zum Kochen von Pasta, Kartoffeln, Suppen, Saucen und Eintöpfen.",
       "hygiene": "Deckel und Griffe nach Kontakt mit rohen Lebensmitteln mit heißem Wasser und Spülmittel reinigen. Töpfe nicht über Nacht mit Speiseresten stehen lassen."
     },
     {
       "id": "pfanne",
       "name": "Pfanne",
       "category": "Kochen",
+      "description": "Flache Pfanne zum Braten und Anbraten bei hoher Hitze.",
+      "usage": "Für Pfannkuchen, Gemüse, Fleisch, Fisch und Eierspeisen; eignet sich auch zum Schwenken und Reduzieren.",
       "hygiene": "Nach Gebrauch Fettreste entfernen und gründlich reinigen; nach rohem Fleisch oder Fisch zusätzlich heiß abspülen und trocknen."
     },
     {
       "id": "herd",
       "name": "Herd",
       "category": "Kochen",
+      "description": "Klassisches Kochfeld mit Kochstellen für Töpfe und Pfannen.",
+      "usage": "Wärmt Töpfe und Pfannen zum Kochen, Braten, Köcheln und Frittieren.",
       "hygiene": "Verschüttete Flüssigkeiten von rohem Fleisch, Fisch oder Eiern sofort aufnehmen und die Oberfläche mit heißem Wasser und Spülmittel reinigen."
     },
     {
       "id": "induktion",
       "name": "Induktionskochfeld",
       "category": "Kochen",
+      "description": "Schnelles, präzises Kochfeld mit magnetischer Wärmeübertragung.",
+      "usage": "Für Töpfe und Pfannen mit magnetischem Boden; besonders zum schnellen Aufheizen und feinen Regulieren.",
       "hygiene": "Glaskeramik nach Kontakt mit rohen Lebensmitteln abwischen und desinfizierend reinigen; die Oberfläche trocken halten."
     },
     {
       "id": "schoepfer",
       "name": "Schaumkelle",
       "category": "Kochen",
+      "description": "Lochkelle aus Metall oder Kunststoff.",
+      "usage": "Zum Herausheben von Pasta, Kartoffeln, Gemüse oder Schaum aus kochendem Wasser.",
       "hygiene": "Nach Kontakt mit rohem Fleisch, Fisch oder Eiern heiß abspülen und nicht ungewaschen in fertige Speisen tauchen."
     },
     {
       "id": "dampfgarer",
       "name": "Dampfgarer",
       "category": "Kochen",
+      "description": "Gerät zum schonenden Garen mit Wasserdampf.",
+      "usage": "Für Gemüse, Fisch, Reis und Teige, die ohne direkten Kontakt zum Wasser garen sollen.",
       "hygiene": "Wassertank und Garraum nach Gebrauch entleeren, trocknen und regelmäßig entkalken; Kondenswasser nicht auf Speisen tropfen lassen."
     },
     {
       "id": "plancha",
       "name": "Plancha-Grillplatte",
       "category": "Kochen",
+      "description": "Schwere Grillplatte für kräftige Röstaromen.",
+      "usage": "Zum scharfen Anbraten von Gemüse, Fleisch, Fisch und Tortillas; vorheizen für gleichmäßige Hitze.",
       "hygiene": "Nach rohem Fleisch oder Fisch sofort heiß reinigen und Fettreste entfernen; vor dem nächsten Garen vollständig erhitzen.",
       "heatUpMinutes": 10
     },
@@ -125,6 +165,8 @@
       "id": "backofen",
       "name": "Backofen",
       "category": "Backen",
+      "description": "Ofen für Backen, Braten und Überbacken.",
+      "usage": "Für Kuchen, Brot, Aufläufe, Ofengemüse und Schmorgerichte; vor dem Garen vorheizen.",
       "hygiene": "Krümel und Fettreste regelmäßig entfernen; nach dem Garen von Fleisch oder Fisch Backbleche und Roste gründlich reinigen.",
       "heatUpMinutes": 15
     },
@@ -132,12 +174,16 @@
       "id": "backblech",
       "name": "Backblech oder Auflaufform",
       "category": "Backen",
+      "description": "Blech oder Auflaufform für den Backofen.",
+      "usage": "Zum Backen von Plätzchen, Gemüse, Pommes oder Aufläufen und als Unterlage für aufbackbare Teige.",
       "hygiene": "Nach Fleisch, Fisch oder Eiern heiß abwaschen und trocknen; Backpapier nach rohem Geflügel oder Fisch wechseln."
     },
     {
       "id": "airfryer",
       "name": "Heißluftfritteuse",
       "category": "Backen",
+      "description": "Kompakte Heißluftfritteuse mit Umluft und Korb.",
+      "usage": "Für knusprige Häppchen, Gemüse, Kartoffeln und kleine Portionen, die mit wenig Öl gegart werden.",
       "hygiene": "Frittierkorb und Auffangschale nach jedem Gebrauch mit heißem Wasser und Spülmittel reinigen und Fettreste nicht stehen lassen.",
       "heatUpMinutes": 5
     },
@@ -145,6 +191,8 @@
       "id": "sousvide",
       "name": "Sous-Vide-Garer",
       "category": "Multifunktion",
+      "description": "Präziser Garer für Vakuumgaren im Wasserbad.",
+      "usage": "Für Fleisch, Fisch, Gemüse und Eier, die bei konstanter Temperatur schonend garen sollen.",
       "hygiene": "Beutel mit rohem Fleisch oder Fisch außen gründlich trocknen; das Wasserbecken nach dem Garen reinigen und desinfizieren.",
       "heatUpMinutes": 15
     },
@@ -152,54 +200,72 @@
       "id": "kuechenmaschine",
       "name": "Küchenmaschine mit Kochfunktion",
       "category": "Multifunktion",
+      "description": "Vielseitige Küchenmaschine mit Rühr- und Kochfunktion.",
+      "usage": "Zum Kneten, Rühren, Mixen und kontrollierten Erhitzen von Teigen, Saucen und Suppen.",
       "hygiene": "Knethaken, Schüssel und Deckel nach Kontakt mit rohen Zutaten heiß reinigen; Dichtungen und Rillen auf Rückstände prüfen."
     },
     {
       "id": "mixer",
       "name": "Standmixer",
       "category": "Multifunktion",
+      "description": "Standmixer mit hoher Drehzahl für cremige Konsistenzen.",
+      "usage": "Für Smoothies, Suppen, Saucen, Pürees und fein zerkleinerte Teige.",
       "hygiene": "Behälter nach Gebrauch mit heißem Wasser reinigen; nach rohen tierischen Zutaten zerlegen und vollständig trocknen."
     },
     {
       "id": "blender",
       "name": "Elektrischer Blender",
       "category": "Multifunktion",
+      "description": "Elektrischer Mixer mit scharfem Klingenmesser.",
+      "usage": "Zum Zerkleinern, Pürieren und Mixen von Obst, Gemüse, Eis und Flüssigkeiten.",
       "hygiene": "Messer und Dichtung nach jedem Gebrauch reinigen; nach rohen Zutaten den Behälter zerlegen, damit keine Reste in den Dichtungen bleiben."
     },
     {
       "id": "stabmixer",
       "name": "Stabmixer (Pürierstab)",
       "category": "Multifunktion",
+      "description": "Handgerät zum direkten Pürieren im Topf.",
+      "usage": "Zum Pürieren von Suppen, Saucen und Babybrei direkt im Gefäß.",
       "hygiene": "Stab und Schneideblatt nach Kontakt mit rohen Lebensmitteln sofort heiß abspülen und nicht ungewaschen in fertige Speisen tauchen."
     },
     {
       "id": "entsafter",
       "name": "Entsafter",
       "category": "Multifunktion",
+      "description": "Gerät zum Auspressen von Saft aus Obst und Gemüse.",
+      "usage": "Für frische Säfte aus Beeren, Äpfeln, Karotten, Ingwer und Blattgemüse.",
       "hygiene": "Nach Obst und Gemüse gründlich reinigen und trocknen; bei rohen tierischen Zutaten separat reinigen, da Saftreste schnell verderben."
     },
     {
       "id": "fermentationsglas",
       "name": "Fermentationsglas",
       "category": "Vorbereitung",
+      "description": "Dicht schließendes Glas für Fermentation.",
+      "usage": "Zum Fermentieren von Kimchi, Sauerkraut, Gemüse und Gewürzpasten.",
       "hygiene": "Glas und Deckel vor dem Befüllen steril ausspülen; Gärgut immer unter Flüssigkeit halten und mit sauberem Utensil entnehmen."
     },
     {
       "id": "schnitzelklopfer",
       "name": "Fleischklopfer (Schnitzelklopfer)",
       "category": "Vorbereitung",
+      "description": "Flacher Klopfer zum Gleichmäßigmachen von Fleischscheiben.",
+      "usage": "Zum Flachklopfen von Schnitzeln und anderen Fleischstücken vor dem Panieren.",
       "hygiene": "Nach rohem Fleisch sofort heiß abwaschen und trocknen; nicht ohne Reinigung für andere Lebensmittel verwenden."
     },
     {
       "id": "rollmatte",
       "name": "Rollmatte (für Frühlings- und Sushirollen)",
       "category": "Vorbereitung",
+      "description": "Faltbare Matte zum Rollen von Sushi und Frühlingsrollen.",
+      "usage": "Zum Formen von Reismatten, Teigrollen und gefüllten Röllchen.",
       "hygiene": "Nach rohen Füllungen gründlich abwaschen und vollständig trocknen; bei Fisch oder rohem Fleisch die Matte separat reinigen."
     },
     {
       "id": "fritteuse",
       "name": "Fritteuse",
       "category": "Kochen",
+      "description": "Gerät zum Frittieren in heißem Öl.",
+      "usage": "Für Pommes frites, frittierte Teige, Kroketten und panierte Stücke.",
       "hygiene": "Öl regelmäßig wechseln und Körbe nach Gebrauch reinigen; rohe und frittierte Speisen mit getrenntem Besteck handhaben.",
       "heatUpMinutes": 10
     },
@@ -207,30 +273,40 @@
       "id": "mikrowelle",
       "name": "Mikrowelle",
       "category": "Kochen",
+      "description": "Kompaktes Gerät zum schnellen Erhitzen mit Mikrowellen.",
+      "usage": "Zum Aufwärmen, Auftauen und Garen kleiner Portionen von Gemüse, Reis und Fertiggerichten.",
       "hygiene": "Innenraum, Glasdrehteller und Türdichtung nach Gebrauch mit feuchtem Tuch und mildem Reiniger abwischen; Lebensmittel mit Deckel oder Abdeckhaube erhitzen, damit Spritzer die Wände nicht verkeimen."
     },
     {
       "id": "mikrowellengeschirr",
       "name": "Mikrowellengeeignetes Gefäß mit Deckel",
       "category": "Kochen",
+      "description": "Hitzebeständige Schüssel mit Deckel für die Mikrowelle.",
+      "usage": "Zum Garen und Aufwärmen in der Mikrowelle, mit Deckel gegen Spritzer und für gleichmäßige Feuchtigkeit.",
       "hygiene": "Vor dem Befüllen sauber und trocken verwenden; Deckel und Gefäß nach Gebrauch gründlich abwaschen, damit sich Speisereste und Feuchtigkeit nicht festsetzen."
     },
     {
       "id": "muffinform",
       "name": "Muffinform",
       "category": "Backen",
+      "description": "Form mit Mulden für Muffins und kleine Kuchen.",
+      "usage": "Zum Backen von Muffins, Cupcakes und Mini-Kuchen; mit Papierförmchen auskleiden.",
       "hygiene": "Nach dem Backen Reste entfernen, Formen mit heißem Wasser und Spülmittel reinigen und vollständig trocknen lassen; beschichtete Formen nicht mit scharfen Gegenständen abkratzen."
     },
     {
       "id": "campingkocher",
       "name": "Campingkocher",
       "category": "Kochen",
+      "description": "Tragbarer Gaskocher für die Zubereitung unterwegs.",
+      "usage": "Zum Kochen und Braten auf Campingplätzen, Picknicks und Ausflügen mit passendem Topf.",
       "hygiene": "Nur auf ebenem, sicherem Untergrund und im Freien oder gut belüftet aufstellen. Nach dem Gebrauch abkühlen lassen, Brenner und Topfauflagen von Speiseresten befreien und trocken lagern."
     },
     {
       "id": "campinggeschirr",
       "name": "Campinggeschirr (Topf und Pfanne)",
       "category": "Kochen",
+      "description": "Leichtes Topf- und Pfannenset für unterwegs.",
+      "usage": "Als platzsparende Kochausrüstung beim Camping, auf Reisen und im Freien.",
       "hygiene": "Nach jeder Mahlzeit mit heißem Wasser und Spülmittel reinigen, gründlich abtrocknen und getrennt von rohem Fleisch oder Fisch benutzte Teile sofort säubern."
     }
   ],

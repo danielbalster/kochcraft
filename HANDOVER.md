@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature, the Assistants feature and the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization are implemented and build successfully. Time Management, Assistants and Recipe Editor await user approval for their latest changes.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization and the Catalog Info Pages feature are implemented and build successfully. Time Management, Assistants, Recipe Editor and Catalog Info Pages await user approval for their latest changes.
 
 ## Feature Status
 
@@ -31,6 +31,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Dietary Filters](specs/dietary-filters/state.md) | implemented | approved | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
 | [Prep Requirements](specs/prep-requirements/state.md) | implemented | approved | Heat-up times and ingredient state requirements as advance tasks, derived lead time, flow lead segment |
 | [Assistants](specs/assistants/state.md) | implemented | pending user approval | Auto role split with time plan assignments and processings subtasks, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
+| [Catalog Info Pages](specs/catalog-info-pages/state.md) | implemented | pending user approval | Ingredient and equipment info pages, labeled identity-only search results, per-item recipe flow links, enriched equipment descriptions |
 
 ## What Exists
 
@@ -63,6 +64,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Cooking mode with large countdown, one-minute extension, parallel background timers, confirmations, visual/acoustic/vibration/system alerts, progress resume and wake lock.
 - Install page at `/installieren` with QR code, native browser install prompt, Android/iOS guidance, print template and header/home entry points.
 - Assistants mode with typical role split, shared scheduler and time plan assignments, preparation subtasks, per-role QR links carrying the full scenario, self-contained QR encoder, in-app camera scanner with manual fallback, local-start role views, relative timelines, task timers, derived `Geliefert` handoffs and local session persistence.
+- Catalog info pages at `/zutat/:id` and `/geraet/:id` show browser-database knowledge for each ingredient and tool, with search result cards labeled `Zutat` or `Gerät` and per-item `Info` links on ingredient check-in and equipment selection; equipment seed entries include German descriptions and usage notes.
 - Recipe Editor supports editable preparation subtasks with processing references and an editable `Processings` database whose action verbs drive subtask derivation; validation and import normalization cover preparation subtasks.
 - Spec-driven workflow with skill, feature documents, handover files and approval tracking.
 - GitHub Actions for CI, GitHub Pages deployment from main, and tagged releases with a zipped PWA build.
@@ -78,6 +80,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Open Points Needing User Input
 
+- Review and approve the Catalog Info Pages feature.
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
 - Review and approve the updated Time Management, Assistants and Recipe Editor specifications, including assistant lanes, drag assignment, processings action verbs and preparation subtasks.
 - Review and approve the Sanddorn, sill, Balkan, Rentier, basic egg, regional German, North Sea and camping recipe additions.
