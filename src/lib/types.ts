@@ -397,6 +397,8 @@ export interface Menu {
   courses: MenuCourse[];
   assistantCount: number;
   taskAssignments: Record<string, string>;
+  taskComments?: Record<string, string>;
+  roleComments?: Record<string, string>;
 }
 
 export type MenuLaneWaitReason = 'handoff' | 'process' | 'holding';
@@ -424,6 +426,7 @@ export interface MenuTask {
   alertText?: string;
   nextHint?: string;
   concurrent?: boolean;
+  comment?: string;
 }
 
 export interface MenuHandoff {
@@ -479,6 +482,7 @@ export interface MenuPlan {
   tasks: MenuTask[];
   handoffs: MenuHandoff[];
   startBeforeServeMinutes: number;
+  roleComments: Record<string, string>;
 }
 
 export interface MenuScenarioEntry {
@@ -501,6 +505,8 @@ export interface MenuScenario {
   serveAt?: string;
   assistantCount: number;
   courses: MenuScenarioCourse[];
+  taskComments?: Record<string, string>;
+  roleComments?: Record<string, string>;
 }
 
 export interface MenuRoleSession {

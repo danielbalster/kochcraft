@@ -5,6 +5,7 @@ import {
   buildMenuPlan,
   clampMenuAssistantCount,
   deriveMenuLaneWaits,
+  menuFromScenario,
   menuRoleStartOffset,
   menuRoleTasks,
   menuTaskActiveMinutes,
@@ -307,6 +308,42 @@ test('menu payload round-trips courses, entry config, roles and task keys', () =
   const rejected = decodeMenuPayload(wrongVersion);
   assert.equal(rejected.ok, false);
   if (!rejected.ok) assert.match(rejected.error, /Version/);
+});
+
+test('menu task and role comments stay with the plan and round-trip through the payload', () => {
+  const menu = sampleMenu(1);
+  const base = buildMenuPlan({ menu, recipesById: recipesById() });
+  const task = base.tasks.find((entry) => entry.kind === 'step');
+  assert.ok(task);
+  menu.taskComments = { [task.key]: 'Teller vorwärmen' };
+  menu.roleComments = {
+    chef: 'Am Ende sauber anrichten.',
+    'assist-1': 'Bitte den Herd im Blick behalten.',
+    'assist-9': 'Verwaiste Notiz',
+  };
+  const plan = buildMenuPlan({ menu, recipesById: recipesById() });
+  assert.equal(plan.tasks.find((entry) => entry.key === task.key)?.comment, 'Teller vorwärmen');
+  assert.equal(plan.roleComments.chef, 'Am Ende sauber anrichten.');
+  assert.equal(plan.roleComments['assist-1'], 'Bitte den Herd im Blick behalten.');
+  assert.equal(plan.roleComments['assist-9'], undefined);
+
+  const payload = createMenuPayload(plan, 'assist-1');
+  const decoded = decodeMenuPayload(encodeMenuPayload(payload));
+  assert.equal(decoded.ok, true);
+  if (!decoded.ok) return;
+  assert.deepEqual(decoded.payload.scenario.taskComments, { [task.key]: 'Teller vorwärmen' });
+  assert.deepEqual(decoded.payload.scenario.roleComments, {
+    chef: 'Am Ende sauber anrichten.',
+    'assist-1': 'Bitte den Herd im Blick behalten.',
+  });
+
+  const rebuiltMenu = menuFromScenario(decoded.payload.scenario);
+  const rebuilt = applyMenuRolePlan(
+    buildMenuPlan({ menu: rebuiltMenu, recipesById: recipesById() }),
+    decoded.payload.roles,
+  );
+  assert.equal(rebuilt.tasks.find((entry) => entry.key === task.key)?.comment, 'Teller vorwärmen');
+  assert.equal(rebuilt.roleComments['assist-1'], 'Bitte den Herd im Blick behalten.');
 });
 
 test('applyMenuRolePlan reproduces payload assignments and reschedules', () => {

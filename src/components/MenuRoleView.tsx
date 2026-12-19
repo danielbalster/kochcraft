@@ -481,6 +481,12 @@ export function MenuRoleView({
         </div>
       </section>
 
+      {plan.roleComments?.[roleId] ? (
+        <div className="info-box menu-role-comment">
+          <strong>Hinweis zu deiner Rolle:</strong> {plan.roleComments[roleId]}
+        </div>
+      ) : null}
+
       {!started ? (
         <section className="card assistant-start-card" aria-labelledby="menu-start-heading">
           <h2 id="menu-start-heading">Bereit für deinen Part im Menü?</h2>
@@ -582,6 +588,11 @@ export function MenuRoleView({
                       </span>
                       <h3>{task.title}</h3>
                       <p>{task.instruction}</p>
+                      {task.comment ? (
+                        <div className="assistant-task-comment">
+                          <strong>Notiz:</strong> {task.comment}
+                        </div>
+                      ) : null}
                       <div className="meta-row">
                         {task.durationMinutes !== undefined ? (
                           <span>

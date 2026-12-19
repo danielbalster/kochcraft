@@ -321,7 +321,10 @@ export function MenuPage() {
       const assignments = Object.fromEntries(
         Object.entries(current.taskAssignments).filter(([, roleId]) => validRoleIds.has(roleId)),
       );
-      return { ...current, assistantCount: next, taskAssignments: assignments };
+      const roleComments = Object.fromEntries(
+        Object.entries(current.roleComments ?? {}).filter(([roleId]) => validRoleIds.has(roleId)),
+      );
+      return { ...current, assistantCount: next, taskAssignments: assignments, roleComments };
     });
   };
 
@@ -334,6 +337,30 @@ export function MenuPage() {
 
   const resetAssignments = () => {
     mutateMenu((current) => ({ ...current, taskAssignments: {} }));
+  };
+
+  const setTaskComment = (taskKey: string, comment: string) => {
+    mutateMenu((current) => {
+      const next = { ...(current.taskComments ?? {}) };
+      if (comment) {
+        next[taskKey] = comment;
+      } else {
+        delete next[taskKey];
+      }
+      return { ...current, taskComments: next };
+    });
+  };
+
+  const setRoleComment = (roleId: string, comment: string) => {
+    mutateMenu((current) => {
+      const next = { ...(current.roleComments ?? {}) };
+      if (comment) {
+        next[roleId] = comment;
+      } else {
+        delete next[roleId];
+      }
+      return { ...current, roleComments: next };
+    });
   };
 
   const missingStandard = STANDARD_MENU_COURSES.filter(
@@ -700,6 +727,24 @@ export function MenuPage() {
                 </span>
               ))}
             </div>
+            <div className="menu-role-comments">
+              {plan.roles.map((role) => (
+                <label className="field" key={role.id}>
+                  <span>{role.kind === 'chef' ? 'Kommentar für dich (Chef)' : `Kommentar für ${role.name}`}</span>
+                  <textarea
+                    className="textarea textarea-small"
+                    rows={2}
+                    value={menu.roleComments?.[role.id] ?? ''}
+                    placeholder={
+                      role.kind === 'chef'
+                        ? 'Eigene Notiz für die Chef-Rolle'
+                        : `Hinweis für ${role.name} – erscheint im QR-Code und in der Rollen-Ansicht`
+                    }
+                    onChange={(event) => setRoleComment(role.id, event.target.value)}
+                  />
+                </label>
+              ))}
+            </div>
             <div className="button-row">
               <Link to={`/menue/${menu.id}/assistenz`} className="button button-soft">
                 <QrCodeIcon width={18} height={18} />
@@ -741,7 +786,7 @@ export function MenuPage() {
             {plan.tasks.length === 0 ? (
               <p className="empty-note">Füge Rezepte in Gänge ein, um den globalen Zeitplan zu sehen.</p>
             ) : (
-              <MenuPlanTimeline plan={plan} onAssign={assignTask} />
+              <MenuPlanTimeline plan={plan} onAssign={assignTask} onCommentChange={setTaskComment} />
             )}
           </section>
         </>

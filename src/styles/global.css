@@ -4570,3 +4570,34 @@ ol {
     transparent 4px 8px
   );
 }
+
+.textarea-small {
+  min-height: 0;
+  padding: 6px 9px;
+  font-size: 0.85rem;
+}
+
+.plan-task-comment {
+  display: grid;
+  gap: 3px;
+  margin-top: 6px;
+}
+
+.menu-role-comments {
+  display: grid;
+  gap: 0.65rem;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.menu-role-comment {
+  margin-top: 0.9rem;
+}
+
+.assistant-task-comment {
+  margin-top: 0.45rem;
+  padding: 0.45rem 0.6rem;
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  font-size: 0.9rem;
+}

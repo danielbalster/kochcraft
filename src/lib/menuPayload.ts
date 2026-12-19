@@ -29,6 +29,8 @@ export interface MenuScenarioPayload {
   serveAt?: string;
   assistantCount: number;
   courses: MenuPayloadCourse[];
+  taskComments?: Record<string, string>;
+  roleComments?: Record<string, string>;
 }
 
 export interface MenuPayload {
@@ -51,6 +53,8 @@ interface CompactMenuPayload {
   role: string;
   courses: Array<[string, string, Array<[string, string, number, Record<string, string[]>, string[]]>]>;
   roles: Array<[string, string, number, string[]]>;
+  tc?: Record<string, string>;
+  rc?: Record<string, string>;
 }
 
 function bytesToBase64Url(bytes: Uint8Array): string {
@@ -74,6 +78,12 @@ function base64UrlToBytes(value: string): Uint8Array {
 }
 
 function compactPayload(payload: MenuPayload): CompactMenuPayload {
+  const taskComments = Object.fromEntries(
+    Object.entries(payload.scenario.taskComments ?? {}).filter(([, value]) => value.trim().length > 0),
+  );
+  const roleComments = Object.fromEntries(
+    Object.entries(payload.scenario.roleComments ?? {}).filter(([, value]) => value.trim().length > 0),
+  );
   return {
     v: payload.version,
     m: payload.scenario.menuId,
@@ -98,6 +108,8 @@ function compactPayload(payload: MenuPayload): CompactMenuPayload {
       role.kind === 'chef' ? 1 : 0,
       role.taskKeys,
     ]),
+    tc: Object.keys(taskComments).length > 0 ? taskComments : undefined,
+    rc: Object.keys(roleComments).length > 0 ? roleComments : undefined,
   };
 }
 
@@ -108,6 +120,17 @@ export function encodeMenuPayload(payload: MenuPayload): string {
 
 function isStringArray(value: unknown): value is string[] {
   return Array.isArray(value) && value.every((entry) => typeof entry === 'string');
+}
+
+function parseCommentMap(value: unknown): Record<string, string> | null {
+  if (value === undefined) return {};
+  if (!value || typeof value !== 'object' || Array.isArray(value)) return null;
+  const map: Record<string, string> = {};
+  for (const [key, comment] of Object.entries(value as Record<string, unknown>)) {
+    if (typeof comment !== 'string') return null;
+    map[key] = comment;
+  }
+  return map;
 }
 
 export function decodeMenuPayload(code: string): MenuDecodeResult {
@@ -213,6 +236,12 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
     return { ok: false, error: 'Die Rolle aus dem QR-Code fehlt in den Menü-Daten.' };
   }
 
+  const taskComments = parseCommentMap(data.tc);
+  const roleComments = parseCommentMap(data.rc);
+  if (!taskComments || !roleComments) {
+    return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+  }
+
   return {
     ok: true,
     payload: {
@@ -225,12 +254,22 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
         serveAt: data.s,
         assistantCount: Math.max(0, Math.round(data.a)),
         courses,
+        taskComments,
+        roleComments,
       },
     },
   };
 }
 
 export function createMenuPayload(plan: MenuPlan, roleId: string): MenuPayload {
+  const taskComments: Record<string, string> = {};
+  for (const task of plan.tasks) {
+    if (task.comment && task.comment.trim()) taskComments[task.key] = task.comment;
+  }
+  const roleComments: Record<string, string> = {};
+  for (const [roleKey, comment] of Object.entries(plan.roleComments ?? {})) {
+    if (comment && comment.trim()) roleComments[roleKey] = comment;
+  }
   return {
     version: MENU_PAYLOAD_VERSION,
     roleId,
@@ -245,6 +284,8 @@ export function createMenuPayload(plan: MenuPlan, roleId: string): MenuPayload {
       menuName: plan.menuName,
       serveAt: plan.serveAt,
       assistantCount: plan.assistantCount,
+      taskComments,
+      roleComments,
       courses: plan.entries.reduce<MenuPayloadCourse[]>((courses, entry) => {
         const existing = courses.find((course) => course.id === entry.courseId);
         const payloadEntry: MenuPayloadEntry = {

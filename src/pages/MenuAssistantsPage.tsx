@@ -121,7 +121,20 @@ export function MenuAssistantsPage() {
       taskAssignments: Object.fromEntries(
         Object.entries(menu.taskAssignments).filter(([, roleId]) => validRoleIds.has(roleId)),
       ),
+      roleComments: Object.fromEntries(
+        Object.entries(menu.roleComments ?? {}).filter(([roleId]) => validRoleIds.has(roleId)),
+      ),
     });
+  };
+
+  const setRoleComment = (roleId: string, comment: string) => {
+    const next = { ...(menu.roleComments ?? {}) };
+    if (comment) {
+      next[roleId] = comment;
+    } else {
+      delete next[roleId];
+    }
+    putMenu({ ...menu, roleComments: next });
   };
 
   const activeEntry = fullscreenRole ? qrEntries.find((entry) => entry.roleId === fullscreenRole) : undefined;
@@ -218,6 +231,16 @@ export function MenuAssistantsPage() {
                   </span>
                   <span>{tasks.length} Aufgaben</span>
                 </div>
+                <label className="field">
+                  <span>{role.kind === 'chef' ? 'Kommentar für dich (Chef)' : `Kommentar für ${role.name}`}</span>
+                  <textarea
+                    className="textarea textarea-small"
+                    rows={2}
+                    value={menu.roleComments?.[role.id] ?? ''}
+                    placeholder="Eigene Notiz – erscheint im QR-Code und in der Rollen-Ansicht"
+                    onChange={(event) => setRoleComment(role.id, event.target.value)}
+                  />
+                </label>
                 <ul className="assistant-role-task-list">
                   {tasks.slice(0, 5).map((task) => (
                     <li key={task.key}>

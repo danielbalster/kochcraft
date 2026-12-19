@@ -80,6 +80,16 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - Recipe pages offer an action to add the recipe to an existing menu in a chosen course or to a new menu.
 - The menu detail links to the team setup and to the solo Chef view.
 
+### Custom comments
+
+- Every menu task (cooking step and preparation task or subtask) can carry a custom German comment, editable in the global timeline task list.
+- Every role, including Chef and assistant roles, can carry a custom role comment, editable in the menu editor and in the team QR setup.
+- Comments are stored on the saved menu, survive reloads and stay attached to their task key or role id when the plan is recomputed.
+- Task comments appear in the menu timeline task list, in task tooltips and in the shared role view on the task card.
+- Role comments appear in the menu editor, on role cards and prominently in the shared role view for that role.
+- Comments are embedded in the menu QR payload and rebuilt on participant devices, so every role sees the same notes as the master.
+- When the assistant count shrinks, comments of removed roles are dropped together with stale assignments.
+
 ### Persistence and constraints
 
 - Menus persist in the `menus` IndexedDB store and menu role sessions in the `menuRoleSessions` store with in-memory fallback following the existing database pattern.
@@ -93,4 +103,5 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - Without assistants, the Chef lane covers every task of every course and can be started on the same device with checks, timers and resume.
 - With assistants, each role lane shows balanced tasks across the whole menu; moving a task to another lane updates the schedule, deadlines, handoffs and QR payload.
 - Each role opens on a phone by scanning its QR code, shows the same menu scenario, and works through its tasks locally with timeline, timers and `Geliefert` confirmations.
+- Task comments and role comments are saved with the menu, visible in the timeline and role views, and carried by the QR payload to participant devices.
 - All screens remain readable on narrow mobile screens in both themes and all texts are German.

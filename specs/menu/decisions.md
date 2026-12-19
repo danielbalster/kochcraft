@@ -71,3 +71,11 @@ Status: Accepted
 Decision: Menus are stored in a new `menus` store and menu role sessions in a new `menuRoleSessions` store keyed by role and scenario hash, each with in-memory fallback. The database version is bumped.
 
 Consequences: Menus and role sessions survive reloads and offline use. Session state mirrors the assistant session shape so timers and check-offs behave identically.
+
+## D-010: Custom comments per task and per role carried in the QR payload
+
+Status: Accepted
+
+Decision: Menus store task comments keyed by menu task key and role comments keyed by role id. They are editable in the menu timeline task list, the menu editor role section and the team QR setup, displayed on role cards and in the shared role view, embedded in the compact QR payload, and rebuilt with the plan on participant devices. Comments of removed roles are filtered when the assistant count shrinks.
+
+Consequences: Kitchen-specific notes travel with the menu across reloads and to all participant devices without sync. Clearing a comment removes the key; whitespace-only comments are treated as empty.

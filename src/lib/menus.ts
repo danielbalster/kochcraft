@@ -81,6 +81,8 @@ export function createEmptyMenu(id: string, name = 'Neues Menü'): Menu {
     courses: [],
     assistantCount: 0,
     taskAssignments: {},
+    taskComments: {},
+    roleComments: {},
   };
 }
 
@@ -120,6 +122,8 @@ export function menuScenarioFromMenu(menu: Menu): MenuScenario {
         includedSubRecipes: entry.includedSubRecipes ?? [],
       })),
     })),
+    taskComments: { ...(menu.taskComments ?? {}) },
+    roleComments: { ...(menu.roleComments ?? {}) },
   };
 }
 
@@ -130,6 +134,8 @@ export function menuFromScenario(scenario: MenuScenario): Menu {
     serveAt: scenario.serveAt,
     assistantCount: clampMenuAssistantCount(scenario.assistantCount),
     taskAssignments: {},
+    taskComments: { ...(scenario.taskComments ?? {}) },
+    roleComments: { ...(scenario.roleComments ?? {}) },
     courses: scenario.courses.map((course) => ({
       id: course.id,
       title: course.title,
@@ -748,6 +754,10 @@ export function buildMenuPlan(input: BuildMenuPlanInput): MenuPlan {
   }
   const entries = bundles.map((bundle) => bundle.entry);
   const tasks = bundles.flatMap((bundle) => bundle.tasks);
+  for (const task of tasks) {
+    const comment = menu.taskComments?.[task.key];
+    if (comment && comment.trim()) task.comment = comment;
+  }
   const roles = assignMenuRoles(menu, tasks, bundles);
   const deps = buildMenuDependencies(tasks, entries);
   const order = taskOrderKeys(tasks);
@@ -759,6 +769,11 @@ export function buildMenuPlan(input: BuildMenuPlanInput): MenuPlan {
   const handoffs = deriveMenuHandoffs(tasks, roles, entries);
   sortRoleTaskKeys(roles, tasks, order);
   const startBeforeServeMinutes = computeStartBeforeServe(tasks, entries, catalog);
+  const roleComments: Record<string, string> = {};
+  for (const role of roles) {
+    const comment = menu.roleComments?.[role.id];
+    if (comment && comment.trim()) roleComments[role.id] = comment;
+  }
 
   return {
     version: MENU_PLAN_VERSION,
@@ -771,6 +786,7 @@ export function buildMenuPlan(input: BuildMenuPlanInput): MenuPlan {
     tasks,
     handoffs,
     startBeforeServeMinutes,
+    roleComments,
   };
 }
 
@@ -813,7 +829,12 @@ export function applyMenuRolePlan(
   const order = taskOrderKeys(tasks);
   const handoffs = deriveMenuHandoffs(tasks, nextRoles, plan.entries);
   sortRoleTaskKeys(nextRoles, tasks, order);
-  return { ...plan, roles: nextRoles, tasks, handoffs };
+  const roleComments: Record<string, string> = {};
+  for (const role of nextRoles) {
+    const comment = plan.roleComments?.[role.id];
+    if (comment && comment.trim()) roleComments[role.id] = comment;
+  }
+  return { ...plan, roles: nextRoles, tasks, handoffs, roleComments };
 }
 
 export function menuRoleById(plan: MenuPlan, roleId: string): MenuRole | undefined {

@@ -6,15 +6,15 @@
 
 - `MenuCourse`: `id`, `title` (German), `custom`, ordered recipe entries.
 - `MenuEntry`: `id`, `recipeId`, `portions`, optional `compilerSelection`, optional `includedSubRecipes`.
-- `Menu`: `id`, `name`, optional `serveAt` (`HH:MM`), ordered `courses`, `assistantCount`, `taskAssignments: Record<string, string>` keyed by menu task key.
+- `Menu`: `id`, `name`, optional `serveAt` (`HH:MM`), ordered `courses`, `assistantCount`, `taskAssignments: Record<string, string>` keyed by menu task key, optional `taskComments: Record<string, string>` keyed by menu task key and optional `roleComments: Record<string, string>` keyed by role id.
 - `MenuTaskKind = 'preparation' | 'step'`, `MenuTaskActivity = 'busy' | 'waiting'`.
-- `MenuTask`: stable `key` (`<entryId>:<recipeTaskId>`), `entryId`, `recipeId`, `courseId`, `kind`, `sourceId`, optional `parentTaskId`, global `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes` (relative to serving, negative before serving), optional `earliestStartMinutes`, `ingredientIds`, optional `ingredientForms`, optional `processingIds`, `equipmentIds`, optional `equipmentState`, optional `backgroundTimer`, optional `alertText`, optional `nextHint`, optional `concurrent`.
+- `MenuTask`: stable `key` (`<entryId>:<recipeTaskId>`), `entryId`, `recipeId`, `courseId`, `kind`, `sourceId`, optional `parentTaskId`, global `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes` (relative to serving, negative before serving), optional `earliestStartMinutes`, `ingredientIds`, optional `ingredientForms`, optional `processingIds`, `equipmentIds`, optional `equipmentState`, optional `backgroundTimer`, optional `alertText`, optional `nextHint`, optional `concurrent`, optional `comment`.
 - `MenuHandoff`: `id`, `fromRoleId`, `toRoleId`, `fromTaskKey`, `toTaskKey`, `entryId`, `label`, `deadlineOffsetMinutes`, `ingredientIds`.
 - `MenuLaneWait`: `id`, `roleId`, `startMinutes`, `endMinutes`, `reason: 'handoff' | 'process' | 'holding'`, optional `taskKey`, optional `handoffId`, `label`.
 - `MenuRole`: `id`, `name`, `kind: 'chef' | 'assistant'`, ordered task keys.
 - `MenuPlanEntry`: entry id, `recipeId`, `courseId`, `courseTitle`, portions, compiler selection, included sub-recipes, resolved compiled `recipe` and readiness flag.
-- `MenuPlan`: `version`, `menuId`, `menuName`, `serveAt?`, resolved `entries`, `assistantCount`, `roles`, `tasks`, `handoffs`, `startBeforeServeMinutes`.
-- `MenuScenarioPayload`: compact encoded menu scenario with menu id/name, serving time, assistant count, courses and entry configuration, plus target `roleId` and embedded role assignments.
+- `MenuPlan`: `version`, `menuId`, `menuName`, `serveAt?`, resolved `entries`, `assistantCount`, `roles`, `tasks`, `handoffs`, `startBeforeServeMinutes`, `roleComments`.
+- `MenuScenario` and `MenuScenarioPayload`: compact encoded menu scenario with menu id/name, serving time, assistant count, courses and entry configuration, plus `taskComments` and `roleComments`, target `roleId` and embedded role assignments.
 - `MenuRoleSession`: same shape as `AssistantSession` keyed by menu role and scenario hash (`startedAt?`, `completedTaskKeys`, `deliveredHandoffIds`, step timer, background timers).
 
 ### Plan derivation (`src/lib/menus.ts`)
@@ -23,7 +23,8 @@ Pure, deterministic helpers:
 
 - `resolveMenuRecipe(source, recipesById, entry)`: resolves the entry's compiled recipe through the existing compiler and sub-recipe helpers using the entry's compiler selection and included sub-recipes.
 - `menuScenarioFromMenu(menu)` and `menuFromScenario(scenario)`: convert between saved menus and the QR scenario representation.
-- `buildMenuPlan(input)`: resolves entries, collects tasks, derives global roles, applies overrides and schedules backwards. Per-entry task collection reuses the existing assistant plan builder internals for preparation checklist tasks (heat-up and ingredient requirement tasks), preparation subtask splitting with explicit subtasks and processings, and cooking steps; menu task keys are namespaced with the entry id and carry course/recipe metadata.
+- `buildMenuPlan(input)`: resolves entries, collects tasks, applies task comments from the menu, derives global roles, applies overrides, schedules backwards and records role comments for existing roles. Per-entry task collection reuses the existing assistant plan builder internals for preparation checklist tasks (heat-up and ingredient requirement tasks), preparation subtask splitting with explicit subtasks and processings, and cooking steps; menu task keys are namespaced with the entry id and carry course/recipe metadata.
+- Task comments are keyed by menu task key on the menu and copied onto matching plan tasks; role comments are keyed by role id and filtered to roles present in the plan, including when `applyMenuRolePlan` reapplies payload roles.
   - Global roles: `Chef` plus assistant roles derived from typical lane classification (preparation, stove, oven, side, sauce) across all entries; fallback names `Assistenz N`. Lane balancing distributes tasks by classification, cumulative duration and entry proximity so every task has exactly one role and unused lanes receive meaningful tasks.
   - `taskAssignments` keyed by menu task key overrides automatic role ids for valid roles before scheduling.
 - `scheduleMenuTasks(tasks, roles)`: builds dependencies from ingredient/subtask producers to consumers and within-recipe step order; schedules tasks as late as possible before serving.
@@ -39,8 +40,8 @@ Pure, deterministic helpers:
 ### Payload codec (`src/lib/menuPayload.ts`)
 
 - Versioned compact object with short keys and base64url encoding, reusing the strategies of `assistantPayload.ts`: stores ids, courses, entry configuration, assistant count, role task lists and target role once.
-- `encodeMenuPayload(payload)` and `decodeMenuPayload(raw)`; decode validates version, shape, required ids and role references and returns a typed result or a German error code.
-- Recipe content, explicit subtasks and processings are resolved by id on the receiving device, then the plan is rebuilt and payload role assignments are applied through `applyMenuRolePlan`.
+- `encodeMenuPayload(payload)` and `decodeMenuPayload(raw)`; decode validates version, shape, required ids, role references and optional comment maps and returns a typed result or a German error code. Non-empty task and role comments are encoded compactly in `tc` and `rc` fields.
+- Recipe content, explicit subtasks and processings are resolved by id on the receiving device, then the plan is rebuilt with comments and payload role assignments are applied through `applyMenuRolePlan`.
 
 ### Persistence (`src/lib/db.ts`)
 
@@ -77,6 +78,8 @@ Pure, deterministic helpers:
 - Menus page lists saved menus with course/recipe counts, serving time and derived start-before-serving; actions create, rename, duplicate and delete.
 - Menu page edits name and serving time, manages ordered courses with standard suggestions and custom names, adds recipes through the catalog picker with active dietary filters, configures entries, and shows the global plan.
 - Without assistants the page shows a single Chef lane; with assistants it shows Chef and assistant lanes, an assistant count stepper, role assignment by drag-and-drop or selector, and reset.
+- The menu page role section offers a comment field per role; each task row in the timeline task list offers a comment field bound to the menu task comments. The team setup page role cards offer the same role comment editing.
+- The shared role view shows the role comment as a prominent hint below the header and each task comment inside its task card; task comments also appear in timeline task tooltips.
 - Save and every plan-affecting change persist the menu in IndexedDB; timeline and task list recompute immediately.
 - The team setup page shows role previews and one QR card per role with fullscreen display and per-role action to open the role locally.
 - Join page explains the QR handoff in German, opens the camera scanner, keeps manual link/payload input and phone-camera fallback, and shows German errors for invalid payloads or missing recipes.
@@ -92,4 +95,4 @@ Pure, deterministic helpers:
 
 ## Verification
 
-- Targeted tests in `tests/menu.test.ts` cover solo Chef lane coverage, team role filling and overrides, backward serving alignment, lane and shared equipment conflict avoidance, lane waits, payload round-trip with entry configuration, payload rejection and applying payload role assignments.
+- Targeted tests in `tests/menu.test.ts` cover solo Chef lane coverage, team role filling and overrides, backward serving alignment, lane and shared equipment conflict avoidance, lane waits, payload round-trip with entry configuration, task and role comment preservation through the payload and rebuilt plan, payload rejection and applying payload role assignments.

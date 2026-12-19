@@ -78,3 +78,14 @@ Acceptance criteria:
 - Recipe detail offers `Zum Menü hinzufügen`.
 - The user chooses an existing menu and course or creates a new menu.
 - The recipe appears as a configured entry in that menu.
+
+## US-9: Leave custom comments for steps and roles
+
+As a menu planner, I want to save custom notes per step and per assistant role, so that kitchen-specific instructions travel with the menu and reach everyone.
+
+Acceptance criteria:
+- Each task in the global timeline task list has a comment field; each role on the menu page and team setup has a role comment field.
+- Comments are saved with the menu, survive reloads and appear in the timeline tooltip, role cards and shared role view.
+- The shared role view shows the role comment prominently and task comments on the matching task cards.
+- Comments are embedded in the QR payload and appear identically on participant devices.
+- Removing assistants drops their role comments; clearing a field removes the comment.

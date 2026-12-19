@@ -19,6 +19,7 @@ import type { MenuPlan, MenuTask } from '../lib/types';
 interface MenuPlanTimelineProps {
   plan: MenuPlan;
   onAssign: (taskKey: string, roleId: string) => void;
+  onCommentChange?: (taskKey: string, comment: string) => void;
 }
 
 function taskTooltip(plan: MenuPlan, task: MenuTask): string {
@@ -32,11 +33,12 @@ function taskTooltip(plan: MenuPlan, task: MenuTask): string {
     `Start ${menuOffsetLabel(task.startOffsetMinutes)}`,
     `Ende ${menuOffsetLabel(menuTaskEndOffset(task))}`,
     menuTaskActivity(task) === 'waiting' ? 'Warten' : 'Arbeit',
+    ...(task.comment ? [`Notiz: ${task.comment}`] : []),
     ...deliveries,
   ].join(' · ');
 }
 
-export function MenuPlanTimeline({ plan, onAssign }: MenuPlanTimelineProps) {
+export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTimelineProps) {
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
   const minOffset = plan.tasks.reduce(
@@ -270,6 +272,18 @@ export function MenuPlanTimeline({ plan, onAssign }: MenuPlanTimelineProps) {
                       {menuOffsetLabel(handoff.deadlineOffsetMinutes)}
                     </span>
                   ))}
+                  {onCommentChange ? (
+                    <label className="plan-task-comment">
+                      <span className="fine-print">Notiz zu diesem Schritt</span>
+                      <textarea
+                        className="textarea textarea-small"
+                        rows={2}
+                        value={task.comment ?? ''}
+                        placeholder="Eigene Notiz für die Küche"
+                        onChange={(event) => onCommentChange(task.key, event.target.value)}
+                      />
+                    </label>
+                  ) : null}
                 </div>
                 <label className="plan-task-role">
                   <span className="fine-print">Rolle</span>
