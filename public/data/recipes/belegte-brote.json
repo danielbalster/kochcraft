@@ -1,0 +1,181 @@
+{
+  "id": "belegte-brote",
+  "title": "Belegte Brote & Schnittchen",
+  "description": "Belegte Brote sind schnell, vielseitig und perfekt für jede Tageszeit. Wähle Brot, Aufstrich, Belag und frische Ergänzungen – das Grundrezept zeigt, wie du Schnittchen so belegst, dass sie nicht durchweichen.",
+  "images": ["media/recipes/belegte-brote.svg"],
+  "servings": 2,
+  "seasons": ["all"],
+  "tags": ["Snack", "Vegetarisch", "Food Compiler", "Schnittchen", "Schnell"],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    { "id": "salz", "name": "Salz", "mandatory": true },
+    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true }
+  ],
+  "equipment": [
+    { "id": "messer", "mandatory": true },
+    { "id": "schneidebrett", "mandatory": true },
+    { "id": "topf", "mandatory": false },
+    { "id": "herd", "mandatory": false }
+  ],
+  "phases": [
+    { "id": "vorbereiten", "name": "Vorbereiten", "startMinute": 0, "durationMinutes": 8 },
+    { "id": "belegen", "name": "Bestreichen & Belegen", "startMinute": 8, "durationMinutes": 4 },
+    { "id": "fertig", "name": "Verzieren & Servieren", "startMinute": 12, "durationMinutes": 3 }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Brot, Aufstrich, Belag und frische Kräuter bereitlegen. Butter rechtzeitig aus dem Kühlschrank nehmen, damit sie streichfähig wird.",
+      "durationMinutes": 5,
+      "equipmentIds": ["messer", "schneidebrett"]
+    }
+  ],
+  "steps": [
+    {
+      "id": "brot-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Brot schneiden",
+      "instruction": "Brot in gleichmäßige Scheiben schneiden und auf einem Brett oder Teller auslegen. Für kleine Schnittchen die Scheiben halbieren.",
+      "durationMinutes": 4,
+      "equipmentIds": ["messer", "schneidebrett"],
+      "ingredients": [{ "id": "brot", "form": "in Scheiben geschnitten" }],
+      "alertText": "Brot ist geschnitten. Jetzt den Aufstrich verteilen."
+    },
+    {
+      "id": "aufstrich-verstreichen",
+      "phaseId": "belegen",
+      "title": "Aufstrich verstreichen",
+      "instruction": "Aufstrich dünn auf die Brotscheiben streichen. Er schützt das Brot vor Feuchtigkeit aus dem Belag.",
+      "durationMinutes": 2,
+      "equipmentIds": ["messer", "schneidebrett"],
+      "ingredients": [{ "id": "aufstrich", "form": "dünn verstreichen" }],
+      "alertText": "Aufstrich ist verteilt. Jetzt den Belag auflegen."
+    },
+    {
+      "id": "belegen",
+      "phaseId": "belegen",
+      "title": "Belag auflegen",
+      "instruction": "Belag je nach Sorte in Scheiben schneiden und locker auf den Broten verteilen. Mit Salz und Pfeffer würzen.",
+      "durationMinutes": 4,
+      "equipmentIds": ["messer", "schneidebrett"],
+      "ingredients": [
+        { "id": "salz", "form": "nach Geschmack" },
+        { "id": "pfeffer", "form": "nach Geschmack" }
+      ],
+      "nextHint": "Frische Kräuter und Extras kommen ganz zum Schluss."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Verzieren und servieren",
+      "instruction": "Mit frischen Kräutern, Senf oder Zitrone abrunden und die Brote direkt servieren. Schnittchen schmecken am besten frisch belegt.",
+      "durationMinutes": 2,
+      "equipmentIds": ["messer"],
+      "ingredients": [],
+      "alertText": "Fertig! Belegte Brote servieren."
+    }
+  ],
+  "compiler": {
+    "guidance": [
+      { "id": "brot-auftstrich", "title": "Der Aufstrich schützt das Brot", "text": "Ein dünner Aufstrich aus Butter, Frischkäse oder Hummus verhindert, dass saftige Beläge das Brot durchweichen. Er ist auch Geschmacksträger." },
+      { "id": "brot-belag", "title": "Belag in dünnen Scheiben", "text": "Dünne, gleichmäßige Scheiben lassen sich besser kauen und verdecken das Brot nicht. Weiche Beläge erst kurz vor dem Servieren auflegen.", "slotId": "toppings" },
+      { "id": "brot-wuerzung", "title": "Frische Würze zum Schluss", "text": "Salz, Pfeffer, Kräuter, Senf oder ein Spritzer Zitrone heben einfache Zutaten auf ein neues Niveau." },
+      { "id": "brot-frische", "title": "Frisch belegen", "text": "Belegte Brote verlieren schnell an Knusper. Belege sie erst unmittelbar vor dem Essen oder nimm Belag und Brot getrennt mit." }
+    ],
+    "presets": [
+      { "id": "brot-schinken-kaese", "name": "Schinken-Käse-Schnittchen", "description": "Bauernbrot mit Butter, Schinken, Käse, Gurke und Senf.", "selection": { "bread": ["bauernbrot"], "spread": ["butter"], "toppings": ["topping-schinken", "topping-kaese", "topping-gurke"], "finishing": ["finish-senf"] } },
+      { "id": "brot-avocado-ei", "name": "Avocado-Ei-Brot", "description": "Vollkornbrot mit Frischkäse, Avocado, Ei und Radieschen.", "selection": { "bread": ["vollkorn"], "spread": ["frischkaese"], "toppings": ["topping-avocado", "topping-ei", "topping-radieschen"], "finishing": ["finish-schnittlauch"] } },
+      { "id": "brot-lachs", "name": "Lachs-Schnittchen", "description": "Baguette mit Frischkäse, Räucherlachs, Gurke, Kresse und Zitrone.", "selection": { "bread": ["baguette"], "spread": ["frischkaese"], "toppings": ["topping-lachs", "topping-gurke"], "finishing": ["finish-kresse", "finish-zitrone"] } }
+    ],
+    "slots": [
+      {
+        "id": "bread",
+        "name": "Brot",
+        "description": "Die Grundlage – kräftig oder fein.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": ["bauernbrot"],
+        "options": [
+          { "id": "bauernbrot", "name": "Bauernbrot", "description": "Kräftige Kruste, rustikaler Geschmack.", "ingredients": [{ "id": "brot", "name": "Bauernbrot", "amount": 4, "unit": "Scheiben", "mandatory": true }] },
+          { "id": "vollkorn", "name": "Vollkornbrot", "description": "Herzhaft und sättigend.", "ingredients": [{ "id": "brot", "name": "Vollkornbrot", "amount": 4, "unit": "Scheiben", "mandatory": true }] },
+          { "id": "baguette", "name": "Baguette", "description": "Knusprig und fein – ideal für Schnittchen.", "ingredients": [{ "id": "brot", "name": "Baguette", "amount": 0.5, "unit": "Stk.", "mandatory": true }] },
+          { "id": "toast", "name": "Toastbrot", "description": "Weich und mild, gut für Kinder.", "ingredients": [{ "id": "brot", "name": "Toastbrot", "amount": 4, "unit": "Scheiben", "mandatory": true }] }
+        ]
+      },
+      {
+        "id": "spread",
+        "name": "Aufstrich",
+        "description": "Schützt das Brot und gibt Geschmack.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": ["butter"],
+        "options": [
+          { "id": "butter", "name": "Butter", "description": "Klassisch und fein.", "ingredients": [{ "id": "aufstrich", "name": "Butter", "amount": 30, "unit": "g", "mandatory": true }], "tip": "Rechtzeitig temperieren, damit sie sich dünn streichen lässt." },
+          { "id": "frischkaese", "name": "Frischkäse", "description": "Cremig und leicht säuerlich.", "ingredients": [{ "id": "aufstrich", "name": "Frischkäse", "amount": 100, "unit": "g", "mandatory": true }] },
+          { "id": "hummus", "name": "Hummus", "description": "Pflanzlich, würzig und sättigend.", "ingredients": [{ "id": "aufstrich", "name": "Hummus", "amount": 100, "unit": "g", "mandatory": true }] },
+          { "id": "quark", "name": "Kräuterquark", "description": "Leicht und frisch.", "ingredients": [{ "id": "aufstrich", "name": "Kräuterquark", "amount": 120, "unit": "g", "mandatory": true }] }
+        ]
+      },
+      {
+        "id": "toppings",
+        "name": "Belag",
+        "description": "Wähle bis zu vier Beläge.",
+        "selection": "multi",
+        "maxSelections": 4,
+        "defaultOptionIds": [],
+        "options": [
+          { "id": "topping-kaese", "name": "Käse", "description": "Gouda oder Bergkäse in dünnen Scheiben.", "ingredients": [{ "id": "topping-kaese", "name": "Gouda oder Bergkäse", "amount": 80, "unit": "g", "mandatory": false }] },
+          { "id": "topping-schinken", "name": "Kochschinken", "description": "Mild und dünn geschnitten.", "ingredients": [{ "id": "topping-schinken", "name": "Kochschinken", "amount": 80, "unit": "g", "mandatory": false }] },
+          { "id": "topping-salami", "name": "Salami", "description": "Würzig und kräftig.", "ingredients": [{ "id": "topping-salami", "name": "Salami", "amount": 60, "unit": "g", "mandatory": false }] },
+          { "id": "topping-gurke", "name": "Gurke", "description": "In dünnen Scheiben.", "ingredients": [{ "id": "topping-gurke", "name": "Salatgurke", "amount": 0.5, "unit": "Stk.", "mandatory": false }] },
+          { "id": "topping-tomate", "name": "Tomate", "description": "In dünnen Scheiben, gut abgetropft.", "ingredients": [{ "id": "topping-tomate", "name": "Tomaten", "amount": 1, "unit": "Stk.", "mandatory": false }] },
+          { "id": "topping-radieschen", "name": "Radieschen", "description": "In feinen Scheiben für Schärfe.", "ingredients": [{ "id": "topping-radieschen", "name": "Radieschen", "amount": 6, "unit": "Stk.", "mandatory": false }] },
+          {
+            "id": "topping-ei",
+            "name": "Ei",
+            "description": "Hart gekocht und in Scheiben geschnitten.",
+            "ingredients": [{ "id": "topping-ei", "name": "Eier", "amount": 2, "unit": "Stk.", "mandatory": false }],
+            "equipment": [{ "id": "topf", "mandatory": true }, { "id": "herd", "mandatory": true }],
+            "steps": [
+              {
+                "id": "ei-kochen",
+                "afterStepId": "brot-schneiden",
+                "phaseId": "vorbereiten",
+                "title": "Eier hart kochen",
+                "instruction": "Eier in kochendem Wasser 8 Minuten hart kochen, abschrecken, pellen und in Scheiben schneiden.",
+                "durationMinutes": 8,
+                "backgroundTimer": {
+                  "label": "Eier kochen",
+                  "minutes": 8,
+                  "alertText": "Eier sind hart gekocht. Abschrecken und pellen."
+                },
+                "equipmentIds": ["topf", "herd"],
+                "ingredients": [{ "id": "topping-ei", "form": "hart gekocht" }],
+                "nextHint": "Während die Eier kochen, Brot schneiden und Belag vorbereiten."
+              }
+            ]
+          },
+          { "id": "topping-avocado", "name": "Avocado", "description": "In Scheiben oder leicht zerdrückt.", "ingredients": [{ "id": "topping-avocado", "name": "Avocado", "amount": 1, "unit": "Stk.", "mandatory": false }], "tip": "Mit etwas Zitrone beträufeln, damit die Avocado nicht braun wird." },
+          { "id": "topping-lachs", "name": "Räucherlachs", "description": "Fein und salzig – passt gut zu Frischkäse.", "ingredients": [{ "id": "topping-lachs", "name": "Räucherlachs", "amount": 80, "unit": "g", "mandatory": false }] }
+        ]
+      },
+      {
+        "id": "finishing",
+        "name": "Frische & Extras",
+        "description": "Zum Schluss – höchstens zwei.",
+        "selection": "multi",
+        "maxSelections": 2,
+        "defaultOptionIds": [],
+        "options": [
+          { "id": "finish-schnittlauch", "name": "Schnittlauch", "description": "In feine Röllchen geschnitten.", "ingredients": [{ "id": "finish-schnittlauch", "name": "Schnittlauch", "amount": 0.25, "unit": "Bund", "mandatory": false }] },
+          { "id": "finish-kresse", "name": "Kresse", "description": "Frisch abgeschnitten.", "ingredients": [{ "id": "finish-kresse", "name": "Kresse", "amount": 0.5, "unit": "Becher", "mandatory": false }] },
+          { "id": "finish-senf", "name": "Senf", "description": "Ein Klecks neben den Schnittchen.", "ingredients": [{ "id": "finish-senf", "name": "Senf", "amount": 1, "unit": "TL", "mandatory": false }] },
+          { "id": "finish-zitrone", "name": "Zitrone", "description": "Ein Spritzer über dem Belag.", "ingredients": [{ "id": "finish-zitrone", "name": "Zitrone", "amount": 0.5, "unit": "Stk.", "mandatory": false }] }
+        ]
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
-import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
+import { CompilerPanel } from '../components/CompilerPanel';
 import { ChefIcon, ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, UsersIcon } from '../components/Icons';
 import {
   assetUrl,
@@ -10,17 +10,25 @@ import {
 } from '../lib/recipes';
 import { primeAudio } from '../lib/audio';
 import { requestNotificationPermission } from '../lib/notifications';
-import { useRecipes } from '../lib/useRecipes';
-import { useRecipeState } from '../lib/useRecipeState';
+import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function RecipePage() {
   const { id } = useParams();
-  const { recipes, loading } = useRecipes();
-  const recipe = useMemo(() => recipes?.find((item) => item.id === id), [recipes, id]);
-  const { state, loaded, update } = useRecipeState(id);
+  const {
+    recipe,
+    source,
+    state,
+    loaded,
+    update,
+    selection,
+    ready,
+    missingSlots,
+    isCompiler,
+    updateSelection,
+  } = useFlowRecipe(id);
   const portions = recipe ? state.portions ?? recipe.servings : 1;
 
-  if (loading || !loaded) {
+  if (!loaded) {
     return (
       <div className="page">
         <p className="status-note">Rezept wird geladen ...</p>
@@ -28,7 +36,7 @@ export function RecipePage() {
     );
   }
 
-  if (!recipe) {
+  if (!recipe || !source) {
     return (
       <div className="page">
         <BackLink to="/">Zur Startseite</BackLink>
@@ -120,6 +128,7 @@ export function RecipePage() {
                 {tag}
               </span>
             ))}
+            {isCompiler ? <span className="tag tag-compiler">Food Compiler</span> : null}
           </div>
           <h1>{recipe.title}</h1>
           <p className="recipe-description">{recipe.description}</p>
@@ -175,35 +184,48 @@ export function RecipePage() {
         </div>
       </article>
 
-      <section className="section" aria-labelledby="flow-heading">
-        <div className="section-head">
-          <h2 id="flow-heading">So läuft das Kochen</h2>
-          <span className="section-count">
-            {recipe.ingredients.length} Zutaten · {equipmentCount} Pflichtgeräte
-          </span>
-        </div>
-        <ol className="flow-steps">
-          {flowLinks.map((item) => (
-            <li key={item.to}>
-              <Link
-                to={item.to}
-                className={`flow-step-card${item.primary ? ' flow-step-card-primary' : ''}`}
-                onClick={item.onClick}
-              >
-                <span className="flow-step-number">{item.number}</span>
-                <span className="flow-step-icon" aria-hidden="true">
-                  {item.icon}
-                </span>
-                <span className="flow-step-copy">
-                  <strong>{item.title}</strong>
-                  <span>{item.text}</span>
-                </span>
-                <ChevronRightIcon width={18} height={18} />
-              </Link>
-            </li>
-          ))}
-        </ol>
-      </section>
+      {isCompiler && source.compiler ? (
+        <CompilerPanel
+          recipe={source}
+          compiled={recipe}
+          selection={selection}
+          ready={ready}
+          missingSlots={missingSlots}
+          onSelectionChange={updateSelection}
+        />
+      ) : null}
+
+      {ready ? (
+        <section className="section" aria-labelledby="flow-heading">
+          <div className="section-head">
+            <h2 id="flow-heading">So läuft das Kochen</h2>
+            <span className="section-count">
+              {recipe.ingredients.length} Zutaten · {equipmentCount} Pflichtgeräte
+            </span>
+          </div>
+          <ol className="flow-steps">
+            {flowLinks.map((item) => (
+              <li key={item.to}>
+                <Link
+                  to={item.to}
+                  className={`flow-step-card${item.primary ? ' flow-step-card-primary' : ''}`}
+                  onClick={item.onClick}
+                >
+                  <span className="flow-step-number">{item.number}</span>
+                  <span className="flow-step-icon" aria-hidden="true">
+                    {item.icon}
+                  </span>
+                  <span className="flow-step-copy">
+                    <strong>{item.title}</strong>
+                    <span>{item.text}</span>
+                  </span>
+                  <ChevronRightIcon width={18} height={18} />
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
 
       <div className="recipe-footnote">
         <UsersIcon width={17} height={17} />

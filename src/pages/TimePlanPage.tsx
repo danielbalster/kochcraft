@@ -1,17 +1,16 @@
-import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
+import { CompilerNotice } from '../components/CompilerNotice';
 import { ChevronRightIcon, ClockIcon, TimerIcon } from '../components/Icons';
 import { FlowGraph } from '../components/FlowGraph';
 import { formatMinutes } from '../lib/recipes';
-import { useRecipes } from '../lib/useRecipes';
+import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function TimePlanPage() {
   const { id } = useParams();
-  const { recipes, loading } = useRecipes();
-  const recipe = useMemo(() => recipes?.find((item) => item.id === id), [recipes, id]);
+  const { recipe, loaded, ready, missingSlots } = useFlowRecipe(id);
 
-  if (loading) {
+  if (!loaded) {
     return (
       <div className="page">
         <p className="status-note">Zeitplan wird geladen ...</p>
@@ -26,6 +25,10 @@ export function TimePlanPage() {
         <h1>Rezept nicht gefunden</h1>
       </div>
     );
+  }
+
+  if (!ready) {
+    return <CompilerNotice recipe={recipe} missingSlots={missingSlots} />;
   }
 
   const startBefore = recipe.leadTimeMinutes + recipe.totalMinutes;

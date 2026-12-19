@@ -34,8 +34,9 @@ A feature is final only after explicit user approval. Completed implementation i
 | [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection and appliance-aware step variants |
 | [preparation-mode](preparation-mode/spec.md) | implemented | pending user approval | Relaxed checklist for non-time-critical tasks |
 | [cooking-mode](cooking-mode/spec.md) | implemented | pending user approval | Step-by-step cooking with timers, alerts and resume |
-| [recipe-editor](recipe-editor/spec.md) | specified | pending user approval | In-app standalone recipe workspace with images and export |
+| [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app workspace with images, validation, export and compiler authoring |
 | [install-qr](install-qr/spec.md) | implemented | pending user approval | QR install page, native prompt, platform guidance, printable poster |
+| [food-compiler](food-compiler/spec.md) | implemented | pending user approval | Configurable recipe slots, presets, guidance and compiled cooking flow |
 | [development-workflow](development-workflow/spec.md) | implemented | pending user approval | Spec-driven skill, approval gate and session handover |
 
 ## Current Snapshot
@@ -44,5 +45,6 @@ A feature is final only after explicit user approval. Completed implementation i
 - Engineering documentation language: English.
 - Core cooking flow is implemented across the recipe catalog and cooking features.
 - QR-based install onboarding, native install prompt handling and a print-ready poster are implemented.
-- Recipe editor is specified and ready for implementation.
+- Recipe editor is implemented, including Food Compiler authoring.
+- Food Compiler is implemented with seven German seed compiler recipes.
 - See `HANDOVER.md` for current focus and next steps.

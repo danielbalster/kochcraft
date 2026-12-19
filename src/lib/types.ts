@@ -76,6 +76,56 @@ export interface Phase {
   concurrent?: boolean;
 }
 
+export interface CompilerOptionStep extends CookingStep {
+  afterStepId?: string;
+}
+
+export interface CompilerOption {
+  id: string;
+  name: string;
+  description?: string;
+  tip?: string;
+  ingredients?: Ingredient[];
+  equipment?: RecipeEquipment[];
+  preparation?: PreparationTask[];
+  phases?: Phase[];
+  steps?: CompilerOptionStep[];
+  omitIngredientIds?: string[];
+  omitStepIds?: string[];
+}
+
+export interface CompilerSlot {
+  id: string;
+  name: string;
+  description?: string;
+  selection: 'single' | 'multi';
+  required?: boolean;
+  minSelections?: number;
+  maxSelections?: number;
+  defaultOptionIds?: string[];
+  options: CompilerOption[];
+}
+
+export interface CompilerPreset {
+  id: string;
+  name: string;
+  description?: string;
+  selection: Record<string, string[]>;
+}
+
+export interface CompilerGuidance {
+  id: string;
+  title: string;
+  text: string;
+  slotId?: string;
+}
+
+export interface CompilerConfig {
+  slots: CompilerSlot[];
+  presets?: CompilerPreset[];
+  guidance?: CompilerGuidance[];
+}
+
 export interface Recipe {
   id: string;
   title: string;
@@ -93,6 +143,7 @@ export interface Recipe {
   phases: Phase[];
   preparation: PreparationTask[];
   steps: CookingStep[];
+  compiler?: CompilerConfig;
 }
 
 export interface RecipeIndex {
@@ -130,4 +181,5 @@ export interface RecipeState {
   equipment?: string[];
   preparationDone?: Record<string, boolean>;
   cooking?: CookingProgress;
+  compilerSelection?: Record<string, string[]>;
 }

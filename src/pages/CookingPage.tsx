@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
+import { CompilerNotice } from '../components/CompilerNotice';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from '../components/Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
@@ -14,8 +15,8 @@ import {
   resolveStep,
 } from '../lib/recipes';
 import type { CookingProgress, ResolvedStep, RunningTimer } from '../lib/types';
-import { useEquipment, useRecipes } from '../lib/useRecipes';
-import { useRecipeState } from '../lib/useRecipeState';
+import { useEquipment } from '../lib/useRecipes';
+import { useFlowRecipe } from '../lib/useFlowRecipe';
 import { useWakeLock } from '../lib/useWakeLock';
 
 function createInitialCooking(steps: ResolvedStep[]): CookingProgress {
@@ -53,10 +54,8 @@ function advanceCooking(cooking: CookingProgress, steps: ResolvedStep[], nextInd
 
 export function CookingPage() {
   const { id } = useParams();
-  const { recipes, loading } = useRecipes();
   const catalog = useEquipment();
-  const recipe = useMemo(() => recipes?.find((item) => item.id === id), [recipes, id]);
-  const { state, loaded, update } = useRecipeState(id);
+  const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
   const [now, setNow] = useState(() => Date.now());
   const [notificationPermission, setNotificationPermission] = useState<NotificationPermission | 'unsupported'>(
     () => (notificationsSupported() ? Notification.permission : 'unsupported'),
@@ -82,7 +81,7 @@ export function CookingPage() {
   const currentExpired = currentRemainingMs !== null && currentRemainingMs <= 0;
   const backgroundTimers = cooking?.backgroundTimers ?? [];
 
-  useWakeLock(Boolean(recipe && loaded && cooking && (!cooking.finished || backgroundTimers.length > 0)));
+  useWakeLock(Boolean(recipe && loaded && ready && cooking && (!cooking.finished || backgroundTimers.length > 0)));
 
   useEffect(() => {
     const interval = window.setInterval(() => setNow(Date.now()), 500);
@@ -96,13 +95,13 @@ export function CookingPage() {
   }, []);
 
   useEffect(() => {
-    if (!loaded || !recipe || resolvedSteps.length === 0) return;
+    if (!loaded || !ready || !recipe || resolvedSteps.length === 0) return;
     if (cooking) return;
     update((current) => {
       if (current.cooking) return current;
       return { ...current, cooking: createInitialCooking(resolvedSteps) };
     });
-  }, [loaded, recipe, cooking, resolvedSteps, update]);
+  }, [loaded, ready, recipe, cooking, resolvedSteps, update]);
 
   useEffect(() => {
     if (!cooking || cooking.finished || !currentStep) return;
@@ -239,7 +238,7 @@ export function CookingPage() {
     setNotificationPermission(granted ? 'granted' : notificationsSupported() ? Notification.permission : 'unsupported');
   };
 
-  if (loading || !loaded) {
+  if (!loaded) {
     return (
       <div className="page">
         <p className="status-note">Kochmodus wird geladen ...</p>
@@ -254,6 +253,10 @@ export function CookingPage() {
         <h1>Rezept nicht gefunden</h1>
       </div>
     );
+  }
+
+  if (!ready) {
+    return <CompilerNotice recipe={recipe} missingSlots={missingSlots} />;
   }
 
   if (!cooking) {

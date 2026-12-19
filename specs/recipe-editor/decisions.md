@@ -63,3 +63,19 @@ Status: Accepted
 Decision: All editor labels, validation messages and actions are German.
 
 Consequences: The editor follows the same language policy as the rest of the application.
+
+## D-009: Compiler authoring inside the editor
+
+Status: Accepted
+
+Decision: The editor edits the optional Food Compiler section as a structured part of the recipe form, including slots, options, presets, guidance and compiler validation.
+
+Consequences: Compiler recipes share drafts, import, export and validation with normal recipes; the editor schema, validation and export summary cover the compiler section.
+
+## D-010: Individual image downloads and direct catalog loading
+
+Status: Accepted
+
+Decision: Export downloads the recipe JSON plus each image file individually instead of a zip archive; catalog recipes can be loaded directly into a draft without a separate import step.
+
+Consequences: No archive dependency or server is needed, and authors can start editing existing catalog recipes in one step.

@@ -1,0 +1,282 @@
+{
+  "id": "pasta",
+  "title": "Pasta",
+  "description": "Pasta ist die Bühne für Sauce, Proteine und frische Extras. Wähle Nudelform, Sauce und Beilagen – das Grundrezept zeigt, wie du al dente kochst, Kochwasser nutzt und die Sauce seidig bindest.",
+  "images": ["media/recipes/pasta.svg"],
+  "servings": 2,
+  "seasons": ["all"],
+  "tags": ["Hauptgericht", "Vegetarisch", "Food Compiler", "Pasta"],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    { "id": "salz", "name": "Salz", "mandatory": true },
+    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true },
+    { "id": "oel", "name": "Olivenöl", "amount": 2, "unit": "EL", "mandatory": true }
+  ],
+  "equipment": [
+    { "id": "messer", "mandatory": true },
+    { "id": "schneidebrett", "mandatory": true },
+    { "id": "topf", "mandatory": true },
+    { "id": "pfanne", "mandatory": true },
+    { "id": "herd", "mandatory": true },
+    { "id": "schoepfer", "mandatory": false },
+    { "id": "waage", "mandatory": false },
+    { "id": "messbecher", "mandatory": false }
+  ],
+  "phases": [
+    { "id": "kochen", "name": "Pasta kochen", "startMinute": 0, "durationMinutes": 10, "concurrent": true },
+    { "id": "sauce", "name": "Sauce ansetzen", "startMinute": 0, "durationMinutes": 10 },
+    { "id": "mischen", "name": "Verbinden & Anrichten", "startMinute": 10, "durationMinutes": 5 }
+  ],
+  "preparation": [
+    {
+      "id": "wasser-aufsetzen",
+      "title": "Großen Topf mit Wasser aufsetzen",
+      "description": "Reichlich Wasser in einem großen Topf erhitzen und kräftig salzen. Die Pfanne für die Sauce parallel bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": ["salz"],
+      "equipmentIds": ["topf", "herd", "pfanne"]
+    },
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Sauce und Extras bereitstellen",
+      "description": "Alle Saucenzutaten und Extras abwiegen und in Reichweite stellen, damit die Sauce fertig ist, sobald die Pasta es ist.",
+      "durationMinutes": 5,
+      "equipmentIds": ["waage", "messer", "schneidebrett"]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pasta-kochen",
+      "phaseId": "kochen",
+      "title": "Pasta al dente kochen",
+      "instruction": "Pasta in das kochende Salzwasser geben und nach Packungsangabe al dente kochen. Vor dem Abgießen eine Tasse Kochwasser aufbewahren – es bindet später die Sauce.",
+      "durationMinutes": 10,
+      "concurrent": true,
+      "equipmentIds": ["topf", "herd", "schoepfer"],
+      "equipmentState": "Kräftig sprudelndes Wasser",
+      "ingredients": [
+        { "id": "pasta", "form": "in reichlich Salzwasser" },
+        { "id": "salz", "form": "1 EL ins Kochwasser" }
+      ],
+      "alertText": "Pasta ist al dente. Kochwasser aufbewahren und abgießen."
+    },
+    {
+      "id": "sauce-basis",
+      "phaseId": "sauce",
+      "title": "Sauce ansetzen",
+      "instruction": "Sauce in einer Pfanne bei mittlerer Hitze erwärmen. Mit etwas Kochwasser cremig rühren und sanft köcheln lassen, während die Pasta gart.",
+      "durationMinutes": 8,
+      "equipmentIds": ["pfanne", "herd"],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        { "id": "sauce", "form": "in die Pfanne" },
+        { "id": "oel", "form": "1 EL in die Pfanne" }
+      ],
+      "alertText": "Sauce ist heiß. Jetzt die Pasta abgießen."
+    },
+    {
+      "id": "pasta-verbinden",
+      "phaseId": "mischen",
+      "title": "Pasta und Sauce verbinden",
+      "instruction": "Pasta abgießen und direkt in die Sauce geben. Alles bei mittlerer Hitze eine Minute durchschwenken, mit Kochwasser zur gewünschten Cremigkeit verlängern und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": ["pfanne", "herd"],
+      "equipmentState": "Mittlere Hitze, Pfanne schwenken",
+      "ingredients": [
+        { "id": "pasta", "form": "abgetropft" },
+        { "id": "salz", "form": "nach Geschmack" },
+        { "id": "pfeffer", "form": "nach Geschmack" }
+      ],
+      "alertText": "Pasta umhüllt von Sauce – fertig zum Anrichten."
+    },
+    {
+      "id": "pasta-anrichten",
+      "phaseId": "mischen",
+      "title": "Anrichten",
+      "instruction": "Pasta auf vorgewärmten Tellern anrichten und nach Wunsch mit den gewählten Extras bestreuen.",
+      "durationMinutes": 1,
+      "alertText": "Fertig! Pasta servieren."
+    }
+  ],
+  "compiler": {
+    "guidance": [
+      { "id": "pasta-al-dente", "title": "Al dente ist das Ziel", "text": "Nudeln immer in reichlich Salzwasser kochen und ein bis zwei Minuten vor Ende der Packungszeit probieren. Sie garen in der heißen Sauce nach." },
+      { "id": "pasta-kochwasser", "title": "Kochwasser bindet die Sauce", "text": "Die Stärke im Kochwasser macht aus Öl, Butter oder Tomaten eine seidige Emulsion. Immer eine Tasse vor dem Abgießen abnehmen." },
+      { "id": "pasta-parallel", "title": "Sauce und Pasta laufen parallel", "text": "Setze die Sauce an, während die Pasta kocht. Beides ist etwa gleichzeitig fertig, sodass die Pasta nicht klebt." },
+      { "id": "pasta-sauce", "title": "Sauce zur Nudelform wählen", "text": "Ölige Saucen wie Aglio e Olio haften an langen Nudeln; cremige Saucen und Pesto füllen Rillen von Penne und Rigatoni.", "slotId": "sauce" }
+    ],
+    "presets": [
+      { "id": "pasta-spaghetti-tomate", "name": "Spaghetti Pomodoro", "description": "Klassische Tomatensauce mit Spaghetti.", "selection": { "pasta": ["spaghetti"], "sauce": ["tomatensauce"], "extras": ["parmesan-extra", "basilikum"] } },
+      { "id": "pasta-penne-pesto", "name": "Penne al Pesto", "description": "Pesto mit Rucola und Parmesan.", "selection": { "pasta": ["penne"], "sauce": ["pesto"], "extras": ["rucola", "parmesan-extra"] } },
+      { "id": "pasta-carbonara", "name": "Spaghetti Carbonara", "description": "Eier, Parmesan und Guanciale – ohne Sahne.", "selection": { "pasta": ["spaghetti"], "sauce": ["carbonara"], "extras": [] } },
+      { "id": "pasta-aglio", "name": "Spaghetti Aglio e Olio", "description": "Knoblauch, Chili und gutes Olivenöl.", "selection": { "pasta": ["spaghetti"], "sauce": ["aglio"], "extras": ["chili-extra"] } }
+    ],
+    "slots": [
+      {
+        "id": "pasta",
+        "name": "Nudelform",
+        "description": "Die Form bestimmt, wie gut die Sauce haftet.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": ["spaghetti"],
+        "options": [
+          {
+            "id": "spaghetti",
+            "name": "Spaghetti",
+            "description": "Lang und schlank – ideal für ölige und leichte Saucen.",
+            "ingredients": [{ "id": "pasta", "name": "Spaghetti", "amount": 400, "unit": "g", "mandatory": true }]
+          },
+          {
+            "id": "penne",
+            "name": "Penne",
+            "description": "Schräg geschnittene Röhren, die Sauce in sich aufnehmen.",
+            "ingredients": [{ "id": "pasta", "name": "Penne", "amount": 400, "unit": "g", "mandatory": true }]
+          },
+          {
+            "id": "rigatoni",
+            "name": "Rigatoni",
+            "description": "Große Röhren für kräftige Saucen.",
+            "ingredients": [{ "id": "pasta", "name": "Rigatoni", "amount": 400, "unit": "g", "mandatory": true }]
+          },
+          {
+            "id": "tagliatelle",
+            "name": "Tagliatelle",
+            "description": "Breite Bandnudeln für cremige Saucen.",
+            "ingredients": [{ "id": "pasta", "name": "Tagliatelle", "amount": 400, "unit": "g", "mandatory": true }]
+          }
+        ]
+      },
+      {
+        "id": "sauce",
+        "name": "Sauce",
+        "description": "Das Herzstück der Pasta.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": ["tomatensauce"],
+        "options": [
+          {
+            "id": "tomatensauce",
+            "name": "Tomatensauce",
+            "description": "Passierte Tomaten mit Knoblauch und Olivenöl.",
+            "ingredients": [
+              { "id": "sauce", "name": "Passierte Tomaten", "amount": 400, "unit": "ml", "mandatory": true },
+              { "id": "knoblauch", "name": "Knoblauch", "amount": 2, "unit": "Zehen", "mandatory": true }
+            ]
+          },
+          {
+            "id": "carbonara",
+            "name": "Carbonara",
+            "description": "Eier, Parmesan und Guanciale – ohne Sahne cremig.",
+            "ingredients": [
+              { "id": "sauce", "name": "Eier", "amount": 4, "unit": "Stk.", "mandatory": true },
+              { "id": "sauce-parmesan", "name": "Parmesan", "amount": 80, "unit": "g", "mandatory": true },
+              { "id": "speck", "name": "Guanciale oder Speck", "amount": 120, "unit": "g", "mandatory": false }
+            ],
+            "tip": "Die Eier erst bei ausgeschalteter Hitze unterheben, sonst gerinnen sie."
+          },
+          {
+            "id": "pesto",
+            "name": "Grünes Pesto",
+            "description": "Fertiges oder selbst gemachtes Basilikumpesto.",
+            "ingredients": [
+              { "id": "sauce", "name": "Grünes Pesto", "amount": 150, "unit": "g", "mandatory": true },
+              { "id": "sauce-pinienkerne", "name": "Pinienkerne", "amount": 2, "unit": "EL", "mandatory": false }
+            ],
+            "tip": "Pesto nicht mitkochen – erst mit dem Kochwasser cremig rühren."
+          },
+          {
+            "id": "aglio",
+            "name": "Aglio e Olio",
+            "description": "Knoblauch, Chili und Olivenöl – schlicht und aromatisch.",
+            "ingredients": [
+              { "id": "sauce", "name": "Knoblauchzehen", "amount": 4, "unit": "Zehen", "mandatory": true },
+              { "id": "chili", "name": "Chilischote", "amount": 1, "unit": "Stk.", "mandatory": false }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "extras",
+        "name": "Extras",
+        "description": "Proteine, Gemüse und Toppings für die Sauce.",
+        "selection": "multi",
+        "maxSelections": 3,
+        "defaultOptionIds": [],
+        "options": [
+          {
+            "id": "parmesan-extra",
+            "name": "Parmesan zum Servieren",
+            "description": "Frisch gerieben über der fertigen Pasta.",
+            "ingredients": [{ "id": "parmesan-extra", "name": "Parmesan zum Servieren", "amount": 40, "unit": "g", "mandatory": false }]
+          },
+          {
+            "id": "basilikum",
+            "name": "Frisches Basilikum",
+            "description": "Ein paar Blätter zum Schluss.",
+            "ingredients": [{ "id": "basilikum", "name": "Frisches Basilikum", "amount": 0.5, "unit": "Bund", "mandatory": false }]
+          },
+          {
+            "id": "rucola",
+            "name": "Rucola",
+            "description": "Würziges Blattgrün, unter die Pasta gehoben.",
+            "ingredients": [{ "id": "rucola", "name": "Rucola", "amount": 50, "unit": "g", "mandatory": false }]
+          },
+          {
+            "id": "chili-extra",
+            "name": "Chiliflocken",
+            "description": "Eine Prise für angenehme Schärfe.",
+            "ingredients": [{ "id": "chili-extra", "name": "Chiliflocken", "amount": 1, "unit": "Prise", "mandatory": false }]
+          },
+          {
+            "id": "pilze",
+            "name": "Champignons",
+            "description": "Vorher in der Pfanne goldbraun gebraten.",
+            "ingredients": [{ "id": "pilze", "name": "Champignons", "amount": 150, "unit": "g", "mandatory": false }],
+            "equipment": [{ "id": "herd", "mandatory": false }],
+            "steps": [
+              {
+                "id": "pilze-braten",
+                "afterStepId": "sauce-basis",
+                "phaseId": "sauce",
+                "title": "Pilze anbraten",
+                "instruction": "Champignons in Scheiben schneiden und in der Pfanne goldbraun anbraten, bevor sie zur Sauce kommen.",
+                "durationMinutes": 5,
+                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentState": "Hohe Hitze",
+                "ingredients": [{ "id": "pilze", "form": "in Scheiben geschnitten" }]
+              }
+            ]
+          },
+          {
+            "id": "haehnchen",
+            "name": "Hähnchenbrust",
+            "description": "In Streifen gebraten und zur Sauce gegeben.",
+            "ingredients": [{ "id": "haehnchen", "name": "Hähnchenbrust", "amount": 300, "unit": "g", "mandatory": false }],
+            "steps": [
+              {
+                "id": "haehnchen-anbraten",
+                "afterStepId": "sauce-basis",
+                "phaseId": "sauce",
+                "title": "Hähnchen anbraten",
+                "instruction": "Hähnchen in Streifen schneiden, salzen und in der Pfanne rundum durchgaren. Anschließend zur Sauce geben.",
+                "durationMinutes": 8,
+                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentState": "Mittlere bis hohe Hitze",
+                "ingredients": [{ "id": "haehnchen", "form": "in Streifen gebraten" }]
+              }
+            ],
+            "tip": "Hähnchen vor dem Anbraten trocken tupfen – so bräunt es besser."
+          },
+          {
+            "id": "spinat",
+            "name": "Babyspinat",
+            "description": "Fällt in der warmen Sauce zusammen.",
+            "ingredients": [{ "id": "spinat", "name": "Babyspinat", "amount": 100, "unit": "g", "mandatory": false }]
+          }
+        ]
+      }
+    ]
+  }
+}

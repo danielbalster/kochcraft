@@ -3,6 +3,13 @@
     "steak-mit-kartoffeln.json",
     "kuerbissuppe-mit-ingwer.json",
     "ofengemuese-mit-feta.json",
-    "kichererbsen-curry.json"
+    "kichererbsen-curry.json",
+    "pizza.json",
+    "pasta.json",
+    "bowl.json",
+    "salad.json",
+    "curry.json",
+    "belegte-brote.json",
+    "sushi.json"
   ]
 }

@@ -1,19 +1,16 @@
-import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
+import { CompilerNotice } from '../components/CompilerNotice';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import { ingredientAmountLabel } from '../lib/recipes';
 import type { Ingredient, IngredientCheck } from '../lib/types';
-import { useRecipes } from '../lib/useRecipes';
-import { useRecipeState } from '../lib/useRecipeState';
+import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function IngredientCheckinPage() {
   const { id } = useParams();
-  const { recipes, loading } = useRecipes();
-  const recipe = useMemo(() => recipes?.find((item) => item.id === id), [recipes, id]);
-  const { state, loaded, update } = useRecipeState(id);
+  const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
 
-  if (loading || !loaded) {
+  if (!loaded) {
     return (
       <div className="page">
         <p className="status-note">Zutaten werden geladen ...</p>
@@ -28,6 +25,10 @@ export function IngredientCheckinPage() {
         <h1>Rezept nicht gefunden</h1>
       </div>
     );
+  }
+
+  if (!ready) {
+    return <CompilerNotice recipe={recipe} missingSlots={missingSlots} />;
   }
 
   const portions = state.portions ?? recipe.servings;

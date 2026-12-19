@@ -1,21 +1,23 @@
 # State: Recipe Editor
 
-Status: specified
+Status: implemented
 Approval: pending user approval
 
 ## Current State
 
-- Specification, decisions, technical design and user stories are prepared for the recipe editor.
-- The shared recipe data schema, static data layout and IndexedDB draft store are in place to support the editor.
-- The editor screen and interactions are planned for a following implementation session.
+- Recipe editor workspace is implemented at `/editor` with navigation entry in the application header.
+- Drafts load from and save to the `recipeDrafts` IndexedDB store, including uploaded image blobs.
+- Draft list supports create, open, duplicate, delete, catalog recipe loading and JSON import.
+- Structured forms cover basics, media, ingredients, equipment, phases, preparation, steps, variants and Food Compiler authoring.
+- Image upload, preview, removal, missing-image placeholders and stable export file names are implemented.
+- German validation reports issues inline per section and summarizes them before export.
+- Recipe JSON export, individual image downloads and a copyable index entry are implemented.
 
 ## Open Questions
 
-- Should the editor support exporting several images at once as a zip archive or prefer individual file downloads?
-- Should the editor allow loading any catalog recipe directly for editing without a separate import step?
+- None.
 
 ## Next Steps
 
-- Review and approve the recipe editor specification.
-- Implement editor workspace, forms, image handling, validation, drafts, import and export.
-- Expose the editor link in the application navigation once the workspace is ready.
+- User reviews the implemented Recipe Editor, including compiler authoring.
+- Approve the feature or request changes.

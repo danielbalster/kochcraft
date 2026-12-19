@@ -1,0 +1,364 @@
+import type { Recipe } from './types';
+
+export type ValidationSection =
+  | 'basics'
+  | 'media'
+  | 'ingredients'
+  | 'equipment'
+  | 'phases'
+  | 'preparation'
+  | 'steps'
+  | 'compiler';
+
+export interface ValidationIssue {
+  section: ValidationSection;
+  message: string;
+}
+
+export interface ValidationOptions {
+  equipmentIds?: Set<string>;
+  missingImages?: string[];
+}
+
+export const validationSectionLabels: Record<ValidationSection, string> = {
+  basics: 'Grunddaten',
+  media: 'Medien',
+  ingredients: 'Zutaten',
+  equipment: 'Geräte',
+  phases: 'Phasen',
+  preparation: 'Vorbereitung',
+  steps: 'Schritte',
+  compiler: 'Food Compiler',
+};
+
+function isNonEmpty(value: string | undefined): boolean {
+  return Boolean(value && value.trim().length > 0);
+}
+
+function isNonNegative(value: number | undefined): boolean {
+  return value === undefined || (Number.isFinite(value) && value >= 0);
+}
+
+function findDuplicates(values: string[]): string[] {
+  const seen = new Set<string>();
+  const duplicates = new Set<string>();
+  for (const value of values) {
+    if (seen.has(value)) duplicates.add(value);
+    seen.add(value);
+  }
+  return Array.from(duplicates);
+}
+
+export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}): ValidationIssue[] {
+  const issues: ValidationIssue[] = [];
+  const add = (section: ValidationSection, message: string) => issues.push({ section, message });
+
+  if (!isNonEmpty(recipe.id)) add('basics', 'Rezept-ID fehlt.');
+  if (!isNonEmpty(recipe.title)) add('basics', 'Titel fehlt.');
+  if (!isNonEmpty(recipe.description)) add('basics', 'Beschreibung fehlt.');
+  if (!Number.isFinite(recipe.servings) || recipe.servings <= 0) {
+    add('basics', 'Portionen müssen größer als 0 sein.');
+  }
+  if (!isNonNegative(recipe.totalMinutes)) add('basics', 'Gesamtzeit darf nicht negativ sein.');
+  if (!isNonNegative(recipe.leadTimeMinutes)) add('basics', 'Vorlauf darf nicht negativ sein.');
+  if (!isNonNegative(recipe.bufferMinutes)) add('basics', 'Puffer darf nicht negativ sein.');
+
+  if (options.missingImages && options.missingImages.length > 0) {
+    add('media', `Fehlende Bilddateien: ${options.missingImages.join(', ')}.`);
+  }
+
+  if (recipe.ingredients.length === 0) add('ingredients', 'Mindestens eine Zutat wird benötigt.');
+  for (const duplicate of findDuplicates(recipe.ingredients.map((ingredient) => ingredient.id))) {
+    add('ingredients', `Zutaten-ID "${duplicate}" wird mehrfach verwendet.`);
+  }
+  for (const ingredient of recipe.ingredients) {
+    if (!isNonEmpty(ingredient.id)) add('ingredients', 'Eine Zutat hat keine ID.');
+    if (!isNonEmpty(ingredient.name)) add('ingredients', `Zutat "${ingredient.id || 'ohne ID'}" hat keinen Namen.`);
+    if (!isNonNegative(ingredient.amount)) {
+      add('ingredients', `Menge von "${ingredient.name || ingredient.id}" darf nicht negativ sein.`);
+    }
+  }
+
+  const catalogIds = options.equipmentIds;
+  for (const item of recipe.equipment) {
+    if (!isNonEmpty(item.id)) add('equipment', 'Ein Gerät hat keine ID.');
+    if (catalogIds && !catalogIds.has(item.id)) {
+      add('equipment', `Gerät "${item.id}" ist nicht im Katalog vorhanden.`);
+    }
+  }
+
+  const phaseIds = new Set(recipe.phases.map((phase) => phase.id));
+  for (const duplicate of findDuplicates(recipe.phases.map((phase) => phase.id))) {
+    add('phases', `Phasen-ID "${duplicate}" wird mehrfach verwendet.`);
+  }
+  for (const phase of recipe.phases) {
+    if (!isNonEmpty(phase.id)) add('phases', 'Eine Phase hat keine ID.');
+    if (!isNonEmpty(phase.name)) add('phases', `Phase "${phase.id || 'ohne ID'}" hat keinen Namen.`);
+    if (!isNonNegative(phase.startMinute)) {
+      add('phases', `Startzeit von "${phase.name || phase.id}" darf nicht negativ sein.`);
+    }
+    if (!Number.isFinite(phase.durationMinutes) || phase.durationMinutes <= 0) {
+      add('phases', `Dauer von "${phase.name || phase.id}" muss größer als 0 sein.`);
+    }
+  }
+
+  for (const duplicate of findDuplicates(recipe.preparation.map((task) => task.id))) {
+    add('preparation', `Vorbereitungs-ID "${duplicate}" wird mehrfach verwendet.`);
+  }
+  for (const task of recipe.preparation) {
+    if (!isNonEmpty(task.id)) add('preparation', 'Eine Vorbereitungsaufgabe hat keine ID.');
+    if (!isNonEmpty(task.title)) add('preparation', `Aufgabe "${task.id || 'ohne ID'}" hat keinen Titel.`);
+    if (!isNonNegative(task.durationMinutes)) {
+      add('preparation', `Dauer von "${task.title || task.id}" darf nicht negativ sein.`);
+    }
+  }
+
+  if (recipe.steps.length === 0) add('steps', 'Mindestens ein Schritt wird benötigt.');
+  for (const duplicate of findDuplicates(recipe.steps.map((step) => step.id))) {
+    add('steps', `Schritt-ID "${duplicate}" wird mehrfach verwendet.`);
+  }
+  for (const step of recipe.steps) {
+    if (!isNonEmpty(step.id)) add('steps', 'Ein Schritt hat keine ID.');
+    if (!isNonEmpty(step.title)) add('steps', `Schritt "${step.id || 'ohne ID'}" hat keinen Titel.`);
+    if (!isNonEmpty(step.instruction)) {
+      add('steps', `Schritt "${step.title || step.id}" hat keine Anleitung.`);
+    }
+    if (!phaseIds.has(step.phaseId)) {
+      add('steps', `Schritt "${step.title || step.id}" verweist auf eine unbekannte Phase "${step.phaseId}".`);
+    }
+    if (!isNonNegative(step.durationMinutes)) {
+      add('steps', `Dauer von "${step.title || step.id}" darf nicht negativ sein.`);
+    }
+    if (step.backgroundTimer) {
+      if (!isNonEmpty(step.backgroundTimer.label)) {
+        add('steps', `Hintergrund-Timer von "${step.title || step.id}" braucht eine Bezeichnung.`);
+      }
+      if (!Number.isFinite(step.backgroundTimer.minutes) || step.backgroundTimer.minutes <= 0) {
+        add('steps', `Hintergrund-Timer von "${step.title || step.id}" muss länger als 0 Minuten sein.`);
+      }
+    }
+    if (step.variants && catalogIds) {
+      for (const key of Object.keys(step.variants)) {
+        if (!catalogIds.has(key)) {
+          add('steps', `Variante "${key}" in Schritt "${step.title || step.id}" ist kein Kataloggerät.`);
+        }
+      }
+    }
+  }
+
+  if (recipe.compiler) {
+    validateCompiler(recipe, add, catalogIds);
+  }
+
+  return issues;
+}
+
+function validateCompiler(
+  recipe: Recipe,
+  add: (section: ValidationSection, message: string) => void,
+  catalogIds: Set<string> | undefined,
+): void {
+  const config = recipe.compiler!;
+  if (config.slots.length === 0) {
+    add('compiler', 'Der Food Compiler benötigt mindestens einen Slot.');
+  }
+  for (const duplicate of findDuplicates(config.slots.map((slot) => slot.id))) {
+    add('compiler', `Slot-ID "${duplicate}" wird mehrfach verwendet.`);
+  }
+  const basePhaseIds = new Set(recipe.phases.map((phase) => phase.id));
+  const baseStepIds = new Set(recipe.steps.map((step) => step.id));
+  const baseIngredientIds = new Set(recipe.ingredients.map((ingredient) => ingredient.id));
+  const optionStepIds: string[] = [];
+  const optionIngredientIds: string[] = [];
+  const allOptionStepIds: string[] = [];
+
+  for (const slot of config.slots) {
+    if (!isNonEmpty(slot.id)) add('compiler', 'Ein Slot hat keine ID.');
+    if (!isNonEmpty(slot.name)) add('compiler', `Slot "${slot.id || 'ohne ID'}" hat keinen Namen.`);
+    if (slot.options.length === 0) add('compiler', `Slot "${slot.name || slot.id}" hat keine Optionen.`);
+
+    const optionIds = new Set<string>();
+    for (const duplicate of findDuplicates(slot.options.map((option) => option.id))) {
+      add('compiler', `Options-ID "${duplicate}" wird in Slot "${slot.name || slot.id}" mehrfach verwendet.`);
+    }
+    for (const option of slot.options) optionIds.add(option.id);
+
+    for (const defaultId of slot.defaultOptionIds ?? []) {
+      if (!optionIds.has(defaultId)) {
+        add('compiler', `Standardoption "${defaultId}" in Slot "${slot.name || slot.id}" existiert nicht.`);
+      }
+    }
+    if (slot.selection === 'single' && (slot.defaultOptionIds ?? []).length > 1) {
+      add('compiler', `Slot "${slot.name || slot.id}" erlaubt nur eine Standardoption.`);
+    }
+    if (slot.minSelections !== undefined) {
+      if (!Number.isFinite(slot.minSelections) || slot.minSelections < 0) {
+        add('compiler', `Mindestauswahl in Slot "${slot.name || slot.id}" darf nicht negativ sein.`);
+      } else if (slot.minSelections > slot.options.length) {
+        add('compiler', `Mindestauswahl in Slot "${slot.name || slot.id}" übersteigt die Anzahl der Optionen.`);
+      }
+    }
+    if (slot.maxSelections !== undefined) {
+      if (!Number.isFinite(slot.maxSelections) || slot.maxSelections < 0) {
+        add('compiler', `Maximalauswahl in Slot "${slot.name || slot.id}" darf nicht negativ sein.`);
+      } else {
+        if (slot.maxSelections > slot.options.length) {
+          add('compiler', `Maximalauswahl in Slot "${slot.name || slot.id}" übersteigt die Anzahl der Optionen.`);
+        }
+        if (slot.minSelections !== undefined && slot.maxSelections < slot.minSelections) {
+          add('compiler', `Maximalauswahl in Slot "${slot.name || slot.id}" ist kleiner als die Mindestauswahl.`);
+        }
+      }
+    }
+
+    for (const option of slot.options) {
+      if (!isNonEmpty(option.id)) add('compiler', `Option in Slot "${slot.name || slot.id}" hat keine ID.`);
+      if (!isNonEmpty(option.name)) {
+        add('compiler', `Option "${option.id || 'ohne ID'}" in Slot "${slot.name || slot.id}" hat keinen Namen.`);
+      }
+      for (const duplicate of findDuplicates((option.ingredients ?? []).map((ingredient) => ingredient.id))) {
+        add('compiler', `Zutaten-ID "${duplicate}" wird in Option "${option.name || option.id}" mehrfach verwendet.`);
+      }
+      for (const ingredient of option.ingredients ?? []) {
+        optionIngredientIds.push(ingredient.id);
+        if (!isNonEmpty(ingredient.id)) {
+          add('compiler', `Zutat in Option "${option.name || option.id}" hat keine ID.`);
+        }
+        if (!isNonEmpty(ingredient.name)) {
+          add('compiler', `Zutat in Option "${option.name || option.id}" hat keinen Namen.`);
+        }
+        if (!isNonNegative(ingredient.amount)) {
+          add('compiler', `Menge in Option "${option.name || option.id}" darf nicht negativ sein.`);
+        }
+      }
+      for (const item of option.equipment ?? []) {
+        if (catalogIds && !catalogIds.has(item.id)) {
+          add('compiler', `Gerät "${item.id}" in Option "${option.name || option.id}" ist nicht im Katalog vorhanden.`);
+        }
+      }
+      const optionPhaseIds = new Set(basePhaseIds);
+      for (const phase of option.phases ?? []) {
+        optionPhaseIds.add(phase.id);
+        if (!isNonEmpty(phase.id) || !isNonEmpty(phase.name)) {
+          add('compiler', `Phase in Option "${option.name || option.id}" braucht ID und Namen.`);
+        }
+        if (!isNonNegative(phase.startMinute)) {
+          add('compiler', `Startzeit einer Phase in Option "${option.name || option.id}" darf nicht negativ sein.`);
+        }
+        if (!Number.isFinite(phase.durationMinutes) || phase.durationMinutes <= 0) {
+          add('compiler', `Dauer einer Phase in Option "${option.name || option.id}" muss größer als 0 sein.`);
+        }
+      }
+      const ownStepIds = new Set<string>();
+      for (const step of option.steps ?? []) {
+        optionStepIds.push(step.id);
+        allOptionStepIds.push(step.id);
+        ownStepIds.add(step.id);
+      }
+      for (const step of option.steps ?? []) {
+        if (!isNonEmpty(step.id)) add('compiler', `Schritt in Option "${option.name || option.id}" hat keine ID.`);
+        if (!isNonEmpty(step.title)) {
+          add('compiler', `Schritt in Option "${option.name || option.id}" hat keinen Titel.`);
+        }
+        if (!isNonEmpty(step.instruction)) {
+          add('compiler', `Schritt "${step.title || step.id}" in Option "${option.name || option.id}" hat keine Anleitung.`);
+        }
+        if (!optionPhaseIds.has(step.phaseId)) {
+          add('compiler', `Schritt "${step.title || step.id}" in Option "${option.name || option.id}" verweist auf eine unbekannte Phase.`);
+        }
+        if (!isNonNegative(step.durationMinutes)) {
+          add('compiler', `Dauer von Schritt "${step.title || step.id}" darf nicht negativ sein.`);
+        }
+        if (step.backgroundTimer && (!Number.isFinite(step.backgroundTimer.minutes) || step.backgroundTimer.minutes <= 0)) {
+          add('compiler', `Hintergrund-Timer in Schritt "${step.title || step.id}" muss länger als 0 Minuten sein.`);
+        }
+        if (step.afterStepId && !baseStepIds.has(step.afterStepId) && !ownStepIds.has(step.afterStepId)) {
+          add('compiler', `Schritt "${step.title || step.id}" in Option "${option.name || option.id}" verweist auf einen unbekannten Anker-Schritt.`);
+        }
+        if (step.variants && catalogIds) {
+          for (const key of Object.keys(step.variants)) {
+            if (!catalogIds.has(key)) {
+              add('compiler', `Variante "${key}" in Option "${option.name || option.id}" ist kein Kataloggerät.`);
+            }
+          }
+        }
+      }
+      if (option.preparation) {
+        for (const duplicate of findDuplicates(option.preparation.map((task) => task.id))) {
+          add('compiler', `Vorbereitungs-ID "${duplicate}" wird in Option "${option.name || option.id}" mehrfach verwendet.`);
+        }
+        for (const task of option.preparation) {
+          if (!isNonEmpty(task.id) || !isNonEmpty(task.title)) {
+            add('compiler', `Vorbereitungsaufgabe in Option "${option.name || option.id}" braucht ID und Titel.`);
+          }
+          if (!isNonNegative(task.durationMinutes)) {
+            add('compiler', `Dauer einer Vorbereitungsaufgabe in Option "${option.name || option.id}" darf nicht negativ sein.`);
+          }
+        }
+      }
+    }
+  }
+
+  for (const duplicate of findDuplicates(optionStepIds)) {
+    add('compiler', `Schritt-ID "${duplicate}" wird in den Optionen mehrfach verwendet.`);
+  }
+  for (const stepId of allOptionStepIds) {
+    if (baseStepIds.has(stepId)) {
+      add('compiler', `Schritt-ID "${stepId}" überschneidet sich mit einem Basisschritt.`);
+    }
+  }
+  const knownIngredientIds = new Set([...baseIngredientIds, ...optionIngredientIds]);
+  const knownStepIds = new Set([...baseStepIds, ...allOptionStepIds]);
+  for (const slot of config.slots) {
+    for (const option of slot.options) {
+      for (const omitted of option.omitIngredientIds ?? []) {
+        if (!knownIngredientIds.has(omitted)) {
+          add('compiler', `Option "${option.name || option.id}" entfernt eine unbekannte Zutat "${omitted}".`);
+        }
+      }
+      for (const omitted of option.omitStepIds ?? []) {
+        if (!knownStepIds.has(omitted)) {
+          add('compiler', `Option "${option.name || option.id}" entfernt einen unbekannten Schritt "${omitted}".`);
+        }
+      }
+    }
+  }
+
+  const slotIds = new Set(config.slots.map((slot) => slot.id));
+  for (const duplicate of findDuplicates((config.presets ?? []).map((preset) => preset.id))) {
+    add('compiler', `Preset-ID "${duplicate}" wird mehrfach verwendet.`);
+  }
+  for (const preset of config.presets ?? []) {
+    if (!isNonEmpty(preset.id) || !isNonEmpty(preset.name)) {
+      add('compiler', 'Ein Preset braucht ID und Namen.');
+    }
+    for (const [slotId, optionIds] of Object.entries(preset.selection)) {
+      const slot = config.slots.find((entry) => entry.id === slotId);
+      if (!slot || !slotIds.has(slotId)) {
+        add('compiler', `Preset "${preset.name || preset.id}" verweist auf einen unbekannten Slot "${slotId}".`);
+        continue;
+      }
+      const validOptions = new Set(slot.options.map((option) => option.id));
+      for (const optionId of optionIds) {
+        if (!validOptions.has(optionId)) {
+          add('compiler', `Preset "${preset.name || preset.id}" verweist auf eine unbekannte Option "${optionId}" in Slot "${slot.name || slot.id}".`);
+        }
+      }
+      if (slot.selection === 'single' && optionIds.length > 1) {
+        add('compiler', `Preset "${preset.name || preset.id}" wählt mehrere Optionen in Einzel-Slot "${slot.name || slot.id}".`);
+      }
+    }
+  }
+
+  for (const duplicate of findDuplicates((config.guidance ?? []).map((entry) => entry.id))) {
+    add('compiler', `Hinweis-ID "${duplicate}" wird mehrfach verwendet.`);
+  }
+  for (const entry of config.guidance ?? []) {
+    if (!isNonEmpty(entry.id) || !isNonEmpty(entry.title) || !isNonEmpty(entry.text)) {
+      add('compiler', 'Ein Hinweis braucht ID, Titel und Text.');
+    }
+    if (entry.slotId && !slotIds.has(entry.slotId)) {
+      add('compiler', `Hinweis "${entry.title || entry.id}" verweist auf einen unbekannten Slot "${entry.slotId}".`);
+    }
+  }
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pizza">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2316"/>
+      <stop offset="1" stop-color="#160c07"/>
+    </linearGradient>
+    <radialGradient id="crust" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#f0c477"/>
+      <stop offset="0.72" stop-color="#d18f3d"/>
+      <stop offset="1" stop-color="#9e5f20"/>
+    </radialGradient>
+    <radialGradient id="sauce" cx="0.45" cy="0.4" r="0.78">
+      <stop offset="0" stop-color="#e35b3a"/>
+      <stop offset="1" stop-color="#a82b1b"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="330" r="250" fill="#0b0604" opacity="0.5"/>
+  <circle cx="400" cy="335" r="225" fill="url(#crust)"/>
+  <circle cx="400" cy="335" r="180" fill="url(#sauce)"/>
+  <g fill="#f7e4b4" opacity="0.92">
+    <circle cx="340" cy="290" r="28"/>
+    <circle cx="430" cy="270" r="24"/>
+    <circle cx="470" cy="350" r="30"/>
+    <circle cx="380" cy="390" r="26"/>
+    <circle cx="310" cy="370" r="20"/>
+    <circle cx="415" cy="340" r="22"/>
+  </g>
+  <g fill="#b63226">
+    <circle cx="352" cy="312" r="14"/>
+    <circle cx="455" cy="305" r="13"/>
+    <circle cx="405" cy="400" r="13"/>
+    <circle cx="322" cy="410" r="11"/>
+    <circle cx="482" cy="392" r="12"/>
+  </g>
+  <g fill="#4f8a44">
+    <ellipse cx="374" cy="250" rx="14" ry="7" transform="rotate(-28 374 250)"/>
+    <ellipse cx="436" cy="394" rx="14" ry="7" transform="rotate(22 436 394)"/>
+    <ellipse cx="300" cy="330" rx="12" ry="6" transform="rotate(40 300 330)"/>
+  </g>
+  <text x="400" y="565" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f6ead6" opacity="0.85">Pizza</text>
+</svg>

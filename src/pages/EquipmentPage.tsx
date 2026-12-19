@@ -1,6 +1,6 @@
-import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
+import { CompilerNotice } from '../components/CompilerNotice';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import {
   equipmentName,
@@ -9,17 +9,15 @@ import {
   recipeHasVariants,
   variantEquipmentIds,
 } from '../lib/recipes';
-import { useEquipment, useRecipes } from '../lib/useRecipes';
-import { useRecipeState } from '../lib/useRecipeState';
+import { useEquipment } from '../lib/useRecipes';
+import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function EquipmentPage() {
   const { id } = useParams();
-  const { recipes, loading } = useRecipes();
   const catalog = useEquipment();
-  const recipe = useMemo(() => recipes?.find((item) => item.id === id), [recipes, id]);
-  const { state, loaded, update } = useRecipeState(id);
+  const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
 
-  if (loading || !loaded || !catalog) {
+  if (!loaded || !catalog) {
     return (
       <div className="page">
         <p className="status-note">Geräte werden geladen ...</p>
@@ -34,6 +32,10 @@ export function EquipmentPage() {
         <h1>Rezept nicht gefunden</h1>
       </div>
     );
+  }
+
+  if (!ready) {
+    return <CompilerNotice recipe={recipe} missingSlots={missingSlots} />;
   }
 
   const mandatoryIds = getMandatoryEquipmentIds(recipe);

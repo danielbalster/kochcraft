@@ -1,21 +1,19 @@
-import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
+import { CompilerNotice } from '../components/CompilerNotice';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import { primeAudio } from '../lib/audio';
 import { requestNotificationPermission } from '../lib/notifications';
 import { equipmentName, formatMinutes, getIngredient } from '../lib/recipes';
-import { useEquipment, useRecipes } from '../lib/useRecipes';
-import { useRecipeState } from '../lib/useRecipeState';
+import { useEquipment } from '../lib/useRecipes';
+import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function PreparationPage() {
   const { id } = useParams();
-  const { recipes, loading } = useRecipes();
   const catalog = useEquipment();
-  const recipe = useMemo(() => recipes?.find((item) => item.id === id), [recipes, id]);
-  const { state, loaded, update } = useRecipeState(id);
+  const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
 
-  if (loading || !loaded || !catalog) {
+  if (!loaded || !catalog) {
     return (
       <div className="page">
         <p className="status-note">Vorbereitung wird geladen ...</p>
@@ -30,6 +28,10 @@ export function PreparationPage() {
         <h1>Rezept nicht gefunden</h1>
       </div>
     );
+  }
+
+  if (!ready) {
+    return <CompilerNotice recipe={recipe} missingSlots={missingSlots} />;
   }
 
   const done = state.preparationDone ?? {};

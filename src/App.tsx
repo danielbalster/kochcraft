@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { AppShell } from './components/AppShell';
 import { CookingPage } from './pages/CookingPage';
+import { EditorPage } from './pages/EditorPage';
 import { EquipmentPage } from './pages/EquipmentPage';
 import { HomePage } from './pages/HomePage';
 import { IngredientCheckinPage } from './pages/IngredientCheckinPage';
@@ -26,6 +27,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/installieren" element={<InstallPage />} />
+          <Route path="/editor" element={<EditorPage />} />
           <Route path="/rezept/:id" element={<RecipePage />} />
           <Route path="/rezept/:id/zutaten" element={<IngredientCheckinPage />} />
           <Route path="/rezept/:id/zeit" element={<TimePlanPage />} />

@@ -28,10 +28,21 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 
 ## Editor Workspace
 
-- Route `/editor` renders a draft list and an editor panel.
-- Draft list actions: create, open, duplicate and delete.
-- Editor panel sections: basics, media, ingredients, equipment, phases, preparation, steps, variants and validation summary.
-- Autosave writes the active draft after changes.
+- Route `/editor` renders a draft list and an editor panel in `src/pages/EditorPage.tsx`.
+- Draft list actions: create, open, duplicate, delete, load catalog recipe and import JSON.
+- Editor panel sections: basics, media, ingredients, equipment, phases, preparation, steps, variants, compiler and validation summary.
+- Shared form components live in `src/components/RecipeEditorForms.tsx`; compiler authoring lives in `src/components/CompilerEditor.tsx`.
+- Draft helpers live in `src/lib/recipeEditor.ts`; validation lives in `src/lib/recipeValidation.ts`.
+- `listRecipeDrafts` and `deleteRecipeDraft` extend `src/lib/db.ts` for the draft workspace.
+- Autosave persists all changed drafts through an effect watching the draft list.
+
+## Compiler Section
+
+- The compiler section edits the optional `compiler` field of the recipe: slots, options, presets and guidance as defined in the food compiler technical design.
+- Slot editing covers name, description, selection mode, required flag, selection limits and default options.
+- Option editing covers name, description, tip and contributions (ingredients, equipment, preparation tasks, phases, steps with insertion anchor, ingredient and step omissions).
+- Preset editing maps slot ids to option ids; guidance entries carry title, text and optional slot reference.
+- Compiler validation rules follow the food compiler technical design and produce German messages associated with the compiler section.
 
 ## Image Handling
 
@@ -60,6 +71,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 
 - Read a recipe JSON file, validate basic shape and open it as a draft.
 - Create placeholder image entries for referenced media paths that are not yet available and offer upload controls for them.
+- Catalog recipes load directly into a draft; their existing media paths remain valid references and preview through `assetUrl()`.
 
 ## Integration
 

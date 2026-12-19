@@ -1,0 +1,171 @@
+import type { Recipe, SeasonTag } from './types';
+
+export interface DraftImage {
+  id: string;
+  path: string;
+  fileName: string;
+  mimeType: string;
+  blob?: Blob;
+  missing?: boolean;
+}
+
+export interface RecipeDraft {
+  id: string;
+  recipeId: string;
+  updatedAt: number;
+  recipe: Recipe;
+  images: DraftImage[];
+  source: 'new' | 'catalog' | 'import';
+}
+
+export const seasonOptions: { value: SeasonTag; label: string }[] = [
+  { value: 'all', label: 'Ganzjährig' },
+  { value: 'spring', label: 'Frühling' },
+  { value: 'summer', label: 'Sommer' },
+  { value: 'autumn', label: 'Herbst' },
+  { value: 'winter', label: 'Winter' },
+];
+
+export function makeId(prefix = 'id'): string {
+  return `${prefix}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 7)}`;
+}
+
+export function safeFileSlug(value: string): string {
+  const slug = value
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+  return slug || 'rezept';
+}
+
+export function createEmptyRecipe(): Recipe {
+  return {
+    id: '',
+    title: '',
+    description: '',
+    images: [],
+    servings: 2,
+    seasons: ['all'],
+    tags: [],
+    totalMinutes: 30,
+    leadTimeMinutes: 0,
+    bufferMinutes: 5,
+    ingredients: [],
+    equipment: [],
+    phases: [{ id: 'kochen', name: 'Kochen', startMinute: 0, durationMinutes: 30 }],
+    preparation: [],
+    steps: [],
+  };
+}
+
+export function createDraftFromRecipe(recipe: Recipe, source: RecipeDraft['source'], id?: string): RecipeDraft {
+  const draftId = id ?? makeId('draft');
+  const cloned = structuredClone(recipe);
+  const images: DraftImage[] = (cloned.images ?? []).map((path, index) => ({
+    id: makeId('image'),
+    path,
+    fileName: path.split('/').pop() ?? `bild-${index + 1}`,
+    mimeType: '',
+    missing: source === 'import',
+  }));
+  return {
+    id: draftId,
+    recipeId: cloned.id ?? draftId,
+    updatedAt: Date.now(),
+    recipe: cloned,
+    images,
+    source,
+  };
+}
+
+export function duplicateDraft(draft: RecipeDraft): RecipeDraft {
+  const clonedRecipe = structuredClone(draft.recipe);
+  const id = makeId('draft');
+  return {
+    id,
+    recipeId: clonedRecipe.id,
+    updatedAt: Date.now(),
+    recipe: clonedRecipe,
+    images: draft.images.map((image) => ({ ...image, id: makeId('image') })),
+    source: 'new',
+  };
+}
+
+export function imageFileName(recipeId: string, originalName: string, existingFileNames: string[]): string {
+  const extensionMatch = originalName.toLowerCase().match(/\.(png|jpe?g|webp|gif|svg|avif)$/);
+  const extension = extensionMatch ? extensionMatch[0] : '.png';
+  const base = safeFileSlug(recipeId || 'rezept');
+  let index = 1;
+  let candidate = `${base}-${index}${extension}`;
+  while (existingFileNames.includes(candidate)) {
+    index += 1;
+    candidate = `${base}-${index}${extension}`;
+  }
+  return candidate;
+}
+
+export function isRecipeLike(value: unknown): value is Recipe {
+  if (!value || typeof value !== 'object') return false;
+  const candidate = value as Partial<Recipe>;
+  return (
+    typeof candidate.id === 'string' &&
+    typeof candidate.title === 'string' &&
+    Array.isArray(candidate.ingredients) &&
+    Array.isArray(candidate.steps) &&
+    Array.isArray(candidate.phases) &&
+    Array.isArray(candidate.equipment) &&
+    Array.isArray(candidate.preparation)
+  );
+}
+
+export function normalizeImportedRecipe(recipe: Recipe): Recipe {
+  return {
+    ...recipe,
+    images: Array.isArray(recipe.images) ? recipe.images : [],
+    seasons: Array.isArray(recipe.seasons) && recipe.seasons.length > 0 ? recipe.seasons : ['all'],
+    tags: Array.isArray(recipe.tags) ? recipe.tags : [],
+    videos: recipe.videos,
+    servings: Number.isFinite(recipe.servings) ? recipe.servings : 2,
+    totalMinutes: Number.isFinite(recipe.totalMinutes) ? recipe.totalMinutes : 0,
+    leadTimeMinutes: Number.isFinite(recipe.leadTimeMinutes) ? recipe.leadTimeMinutes : 0,
+    bufferMinutes: Number.isFinite(recipe.bufferMinutes) ? recipe.bufferMinutes : 0,
+    ingredients: (recipe.ingredients ?? []).map((ingredient) => ({
+      ...ingredient,
+      mandatory: Boolean(ingredient.mandatory),
+    })),
+    equipment: (recipe.equipment ?? []).map((item) => ({ ...item, mandatory: Boolean(item.mandatory) })),
+    phases: recipe.phases ?? [],
+    preparation: recipe.preparation ?? [],
+    steps: recipe.steps ?? [],
+  };
+}
+
+export function downloadBlob(fileName: string, blob: Blob): void {
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = fileName;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+export function downloadRecipeJson(recipe: Recipe): void {
+  const { compiler, ...rest } = recipe;
+  const payload: Recipe = compiler ? { ...rest, compiler } : rest;
+  const blob = new Blob([JSON.stringify(payload, null, 2) + '\n'], { type: 'application/json' });
+  downloadBlob(`${safeFileSlug(recipe.id || recipe.title || 'rezept')}.json`, blob);
+}
+
+export function imageExtension(mimeType: string, fileName: string): string {
+  if (mimeType === 'image/png') return '.png';
+  if (mimeType === 'image/jpeg') return '.jpg';
+  if (mimeType === 'image/webp') return '.webp';
+  if (mimeType === 'image/svg+xml') return '.svg';
+  if (mimeType === 'image/gif') return '.gif';
+  const match = fileName.toLowerCase().match(/\.[a-z0-9]+$/);
+  return match ? match[0] : '.png';
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Bowl">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1f2c22"/>
+      <stop offset="1" stop-color="#0c130d"/>
+    </linearGradient>
+    <radialGradient id="bowl" cx="0.5" cy="0.32" r="0.82">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#dbcbb0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="330" r="245" fill="#070b07" opacity="0.5"/>
+  <circle cx="400" cy="340" r="225" fill="url(#bowl)"/>
+  <circle cx="400" cy="335" r="178" fill="#d9b36c"/>
+  <path d="M400 335 L400 157 A178 178 0 0 1 578 335 Z" fill="#e39a4a"/>
+  <path d="M400 335 L578 335 A178 178 0 0 1 400 513 Z" fill="#6fa96b"/>
+  <path d="M400 335 L400 513 A178 178 0 0 1 222 335 Z" fill="#c95a45"/>
+  <path d="M400 335 L222 335 A178 178 0 0 1 400 157 Z" fill="#f0d78c"/>
+  <circle cx="400" cy="335" r="30" fill="#f7f1e2"/>
+  <g fill="#3f6f3f">
+    <circle cx="450" cy="405" r="12"/>
+    <circle cx="490" cy="380" r="10"/>
+    <circle cx="330" cy="250" r="12"/>
+  </g>
+  <g fill="#8a3b2c">
+    <circle cx="300" cy="390" r="11"/>
+    <circle cx="330" cy="430" r="9"/>
+  </g>
+  <text x="400" y="565" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f6ead6" opacity="0.85">Bowl</text>
+</svg>

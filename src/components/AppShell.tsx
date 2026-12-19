@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
-import { MoonIcon, QrCodeIcon, SunIcon } from './Icons';
+import { EditIcon, MoonIcon, QrCodeIcon, SunIcon } from './Icons';
 
 export function AppShell({ children }: { children: ReactNode }) {
   const { theme, toggleTheme } = useTheme();
@@ -21,6 +21,14 @@ export function AppShell({ children }: { children: ReactNode }) {
             </span>
           </Link>
           <div className="header-actions">
+            <Link
+              to="/editor"
+              className="icon-button"
+              aria-label="Rezept-Editor öffnen"
+              title="Rezept-Editor"
+            >
+              <EditIcon />
+            </Link>
             <Link
               to="/installieren"
               className="icon-button"

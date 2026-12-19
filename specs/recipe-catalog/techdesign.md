@@ -26,6 +26,7 @@
 | `phases` | Phase[] | Timeline entries for the flow graph |
 | `preparation` | PreparationTask[] | Non-time-critical tasks |
 | `steps` | CookingStep[] | Ordered cooking instructions |
+| `compiler` | CompilerConfig? | Optional Food Compiler slots, presets and guidance; see the food compiler technical design |
 
 Ingredient fields: `id`, `name`, optional `amount`, optional `unit`, `mandatory`, optional `alternatives`, optional `note`.
 

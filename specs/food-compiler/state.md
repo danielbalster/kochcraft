@@ -1,0 +1,22 @@
+# State: Food Compiler
+
+Status: implemented
+Approval: pending user approval
+
+## Current State
+
+- Specification direction was approved by the user before implementation.
+- Recipe schema, selection compilation, persisted selection and flow integration are implemented.
+- Recipe detail page shows the German configurator with guidance, presets, slots and compiled summary.
+- Seven German seed compiler recipes are available: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote and Sushi.
+- Recipe Editor includes compiler authoring and compiler validation.
+- Targeted compiler tests, type check and production build pass.
+
+## Open Questions
+
+- None.
+
+## Next Steps
+
+- User reviews the implemented Food Compiler and seed recipes.
+- Approve the feature or request changes.

@@ -48,7 +48,17 @@ Acceptance criteria:
 - Importing a recipe JSON creates a draft.
 - Missing images are identified for upload.
 
-## US-6: Edit in German
+## US-6: Author compiler recipes
+
+As the recipe owner, I want to define Food Compiler slots, options, presets and guidance in the editor so that I can create configurable recipes without editing raw JSON.
+
+Acceptance criteria:
+- I can enable the compiler section for a recipe and add, edit and remove slots, options, presets and guidance.
+- Options can contribute ingredients, equipment, preparation tasks, phases and steps, and omit base ingredients or steps.
+- Compiler validation reports invalid references, duplicate ids and selection limit errors in German.
+- The exported recipe JSON includes the compiler section and compiles in the app.
+
+## US-7: Edit in German
 
 As the recipe owner, I want the editor in German so that content creation matches the app language.
 

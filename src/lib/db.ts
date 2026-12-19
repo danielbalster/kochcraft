@@ -123,3 +123,30 @@ export async function putRecipeDraft(id: string, value: unknown): Promise<void> 
     memory.recipeDrafts.set(id, value);
   }
 }
+
+export async function listRecipeDrafts<T>(): Promise<{ id: string; value: T }[]> {
+  if (!hasIdb()) {
+    return Array.from(memory.recipeDrafts.entries()).map(([id, value]) => ({ id, value: value as T }));
+  }
+  try {
+    const database = await openDatabase();
+    const [keys, values] = await Promise.all([
+      database.getAllKeys('recipeDrafts'),
+      database.getAll('recipeDrafts'),
+    ]);
+    return keys.map((key, index) => ({ id: String(key), value: values[index] as T }));
+  } catch {
+    return Array.from(memory.recipeDrafts.entries()).map(([id, value]) => ({ id, value: value as T }));
+  }
+}
+
+export async function deleteRecipeDraft(id: string): Promise<void> {
+  memory.recipeDrafts.delete(id);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.delete('recipeDrafts', id);
+  } catch {
+    memory.recipeDrafts.delete(id);
+  }
+}

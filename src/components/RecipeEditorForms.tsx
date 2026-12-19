@@ -1,0 +1,750 @@
+import { useEffect, useRef, useState } from 'react';
+import { makeId } from '../lib/recipeEditor';
+import type {
+  BackgroundTimerDefinition,
+  CompilerOptionStep,
+  EquipmentItem,
+  Ingredient,
+  Phase,
+  PreparationTask,
+  RecipeEquipment,
+  StepVariant,
+} from '../lib/types';
+
+export function CommaListField({
+  value,
+  onChange,
+  placeholder,
+}: {
+  value: string[];
+  onChange: (next: string[]) => void;
+  placeholder?: string;
+}) {
+  const [raw, setRaw] = useState(value.join(', '));
+  const lastEmitted = useRef(value.join('\u0000'));
+  useEffect(() => {
+    const joined = value.join('\u0000');
+    if (joined !== lastEmitted.current) {
+      lastEmitted.current = joined;
+      setRaw(value.join(', '));
+    }
+  }, [value]);
+  return (
+    <input
+      type="text"
+      className="input"
+      value={raw}
+      placeholder={placeholder}
+      onChange={(event) => {
+        setRaw(event.target.value);
+        const parsed = event.target.value
+          .split(',')
+          .map((entry) => entry.trim())
+          .filter(Boolean);
+        lastEmitted.current = parsed.join('\u0000');
+        onChange(parsed);
+      }}
+    />
+  );
+}
+
+export function IdCheckboxPicker({
+  options,
+  value,
+  onChange,
+  emptyLabel = 'Keine Auswahl',
+}: {
+  options: { id: string; label: string }[];
+  value: string[];
+  onChange: (next: string[]) => void;
+  emptyLabel?: string;
+}) {
+  if (options.length === 0) {
+    return <p className="fine-print">{emptyLabel}</p>;
+  }
+  return (
+    <div className="check-picker">
+      {options.map((option) => {
+        const checked = value.includes(option.id);
+        return (
+          <label className="check-picker-item" key={option.id}>
+            <input
+              type="checkbox"
+              checked={checked}
+              onChange={() => onChange(checked ? value.filter((id) => id !== option.id) : [...value, option.id])}
+            />
+            <span>{option.label}</span>
+          </label>
+        );
+      })}
+    </div>
+  );
+}
+
+type IngredientEditorProps = {
+  ingredients: Ingredient[];
+  onChange: (next: Ingredient[]) => void;
+};
+
+export function IngredientListEditor({ ingredients, onChange }: IngredientEditorProps) {
+  const update = (index: number, patch: Partial<Ingredient>) => {
+    onChange(ingredients.map((item, itemIndex) => (itemIndex === index ? { ...item, ...patch } : item)));
+  };
+  const remove = (index: number) => onChange(ingredients.filter((_, itemIndex) => itemIndex !== index));
+  const add = () =>
+    onChange([
+      ...ingredients,
+      { id: makeId('zutat'), name: '', mandatory: true },
+    ]);
+  return (
+    <div className="editor-subsection">
+      <div className="editor-subhead">
+        <h4>Zutaten</h4>
+        <button type="button" className="button button-small button-ghost" onClick={add}>
+          Zutat hinzufügen
+        </button>
+      </div>
+      {ingredients.length === 0 ? <p className="fine-print">Noch keine Zutaten.</p> : null}
+      <div className="editor-list">
+        {ingredients.map((ingredient, index) => (
+          <div className="editor-row-card" key={index}>
+            <div className="form-grid form-grid-compact">
+              <label className="field">
+                <span>ID</span>
+                <input className="input" value={ingredient.id} onChange={(e) => update(index, { id: e.target.value })} />
+              </label>
+              <label className="field">
+                <span>Name</span>
+                <input className="input" value={ingredient.name} onChange={(e) => update(index, { name: e.target.value })} />
+              </label>
+              <label className="field">
+                <span>Menge</span>
+                <input
+                  className="input"
+                  type="number"
+                  step="any"
+                  value={ingredient.amount ?? ''}
+                  onChange={(e) =>
+                    update(index, { amount: e.target.value === '' ? undefined : Number(e.target.value) })
+                  }
+                />
+              </label>
+              <label className="field">
+                <span>Einheit</span>
+                <input className="input" value={ingredient.unit ?? ''} onChange={(e) => update(index, { unit: e.target.value })} />
+              </label>
+              <label className="field field-wide">
+                <span>Alternative (Komma-getrennt)</span>
+                <CommaListField
+                  value={ingredient.alternatives ?? []}
+                  onChange={(alternatives) => update(index, { alternatives: alternatives.length ? alternatives : undefined })}
+                />
+              </label>
+              <label className="field field-wide">
+                <span>Hinweis</span>
+                <input className="input" value={ingredient.note ?? ''} onChange={(e) => update(index, { note: e.target.value })} />
+              </label>
+              <label className="checkbox-inline">
+                <input
+                  type="checkbox"
+                  checked={ingredient.mandatory}
+                  onChange={(e) => update(index, { mandatory: e.target.checked })}
+                />
+                <span>Pflichtzutat</span>
+              </label>
+              <button type="button" className="button button-small button-ghost editor-remove" onClick={() => remove(index)}>
+                Entfernen
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function EquipmentPicker({
+  value,
+  catalog,
+  onChange,
+}: {
+  value: RecipeEquipment[];
+  catalog: EquipmentItem[];
+  onChange: (next: RecipeEquipment[]) => void;
+}) {
+  const byId = new Map(value.map((item) => [item.id, item]));
+  const knownIds = new Set(catalog.map((item) => item.id));
+  const unknown = value.filter((item) => !knownIds.has(item.id));
+  const toggle = (id: string) => {
+    if (byId.has(id)) {
+      onChange(value.filter((item) => item.id !== id));
+    } else {
+      onChange([...value, { id, mandatory: true }]);
+    }
+  };
+  const setMandatory = (id: string, mandatory: boolean) => {
+    onChange(value.map((item) => (item.id === id ? { ...item, mandatory } : item)));
+  };
+  return (
+    <div className="check-picker">
+      {catalog.map((item) => {
+        const selected = byId.get(item.id);
+        return (
+          <div className="check-picker-row" key={item.id}>
+            <label className="check-picker-item">
+              <input type="checkbox" checked={Boolean(selected)} onChange={() => toggle(item.id)} />
+              <span>{item.name}</span>
+            </label>
+            {selected ? (
+              <label className="checkbox-inline checkbox-inline-small">
+                <input
+                  type="checkbox"
+                  checked={selected.mandatory}
+                  onChange={(event) => setMandatory(item.id, event.target.checked)}
+                />
+                <span>Pflicht</span>
+              </label>
+            ) : null}
+          </div>
+        );
+      })}
+      {unknown.map((item) => (
+        <div className="check-picker-row" key={item.id}>
+          <label className="check-picker-item">
+            <input type="checkbox" checked onChange={() => toggle(item.id)} />
+            <span>{item.id} (unbekannt)</span>
+          </label>
+          <label className="checkbox-inline checkbox-inline-small">
+            <input
+              type="checkbox"
+              checked={item.mandatory}
+              onChange={(event) => setMandatory(item.id, event.target.checked)}
+            />
+            <span>Pflicht</span>
+          </label>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export function PhaseListEditor({
+  phases,
+  onChange,
+}: {
+  phases: Phase[];
+  onChange: (next: Phase[]) => void;
+}) {
+  const update = (index: number, patch: Partial<Phase>) =>
+    onChange(phases.map((phase, itemIndex) => (itemIndex === index ? { ...phase, ...patch } : phase)));
+  const remove = (index: number) => onChange(phases.filter((_, itemIndex) => itemIndex !== index));
+  const add = () =>
+    onChange([
+      ...phases,
+      { id: makeId('phase'), name: '', startMinute: 0, durationMinutes: 5 },
+    ]);
+  return (
+    <div className="editor-subsection">
+      <div className="editor-subhead">
+        <h4>Phasen</h4>
+        <button type="button" className="button button-small button-ghost" onClick={add}>
+          Phase hinzufügen
+        </button>
+      </div>
+      {phases.length === 0 ? <p className="fine-print">Noch keine Phasen.</p> : null}
+      <div className="editor-list">
+        {phases.map((phase, index) => (
+          <div className="editor-row-card" key={index}>
+            <div className="form-grid form-grid-compact">
+              <label className="field">
+                <span>ID</span>
+                <input className="input" value={phase.id} onChange={(e) => update(index, { id: e.target.value })} />
+              </label>
+              <label className="field">
+                <span>Name</span>
+                <input className="input" value={phase.name} onChange={(e) => update(index, { name: e.target.value })} />
+              </label>
+              <label className="field">
+                <span>Start (Min.)</span>
+                <input
+                  className="input"
+                  type="number"
+                  value={phase.startMinute}
+                  onChange={(e) => update(index, { startMinute: Number(e.target.value) })}
+                />
+              </label>
+              <label className="field">
+                <span>Dauer (Min.)</span>
+                <input
+                  className="input"
+                  type="number"
+                  value={phase.durationMinutes}
+                  onChange={(e) => update(index, { durationMinutes: Number(e.target.value) })}
+                />
+              </label>
+              <label className="checkbox-inline">
+                <input
+                  type="checkbox"
+                  checked={Boolean(phase.concurrent)}
+                  onChange={(e) => update(index, { concurrent: e.target.checked })}
+                />
+                <span>Parallel</span>
+              </label>
+              <button type="button" className="button button-small button-ghost editor-remove" onClick={() => remove(index)}>
+                Entfernen
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+export function PreparationListEditor({
+  tasks,
+  onChange,
+  ingredientOptions,
+  catalog,
+}: {
+  tasks: PreparationTask[];
+  onChange: (next: PreparationTask[]) => void;
+  ingredientOptions: { id: string; label: string }[];
+  catalog: EquipmentItem[];
+}) {
+  const update = (index: number, patch: Partial<PreparationTask>) =>
+    onChange(tasks.map((task, itemIndex) => (itemIndex === index ? { ...task, ...patch } : task)));
+  const remove = (index: number) => onChange(tasks.filter((_, itemIndex) => itemIndex !== index));
+  const add = () =>
+    onChange([
+      ...tasks,
+      { id: makeId('vorbereitung'), title: '', description: '', durationMinutes: undefined },
+    ]);
+  const equipmentOptions = catalog.map((item) => ({ id: item.id, label: item.name }));
+  return (
+    <div className="editor-subsection">
+      <div className="editor-subhead">
+        <h4>Vorbereitung</h4>
+        <button type="button" className="button button-small button-ghost" onClick={add}>
+          Aufgabe hinzufügen
+        </button>
+      </div>
+      {tasks.length === 0 ? <p className="fine-print">Noch keine Vorbereitungsaufgaben.</p> : null}
+      <div className="editor-list">
+        {tasks.map((task, index) => (
+          <div className="editor-row-card" key={index}>
+            <div className="form-grid form-grid-compact">
+              <label className="field">
+                <span>ID</span>
+                <input className="input" value={task.id} onChange={(e) => update(index, { id: e.target.value })} />
+              </label>
+              <label className="field">
+                <span>Titel</span>
+                <input className="input" value={task.title} onChange={(e) => update(index, { title: e.target.value })} />
+              </label>
+              <label className="field">
+                <span>Dauer (Min.)</span>
+                <input
+                  className="input"
+                  type="number"
+                  value={task.durationMinutes ?? ''}
+                  onChange={(e) =>
+                    update(index, { durationMinutes: e.target.value === '' ? undefined : Number(e.target.value) })
+                  }
+                />
+              </label>
+              <label className="field field-wide">
+                <span>Beschreibung</span>
+                <textarea
+                  className="textarea"
+                  rows={2}
+                  value={task.description ?? ''}
+                  onChange={(e) => update(index, { description: e.target.value })}
+                />
+              </label>
+              <div className="field field-wide">
+                <span>Zutaten</span>
+                <IdCheckboxPicker
+                  options={ingredientOptions}
+                  value={task.ingredientIds ?? []}
+                  onChange={(ingredientIds) =>
+                    update(index, { ingredientIds: ingredientIds.length ? ingredientIds : undefined })
+                  }
+                />
+              </div>
+              <div className="field field-wide">
+                <span>Geräte</span>
+                <IdCheckboxPicker
+                  options={equipmentOptions}
+                  value={task.equipmentIds ?? []}
+                  onChange={(equipmentIds) =>
+                    update(index, { equipmentIds: equipmentIds.length ? equipmentIds : undefined })
+                  }
+                />
+              </div>
+              <button type="button" className="button button-small button-ghost editor-remove" onClick={() => remove(index)}>
+                Entfernen
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+function stepIngredients(step: CompilerOptionStep) {
+  return step.ingredients ?? [];
+}
+
+export function StepListEditor({
+  steps,
+  onChange,
+  phases,
+  ingredients,
+  catalog,
+  anchors,
+}: {
+  steps: CompilerOptionStep[];
+  onChange: (next: CompilerOptionStep[]) => void;
+  phases: Phase[];
+  ingredients: { id: string; name: string }[];
+  catalog: EquipmentItem[];
+  anchors?: { id: string; title: string }[];
+}) {
+  const update = (index: number, patch: Partial<CompilerOptionStep>) =>
+    onChange(steps.map((step, itemIndex) => (itemIndex === index ? { ...step, ...patch } : step)));
+  const remove = (index: number) => onChange(steps.filter((_, itemIndex) => itemIndex !== index));
+  const move = (index: number, direction: -1 | 1) => {
+    const target = index + direction;
+    if (target < 0 || target >= steps.length) return;
+    const next = [...steps];
+    [next[index], next[target]] = [next[target], next[index]];
+    onChange(next);
+  };
+  const add = () =>
+    onChange([
+      ...steps,
+      {
+        id: makeId('schritt'),
+        phaseId: phases[0]?.id ?? '',
+        title: '',
+        instruction: '',
+      },
+    ]);
+
+  const ingredientOptions = ingredients.map((ingredient) => ({ id: ingredient.id, label: `${ingredient.name || ingredient.id}` }));
+  const equipmentOptions = catalog.map((item) => ({ id: item.id, label: item.name }));
+
+  return (
+    <div className="editor-subsection">
+      <div className="editor-subhead">
+        <h4>Schritte</h4>
+        <button type="button" className="button button-small button-ghost" onClick={add}>
+          Schritt hinzufügen
+        </button>
+      </div>
+      {steps.length === 0 ? <p className="fine-print">Noch keine Schritte.</p> : null}
+      <div className="editor-list">
+        {steps.map((step, index) => {
+          const variants = step.variants ?? {};
+          const variantKeys = Object.keys(variants);
+          const uses = stepIngredients(step);
+          const backgroundTimer = step.backgroundTimer;
+          const updateUse = (useIndex: number, patch: { id?: string; form?: string }) => {
+            const nextUses = uses.map((use, itemIndex) => (itemIndex === useIndex ? { ...use, ...patch } : use));
+            update(index, { ingredients: nextUses });
+          };
+          const removeUse = (useIndex: number) => {
+            const nextUses = uses.filter((_, itemIndex) => itemIndex !== useIndex);
+            update(index, { ingredients: nextUses.length ? nextUses : undefined });
+          };
+          const addUse = () => {
+            const first = ingredients[0]?.id ?? '';
+            update(index, { ingredients: [...uses, { id: first }] });
+          };
+          const setVariant = (equipmentId: string, variant: StepVariant) =>
+            update(index, { variants: { ...variants, [equipmentId]: variant } });
+          const removeVariant = (equipmentId: string) => {
+            const nextVariants = { ...variants };
+            delete nextVariants[equipmentId];
+            update(index, { variants: Object.keys(nextVariants).length ? nextVariants : undefined });
+          };
+          const renameVariant = (oldKey: string, newKey: string) => {
+            if (!newKey || newKey === oldKey || variants[newKey]) return;
+            const nextVariants: Record<string, StepVariant> = {};
+            for (const [key, value] of Object.entries(variants)) {
+              nextVariants[key === oldKey ? newKey : key] = value;
+            }
+            update(index, { variants: nextVariants });
+          };
+          const addVariant = () => {
+            const available = catalog.find((item) => !variants[item.id]);
+            if (!available) return;
+            setVariant(available.id, { instruction: step.instruction, durationMinutes: step.durationMinutes, equipmentState: step.equipmentState });
+          };
+          const setBackgroundTimer = (timer: BackgroundTimerDefinition | undefined) => {
+            update(index, { backgroundTimer: timer });
+          };
+          return (
+            <div className="editor-row-card editor-step-card" key={index}>
+              <div className="editor-row-head">
+                <strong>Schritt {index + 1}</strong>
+                <div className="editor-row-actions">
+                  <button type="button" className="button button-small button-ghost" onClick={() => move(index, -1)} disabled={index === 0}>
+                    ↑
+                  </button>
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => move(index, 1)}
+                    disabled={index === steps.length - 1}
+                  >
+                    ↓
+                  </button>
+                  <button type="button" className="button button-small button-ghost" onClick={() => remove(index)}>
+                    Entfernen
+                  </button>
+                </div>
+              </div>
+              <div className="form-grid form-grid-compact">
+                <label className="field">
+                  <span>ID</span>
+                  <input className="input" value={step.id} onChange={(e) => update(index, { id: e.target.value })} />
+                </label>
+                <label className="field">
+                  <span>Phase</span>
+                  <select className="select" value={step.phaseId} onChange={(e) => update(index, { phaseId: e.target.value })}>
+                    {phases.map((phase) => (
+                      <option key={phase.id} value={phase.id}>
+                        {phase.name || phase.id}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <label className="field field-wide">
+                  <span>Titel</span>
+                  <input className="input" value={step.title} onChange={(e) => update(index, { title: e.target.value })} />
+                </label>
+                <label className="field field-wide">
+                  <span>Anleitung</span>
+                  <textarea
+                    className="textarea"
+                    rows={3}
+                    value={step.instruction}
+                    onChange={(e) => update(index, { instruction: e.target.value })}
+                  />
+                </label>
+                {anchors ? (
+                  <label className="field">
+                    <span>Einfügen nach</span>
+                    <select
+                      className="select"
+                      value={step.afterStepId ?? ''}
+                      onChange={(e) => update(index, { afterStepId: e.target.value || undefined })}
+                    >
+                      <option value="">am Ende</option>
+                      {anchors.map((anchor) => (
+                        <option key={anchor.id} value={anchor.id}>
+                          {anchor.title || anchor.id}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                ) : null}
+                <label className="field">
+                  <span>Dauer (Min.)</span>
+                  <input
+                    className="input"
+                    type="number"
+                    value={step.durationMinutes ?? ''}
+                    onChange={(e) =>
+                      update(index, { durationMinutes: e.target.value === '' ? undefined : Number(e.target.value) })
+                    }
+                  />
+                </label>
+                <label className="field">
+                  <span>Gerätezustand</span>
+                  <input
+                    className="input"
+                    value={step.equipmentState ?? ''}
+                    onChange={(e) => update(index, { equipmentState: e.target.value || undefined })}
+                  />
+                </label>
+                <label className="field">
+                  <span>Hinweis danach</span>
+                  <input className="input" value={step.nextHint ?? ''} onChange={(e) => update(index, { nextHint: e.target.value || undefined })} />
+                </label>
+                <label className="field field-wide">
+                  <span>Alarmtext</span>
+                  <input className="input" value={step.alertText ?? ''} onChange={(e) => update(index, { alertText: e.target.value || undefined })} />
+                </label>
+                <label className="checkbox-inline">
+                  <input
+                    type="checkbox"
+                    checked={Boolean(step.concurrent)}
+                    onChange={(e) => update(index, { concurrent: e.target.checked || undefined })}
+                  />
+                  <span>Parallel möglich</span>
+                </label>
+              </div>
+
+              <details className="editor-details">
+                <summary>Zutaten im Schritt ({uses.length})</summary>
+                <div className="editor-list">
+                  {uses.map((use, useIndex) => (
+                    <div className="editor-inline-row" key={useIndex}>
+                      <select
+                        className="select"
+                        value={use.id}
+                        onChange={(e) => updateUse(useIndex, { id: e.target.value })}
+                      >
+                        {ingredientOptions.map((option) => (
+                          <option key={option.id} value={option.id}>
+                            {option.label}
+                          </option>
+                        ))}
+                      </select>
+                      <input
+                        className="input"
+                        placeholder="Form, z. B. fein gehackt"
+                        value={use.form ?? ''}
+                        onChange={(e) => updateUse(useIndex, { form: e.target.value })}
+                      />
+                      <button type="button" className="button button-small button-ghost" onClick={() => removeUse(useIndex)}>
+                        Entfernen
+                      </button>
+                    </div>
+                  ))}
+                  <button type="button" className="button button-small button-ghost" onClick={addUse}>
+                    Zutatenverwendung hinzufügen
+                  </button>
+                </div>
+              </details>
+
+              <details className="editor-details">
+                <summary>Geräte ({step.equipmentIds?.length ?? 0})</summary>
+                <div className="field">
+                  <IdCheckboxPicker
+                    options={equipmentOptions}
+                    value={step.equipmentIds ?? []}
+                    onChange={(equipmentIds) => update(index, { equipmentIds: equipmentIds.length ? equipmentIds : undefined })}
+                  />
+                </div>
+              </details>
+
+              <details className="editor-details">
+                <summary>Hintergrund-Timer {backgroundTimer ? `(${backgroundTimer.minutes} Min.)` : ''}</summary>
+                <label className="checkbox-inline">
+                  <input
+                    type="checkbox"
+                    checked={Boolean(backgroundTimer)}
+                    onChange={(e) =>
+                      setBackgroundTimer(e.target.checked ? { label: '', minutes: 10, alertText: '' } : undefined)
+                    }
+                  />
+                  <span>Parallelen Timer starten</span>
+                </label>
+                {backgroundTimer ? (
+                  <div className="form-grid form-grid-compact">
+                    <label className="field">
+                      <span>Bezeichnung</span>
+                      <input
+                        className="input"
+                        value={backgroundTimer.label}
+                        onChange={(e) => setBackgroundTimer({ ...backgroundTimer, label: e.target.value })}
+                      />
+                    </label>
+                    <label className="field">
+                      <span>Minuten</span>
+                      <input
+                        className="input"
+                        type="number"
+                        value={backgroundTimer.minutes}
+                        onChange={(e) => setBackgroundTimer({ ...backgroundTimer, minutes: Number(e.target.value) })}
+                      />
+                    </label>
+                    <label className="field field-wide">
+                      <span>Alarmtext</span>
+                      <input
+                        className="input"
+                        value={backgroundTimer.alertText ?? ''}
+                        onChange={(e) => setBackgroundTimer({ ...backgroundTimer, alertText: e.target.value || undefined })}
+                      />
+                    </label>
+                  </div>
+                ) : null}
+              </details>
+
+              <details className="editor-details">
+                <summary>Gerätevarianten ({variantKeys.length})</summary>
+                <div className="editor-list">
+                  {variantKeys.map((key) => {
+                    const variant = variants[key];
+                    return (
+                      <div className="editor-row-card" key={key}>
+                        <div className="form-grid form-grid-compact">
+                          <label className="field">
+                            <span>Gerät</span>
+                            <select className="select" value={key} onChange={(e) => renameVariant(key, e.target.value)}>
+                              {catalog.map((item) => (
+                                <option key={item.id} value={item.id}>
+                                  {item.name}
+                                </option>
+                              ))}
+                            </select>
+                          </label>
+                          <label className="field">
+                            <span>Dauer (Min.)</span>
+                            <input
+                              className="input"
+                              type="number"
+                              value={variant.durationMinutes ?? ''}
+                              onChange={(e) =>
+                                setVariant(key, {
+                                  ...variant,
+                                  durationMinutes: e.target.value === '' ? undefined : Number(e.target.value),
+                                })
+                              }
+                            />
+                          </label>
+                          <label className="field">
+                            <span>Gerätezustand</span>
+                            <input
+                              className="input"
+                              value={variant.equipmentState ?? ''}
+                              onChange={(e) => setVariant(key, { ...variant, equipmentState: e.target.value || undefined })}
+                            />
+                          </label>
+                          <label className="field field-wide">
+                            <span>Anleitung</span>
+                            <textarea
+                              className="textarea"
+                              rows={2}
+                              value={variant.instruction}
+                              onChange={(e) => setVariant(key, { ...variant, instruction: e.target.value })}
+                            />
+                          </label>
+                          <button
+                            type="button"
+                            className="button button-small button-ghost editor-remove"
+                            onClick={() => removeVariant(key)}
+                          >
+                            Variante entfernen
+                          </button>
+                        </div>
+                      </div>
+                    );
+                  })}
+                  <button type="button" className="button button-small button-ghost" onClick={addVariant}>
+                    Variante hinzufügen
+                  </button>
+                </div>
+              </details>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}

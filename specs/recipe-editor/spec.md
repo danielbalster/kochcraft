@@ -37,6 +37,12 @@ Out of scope: server-side upload, automatic git commits, user accounts, and coll
 - Preparation: add tasks with title, description, duration hint, ingredient references and equipment references.
 - Steps: add, remove and reorder steps with title, instruction, duration, phase, equipment references, equipment state, ingredient uses with prep form, alert text, next hint, background timer and appliance variants.
 
+### Compiler authoring
+
+- The editor can enable and edit the optional Food Compiler section of a recipe: slots with selection mode, required flag, selection limits and defaults; options with ingredients, equipment, preparation tasks, phases, steps with insertion anchors, omissions and tips; presets and guidance entries.
+- Compiler validation checks unique slot ids, unique option ids per slot, valid default and preset references, selection limits within the option count, unique option step ids and phase references across base and option phases.
+- Compiler data is saved with drafts, imported and exported as part of the recipe JSON without a separate file layout.
+
 ### Images
 
 - Images can be selected from the device, stored with the draft, previewed in the editor and removed.
@@ -71,4 +77,5 @@ Out of scope: server-side upload, automatic git commits, user accounts, and coll
 - Images added in the editor appear in the recipe detail view after export and placement.
 - Drafts reopen with their data and images intact.
 - Validation prevents incomplete exports and explains what to fix in German.
+- A compiler recipe authored in the editor loads and compiles in the app.
 - The editor works offline and in both themes.

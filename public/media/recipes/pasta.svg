@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pasta">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33261a"/>
+      <stop offset="1" stop-color="#140f0a"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="0.5" cy="0.35" r="0.82">
+      <stop offset="0" stop-color="#fff8ec"/>
+      <stop offset="1" stop-color="#dcc9aa"/>
+    </radialGradient>
+    <radialGradient id="pasta" cx="0.42" cy="0.38" r="0.78">
+      <stop offset="0" stop-color="#f7d47f"/>
+      <stop offset="0.7" stop-color="#e0a63f"/>
+      <stop offset="1" stop-color="#b57622"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="330" r="245" fill="#0c0805" opacity="0.5"/>
+  <ellipse cx="400" cy="370" rx="235" ry="165" fill="url(#plate)"/>
+  <ellipse cx="400" cy="330" rx="180" ry="125" fill="url(#pasta)"/>
+  <g fill="none" stroke="#f3e0b0" stroke-width="9" stroke-linecap="round" opacity="0.9">
+    <path d="M290 310c40-45 90-20 120-55s90-30 110 5c18 32-20 55-55 40s-70 20-95 55-80 15-80-45z"/>
+    <path d="M320 355c35-30 80-15 105-40s70-25 90 0c16 22-10 48-45 40s-70 22-90 45-60 10-60-45z"/>
+  </g>
+  <g fill="#b63226">
+    <circle cx="345" cy="305" r="16"/>
+    <circle cx="430" cy="285" r="14"/>
+    <circle cx="450" cy="350" r="17"/>
+    <circle cx="370" cy="378" r="14"/>
+  </g>
+  <g fill="#4f8a44">
+    <ellipse cx="398" cy="255" rx="16" ry="8" transform="rotate(-20 398 255)"/>
+    <ellipse cx="480" cy="315" rx="14" ry="7" transform="rotate(35 480 315)"/>
+    <ellipse cx="330" cy="360" rx="14" ry="7" transform="rotate(-40 330 360)"/>
+  </g>
+  <text x="400" y="565" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#f6ead6" opacity="0.85">Pasta</text>
+</svg>

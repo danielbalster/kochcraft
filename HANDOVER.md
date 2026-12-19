@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the complete cooking flow for recipes and the QR install onboarding are implemented and build successfully. All features await user review and approval. The recipe editor is specified and ready for implementation.
+The application foundation, the complete cooking flow for recipes, the QR install onboarding, the Recipe Editor and the Food Compiler are implemented and build successfully. All features await user review and approval.
 
 ## Feature Status
 
@@ -22,8 +22,9 @@ The application foundation, the complete cooking flow for recipes and the QR ins
 | [Equipment Mode](specs/equipment-mode/state.md) | implemented | pending user approval | Catalog, mandatory pre-selection, appliance variants |
 | [Preparation Mode](specs/preparation-mode/state.md) | implemented | pending user approval | Relaxed advance-task checklist |
 | [Cooking Mode](specs/cooking-mode/state.md) | implemented | pending user approval | Step flow, timers, parallel timers, alerts, resume |
-| [Recipe Editor](specs/recipe-editor/state.md) | specified | pending user approval | Workspace and forms ready to implement |
+| [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, structured forms, images, validation, export, import, compiler authoring |
 | [Install QR](specs/install-qr/state.md) | implemented | pending user approval | QR install page, native prompt, platform guidance, printable poster |
+| [Food Compiler](specs/food-compiler/state.md) | implemented | pending user approval | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring |
 | [Development Workflow](specs/development-workflow/state.md) | implemented | pending user approval | Skill, specs, approval gate, handover |
 
 ## What Exists
@@ -33,6 +34,10 @@ The application foundation, the complete cooking flow for recipes and the QR ins
 - Bright and dark theme with persisted preference.
 - Home screen with search and season-based daily suggestion.
 - German seed recipes with images: Steak mit Kartoffeln, Kürbissuppe mit Ingwer, Ofengemüse mit Feta, Kichererbsen-Curry.
+- Food Compiler configurator on recipe pages with slots, presets, guidance and compiled recipe summary.
+- German seed compiler recipes with images: Pizza, Pasta, Bowl, Salat, Curry, Belegte Brote & Schnittchen, Sushi.
+- Persisted compiler selections that compile into the existing check-in, time plan, equipment, preparation and cooking flow.
+- Recipe Editor at `/editor` with drafts, structured forms, compiler authoring, image handling, German validation, import and export.
 - Ingredient check-in with scaled amounts, mandatory/optional tags and alternatives.
 - Time plan with total, lead, buffer, start-before-serving and compact concurrent flow graph.
 - Equipment selection with mandatory pre-ticking and appliance-specific step variants (Thermomix, air fryer).
@@ -47,21 +52,20 @@ The application foundation, the complete cooking flow for recipes and the QR ins
 - `npm install`
 - `npm run dev`
 - `npm run typecheck`
+- `npm test`
 - `npm run build`
 - `npm run preview`
 
 ## Open Points Needing User Input
 
-- Review and approve the current feature specifications and implementations, including the install QR onboarding.
-- Recipe Editor decisions to confirm:
-  - Export images as individual file downloads or as a zip archive?
-  - Allow loading catalog recipes directly into the editor without a separate import step?
+- Review and approve the implemented features, including the install QR onboarding, the Recipe Editor and the Food Compiler.
+- Review the seven seed Food Compiler recipes and their typical combinations.
 
 ## Next Steps
 
 1. User reviews the implemented features and confirms approval or requests changes.
-2. Implement the Recipe Editor according to its spec and tasks.
-3. Extend the recipe collection with real recipes and photographs when available.
+2. Extend the recipe collection with real recipes and photographs when available.
+3. Continue using the spec-driven-development skill for new features, changes and session close.
 4. Continue using the spec-driven-development skill for every new feature and for closing sessions.
 
 ## Resume in a Fresh Session

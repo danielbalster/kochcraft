@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { hasCompiler } from '../lib/foodCompiler';
 import { assetUrl, formatMinutes } from '../lib/recipes';
 import type { Recipe } from '../lib/types';
 import { ClockIcon, UsersIcon } from './Icons';
@@ -16,6 +17,7 @@ export function RecipeCard({ recipe }: { recipe: Recipe }) {
               {tag}
             </span>
           ))}
+          {hasCompiler(recipe) ? <span className="tag tag-compiler">Food Compiler</span> : null}
         </div>
         <h3>{recipe.title}</h3>
         <p>{recipe.description}</p>

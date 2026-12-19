@@ -25,6 +25,7 @@ Deep Cuisine is a German progressive web app for guided cooking. It runs entirel
 - `npm install` — install dependencies
 - `npm run dev` — start Vite dev server at the project base path
 - `npm run typecheck` — run TypeScript checks
+- `npm test` — run targeted compiler and seed recipe tests
 - `npm run build` — type check and build the production PWA
 - `npm run preview` — serve the production build at the project base path
 
