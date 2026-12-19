@@ -1,0 +1,352 @@
+{
+  "id": "de-braunkohl-mit-pinkel",
+  "title": "Braunkohl mit Pinkel",
+  "description": "Norddeutscher Braunkohl (Grünkohl) mit Pinkel, Speck und Kartoffeln – langsam geschmort, herzhaft und winterlich.",
+  "images": [
+    "media/recipes/de-braunkohl-mit-pinkel.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Eintopf",
+    "Winter",
+    "Norddeutsch"
+  ],
+  "totalMinutes": 90,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "gruenkohl",
+      "catalogId": "gruenkohl",
+      "name": "Braunkohl (Grünkohl)",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pinkel",
+      "name": "Pinkel",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "Vegetarische Bratwurst (vegetarisch)",
+        "Räuchertofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "speck",
+      "name": "Durchwachsener Speck",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "note": "mehligkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Schmalz",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 20,
+      "durationMinutes": 60
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 80,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Braunkohl putzen und waschen, Kartoffeln schälen und Zwiebeln bereitstellen.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "gruenkohl",
+        "kartoffeln",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kohl-putzen",
+      "phaseId": "vorbereiten",
+      "title": "Braunkohl putzen und schneiden",
+      "instruction": "Braunkohl von groben Stielen befreien, gründlich waschen und grob hacken. Zwiebeln und Knoblauch fein würfeln.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "gruenkohl",
+          "form": "geputzt, gehackt"
+        }
+      ]
+    },
+    {
+      "id": "speck-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Speck und Zwiebeln anbraten",
+      "instruction": "Speck in kleine Würfel schneiden und im Topf mit Butter knusprig anbraten. Zwiebeln und Knoblauch dazugeben und glasig dünsten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "speck",
+          "form": "knusprig angebraten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "glasig"
+        }
+      ]
+    },
+    {
+      "id": "kohl-schmoren",
+      "phaseId": "schmoren",
+      "title": "Braunkohl schmoren",
+      "instruction": "Braunkohl dazugeben, kurz mitbraten und mit Gemüsebrühe aufgießen. Lorbeer, Piment, Senf, Salz und Pfeffer dazugeben und zugedeckt 45 Minuten bei kleiner Hitze schmoren.",
+      "durationMinutes": 45,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "gruenkohl",
+          "form": "geschmort"
+        },
+        {
+          "id": "bruehe",
+          "form": "eingegossen"
+        }
+      ],
+      "alertText": "Kohl ist weich geschmort. Jetzt Pinkel und Kartoffeln ergänzen."
+    },
+    {
+      "id": "pinkel-und-kartoffeln-garen",
+      "phaseId": "schmoren",
+      "title": "Pinkel und Kartoffeln garen",
+      "instruction": "Kartoffeln in großen Stücken dazugeben und 15 Minuten mitgaren. Pinkel auf den Kohl legen und in den letzten 15 Minuten heiß werden lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "weich gegart"
+        },
+        {
+          "id": "pinkel",
+          "form": "erhitzt"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Lorbeer entfernen, mit Salz, Pfeffer und Senf abschmecken und Braunkohl mit Pinkel und Kartoffeln heiß servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "senf",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Braunkohl mit Pinkel heiß servieren."
+    }
+  ]
+}

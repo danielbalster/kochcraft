@@ -1,0 +1,314 @@
+{
+  "id": "gemuese-bratlinge",
+  "title": "Gemüse-Bratlinge",
+  "description": "Knusprige Gemüse-Bratlinge aus Kartoffeln, Möhren, Zucchini und Haferflocken – einfach in der Pfanne gebraten und vielseitig als Beilage oder Burger-Patty.",
+  "images": [
+    "media/recipes/gemuese-bratlinge.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weitere Rezepte",
+    "Vegetarisch",
+    "Gemüse",
+    "Pfanne",
+    "Snack"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucchini",
+      "catalogId": "zucchini",
+      "name": "Zucchini",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "haferflocken",
+      "catalogId": "haferflocken",
+      "name": "Haferflocken",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 20,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln, Möhren und Zucchini waschen und schälen, Frühlingszwiebeln und Petersilie bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kartoffeln",
+        "moehren",
+        "zucchini",
+        "fruehlingszwiebel"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-reiben",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse reiben",
+      "instruction": "Kartoffeln, Möhren und Zucchini fein reiben und in einem Tuch oder Sieb gut ausdrücken. Frühlingszwiebeln und Petersilie fein schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gerieben, ausgedrückt"
+        },
+        {
+          "id": "zucchini",
+          "form": "gerieben, ausgedrückt"
+        }
+      ]
+    },
+    {
+      "id": "masse-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Bratlingsmasse mischen",
+      "instruction": "Gemüse mit Eiern, Haferflocken, Mehl, Paprikapulver, Salz, Pfeffer und Petersilie zu einer formbaren Masse mischen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "Bindung"
+        },
+        {
+          "id": "haferflocken",
+          "form": "Bindung"
+        }
+      ]
+    },
+    {
+      "id": "bratlinge-formen",
+      "phaseId": "vorbereiten",
+      "title": "Bratlinge formen",
+      "instruction": "Mit feuchten Händen acht flache Bratlinge formen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "geformt"
+        }
+      ]
+    },
+    {
+      "id": "bratlinge-braten",
+      "phaseId": "braten",
+      "title": "Bratlinge goldbraun braten",
+      "instruction": "Olivenöl in einer Pfanne erhitzen und die Bratlinge bei mittlerer Hitze etwa 4–5 Minuten pro Seite goldbraun und knusprig braten.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze, ca. 4–5 Minuten pro Seite",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Bratfett"
+        }
+      ],
+      "alertText": "Gemüse-Bratlinge sind goldbraun und knusprig."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "braten",
+      "title": "Servieren",
+      "instruction": "Bratlinge auf Küchenpapier kurz abtropfen lassen und warm servieren.",
+      "durationMinutes": 2,
+      "alertText": "Fertig! Gemüse-Bratlinge warm servieren."
+    }
+  ]
+}

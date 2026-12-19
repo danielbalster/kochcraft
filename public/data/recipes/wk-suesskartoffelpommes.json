@@ -1,0 +1,217 @@
+{
+  "id": "wk-suesskartoffelpommes",
+  "title": "Süßkartoffelpommes aus der Heißluftfritteuse",
+  "description": "Knusprige Süßkartoffelpommes aus der Heißluftfritteuse mit Paprikapulver und Rosmarin – in wenigen Minuten ohne Frittierfett.",
+  "images": [
+    "media/recipes/wk-suesskartoffelpommes.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Beilage",
+    "Heißluftfritteuse",
+    "Snack"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "suesskartoffeln",
+      "catalogId": "suesskartoffel",
+      "name": "Süßkartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rosmarin",
+      "catalogId": "rosmarin-frisch",
+      "name": "Rosmarin",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Zweig",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "airfryer",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Heißluftfritteuse",
+      "startMinute": 15,
+      "durationMinutes": 18
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 33,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Süßkartoffeln waschen und schälen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "suesskartoffeln"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "stifte-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Süßkartoffelpommes schneiden",
+      "instruction": "Süßkartoffeln in etwa 1 cm dicke Stifte schneiden, in kaltem Wasser 5 Minuten wässern und gründlich trocken tupfen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "suesskartoffeln",
+          "form": "Stifte, gut getrocknet"
+        }
+      ]
+    },
+    {
+      "id": "wuerzen",
+      "phaseId": "vorbereiten",
+      "title": "Mit Öl und Gewürzen mischen",
+      "instruction": "Stifte mit Olivenöl, Paprikapulver, Salz, Pfeffer und gehacktem Rosmarin in einer Schüssel vermengen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "dünn überzogen"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "gleichmäßig verteilt"
+        }
+      ]
+    },
+    {
+      "id": "airfryer-garen",
+      "phaseId": "garen",
+      "title": "In der Heißluftfritteuse garen",
+      "instruction": "Stifte in den Korb der Heißluftfritteuse geben und bei 200 °C 15–18 Minuten garen. Nach der Hälfte der Zeit den Korb schütteln.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "airfryer"
+      ],
+      "equipmentState": "200 °C, Korb nach der Hälfte schütteln",
+      "alertText": "Süßkartoffelpommes sind goldbraun und knusprig."
+    },
+    {
+      "id": "salzen",
+      "phaseId": "fertig",
+      "title": "Salzen und servieren",
+      "instruction": "Pommes mit Salz bestreuen und sofort servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Süßkartoffelpommes heiß servieren."
+    }
+  ]
+}

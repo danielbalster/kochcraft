@@ -1,0 +1,325 @@
+{
+  "id": "ar-bamya-okra",
+  "title": "Bamya (Okra-Eintopf)",
+  "description": "Aromatischer Okra-Eintopf mit Tomaten, Knoblauch, Koriander und Kreuzkümmel – vegan und in einer halben Stunde auf dem Tisch.",
+  "images": [
+    "media/recipes/ar-bamya-okra.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Eintopf",
+    "Orient",
+    "Vegan"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "okra",
+      "catalogId": "okra",
+      "name": "Okra",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Korianderblatt",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Limette"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 12,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 42,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Okra waschen und trocken tupfen, Zwiebeln, Knoblauch und Tomaten schneiden.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "okra",
+        "zwiebel",
+        "knoblauch",
+        "tomaten"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Zwiebeln und Gewürze anbraten",
+      "instruction": "Olivenöl im Topf erhitzen. Zwiebeln und Knoblauch 4 Minuten glasig dünsten, Paprikapulver und Kreuzkümmel kurz mitrösten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "glasig"
+        },
+        {
+          "id": "knoblauch",
+          "form": "angedünstet"
+        }
+      ]
+    },
+    {
+      "id": "okra-und-tomaten",
+      "phaseId": "kochen",
+      "title": "Okra und Tomaten dazugeben",
+      "instruction": "Okra in Stücke schneiden, Tomaten würfeln und mit passierten Tomaten und Gemüsebrühe in den Topf geben. Mit Salz und Pfeffer würzen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "okra",
+          "form": "in Stücken"
+        },
+        {
+          "id": "tomaten",
+          "form": "gewürfelt"
+        }
+      ]
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "kochen",
+      "title": "Sanft schmoren",
+      "instruction": "Zugedeckt bei mittlerer Hitze 25–30 Minuten schmoren, bis die Okra weich ist, gelegentlich umrühren.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "okra",
+          "form": "weich geschmort"
+        }
+      ],
+      "alertText": "Bamya ist weich. Mit Zitrone und Koriander abschmecken."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Zitronensaft abschmecken, mit gehacktem Koriander bestreuen und heiß servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "zitruspresse",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "korianderblatt",
+          "form": "gehackt"
+        },
+        {
+          "id": "zitrone",
+          "form": "Saft, optional"
+        }
+      ],
+      "alertText": "Fertig! Bamya heiß servieren."
+    }
+  ]
+}

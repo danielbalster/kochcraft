@@ -87,3 +87,11 @@ Status: Accepted
 Decision: Add a `Blitzschnell` category with microwave broccoli as its first recipe, add `Mikrowelle` and `Mikrowellengeeignetes Gefäß mit Deckel` to the equipment catalog, add an `Auflauf` Food Compiler with noodle/potato bases, sauce, cheese, vegetable and protein slots, and fill the remaining German and French culinary-training standards with recipes and classic base sauces.
 
 Consequences: The catalog gains a quick microwave entry point and a configurable casserole compiler while German and French sections cover core training dishes; equipment seed version advances so editor databases merge the microwave entries.
+
+## D-012: Extended world, German, Arabic, Asian and base recipe repertoire
+
+Status: Accepted
+
+Decision: Add the missing requested dishes and techniques as German, world, Arabic, Indian, Asian, British, Southeast Asian, everyday and base recipes. Add the `Muffinform` equipment entry for Gemüsemuffins and keep existing duplicates unchanged.
+
+Consequences: The catalog covers the requested recipes and variations while preserving the vegetarian and fish or meat balance in every regional category; every new recipe has an incrementally generated pixel-art preview.

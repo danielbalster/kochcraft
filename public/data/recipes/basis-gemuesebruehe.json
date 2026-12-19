@@ -1,0 +1,282 @@
+{
+  "id": "basis-gemuesebruehe",
+  "title": "Gemüsebrühe",
+  "description": "Kräftige Gemüsebrühe aus Möhren, Lauch, Sellerie, Zwiebeln und Kräutern – die Grundlage für Suppen, Saucen, Risotto und Eintöpfe.",
+  "images": [
+    "media/recipes/basis-gemuesebruehe.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lauch",
+      "catalogId": "lauch",
+      "name": "Lauch",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Knollensellerie",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfefferkörner",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 1.5,
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 10,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 40,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse schneiden",
+      "instruction": "Möhren, Sellerie, Zwiebel, Lauch und Knoblauch grob schneiden. Petersilienstiele und Kräuter bereitlegen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "moehren",
+          "form": "grob geschnitten"
+        },
+        {
+          "id": "lauch",
+          "form": "in Ringen"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-anroesten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse anrösten",
+      "instruction": "Olivenöl im Topf erhitzen und das Gemüse 4 Minuten kräftig anrösten, damit die Brühe mehr Aroma bekommt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "angeröstet"
+        },
+        {
+          "id": "sellerie",
+          "form": "angeröstet"
+        }
+      ]
+    },
+    {
+      "id": "bruehe-kochen",
+      "phaseId": "kochen",
+      "title": "Brühe kochen",
+      "instruction": "Wasser angießen, Lorbeer und Pfefferkörner dazugeben und 30 Minuten sanft simmern lassen.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "wasser",
+          "form": "aufgekocht"
+        }
+      ],
+      "alertText": "Brühe ist kräftig gekocht. Jetzt abseihen."
+    },
+    {
+      "id": "abseihen",
+      "phaseId": "fertig",
+      "title": "Abseihen und abschmecken",
+      "instruction": "Brühe durch ein Sieb gießen, mit Salz abschmecken und nach Bedarf sofort verwenden oder abkühlen lassen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "petersilie",
+          "form": "mitgekocht"
+        }
+      ],
+      "alertText": "Fertig! Gemüsebrühe ist abgeseiht und verwendbar."
+    }
+  ]
+}

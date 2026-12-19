@@ -1,0 +1,305 @@
+{
+  "id": "de-kartoffelsalat-essig-oel",
+  "title": "Kartoffelsalat mit Essig-Öl-Dressing",
+  "description": "Klassischer Kartoffelsalat mit klarer Essig-Öl-Vinaigrette, Gurke und Zwiebel – ohne Mayonnaise und angenehm frisch.",
+  "images": [
+    "media/recipes/de-kartoffelsalat-essig-oel.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Salat",
+    "Beilage",
+    "Klassiker"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Apfelessig",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Rapsöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "alternatives": [
+        "Olivenöl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "catalogId": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 20,
+      "durationMinutes": 5
+    },
+    {
+      "id": "ziehen",
+      "name": "Ziehen lassen",
+      "startMinute": 25,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln waschen, Gurke und Zwiebel bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "kartoffeln",
+        "gurke",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln kochen",
+      "instruction": "Kartoffeln mit Schale in Salzwasser etwa 20 Minuten kochen, abgießen und pellen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gekocht, gepellt"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln und Gurke schneiden",
+      "instruction": "Warme Kartoffeln in dünne Scheiben schneiden. Gurke und Zwiebel fein würfeln bzw. in dünne Streifen schneiden.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "gurke",
+          "form": "in Scheiben"
+        },
+        {
+          "id": "zwiebel",
+          "form": "in Streifen"
+        }
+      ]
+    },
+    {
+      "id": "dressing-anruehren",
+      "phaseId": "dressing",
+      "title": "Essig-Öl-Dressing anrühren",
+      "instruction": "Essig, Öl, Senf, Gemüsebrühe, Zucker, Salz und Pfeffer in einer Schüssel verrühren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "essig",
+          "form": "Dressing"
+        },
+        {
+          "id": "oel",
+          "form": "Dressing"
+        }
+      ]
+    },
+    {
+      "id": "mischen",
+      "phaseId": "ziehen",
+      "title": "Kartoffeln mischen und ziehen lassen",
+      "instruction": "Warme Kartoffelscheiben mit Gurke und Zwiebel in das Dressing geben und vorsichtig mischen. Zugedeckt 15 Minuten durchziehen lassen, mit Schnittlauch bestreuen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "mit Dressing vermengt"
+        },
+        {
+          "id": "schnittlauch",
+          "form": "geschnitten"
+        }
+      ],
+      "alertText": "Fertig! Kartoffelsalat mit Essig-Öl abschmecken und servieren."
+    }
+  ]
+}

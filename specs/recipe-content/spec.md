@@ -102,3 +102,13 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - Missing French culinary-training standards are added: Omelette aux fines herbes, Soufflé au fromage, Pommes frites, Crème caramel, Gougère, Piperade, Pot-au-feu, Blanquette de veau, Bouillabaisse and Cassoulet, plus the classic sauces Velouté, Espagnole and Béarnaise as base recipes.
 - The German and French categories retain their vegetarian and fish or meat balance after the additions.
 - Every new recipe ships with a pixel-art preview image generated incrementally with the `pixel-previews` script.
+
+### Extended everyday, world and base repertoire
+
+- The German section adds Wurzelgemüse-Eintopf, Struwen, Kartoffelsalat variations with Essig-Öl and Mayonnaise, Braunkohl mit Pinkel and Kartoffelomelett.
+- The world classics add Hirtensalat, Hünkar Beğendi (vegetarisch), Ćevapčići and vegetarian Ćevapčići, Pulled Pork, Spanish Tortilla de patatas, Chili con Carne, Chili sin Carne and Süßkartoffelpommes from the air fryer.
+- The Arabic section adds Dolma with minced meat and Bamya okra stew; the Indian section adds Süßkartoffel-Kichererbsen-Curry; the Asian section adds Reisblatt-Frühlingsrollen from the air fryer and Glasnudel- und Algensalat; the British section adds a classic Shepherd's Pie; the Southeast Asian section adds Bun Cha.
+- Everyday recipes add Gemüsemuffins and Gemüse-Bratlinge.
+- Base recipes add Garam Masala, Gemüsebrühe and a guide to roasting sesame and pine nuts.
+- The equipment catalog adds `Muffinform` with a hygiene note; every new recipe has an incrementally generated pixel-art preview.
+- Recipes already covered in the catalog (Frikadellen/Buletten/Köfte, Falafel, Sauerteig, Chicken Teriyaki, Ramen, Miso-Suppe, Pho, Tom Kha, Pad Thai, Sellerieschnitzel, Flammkuchen, Kartoffelpüree and the vegetarian Shepherd's Pie) stay unchanged.

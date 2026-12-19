@@ -85,3 +85,12 @@ Acceptance criteria:
 - German standards such as Bratkartoffeln, Kartoffelklöße, Sauerkraut, Schweinebraten, Rindergulasch and Frikadellen are available.
 - French standards such as Omelette aux fines herbes, Soufflé au fromage, Pot-au-feu, Blanquette de veau, Bouillabaisse and Cassoulet are available, alongside Velouté, Espagnole and Béarnaise base sauces.
 - Every new recipe has a generated pixel-art preview image.
+
+## US-10: Cook extended everyday, world and base repertoire
+
+As a home cook, I want the remaining requested German, world, Arabic, Indian, Asian, British, Southeast Asian, everyday and base recipes so that I can find dishes from Wurzelgemüse-Eintopf to Bun Cha and Garam Masala in the catalog.
+
+Acceptance criteria:
+- Wurzelgemüse-Eintopf, Hirtensalat, Gemüsemuffins, Dolma, Hünkar Beğendi, Bamya, Süßkartoffel-Kichererbsen-Curry, Gemüse-Bratlinge, Ćevapčići (meat and vegetarian), Pulled Pork, Chili con/sin Carne, Struwen, Kartoffelsalat Essig-Öl/Mayonnaise, Braunkohl mit Pinkel, Kartoffelomelett, Tortilla de patatas, classic Shepherd's Pie, Bun Cha, Reisblatt-Frühlingsrollen, Süßkartoffelpommes, Glasnudel- und Algensalat and the base recipes Garam Masala, Gemüsebrühe and Sesam/Pinienkerne rösten are available.
+- Every new recipe has a generated pixel-art preview image.
+- Existing duplicates such as Frikadellen/Köfte, Falafel, Sauerteig, Ramen, Miso-Suppe, Pho, Tom Kha, Pad Thai, Sellerieschnitzel, Flammkuchen and Kartoffelpüree remain in the catalog.

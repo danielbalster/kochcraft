@@ -209,6 +209,12 @@
       "name": "Mikrowellengeeignetes Gefäß mit Deckel",
       "category": "Kochen",
       "hygiene": "Vor dem Befüllen sauber und trocken verwenden; Deckel und Gefäß nach Gebrauch gründlich abwaschen, damit sich Speisereste und Feuchtigkeit nicht festsetzen."
+    },
+    {
+      "id": "muffinform",
+      "name": "Muffinform",
+      "category": "Backen",
+      "hygiene": "Nach dem Backen Reste entfernen, Formen mit heißem Wasser und Spülmittel reinigen und vollständig trocknen lassen; beschichtete Formen nicht mit scharfen Gegenständen abkratzen."
     }
   ],
   "hygieneRules": [

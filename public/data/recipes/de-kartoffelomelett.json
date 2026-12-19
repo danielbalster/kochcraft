@@ -1,0 +1,297 @@
+{
+  "id": "de-kartoffelomelett",
+  "title": "Kartoffelomelett",
+  "description": "Sättigendes Kartoffelomelett mit goldbraun gebratenen Kartoffelscheiben, Zwiebeln und frischen Kräutern.",
+  "images": [
+    "media/recipes/de-kartoffelomelett.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Eier",
+    "Pfanne"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "catalogId": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 20,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 35,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und waschen, Zwiebeln und Kräuter bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kartoffeln",
+        "zwiebel",
+        "schnittlauch",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln vorkochen",
+      "instruction": "Kartoffeln in Salzwasser etwa 15 Minuten vorkochen, abgießen und abkühlen lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "vorgekocht"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln-braten",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln und Zwiebeln braten",
+      "instruction": "Kartoffeln in Scheiben schneiden, Zwiebeln würfeln. Butter in der Pfanne erhitzen und Kartoffeln mit Zwiebeln 8 Minuten goldbraun braten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "goldbraun"
+        },
+        {
+          "id": "zwiebel",
+          "form": "weich"
+        }
+      ]
+    },
+    {
+      "id": "eimasse-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Eier verquirlen",
+      "instruction": "Eier mit Salz, Pfeffer, Muskat und gehackten Kräutern in einer Schüssel verquirlen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "verquirlt"
+        },
+        {
+          "id": "schnittlauch",
+          "form": "gehackt"
+        }
+      ]
+    },
+    {
+      "id": "omelett-stocken",
+      "phaseId": "braten",
+      "title": "Omelett stocken lassen",
+      "instruction": "Eimasse über die Kartoffeln gießen, Pfanne abdecken und bei mittlerer Hitze 8–10 Minuten stocken lassen, bis das Omelett fest ist.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze, abgedeckt",
+      "alertText": "Omelett ist gestockt. Jetzt vorsichtig wenden oder falten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Falten und servieren",
+      "instruction": "Omelett vorsichtig falten oder in Stücke schneiden und mit Petersilie bestreut heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        }
+      ],
+      "alertText": "Fertig! Kartoffelomelett heiß servieren."
+    }
+  ]
+}

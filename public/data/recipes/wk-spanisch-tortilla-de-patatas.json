@@ -1,0 +1,266 @@
+{
+  "id": "wk-spanisch-tortilla-de-patatas",
+  "title": "Spanische Tortilla (Tortilla de patatas)",
+  "description": "Klassische spanische Kartoffeltortilla mit Eiern, Kartoffeln und Zwiebeln – langsam in Olivenöl gegart und saftig in der Mitte.",
+  "images": [
+    "media/recipes/wk-spanisch-tortilla-de-patatas.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Spanisch",
+    "Eier"
+  ],
+  "totalMinutes": 60,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Kartoffeln garen",
+      "startMinute": 15,
+      "durationMinutes": 25
+    },
+    {
+      "id": "stocken",
+      "name": "Tortilla stocken",
+      "startMinute": 40,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und Zwiebeln bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln und Zwiebeln schneiden",
+      "instruction": "Kartoffeln in dünne Scheiben, Zwiebeln in feine Ringe schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "in dünnen Scheiben"
+        },
+        {
+          "id": "zwiebel",
+          "form": "in Ringen"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln-konfieren",
+      "phaseId": "garen",
+      "title": "Kartoffeln sanft in Öl garen",
+      "instruction": "Olivenöl in einer Pfanne erhitzen. Kartoffeln und Zwiebeln bei mittlerer Hitze 25 Minuten langsam weich garen, ohne dass sie bräunen. Anschließend abtropfen lassen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "sieb"
+      ],
+      "equipmentState": "mittlere Hitze, nicht bräunen",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Garbad"
+        }
+      ],
+      "alertText": "Kartoffeln sind weich. Jetzt mit den Eiern mischen."
+    },
+    {
+      "id": "eier-mischen",
+      "phaseId": "stocken",
+      "title": "Eier unterheben",
+      "instruction": "Eier in einer Schüssel verquirlen, salzen und pfeffern. Kartoffeln und Zwiebeln unterheben und 10 Minuten durchziehen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "verquirlt"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "untergehoben"
+        }
+      ]
+    },
+    {
+      "id": "tortilla-stocken",
+      "phaseId": "stocken",
+      "title": "Tortilla braten und wenden",
+      "instruction": "Masse in die heiße Pfanne geben und bei mittlerer Hitze 6–8 Minuten stocken lassen. Mit einem Teller wenden und die andere Seite 4 Minuten fertig braten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "alertText": "Tortilla ist innen noch saftig. Kurz ruhen lassen."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "stocken",
+      "title": "Ruhen lassen und servieren",
+      "instruction": "Tortilla 5 Minuten ruhen lassen, in Stücke schneiden und nach Belieben mit Petersilie bestreut warm oder kalt servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt, optional"
+        }
+      ],
+      "alertText": "Fertig! Spanische Tortilla servieren."
+    }
+  ]
+}

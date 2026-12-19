@@ -1,0 +1,289 @@
+{
+  "id": "wk-balkan-chevapcici",
+  "title": "Ćevapčići",
+  "description": "Balkan-Klassiker aus würzigem Hackfleisch: längliche Röllchen, gegrillt oder in der Pfanne gebraten, mit Zwiebeln und Ajvar serviert.",
+  "images": [
+    "media/recipes/wk-balkan-chevapcici.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Balkan",
+    "Grill"
+  ],
+  "totalMinutes": 65,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Hackfleisch (Rind und Lamm)",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mineralwasser",
+      "name": "Mineralwasser",
+      "mandatory": false,
+      "amount": 50,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel-zum-servieren",
+      "catalogId": "zwiebel-rot",
+      "name": "Zwiebeln zum Servieren",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "ruhen",
+      "name": "Ruhen lassen",
+      "startMinute": 20,
+      "durationMinutes": 30
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 50,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebel und Knoblauch fein hacken.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "zwiebel",
+        "knoblauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "masse-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Fleischmasse mischen",
+      "instruction": "Hackfleisch mit Zwiebel, Knoblauch, Paprikapulver, Salz, Pfeffer, Backpulver und Mineralwasser kräftig verkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Fleischmasse"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gehackt"
+        }
+      ]
+    },
+    {
+      "id": "masse-ruhen",
+      "phaseId": "ruhen",
+      "title": "Masse durchziehen lassen",
+      "instruction": "Masse zugedeckt 30 Minuten kühl ruhen lassen, damit sie sich gut formen lässt.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "alertText": "Masse ist durchgezogen. Jetzt Ćevapčići formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "vorbereiten",
+      "title": "Ćevapčići formen",
+      "instruction": "Mit feuchten Händen etwa zwölf fingerdicke Röllchen formen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "zu Röllchen geformt"
+        }
+      ]
+    },
+    {
+      "id": "braten",
+      "phaseId": "braten",
+      "title": "Ćevapčići braten",
+      "instruction": "Öl in der Pfanne erhitzen und die Röllchen rundum goldbraun und durchgegart braten. Alternativ auf der Plancha-Grillplatte grillen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha-Grillplatte erhitzen und die Röllchen rundum etwa 10 Minuten goldbraun und durchgegart grillen.",
+          "durationMinutes": 10,
+          "equipmentState": "Plancha: mittlere bis hohe Hitze"
+        }
+      },
+      "alertText": "Ćevapčići sind goldbraun und durchgegart."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "braten",
+      "title": "Mit Zwiebeln servieren",
+      "instruction": "Ćevapčići mit fein geschnittenen roten Zwiebeln und nach Belieben Ajvar servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel-zum-servieren",
+          "form": "in Streifen"
+        }
+      ],
+      "alertText": "Fertig! Ćevapčići heiß servieren."
+    }
+  ]
+}

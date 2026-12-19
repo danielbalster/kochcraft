@@ -37,3 +37,6 @@
 - [x] Add the Auflauf Food Compiler with noodle/potato bases, sauce, cheese, vegetable and protein slots and presets.
 - [x] Add missing German and French culinary-training standards and the classic base sauces Velouté, Espagnole and Béarnaise.
 - [x] Generate pixel-art preview images incrementally for all new recipes and verify tests, type check and build.
+- [x] Add German, world, Arabic, Indian, Asian, British, Southeast Asian, everyday and base recipes from the requested repertoire while keeping existing duplicates unchanged.
+- [x] Add Muffinform equipment with a hygiene note and generate pixel-art previews incrementally for every new recipe.
+- [x] Verify tests, type check and build after the extended recipe additions.

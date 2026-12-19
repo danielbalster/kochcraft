@@ -1,0 +1,430 @@
+{
+  "id": "uk-shepherds-pie",
+  "title": "Shepherd's Pie",
+  "description": "Klassischer Shepherd's Pie mit Lammhackfleisch, Erbsen, Möhren und cremigem Kartoffelpüree – goldbraun überbacken im Ofen.",
+  "images": [
+    "media/recipes/uk-shepherds-pie.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Ofen",
+    "Klassiker"
+  ],
+  "totalMinutes": 80,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Lammhackfleisch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "note": "mehligkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "erbsen",
+      "catalogId": "erbsen-tiefkuehl",
+      "name": "Erbsen",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rosmarin",
+      "catalogId": "rosmarin-frisch",
+      "name": "Rosmarin",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zweig",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fuellung",
+      "name": "Füllung",
+      "startMinute": 20,
+      "durationMinutes": 25
+    },
+    {
+      "id": "puerree",
+      "name": "Kartoffelpüree",
+      "startMinute": 20,
+      "durationMinutes": 20,
+      "concurrent": true
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 45,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 70,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen, Zwiebeln, Möhren und Kräuter bereitstellen.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "kartoffeln",
+        "zwiebel",
+        "moehren",
+        "thymian",
+        "rosmarin"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "ofen-vorheizen",
+      "title": "Backofen vorheizen",
+      "description": "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln kochen",
+      "instruction": "Kartoffeln in Salzwasser etwa 20 Minuten weich kochen, abgießen und ausdampfen lassen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "weich gekocht"
+        }
+      ]
+    },
+    {
+      "id": "fuellung-anbraten",
+      "phaseId": "fuellung",
+      "title": "Hackfleisch und Gemüse anbraten",
+      "instruction": "Olivenöl in einer Pfanne erhitzen. Hackfleisch krümelig anbraten, Zwiebeln und Möhren dazugeben und 5 Minuten mitbraten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "angebraten"
+        },
+        {
+          "id": "moehren",
+          "form": "weich"
+        }
+      ]
+    },
+    {
+      "id": "fuellung-schmoren",
+      "phaseId": "fuellung",
+      "title": "Füllung schmoren",
+      "instruction": "Passierte Tomaten und Gemüsebrühe angießen, Thymian, Rosmarin, Salz und Pfeffer dazugeben. 10 Minuten einkochen lassen, dann Erbsen unterheben.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "erbsen",
+          "form": "untergehoben"
+        },
+        {
+          "id": "bruehe",
+          "form": "eingekocht"
+        }
+      ]
+    },
+    {
+      "id": "puerree-machen",
+      "phaseId": "puerree",
+      "title": "Kartoffelpüree zubereiten",
+      "instruction": "Kartoffeln durch die Kartoffelpresse drücken, Butter und Milch unterrühren und mit Salz, Pfeffer und Muskat abschmecken.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "kartoffelpresse",
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "eingearbeitet"
+        },
+        {
+          "id": "milch",
+          "form": "eingearbeitet"
+        }
+      ]
+    },
+    {
+      "id": "schichten",
+      "phaseId": "backen",
+      "title": "In der Form schichten",
+      "instruction": "Füllung in eine Auflaufform geben und mit Kartoffelpüree bedecken. Oberfläche mit einer Gabel leicht aufrauen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backblech",
+        "kartoffelpresse"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Püreehaube"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Shepherd's Pie überbacken",
+      "instruction": "Im vorgeheizten Ofen bei 200 °C Ober-/Unterhitze etwa 25 Minuten backen, bis die Oberfläche goldbraun ist.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "alertText": "Shepherd's Pie ist goldbraun. Kurz ruhen lassen."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Ruhen lassen und servieren",
+      "instruction": "Shepherd's Pie 10 Minuten ruhen lassen und in Portionen servieren.",
+      "durationMinutes": 10,
+      "alertText": "Fertig! Shepherd's Pie heiß servieren."
+    }
+  ]
+}

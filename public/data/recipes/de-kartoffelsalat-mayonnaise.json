@@ -1,0 +1,332 @@
+{
+  "id": "de-kartoffelsalat-mayonnaise",
+  "title": "Kartoffelsalat mit Mayonnaise",
+  "description": "Cremiger Kartoffelsalat mit Mayonnaise, Senf, Gewürzgurke und Ei – die herzhafte Variante für Grillabende und Feiertage.",
+  "images": [
+    "media/recipes/de-kartoffelsalat-mayonnaise.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Salat",
+    "Beilage",
+    "Mayonnaise"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Vegane Mayonnaise (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurke",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "alternatives": [
+        "Salatgurke"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "erbsen",
+      "catalogId": "erbsen-tiefkuehl",
+      "name": "Erbsen",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne oder Joghurt",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "catalogId": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "mischen",
+      "name": "Mischen",
+      "startMinute": 25,
+      "durationMinutes": 10
+    },
+    {
+      "id": "ziehen",
+      "name": "Ziehen lassen",
+      "startMinute": 35,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln, Eier und Gemüse bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "kartoffeln",
+        "gurke",
+        "zwiebel",
+        "eier"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln kochen",
+      "instruction": "Kartoffeln mit Schale in Salzwasser etwa 20 Minuten kochen, abgießen, pellen und abkühlen lassen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gekocht, gepellt"
+        }
+      ]
+    },
+    {
+      "id": "zutaten-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten schneiden",
+      "instruction": "Kartoffeln in Würfel oder Scheiben schneiden. Gurken, Zwiebel und Schnittlauch klein schneiden. Eier nach Belieben hart kochen und würfeln.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "gurke",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        }
+      ]
+    },
+    {
+      "id": "dressing-mischen",
+      "phaseId": "mischen",
+      "title": "Mayonnaise-Dressing mischen",
+      "instruction": "Mayonnaise, Senf, Essig, Sahne, Salz und Pfeffer in einer Schüssel glatt rühren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mayonnaise",
+          "form": "Dressing"
+        },
+        {
+          "id": "senf",
+          "form": "Dressing"
+        }
+      ]
+    },
+    {
+      "id": "salat-mischen",
+      "phaseId": "mischen",
+      "title": "Kartoffelsalat mischen",
+      "instruction": "Kartoffeln, Gurken, Zwiebel und Erbsen unter das Dressing heben und alles vorsichtig vermischen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "mit Dressing vermengt"
+        }
+      ]
+    },
+    {
+      "id": "ziehen",
+      "phaseId": "ziehen",
+      "title": "Kurz durchziehen lassen",
+      "instruction": "Kartoffelsalat zugedeckt 10 Minuten kühl stellen, nochmals abschmecken und mit Schnittlauch bestreuen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "schnittlauch",
+          "form": "geschnitten"
+        }
+      ],
+      "alertText": "Fertig! Kartoffelsalat mit Mayonnaise gut gekühlt servieren."
+    }
+  ]
+}

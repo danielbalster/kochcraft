@@ -1,0 +1,345 @@
+{
+  "id": "de-wurzelgemuese-eintopf",
+  "title": "Wurzelgemüse-Eintopf",
+  "description": "Herzhafter Wurzelgemüse-Eintopf mit Pastinaken, Steckrübe, Möhren, Sellerie und Kartoffeln – wärmend für kalte Tage.",
+  "images": [
+    "media/recipes/de-wurzelgemuese-eintopf.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Eintopf",
+    "Winter",
+    "Gemüse"
+  ],
+  "totalMinutes": 50,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pastinaken",
+      "catalogId": "pastinake",
+      "name": "Pastinaken",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "steckruebe",
+      "catalogId": "steckruebe",
+      "name": "Steckrübe",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Knollensellerie",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 45,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Wurzelgemüse und Kartoffeln schälen, waschen und in gleichmäßige Stücke schneiden.",
+      "durationMinutes": 12,
+      "ingredientIds": [
+        "kartoffeln",
+        "moehren",
+        "pastinaken",
+        "steckruebe",
+        "sellerie"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse schneiden",
+      "instruction": "Möhren, Pastinaken, Steckrübe, Sellerie und Kartoffeln in etwa 2 cm große Würfel schneiden. Zwiebeln und Knoblauch fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "moehren",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "pastinaken",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "steckruebe",
+          "form": "gewürfelt"
+        }
+      ]
+    },
+    {
+      "id": "zwiebeln-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Zwiebeln anschwitzen",
+      "instruction": "Butter im Topf schmelzen und Zwiebeln sowie Knoblauch 3 Minuten glasig anschwitzen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "glasig"
+        }
+      ]
+    },
+    {
+      "id": "eintopf-garen",
+      "phaseId": "garen",
+      "title": "Wurzelgemüse garen",
+      "instruction": "Alle Wurzelgemüse und Kartoffeln dazugeben, kurz mitrösten und mit Gemüsebrühe aufgießen. Lorbeer und Thymian hinzufügen und zugedeckt 28 Minuten garen, bis alles weich ist.",
+      "durationMinutes": 28,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "weich gegart"
+        },
+        {
+          "id": "bruehe",
+          "form": "eingegossen"
+        }
+      ],
+      "alertText": "Gemüse ist weich. Eintopf abschmecken."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Lorbeer und Thymianzweige entfernen, Eintopf mit Salz und Pfeffer abschmecken, mit gehackter Petersilie bestreuen und heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        },
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Wurzelgemüse-Eintopf heiß servieren."
+    }
+  ]
+}

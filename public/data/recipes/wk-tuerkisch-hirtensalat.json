@@ -1,0 +1,273 @@
+{
+  "id": "wk-tuerkisch-hirtensalat",
+  "title": "Hirtensalat (Çoban Salatası)",
+  "description": "Türkischer Hirtensalat mit Tomaten, Gurke, Paprika, roter Zwiebel, Petersilie und Olivenöl – frisch und sommerlich.",
+  "images": [
+    "media/recipes/wk-tuerkisch-hirtensalat.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "spring",
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Salat",
+    "Türkisch",
+    "Sommer"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurken",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Grüne Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze",
+      "mandatory": false,
+      "amount": 0.25,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Limette"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sumach",
+      "catalogId": "sumach",
+      "name": "Sumach",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "feta",
+      "catalogId": "feta-schaf",
+      "name": "Feta",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Veganer Feta (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 12,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse klein schneiden",
+      "instruction": "Tomaten, Gurken und Paprika in kleine Würfel oder Stücke schneiden. Zwiebel und Petersilie fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "gurke",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "paprika",
+          "form": "gewürfelt"
+        }
+      ]
+    },
+    {
+      "id": "dressing-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Zitronen-Olivenöl-Dressing anrühren",
+      "instruction": "Zitronensaft mit Olivenöl, Salz, Pfeffer und Sumach verrühren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Saft"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Dressing"
+        }
+      ]
+    },
+    {
+      "id": "salat-mischen",
+      "phaseId": "anrichten",
+      "title": "Salat mischen und anrichten",
+      "instruction": "Gemüse mit Dressing vermengen, Petersilie und Minze unterheben und nach Belieben mit zerbröseltem Feta bestreuen. Sofort servieren.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        },
+        {
+          "id": "feta",
+          "form": "zerbröselt, optional"
+        }
+      ],
+      "alertText": "Fertig! Hirtensalat frisch servieren."
+    }
+  ]
+}

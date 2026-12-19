@@ -1,0 +1,298 @@
+{
+  "id": "wk-balkan-chevapcici-veg",
+  "title": "Vegetarische Ćevapčići",
+  "description": "Vegetarische Variante des Balkan-Klassikers aus pflanzlichem Hack, Haferflocken und würzigen Gewürzen – außen knusprig, innen saftig.",
+  "images": [
+    "media/recipes/wk-balkan-chevapcici-veg.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Balkan",
+    "Vegan"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hack",
+      "name": "Pflanzliches Hack",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Seitan (vegan)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "haferflocken",
+      "catalogId": "haferflocken",
+      "name": "Haferflocken",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "ruhen",
+      "name": "Ruhen lassen",
+      "startMinute": 18,
+      "durationMinutes": 12
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 30,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebel, Knoblauch und Petersilie fein hacken.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "zwiebel",
+        "knoblauch",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "masse-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Masse mischen",
+      "instruction": "Pflanzliches Hack mit Haferflocken, Zwiebel, Knoblauch, Paprikapulver, Kreuzkümmel, Sojasauce, Petersilie, Salz und Pfeffer zu einer formbaren Masse kneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hack",
+          "form": "Masse"
+        },
+        {
+          "id": "haferflocken",
+          "form": "gebunden"
+        }
+      ]
+    },
+    {
+      "id": "ruhen",
+      "phaseId": "ruhen",
+      "title": "Masse ruhen lassen",
+      "instruction": "Masse 12 Minuten stehen lassen, damit die Haferflocken Flüssigkeit aufnehmen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "schuessel"
+      ]
+    },
+    {
+      "id": "formen",
+      "phaseId": "vorbereiten",
+      "title": "Röllchen formen",
+      "instruction": "Mit feuchten Händen zwölf fingerdicke Röllchen formen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hack",
+          "form": "zu Röllchen geformt"
+        }
+      ]
+    },
+    {
+      "id": "braten",
+      "phaseId": "braten",
+      "title": "Röllchen goldbraun braten",
+      "instruction": "Öl in der Pfanne erhitzen und die Röllchen rundherum goldbraun braten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha-Grillplatte erhitzen und die Röllchen rundherum etwa 10 Minuten goldbraun grillen.",
+          "durationMinutes": 10,
+          "equipmentState": "Plancha: mittlere bis hohe Hitze"
+        }
+      },
+      "alertText": "Vegetarische Ćevapčići sind goldbraun."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "braten",
+      "title": "Servieren",
+      "instruction": "Mit Zwiebelringen und Salat servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Vegetarische Ćevapčići heiß servieren."
+    }
+  ]
+}

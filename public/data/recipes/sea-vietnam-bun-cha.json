@@ -1,0 +1,467 @@
+{
+  "id": "sea-vietnam-bun-cha",
+  "title": "Bun Cha",
+  "description": "Vietnamesischer Klassiker mit Reisnudeln, gegrilltem Schweinefleisch, frischen Kräutern und einer säuerlich-süßen Dip-Brühe.",
+  "images": [
+    "media/recipes/sea-vietnam-bun-cha.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Vietnamesisch",
+    "Sommer"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reisnudeln",
+      "catalogId": "reisnudeln",
+      "name": "Reisnudeln",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schweinehackfleisch",
+      "name": "Schweinehackfleisch",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "schweinebauch",
+      "name": "Schweinebauch",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitronengras",
+      "catalogId": "zitronengras",
+      "name": "Zitronengras",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Reisessig",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Zitrone"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "karotte",
+      "catalogId": "moehre",
+      "name": "Karotte",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salat",
+      "catalogId": "kopfsalat",
+      "name": "Kopfsalat",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Korianderblatt",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "marinieren",
+      "name": "Marinieren",
+      "startMinute": 20,
+      "durationMinutes": 10
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 30,
+      "durationMinutes": 12
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 42,
+      "durationMinutes": 13
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Gemüse und Kräuter waschen, Knoblauch, Ingwer und Zitronengras bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "zitronengras"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinade-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Marinade mischen",
+      "instruction": "Knoblauch, Ingwer, Zitronengras fein hacken und mit 2 EL Sojasauce, 1 EL Zucker, Salz und Pfeffer verrühren. Schweinehack und Schweinebauch in Scheiben einlegen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schweinehackfleisch",
+          "form": "mariniert"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Marinade"
+        }
+      ]
+    },
+    {
+      "id": "marinieren",
+      "phaseId": "marinieren",
+      "title": "Fleisch marinieren",
+      "instruction": "Fleischzugedeckt 10 Minuten marinieren lassen, währenddessen die Beilagen vorbereiten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ]
+    },
+    {
+      "id": "nudeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Reisnudeln garen",
+      "instruction": "Reisnudeln nach Packungsangabe 5–7 Minuten kochen, abgießen, kalt abschrecken und abtropfen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "reisnudeln",
+          "form": "gegart"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse und Kräuter vorbereiten",
+      "instruction": "Karotte und Gurke in feine Stifte schneiden. Salat in Streifen, Minze und Koriander grob hacken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "karotte",
+          "form": "in Stiften"
+        },
+        {
+          "id": "minze",
+          "form": "gehackt"
+        }
+      ]
+    },
+    {
+      "id": "dip-bruehe",
+      "phaseId": "vorbereiten",
+      "title": "Dip-Brühe anrühren",
+      "instruction": "Restliche Sojasauce, Reisessig, restlichen Zucker, Limettensaft und 150 ml warmes Wasser verrühren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "essig",
+          "form": "Brühe"
+        },
+        {
+          "id": "limette",
+          "form": "Saft"
+        }
+      ]
+    },
+    {
+      "id": "fleisch-braten",
+      "phaseId": "braten",
+      "title": "Fleisch knusprig braten",
+      "instruction": "Öl in einer Pfanne erhitzen und das marinierte Fleisch portionsweise 5–6 Minuten kräftig braten, bis es gut gebräunt und durchgegart ist.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "hohe Hitze",
+      "ingredients": [
+        {
+          "id": "schweinebauch",
+          "form": "knusprig gebraten"
+        },
+        {
+          "id": "schweinehackfleisch",
+          "form": "gebraten"
+        }
+      ],
+      "alertText": "Fleisch ist kräftig gebräunt und durchgegart."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "anrichten",
+      "title": "Bun Cha anrichten",
+      "instruction": "Reisnudeln in Schalen geben, Salat, Karotte, Gurke und Kräuter darauf verteilen. Fleisch dazulegen und die lauwarme Dip-Brühe darüber oder separat servieren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "salat",
+          "form": "Streifen"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "gehackt, optional"
+        }
+      ],
+      "alertText": "Fertig! Bun Cha frisch servieren."
+    }
+  ]
+}

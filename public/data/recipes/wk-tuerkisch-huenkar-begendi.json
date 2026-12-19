@@ -1,0 +1,427 @@
+{
+  "id": "wk-tuerkisch-huenkar-begendi",
+  "title": "Hünkar Beğendi (vegetarisch)",
+  "description": "Türkischer Klassiker: cremiges Auberginenpüree mit Béchamel und Käse, getoppt mit aromatischem Kichererbsen-Tomaten-Gemüse.",
+  "images": [
+    "media/recipes/wk-tuerkisch-huenkar-begendi.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Türkisch",
+    "Aubergine"
+  ],
+  "totalMinutes": 70,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "auberginen",
+      "catalogId": "aubergine",
+      "name": "Auberginen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "note": "abgetropft",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Reibekäse",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzlicher Reibekäse (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "auberginen",
+      "name": "Auberginen",
+      "startMinute": 0,
+      "durationMinutes": 35
+    },
+    {
+      "id": "topping",
+      "name": "Kichererbsen-Topping",
+      "startMinute": 35,
+      "durationMinutes": 20
+    },
+    {
+      "id": "puerieren",
+      "name": "Püree",
+      "startMinute": 35,
+      "durationMinutes": 25,
+      "concurrent": true
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 60,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Auberginen waschen, Gemüse putzen und bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "auberginen",
+        "kichererbsen",
+        "tomaten",
+        "paprika",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "ofen-vorheizen",
+      "title": "Backofen vorheizen",
+      "description": "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "auberginen-roesten",
+      "phaseId": "auberginen",
+      "title": "Auberginen rösten",
+      "instruction": "Auberginen längs halbieren, mit Olivenöl bestreichen und mit der Schnittfläche nach unten auf das Blech legen. Bei 200 °C etwa 30 Minuten backen, bis das Fruchtfleisch weich ist.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "auberginen",
+          "form": "weich geröstet"
+        }
+      ],
+      "alertText": "Auberginen sind weich. Fruchtfleisch herauslösen."
+    },
+    {
+      "id": "gemuese-anbraten",
+      "phaseId": "topping",
+      "title": "Kichererbsen-Topping anbraten",
+      "instruction": "Zwiebeln und Knoblauch in Olivenöl anschwitzen. Paprika und Tomaten dazugeben, 5 Minuten braten, dann Kichererbsen, Paprikapulver und Kreuzkümmel unterheben.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kichererbsen",
+          "form": "mit Gemüse gebraten"
+        },
+        {
+          "id": "tomaten",
+          "form": "zerfallen"
+        }
+      ]
+    },
+    {
+      "id": "topping-schmoren",
+      "phaseId": "topping",
+      "title": "Topping schmoren",
+      "instruction": "Mit Salz, Pfeffer und etwas Wasser 10 Minuten schmoren, bis das Gemüse sämig ist. Nach Belieben mit Zitronensaft abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Saft, optional"
+        }
+      ]
+    },
+    {
+      "id": "puerree-kochen",
+      "phaseId": "puerieren",
+      "title": "Auberginenpüree zubereiten",
+      "instruction": "Butter im Topf schmelzen, Mehl einrühren und die Milch unter Rühren angießen. Auberginenfruchtfleisch dazugeben, 5 Minuten köcheln lassen und mit dem Stabmixer glatt pürieren. Käse unterrühren und mit Salz und Pfeffer würzen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "stabmixer"
+      ],
+      "ingredients": [
+        {
+          "id": "auberginen",
+          "form": "püriert"
+        },
+        {
+          "id": "milch",
+          "form": "eingerührt"
+        },
+        {
+          "id": "kaese",
+          "form": "geschmolzen"
+        }
+      ]
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Püree mit Topping anrichten",
+      "instruction": "Auberginenpüree auf Teller verteilen, das Kichererbsen-Topping in die Mitte geben und mit Petersilie bestreut servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        }
+      ],
+      "alertText": "Fertig! Hünkar Beğendi warm servieren."
+    }
+  ]
+}

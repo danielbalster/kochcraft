@@ -1,0 +1,319 @@
+{
+  "id": "de-struwen",
+  "title": "Struwen",
+  "description": "Westfälische Struwen aus lockerem Hefeteig, in heißem Fett goldbraun gebacken und mit Zimtzucker bestreut – traditionell an Karfreitag.",
+  "images": [
+    "media/recipes/de-struwen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Süß",
+    "Karfreitag",
+    "Gebäck"
+  ],
+  "totalMinutes": 90,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "hefe",
+      "catalogId": "hefe",
+      "name": "Hefe",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Würfel",
+      "note": "ca. 21 g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rosinen",
+      "name": "Rosinen",
+      "mandatory": false,
+      "amount": 80,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Öl oder Butterschmalz zum Ausbacken",
+      "mandatory": true,
+      "note": "ca. 500 ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker-zimt",
+      "catalogId": "zucker",
+      "name": "Zucker zum Bestreuen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "gehen",
+      "name": "Gehen lassen",
+      "startMinute": 15,
+      "durationMinutes": 60
+    },
+    {
+      "id": "backen",
+      "name": "Ausbacken",
+      "startMinute": 75,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten bereitstellen",
+      "description": "Mehl abwiegen, Butter schmelzen und alle Zutaten bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "mehl",
+        "milch",
+        "hefe",
+        "eier",
+        "butter"
+      ],
+      "equipmentIds": [
+        "waage",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "hefe-ansetzen",
+      "phaseId": "teig",
+      "title": "Hefe ansetzen",
+      "instruction": "Milch lauwarm erwärmen, Hefe mit etwas Zucker hineinbröseln und 5 Minuten quellen lassen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "milch",
+          "form": "lauwarm"
+        },
+        {
+          "id": "hefe",
+          "form": "aufgelöst"
+        }
+      ]
+    },
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Hefeteig kneten",
+      "instruction": "Mehl, Eier, restlichen Zucker, Salz, geschmolzene Butter und die Hefemilch zu einem glatten, weichen Teig kneten. Rosinen unterkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Teig"
+        },
+        {
+          "id": "eier",
+          "form": "eingearbeitet"
+        }
+      ]
+    },
+    {
+      "id": "teig-gehen",
+      "phaseId": "gehen",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt an einem warmen Ort etwa 60 Minuten gehen lassen, bis sich das Volumen deutlich vergrößert hat.",
+      "durationMinutes": 60,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "alertText": "Der Teig ist aufgegangen. Jetzt das Fett erhitzen."
+    },
+    {
+      "id": "struwen-ausbacken",
+      "phaseId": "backen",
+      "title": "Struwen ausbacken",
+      "instruction": "Öl in einer Pfanne auf etwa 170 °C erhitzen. Mit einem Esslöffel Teigportionen hineinsetzen und von beiden Seiten goldbraun backen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schuessel",
+        "schoepfer"
+      ],
+      "equipmentState": "ca. 170 °C",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Ausbackfett"
+        }
+      ],
+      "alertText": "Struwen sind goldbraun. Auf Küchenpapier abtropfen lassen."
+    },
+    {
+      "id": "bestreuen",
+      "phaseId": "backen",
+      "title": "Mit Zimtzucker bestreuen",
+      "instruction": "Struwen kurz abtropfen lassen, mit Zucker und Zimt bestreuen und warm servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "zimt",
+          "form": "mit Zucker gemischt"
+        },
+        {
+          "id": "zucker-zimt",
+          "form": "zum Bestreuen"
+        }
+      ],
+      "alertText": "Fertig! Struwen warm servieren."
+    }
+  ]
+}

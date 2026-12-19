@@ -24,6 +24,8 @@ Approval: pending user approval
 - An `Auflauf` Food Compiler configures noodle or potato bases, five sauces, six cheeses, ten vegetables and protein options with presets and guidance.
 - German and French culinary-training standards are complemented by Bratkartoffeln, Kartoffelklöße, Sauerkraut, Gurkensalat, Apfelkuchen, Käsekuchen, Schweinebraten, Rindergulasch, Frikadellen, Omelette aux fines herbes, Soufflé au fromage, Pommes frites, Crème caramel, Gougère, Piperade, Pot-au-feu, Blanquette de veau, Bouillabaisse, Cassoulet and the classic sauces Velouté, Espagnole and Béarnaise.
 - All new recipes have incrementally generated pixel-art preview images.
+- Extended repertoire adds Wurzelgemüse-Eintopf, Struwen, Kartoffelsalat Essig-Öl and Mayonnaise, Braunkohl mit Pinkel, Kartoffelomelett, Hirtensalat, Hünkar Beğendi, Ćevapčići (meat and vegetarian), Pulled Pork, Tortilla de patatas, Chili con/sin Carne, Süßkartoffelpommes, Dolma, Bamya, Süßkartoffel-Kichererbsen-Curry, Reisblatt-Frühlingsrollen, Glasnudel- und Algensalat, classic Shepherd's Pie, Bun Cha, Gemüsemuffins, Gemüse-Bratlinge, Garam Masala, Gemüsebrühe and a guide for roasting sesame and pine nuts.
+- Equipment catalog includes `Muffinform`; all regional categories retain their vegetarian and fish or meat balance.
 
 ## Open Questions
 

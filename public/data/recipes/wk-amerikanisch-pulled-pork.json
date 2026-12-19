@@ -1,0 +1,346 @@
+{
+  "id": "wk-amerikanisch-pulled-pork",
+  "title": "Pulled Pork",
+  "description": "Zart geschmortes Pulled Pork aus dem Ofen mit rauchig-süßer BBQ-Sauce – perfekt für Burger und Sandwiches.",
+  "images": [
+    "media/recipes/wk-amerikanisch-pulled-pork.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Ofen",
+    "Amerikanisch"
+  ],
+  "totalMinutes": 210,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "schweineschulter",
+      "name": "Schweineschulter",
+      "mandatory": true,
+      "amount": 1.5,
+      "unit": "kg",
+      "note": "oder Nacken",
+      "alternatives": [
+        "Seitan (vegan)",
+        "Tempeh (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver-suess",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Apfelessig",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "honig",
+      "catalogId": "honig",
+      "name": "Honig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "brauner-zucker",
+      "catalogId": "zucker",
+      "name": "Brauner Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 30,
+      "durationMinutes": 180
+    }
+  ],
+  "preparation": [
+    {
+      "id": "ofen-vorheizen",
+      "title": "Backofen vorheizen",
+      "description": "Backofen auf 150 °C Ober-/Unterhitze vorheizen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Schweineschulter trocken tupfen und Zwiebeln sowie Knoblauch bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "schweineschulter",
+        "zwiebel",
+        "knoblauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "rub-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Rub mischen und Fleisch würzen",
+      "instruction": "Paprikapulver, Kreuzkümmel, braunen Zucker, Salz und Pfeffer mischen und das Fleisch rundum großzügig damit einreiben.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "schweineschulter",
+          "form": "mit Rub eingerieben"
+        }
+      ]
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Im Ofen schmoren",
+      "instruction": "Zwiebeln und Knoblauch auf das Blech geben, Fleisch darauflegen, mit etwas Wasser angießen und abgedeckt bei 150 °C etwa 3 Stunden schmoren, bis sich das Fleisch leicht zerpflücken lässt.",
+      "durationMinutes": 180,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "150 °C Ober-/Unterhitze, abgedeckt",
+      "alertText": "Fleisch ist weich. Jetzt zerpflücken und Sauce zubereiten."
+    },
+    {
+      "id": "zerpfluecken",
+      "phaseId": "schmoren",
+      "title": "Fleisch zerpflücken",
+      "instruction": "Fleisch aus dem Ofen nehmen, kurz abkühlen lassen und mit zwei Gabeln in feine Fasern zerpflücken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "schweineschulter",
+          "form": "zerpflückt"
+        }
+      ]
+    },
+    {
+      "id": "bbq-sauce",
+      "phaseId": "schmoren",
+      "title": "BBQ-Sauce kochen",
+      "instruction": "Bratensaft mit passierten Tomaten, Essig, Senf und Honig in einem Topf verrühren und 5 Minuten einkochen lassen. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "passierte-tomaten",
+          "form": "Sauce"
+        },
+        {
+          "id": "essig",
+          "form": "Sauce"
+        },
+        {
+          "id": "honig",
+          "form": "Sauce"
+        }
+      ]
+    },
+    {
+      "id": "mischen",
+      "phaseId": "schmoren",
+      "title": "Pulled Pork mit Sauce mischen",
+      "instruction": "Zerpflücktes Fleisch mit der BBQ-Sauce vermengen und noch warm servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "schweineschulter",
+          "form": "mit BBQ-Sauce vermengt"
+        }
+      ],
+      "alertText": "Fertig! Pulled Pork warm servieren."
+    }
+  ]
+}

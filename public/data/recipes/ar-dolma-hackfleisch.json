@@ -1,0 +1,403 @@
+{
+  "id": "ar-dolma-hackfleisch",
+  "title": "Dolma (gefüllte Paprika und Auberginen)",
+  "description": "Dolma mit gewürztem Hackfleisch, Reis und Kräutern in Paprika, Auberginen und Zucchini – im Ofen in Tomatensauce gegart.",
+  "images": [
+    "media/recipes/ar-dolma-hackfleisch.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Ofen",
+    "Gefüllt"
+  ],
+  "totalMinutes": 85,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Paprika",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "auberginen",
+      "catalogId": "aubergine",
+      "name": "Auberginen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucchini",
+      "catalogId": "zucchini",
+      "name": "Zucchini",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "hackfleisch",
+      "name": "Hackfleisch (Lamm oder Rind)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis-rundkorn",
+      "name": "Rundkornreis",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze",
+      "mandatory": false,
+      "amount": 0.25,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": false,
+      "amount": 0.25,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 30,
+      "durationMinutes": 50
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 80,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "gemuese-aushoehen",
+      "title": "Gemüse aushöhlen",
+      "description": "Paprika, Auberginen und Zucchini waschen, längs halbieren und vorsichtig aushöhlen. Das Innere klein hacken und beiseitestellen.",
+      "durationMinutes": 20,
+      "ingredientIds": [
+        "paprika",
+        "auberginen",
+        "zucchini"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "ofen-vorheizen",
+      "title": "Backofen vorheizen",
+      "description": "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fuellung-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Füllung mischen",
+      "instruction": "Hackfleisch, Reis, fein gehackte Zwiebeln, Knoblauch, Petersilie, Minze, Paprikapulver, Kreuzkümmel, Zimt, Salz und Pfeffer gründlich vermischen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Füllung"
+        },
+        {
+          "id": "reis",
+          "form": "Füllung"
+        }
+      ]
+    },
+    {
+      "id": "fuellen",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse füllen",
+      "instruction": "Gemüse mit der Reis-Hackfleisch-Masse locker füllen und in eine Auflaufform setzen. Gehacktes Gemüseinnere um die gefüllten Gemüse verteilen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika",
+          "form": "gefüllt"
+        },
+        {
+          "id": "auberginen",
+          "form": "gefüllt"
+        }
+      ]
+    },
+    {
+      "id": "sauce-anrühren",
+      "phaseId": "vorbereiten",
+      "title": "Tomatensauce anrühren",
+      "instruction": "Passierte Tomaten mit Gemüsebrühe, Olivenöl, Salz und Pfeffer verrühren und über das Gemüse gießen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "passierte-tomaten",
+          "form": "Sauce"
+        },
+        {
+          "id": "bruehe",
+          "form": "Sauce"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Dolma backen",
+      "instruction": "Form abgedeckt mit Alufolie im vorgeheizten Ofen bei 200 °C 30 Minuten backen, Folie entfernen und weitere 20 Minuten goldbraun backen.",
+      "durationMinutes": 50,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "alertText": "Dolma ist gar und die Sauce leicht eingekocht."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Dolma kurz ruhen lassen, mit Sauce auf Tellern anrichten und nach Belieben mit Petersilie bestreuen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt, optional"
+        }
+      ],
+      "alertText": "Fertig! Dolma heiß servieren."
+    }
+  ]
+}

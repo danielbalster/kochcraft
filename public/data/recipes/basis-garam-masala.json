@@ -1,0 +1,230 @@
+{
+  "id": "basis-garam-masala",
+  "title": "Garam Masala",
+  "description": "Hausgemachte indische Gewürzmischung aus geröstetem Koriander, Kreuzkümmel, Kardamom, Nelken, Zimt und Pfeffer.",
+  "images": [
+    "media/recipes/basis-garam-masala.png"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "koriandersamen",
+      "catalogId": "koriandersamen",
+      "name": "Koriandersamen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Kardamomkapseln",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "nelken",
+      "catalogId": "nelken",
+      "name": "Nelken",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimtstange",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarze Pfefferkörner",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblätter",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "fenchelsamen",
+      "catalogId": "fenchelsamen",
+      "name": "Fenchelsamen",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": true
+    },
+    {
+      "id": "moerser",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "roesten",
+      "name": "Rösten",
+      "startMinute": 0,
+      "durationMinutes": 6
+    },
+    {
+      "id": "mahlen",
+      "name": "Mahlen",
+      "startMinute": 6,
+      "durationMinutes": 9
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gewuerze-roesten",
+      "phaseId": "roesten",
+      "title": "Gewürze trocken rösten",
+      "instruction": "Alle ganze Gewürze in einer Pfanne ohne Fett bei mittlerer Hitze 3–4 Minuten rösten, bis sie duften und leicht Farbe nehmen. Ständig schwenken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "koriandersamen",
+          "form": "geröstet"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "geröstet"
+        }
+      ],
+      "alertText": "Gewürze duften kräftig. Sofort aus der Pfanne nehmen und abkühlen lassen."
+    },
+    {
+      "id": "gewuerze-abkuehlen",
+      "phaseId": "roesten",
+      "title": "Gewürze abkühlen lassen",
+      "instruction": "Geröstete Gewürze auf einem Teller vollständig abkühlen lassen.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "pfanne"
+      ]
+    },
+    {
+      "id": "gewuerze-mahlen",
+      "phaseId": "mahlen",
+      "title": "Fein mahlen",
+      "instruction": "Abgekühlte Gewürze in der Gewürzmühle fein mahlen. Größere Stücke wie Lorbeer und Zimtstange vorher grob zerbrechen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "gewuerzmuehle",
+        "moerser"
+      ],
+      "ingredients": [
+        {
+          "id": "kardamom",
+          "form": "gemahlen"
+        },
+        {
+          "id": "zimt",
+          "form": "gemahlen"
+        }
+      ]
+    },
+    {
+      "id": "lagern",
+      "phaseId": "mahlen",
+      "title": "Luftdicht lagern",
+      "instruction": "Garam Masala in ein sauberes, luftdichtes Glas füllen und kühl und dunkel lagern.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "fenchelsamen",
+          "form": "optional, mitgemahlen"
+        }
+      ],
+      "alertText": "Garam Masala ist fertig. Luftdicht lagern und innerhalb einiger Monate verbrauchen."
+    }
+  ]
+}

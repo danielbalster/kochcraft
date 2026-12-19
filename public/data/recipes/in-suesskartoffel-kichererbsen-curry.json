@@ -1,0 +1,357 @@
+{
+  "id": "in-suesskartoffel-kichererbsen-curry",
+  "title": "Süßkartoffel-Kichererbsen-Curry",
+  "description": "Cremiges veganes Curry mit Süßkartoffeln, Kichererbsen, Kokosmilch und Spinat – würzig, sättigend und schnell gemacht.",
+  "images": [
+    "media/recipes/in-suesskartoffel-kichererbsen-curry.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Curry",
+    "Hauptgericht",
+    "Vegan"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "suesskartoffeln",
+      "catalogId": "suesskartoffel",
+      "name": "Süßkartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "note": "abgetropft, aus der Dose",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kokosmilch",
+      "catalogId": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "spinat",
+      "catalogId": "spinat",
+      "name": "Blattspinat",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriandersamen",
+      "catalogId": "koriandersamen",
+      "name": "Koriandersamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Korianderblatt",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "alternatives": [
+        "Limette"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 12,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 42,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Süßkartoffeln schälen und würfeln, Zwiebeln, Knoblauch, Ingwer und Tomaten bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "suesskartoffeln",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "tomaten"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gewuerze-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Gewürze und Aromaten anbraten",
+      "instruction": "Olivenöl im Topf erhitzen. Zwiebeln, Knoblauch und Ingwer 3 Minuten andünsten. Kurkuma, Kreuzkümmel, Koriandersamen und Paprikapulver zugeben und 1 Minute rösten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "angedünstet"
+        },
+        {
+          "id": "kurkuma",
+          "form": "kurz geröstet"
+        }
+      ]
+    },
+    {
+      "id": "curry-kochen",
+      "phaseId": "kochen",
+      "title": "Süßkartoffeln und Kichererbsen garen",
+      "instruction": "Süßkartoffeln und Tomaten dazugeben, kurz anbraten, dann Kokosmilch und 100 ml Wasser angießen. 20 Minuten zugedeckt köcheln lassen, bis die Süßkartoffeln weich sind.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "suesskartoffeln",
+          "form": "weich gekocht"
+        },
+        {
+          "id": "kokosmilch",
+          "form": "eingerührt"
+        }
+      ]
+    },
+    {
+      "id": "kichererbsen-und-spinat",
+      "phaseId": "kochen",
+      "title": "Kichererbsen und Spinat ergänzen",
+      "instruction": "Kichererbsen und Spinat unterheben und 5 Minuten weiterkochen, bis der Spinat zusammengefallen ist. Mit Salz und Zitronensaft abschmecken.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kichererbsen",
+          "form": "erwärmt"
+        },
+        {
+          "id": "spinat",
+          "form": "zusammengefallen"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Koriander servieren",
+      "instruction": "Curry mit gehacktem Koriander bestreuen und mit Reis servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "korianderblatt",
+          "form": "gehackt, optional"
+        }
+      ],
+      "alertText": "Fertig! Süßkartoffel-Kichererbsen-Curry heiß servieren."
+    }
+  ]
+}

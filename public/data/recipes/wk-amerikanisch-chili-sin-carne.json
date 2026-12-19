@@ -1,0 +1,388 @@
+{
+  "id": "wk-amerikanisch-chili-sin-carne",
+  "title": "Chili sin Carne",
+  "description": "Veganes Chili sin Carne mit Sojagranulat, Kidneybohnen, Kichererbsen, Mais und viel Paprika – genauso herzhaft wie das Original.",
+  "images": [
+    "media/recipes/wk-amerikanisch-chili-sin-carne.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Eintopf",
+    "Mexikanisch"
+  ],
+  "totalMinutes": 60,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sojagranulat",
+      "name": "Sojagranulat (trocken)",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "note": "mit Wasser oder Brühe eingeweicht",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)",
+        "Tofu (vegan)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kidneybohnen",
+      "name": "Kidneybohnen (Dose)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "note": "abgetropft",
+      "alternatives": [
+        "Schwarzaugenbohnen"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "note": "abgetropft",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mais",
+      "name": "Mais (Dose)",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Maiskolben"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilischote",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oregano",
+      "catalogId": "oregano",
+      "name": "Oregano",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Zitrone"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 20,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 55,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Sojagranulat in Brühe einweichen. Gemüse schneiden und Bohnen abtropfen lassen.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "sojagranulat",
+        "zwiebel",
+        "paprika",
+        "tomaten",
+        "kidneybohnen"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "sojagranulat-einweichen",
+      "phaseId": "vorbereiten",
+      "title": "Sojagranulat einweichen",
+      "instruction": "Sojagranulat mit 300 ml heißer Gemüsebrühe übergießen und 10 Minuten quellen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "sojagranulat",
+          "form": "eingeweicht"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse anbraten",
+      "instruction": "Olivenöl im Topf erhitzen. Zwiebeln, Knoblauch, Paprika und Chilischote 5 Minuten anbraten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "angeschwitzt"
+        },
+        {
+          "id": "paprika",
+          "form": "weich"
+        }
+      ]
+    },
+    {
+      "id": "chili-schmoren",
+      "phaseId": "schmoren",
+      "title": "Chili schmoren",
+      "instruction": "Sojagranulat, Tomaten, passierte Tomaten, restliche Brühe, Kidneybohnen und Kichererbsen dazugeben. Mit Paprikapulver, Kreuzkümmel und Oregano würzen und 30 Minuten schmoren.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "sojagranulat",
+          "form": "geschmort"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "mitgeschmort"
+        }
+      ],
+      "alertText": "Chili ist sämig geschmort. Mais unterheben und abschmecken."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mais unterheben, mit Salz, Pfeffer und Limettensaft abschmecken und heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Saft, optional"
+        }
+      ],
+      "alertText": "Fertig! Chili sin Carne heiß servieren."
+    }
+  ]
+}

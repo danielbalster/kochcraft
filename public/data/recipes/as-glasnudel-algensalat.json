@@ -1,0 +1,318 @@
+{
+  "id": "as-glasnudel-algensalat",
+  "title": "Glasnudel- und Algensalat",
+  "description": "Erfrischender asiatischer Salat aus Glasnudeln, Wakame-Algen, knackigem Gemüse und Sesam mit Soja-Ingwer-Dressing.",
+  "images": [
+    "media/recipes/as-glasnudel-algensalat.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Salat",
+    "Japanisch",
+    "Meal Prep"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "glasnudeln",
+      "catalogId": "glasnudeln",
+      "name": "Glasnudeln",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "wakame",
+      "name": "Wakame-Algen (getrocknet)",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Seetang-Mischung"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhre",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sesam",
+      "catalogId": "sesam",
+      "name": "Sesamsamen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Reisessig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Korianderblatt",
+      "mandatory": false,
+      "amount": 0.25,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "mischen",
+      "name": "Mischen",
+      "startMinute": 18,
+      "durationMinutes": 7
+    },
+    {
+      "id": "ziehen",
+      "name": "Ziehen lassen",
+      "startMinute": 25,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "algen-einweichen",
+      "phaseId": "vorbereiten",
+      "title": "Algen einweichen",
+      "instruction": "Wakame-Algen in kaltem Wasser 5 Minuten quellen lassen, abgießen und grob schneiden.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "schuessel",
+        "sieb",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "wakame",
+          "form": "eingeweicht"
+        }
+      ]
+    },
+    {
+      "id": "glasnudeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Glasnudeln garen",
+      "instruction": "Glasnudeln nach Packungsangabe 3 Minuten kochen, abgießen, kalt abschrecken und abtropfen lassen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "glasnudeln",
+          "form": "gegart, abgeschreckt"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse schneiden",
+      "instruction": "Gurke und Möhre in feine Streifen schneiden, Frühlingszwiebeln in Ringe schneiden.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "gurke",
+          "form": "in Streifen"
+        },
+        {
+          "id": "moehre",
+          "form": "in Streifen"
+        }
+      ]
+    },
+    {
+      "id": "dressing-mischen",
+      "phaseId": "mischen",
+      "title": "Soja-Ingwer-Dressing anrühren",
+      "instruction": "Sojasauce, Reisessig, fein geriebenen Ingwer, Zucker und Salz in einer Schüssel verrühren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "sojasauce",
+          "form": "Dressing"
+        },
+        {
+          "id": "essig",
+          "form": "Dressing"
+        }
+      ]
+    },
+    {
+      "id": "salat-mischen",
+      "phaseId": "ziehen",
+      "title": "Salat mischen und ziehen lassen",
+      "instruction": "Glasnudeln, Algen, Gemüse und Sesam mit dem Dressing vermengen und 5 Minuten durchziehen lassen. Mit Koriander bestreuen und servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "sesam",
+          "form": "untergemischt"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "gehackt, optional"
+        }
+      ],
+      "alertText": "Fertig! Glasnudel- und Algensalat frisch servieren."
+    }
+  ]
+}

@@ -82,3 +82,13 @@
 - Base sauces: `basis-sauce-veloute`, `basis-sauce-espagnole`, `basis-sauce-bearnaise`.
 - `tests/recipeContent.test.ts` excludes the quick category from the cuisine minimum-count rule and checks the Blitzschnell/microwave setup and the Auflauf compiler slots; `tests/foodCompiler.test.ts` expects eleven seed compilers.
 - All new PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+
+## Extended Everyday, World and Base Recipes
+
+- German additions: `de-wurzelgemuese-eintopf`, `de-struwen`, `de-kartoffelsalat-essig-oel`, `de-kartoffelsalat-mayonnaise`, `de-braunkohl-mit-pinkel`, `de-kartoffelomelett`.
+- World additions: `wk-tuerkisch-hirtensalat`, `wk-tuerkisch-huenkar-begendi`, `wk-balkan-chevapcici`, `wk-balkan-chevapcici-veg`, `wk-amerikanisch-pulled-pork`, `wk-spanisch-tortilla-de-patatas`, `wk-amerikanisch-chili-con-carne`, `wk-amerikanisch-chili-sin-carne`, `wk-suesskartoffelpommes`.
+- Other cuisine additions: `ar-dolma-hackfleisch`, `ar-bamya-okra`, `in-suesskartoffel-kichererbsen-curry`, `as-reisblatt-fruehlingsrollen`, `as-glasnudel-algensalat`, `uk-shepherds-pie`, `sea-vietnam-bun-cha`, `gemuese-muffins`, `gemuese-bratlinge`.
+- Base additions: `basis-garam-masala`, `basis-gemuesebruehe`, `basis-sesam-pinienkerne-roesten`.
+- `public/data/equipment.json` adds `muffinform` with a hygiene note; `public/data/editor/version.json` advances the seed version.
+- Air fryer recipes (`as-reisblatt-fruehlingsrollen`, `wk-suesskartoffelpommes`) declare `airfryer` as mandatory equipment.
+- All new recipes use pixel-art previews generated incrementally with `npm run pixel-previews -- --only <ids>`.

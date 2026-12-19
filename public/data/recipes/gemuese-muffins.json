@@ -1,0 +1,388 @@
+{
+  "id": "gemuese-muffins",
+  "title": "Gemüsemuffins",
+  "description": "Herzhafte Gemüsemuffins mit Möhren, Zucchini, Paprika und Käse – ideal für unterwegs, zum Brunch oder als Beilage.",
+  "images": [
+    "media/recipes/gemuese-muffins.png"
+  ],
+  "servings": 12,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weitere Rezepte",
+    "Vegetarisch",
+    "Backen",
+    "Snack",
+    "Gemüse"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "haferflocken",
+      "catalogId": "haferflocken",
+      "name": "Haferflocken",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Päckchen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Reibekäse",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzlicher Reibekäse (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucchini",
+      "catalogId": "zucchini",
+      "name": "Zucchini",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "muffinform",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 20,
+      "durationMinutes": 25
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Möhren und Zucchini schälen, Gemüse waschen und Muffinform einfetten oder mit Papierförmchen auslegen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "moehren",
+        "zucchini",
+        "paprika"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett",
+        "muffinform"
+      ]
+    },
+    {
+      "id": "ofen-vorheizen",
+      "title": "Backofen vorheizen",
+      "description": "Backofen auf 180 °C Ober-/Unterhitze vorheizen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-raspeln",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse fein reiben und schneiden",
+      "instruction": "Möhren und Zucchini fein raspeln, Paprika und Frühlingszwiebeln klein würfeln. Petersilie hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "moehren",
+          "form": "geraspelt"
+        },
+        {
+          "id": "zucchini",
+          "form": "geraspelt"
+        },
+        {
+          "id": "paprika",
+          "form": "gewürfelt"
+        }
+      ]
+    },
+    {
+      "id": "teig-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Teig mischen",
+      "instruction": "Mehl, Haferflocken, Backpulver, Salz, Pfeffer und Muskat in einer Schüssel mischen. Eier, Milch, Joghurt und Olivenöl verrühren und unter die trockenen Zutaten heben. Gemüse und Käse unterheben.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "Teig"
+        },
+        {
+          "id": "kaese",
+          "form": "untergehoben"
+        },
+        {
+          "id": "moehren",
+          "form": "untergehoben"
+        }
+      ]
+    },
+    {
+      "id": "fuellen",
+      "phaseId": "vorbereiten",
+      "title": "Muffinförmchen füllen",
+      "instruction": "Teig mit einem Löffel in die Muffinförmchen verteilen, bis sie etwa zu drei Vierteln gefüllt sind.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "muffinform"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Teig"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Gemüsemuffins backen",
+      "instruction": "Im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze etwa 25 Minuten backen, bis die Muffins goldbraun sind und ein Holzstäbchen sauber herauskommt.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "muffinform"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "alertText": "Gemüsemuffins sind golden. Kurz abkühlen lassen."
+    },
+    {
+      "id": "abkuehlen",
+      "phaseId": "backen",
+      "title": "Abkühlen lassen und servieren",
+      "instruction": "Muffins 5 Minuten in der Form abkühlen lassen, herauslösen und warm oder kalt servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "muffinform"
+      ],
+      "alertText": "Fertig! Gemüsemuffins servieren."
+    }
+  ]
+}

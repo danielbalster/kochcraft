@@ -1,0 +1,343 @@
+{
+  "id": "as-reisblatt-fruehlingsrollen",
+  "title": "Reisblatt-Frühlingsrollen aus der Heißluftfritteuse",
+  "description": "Knusprige Frühlingsrollen aus Reispapier mit Glasnudeln und Gemüse – unkompliziert gerollt und ohne Frittierfett in der Heißluftfritteuse gegart.",
+  "images": [
+    "media/recipes/as-reisblatt-fruehlingsrollen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Heißluftfritteuse",
+    "Snack",
+    "Frühlingsrollen"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reisblaetter",
+      "name": "Reisblätter",
+      "mandatory": true,
+      "amount": 12,
+      "unit": "Blätter",
+      "note": "Reispapier, rund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "glasnudeln",
+      "catalogId": "glasnudeln",
+      "name": "Glasnudeln",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chinakohl",
+      "catalogId": "chinakohl",
+      "name": "Chinakohl",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "champignons",
+      "catalogId": "champignon",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Pflanzenöl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl zum Bestreichen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": true
+    },
+    {
+      "id": "rollmatte",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "wickeln",
+      "name": "Wickeln",
+      "startMinute": 25,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Heißluftfritteuse",
+      "startMinute": 40,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Glasnudeln, Gemüse und Reispapier bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "glasnudeln",
+        "chinakohl",
+        "moehren",
+        "champignons"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "glasnudeln-einweichen",
+      "phaseId": "vorbereiten",
+      "title": "Glasnudeln einweichen",
+      "instruction": "Glasnudeln in warmem Wasser 5 Minuten einweichen, abgießen und mit der Schere oder dem Messer in kurze Stücke schneiden.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "schuessel",
+        "sieb",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "glasnudeln",
+          "form": "eingeweicht, geschnitten"
+        }
+      ]
+    },
+    {
+      "id": "fuellung-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüsefüllung anbraten",
+      "instruction": "Knoblauch und Ingwer in Sesamöl anbraten. Chinakohl, Möhren und Champignons dazugeben und 5 Minuten anbraten. Mit Sojasauce, Salz und Pfeffer abschmecken und abkühlen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "chinakohl",
+          "form": "weich gebraten"
+        },
+        {
+          "id": "moehren",
+          "form": "in feinen Streifen"
+        }
+      ]
+    },
+    {
+      "id": "rollen-wickeln",
+      "phaseId": "wickeln",
+      "title": "Frühlingsrollen wickeln",
+      "instruction": "Reisblätter einzeln kurz in warmes Wasser tauchen, auf die Rollmatte legen, Füllung daraufgeben, Seiten einschlagen und fest aufrollen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "rollmatte",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "reisblaetter",
+          "form": "eingeweicht"
+        }
+      ],
+      "nextHint": "Rollen dünn mit Öl bestreichen und in den Korb legen."
+    },
+    {
+      "id": "airfryer-garen",
+      "phaseId": "garen",
+      "title": "In der Heißluftfritteuse knusprig garen",
+      "instruction": "Rollen dünn mit Pflanzenöl bestreichen und in den Korb der Heißluftfritteuse legen. Bei 180 °C etwa 12 Minuten garen, nach der Hälfte wenden.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "airfryer"
+      ],
+      "equipmentState": "180 °C, nach der Hälfte wenden",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "dünn aufgestrichen"
+        }
+      ],
+      "alertText": "Frühlingsrollen sind goldbraun und knusprig."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "garen",
+      "title": "Servieren",
+      "instruction": "Frühlingsrollen heiß mit Sojasauce oder süß-scharfer Sauce servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "sojasauce",
+          "form": "zum Dippen"
+        }
+      ],
+      "alertText": "Fertig! Reisblatt-Frühlingsrollen heiß servieren."
+    }
+  ]
+}
