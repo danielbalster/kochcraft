@@ -28,7 +28,11 @@
       "alternatives": [
         "Tofu (vegan)",
         "Herzhaftes Pilzragout (vegetarisch)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "tomate",
@@ -36,7 +40,11 @@
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 300,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "feta",
@@ -47,7 +55,11 @@
       "unit": "g",
       "alternatives": [
         "veganer Feta"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -55,7 +67,11 @@
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -63,7 +79,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "paprika",
@@ -71,7 +91,11 @@
       "name": "Paprika",
       "mandatory": false,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -79,7 +103,11 @@
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "weisswein",
@@ -89,7 +117,11 @@
       "unit": "ml",
       "alternatives": [
         "Gemüsebrühe"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "oregano",
@@ -97,7 +129,11 @@
       "name": "Getrockneter Oregano",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -105,7 +141,11 @@
       "name": "Chiliflocken",
       "mandatory": false,
       "amount": 1,
-      "unit": "Prise"
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "petersilie",
@@ -113,19 +153,31 @@
       "name": "Petersilie",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

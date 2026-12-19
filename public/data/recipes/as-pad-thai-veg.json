@@ -25,7 +25,11 @@
       "name": "Reisnudeln",
       "mandatory": true,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tofu",
@@ -35,7 +39,11 @@
       "unit": "g",
       "alternatives": [
         "Tempeh"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ei",
@@ -46,14 +54,22 @@
       "unit": "Stk.",
       "alternatives": [
         "extra Tofu (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sojasprossen",
       "name": "Sojasprossen",
       "mandatory": true,
       "amount": 100,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "fruehlingszwiebel",
@@ -61,7 +77,11 @@
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -69,7 +89,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tamarinde",
@@ -79,7 +103,11 @@
       "unit": "EL",
       "alternatives": [
         "2 EL Limettensaft mit 1 EL braunem Zucker"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sojasauce",
@@ -87,7 +115,11 @@
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "palmzucker",
@@ -97,28 +129,44 @@
       "unit": "EL",
       "alternatives": [
         "Brauner Zucker"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "erdnuesse",
       "name": "Erdnüsse",
       "mandatory": true,
       "amount": 50,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "limette",
       "name": "Limette",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
       "name": "Öl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

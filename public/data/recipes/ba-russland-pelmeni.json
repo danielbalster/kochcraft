@@ -26,14 +26,22 @@
       "name": "Mehl",
       "mandatory": true,
       "amount": 300,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
       "name": "Warmes Wasser",
       "mandatory": true,
       "amount": 120,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ei",
@@ -41,7 +49,11 @@
       "name": "Ei",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "hack",
@@ -52,7 +64,11 @@
       "alternatives": [
         "Sojagranulat (vegan)",
         "Pilz-Tofu-Füllung (vegetarisch)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "zwiebel",
@@ -60,7 +76,11 @@
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -68,7 +88,11 @@
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 1,
-      "unit": "Zehe"
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "butter",
@@ -79,7 +103,11 @@
       "unit": "g",
       "alternatives": [
         "Pflanzenmargarine (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sauerrahm",
@@ -89,7 +117,11 @@
       "unit": "g",
       "alternatives": [
         "Sojacreme (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "dill",
@@ -97,19 +129,31 @@
       "name": "Dill",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

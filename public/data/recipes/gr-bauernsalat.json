@@ -26,14 +26,22 @@
       "name": "Reife Tomaten",
       "mandatory": true,
       "amount": 4,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "gurke",
       "name": "Salatgurke",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "paprika",
@@ -41,7 +49,11 @@
       "name": "Paprika",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -49,7 +61,11 @@
       "name": "Rote Zwiebel",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "feta",
@@ -60,22 +76,34 @@
       "unit": "g",
       "alternatives": [
         "veganer Feta"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oliven",
       "name": "Kalamata-Oliven",
       "mandatory": true,
       "amount": 80,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "dressing",
       "subRecipeId": "basis-dressing-griechisch",
       "name": "Griechisches Salatdressing",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": false
     }
   ],
   "equipment": [

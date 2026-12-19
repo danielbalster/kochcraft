@@ -28,7 +28,11 @@
       "name": "Couscous",
       "mandatory": true,
       "amount": 300,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kichererbsen",
@@ -36,7 +40,11 @@
       "name": "Kichererbsen (Konserve)",
       "mandatory": true,
       "amount": 240,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "moehren",
@@ -44,7 +52,11 @@
       "name": "Möhren",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pastinake",
@@ -52,7 +64,11 @@
       "name": "Pastinaken",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "steckruebe",
@@ -60,7 +76,11 @@
       "name": "Steckrübe",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kohlrabi",
@@ -68,7 +88,11 @@
       "name": "Kohlrabi",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kuerbis",
@@ -76,7 +100,11 @@
       "name": "Butternusskürbis",
       "mandatory": true,
       "amount": 400,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "fenchel",
@@ -84,7 +112,11 @@
       "name": "Fenchelknolle",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "rosenkohl",
@@ -92,7 +124,11 @@
       "name": "Rosenkohl",
       "mandatory": false,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -100,7 +136,11 @@
       "name": "Gelbe Zwiebeln",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -108,7 +148,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tomaten",
@@ -116,7 +160,11 @@
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 300,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "bruehe",
@@ -124,7 +172,11 @@
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 500,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ras-el-hanout",
@@ -132,7 +184,11 @@
       "name": "Ras el-Hanout",
       "mandatory": true,
       "amount": 2,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "datteln",
@@ -140,7 +196,11 @@
       "name": "Datteln",
       "mandatory": false,
       "amount": 50,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "olivenoel",
@@ -148,19 +208,31 @@
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 3,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

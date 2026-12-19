@@ -29,7 +29,11 @@
       "unit": "Dosen (je 400 g)",
       "alternatives": [
         "250 g getrocknet, eingeweicht"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tomate",
@@ -37,7 +41,11 @@
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 400,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -45,7 +53,11 @@
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -53,7 +65,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ingwer",
@@ -61,7 +77,11 @@
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 20,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -71,14 +91,22 @@
       "unit": "EL",
       "alternatives": [
         "Ghee"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "garam-masala",
       "name": "Garam Masala",
       "mandatory": true,
       "amount": 2,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kreuzkuemmel",
@@ -86,7 +114,11 @@
       "name": "Kreuzkümmel",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "korianderpulver",
@@ -94,7 +126,11 @@
       "name": "Korianderpulver",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kurkuma",
@@ -102,7 +138,11 @@
       "name": "Kurkuma",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -110,20 +150,32 @@
       "name": "Chilischote",
       "mandatory": false,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zitrone",
       "name": "Zitrone",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "koriander",
@@ -131,7 +183,11 @@
       "name": "Koriander",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

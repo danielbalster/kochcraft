@@ -28,7 +28,11 @@
       "unit": "Scheiben",
       "alternatives": [
         "Vollkornbrot"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kaese",
@@ -39,7 +43,11 @@
       "unit": "g",
       "alternatives": [
         "veganer Reibekäse"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "butter",
@@ -50,7 +58,11 @@
       "unit": "g",
       "alternatives": [
         "Margarine (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "mehl",
@@ -58,7 +70,11 @@
       "name": "Mehl",
       "mandatory": true,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "bier",
@@ -68,7 +84,11 @@
       "unit": "ml",
       "alternatives": [
         "Milch"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "senf",
@@ -76,7 +96,11 @@
       "name": "Senf",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "worcestersauce",
@@ -86,13 +110,21 @@
       "unit": "TL",
       "alternatives": [
         "Sojasauce (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "schnittlauch",
@@ -100,7 +132,11 @@
       "name": "Schnittlauch",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

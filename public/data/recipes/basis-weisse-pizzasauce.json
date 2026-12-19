@@ -21,26 +21,42 @@
       "name": "Crème fraîche",
       "mandatory": true,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zitrone",
       "name": "Zitronensaft",
       "mandatory": false,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

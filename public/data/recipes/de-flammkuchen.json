@@ -24,9 +24,13 @@
       "id": "teig",
       "subRecipeId": "basis-teig-flammkuchen",
       "name": "Teig",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "schmand",
@@ -36,7 +40,11 @@
       "unit": "g",
       "alternatives": [
         "Sojacreme (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "creme-fraiche",
@@ -46,7 +54,11 @@
       "unit": "g",
       "alternatives": [
         "Pflanzensahne (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -54,13 +66,21 @@
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 3,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "muskat",
@@ -68,7 +88,11 @@
       "name": "Muskatnuss",
       "mandatory": false,
       "amount": 1,
-      "unit": "Prise"
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "schnittlauch",
@@ -76,7 +100,11 @@
       "name": "Schnittlauch",
       "mandatory": false,
       "amount": 1,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

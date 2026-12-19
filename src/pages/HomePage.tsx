@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRightIcon, ClockIcon, QrCodeIcon, SearchIcon, UsersIcon } from '../components/Icons';
 import { RecipeCard } from '../components/RecipeCard';
+import { DietaryFilterBar } from '../components/DietaryFilterBar';
 import { INSTALL_QR_ASSET } from '../lib/install';
 import {
   assetUrl,
@@ -17,6 +18,8 @@ import {
   seasonLabel,
   seededShuffle,
 } from '../lib/recipes';
+import { filterRecipesByDiet } from '../lib/dietary';
+import { useDietaryFilters } from '../lib/useDietaryFilters';
 import { useRecipes } from '../lib/useRecipes';
 
 function activeCategoryFor(categoryId: string) {
@@ -28,6 +31,7 @@ const PAGE_SIZE = 12;
 
 export function HomePage() {
   const { recipes, loading, failed } = useRecipes();
+  const { activeFlags, hasActiveFilters } = useDietaryFilters();
   const [query, setQuery] = useState('');
   const [categoryId, setCategoryId] = useState('all');
   const [offset, setOffset] = useState(0);
@@ -36,34 +40,47 @@ export function HomePage() {
   const carouselRef = useRef<HTMLDivElement>(null);
   const today = useMemo(() => new Date(), []);
   const season = currentSeason(today);
-  const searchResults = useMemo(() => (recipes ? searchRecipes(recipes, query) : []), [recipes, query]);
+  const filteredRecipes = useMemo(
+    () => (recipes ? filterRecipesByDiet(recipes, activeFlags) : []),
+    [recipes, activeFlags],
+  );
+  const searchResults = useMemo(
+    () => (recipes ? searchRecipes(filteredRecipes, query) : []),
+    [recipes, filteredRecipes, query],
+  );
   const categoryCounts = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const recipe of recipes ?? []) {
+    for (const recipe of filteredRecipes) {
       const id = recipeCategory(recipe).id;
       counts.set(id, (counts.get(id) ?? 0) + 1);
     }
     return counts;
-  }, [recipes]);
+  }, [filteredRecipes]);
   const categoryResults = useMemo(
     () =>
       recipes
         ? categoryId === 'all'
-          ? recipes
-          : recipes.filter((recipe) => recipeCategory(recipe).id === categoryId)
+          ? filteredRecipes
+          : filteredRecipes.filter((recipe) => recipeCategory(recipe).id === categoryId)
         : [],
-    [recipes, categoryId],
+    [recipes, filteredRecipes, categoryId],
   );
   const activeCategory = activeCategoryFor(categoryId);
-  const daily = useMemo(() => (recipes ? pickDailySuggestion(recipes, today, offset) : null), [recipes, today, offset]);
-  const seasonalCount = useMemo(() => (recipes ? dailySuggestionRecipes(recipes, today).length : 0), [recipes, today]);
+  const daily = useMemo(
+    () => (recipes ? pickDailySuggestion(filteredRecipes, today, offset) : null),
+    [recipes, filteredRecipes, today, offset],
+  );
+  const seasonalCount = useMemo(
+    () => (recipes ? dailySuggestionRecipes(filteredRecipes, today).length : 0),
+    [recipes, filteredRecipes, today],
+  );
   const searching = query.trim().length > 0;
   const discoveryPicks = useMemo(() => {
     if (!recipes) return [];
-    return seededShuffle(recipes.filter((recipe) => !isBaseRecipe(recipe)), seed)
+    return seededShuffle(filteredRecipes.filter((recipe) => !isBaseRecipe(recipe)), seed)
       .filter((recipe) => recipe.id !== daily?.id)
       .slice(0, 10);
-  }, [recipes, seed, daily]);
+  }, [recipes, filteredRecipes, seed, daily]);
   const browseRecipes = useMemo(
     () => (searching ? searchResults : seededShuffle(categoryResults, seed)),
     [searching, searchResults, categoryResults, seed],
@@ -110,6 +127,8 @@ export function HomePage() {
           onChange={(event) => setQuery(event.target.value)}
         />
       </div>
+
+      <DietaryFilterBar />
 
       {loading ? <p className="status-note">Rezepte werden geladen ...</p> : null}
       {failed ? <p className="status-note">Die Rezepte konnten nicht geladen werden.</p> : null}
@@ -189,7 +208,7 @@ export function HomePage() {
               onClick={() => selectCategory('all')}
             >
               Alle Rezepte
-              <span className="category-chip-count">{recipes?.length ?? 0}</span>
+              <span className="category-chip-count">{filteredRecipes.length}</span>
             </button>
             {recipeCategories.map((category) => {
               const count = categoryCounts.get(category.id) ?? 0;
@@ -241,7 +260,11 @@ export function HomePage() {
               ) : null}
             </>
           ) : (
-            <p className="empty-note">Keine passenden Rezepte gefunden. Versuche einen anderen Suchbegriff.</p>
+            <p className="empty-note">
+              {hasActiveFilters
+                ? 'Keine passenden Rezepte für die aktiven Ernährungsfilter gefunden. Passe die Filter an oder setze sie zurück.'
+                : 'Keine passenden Rezepte gefunden. Versuche einen anderen Suchbegriff.'}
+            </p>
           )}
         </section>
       ) : null}

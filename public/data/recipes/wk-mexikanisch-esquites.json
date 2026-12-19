@@ -27,7 +27,11 @@
       "name": "Maiskolben",
       "mandatory": true,
       "amount": 4,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "butter",
@@ -35,14 +39,22 @@
       "name": "Butter",
       "mandatory": true,
       "amount": 20,
-      "unit": "g"
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "mayonnaise",
       "name": "Mayonnaise",
       "mandatory": true,
       "amount": 3,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "feta",
@@ -50,7 +62,11 @@
       "name": "Feta (Kuhmilch)",
       "mandatory": true,
       "amount": 80,
-      "unit": "g"
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -58,7 +74,11 @@
       "name": "Chilipulver",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "cayennepfeffer",
@@ -66,14 +86,22 @@
       "name": "Cayennepfeffer",
       "mandatory": true,
       "amount": 0.25,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "limette",
       "name": "Limette",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -81,7 +109,11 @@
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 1,
-      "unit": "Zehe"
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "koriander",
@@ -89,19 +121,31 @@
       "name": "Koriander",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

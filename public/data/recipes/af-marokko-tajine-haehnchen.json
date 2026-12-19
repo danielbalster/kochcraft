@@ -31,7 +31,11 @@
       "alternatives": [
         "Kichererbsen",
         "Aubergine"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "kuerbis",
@@ -39,7 +43,11 @@
       "name": "Hokkaido-Kürbis",
       "mandatory": true,
       "amount": 400,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kichererbsen",
@@ -47,7 +55,11 @@
       "name": "Kichererbsen (Konserve)",
       "mandatory": true,
       "amount": 240,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -55,7 +67,11 @@
       "name": "Gelbe Zwiebel",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -63,7 +79,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ingwer",
@@ -71,7 +91,11 @@
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 15,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kurkuma",
@@ -79,7 +103,11 @@
       "name": "Kurkuma",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ras-el-hanout",
@@ -87,7 +115,11 @@
       "name": "Ras el-Hanout",
       "mandatory": true,
       "amount": 2,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zimt",
@@ -95,7 +127,11 @@
       "name": "Zimt",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "safran",
@@ -103,21 +139,33 @@
       "name": "Safran",
       "mandatory": true,
       "amount": 1,
-      "unit": "Prise"
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zitrone",
       "name": "Zitrone",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oliven",
       "name": "Grüne Oliven",
       "mandatory": true,
       "amount": 80,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "koriander",
@@ -125,7 +173,11 @@
       "name": "Koriander",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "olivenoel",
@@ -133,19 +185,31 @@
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

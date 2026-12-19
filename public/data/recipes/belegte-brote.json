@@ -25,13 +25,21 @@
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [
@@ -341,7 +349,11 @@
                 "name": "Bauernbrot",
                 "amount": 4,
                 "unit": "Scheiben",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -355,7 +367,11 @@
                 "name": "Vollkornbrot",
                 "amount": 4,
                 "unit": "Scheiben",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -369,7 +385,11 @@
                 "name": "Baguette",
                 "amount": 0.5,
                 "unit": "Stk.",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -383,7 +403,11 @@
                 "name": "Toastbrot",
                 "amount": 4,
                 "unit": "Scheiben",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -397,7 +421,11 @@
                 "name": "Roggenbrot",
                 "mandatory": true,
                 "amount": 4,
-                "unit": "Scheiben"
+                "unit": "Scheiben",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -411,7 +439,11 @@
                 "name": "Ciabatta",
                 "mandatory": true,
                 "amount": 0.5,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -425,7 +457,11 @@
                 "name": "Pita-Brot",
                 "mandatory": true,
                 "amount": 2,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -451,7 +487,11 @@
                 "name": "Butter",
                 "amount": 30,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Rechtzeitig temperieren, damit sie sich dünn streichen lässt."
@@ -466,7 +506,11 @@
                 "name": "Frischkäse",
                 "amount": 100,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -480,7 +524,11 @@
                 "name": "Hummus",
                 "amount": 100,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -494,7 +542,11 @@
                 "name": "Kräuterquark",
                 "amount": 120,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -511,14 +563,22 @@
                 "unit": "Stk.",
                 "alternatives": [
                   "Guacamole"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "aufstrich-zitrone",
                 "name": "Zitrone",
                 "mandatory": true,
                 "amount": 0.5,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -535,7 +595,11 @@
                 "unit": "g",
                 "alternatives": [
                   "veganer Feta"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "aufstrich-joghurt",
@@ -545,7 +609,11 @@
                 "unit": "EL",
                 "alternatives": [
                   "Sojajoghurt (vegan)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -569,7 +637,11 @@
                 "name": "Gouda oder Bergkäse",
                 "amount": 80,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
               }
             ]
           },
@@ -587,7 +659,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Champignons (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ]
           },
@@ -605,7 +681,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Champignons (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ]
           },
@@ -619,7 +699,11 @@
                 "name": "Salatgurke",
                 "amount": 0.5,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -633,7 +717,11 @@
                 "name": "Tomaten",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -647,7 +735,11 @@
                 "name": "Radieschen",
                 "amount": 6,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -661,7 +753,11 @@
                 "name": "Eier",
                 "amount": 2,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "equipment": [
@@ -711,7 +807,11 @@
                 "name": "Avocado",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Mit etwas Zitrone beträufeln, damit die Avocado nicht braun wird."
@@ -730,7 +830,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Herzhaftes Pilzragout (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -747,7 +851,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Räuchertofu (vegan)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -761,7 +869,11 @@
                 "name": "Räuchertofu",
                 "mandatory": false,
                 "amount": 100,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -778,7 +890,11 @@
                 "unit": "Dose (150 g)",
                 "alternatives": [
                   "Kichererbsen (vegan)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -795,7 +911,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Tofu (vegan)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ]
           },
@@ -809,7 +929,11 @@
                 "name": "Rote Bete",
                 "mandatory": false,
                 "amount": 80,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -823,7 +947,11 @@
                 "name": "Rucola",
                 "mandatory": false,
                 "amount": 30,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -847,7 +975,11 @@
                 "name": "Schnittlauch",
                 "amount": 0.25,
                 "unit": "Bund",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -861,7 +993,11 @@
                 "name": "Kresse",
                 "amount": 0.5,
                 "unit": "Becher",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -875,7 +1011,11 @@
                 "name": "Senf",
                 "amount": 1,
                 "unit": "TL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -889,7 +1029,11 @@
                 "name": "Zitrone",
                 "amount": 0.5,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -903,7 +1047,11 @@
                 "name": "Chiliflocken",
                 "mandatory": false,
                 "amount": 1,
-                "unit": "Prise"
+                "unit": "Prise",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -917,7 +1065,11 @@
                 "name": "Basilikum",
                 "mandatory": false,
                 "amount": 0.5,
-                "unit": "Bund"
+                "unit": "Bund",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }

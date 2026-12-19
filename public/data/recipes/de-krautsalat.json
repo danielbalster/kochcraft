@@ -25,7 +25,11 @@
       "name": "Weißkohl",
       "mandatory": true,
       "amount": 600,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -33,15 +37,23 @@
       "name": "Zwiebel",
       "mandatory": false,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "dressing",
       "subRecipeId": "basis-dressing-krautsalat",
       "name": "Krautsalat-Dressing",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": false
     }
   ],
   "equipment": [

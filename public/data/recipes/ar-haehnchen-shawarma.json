@@ -30,7 +30,11 @@
       "alternatives": [
         "Tofu",
         "Blumenkohl"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "joghurt",
@@ -38,15 +42,23 @@
       "name": "Joghurt",
       "mandatory": true,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "marinade",
       "subRecipeId": "basis-marinade-shawarma",
       "name": "Shawarma-Marinade",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "eisbergsalat",
@@ -54,7 +66,11 @@
       "name": "Eisbergsalat",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Kopf"
+      "unit": "Kopf",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tomaten",
@@ -62,7 +78,11 @@
       "name": "Tomaten",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

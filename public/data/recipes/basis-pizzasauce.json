@@ -21,33 +21,53 @@
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 200,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oregano",
       "name": "Getrockneter Oregano",
       "mandatory": false,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": false,
       "amount": 1,
-      "unit": "Zehe"
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "olivenoel",
       "name": "Olivenöl",
       "mandatory": false,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

@@ -24,9 +24,13 @@
       "id": "teig",
       "subRecipeId": "basis-teig-naan",
       "name": "Naan-Teig",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "butter",
@@ -37,7 +41,11 @@
       "unit": "g",
       "alternatives": [
         "Pflanzenmargarine (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -45,7 +53,11 @@
       "name": "Knoblauchzehe",
       "mandatory": false,
       "amount": 1,
-      "unit": "Zehe"
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "koriander",
@@ -53,7 +65,11 @@
       "name": "Koriander",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

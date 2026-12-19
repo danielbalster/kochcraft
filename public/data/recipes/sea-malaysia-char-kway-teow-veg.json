@@ -27,7 +27,11 @@
       "name": "Reisbandnudeln",
       "mandatory": true,
       "amount": 250,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tofu",
@@ -35,7 +39,11 @@
       "name": "Tofu (fest)",
       "mandatory": true,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "spitzkohl",
@@ -43,14 +51,22 @@
       "name": "Spitzkohl",
       "mandatory": true,
       "amount": 250,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sojasprossen",
       "name": "Sojasprossen",
       "mandatory": true,
       "amount": 100,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "fruehlingszwiebel",
@@ -58,7 +74,11 @@
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 3,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -66,7 +86,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -74,7 +98,11 @@
       "name": "Chilischote",
       "mandatory": false,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sojasauce",
@@ -82,7 +110,11 @@
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 3,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kecap",
@@ -92,33 +124,53 @@
       "unit": "EL",
       "alternatives": [
         "2 TL Honig mit 1 TL Sojasauce"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "limette",
       "name": "Limette",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
       "name": "Öl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

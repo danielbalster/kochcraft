@@ -26,7 +26,11 @@
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 500,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "rote-bete",
@@ -36,21 +40,33 @@
       "unit": "g",
       "alternatives": [
         "Rote Bete aus dem Glas"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "erbsen",
       "name": "Erbsen",
       "mandatory": true,
       "amount": 100,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "gurke",
       "name": "Gewürzgurken",
       "mandatory": true,
       "amount": 3,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -58,7 +74,11 @@
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ei",
@@ -69,15 +89,23 @@
       "unit": "Stk.",
       "alternatives": [
         "extra Tofu (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "dressing",
       "subRecipeId": "basis-dressing-mayonnaise-senf",
       "name": "Mayonnaise-Senf-Dressing",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "dill",
@@ -85,7 +113,11 @@
       "name": "Dill",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

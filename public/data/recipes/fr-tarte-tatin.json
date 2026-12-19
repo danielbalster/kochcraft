@@ -29,7 +29,11 @@
       "unit": "kg",
       "alternatives": [
         "Birnen"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "butter",
@@ -40,7 +44,11 @@
       "unit": "g",
       "alternatives": [
         "Pflanzenmargarine (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -48,7 +56,11 @@
       "name": "Zucker",
       "mandatory": true,
       "amount": 150,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "blätterteig",
@@ -58,7 +70,11 @@
       "unit": "Rolle (275 g)",
       "alternatives": [
         "veganer Blätterteig"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zimt",
@@ -66,7 +82,11 @@
       "name": "Zimt",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "creme-fraiche",
@@ -76,7 +96,11 @@
       "unit": "g",
       "alternatives": [
         "Sojacreme (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

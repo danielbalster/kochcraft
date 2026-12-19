@@ -29,7 +29,11 @@
       "unit": "g",
       "alternatives": [
         "400 g Erbsen aus der Dose"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kartoffeln",
@@ -37,7 +41,11 @@
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 300,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "karotten",
@@ -45,7 +53,11 @@
       "name": "Karotten",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -53,21 +65,33 @@
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sellerie",
       "name": "Sellerie",
       "mandatory": false,
       "amount": 150,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
       "name": "Öl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "bruehe",
@@ -75,7 +99,11 @@
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 1.5,
-      "unit": "l"
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "majoran",
@@ -83,7 +111,11 @@
       "name": "Getrockneter Majoran",
       "mandatory": true,
       "amount": 2,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "edelsuess",
@@ -91,19 +123,31 @@
       "name": "Edelsüßes Paprikapulver",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "petersilie",
@@ -111,7 +155,11 @@
       "name": "Petersilie",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

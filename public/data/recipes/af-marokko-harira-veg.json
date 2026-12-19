@@ -27,7 +27,11 @@
       "name": "Grüne Linsen",
       "mandatory": true,
       "amount": 120,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kichererbsen",
@@ -35,7 +39,11 @@
       "name": "Kichererbsen (Konserve)",
       "mandatory": true,
       "amount": 240,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tomaten",
@@ -43,7 +51,11 @@
       "name": "Tomaten",
       "mandatory": true,
       "amount": 3,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "passierte-tomaten",
@@ -51,7 +63,11 @@
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 400,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -59,7 +75,11 @@
       "name": "Gelbe Zwiebel",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sellerie-stange",
@@ -67,7 +87,11 @@
       "name": "Staudensellerie",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stangen"
+      "unit": "Stangen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sellerie-knolle",
@@ -75,7 +99,11 @@
       "name": "Knollensellerie",
       "mandatory": true,
       "amount": 150,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "moehre",
@@ -83,7 +111,11 @@
       "name": "Möhre",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -91,7 +123,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ingwer",
@@ -99,7 +135,11 @@
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 10,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "koriander",
@@ -107,7 +147,11 @@
       "name": "Koriander",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "petersilie",
@@ -115,7 +159,11 @@
       "name": "Petersilie",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ras-el-hanout",
@@ -123,7 +171,11 @@
       "name": "Ras el-Hanout",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kurkuma",
@@ -131,7 +183,11 @@
       "name": "Kurkuma",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zimt",
@@ -139,7 +195,11 @@
       "name": "Zimt",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "bruehe",
@@ -147,7 +207,11 @@
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 800,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "olivenoel",
@@ -155,19 +219,31 @@
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

@@ -22,7 +22,11 @@
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 400,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kartoffeln",
@@ -33,14 +37,22 @@
       "unit": "g",
       "alternatives": [
         "Süßkartoffeln"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
       "name": "Lauwarmes Wasser",
       "mandatory": true,
       "amount": 200,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "hefe",
@@ -51,7 +63,11 @@
       "unit": "g",
       "alternatives": [
         "0,5 Päckchen Trockenhefe"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
@@ -59,7 +75,11 @@
       "name": "Salz",
       "mandatory": true,
       "amount": 10,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -67,7 +87,11 @@
       "name": "Olivenöl",
       "mandatory": false,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "rosmarin",
@@ -75,7 +99,11 @@
       "name": "Rosmarin",
       "mandatory": false,
       "amount": 2,
-      "unit": "Zweige"
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

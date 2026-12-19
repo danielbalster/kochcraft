@@ -28,7 +28,11 @@
       "unit": "Dose (400 g)",
       "alternatives": [
         "200 g getrocknete Bohnen, eingeweicht"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kartoffeln",
@@ -36,7 +40,11 @@
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 300,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucchini",
@@ -44,7 +52,11 @@
       "name": "Zucchini",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "karotten",
@@ -52,7 +64,11 @@
       "name": "Karotten",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tomate",
@@ -60,7 +76,11 @@
       "name": "Tomaten",
       "mandatory": true,
       "amount": 3,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -68,7 +88,11 @@
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -76,7 +100,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -84,7 +112,11 @@
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 6,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "bruehe",
@@ -92,7 +124,11 @@
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 1.5,
-      "unit": "l"
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "basilikum",
@@ -100,7 +136,11 @@
       "name": "Basilikum",
       "mandatory": true,
       "amount": 1,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "parmesan",
@@ -111,7 +151,11 @@
       "unit": "g",
       "alternatives": [
         "Hefeflocken (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "thymian",
@@ -119,19 +163,31 @@
       "name": "Thymian",
       "mandatory": false,
       "amount": 2,
-      "unit": "Zweige"
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

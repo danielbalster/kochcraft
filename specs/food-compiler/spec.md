@@ -52,6 +52,7 @@ Out of scope:
 - Applying a preset sets the selection of every slot mentioned by the preset.
 - The configurator shows the resulting ingredient count, mandatory equipment count and duration from the compiled recipe.
 - The base recipe steps remain the technique core; selected options add their contributions on top.
+- Active global dietary filters disable incompatible options and presets, drop incompatible stored selections with compatible-default fallback and mark disabled options in German.
 
 ### Compilation
 

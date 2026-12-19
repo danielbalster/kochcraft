@@ -24,9 +24,13 @@
       "id": "teig",
       "subRecipeId": "basis-teig-pizza-margherita",
       "name": "Pizzateig",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tomate",
@@ -34,7 +38,11 @@
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 200,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "mozzarella",
@@ -45,7 +53,11 @@
       "alternatives": [
         "Büffelmozzarella",
         "veganer Mozzarella"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -53,7 +65,11 @@
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "basilikum",
@@ -61,7 +77,11 @@
       "name": "Basilikum",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -69,7 +89,11 @@
       "name": "Zucker",
       "mandatory": false,
       "amount": 1,
-      "unit": "Prise"
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

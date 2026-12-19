@@ -25,13 +25,21 @@
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -39,7 +47,11 @@
       "name": "Olivenöl",
       "amount": 1,
       "unit": "EL",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [
@@ -397,7 +409,11 @@
                 "name": "Reis",
                 "amount": 200,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -411,7 +427,11 @@
                 "name": "Quinoa",
                 "amount": 180,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Vor dem Garen gründlich abspülen, damit die Bitterstoffe verschwinden."
@@ -426,7 +446,11 @@
                 "name": "Couscous",
                 "amount": 180,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -440,7 +464,11 @@
                 "name": "Bulgur",
                 "amount": 180,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -466,7 +494,11 @@
                 "name": "Kichererbsen",
                 "amount": 1,
                 "unit": "Dose (400 g)",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "equipment": [
@@ -512,7 +544,11 @@
                 "alternatives": [
                   "Tofu (vegan)",
                   "Tempeh (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ],
             "equipment": [
@@ -555,7 +591,11 @@
                 "name": "Tofu",
                 "amount": 300,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "equipment": [
@@ -603,7 +643,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Herzhaftes Pilzragout (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true
               }
             ],
             "equipment": [
@@ -648,7 +692,11 @@
                 "alternatives": [
                   "Sojagranulat (vegan)",
                   "Tempeh (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ],
             "equipment": [
@@ -694,7 +742,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Räuchertofu (vegan)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -711,7 +763,11 @@
                 "unit": "Stk.",
                 "alternatives": [
                   "Kichererbsen (vegan)"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -728,7 +784,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Erbsen"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -752,7 +812,11 @@
                 "name": "Tomaten",
                 "amount": 2,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -766,7 +830,11 @@
                 "name": "Gurke",
                 "amount": 0.5,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -780,7 +848,11 @@
                 "name": "Karotten",
                 "amount": 2,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -794,7 +866,11 @@
                 "name": "Avocado",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Erst kurz vor dem Anrichten schneiden und mit Zitrone beträufeln."
@@ -809,7 +885,11 @@
                 "name": "Rotkohl",
                 "amount": 100,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -823,7 +903,11 @@
                 "name": "Mais",
                 "amount": 100,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -837,7 +921,11 @@
                 "name": "Paprika",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -851,7 +939,11 @@
                 "name": "Frühlingszwiebeln",
                 "amount": 2,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -865,7 +957,11 @@
                 "name": "Brokkoli",
                 "mandatory": false,
                 "amount": 200,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -879,7 +975,11 @@
                 "name": "Mango",
                 "mandatory": false,
                 "amount": 0.5,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -896,7 +996,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Sauerkraut"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -910,7 +1014,11 @@
                 "name": "Zucchini",
                 "mandatory": false,
                 "amount": 1,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -937,7 +1045,11 @@
                 "name": "Tahini-Zitrone",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -952,7 +1064,11 @@
                 "name": "Joghurt-Kräuter",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -967,7 +1083,11 @@
                 "name": "Soja-Ingwer",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -982,7 +1102,11 @@
                 "name": "Erdnuss-Limette",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -997,7 +1121,11 @@
                 "name": "Miso-Ingwer",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1012,7 +1140,11 @@
                 "name": "Wasabi-Joghurt",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -1036,7 +1168,11 @@
                 "name": "Kürbiskerne",
                 "amount": 2,
                 "unit": "EL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1050,7 +1186,11 @@
                 "name": "Sesam",
                 "amount": 1,
                 "unit": "EL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1064,7 +1204,11 @@
                 "name": "Erdnüsse",
                 "amount": 2,
                 "unit": "EL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1078,7 +1222,11 @@
                 "name": "Röstzwiebeln",
                 "amount": 2,
                 "unit": "EL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1092,7 +1240,11 @@
                 "name": "Sojasprossen",
                 "mandatory": false,
                 "amount": 100,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }

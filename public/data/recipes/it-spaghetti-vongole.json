@@ -24,22 +24,34 @@
       "name": "Spaghetti",
       "mandatory": true,
       "amount": 400,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sauce",
       "subRecipeId": "basis-sauce-vongole",
       "name": "Vongole-Sauce",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "zitrone",
       "name": "Zitrone",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "petersilie",
@@ -47,7 +59,11 @@
       "name": "Petersilie",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

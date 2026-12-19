@@ -22,7 +22,11 @@
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 400,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "joghurt",
@@ -33,14 +37,22 @@
       "unit": "g",
       "alternatives": [
         "Sojajoghurt (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
       "name": "Lauwarmes Wasser",
       "mandatory": true,
       "amount": 120,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "hefe",
@@ -51,7 +63,11 @@
       "unit": "g",
       "alternatives": [
         "0,5 Päckchen Trockenhefe"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -59,7 +75,11 @@
       "name": "Zucker",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
@@ -67,7 +87,11 @@
       "name": "Salz",
       "mandatory": true,
       "amount": 8,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

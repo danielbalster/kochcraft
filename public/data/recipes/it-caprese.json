@@ -26,7 +26,11 @@
       "name": "Reife Tomaten",
       "mandatory": true,
       "amount": 4,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "mozzarella",
@@ -37,7 +41,11 @@
       "alternatives": [
         "Tofu (vegan)",
         "veganer Mozzarella"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "basilikum",
@@ -45,15 +53,23 @@
       "name": "Basilikum",
       "mandatory": true,
       "amount": 1,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "dressing",
       "subRecipeId": "basis-dressing-balsamico",
       "name": "Balsamico-Dressing",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": false
     }
   ],
   "equipment": [

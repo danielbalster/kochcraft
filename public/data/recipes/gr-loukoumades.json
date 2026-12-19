@@ -26,7 +26,11 @@
       "name": "Mehl",
       "mandatory": true,
       "amount": 300,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "hefe",
@@ -37,14 +41,22 @@
       "unit": "g",
       "alternatives": [
         "1 Päckchen Trockenhefe"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
       "name": "Lauwarmes Wasser",
       "mandatory": true,
       "amount": 250,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -52,7 +64,11 @@
       "name": "Zucker",
       "mandatory": true,
       "amount": 30,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
@@ -60,14 +76,22 @@
       "name": "Salz",
       "mandatory": true,
       "amount": 1,
-      "unit": "Prise"
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
       "name": "Öl zum Frittieren",
       "mandatory": true,
       "amount": 1,
-      "unit": "l"
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "honig",
@@ -78,7 +102,11 @@
       "unit": "g",
       "alternatives": [
         "Zuckersirup (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zimt",
@@ -86,21 +114,33 @@
       "name": "Zimt",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "walnuesse",
       "name": "Walnüsse",
       "mandatory": false,
       "amount": 40,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sesam",
       "name": "Sesam",
       "mandatory": false,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

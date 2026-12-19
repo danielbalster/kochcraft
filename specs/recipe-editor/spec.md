@@ -34,7 +34,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - Basic fields: title, description, tags, base servings, seasons, total minutes, lead time and buffer.
 - Identifiers are generated automatically: new recipes, ingredients, phases, preparation tasks, steps, slots, options, presets and guidance receive ids without editable id fields. The recipe id is shown read-only.
 - Media: add, remove and preview recipe images; optional video references.
-- Ingredients: add, remove and reorder ingredients with name, amount, unit, mandatory flag, note, alternatives and optional link to the ingredient database. Selecting a database ingredient fills name and default unit and shows its knowledge fields.
+- Ingredients: add, remove and reorder ingredients with name, amount, unit, mandatory flag, note, alternatives, dietary flags and optional link to the ingredient database. Selecting a database ingredient fills name, default unit and dietary flags and shows its knowledge fields. Selecting a sub-recipe copies its derived dietary flags. Each dietary flag can be unverified, yes or no.
 - Units: choose a common unit from a dropdown or enter a custom unit.
 - Equipment: select required recipe equipment from the browser-hosted equipment database and mark items as mandatory or optional. The database is seeded from the shared catalog.
 - Phases: edit phase name, start minute, duration and concurrent flag for the flow graph.
@@ -50,8 +50,8 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 ### Browser-hosted reference databases
 
 - The editor maintains four local databases: ingredients, equipment/devices, processing steps and units.
-- Ingredient entries carry name, category, default unit, tags, preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies and historical/informal background.
-- Equipment entries carry name, category, description, usage and care notes.
+- Ingredient entries carry name, category, default unit, tags, preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies, historical/informal background and vegan, vegetarian, halal and kosher flags.
+- Equipment entries carry name, category, description, usage, care notes and hygiene/cleaning notes.
 - Processing entries carry name, category, description and notes.
 - Units can be added, renamed and removed; recipes choose units from this list or a custom value.
 - Databases are stored in IndexedDB, survive reloads and work offline.
@@ -112,3 +112,4 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - Catalog recipes can be filtered by name, category and tag before loading.
 - The editor works offline and in both themes.
 - `window.kochcraft` allows an AI agent to query, modify and export databases and drafts in a running app session.
+- `window.kochcraft` exposes the persisted global dietary filter and accepts strict dietary filters for catalog recipes and database ingredients.

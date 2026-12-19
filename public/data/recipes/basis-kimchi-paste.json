@@ -25,7 +25,11 @@
       "mandatory": true,
       "alternatives": [
         "Klebreismehl"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "gochugaru",
@@ -36,7 +40,11 @@
       "mandatory": true,
       "alternatives": [
         "Chiliflocken mit 1 TL Paprikapulver edelsüß"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -44,7 +52,11 @@
       "name": "Knoblauch",
       "amount": 6,
       "unit": "Zehe",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ingwer",
@@ -52,7 +64,11 @@
       "name": "Ingwer",
       "amount": 30,
       "unit": "g",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "apfel",
@@ -63,7 +79,11 @@
       "note": "säuerlich, z. B. Boskop",
       "alternatives": [
         "Birne"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sojasauce",
@@ -74,7 +94,11 @@
       "mandatory": true,
       "alternatives": [
         "Fischsauce (traditionell)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -82,7 +106,11 @@
       "name": "Zucker",
       "amount": 1,
       "unit": "EL",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

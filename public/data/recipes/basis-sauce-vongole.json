@@ -22,7 +22,11 @@
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
-      "unit": "Zehen"
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -30,7 +34,11 @@
       "name": "Chilischote",
       "mandatory": false,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "vongole",
@@ -41,7 +49,11 @@
       "alternatives": [
         "Herzhaftes Pilzragout (vegan)",
         "Kichererbsen mit Algen (vegetarisch)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "weisswein",
@@ -51,7 +63,11 @@
       "unit": "ml",
       "alternatives": [
         "Gemüsebrühe"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "oel",
@@ -59,19 +75,31 @@
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 4,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

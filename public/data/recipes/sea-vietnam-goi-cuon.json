@@ -27,7 +27,11 @@
       "name": "Reispapier",
       "mandatory": true,
       "amount": 12,
-      "unit": "Blätter"
+      "unit": "Blätter",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "glasnudeln",
@@ -35,7 +39,11 @@
       "name": "Glasnudeln",
       "mandatory": true,
       "amount": 100,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tofu",
@@ -43,7 +51,11 @@
       "name": "Tofu (fest)",
       "mandatory": true,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kopfsalat",
@@ -51,7 +63,11 @@
       "name": "Kopfsalat",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Kopf"
+      "unit": "Kopf",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "gurke",
@@ -59,7 +75,11 @@
       "name": "Salatgurke",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "moehren",
@@ -67,7 +87,11 @@
       "name": "Möhre",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "minze",
@@ -75,7 +99,11 @@
       "name": "Minze (frisch)",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "koriander",
@@ -83,7 +111,11 @@
       "name": "Koriander",
       "mandatory": true,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "erdnuesse",
@@ -91,7 +123,11 @@
       "name": "Erdnüsse",
       "mandatory": true,
       "amount": 60,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sesam",
@@ -99,7 +135,11 @@
       "name": "Sesamsamen",
       "mandatory": true,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sojasauce",
@@ -107,14 +147,22 @@
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 3,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "limette",
       "name": "Limette",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -122,7 +170,11 @@
       "name": "Zucker",
       "mandatory": true,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -130,7 +182,11 @@
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 1,
-      "unit": "Zehe"
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -138,7 +194,11 @@
       "name": "Chilischote",
       "mandatory": false,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

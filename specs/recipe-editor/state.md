@@ -1,7 +1,7 @@
 # State: Recipe Editor
 
 Status: implemented
-Approval: approved
+Approval: pending user approval
 
 ## Current State
 
@@ -17,7 +17,8 @@ Approval: approved
 - Catalog recipes and compiler option ingredients reference matching ingredient database entries via `catalogId`.
 - Catalog recipe picker filters by name, category and tag with a search button.
 - Database JSON export and import merge with conflict branching; new seed versions merge on load with branch-on-conflict.
-- Machine interface exposes databases, catalog recipes, drafts and validation at `window.kochcraft`.
+- Machine interface exposes databases, catalog recipes, drafts, validation, global dietary filters and strict dietary filters at `window.kochcraft`.
+- Ingredient forms and the database manager edit vegan, vegetarian, halal and kosher flags with unverified/yes/no; the database list filters ingredients by the active global dietary filter; equipment entries edit hygiene notes.
 - Image upload, preview, removal, missing-image placeholders and stable export file names are implemented.
 - German validation reports issues inline per section and summarizes them before export.
 - Recipe JSON export, individual image downloads and a copyable index entry are implemented.

@@ -24,7 +24,11 @@
       "unit": "g",
       "alternatives": [
         "vegetarischer Hartkäse"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "pfeffer",
@@ -32,7 +36,11 @@
       "name": "Schwarze Pfefferkörner",
       "mandatory": true,
       "amount": 2,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

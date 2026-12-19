@@ -29,7 +29,11 @@
       "alternatives": [
         "Kohlrouladen mit Pilzfüllung (vegetarisch)",
         "Tofu-Rouladen (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "senf",
@@ -37,7 +41,11 @@
       "name": "Senf",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -45,14 +53,22 @@
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "gurke",
       "name": "Gewürzgurken",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "speck",
@@ -62,14 +78,22 @@
       "unit": "g",
       "alternatives": [
         "Räuchertofu (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "oel",
       "name": "Öl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "rotwein",
@@ -79,7 +103,11 @@
       "unit": "ml",
       "alternatives": [
         "Traubensaft (alkoholfrei)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "bruehe",
@@ -89,7 +117,11 @@
       "unit": "ml",
       "alternatives": [
         "Gemüsebrühe"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "lorbeer",
@@ -97,7 +129,11 @@
       "name": "Lorbeerblatt",
       "mandatory": true,
       "amount": 1,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sahne",
@@ -108,19 +144,31 @@
       "unit": "ml",
       "alternatives": [
         "Hafercreme (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "petersilie",
@@ -128,7 +176,11 @@
       "name": "Petersilie",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

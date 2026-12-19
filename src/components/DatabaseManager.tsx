@@ -10,8 +10,11 @@ import {
   removeDatabaseCollectionItem,
   updateDatabaseCollectionItem,
 } from '../lib/editorDatabase';
+import { DietBadges } from './DietBadges';
+import { ingredientMatchesDiet } from '../lib/dietary';
 import { downloadBlob } from '../lib/recipeEditor';
 import { normalizeText } from '../lib/recipes';
+import { useDietaryFilters } from '../lib/useDietaryFilters';
 import type {
   EditorCollection,
   EditorDatabase,
@@ -46,6 +49,7 @@ export function DatabaseManager({
   const [collection, setCollection] = useState<EditorCollection>('ingredients');
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [filter, setFilter] = useState('');
+  const { activeFlags, hasActiveFilters } = useDietaryFilters();
 
   const items = database[collection] as StoredAny[];
   const selected = items.find((item) => item.id === selectedId) ?? null;
@@ -59,8 +63,12 @@ export function DatabaseManager({
 
   const visibleItems = useMemo(() => {
     const query = normalizeText(filter.trim());
-    if (!query) return items;
-    return items.filter((item) => {
+    const dietItems =
+      collection === 'ingredients' && activeFlags.length > 0
+        ? items.filter((item) => ingredientMatchesDiet(item as StoredIngredient, activeFlags))
+        : items;
+    if (!query) return dietItems;
+    return dietItems.filter((item) => {
       const haystack = [
         displayName(item),
         'category' in item ? item.category ?? '' : '',
@@ -68,7 +76,7 @@ export function DatabaseManager({
       ].join(' ');
       return normalizeText(haystack).includes(query);
     });
-  }, [items, filter]);
+  }, [items, filter, collection, activeFlags]);
 
   const persistItem = (collectionName: EditorCollection, item: StoredAny, isNew: boolean) => {
     onChange(updateDatabaseCollectionItem(database, collectionName, item as never, isNew));
@@ -261,6 +269,11 @@ export function DatabaseManager({
                   Neu
                 </button>
               </div>
+              {collection === 'ingredients' && hasActiveFilters ? (
+                <p className="fine-print">
+                  {activeFlags.length} aktive(r) Ernährungsfilter – es werden nur bestätigte Zutaten angezeigt.
+                </p>
+              ) : null}
               <ul className="database-item-list">
                 {visibleItems.map((item) => (
                   <li key={item.id}>
@@ -274,10 +287,19 @@ export function DatabaseManager({
                         {'category' in item && item.category ? item.category : item.id}
                         {item.branchedFrom ? ' · Variante' : ''}
                       </span>
+                      {collection === 'ingredients' ? (
+                        <DietBadges flags={item as StoredIngredient} showUnknown />
+                      ) : null}
                     </button>
                   </li>
                 ))}
-                {visibleItems.length === 0 ? <li className="fine-print">Keine Einträge.</li> : null}
+                {visibleItems.length === 0 ? (
+                  <li className="fine-print">
+                    {collection === 'ingredients' && hasActiveFilters
+                      ? 'Keine passenden Zutaten für die aktiven Ernährungsfilter.'
+                      : 'Keine Einträge.'}
+                  </li>
+                ) : null}
               </ul>
             </div>
 
@@ -335,6 +357,42 @@ export function DatabaseManager({
                           onChange={(tags) => patchSelected({ tags: tags.length ? tags : undefined })}
                         />
                       </label>
+                      {(['vegan', 'vegetarian', 'halal', 'kosher'] as const).map((flag) => {
+                        const label =
+                          flag === 'vegan'
+                            ? 'Vegan'
+                            : flag === 'vegetarian'
+                              ? 'Vegetarisch'
+                              : flag === 'halal'
+                                ? 'Halal'
+                                : 'Kosher';
+                        const value = (selected as StoredIngredient)[flag];
+                        return (
+                          <label className="field" key={flag}>
+                            <span>{label}</span>
+                            <select
+                              className="select"
+                              value={value === undefined ? '' : value ? 'true' : 'false'}
+                              onChange={(event) =>
+                                patchSelected({
+                                  [flag]:
+                                    event.target.value === ''
+                                      ? undefined
+                                      : event.target.value === 'true',
+                                })
+                              }
+                            >
+                              <option value="">Ungeprüft</option>
+                              <option value="true">Ja</option>
+                              <option value="false">Nein</option>
+                            </select>
+                          </label>
+                        );
+                      })}
+                      <p className="fine-print field-wide">
+                        Ernährungsflags gelten für die Filterung von Rezepten und Zutaten. Ungeprüfte Einträge werden bei
+                        aktiven Filtern streng ausgeblendet.
+                      </p>
                       <label className="field field-wide">
                         <span>Zubereitung / Vorbereitung</span>
                         <textarea
@@ -453,6 +511,15 @@ export function DatabaseManager({
                           rows={2}
                           value={(selected as StoredEquipmentItem).notes ?? ''}
                           onChange={(event) => patchSelected({ notes: event.target.value || undefined })}
+                        />
+                      </label>
+                      <label className="field field-wide">
+                        <span>Hygiene &amp; Reinigung</span>
+                        <textarea
+                          className="textarea"
+                          rows={2}
+                          value={(selected as StoredEquipmentItem).hygiene ?? ''}
+                          onChange={(event) => patchSelected({ hygiene: event.target.value || undefined })}
                         />
                       </label>
                     </div>

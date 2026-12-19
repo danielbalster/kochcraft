@@ -29,7 +29,11 @@
       "alternatives": [
         "Seitanbraten (vegan)",
         "Tempehbraten (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "zwiebel",
@@ -37,7 +41,11 @@
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "karotten",
@@ -45,14 +53,22 @@
       "name": "Karotten",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sellerie",
       "name": "Sellerie",
       "mandatory": true,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "essig",
@@ -60,7 +76,11 @@
       "name": "Rotweinessig",
       "mandatory": true,
       "amount": 300,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": false
     },
     {
       "id": "rotwein",
@@ -70,7 +90,11 @@
       "unit": "ml",
       "alternatives": [
         "Traubensaft (alkoholfrei)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "bruehe",
@@ -80,7 +104,11 @@
       "unit": "ml",
       "alternatives": [
         "Gemüsebrühe"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "lorbeer",
@@ -88,7 +116,11 @@
       "name": "Lorbeerblätter",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "nelken",
@@ -96,7 +128,11 @@
       "name": "Nelken",
       "mandatory": true,
       "amount": 3,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
@@ -104,13 +140,21 @@
       "name": "Pfefferkörner",
       "mandatory": true,
       "amount": 10,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sahne",
@@ -121,7 +165,11 @@
       "unit": "ml",
       "alternatives": [
         "Hafercreme (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -129,7 +177,11 @@
       "name": "Zucker",
       "mandatory": true,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "petersilie",
@@ -137,7 +189,11 @@
       "name": "Petersilie",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

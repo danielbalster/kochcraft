@@ -1,14 +1,19 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { DietBadges } from '../components/DietBadges';
+import { DietaryFilterBar } from '../components/DietaryFilterBar';
 import { SubRecipePanel } from '../components/SubRecipePanel';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
+import { ingredientMatchesDiet } from '../lib/dietary';
 import { ingredientAmountLabel } from '../lib/recipes';
+import { useDietaryFilters } from '../lib/useDietaryFilters';
 import type { Ingredient, IngredientCheck } from '../lib/types';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function IngredientCheckinPage() {
   const { id } = useParams();
+  const { activeFlags, hasActiveFilters } = useDietaryFilters();
   const {
     recipe,
     state,
@@ -44,11 +49,16 @@ export function IngredientCheckinPage() {
   const portions = state.portions ?? recipe.servings;
   const checks = state.ingredients ?? {};
   const isChecked = (entry: IngredientCheck | undefined) => Boolean(entry?.checked || entry?.alternative);
-  const checkedCount = recipe.ingredients.filter((ingredient) => isChecked(checks[ingredient.id])).length;
-  const missingMandatory = recipe.ingredients.filter(
+  const visibleIngredients = recipe.ingredients.filter((ingredient) => ingredientMatchesDiet(ingredient, activeFlags));
+  const hiddenCount = recipe.ingredients.length - visibleIngredients.length;
+  const visibleSubRecipeRefs = subRecipeRefs.filter((reference) =>
+    visibleIngredients.some((ingredient) => ingredient.id === reference.ingredient.id),
+  );
+  const checkedCount = visibleIngredients.filter((ingredient) => isChecked(checks[ingredient.id])).length;
+  const missingMandatory = visibleIngredients.filter(
     (ingredient) => ingredient.mandatory && !isChecked(checks[ingredient.id]),
   ).length;
-  const optionalCount = recipe.ingredients.filter((ingredient) => !ingredient.mandatory).length;
+  const optionalCount = visibleIngredients.filter((ingredient) => !ingredient.mandatory).length;
 
   const toggleIngredient = (ingredient: Ingredient) => {
     update((current) => {
@@ -95,18 +105,28 @@ export function IngredientCheckinPage() {
         </p>
       </header>
 
+      <DietaryFilterBar />
+
+      {hasActiveFilters && hiddenCount > 0 ? (
+        <div className="info-box">
+          <strong>Ernährungsfilter:</strong> {hiddenCount}{' '}
+          {hiddenCount === 1 ? 'Zutat ist' : 'Zutaten sind'} ausgeblendet, weil sie die aktiven Kriterien nicht
+          bestätigt erfüllen.
+        </div>
+      ) : null}
+
       <section className="checkin-summary" aria-label="Fortschritt Zutatencheck">
         <div className="checkin-progress">
           <div className="checkin-progress-head">
             <strong>
-              {checkedCount} von {recipe.ingredients.length} vorhanden
+              {checkedCount} von {visibleIngredients.length} vorhanden
             </strong>
             <span>{missingMandatory === 0 ? 'Alle Pflichtzutaten dabei' : `${missingMandatory} Pflichtzutaten fehlen`}</span>
           </div>
           <div className="progress-track">
             <div
               className="progress-fill"
-              style={{ width: `${(checkedCount / Math.max(recipe.ingredients.length, 1)) * 100}%` }}
+              style={{ width: `${(checkedCount / Math.max(visibleIngredients.length, 1)) * 100}%` }}
             />
           </div>
         </div>
@@ -117,14 +137,14 @@ export function IngredientCheckinPage() {
       </section>
 
       <SubRecipePanel
-        references={subRecipeRefs}
+        references={visibleSubRecipeRefs}
         servings={recipe.servings}
         portions={portions}
         onToggle={toggleSubRecipe}
       />
 
       <ul className="ingredient-list">
-        {recipe.ingredients.map((ingredient) => {
+        {visibleIngredients.map((ingredient) => {
           const entry = checks[ingredient.id];
           const checked = isChecked(entry);
           const activeAlternative = entry?.alternative;
@@ -149,6 +169,7 @@ export function IngredientCheckinPage() {
                     <span className={`pill ${ingredient.mandatory ? 'pill-mandatory' : 'pill-optional'}`}>
                       {ingredient.mandatory ? 'Pflicht' : 'Optional'}
                     </span>
+                    <DietBadges flags={ingredient} showUnknown />
                   </span>
                   <span className="ingredient-meta">
                     <span className="ingredient-amount">{ingredientAmountLabel(ingredient, recipe.servings, portions)}</span>

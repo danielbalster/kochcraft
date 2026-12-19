@@ -30,7 +30,11 @@
       "mandatory": true,
       "alternatives": [
         "2 Dosen Kichererbsen (je 400 g)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kokosmilch",
@@ -38,7 +42,11 @@
       "name": "Kokosmilch",
       "amount": 400,
       "unit": "ml",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tomaten",
@@ -46,7 +54,11 @@
       "name": "Passierte Tomaten",
       "amount": 400,
       "unit": "ml",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zwiebel",
@@ -54,7 +66,11 @@
       "name": "Zwiebeln",
       "amount": 2,
       "unit": "Stk.",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -62,7 +78,11 @@
       "name": "Knoblauch",
       "amount": 3,
       "unit": "Zehen",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ingwer",
@@ -73,7 +93,11 @@
       "mandatory": true,
       "alternatives": [
         "Ingwerpulver (1 TL)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "currypulver",
@@ -83,7 +107,11 @@
       "mandatory": true,
       "alternatives": [
         "Currypaste (2 EL)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -93,26 +121,42 @@
       "mandatory": true,
       "alternatives": [
         "Kokosöl"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "limette",
       "name": "Limette",
       "amount": 1,
       "unit": "Stk.",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "koriander",
@@ -123,7 +167,11 @@
       "mandatory": false,
       "alternatives": [
         "Petersilie"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -131,7 +179,11 @@
       "name": "Chili",
       "amount": 1,
       "unit": "Stk.",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

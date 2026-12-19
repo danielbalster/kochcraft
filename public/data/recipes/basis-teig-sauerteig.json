@@ -24,7 +24,11 @@
       "unit": "g",
       "alternatives": [
         "Roggenvollkornmehl"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "weizenmehl",
@@ -32,7 +36,11 @@
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sauerteig",
@@ -42,14 +50,22 @@
       "unit": "g",
       "alternatives": [
         "Sauerteigpulver nach Packungsangabe"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
       "name": "Lauwarmes Wasser",
       "mandatory": true,
       "amount": 350,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
@@ -57,14 +73,22 @@
       "name": "Salz",
       "mandatory": true,
       "amount": 10,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "brotgewuerz",
       "name": "Brotgewürz",
       "mandatory": false,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

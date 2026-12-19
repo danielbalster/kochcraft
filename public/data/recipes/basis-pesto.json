@@ -21,45 +21,73 @@
       "name": "Basilikum",
       "mandatory": true,
       "amount": 1,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pinienkerne",
       "name": "Pinienkerne",
       "mandatory": false,
       "amount": 30,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 1,
-      "unit": "Zehe"
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "parmesan",
       "name": "Parmesan",
       "mandatory": true,
       "amount": 40,
-      "unit": "g"
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 4,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

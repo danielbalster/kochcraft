@@ -10,10 +10,12 @@ import {
   serializeEditorDatabase,
   updateDatabaseCollectionItem,
 } from './editorDatabase';
+import { filterRecipesByDiet, ingredientMatchesDiet, normalizeDietFlags } from './dietary';
 import { createDraftFromRecipe, createEmptyRecipe, normalizeImportedRecipe, type RecipeDraft } from './recipeEditor';
+import { loadStoredDietaryFilters, storeDietaryFilters } from './useDietaryFilters';
 import { validateRecipe, type ValidationIssue } from './recipeValidation';
 import { loadRecipes, normalizeText, recipeCategories, recipeCategory, searchRecipes } from './recipes';
-import type { EditorCollection, EditorDatabase, MergeSummary, Recipe } from './types';
+import type { DietFlagKey, EditorCollection, EditorDatabase, MergeSummary, Recipe } from './types';
 
 export const DATABASE_CHANGED_EVENT = 'kochcraft:database-changed';
 export const DRAFTS_CHANGED_EVENT = 'kochcraft:drafts-changed';
@@ -22,6 +24,11 @@ export interface RecipeSearchFilter {
   search?: string;
   category?: string;
   tag?: string;
+  dietary?: DietFlagKey[];
+}
+
+export interface DatabaseListOptions {
+  dietary?: DietFlagKey[];
 }
 
 export interface KochcraftMachineApi {
@@ -32,13 +39,18 @@ export interface KochcraftMachineApi {
     exportJson(): Promise<string>;
     importJson(json: string): Promise<MergeSummary>;
     merge(data: unknown): Promise<MergeSummary>;
-    list(collection: EditorCollection): Promise<unknown[]>;
+    list(collection: EditorCollection, options?: DatabaseListOptions): Promise<unknown[]>;
     upsert(collection: EditorCollection, item: Record<string, unknown>): Promise<unknown>;
     remove(collection: EditorCollection, id: string): Promise<boolean>;
   };
   recipes: {
     list(filter?: RecipeSearchFilter): Promise<Recipe[]>;
     get(id: string): Promise<Recipe | null>;
+  };
+  filters: {
+    get(): Promise<DietFlagKey[]>;
+    set(flags: DietFlagKey[]): Promise<DietFlagKey[]>;
+    clear(): Promise<DietFlagKey[]>;
   };
   drafts: {
     list(): Promise<RecipeDraft[]>;
@@ -87,11 +99,12 @@ export function createMachineInterface(): KochcraftMachineApi {
         'database.get() -> full editor database { ingredients, equipment, processing, units }',
         'database.exportJson() -> serialized JSON (format: kochcraft-editor-database)',
         'database.importJson(json) / database.merge(data) -> merge with conflict branching, returns MergeSummary',
-        'database.list(collection) -> items of ingredients | equipment | processing | units',
-        'database.upsert(collection, item) -> create (id auto-generated) or patch existing item',
+        'database.list(collection, { dietary? }) -> items of ingredients | equipment | processing | units; dietary strictly filters ingredients',
+        'database.upsert(collection, item) -> create (id auto-generated) or patch existing item (ingredients accept vegan/vegetarian/halal/kosher booleans, equipment accepts hygiene)',
         'database.remove(collection, id) -> delete item, returns boolean',
-        'recipes.list({ search, category, tag }) -> catalog recipes (category = id or label)',
+        'recipes.list({ search, category, tag, dietary? }) -> catalog recipes (category = id or label; dietary = vegan | vegetarian | halal | kosher, strict)',
         'recipes.get(id) -> catalog recipe',
+        'filters.get() / set([...]) / clear() -> persisted global dietary filter (vegan, vegetarian, halal, kosher)',
         'drafts.list() / get(id) / save(draft) / create(partialRecipe) / delete(id) / exportJson(id)',
         'validate(recipe) -> German validation issues',
         `Import/export format: ${DATABASE_FORMAT}`,
@@ -116,9 +129,14 @@ export function createMachineInterface(): KochcraftMachineApi {
         notifyDatabaseChanged();
         return summary;
       },
-      async list(collection: EditorCollection) {
+      async list(collection: EditorCollection, options?: DatabaseListOptions) {
         const database = await ensureEditorDatabase();
-        return [...(database[collection] as unknown[])];
+        const items = database[collection] as unknown[];
+        const dietary = normalizeDietFlags(options?.dietary);
+        if (collection === 'ingredients' && dietary.length > 0) {
+          return items.filter((item) => ingredientMatchesDiet(item as Record<string, boolean | undefined>, dietary));
+        }
+        return [...items];
       },
       async upsert(collection: EditorCollection, item: Record<string, unknown>) {
         if (!item || typeof item !== 'object') throw new Error('Ungültiger Eintrag.');
@@ -174,12 +192,27 @@ export function createMachineInterface(): KochcraftMachineApi {
           const tagQuery = normalizeText(filter.tag);
           recipes = recipes.filter((recipe) => recipe.tags.some((tag) => normalizeText(tag) === tagQuery));
         }
+        const dietary = normalizeDietFlags(filter.dietary);
+        if (dietary.length > 0) {
+          recipes = filterRecipesByDiet(recipes, dietary);
+        }
         return recipes.map((recipe) => structuredClone(recipe));
       },
       async get(id: string) {
         const recipes = await loadRecipes();
         const recipe = recipes.find((entry) => entry.id === id);
         return recipe ? structuredClone(recipe) : null;
+      },
+    },
+    filters: {
+      async get() {
+        return loadStoredDietaryFilters();
+      },
+      async set(flags: DietFlagKey[]) {
+        return storeDietaryFilters(flags);
+      },
+      async clear() {
+        return storeDietaryFilters([]);
       },
     },
     drafts: {

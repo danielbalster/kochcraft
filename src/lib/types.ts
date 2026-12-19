@@ -1,7 +1,16 @@
 export type Season = 'spring' | 'summer' | 'autumn' | 'winter';
 export type SeasonTag = Season | 'all';
 
-export interface Ingredient {
+export type DietFlagKey = 'vegan' | 'vegetarian' | 'halal' | 'kosher';
+
+export interface DietFlags {
+  vegan?: boolean;
+  vegetarian?: boolean;
+  halal?: boolean;
+  kosher?: boolean;
+}
+
+export interface Ingredient extends DietFlags {
   id: string;
   catalogId?: string;
   subRecipeId?: string;
@@ -25,13 +34,15 @@ export interface EquipmentItem {
   description?: string;
   usage?: string;
   notes?: string;
+  hygiene?: string;
 }
 
 export interface EquipmentCatalog {
   equipment: EquipmentItem[];
+  hygieneRules?: string[];
 }
 
-export interface IngredientCatalogItem {
+export interface IngredientCatalogItem extends DietFlags {
   id: string;
   name: string;
   category?: string;

@@ -15,7 +15,11 @@
     "tags": [
       "Backen",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zucker",
@@ -33,7 +37,11 @@
     "tags": [
       "Backen",
       "Süßen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "salz",
@@ -51,7 +59,11 @@
     "tags": [
       "Grundzutat",
       "Würzen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer",
@@ -69,7 +81,11 @@
     "tags": [
       "Gewürz",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "olivenoel",
@@ -87,7 +103,11 @@
     "tags": [
       "Fett",
       "Mediterran"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "butter",
@@ -105,7 +125,11 @@
     "tags": [
       "Milchprodukt",
       "Backen"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "eier",
@@ -123,7 +147,11 @@
     "tags": [
       "Tierisch",
       "Backen"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "milch",
@@ -141,7 +169,11 @@
     "tags": [
       "Milchprodukt",
       "Grundzutat"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "sahne",
@@ -159,7 +191,11 @@
     "tags": [
       "Milchprodukt",
       "Saucen"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kartoffel",
@@ -177,7 +213,11 @@
     "tags": [
       "Grundzutat",
       "Sättigungsbeilage"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zwiebel",
@@ -195,7 +235,11 @@
     "tags": [
       "Grundzutat",
       "Gemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "knoblauch",
@@ -213,7 +257,11 @@
     "tags": [
       "Gewürz",
       "Gemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "tomate",
@@ -231,7 +279,11 @@
     "tags": [
       "Gemüse",
       "Sommer"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "passierte-tomaten",
@@ -249,7 +301,11 @@
     "tags": [
       "Vorrat",
       "Saucen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "moehre",
@@ -267,7 +323,11 @@
     "tags": [
       "Gemüse",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "paprika",
@@ -285,7 +345,11 @@
     "tags": [
       "Gemüse",
       "Sommer"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "champignon",
@@ -303,7 +367,11 @@
     "tags": [
       "Pilze",
       "Gemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zucchini",
@@ -321,7 +389,11 @@
     "tags": [
       "Gemüse",
       "Sommer"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kichererbse",
@@ -339,7 +411,11 @@
     "tags": [
       "Hülsenfrucht",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "linse",
@@ -357,7 +433,11 @@
     "tags": [
       "Hülsenfrucht",
       "Vorrat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "reis",
@@ -375,7 +455,11 @@
     "tags": [
       "Grundzutat",
       "Beilage"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pasta",
@@ -393,7 +477,11 @@
     "tags": [
       "Grundzutat",
       "Italienisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kaese",
@@ -411,7 +499,11 @@
     "tags": [
       "Milchprodukt",
       "Vorrat"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "parmesan",
@@ -429,7 +521,11 @@
     "tags": [
       "Milchprodukt",
       "Italienisch"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": false,
+    "kosher": false
   },
   {
     "id": "joghurt",
@@ -447,7 +543,11 @@
     "tags": [
       "Milchprodukt",
       "Saucen"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "honig",
@@ -465,7 +565,11 @@
     "tags": [
       "Süßen",
       "Vorrat"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "senf",
@@ -483,7 +587,11 @@
     "tags": [
       "Würzen",
       "Vorrat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "essig",
@@ -501,7 +609,11 @@
     "tags": [
       "Würzen",
       "Vorrat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "sojasauce",
@@ -519,7 +631,11 @@
     "tags": [
       "Asiatisch",
       "Würzen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "hefe",
@@ -537,7 +653,11 @@
     "tags": [
       "Backen",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "backpulver",
@@ -555,7 +675,11 @@
     "tags": [
       "Backen",
       "Vorrat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "butterkekse",
@@ -573,7 +697,11 @@
     "tags": [
       "Backen",
       "Vorrat"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "gemuesebruehe",
@@ -591,7 +719,11 @@
     "tags": [
       "Vorrat",
       "Würzen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "erbsen-tiefkuehl",
@@ -609,7 +741,11 @@
     "tags": [
       "Vorrat",
       "Gemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kokosmilch",
@@ -627,7 +763,11 @@
     "tags": [
       "Asiatisch",
       "Vorrat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "fisch",
@@ -645,7 +785,11 @@
     "tags": [
       "Tierisch",
       "Fisch"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "chilipulver",
@@ -664,7 +808,11 @@
       "Gewürz",
       "Scharf",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "chiliflocken",
@@ -683,7 +831,11 @@
       "Gewürz",
       "Scharf",
       "Topping"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "cayennepfeffer",
@@ -701,7 +853,11 @@
     "tags": [
       "Gewürz",
       "Scharf"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "gochugaru",
@@ -721,7 +877,11 @@
       "Scharf",
       "Koreanisch",
       "Kimchi"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "gochujang",
@@ -741,7 +901,11 @@
       "Scharf",
       "Koreanisch",
       "Fermentiert"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "paprikapulver-edelsuess",
@@ -760,7 +924,11 @@
       "Gewürz",
       "Mild",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "paprikapulver-rosenscharf",
@@ -779,7 +947,11 @@
       "Gewürz",
       "Scharf",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "paprikapulver-gelb",
@@ -797,7 +969,11 @@
     "tags": [
       "Gewürz",
       "Mild"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "paprikapulver-geraeuchert",
@@ -815,7 +991,11 @@
     "tags": [
       "Gewürz",
       "Rauchig"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zwiebel-gelb",
@@ -833,7 +1013,11 @@
     "tags": [
       "Gemüse",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zwiebel-rot",
@@ -851,7 +1035,11 @@
     "tags": [
       "Gemüse",
       "Salat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zwiebel-weiss",
@@ -869,7 +1057,11 @@
     "tags": [
       "Gemüse",
       "Mild"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "schalotte",
@@ -887,7 +1079,11 @@
     "tags": [
       "Gemüse",
       "Für Feines"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "fruehlingszwiebel",
@@ -905,7 +1101,11 @@
     "tags": [
       "Gemüse",
       "Garnitur"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "lauch",
@@ -923,7 +1123,11 @@
     "tags": [
       "Gemüse",
       "Lauchgemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "knoblauch-gruen",
@@ -941,7 +1145,11 @@
     "tags": [
       "Gemüse",
       "Knoblauch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "knoblauch-franzoesisch",
@@ -960,7 +1168,11 @@
       "Gemüse",
       "Knoblauch",
       "Kräuter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "knoblauch-fermentiert",
@@ -979,7 +1191,11 @@
       "Fermentiert",
       "Knoblauch",
       "Umami"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "hirse",
@@ -998,7 +1214,11 @@
       "Getreide",
       "Glutenfrei",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "bulgur",
@@ -1016,7 +1236,11 @@
     "tags": [
       "Getreide",
       "Schnell"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "couscous",
@@ -1034,7 +1258,11 @@
     "tags": [
       "Getreide",
       "Schnell"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "haferflocken",
@@ -1053,7 +1281,11 @@
       "Getreide",
       "Frühstück",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "buchweizen",
@@ -1071,7 +1303,11 @@
     "tags": [
       "Pseudogetreide",
       "Glutenfrei"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "reis-jasmin",
@@ -1089,7 +1325,11 @@
     "tags": [
       "Reis",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "reis-wild",
@@ -1107,7 +1347,11 @@
     "tags": [
       "Reis",
       "Nussig"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "reis-basmati",
@@ -1125,7 +1369,11 @@
     "tags": [
       "Reis",
       "Indisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "reis-rundkorn",
@@ -1143,7 +1391,11 @@
     "tags": [
       "Reis",
       "Risotto"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "reismehl",
@@ -1163,7 +1415,11 @@
       "Binden",
       "Koreanisch",
       "Kimchi"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kartoffel-frueh",
@@ -1181,7 +1437,11 @@
     "tags": [
       "Kartoffel",
       "Sommer"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kartoffel-festkochend",
@@ -1199,7 +1459,11 @@
     "tags": [
       "Kartoffel",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kartoffel-halbfestkochend",
@@ -1217,7 +1481,11 @@
     "tags": [
       "Kartoffel",
       "Allrounder"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kartoffel-mehligkochend",
@@ -1235,7 +1503,11 @@
     "tags": [
       "Kartoffel",
       "Püree"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "suesskartoffel",
@@ -1253,7 +1525,11 @@
     "tags": [
       "Kartoffel",
       "Ofengemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "feta-schaf",
@@ -1272,7 +1548,11 @@
       "Käse",
       "Griechisch",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "feta-kuh",
@@ -1291,7 +1571,11 @@
       "Käse",
       "Mild",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "feta-ziege",
@@ -1310,7 +1594,11 @@
       "Käse",
       "Ziegenkäse",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-schwarz",
@@ -1328,7 +1616,11 @@
     "tags": [
       "Gewürz",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-weiss",
@@ -1346,7 +1638,11 @@
     "tags": [
       "Gewürz",
       "Fein"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-gruen",
@@ -1364,7 +1660,11 @@
     "tags": [
       "Gewürz",
       "Fruchtig"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-rosa",
@@ -1382,7 +1682,11 @@
     "tags": [
       "Gewürz",
       "Scharf"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-szechuan",
@@ -1401,7 +1705,11 @@
       "Gewürz",
       "Asiatisch",
       "Scharf"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "korianderblatt",
@@ -1419,7 +1727,11 @@
     "tags": [
       "Kräuter",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "koriandersamen",
@@ -1438,7 +1750,11 @@
       "Gewürz",
       "Curry",
       "Mörser"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "nelken",
@@ -1457,7 +1773,11 @@
       "Gewürz",
       "Winter",
       "Schmoren"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "liebstoeckel",
@@ -1475,7 +1795,11 @@
     "tags": [
       "Kräuter",
       "Suppe"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "rosmarin-frisch",
@@ -1493,7 +1817,11 @@
     "tags": [
       "Kräuter",
       "Mediterran"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "rosmarin-gerebelt",
@@ -1511,7 +1839,11 @@
     "tags": [
       "Kräuter",
       "Vorrat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "oregano",
@@ -1530,7 +1862,11 @@
       "Kräuter",
       "Mediterran",
       "Italienisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "thymian",
@@ -1548,7 +1884,11 @@
     "tags": [
       "Kräuter",
       "Mediterran"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "basilikum",
@@ -1566,7 +1906,11 @@
     "tags": [
       "Kräuter",
       "Italienisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "petersilie",
@@ -1584,7 +1928,11 @@
     "tags": [
       "Kräuter",
       "Alltag"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "dill",
@@ -1602,7 +1950,11 @@
     "tags": [
       "Kräuter",
       "Nordisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "schnittlauch",
@@ -1620,7 +1972,11 @@
     "tags": [
       "Kräuter",
       "Alltag"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "majoran",
@@ -1638,7 +1994,11 @@
     "tags": [
       "Kräuter",
       "Deutsch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "salbei",
@@ -1656,7 +2016,11 @@
     "tags": [
       "Kräuter",
       "Mediterran"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "estragon",
@@ -1674,7 +2038,11 @@
     "tags": [
       "Kräuter",
       "Französisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "bohnenkraut",
@@ -1692,7 +2060,11 @@
     "tags": [
       "Kräuter",
       "Hülsenfrüchte"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "baerlauch",
@@ -1710,7 +2082,11 @@
     "tags": [
       "Kräuter",
       "Frühling"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "lorbeerblatt",
@@ -1728,7 +2104,11 @@
     "tags": [
       "Gewürz",
       "Schmoren"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kuemmel",
@@ -1746,7 +2126,11 @@
     "tags": [
       "Gewürz",
       "Deutsch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "fenchelsamen",
@@ -1764,7 +2148,11 @@
     "tags": [
       "Gewürz",
       "Anis"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kreuzkuemmel",
@@ -1783,7 +2171,11 @@
       "Gewürz",
       "Curry",
       "Orient"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "muskatnuss",
@@ -1802,7 +2194,11 @@
       "Gewürz",
       "Süß",
       "Muskatreibe"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zimt",
@@ -1821,7 +2217,11 @@
       "Gewürz",
       "Backen",
       "Süß"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kardamom",
@@ -1840,7 +2240,11 @@
       "Gewürz",
       "Indisch",
       "Süß"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kurkuma",
@@ -1859,7 +2263,11 @@
       "Gewürz",
       "Curry",
       "Indisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "ingwer",
@@ -1878,7 +2286,11 @@
       "Gewürz",
       "Asiatisch",
       "Indisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "senfkoerner",
@@ -1896,7 +2308,11 @@
     "tags": [
       "Gewürz",
       "Einlegen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "wacholderbeeren",
@@ -1915,7 +2331,11 @@
       "Gewürz",
       "Deutsch",
       "Wild"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "piment",
@@ -1933,7 +2353,11 @@
     "tags": [
       "Gewürz",
       "Winter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "sternanis",
@@ -1952,7 +2376,11 @@
       "Gewürz",
       "Asiatisch",
       "Winter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "safran",
@@ -1970,7 +2398,11 @@
     "tags": [
       "Gewürz",
       "Fein"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "vanilleschote",
@@ -1989,7 +2421,11 @@
       "Gewürz",
       "Süß",
       "Backen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "curryblaetter",
@@ -2007,7 +2443,11 @@
     "tags": [
       "Kräuter",
       "Indisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "champignon-braun",
@@ -2025,7 +2465,11 @@
     "tags": [
       "Pilz",
       "Alltag"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "shiitake",
@@ -2044,7 +2488,11 @@
       "Pilz",
       "Asiatisch",
       "Umami"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "austernseitling",
@@ -2062,7 +2510,11 @@
     "tags": [
       "Pilz",
       "Ofengemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kraeuterseitling",
@@ -2080,7 +2532,11 @@
     "tags": [
       "Pilz",
       "Braten"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfifferling",
@@ -2098,7 +2554,11 @@
     "tags": [
       "Pilz",
       "Waldpilz"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "steinpilz",
@@ -2117,7 +2577,11 @@
       "Pilz",
       "Waldpilz",
       "Edel"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "steinpilz-getrocknet",
@@ -2136,7 +2600,11 @@
       "Pilz",
       "Vorrat",
       "Umami"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "morchel",
@@ -2155,7 +2623,11 @@
       "Pilz",
       "Frühling",
       "Edel"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "enoki",
@@ -2173,7 +2645,11 @@
     "tags": [
       "Pilz",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "mu-err-pilze",
@@ -2192,7 +2668,11 @@
       "Pilz",
       "Asiatisch",
       "Vorrat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "portobello",
@@ -2211,7 +2691,11 @@
       "Pilz",
       "Grill",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "chinakohl",
@@ -2230,7 +2714,11 @@
       "Gemüse",
       "Kohl",
       "Kimchi"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "daikon",
@@ -2249,7 +2737,11 @@
       "Gemüse",
       "Rettich",
       "Kimchi"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kimchi",
@@ -2268,7 +2760,11 @@
       "Koreanisch",
       "Fermentiert",
       "Beilage"
-    ]
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "chilischote",
@@ -2287,7 +2783,11 @@
       "Chili",
       "Gemüse",
       "Scharf"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "chili-getrocknet",
@@ -2307,7 +2807,11 @@
       "Gewürz",
       "Scharf",
       "Vorrat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-lang",
@@ -2326,7 +2830,11 @@
       "Gewürz",
       "Scharf",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-kubeben",
@@ -2345,7 +2853,11 @@
       "Gewürz",
       "Fruchtig",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-paradieskoerner",
@@ -2364,7 +2876,11 @@
       "Gewürz",
       "Westafrikanisch",
       "Scharf"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pfeffer-aleppo",
@@ -2383,7 +2899,11 @@
       "Gewürz",
       "Mild",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "linse-rot",
@@ -2402,7 +2922,11 @@
       "Hülsenfrucht",
       "Schnell",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "linse-gruen",
@@ -2421,7 +2945,11 @@
       "Hülsenfrucht",
       "Eintopf",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "linse-beluga",
@@ -2440,7 +2968,11 @@
       "Hülsenfrucht",
       "Salat",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "linse-puy",
@@ -2459,7 +2991,11 @@
       "Hülsenfrucht",
       "Bissfest",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "linse-gelb",
@@ -2478,7 +3014,11 @@
       "Hülsenfrucht",
       "Suppe",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "linse-braun",
@@ -2497,7 +3037,11 @@
       "Hülsenfrucht",
       "Eintopf",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "augenbohne",
@@ -2516,7 +3060,11 @@
       "Hülsenfrucht",
       "Westafrikanisch",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "favabohne",
@@ -2535,7 +3083,11 @@
       "Hülsenfrucht",
       "Arabisch",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kopfsalat",
@@ -2554,7 +3106,11 @@
       "Salat",
       "Blattgemüse",
       "Rohkost"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "romana",
@@ -2573,7 +3129,11 @@
       "Salat",
       "Knackig",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "rucola",
@@ -2592,7 +3152,11 @@
       "Salat",
       "Würzig",
       "Mediterran"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "feldsalat",
@@ -2611,7 +3175,11 @@
       "Salat",
       "Winter",
       "Blattgemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "eisbergsalat",
@@ -2630,7 +3198,11 @@
       "Salat",
       "Knackig",
       "Blattgemüse"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "endivie",
@@ -2649,7 +3221,11 @@
       "Salat",
       "Herbst",
       "Bitter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "radicchio",
@@ -2668,7 +3244,11 @@
       "Salat",
       "Bitter",
       "Farbe"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "salatgurke",
@@ -2687,7 +3267,11 @@
       "Gemüse",
       "Salat",
       "Sommer"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "aubergine",
@@ -2706,7 +3290,11 @@
       "Gemüse",
       "Mediterran",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "blumenkohl",
@@ -2725,7 +3313,11 @@
       "Gemüse",
       "Kohl",
       "Grundzutat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "brokkoli",
@@ -2744,7 +3336,11 @@
       "Gemüse",
       "Kohl",
       "Schnell"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "spinat",
@@ -2763,7 +3359,11 @@
       "Gemüse",
       "Blattgemüse",
       "Eisen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "mangold",
@@ -2782,7 +3382,11 @@
       "Gemüse",
       "Blattgemüse",
       "Saison"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pak-choi",
@@ -2801,7 +3405,11 @@
       "Gemüse",
       "Asiatisch",
       "Schnell"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "okra",
@@ -2820,7 +3428,11 @@
       "Gemüse",
       "Westafrikanisch",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kuerbis-hokkaido",
@@ -2839,7 +3451,11 @@
       "Gemüse",
       "Kürbis",
       "Herbst"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kuerbis-butternuss",
@@ -2858,7 +3474,11 @@
       "Gemüse",
       "Kürbis",
       "Herbst"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "fenchelknolle",
@@ -2877,7 +3497,11 @@
       "Gemüse",
       "Mediterran",
       "Aromatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "sellerie-knolle",
@@ -2896,7 +3520,11 @@
       "Gemüse",
       "Wurzelgemüse",
       "Winter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "sellerie-stange",
@@ -2915,7 +3543,11 @@
       "Gemüse",
       "Stangengemüse",
       "Suppe"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "rosenkohl",
@@ -2934,7 +3566,11 @@
       "Gemüse",
       "Kohl",
       "Winter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "gruenkohl",
@@ -2953,7 +3589,11 @@
       "Gemüse",
       "Kohl",
       "Winter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kohlrabi",
@@ -2972,7 +3612,11 @@
       "Gemüse",
       "Kohl",
       "Mild"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "pastinake",
@@ -2991,7 +3635,11 @@
       "Gemüse",
       "Wurzelgemüse",
       "Winter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "steckruebe",
@@ -3010,7 +3658,11 @@
       "Gemüse",
       "Wurzelgemüse",
       "Winter"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "spitzkohl",
@@ -3029,7 +3681,11 @@
       "Gemüse",
       "Kohl",
       "Schnell"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "wirsing",
@@ -3048,7 +3704,11 @@
       "Gemüse",
       "Kohl",
       "Herbst"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "mais",
@@ -3067,7 +3727,11 @@
       "Gemüse",
       "Sommer",
       "Sättigungsbeilage"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kochbanane",
@@ -3086,7 +3750,11 @@
       "Gemüse",
       "Westafrikanisch",
       "Sättigungsbeilage"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "yamswurzel",
@@ -3105,7 +3773,11 @@
       "Gemüse",
       "Westafrikanisch",
       "Sättigungsbeilage"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "bohnen-gruen",
@@ -3124,7 +3796,11 @@
       "Gemüse",
       "Hülsenfrucht",
       "Sommer"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "papaya",
@@ -3143,7 +3819,11 @@
       "Gemüse",
       "Asiatisch",
       "Salat"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "avocado",
@@ -3162,7 +3842,11 @@
       "Gemüse",
       "Cremig",
       "Mexikanisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "tahin",
@@ -3182,7 +3866,11 @@
       "Sesam",
       "Arabisch",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "tamarinde",
@@ -3201,7 +3889,11 @@
       "Vorrat",
       "Sauer",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "berbere",
@@ -3220,7 +3912,11 @@
       "Gewürz",
       "Äthiopisch",
       "Scharf"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "ras-el-hanout",
@@ -3239,7 +3935,11 @@
       "Gewürz",
       "Marokkanisch",
       "Orient"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "baharat",
@@ -3258,7 +3958,11 @@
       "Gewürz",
       "Arabisch",
       "Würzig"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zaatar",
@@ -3277,7 +3981,11 @@
       "Gewürz",
       "Arabisch",
       "Kräuterig"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "sumach",
@@ -3296,7 +4004,11 @@
       "Gewürz",
       "Säuerlich",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "harissa",
@@ -3315,7 +4027,11 @@
       "Vorrat",
       "Scharf",
       "Nordafrikanisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "datteln",
@@ -3334,7 +4050,11 @@
       "Vorrat",
       "Süß",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "granatapfelsirup",
@@ -3353,7 +4073,11 @@
       "Vorrat",
       "Säuerlich",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "sesam",
@@ -3372,7 +4096,11 @@
       "Vorrat",
       "Samen",
       "Topping"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "kokosraspeln",
@@ -3391,7 +4119,11 @@
       "Vorrat",
       "Kokos",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "weinblaetter",
@@ -3410,7 +4142,11 @@
       "Vorrat",
       "Arabisch",
       "Vegetarisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "filoteig",
@@ -3429,7 +4165,11 @@
       "Backen",
       "Teig",
       "Arabisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "reisnudeln",
@@ -3448,7 +4188,11 @@
       "Nudeln",
       "Asiatisch",
       "Glutenfrei"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "glasnudeln",
@@ -3467,7 +4211,11 @@
       "Nudeln",
       "Asiatisch",
       "Glutenfrei"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "reisbandnudeln",
@@ -3486,7 +4234,11 @@
       "Nudeln",
       "Asiatisch",
       "Glutenfrei"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "maismehl",
@@ -3505,7 +4257,11 @@
       "Getreide",
       "Afrikanisch",
       "Glutenfrei"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "tofu",
@@ -3524,7 +4280,11 @@
       "Vegetarisch",
       "Protein",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "erdnuesse",
@@ -3544,7 +4304,11 @@
       "Protein",
       "Westafrikanisch",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "galgant",
@@ -3563,7 +4327,11 @@
       "Gewürz",
       "Asiatisch",
       "Frisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "zitronengras",
@@ -3582,7 +4350,11 @@
       "Gewürz",
       "Asiatisch",
       "Zitrusig"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "limettenblaetter",
@@ -3601,7 +4373,11 @@
       "Gewürz",
       "Asiatisch",
       "Zitrusig"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "minze",
@@ -3621,7 +4397,11 @@
       "Frisch",
       "Arabisch",
       "Asiatisch"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   },
   {
     "id": "walnuss",
@@ -3640,6 +4420,10 @@
       "Vorrat",
       "Nüsse",
       "Backen"
-    ]
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true
   }
 ]

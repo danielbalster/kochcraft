@@ -26,7 +26,11 @@
       "name": "Chinakohl",
       "amount": 1000,
       "unit": "g",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
@@ -35,7 +39,11 @@
       "amount": 50,
       "unit": "g",
       "mandatory": true,
-      "note": "grob, zum Einlegen"
+      "note": "grob, zum Einlegen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
@@ -43,15 +51,23 @@
       "amount": 2,
       "unit": "l",
       "mandatory": true,
-      "note": "zum Wässern"
+      "note": "zum Wässern",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "paste",
       "subRecipeId": "basis-kimchi-paste",
       "name": "Kimchi-Paste",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "fruehlingszwiebel",
@@ -59,7 +75,11 @@
       "name": "Frühlingszwiebeln",
       "amount": 4,
       "unit": "Stk.",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "daikon",
@@ -67,7 +87,11 @@
       "name": "Daikon (Rettich)",
       "amount": 200,
       "unit": "g",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

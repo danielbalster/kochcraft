@@ -28,18 +28,19 @@ A feature is final only after explicit user approval. Completed implementation i
 | Feature | Status | Approval | Summary |
 | --- | --- | --- | --- |
 | [app-shell](app-shell/spec.md) | implemented | approved | Installable German PWA, themes, routing, persistence, hosting |
-| [recipe-catalog](recipe-catalog/spec.md) | implemented | approved | Static recipes, search, categories, daily suggestion, discovery carousel, shuffled pagination, detail |
-| [recipe-content](recipe-content/spec.md) | implemented | approved | Cuisine categories, bread section, alternatives, appliances, compiler content |
-| [ingredient-checkin](ingredient-checkin/spec.md) | implemented | approved | Scaled ingredient checklist with tags and alternatives |
+| [recipe-catalog](recipe-catalog/spec.md) | implemented | pending user approval | Static recipes, search, categories, daily suggestion, discovery carousel, shuffled pagination, detail |
+| [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
+| [ingredient-checkin](ingredient-checkin/spec.md) | implemented | pending user approval | Scaled ingredient checklist with tags and alternatives |
 | [time-management](time-management/spec.md) | implemented | approved | Timing summary and compact concurrent flow graph |
-| [equipment-mode](equipment-mode/spec.md) | implemented | approved | Equipment selection and appliance-aware step variants |
+| [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection and appliance-aware step variants |
 | [preparation-mode](preparation-mode/spec.md) | implemented | approved | Relaxed checklist for non-time-critical tasks |
 | [cooking-mode](cooking-mode/spec.md) | implemented | approved | Step-by-step cooking with timers, alerts and resume |
-| [recipe-editor](recipe-editor/spec.md) | implemented | approved | In-app workspace, auto ids, local reference databases with merge/branch, machine interface, export and compiler authoring |
+| [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app workspace, auto ids, local reference databases with merge/branch, machine interface, export and compiler authoring |
 | [install-qr](install-qr/spec.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
-| [food-compiler](food-compiler/spec.md) | implemented | approved | Configurable recipe slots, presets, guidance and compiled cooking flow |
+| [food-compiler](food-compiler/spec.md) | implemented | pending user approval | Configurable recipe slots, presets, guidance and compiled cooking flow |
 | [development-workflow](development-workflow/spec.md) | implemented | approved | Spec-driven skill, approval gate and session handover |
 | [sub-recipes](sub-recipes/spec.md) | implemented | approved | Reusable component recipes referenced from parent ingredients, optional full include |
+| [dietary-filters](dietary-filters/spec.md) | implemented | pending user approval | Persisted global vegan/vegetarian/halal/kosher flags and filters for recipes and ingredients, kitchen hygiene notes |
 
 ## Current Snapshot
 
@@ -55,4 +56,5 @@ A feature is final only after explicit user approval. Completed implementation i
 - Home screen presents a randomized discovery carousel and shuffled, finite-paginated browsing.
 - Food Compiler is implemented with eight German seed compiler recipes, including a bread compiler.
 - Sub-recipes are implemented: first-class `Basisrezepte` recipes referenced from parent ingredients, pre-made by default and optionally merged into the parent flow; dressings, sauces, doughs, marinades, pastes and bases are extracted across the recipe collection and compiler options.
+- Dietary flags (vegan, vegetarian, halal, kosher) cover all ingredients, a persisted global filter applies strictly to recipes, compiler options, check-in and the editor database, and equipment entries carry kitchen hygiene notes with general hygiene rules.
 - See `HANDOVER.md` for current focus and next steps.

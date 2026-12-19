@@ -17,6 +17,7 @@ All data is stored in IndexedDB (`kochcraft`, store `editorDatabase`, key `main`
 ```js
 const db = await window.kochcraft.database.get()
 await window.kochcraft.database.list('ingredients')
+await window.kochcraft.database.list('ingredients', { dietary: ['vegan', 'halal'] })
 await window.kochcraft.database.upsert('ingredients', { name: 'Kurkuma', category: 'Gewürze', defaultUnit: 'TL' })
 await window.kochcraft.database.upsert('ingredients', { id: 'salz', background: 'Neuer Hintergrund' })
 await window.kochcraft.database.remove('processing', 'roh')
@@ -35,10 +36,23 @@ Collections: `ingredients`, `equipment`, `processing`, `units`.
 
 ```js
 await window.kochcraft.recipes.list({ search: 'pizza', category: 'italian', tag: 'Vegetarisch' })
+await window.kochcraft.recipes.list({ dietary: ['vegetarian', 'kosher'] })
 await window.kochcraft.recipes.get('pizza')
 ```
 
-`category` accepts a category id, German label or tag name. `tag` matches a recipe tag ignoring case and accents. `search` uses the same normalized token search as the app.
+`category` accepts a category id, German label or tag name. `tag` matches a recipe tag ignoring case and accents. `search` uses the same normalized token search as the app. `dietary` accepts `vegan`, `vegetarian`, `halal` and `kosher` and applies the same strict AND filtering as the app; unverified or false flags exclude the recipe.
+
+## Global dietary filters
+
+```js
+await window.kochcraft.filters.get()
+await window.kochcraft.filters.set(['vegan', 'halal'])
+await window.kochcraft.filters.clear()
+```
+
+The global filter persists in the `settings` store under `dietaryFilters` and is shared with the open app UI.
+
+Ingredient database entries include boolean `vegan`, `vegetarian`, `halal` and `kosher` fields; equipment entries include `hygiene`.
 
 ## Drafts
 

@@ -28,15 +28,23 @@
       "unit": "g",
       "alternatives": [
         "Tagliatelle"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sauce",
       "subRecipeId": "basis-sauce-bolognese",
       "name": "Bolognese-Sauce",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "basilikum",
@@ -44,7 +52,11 @@
       "name": "Basilikum",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "parmesan",
@@ -55,7 +67,11 @@
       "unit": "g",
       "alternatives": [
         "Hefeflocken (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     }
   ],
   "equipment": [

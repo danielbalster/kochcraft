@@ -29,14 +29,22 @@
       "unit": "ml",
       "alternatives": [
         "Hafercreme (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "eigelb",
       "name": "Eigelb",
       "mandatory": true,
       "amount": 5,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -44,7 +52,11 @@
       "name": "Zucker",
       "mandatory": true,
       "amount": 100,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "vanille",
@@ -55,14 +67,22 @@
       "unit": "Stk.",
       "alternatives": [
         "1 TL Vanilleextrakt"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker-kruste",
       "name": "Brauner Zucker",
       "mandatory": true,
       "amount": 4,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

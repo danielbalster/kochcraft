@@ -1,4 +1,6 @@
 import { Link } from 'react-router-dom';
+import { DietBadges } from './DietBadges';
+import { recipeDietFlags } from '../lib/dietary';
 import { hasCompiler } from '../lib/foodCompiler';
 import { assetUrl, formatMinutes } from '../lib/recipes';
 import type { Recipe } from '../lib/types';
@@ -20,6 +22,7 @@ export function RecipeCard({ recipe }: { recipe: Recipe }) {
           {hasCompiler(recipe) ? <span className="tag tag-compiler">Food Compiler</span> : null}
         </div>
         <h3>{recipe.title}</h3>
+        <DietBadges flags={recipeDietFlags(recipe)} className="diet-badges-card" />
         <p>{recipe.description}</p>
         <div className="recipe-card-meta">
           <span>

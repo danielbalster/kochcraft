@@ -21,7 +21,11 @@
       "name": "Äpfel",
       "amount": 600,
       "unit": "g",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -29,21 +33,33 @@
       "name": "Zucker",
       "amount": 2,
       "unit": "EL",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zitrone",
       "name": "Zitronensaft",
       "amount": 1,
       "unit": "EL",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
       "name": "Wasser",
       "amount": 50,
       "unit": "ml",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

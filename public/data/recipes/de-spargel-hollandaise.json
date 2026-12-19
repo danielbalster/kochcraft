@@ -25,7 +25,11 @@
       "name": "Weißer Spargel",
       "mandatory": true,
       "amount": 1,
-      "unit": "kg"
+      "unit": "kg",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "kartoffeln",
@@ -33,15 +37,23 @@
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 600,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sauce",
       "subRecipeId": "basis-sauce-hollandaise",
       "name": "Sauce Hollandaise",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "petersilie",
@@ -49,7 +61,11 @@
       "name": "Petersilie",
       "mandatory": false,
       "amount": 0.5,
-      "unit": "Bund"
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

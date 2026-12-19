@@ -26,7 +26,11 @@
       "amount": 600,
       "unit": "g",
       "mandatory": true,
-      "note": "festkochend"
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "rindersteak",
@@ -37,19 +41,31 @@
       "alternatives": [
         "Wildschweinsteaks",
         "Blumenkohlsteaks (vegetarisch)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -59,7 +75,11 @@
       "mandatory": true,
       "alternatives": [
         "Butterschmalz"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "butter",
@@ -70,7 +90,11 @@
       "mandatory": false,
       "alternatives": [
         "Pflanzenmargarine"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -78,7 +102,11 @@
       "name": "Knoblauchzehe",
       "amount": 1,
       "unit": "Stk.",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "thymian",
@@ -89,7 +117,11 @@
       "mandatory": false,
       "alternatives": [
         "Rosmarin"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -97,7 +129,11 @@
       "name": "Chiliflocken",
       "amount": 1,
       "unit": "Prise",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

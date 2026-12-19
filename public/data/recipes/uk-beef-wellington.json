@@ -29,7 +29,11 @@
       "alternatives": [
         "Seitanbraten (vegan)",
         "Pilzbraten (vegetarisch)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "pilze",
@@ -37,7 +41,11 @@
       "name": "Champignons",
       "mandatory": true,
       "amount": 400,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "schinken",
@@ -47,7 +55,11 @@
       "unit": "Scheiben",
       "alternatives": [
         "Räuchertofu (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "senf",
@@ -55,7 +67,11 @@
       "name": "Dijon-Senf",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "thymian",
@@ -63,7 +79,11 @@
       "name": "Thymian",
       "mandatory": true,
       "amount": 2,
-      "unit": "Zweige"
+      "unit": "Zweige",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "blätterteig",
@@ -73,7 +93,11 @@
       "unit": "Rolle (275 g)",
       "alternatives": [
         "veganer Blätterteig"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "eigelb",
@@ -83,26 +107,42 @@
       "unit": "Stk.",
       "alternatives": [
         "Pflanzendrink zum Bestreichen (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
       "name": "Öl",
       "mandatory": true,
       "amount": 2,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

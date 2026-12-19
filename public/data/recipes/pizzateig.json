@@ -26,7 +26,11 @@
       "alternatives": [
         "Weizenmehl Type 550"
       ],
-      "note": "plus etwas Mehl zum Bestäuben"
+      "note": "plus etwas Mehl zum Bestäuben",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "teig-wasser",
@@ -37,7 +41,11 @@
       "note": "lauwarm, nicht heiß",
       "alternatives": [
         "Milch (für einen weicheren Teig)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "teig-hefe",
@@ -49,7 +57,11 @@
       "alternatives": [
         "1 Päckchen Trockenhefe"
       ],
-      "note": "kann durch 1 Päckchen Trockenhefe ersetzt werden"
+      "note": "kann durch 1 Päckchen Trockenhefe ersetzt werden",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "teig-salz",
@@ -57,7 +69,11 @@
       "name": "Salz",
       "amount": 10,
       "unit": "g",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "teig-oel",
@@ -65,7 +81,11 @@
       "name": "Olivenöl",
       "amount": 2,
       "unit": "EL",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

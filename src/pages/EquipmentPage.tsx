@@ -10,15 +10,15 @@ import {
   recipeHasVariants,
   variantEquipmentIds,
 } from '../lib/recipes';
-import { useEquipment } from '../lib/useRecipes';
+import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function EquipmentPage() {
   const { id } = useParams();
-  const catalog = useEquipment();
+  const catalogData = useEquipmentCatalog();
   const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
 
-  if (!loaded || !catalog) {
+  if (!loaded || !catalogData) {
     return (
       <div className="page">
         <p className="status-note">Geräte werden geladen ...</p>
@@ -39,6 +39,8 @@ export function EquipmentPage() {
     return <CompilerNotice recipe={recipe} missingSlots={missingSlots} />;
   }
 
+  const catalog = catalogData.equipment;
+  const hygieneRules = catalogData.hygieneRules ?? [];
   const mandatoryIds = getMandatoryEquipmentIds(recipe);
   const selected = getSelectedEquipment(recipe, state.equipment);
   const relevantIds = new Set(recipeEquipmentIds(recipe));
@@ -80,6 +82,17 @@ export function EquipmentPage() {
         </p>
       </header>
 
+      {hygieneRules.length > 0 ? (
+        <section className="card hygiene-rules" aria-labelledby="hygiene-rules-heading">
+          <h2 id="hygiene-rules-heading">Küchenhygiene: Regeln &amp; Best Practices</h2>
+          <ul>
+            {hygieneRules.map((rule) => (
+              <li key={rule}>{rule}</li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
       {variantsAvailable ? (
         <div className="info-box">
           <strong>Geräteabhängige Schritte:</strong> Mit{' '}
@@ -117,6 +130,12 @@ export function EquipmentPage() {
                       {mandatory ? <span className="pill pill-mandatory">Pflicht</span> : null}
                       {!mandatory && enhances ? <span className="pill pill-soft">passt Schritte an</span> : null}
                     </label>
+                    {item.hygiene ? (
+                      <details className="equipment-hygiene">
+                        <summary>Hygiene &amp; Reinigung</summary>
+                        <p>{item.hygiene}</p>
+                      </details>
+                    ) : null}
                   </li>
                 );
               })}

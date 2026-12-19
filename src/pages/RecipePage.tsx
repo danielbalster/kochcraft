@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerPanel } from '../components/CompilerPanel';
+import { DietBadges } from '../components/DietBadges';
 import { SubRecipePanel } from '../components/SubRecipePanel';
 import { ChefIcon, ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, UsersIcon } from '../components/Icons';
 import {
@@ -10,11 +11,14 @@ import {
   recipeSeasonsLabel,
 } from '../lib/recipes';
 import { primeAudio } from '../lib/audio';
+import { recipeDietFlags, recipeMatchesDiet } from '../lib/dietary';
+import { useDietaryFilters } from '../lib/useDietaryFilters';
 import { requestNotificationPermission } from '../lib/notifications';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function RecipePage() {
   const { id } = useParams();
+  const { activeFlags, hasActiveFilters, clearFlags } = useDietaryFilters();
   const {
     recipe,
     source,
@@ -134,6 +138,15 @@ export function RecipePage() {
             {isCompiler ? <span className="tag tag-compiler">Food Compiler</span> : null}
           </div>
           <h1>{recipe.title}</h1>
+          <DietBadges flags={recipeDietFlags(recipe)} className="diet-badges-detail" />
+          {hasActiveFilters && !recipeMatchesDiet(recipe, activeFlags) ? (
+            <div className="info-box">
+              <strong>Ernährungsfilter:</strong> Dieses Rezept erfüllt nicht alle aktiven Kriterien.{' '}
+              <button type="button" className="button button-small button-ghost" onClick={clearFlags}>
+                Filter zurücksetzen
+              </button>
+            </div>
+          ) : null}
           <p className="recipe-description">{recipe.description}</p>
 
           <div className="meta-row meta-row-large">

@@ -40,6 +40,12 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 - The home screen offers category filters with recipe counts and a short category description.
 - Selecting a category filters the recipe grid to that section; searching covers the whole collection.
 
+### Dietary filters
+
+- A persisted global multi-select filter for Vegan, Vegetarisch, Halal and Kosher filters the catalog strictly: an entry must explicitly confirm every active criterion.
+- The filter applies to search results, category counts, category browsing, the daily suggestion and the discovery carousel.
+- Recipe cards and the recipe detail screen show dietary badges and the detail screen notes when a recipe does not match active criteria.
+
 ### Daily suggestion
 
 - The home screen presents one daily suggestion chosen from recipes suitable for the current season.

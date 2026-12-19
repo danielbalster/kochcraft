@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
-import { loadEquipment, loadRecipes } from './recipes';
-import type { EquipmentItem, Recipe } from './types';
+import { loadEquipment, loadEquipmentCatalog, loadRecipes } from './recipes';
+import type { EquipmentCatalog, EquipmentItem, Recipe } from './types';
 
 export function useRecipes() {
   const [recipes, setRecipes] = useState<Recipe[] | null>(null);
@@ -41,4 +41,24 @@ export function useEquipment() {
   }, []);
 
   return equipment;
+}
+
+export function useEquipmentCatalog() {
+  const [catalog, setCatalog] = useState<EquipmentCatalog | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    loadEquipmentCatalog()
+      .then((loaded) => {
+        if (active) setCatalog(loaded);
+      })
+      .catch(() => {
+        if (active) setCatalog({ equipment: [] });
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  return catalog;
 }

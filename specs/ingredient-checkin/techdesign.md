@@ -9,6 +9,7 @@ Ingredient definition from recipe JSON:
 - `mandatory`
 - optional `alternatives` (German names)
 - optional `note`
+- boolean dietary flags `vegan`, `vegetarian`, `halal`, `kosher`
 
 Persisted state in `recipeState[recipeId].ingredients`:
 
@@ -29,7 +30,8 @@ Record<string, { checked: boolean; alternative?: string }>
 - Loads the recipe collection and per-recipe state.
 - Reads the selected portions from state, falling back to the recipe's base servings.
 - Renders a summary card with progress bar, available count, missing mandatory count and optional count.
-- Renders one row per ingredient with a custom checkbox, scaled amount, note, mandatory/optional badge and alternative chips.
+- Filters ingredients and sub-recipe references strictly by the active global dietary filter, reports hidden ingredients and calculates progress from visible rows.
+- Renders one row per visible ingredient with a custom checkbox, scaled amount, note, mandatory/optional badge, dietary badges and alternative chips.
 - Updates state through `useRecipeState` with functional updaters so rapid toggles remain consistent.
 
 ## Interaction Rules

@@ -23,6 +23,8 @@ Out of scope: appliance connectivity, remote control of kitchen devices, and inv
 
 - A shared catalog lists equipment with German names and categories such as preparation, cooking, baking and multifunction.
 - The catalog covers common tools such as kitchen knife, cutting board, peeler, scale, pot, pan, stove, induction cooktop, oven, air fryer, steamer, plancha, sous-vide unit, kitchen machine with cooking function, blender and immersion blender.
+- Every equipment item carries a German hygiene and cleaning note covering cross-contamination, cleaning and care.
+- The catalog provides a general list of kitchen hygiene rules and best practices.
 
 ### Recipe equipment requirements
 
@@ -38,6 +40,8 @@ Out of scope: appliance connectivity, remote control of kitchen devices, and inv
 - Mandatory items show a German mandatory badge.
 - Equipment that unlocks a recipe variant carries a hint badge.
 - An info box explains which appliances adapt the cooking steps and whether a matching variant is currently active.
+- Each relevant equipment item offers a collapsible `Hygiene & Reinigung` note.
+- A general kitchen hygiene section lists the catalog's best-practice rules.
 - Toggling equipment updates the persisted selection.
 
 ### Variant influence

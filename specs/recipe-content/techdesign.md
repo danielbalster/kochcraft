@@ -40,6 +40,14 @@
 - `public/data/equipment.json` adds generic entries for preparation and multifunction tools without brand names.
 - `public/data/recipes/as-kimchi.json` is listed in `index.json`, uses `public/media/recipes/as-kimchi.png`, and carries the `Asiatische Küche` and `Vegetarisch` tags.
 
+## Dietary Flags and Hygiene Data
+
+- Every ingredient in `public/data/editor/ingredients.json` carries boolean `vegan`, `vegetarian`, `halal` and `kosher` flags; every recipe ingredient and compiler option ingredient in `public/data/recipes/` carries the same flags.
+- Sub-recipe reference ingredients derive their flags from the referenced base recipe ingredients.
+- Classification is conservative: plant foods confirm all four flags; animal products, alcohol, pork, shellfish and conventional animal-rennet cheeses are flagged according to the policy in the dietary filters decisions.
+- Every equipment entry in `public/data/equipment.json` carries a German `hygiene` note; the catalog root carries `hygieneRules` with general kitchen hygiene best practices.
+- `public/data/editor/version.json` advances the seed version so editor databases merge the flags and hygiene notes.
+
 ## Recipe Adaptation to Reference Data
 
 - Existing recipe ingredient entries carry `catalogId` references to matching seed database entries, including name-specific mappings for paprika grades, pepper varieties, rice and potato types, feta varieties, tomatoes, herbs and spices.

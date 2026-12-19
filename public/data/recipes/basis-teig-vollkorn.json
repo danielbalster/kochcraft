@@ -21,14 +21,22 @@
       "name": "Weizenvollkornmehl",
       "mandatory": true,
       "amount": 400,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "roggenvollkorn",
       "name": "Roggenvollkornmehl",
       "mandatory": true,
       "amount": 200,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
@@ -38,7 +46,11 @@
       "unit": "ml",
       "alternatives": [
         "Buttermilch"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "hefe",
@@ -49,7 +61,11 @@
       "unit": "g",
       "alternatives": [
         "1 Päckchen Trockenhefe"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
@@ -57,7 +73,11 @@
       "name": "Salz",
       "mandatory": true,
       "amount": 10,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "honig",
@@ -68,14 +88,22 @@
       "unit": "EL",
       "alternatives": [
         "Zuckerrübensirup (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "koerner",
       "name": "Sonnenblumen- und Leinsamen",
       "mandatory": false,
       "amount": 60,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

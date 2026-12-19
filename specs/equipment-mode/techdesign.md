@@ -7,8 +7,14 @@ Equipment catalog (`public/data/equipment.json`):
 ```json
 {
   "equipment": [
-    { "id": "messer", "name": "Küchenmesser", "category": "Vorbereitung" }
-  ]
+    {
+      "id": "messer",
+      "name": "Küchenmesser",
+      "category": "Vorbereitung",
+      "hygiene": "German cleaning and cross-contamination guidance"
+    }
+  ],
+  "hygieneRules": ["German kitchen hygiene best practices"]
 }
 ```
 
@@ -26,7 +32,8 @@ Record<string, { instruction: string; durationMinutes?: number; equipmentState?:
 
 ## Helpers
 
-- `loadEquipment()` loads and caches the catalog.
+- `loadEquipmentCatalog()` loads and caches the full catalog including `hygieneRules`; `loadEquipment()` returns the equipment list from it.
+- `useEquipmentCatalog()` exposes the catalog to the equipment screen.
 - `equipmentName(catalog, id)` resolves a German display name with the id as fallback.
 - `getMandatoryEquipmentIds(recipe)` collects mandatory equipment ids.
 - `getSelectedEquipment(recipe, stored)` returns the stored selection merged with mandatory ids, or mandatory ids when nothing is stored.
@@ -40,7 +47,7 @@ Record<string, { instruction: string; durationMinutes?: number; equipmentState?:
 
 - Loads recipe collection, equipment catalog and recipe state.
 - Filters the catalog to `recipeEquipmentIds(recipe)` and groups the remaining items by category while preserving catalog order.
-- Renders each item as a checkbox row with mandatory badge and variant hint badge.
+- Renders general hygiene rules in a dedicated section and each item as a checkbox row with mandatory badge, variant hint badge and collapsible hygiene note.
 - Mandatory checkboxes are checked and disabled.
 - Toggling an optional item updates the stored selection through `useRecipeState`.
 - Displays a variant info box naming the appliances that adjust the steps.

@@ -28,7 +28,7 @@
 | `steps` | CookingStep[] | Ordered cooking instructions |
 | `compiler` | CompilerConfig? | Optional Food Compiler slots, presets and guidance; see the food compiler technical design |
 
-Ingredient fields: `id`, `name`, optional `amount`, optional `unit`, `mandatory`, optional `alternatives`, optional `note`.
+Ingredient fields: `id`, `name`, optional `amount`, optional `unit`, `mandatory`, optional `alternatives`, optional `note` and the boolean dietary flags `vegan`, `vegetarian`, `halal` and `kosher`.
 
 Cooking step fields: `id`, `phaseId`, `title`, `instruction`, optional `durationMinutes`, optional `concurrent`, optional `backgroundTimer`, optional `equipmentIds`, optional `equipmentState`, optional `ingredients`, optional `variants`, optional `alertText`, optional `nextHint`.
 
@@ -45,6 +45,12 @@ Cooking step fields: `id`, `phaseId`, `title`, `instruction`, optional `duration
 ## Search
 
 `normalizeText()` lowercases text, decomposes accents and strips combining marks. `searchRecipes()` splits the query into tokens and keeps recipes whose combined searchable text contains every token.
+
+## Dietary Filtering
+
+- `src/lib/dietary.ts` derives recipe flags from all recipe ingredients and applies strict matching; missing or false flags exclude an entry while a criterion is active.
+- `HomePage` reads the persisted global filter through `useDietaryFilters()`, computes `filteredRecipes` first and derives search, category counts, category results, daily suggestion and discovery from it.
+- `RecipeCard` and `RecipePage` render derived dietary badges through `DietBadges`; `RecipePage` shows an info box with a reset action when the recipe does not match the active criteria.
 
 ## Seasonal Suggestion
 

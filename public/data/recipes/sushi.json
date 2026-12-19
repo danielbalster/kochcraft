@@ -30,21 +30,33 @@
       "mandatory": true,
       "alternatives": [
         "Milchreis"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
       "name": "Wasser",
       "amount": 240,
       "unit": "ml",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "reisessig",
       "name": "Reisessig",
       "amount": 30,
       "unit": "ml",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -52,7 +64,11 @@
       "name": "Zucker",
       "amount": 1,
       "unit": "EL",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
@@ -60,7 +76,11 @@
       "name": "Salz",
       "amount": 1,
       "unit": "TL",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [
@@ -401,7 +421,11 @@
                 "name": "Nori-Blätter",
                 "amount": 4,
                 "unit": "Blätter",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -460,7 +484,11 @@
                 "name": "Nori-Blätter",
                 "amount": 4,
                 "unit": "Blätter",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -494,14 +522,22 @@
                 "name": "Nori-Blätter",
                 "amount": 2,
                 "unit": "Blätter",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "format-sesam",
                 "name": "Gerösteter Sesam",
                 "amount": 2,
                 "unit": "EL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -558,7 +594,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Avocado (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Fisch immer kalt halten und zügig verarbeiten."
@@ -577,7 +617,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Herzhaftes Pilztopping (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -591,7 +635,11 @@
                 "name": "Avocado",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -605,7 +653,11 @@
                 "name": "Salatgurke",
                 "amount": 0.5,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -619,7 +671,11 @@
                 "name": "Karotte",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -633,7 +689,11 @@
                 "name": "Eier",
                 "amount": 2,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -651,7 +711,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Avocado (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": false
               }
             ]
           },
@@ -665,7 +729,11 @@
                 "name": "Frischkäse",
                 "amount": 80,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -679,7 +747,11 @@
                 "name": "Mango",
                 "amount": 0.5,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -696,7 +768,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Halloumi (vegetarisch)"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Tofu vor dem Braten gut trocken tupfen."
@@ -711,7 +787,11 @@
                 "name": "Shiitake-Pilze",
                 "mandatory": false,
                 "amount": 120,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -735,7 +815,11 @@
                 "name": "Gerösteter Sesam",
                 "amount": 1,
                 "unit": "EL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -749,7 +833,11 @@
                 "name": "Sojasauce",
                 "amount": 4,
                 "unit": "EL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -763,7 +851,11 @@
                 "name": "Wasabi",
                 "amount": 1,
                 "unit": "TL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -777,7 +869,11 @@
                 "name": "Eingelegter Ingwer",
                 "amount": 50,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -791,7 +887,11 @@
                 "name": "Chiliflocken",
                 "mandatory": false,
                 "amount": 1,
-                "unit": "Prise"
+                "unit": "Prise",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }

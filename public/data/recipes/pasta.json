@@ -24,13 +24,21 @@
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -38,7 +46,11 @@
       "name": "Olivenöl",
       "amount": 2,
       "unit": "EL",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [
@@ -417,7 +429,11 @@
                 "name": "Spaghetti",
                 "amount": 400,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -431,7 +447,11 @@
                 "name": "Penne",
                 "amount": 400,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -445,7 +465,11 @@
                 "name": "Rigatoni",
                 "amount": 400,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -459,7 +483,11 @@
                 "name": "Tagliatelle",
                 "amount": 400,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -486,7 +514,11 @@
                 "name": "Tomatensauce",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -501,7 +533,11 @@
                 "name": "Carbonara-Sauce",
                 "amount": 0.5,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ],
             "tip": "Die Eier erst bei ausgeschalteter Hitze unterheben, sonst gerinnen sie."
@@ -517,7 +553,11 @@
                 "name": "Grünes Pesto",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
               }
             ],
             "tip": "Pesto nicht mitkochen – erst mit dem Kochwasser cremig rühren."
@@ -533,7 +573,11 @@
                 "name": "Aglio-e-Olio-Sauce",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -548,7 +592,11 @@
                 "name": "Arrabbiata-Sauce",
                 "amount": 0.5,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Die Schärfe kommt aus der Chili – sparsam beginnen und abschmecken."
@@ -564,7 +612,11 @@
                 "name": "Puttanesca-Sauce",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Sardellen in Öl zerfallen lassen – sie geben der Sauce den salzigen Tiefgang."
@@ -580,7 +632,11 @@
                 "name": "Bolognese-Sauce",
                 "amount": 0.5,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ],
             "tip": "Sauce 20 Minuten offen einkochen lassen, damit sie sämig wird."
@@ -596,7 +652,11 @@
                 "name": "Cacio-e-Pepe-Sauce",
                 "amount": 0.5,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
               }
             ],
             "tip": "Käse und Kochwasser erst bei lauwarmer Hitze vermengen, sonst klumpt die Sauce."
@@ -612,7 +672,11 @@
                 "name": "Sauce alla Norma",
                 "amount": 0.5,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Aubergine vor dem Schmoren in Öl goldbraun braten."
@@ -637,7 +701,11 @@
                 "name": "Parmesan zum Servieren",
                 "amount": 40,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
               }
             ]
           },
@@ -652,7 +720,11 @@
                 "name": "Frisches Basilikum",
                 "amount": 0.5,
                 "unit": "Bund",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -666,7 +738,11 @@
                 "name": "Rucola",
                 "amount": 50,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -680,7 +756,11 @@
                 "name": "Chiliflocken",
                 "amount": 1,
                 "unit": "Prise",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -695,7 +775,11 @@
                 "name": "Champignons",
                 "amount": 150,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "equipment": [
@@ -742,7 +826,11 @@
                 "alternatives": [
                   "Tofu (vegan)",
                   "Tempeh (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ],
             "steps": [
@@ -780,7 +868,11 @@
                 "name": "Babyspinat",
                 "amount": 100,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -795,7 +887,11 @@
                 "name": "Zucchini",
                 "mandatory": false,
                 "amount": 1,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -813,7 +909,11 @@
                 "unit": "g",
                 "alternatives": [
                   "veganer Feta"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -830,7 +930,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Halloumi (vegetarisch)"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }

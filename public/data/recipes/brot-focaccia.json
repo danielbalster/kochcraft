@@ -24,9 +24,13 @@
       "id": "teig",
       "subRecipeId": "basis-teig-focaccia",
       "name": "Focaccia-Teig",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "grobes-salz",
@@ -34,7 +38,11 @@
       "name": "Grobes Meersalz",
       "mandatory": false,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tomaten",
@@ -42,7 +50,11 @@
       "name": "Kirschtomaten",
       "mandatory": false,
       "amount": 150,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

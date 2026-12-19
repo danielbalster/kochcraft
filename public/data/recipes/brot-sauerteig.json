@@ -24,9 +24,13 @@
       "id": "teig",
       "subRecipeId": "basis-teig-sauerteig",
       "name": "Sauerteig-Teig",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

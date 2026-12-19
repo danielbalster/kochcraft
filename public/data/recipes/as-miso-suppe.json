@@ -26,7 +26,11 @@
       "name": "Gemüsebrühe oder Dashi",
       "mandatory": true,
       "amount": 800,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": false
     },
     {
       "id": "miso",
@@ -36,7 +40,11 @@
       "unit": "EL",
       "alternatives": [
         "dunkle Miso-Paste"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "tofu",
@@ -46,7 +54,11 @@
       "unit": "g",
       "alternatives": [
         "fester Tofu"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "fruehlingszwiebel",
@@ -54,7 +66,11 @@
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ingwer",
@@ -62,21 +78,33 @@
       "name": "Frischer Ingwer",
       "mandatory": false,
       "amount": 10,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wakame",
       "name": "Wakame-Algen",
       "mandatory": false,
       "amount": 10,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "sesam",
       "name": "Sesam",
       "mandatory": false,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

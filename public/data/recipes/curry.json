@@ -27,7 +27,11 @@
       "name": "Zwiebeln",
       "amount": 2,
       "unit": "Stk.",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -35,7 +39,11 @@
       "name": "Knoblauch",
       "amount": 3,
       "unit": "Zehen",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "ingwer",
@@ -46,7 +54,11 @@
       "mandatory": true,
       "alternatives": [
         "Ingwerpulver (1 TL)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "currypulver",
@@ -56,26 +68,42 @@
       "mandatory": true,
       "alternatives": [
         "Currypaste (2 EL)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
       "name": "Öl",
       "amount": 2,
       "unit": "EL",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [
@@ -470,14 +498,22 @@
                 "name": "Kokosmilch",
                 "amount": 400,
                 "unit": "ml",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-tomate",
                 "name": "Passierte Tomaten",
                 "amount": 400,
                 "unit": "ml",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -491,14 +527,22 @@
                 "name": "Kokosmilch",
                 "amount": 500,
                 "unit": "ml",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-bruehe",
                 "name": "Gemüsebrühe",
                 "amount": 200,
                 "unit": "ml",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -512,21 +556,33 @@
                 "name": "Rote Linsen",
                 "amount": 200,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-tomate",
                 "name": "Passierte Tomaten",
                 "amount": 400,
                 "unit": "ml",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-bruehe",
                 "name": "Gemüsebrühe",
                 "amount": 300,
                 "unit": "ml",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Rote Linsen quellen schnell – die Köchelzeit reicht ohne Einweichen."
@@ -541,14 +597,22 @@
                 "name": "Kokosmilch",
                 "amount": 400,
                 "unit": "ml",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-kurkuma",
                 "name": "Kurkuma",
                 "amount": 1,
                 "unit": "TL",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -562,7 +626,11 @@
                 "name": "Kokosmilch",
                 "mandatory": true,
                 "amount": 400,
-                "unit": "ml"
+                "unit": "ml",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-currypaste",
@@ -570,7 +638,11 @@
                 "name": "Rote Currypaste",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -584,7 +656,11 @@
                 "name": "Kokosmilch",
                 "mandatory": true,
                 "amount": 400,
-                "unit": "ml"
+                "unit": "ml",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-currypaste",
@@ -592,7 +668,11 @@
                 "name": "Grüne Currypaste",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -606,14 +686,22 @@
                 "name": "Kokosmilch",
                 "mandatory": true,
                 "amount": 300,
-                "unit": "ml"
+                "unit": "ml",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-mandeln",
                 "name": "Gemahlene Mandeln",
                 "mandatory": true,
                 "amount": 50,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sauce-sahne",
@@ -623,7 +711,11 @@
                 "unit": "ml",
                 "alternatives": [
                   "Hafercreme (vegan)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -649,7 +741,11 @@
                 "name": "Kichererbsen",
                 "amount": 1,
                 "unit": "Dose (400 g)",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -667,7 +763,11 @@
                 "alternatives": [
                   "Tofu (vegan)",
                   "Tempeh (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ],
             "equipment": [
@@ -710,7 +810,11 @@
                 "name": "Tofu",
                 "amount": 400,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "equipment": [
@@ -757,7 +861,11 @@
                 "alternatives": [
                   "Tofu (vegan)",
                   "Blumenkohl (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ],
             "equipment": [
@@ -800,7 +908,11 @@
                 "name": "Blumenkohl und Süßkartoffel",
                 "amount": 500,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -837,7 +949,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Tofu (vegan)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -855,7 +971,11 @@
                 "alternatives": [
                   "Tofu (vegan)",
                   "Herzhaftes Pilzragout (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -872,7 +992,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Tofu (vegan)"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -896,7 +1020,11 @@
                 "name": "Babyspinat",
                 "amount": 100,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -910,7 +1038,11 @@
                 "name": "Paprika",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -924,7 +1056,11 @@
                 "name": "Zucchini",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -938,7 +1074,11 @@
                 "name": "Karotten",
                 "amount": 2,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -952,7 +1092,11 @@
                 "name": "Champignons",
                 "amount": 200,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -966,7 +1110,11 @@
                 "name": "Kartoffeln",
                 "amount": 300,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -980,7 +1128,11 @@
                 "name": "Aubergine",
                 "mandatory": false,
                 "amount": 1,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -994,7 +1146,11 @@
                 "name": "Brokkoli",
                 "mandatory": false,
                 "amount": 300,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1008,7 +1164,11 @@
                 "name": "Grüne Bohnen",
                 "mandatory": false,
                 "amount": 200,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -1032,7 +1192,11 @@
                 "name": "Basmatireis",
                 "amount": 250,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1046,7 +1210,11 @@
                 "name": "Naan-Brot",
                 "amount": 2,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1060,7 +1228,11 @@
                 "name": "Naturjoghurt",
                 "amount": 150,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1074,7 +1246,11 @@
                 "name": "Roti-Brot",
                 "mandatory": false,
                 "amount": 2,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -1098,7 +1274,11 @@
                 "name": "Limette",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1112,7 +1292,11 @@
                 "name": "Koriander",
                 "amount": 0.5,
                 "unit": "Bund",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1126,7 +1310,11 @@
                 "name": "Chili",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1143,7 +1331,11 @@
                 "unit": "Bund",
                 "alternatives": [
                   "Basilikum"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -1157,7 +1349,11 @@
                 "name": "Erdnüsse",
                 "mandatory": false,
                 "amount": 40,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }

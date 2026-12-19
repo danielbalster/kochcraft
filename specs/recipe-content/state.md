@@ -1,7 +1,7 @@
 # State: Recipe Content
 
 Status: implemented
-Approval: approved
+Approval: pending user approval
 
 ## Current State
 
@@ -17,6 +17,7 @@ Approval: approved
 - The ingredient database covers vegetarian base ingredients in detail (chili, paprika grades, onions and alliums, grains, potato types, feta varieties, peppers, herbs, spices and mushrooms) with German usage guidance; equipment adds electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill.
 - A vegetarian Kimchi recipe with ingredients, equipment, step timing and illustration is included.
 - Existing recipes and compiler option ingredients link to ingredient database entries via `catalogId`; recipe equipment lists include only tools and accessories that the recipe content actually uses, and variant appliances match declared step variants.
+- All catalog ingredients and all recipe and compiler option ingredients carry vegan, vegetarian, halal and kosher flags; all equipment entries carry hygiene notes and the catalog provides general hygiene rules.
 
 ## Open Questions
 
@@ -24,5 +25,5 @@ Approval: approved
 
 ## Next Steps
 
-- Collect user review and approval for the expanded content.
+- Collect user review and approval for the expanded content, including dietary flags and hygiene data.
 - Review generated recipes and refine individual dishes or presets on request.

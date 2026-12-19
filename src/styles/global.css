@@ -3113,3 +3113,115 @@ ol {
     align-items: flex-start;
   }
 }
+
+/* Dietary filters and badges */
+.dietary-filter {
+  margin: 0 0 1.5rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  box-shadow: var(--shadow-sm);
+}
+
+.dietary-filter-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.dietary-filter-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.dietary-filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.dietary-filter .fine-print {
+  margin-top: 0.5rem;
+}
+
+.diet-badges {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  align-items: center;
+}
+
+.diet-badges-card {
+  margin-top: 0.35rem;
+}
+
+.diet-badges-detail {
+  margin-top: 0.5rem;
+}
+
+.diet-pill {
+  font-size: 0.68rem;
+  padding: 0.12rem 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--primary) 35%, transparent);
+  background: color-mix(in srgb, var(--primary) 12%, var(--surface));
+  color: var(--primary-strong);
+}
+
+.diet-pill-vegan {
+  border-color: color-mix(in srgb, var(--success) 45%, transparent);
+  background: color-mix(in srgb, var(--success) 15%, var(--surface));
+  color: var(--success);
+}
+
+.diet-pill-halal,
+.diet-pill-kosher {
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.compiler-preset-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Equipment hygiene notes */
+.hygiene-rules {
+  margin-bottom: 1.25rem;
+}
+
+.hygiene-rules h2 {
+  font-size: 1.1rem;
+  margin-bottom: 0.6rem;
+}
+
+.hygiene-rules ul {
+  display: grid;
+  gap: 0.35rem;
+  padding-left: 1.1rem;
+  list-style: disc;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.equipment-hygiene {
+  margin: 0.25rem 0 0.6rem 2.2rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.equipment-hygiene summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.equipment-hygiene p {
+  margin-top: 0.3rem;
+}

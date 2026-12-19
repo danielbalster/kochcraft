@@ -1,9 +1,11 @@
+import { compilerOptionMatchesDiet, compilerPresetMatchesDiet } from '../lib/dietary';
 import {
   applyCompilerPreset,
   isCompilerPresetActive,
   type CompilerSelection,
 } from '../lib/foodCompiler';
 import { formatMinutes } from '../lib/recipes';
+import { useDietaryFilters } from '../lib/useDietaryFilters';
 import type { CompilerSlot, Recipe } from '../lib/types';
 import { CheckIcon } from './Icons';
 
@@ -35,6 +37,7 @@ export function CompilerPanel({
   onSelectionChange,
 }: CompilerPanelProps) {
   const config = recipe.compiler;
+  const { activeFlags, hasActiveFilters } = useDietaryFilters();
   if (!config) return null;
   const guidance = config.guidance ?? [];
   const presets = config.presets ?? [];
@@ -86,12 +89,17 @@ export function CompilerPanel({
           <div className="compiler-preset-row">
             {presets.map((preset) => {
               const active = isCompilerPresetActive(recipe, preset, selection);
+              const compatible = compilerPresetMatchesDiet(recipe, preset, activeFlags);
               return (
                 <button
                   key={preset.id}
                   type="button"
-                  className={`chip-button compiler-preset${active ? ' chip-button-active' : ''}`}
+                  className={`chip-button compiler-preset${active ? ' chip-button-active' : ''}${
+                    compatible ? '' : ' compiler-preset-disabled'
+                  }`}
                   aria-pressed={active}
+                  disabled={!compatible}
+                  title={compatible ? undefined : 'Enthält Optionen, die nicht zu den aktiven Ernährungsfiltern passen.'}
                   onClick={() => onSelectionChange(applyCompilerPreset(recipe, preset, selection))}
                 >
                   {preset.name}
@@ -127,7 +135,8 @@ export function CompilerPanel({
               <ul className="compiler-option-list">
                 {slot.options.map((option) => {
                   const checked = selectedSet.has(option.id);
-                  const disabled = isMulti && !checked && atMax;
+                  const dietCompatible = compilerOptionMatchesDiet(option, activeFlags);
+                  const disabled = (isMulti && !checked && atMax) || !dietCompatible;
                   return (
                     <li key={option.id}>
                       <label
@@ -152,6 +161,9 @@ export function CompilerPanel({
                             <span className="compiler-option-description">{option.description}</span>
                           ) : null}
                           {option.tip ? <span className="compiler-option-tip">{option.tip}</span> : null}
+                          {!dietCompatible ? (
+                            <span className="compiler-option-tip">Nicht mit den aktiven Ernährungsfiltern vereinbar.</span>
+                          ) : null}
                         </span>
                       </label>
                     </li>
@@ -165,6 +177,12 @@ export function CompilerPanel({
           );
         })}
       </div>
+
+      {hasActiveFilters ? (
+        <p className="fine-print">
+          Aktive Ernährungsfilter blenden unpassende Optionen und Kombinationen aus.
+        </p>
+      ) : null}
 
       {!ready ? (
         <div className="info-box compiler-warning" role="status">

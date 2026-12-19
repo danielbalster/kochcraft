@@ -25,7 +25,11 @@
       "alternatives": [
         "Räuchertofu (vegan)",
         "Champignons (vegetarisch)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "eier",
@@ -33,7 +37,11 @@
       "name": "Eier",
       "mandatory": true,
       "amount": 4,
-      "unit": "Stk."
+      "unit": "Stk.",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pecorino",
@@ -43,7 +51,11 @@
       "unit": "g",
       "alternatives": [
         "Parmesan"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
     },
     {
       "id": "pfeffer",
@@ -51,7 +63,11 @@
       "name": "Schwarzer Pfeffer",
       "mandatory": true,
       "amount": 2,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

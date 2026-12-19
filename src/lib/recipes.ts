@@ -27,7 +27,7 @@ async function fetchJson<T>(path: string): Promise<T> {
 }
 
 let recipesPromise: Promise<Recipe[]> | null = null;
-let equipmentPromise: Promise<EquipmentItem[]> | null = null;
+let equipmentCatalogPromise: Promise<EquipmentCatalog> | null = null;
 
 export function loadRecipes(): Promise<Recipe[]> {
   if (!recipesPromise) {
@@ -38,11 +38,15 @@ export function loadRecipes(): Promise<Recipe[]> {
   return recipesPromise;
 }
 
-export function loadEquipment(): Promise<EquipmentItem[]> {
-  if (!equipmentPromise) {
-    equipmentPromise = fetchJson<EquipmentCatalog>('data/equipment.json').then((catalog) => catalog.equipment);
+export function loadEquipmentCatalog(): Promise<EquipmentCatalog> {
+  if (!equipmentCatalogPromise) {
+    equipmentCatalogPromise = fetchJson<EquipmentCatalog>('data/equipment.json');
   }
-  return equipmentPromise;
+  return equipmentCatalogPromise;
+}
+
+export function loadEquipment(): Promise<EquipmentItem[]> {
+  return loadEquipmentCatalog().then((catalog) => catalog.equipment);
 }
 
 export function normalizeText(value: string): string {

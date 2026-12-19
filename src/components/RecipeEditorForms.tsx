@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { DIET_FLAG_ORDER, dietFlagLabels, recipeDietFlags } from '../lib/dietary';
 import { makeId } from '../lib/recipeEditor';
 import type {
   BackgroundTimerDefinition,
@@ -244,6 +245,10 @@ export function IngredientListEditor({
       catalogId: entry.id,
       name: entry.name,
       unit: ingredient.unit || entry.defaultUnit,
+      vegan: entry.vegan,
+      vegetarian: entry.vegetarian,
+      halal: entry.halal,
+      kosher: entry.kosher,
     });
   };
   const selectSubRecipe = (index: number, subRecipeId: string) => {
@@ -254,11 +259,16 @@ export function IngredientListEditor({
     const target = recipes.find((recipe) => recipe.id === subRecipeId);
     if (!target) return;
     const ingredient = ingredients[index];
+    const flags = recipeDietFlags(target);
     update(index, {
       subRecipeId: target.id,
       name: ingredient.name || target.title,
       unit: ingredient.unit || 'Rezept',
       amount: ingredient.amount ?? 1,
+      vegan: flags.vegan,
+      vegetarian: flags.vegetarian,
+      halal: flags.halal,
+      kosher: flags.kosher,
     });
   };
   return (
@@ -348,6 +358,28 @@ export function IngredientListEditor({
                   <span>Hinweis</span>
                   <input className="input" value={ingredient.note ?? ''} onChange={(e) => update(index, { note: e.target.value })} />
                 </label>
+                {DIET_FLAG_ORDER.map((flag) => {
+                  const value = ingredient[flag];
+                  return (
+                    <label className="field" key={flag}>
+                      <span>{dietFlagLabels[flag]}</span>
+                      <select
+                        className="select"
+                        value={value === undefined ? '' : value ? 'true' : 'false'}
+                        onChange={(event) =>
+                          update(index, {
+                            [flag]:
+                              event.target.value === '' ? undefined : event.target.value === 'true',
+                          })
+                        }
+                      >
+                        <option value="">Ungeprüft</option>
+                        <option value="true">Ja</option>
+                        <option value="false">Nein</option>
+                      </select>
+                    </label>
+                  );
+                })}
                 <label className="checkbox-inline">
                   <input
                     type="checkbox"

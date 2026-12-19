@@ -46,6 +46,13 @@ Out of scope: automatic shopping-cart ordering, store integration, and automatic
 - A summary shows how many ingredients are available out of the total and how many mandatory ingredients are still missing.
 - A progress bar reflects the checked share.
 
+### Dietary filtering and badges
+
+- The check-in screen shows the global persisted dietary filter bar and lists only ingredients that match all active criteria.
+- A German hint states how many ingredients are hidden by active filters; progress and missing counts refer to visible ingredients.
+- Ingredient rows show dietary badges and mark ingredients without flags as `Ungeprüft`.
+- Sub-recipe references whose ingredient is filtered out are hidden as well.
+
 ### Persistence
 
 - Ingredients checked and alternative choices persist per recipe in IndexedDB.

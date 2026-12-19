@@ -7,7 +7,9 @@ import {
   resolveCompilerSelection,
   type CompilerSelection,
 } from './foodCompiler';
+import { filterCompilerSelectionByDiet } from './dietary';
 import { resolveSubRecipes, subRecipeIngredients, type SubRecipeReference } from './subRecipes';
+import { useDietaryFilters } from './useDietaryFilters';
 import { useRecipes } from './useRecipes';
 import { useRecipeState } from './useRecipeState';
 import type { CompilerSlot, Recipe, RecipeState } from './types';
@@ -16,6 +18,7 @@ type RecipeStateUpdater = Partial<RecipeState> | ((current: RecipeState) => Reci
 
 export function useFlowRecipe(recipeId: string | undefined) {
   const { recipes, loading: recipesLoading } = useRecipes();
+  const { activeFlags } = useDietaryFilters();
   const { state, loaded: stateLoaded, update } = useRecipeState(recipeId);
   const recipesById = useMemo(
     () => new Map((recipes ?? []).map((recipe) => [recipe.id, recipe])),
@@ -26,10 +29,11 @@ export function useFlowRecipe(recipeId: string | undefined) {
     [recipes, recipeId],
   );
   const isCompiler = source ? hasCompiler(source) : false;
-  const selection = useMemo<CompilerSelection>(
-    () => (source && isCompiler ? resolveCompilerSelection(source, state.compilerSelection) : {}),
-    [source, isCompiler, state.compilerSelection],
-  );
+  const selection = useMemo<CompilerSelection>(() => {
+    if (!source || !isCompiler) return {};
+    const resolved = resolveCompilerSelection(source, state.compilerSelection);
+    return filterCompilerSelectionByDiet(source, resolved, activeFlags);
+  }, [source, isCompiler, state.compilerSelection, activeFlags]);
   const missingSlots = useMemo<CompilerSlot[]>(
     () => (source && isCompiler ? missingRequiredSlots(source, selection) : []),
     [source, isCompiler, selection],

@@ -27,7 +27,11 @@
       "unit": "g",
       "alternatives": [
         "Reismehl (glutenfrei)"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "eier",
@@ -38,19 +42,31 @@
       "unit": "Stk.",
       "alternatives": [
         "3 EL Kichererbsenmehl mit Wasser (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [
@@ -154,7 +170,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Panko"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -187,7 +207,11 @@
                 "name": "Panko (Semmelbrösel grob)",
                 "mandatory": true,
                 "amount": 150,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -220,14 +244,22 @@
                 "name": "Semmelbrösel",
                 "mandatory": true,
                 "amount": 150,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "kraeuter",
                 "name": "Frische Kräuter (Petersilie, Schnittlauch)",
                 "mandatory": true,
                 "amount": 3,
-                "unit": "EL"
+                "unit": "EL",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -264,7 +296,11 @@
                 "name": "Semmelbrösel",
                 "mandatory": true,
                 "amount": 120,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "parmesan",
@@ -272,7 +308,11 @@
                 "name": "Parmesan",
                 "mandatory": true,
                 "amount": 50,
-                "unit": "g"
+                "unit": "g",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
               }
             ],
             "steps": [
@@ -309,7 +349,11 @@
                 "name": "Semmelbrösel",
                 "mandatory": true,
                 "amount": 120,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               },
               {
                 "id": "sesam",
@@ -317,7 +361,11 @@
                 "name": "Sesamsamen",
                 "mandatory": true,
                 "amount": 3,
-                "unit": "EL"
+                "unit": "EL",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -354,7 +402,11 @@
                 "name": "Cornflakes",
                 "mandatory": true,
                 "amount": 120,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [

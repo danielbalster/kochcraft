@@ -24,9 +24,13 @@
       "id": "pizzateig",
       "subRecipeId": "pizzateig",
       "name": "Pizzateig",
-      "amount": 1.0,
+      "amount": 1,
       "unit": "Rezept",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [
@@ -355,7 +359,11 @@
                 "name": "Tomatensauce",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -370,7 +378,11 @@
                 "name": "Weiße Sauce",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Passt besonders gut zu Spinat und Pilzen."
@@ -386,7 +398,11 @@
                 "name": "Grünes Pesto",
                 "amount": 1,
                 "unit": "Rezept",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
               }
             ],
             "tip": "Pesto nur dünn verteilen, damit der Boden knusprig bleibt."
@@ -414,7 +430,11 @@
                 "name": "Mozzarella",
                 "amount": 200,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -429,7 +449,11 @@
                 "name": "Büffelmozzarella",
                 "amount": 250,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Vor dem Verteilen gut abtropfen lassen."
@@ -445,7 +469,11 @@
                 "name": "Pflanzlicher Reibekäse",
                 "amount": 180,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -460,7 +488,11 @@
                 "name": "Feta",
                 "amount": 200,
                 "unit": "g",
-                "mandatory": true
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "tip": "Feta nur grob zerbröseln und erst nach der Hälfte der Backzeit ergänzen."
@@ -476,7 +508,11 @@
                 "name": "Vier-Käse-Mischung",
                 "mandatory": true,
                 "amount": 220,
-                "unit": "g"
+                "unit": "g",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
               }
             ]
           }
@@ -504,7 +540,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Champignons (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ]
           },
@@ -519,7 +559,11 @@
                 "name": "Champignons",
                 "amount": 150,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "equipment": [
@@ -568,7 +612,11 @@
                 "name": "Paprika",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -582,7 +630,11 @@
                 "name": "Babyspinat",
                 "amount": 100,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -600,7 +652,11 @@
                 "alternatives": [
                   "Räuchertofu (vegan)",
                   "Champignons (vegetarisch)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
               }
             ]
           },
@@ -614,7 +670,11 @@
                 "name": "Oliven",
                 "amount": 60,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -629,7 +689,11 @@
                 "name": "Rote Zwiebel",
                 "amount": 1,
                 "unit": "Stk.",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -646,7 +710,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Zucchini (vegetarisch)"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -661,7 +729,11 @@
                 "name": "Zucchini",
                 "mandatory": false,
                 "amount": 1,
-                "unit": "Stk."
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -675,7 +747,11 @@
                 "name": "Brokkoli",
                 "mandatory": false,
                 "amount": 150,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -693,7 +769,11 @@
                 "alternatives": [
                   "Kichererbsen (vegetarisch)",
                   "Herzhaftes Pilztopping (vegan)"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -710,7 +790,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Halloumi (vegetarisch)"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -735,7 +819,11 @@
                 "name": "Frisches Basilikum",
                 "amount": 0.5,
                 "unit": "Bund",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -749,7 +837,11 @@
                 "name": "Rucola",
                 "amount": 50,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ],
             "steps": [
@@ -782,7 +874,11 @@
                 "name": "Chili-Öl",
                 "amount": 1,
                 "unit": "EL",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -797,7 +893,11 @@
                 "name": "Parmesan",
                 "amount": 40,
                 "unit": "g",
-                "mandatory": false
+                "mandatory": false,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
               }
             ]
           }

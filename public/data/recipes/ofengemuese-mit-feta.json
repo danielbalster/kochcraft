@@ -31,7 +31,11 @@
       "mandatory": true,
       "alternatives": [
         "Süßkartoffeln"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucchini",
@@ -39,7 +43,11 @@
       "name": "Zucchini",
       "amount": 2,
       "unit": "Stk.",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "paprika",
@@ -50,7 +58,11 @@
       "mandatory": true,
       "alternatives": [
         "Aubergine"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "rote-zwiebel",
@@ -58,7 +70,11 @@
       "name": "Rote Zwiebeln",
       "amount": 2,
       "unit": "Stk.",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "knoblauch",
@@ -66,7 +82,11 @@
       "name": "Knoblauch",
       "amount": 3,
       "unit": "Zehen",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "feta",
@@ -77,7 +97,11 @@
       "mandatory": true,
       "alternatives": [
         "Räuchertofu (vegan)"
-      ]
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -88,19 +112,31 @@
       "mandatory": true,
       "alternatives": [
         "Rapsöl"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
       "catalogId": "salz",
       "name": "Salz",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "pfeffer",
       "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
-      "mandatory": true
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "paprikapulver",
@@ -111,7 +147,11 @@
       "mandatory": true,
       "alternatives": [
         "Kräuter der Provence"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "thymian",
@@ -122,7 +162,11 @@
       "mandatory": false,
       "alternatives": [
         "Rosmarin"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "chili",
@@ -130,7 +174,11 @@
       "name": "Chiliflocken",
       "amount": 1,
       "unit": "Prise",
-      "mandatory": false
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [

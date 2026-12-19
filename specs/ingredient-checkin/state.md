@@ -1,7 +1,7 @@
 # State: Ingredient Check-in
 
 Status: implemented
-Approval: approved
+Approval: pending user approval
 
 ## Current State
 
@@ -12,6 +12,7 @@ Approval: approved
 - Summary with available/total count, missing mandatory count and progress bar.
 - Check-in state persists per recipe in IndexedDB.
 - Navigation links back to the recipe and forward to the time plan.
+- A persisted global dietary filter filters visible ingredients, reports hidden ingredients and recalculates progress; rows show dietary badges and unverified markers.
 
 ## Open Questions
 
@@ -19,4 +20,4 @@ Approval: approved
 
 ## Next Steps
 
-- Collect user review and approval for the ingredient check-in specification and implementation.
+- Collect user review and approval for the ingredient check-in specification and implementation, including dietary filtering and badges.

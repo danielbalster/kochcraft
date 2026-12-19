@@ -324,6 +324,8 @@ function normalizeCollectionItem<T extends StoredItem>(
     const tags = Array.isArray(record.tags)
       ? record.tags.filter((tag): tag is string => typeof tag === 'string')
       : undefined;
+    const dietFlag = (key: string): boolean | undefined =>
+      typeof record[key] === 'boolean' ? (record[key] as boolean) : undefined;
     const item: StoredIngredient = {
       id,
       name,
@@ -338,6 +340,10 @@ function normalizeCollectionItem<T extends StoredItem>(
       allergies: typeof record.allergies === 'string' ? record.allergies : undefined,
       background: typeof record.background === 'string' ? record.background : undefined,
       tags: tags && tags.length ? tags : undefined,
+      vegan: dietFlag('vegan'),
+      vegetarian: dietFlag('vegetarian'),
+      halal: dietFlag('halal'),
+      kosher: dietFlag('kosher'),
       ...meta,
     };
     return item as T;
@@ -350,6 +356,7 @@ function normalizeCollectionItem<T extends StoredItem>(
       description: typeof record.description === 'string' ? record.description : undefined,
       usage: typeof record.usage === 'string' ? record.usage : undefined,
       notes: typeof record.notes === 'string' ? record.notes : undefined,
+      hygiene: typeof record.hygiene === 'string' ? record.hygiene : undefined,
       ...meta,
     };
     return item as T;

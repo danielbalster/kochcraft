@@ -29,14 +29,22 @@
       "unit": "g",
       "alternatives": [
         "Dinkelmehl Type 630"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "wasser",
       "name": "Lauwarmes Wasser",
       "mandatory": true,
       "amount": 320,
-      "unit": "ml"
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "hefe",
@@ -47,7 +55,11 @@
       "unit": "g",
       "alternatives": [
         "1 Päckchen Trockenhefe"
-      ]
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "salz",
@@ -55,7 +67,11 @@
       "name": "Salz",
       "mandatory": true,
       "amount": 10,
-      "unit": "g"
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "zucker",
@@ -63,7 +79,11 @@
       "name": "Zucker",
       "mandatory": false,
       "amount": 1,
-      "unit": "TL"
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     },
     {
       "id": "oel",
@@ -71,7 +91,11 @@
       "name": "Olivenöl",
       "mandatory": false,
       "amount": 1,
-      "unit": "EL"
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
     }
   ],
   "equipment": [
@@ -414,7 +438,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Weizenmehl Type 405"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -432,7 +460,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Weizenmehl Type 550"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -450,7 +482,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Dinkelvollkornmehl"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -468,7 +504,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Roggenvollkornmehl"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -498,7 +538,11 @@
                 "unit": "g",
                 "alternatives": [
                   "1 Päckchen Trockenhefe"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -516,7 +560,11 @@
                 "unit": "g",
                 "alternatives": [
                   "Sauerteigpulver nach Packungsangabe"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -531,7 +579,11 @@
                 "name": "Trockenhefe",
                 "mandatory": true,
                 "amount": 7,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
@@ -555,7 +607,11 @@
                 "name": "Sonnenblumen- und Leinsamen",
                 "mandatory": false,
                 "amount": 50,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -569,7 +625,11 @@
                 "name": "Kürbiskerne",
                 "mandatory": false,
                 "amount": 50,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -583,7 +643,11 @@
                 "name": "Walnüsse",
                 "mandatory": false,
                 "amount": 80,
-                "unit": "g"
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -600,7 +664,11 @@
                 "unit": "g",
                 "alternatives": [
                   "getrocknete Tomaten"
-                ]
+                ],
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -618,7 +686,11 @@
                 "unit": "g",
                 "alternatives": [
                   "veganer Reibekäse"
-                ]
+                ],
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           },
@@ -632,7 +704,11 @@
                 "name": "Rosmarin oder Thymian",
                 "mandatory": false,
                 "amount": 2,
-                "unit": "Zweige"
+                "unit": "Zweige",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
               }
             ]
           }
