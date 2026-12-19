@@ -90,4 +90,9 @@ Features are marked final only after explicit user approval. Session state is ke
 
 ## License
 
-MIT — see `LICENSE`.
+- Source code: MIT, Copyright (c) 2026 Daniel Balster — see `LICENSE`.
+- Recipe content, texts and media: Creative Commons Attribution 4.0 International (CC BY 4.0), © Daniel Balster — see `LICENSES/CC-BY-4.0.txt`, unless otherwise noted.
+- Direct third-party software and license texts: see `THIRD_PARTY_NOTICES.md` and `LICENSES/`.
+- The app as well as the recipe content and media were created, entered and revised with AI assistance.
+
+The app provides an Impressum and a Datenschutzerklärung in German, linked from the footer on every page.

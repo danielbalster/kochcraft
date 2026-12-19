@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import { REPOSITORY_URL } from '../lib/legal';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
 import { EditIcon, MoonIcon, QrCodeIcon, SunIcon } from './Icons';
@@ -50,6 +51,20 @@ export function AppShell({ children }: { children: ReactNode }) {
         </div>
       </header>
       <main className={isHome ? 'app-main' : 'app-main app-main-sub'}>{children}</main>
+      <footer className="app-footer">
+        <div className="app-footer-inner">
+          <span className="app-footer-note">
+            © 2026 Daniel Balster · Privates Spaßprojekt, Nutzung auf eigene Gefahr
+          </span>
+          <nav className="app-footer-links" aria-label="Rechtliches und Quellcode">
+            <Link to="/impressum">Impressum</Link>
+            <Link to="/datenschutz">Datenschutz</Link>
+            <a href={REPOSITORY_URL} target="_blank" rel="noreferrer">
+              Quellcode &amp; Lizenzen
+            </a>
+          </nav>
+        </div>
+      </footer>
     </div>
   );
 }

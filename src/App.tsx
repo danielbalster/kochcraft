@@ -5,9 +5,11 @@ import { CookingPage } from './pages/CookingPage';
 import { EditorPage } from './pages/EditorPage';
 import { EquipmentPage } from './pages/EquipmentPage';
 import { HomePage } from './pages/HomePage';
+import { ImprintPage } from './pages/ImprintPage';
 import { IngredientCheckinPage } from './pages/IngredientCheckinPage';
 import { InstallPage } from './pages/InstallPage';
 import { PreparationPage } from './pages/PreparationPage';
+import { PrivacyPage } from './pages/PrivacyPage';
 import { RecipePage } from './pages/RecipePage';
 import { TimePlanPage } from './pages/TimePlanPage';
 
@@ -27,6 +29,8 @@ export default function App() {
         <Routes>
           <Route path="/" element={<HomePage />} />
           <Route path="/installieren" element={<InstallPage />} />
+          <Route path="/impressum" element={<ImprintPage />} />
+          <Route path="/datenschutz" element={<PrivacyPage />} />
           <Route path="/editor" element={<EditorPage />} />
           <Route path="/rezept/:id" element={<RecipePage />} />
           <Route path="/rezept/:id/zutaten" element={<IngredientCheckinPage />} />
