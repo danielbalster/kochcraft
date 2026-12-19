@@ -42,6 +42,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | [sub-recipes](sub-recipes/spec.md) | implemented | approved | Reusable component recipes referenced from parent ingredients, optional full include |
 | [dietary-filters](dietary-filters/spec.md) | implemented | pending user approval | Persisted global vegan/vegetarian/halal/kosher flags and filters for recipes and ingredients, kitchen hygiene notes |
 | [prep-requirements](prep-requirements/spec.md) | implemented | pending user approval | Appliance heat-up times and ingredient state requirements as advance tasks, derived lead time and flow lead segment |
+| [assistants](assistants/spec.md) | implemented | pending user approval | Automatic role split, per-role QR handoff with full scenario payload, in-app QR scanner, parallel role views with local start, timeline and derived handoffs |
 
 ## Current Snapshot
 
@@ -59,4 +60,5 @@ A feature is final only after explicit user approval. Completed implementation i
 - Sub-recipes are implemented: first-class `Basisrezepte` recipes referenced from parent ingredients, pre-made by default and optionally merged into the parent flow; dressings, sauces, doughs, marinades, pastes and bases are extracted across the recipe collection and compiler options.
 - Dietary flags (vegan, vegetarian, halal, kosher) cover all ingredients, a persisted global filter applies strictly to recipes, compiler options, check-in and the editor database, and equipment entries carry kitchen hygiene notes with general hygiene rules.
 - Prep requirements are implemented: appliance heat-up defaults with recipe overrides and per-recipe ingredient state requirements feed generated preparation tasks, derived lead time and the flow lead segment, with editor authoring and validation.
+- Assistants are implemented: automatic typical role split, QR links carrying the full scenario with self-contained in-browser QR encoding, native camera scanning with fallback, local-start role views with timeline, timers and derived `Geliefert` handoffs, plus local session persistence.
 - See `HANDOVER.md` for current focus and next steps.

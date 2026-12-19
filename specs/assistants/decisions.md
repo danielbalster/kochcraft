@@ -1,0 +1,65 @@
+# Decisions: Assistants
+
+## D-001: Automatic typical roles
+
+Status: Accepted
+
+Decision: The app derives typical kitchen roles (`Chef` plus named assistant lanes such as `Vorbereitung`, `Herd`, `Ofen`, `Beilage`, `Sauce`) and their tasks automatically from the recipe's preparation checklist, phases, steps and equipment. The master only chooses the number of assistants.
+
+Consequences: No role editor or manual reassignment UI is needed. Assignment must stay deterministic so every device builds or reads the same plan from the payload. Rules live in a pure helper module and are covered by targeted tests.
+
+## D-002: Local start per device, no sync
+
+Status: Accepted
+
+Decision: There is no inter-device sync, shared clock or server. Each device starts its own role session with a local START action and shows timelines, deadlines and timers relative to its own start.
+
+Consequences: The feature stays a static offline PWA. Confirmations, check-offs and delivery acknowledgements are local to each device. The timeline uses relative offsets instead of wall-clock times so staggered starts remain understandable.
+
+## D-003: Full scenario embedded in the QR link
+
+Status: Accepted
+
+Decision: Each role QR link embeds the full scenario plus the derived plan in a compact versioned payload inside the hash route query, for example `#/assistenz?d=<payload>`. Recipe content stays referenced by id.
+
+Consequences: No backend or storage is required to hand a role to a phone. The payload must stay compact to remain scannable, and invalid or outdated payload versions are rejected with a German message.
+
+## D-004: Self-contained QR encoder
+
+Status: Accepted
+
+Decision: QR codes are generated in-browser by a self-contained encoder module in `src/lib/qr.ts` without adding an npm dependency.
+
+Consequences: The encoder needs correct byte-mode encoding, Reed-Solomon error correction, masking and SVG rendering, verified by targeted tests against known vectors. The bundle stays lean and offline-safe.
+
+## D-005: Native BarcodeDetector scanner with fallbacks
+
+Status: Accepted
+
+Decision: In-app scanning uses `getUserMedia` with the rear camera and the browser's native `BarcodeDetector` where available. Otherwise and on failure, the join screen offers manual paste of the link or payload and points to scanning with the phone camera app.
+
+Consequences: No decode dependency is added. Safari and other browsers without `BarcodeDetector` rely on the fallbacks. Camera access requires a secure context, which GitHub Pages provides.
+
+## D-006: Derived handoffs with local `Geliefert`
+
+Status: Accepted
+
+Decision: Handoffs are derived from task and ingredient dependencies between roles. The waiting role sees a `Geliefert` button that locally acknowledges the handoff; the delivering role sees a delivery marker and deadline on its timeline.
+
+Consequences: Both sides confirm independently because no signal crosses devices. Dependencies are advisory rather than hard blockers so a delayed handoff never traps the flow.
+
+## D-007: Dedicated routes and shared role view
+
+Status: Accepted
+
+Decision: Master setup lives at `/rezept/:id/assistenz`; participant links and the join screen live at `/assistenz`. Both chef and assistant sessions render through one shared role view component with role-specific content.
+
+Consequences: One page owns setup, QR display and chef viewing. The join route handles scanner, payload validation and role rendering without requiring the participant to navigate through recipe detail first.
+
+## D-008: Session persistence in IndexedDB
+
+Status: Accepted
+
+Decision: Assistant setup count is stored in the recipe state. Role sessions store payload, local start, task checks, delivered confirmations and timers in a new IndexedDB `assistantSessions` store.
+
+Consequences: Sessions survive reloads and offline use. The database schema version is bumped; the in-memory fallback follows the existing database pattern.

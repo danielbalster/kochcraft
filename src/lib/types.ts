@@ -271,4 +271,78 @@ export interface RecipeState {
   cooking?: CookingProgress;
   compilerSelection?: Record<string, string[]>;
   includedSubRecipes?: string[];
+  assistantCount?: number;
+}
+
+export type AssistantTaskKind = 'preparation' | 'step';
+export type AssistantRoleKind = 'chef' | 'assistant';
+
+export interface AssistantTask {
+  id: string;
+  kind: AssistantTaskKind;
+  sourceId: string;
+  roleId: string;
+  title: string;
+  instruction: string;
+  phaseId?: string;
+  durationMinutes?: number;
+  startOffsetMinutes: number;
+  ingredientIds: string[];
+  ingredientForms?: Record<string, string>;
+  equipmentIds: string[];
+  equipmentState?: string;
+  backgroundTimer?: BackgroundTimerDefinition;
+  alertText?: string;
+  nextHint?: string;
+  concurrent?: boolean;
+}
+
+export interface AssistantRole {
+  id: string;
+  name: string;
+  kind: AssistantRoleKind;
+  taskIds: string[];
+}
+
+export interface AssistantHandoff {
+  id: string;
+  fromRoleId: string;
+  toRoleId: string;
+  fromTaskId: string;
+  toTaskId: string;
+  label: string;
+  deadlineOffsetMinutes: number;
+  ingredientIds: string[];
+}
+
+export interface AssistantScenario {
+  recipeId: string;
+  portions: number;
+  equipmentIds: string[];
+  compilerSelection: Record<string, string[]>;
+  includedSubRecipes: string[];
+  ingredientChecks: Record<string, IngredientCheck>;
+  assistantCount: number;
+}
+
+export interface AssistantPlan extends AssistantScenario {
+  version: number;
+  roles: AssistantRole[];
+  tasks: AssistantTask[];
+  handoffs: AssistantHandoff[];
+}
+
+export interface AssistantSession {
+  key: string;
+  scenarioHash: string;
+  roleId: string;
+  startedAt?: number;
+  completedTaskIds: string[];
+  deliveredHandoffIds: string[];
+  stepTimer?: {
+    taskId: string;
+    endsAt: number;
+    alerted: boolean;
+  };
+  backgroundTimers: RunningTimer[];
 }

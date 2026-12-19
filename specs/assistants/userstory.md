@@ -1,0 +1,49 @@
+# User Story: Assistants
+
+## US-1: Split the work into roles
+
+As a master chef, I want to choose how many people assist me and see how the app divides the recipe into roles and parallel tasks, so that everyone knows what to do before we start.
+
+Acceptance criteria:
+- The recipe flow links to the assistants setup for the current recipe.
+- The setup reflects the selected portions, equipment, compiler selection, sub-recipes and ingredient check-in choices.
+- Increasing or decreasing the assistant count updates a deterministic role plan with typical role names and complete task coverage.
+- Each role preview lists its ordered tasks with durations and ingredients.
+
+## US-2: Hand each helper their role via QR
+
+As a master chef, I want a QR code for each role that carries the full scenario, so that every helper opens exactly their part of the recipe on their phone without any setup or sync.
+
+Acceptance criteria:
+- Each role card shows a scannable QR link to `#/assistenz?d=<payload>` and can be shown large for scanning or photographing.
+- Scanning the code with the in-app scanner or the phone camera app opens that role's view with the same dish, portions, equipment and ingredients as the master.
+- Invalid or outdated links show a German error and keep the join fallbacks available.
+
+## US-3: Join with the phone camera
+
+As a helper, I want to scan the master's QR code with the app's camera widget, so that I do not have to type a link.
+
+Acceptance criteria:
+- The join screen at `/assistenz` offers `QR-Code scannen` and opens the rear camera.
+- Where `BarcodeDetector` is available, a decoded QR code opens the role view and the camera stops.
+- When the camera or decoder is unavailable or denied, a German explanation appears with manual paste and phone-camera fallback.
+
+## US-4: Work through a focused role view
+
+As a participant, I want to press START on my device and work through my tasks with a timeline, timers and delivery deadlines, so that I can focus on my part in parallel with the others.
+
+Acceptance criteria:
+- START begins a local session on the device and timelines and deadlines are shown relative to that start.
+- Tasks show instruction, scaled ingredient amounts, prep form, equipment and duration.
+- Check-offs, local start, delivered confirmations and running timers survive reloads.
+- Timed tasks and background timers alert visually, acoustically and by vibration, extend by one minute and keep the screen awake.
+
+## US-5: Confirm deliveries between roles
+
+As a waiting participant, I want to see which tasks depend on another role and press `Geliefert` once the item arrives, so that the parallel work stays coordinated without any network sync.
+
+Acceptance criteria:
+- Derived handoffs show the delivering role and planned delivery time on the waiting task.
+- Pressing `Geliefert` locally marks the dependency satisfied and unlocks the waiting task visually.
+- The delivering role sees the matching delivery marker and deadline on its own timeline and task list.
+- No network connection or cross-device signal is required at any point.

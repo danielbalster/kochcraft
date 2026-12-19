@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { REPOSITORY_URL } from '../lib/legal';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
-import { EditIcon, MoonIcon, QrCodeIcon, SunIcon } from './Icons';
+import { EditIcon, MoonIcon, QrCodeIcon, ScanIcon, SunIcon } from './Icons';
 
 export function AppShell({ children }: { children: ReactNode }) {
   const { theme, toggleTheme } = useTheme();
@@ -29,6 +29,14 @@ export function AppShell({ children }: { children: ReactNode }) {
               title="Rezept-Editor"
             >
               <EditIcon />
+            </Link>
+            <Link
+              to="/assistenz"
+              className="icon-button"
+              aria-label="Als Assistenz beitreten"
+              title="Assistenz"
+            >
+              <ScanIcon />
             </Link>
             <Link
               to="/installieren"

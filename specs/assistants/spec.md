@@ -1,0 +1,89 @@
+# Spec: Assistants
+
+## Purpose
+
+Assistants let a master chef and several helpers cook one recipe in parallel in the same kitchen. The app splits the recipe into typical kitchen roles, hands each helper a focused role view on their own phone through a QR code, and coordinates tasks, timers and derived handoffs without any inter-device sync.
+
+## Goals
+
+- Let the master chef configure how many people assist and see the resulting role split before cooking starts.
+- Derive typical kitchen roles and parallel work lanes automatically from the recipe's preparation tasks, phases, steps and equipment.
+- Hand each participant their exact role view via a scannable QR link that carries the full cooking scenario.
+- Start each participant locally on their own device, with a role-focused task list, timeline, timers and delivery deadlines.
+- Make dependencies between roles visible and confirmable with a `Geliefert` action while keeping the kitchen workflow completely offline and sync-free.
+
+## Scope
+
+In scope: assistant count selection, automatic role assignment, derived handoff dependencies, self-contained QR generation per role, in-app camera QR scanning with fallback input, full scenario payload in the QR link, participant join route, shared chef and assistant role view with local START, timeline with delivery times, task check-off, timers and alerts, local persistence and resume, entry points from recipe detail and app navigation.
+
+Out of scope: real-time inter-device sync or websockets, backend services or accounts, cross-device notifications or presence, manual role definition or drag-and-drop reassignment, push messages between phones, voice control, appliance control, and multi-recipe sessions.
+
+## Functional Requirements
+
+### Setup and role split
+
+- The recipe flow offers an entry point to the assistants setup at `/rezept/:id/assistenz`.
+- The setup uses the current recipe scenario: recipe id, portions, selected equipment, compiler selection, included sub-recipes and ingredient check-in choices including alternatives.
+- The master sets the number of assistants with a stepper. Assistants assist in addition to the master chef, who always takes part as `Chef`.
+- The app derives a deterministic plan from the recipe:
+  - The merged preparation checklist (explicit tasks plus generated heat-up and ingredient requirement tasks) and all cooking steps become assignable tasks.
+  - Tasks are grouped into typical role lanes such as `Vorbereitung`, `Herd`, `Ofen`, `Beilage` or `Sauce`, based on phase, equipment, concurrent flags and task content.
+  - Every task is assigned to exactly one role. The master keeps the primary cooking sequence and finishing work; assistants take parallel preparation and side work.
+  - Work is balanced across the available role count. When fewer roles are needed than assistants selected, remaining roles receive meaningful sharing of prep and side tasks instead of staying empty.
+  - Assistant role names derive from their lane; fallback names are `Assistenz 1`, `Assistenz 2` and so on.
+- The setup preview shows each role with its name and ordered task list, including durations and ingredients, before anything is started.
+
+### QR code and scenario payload
+
+- The master generates one QR code per role, including the chef role, and can show each code large enough to scan or photograph.
+- The QR link points to the same app origin with the assistant route and a compact payload: `#/assistenz?d=<payload>`.
+- The payload embeds the full scenario in a versioned compact format: recipe id, portions, selected equipment, compiler selection, included sub-recipes, ingredient check-in state, assistant count, role id and the derived plan with tasks, roles and handoffs. Recipe content itself stays referenced by id and is loaded from the app's recipe collection.
+- The QR generation runs entirely in the browser through a self-contained encoder in `src/lib/qr.ts` without an external dependency.
+- QR codes use a readable error correction level and quiet zone and render reliably in both themes on a white background.
+- Opening a QR link validates the payload and shows a German error message when the link is invalid, incomplete or references a missing recipe.
+
+### QR scanning and joining
+
+- The join route `/assistenz` without a payload shows a German join screen with an in-app QR scanner and manual fallback.
+- The in-app scanner opens the rear phone camera and decodes QR codes with the browser's native `BarcodeDetector` where available.
+- The scanner stops the camera stream after a successful scan and releases it on cancel or unmount.
+- When the camera or `BarcodeDetector` is unavailable, denied or fails, the screen explains the issue in German and offers manual paste of the QR link or payload and opening the link through the phone's camera app.
+- A scanned or opened link leads directly to the matching role view.
+
+### Role view and local start
+
+- Every participant sees the same shared role view for their own role: recipe title, portion count, their role name, the participant role list and their assigned tasks.
+- Before starting, the role view shows the role's tasks, ingredients and timeline as a preview with a large START action.
+- Each device starts its own session when START is pressed. No shared clock or sync exists; timelines, deadlines and timers are shown relative to that device's own start.
+- Opening the role view again resumes the stored session with the same start time, checked tasks, delivered confirmations and running timers.
+
+### Tasks, ingredients and timeline
+
+- Assigned preparation tasks and cooking steps appear in planned order with title, German instruction, duration, ingredient amounts scaled to the selected portions with prep form, and required equipment.
+- The role view includes a timeline showing the role's tasks across the recipe phases, when each task should be finished and when a delivery is due to another role.
+- Every task has a check-off control; checked tasks are saved and visibly marked.
+- Timed steps and background timers run like in cooking mode with an absolute end timestamp, a one-minute extension, visual expired state, acoustic and vibration alerts, system notification when permitted and wake lock while active.
+- The next task and upcoming delivery deadlines are visible while working through the lane.
+
+### Derived handoffs and `Geliefert`
+
+- The app derives handoffs from the plan: when a task in one role depends on an ingredient or task prepared by another role, the dependent task is marked as waiting on that role.
+- The waiting role sees a `Geliefert` button on the dependent task or ingredient with the expected delivering role and the planned delivery time.
+- Pressing `Geliefert` records a local acknowledgement that the item has been handed over and marks the dependency satisfied so the waiting task can proceed.
+- The delivering role sees a matching delivery marker in its own task list and timeline at the planned handoff time.
+- Because there is no inter-device sync, confirmations are local to each device and serve as a shared mental model in the same kitchen.
+
+### Persistence
+
+- Master setup values (assistant count) are stored with the recipe state.
+- Each role session stores its encoded scenario, role, local start time, checked tasks, delivered confirmations and timers in IndexedDB and restores on reload.
+- The feature works offline after the app has loaded.
+
+## Success Criteria
+
+- Selecting a recipe and an assistant count produces a clear, balanced role plan with typical role names and complete task coverage.
+- Each role can be opened on a phone by scanning its QR code in the app or via the phone camera app, showing the same dish, portions, equipment, compiler choices and ingredients as the master.
+- The camera scanner works in browsers with `BarcodeDetector` and degrades cleanly to manual input elsewhere.
+- Each participant can press START independently, work through a focused task list with timeline, timers and alerts, and resume after reload.
+- Dependent tasks show `Geliefert` with the delivering role and planned time; confirming updates the local role view.
+- All user-facing labels, instructions and errors are German and the screens stay usable on a mobile phone in both themes.

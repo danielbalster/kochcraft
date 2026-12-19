@@ -108,8 +108,15 @@ export function RecipePage() {
       icon: <ChefIcon width={20} height={20} />,
     },
     {
-      to: `/rezept/${recipe.id}/kochen`,
+      to: `/rezept/${recipe.id}/assistenz`,
       number: 5,
+      title: 'Mit Assistenten kochen',
+      text: 'Rollen aufteilen und per QR-Code auf die Handys verteilen.',
+      icon: <UsersIcon width={20} height={20} />,
+    },
+    {
+      to: `/rezept/${recipe.id}/kochen`,
+      number: 6,
       title: 'Kochen starten',
       text: 'Schritt für Schritt mit großem Timer und Hinweisen.',
       icon: <TimerIcon width={20} height={20} />,

@@ -144,6 +144,14 @@ export function QrCodeIcon(props: IconProps) {
   );
 }
 
+export function ScanIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M4 9V6a2 2 0 0 1 2-2h3M20 9V6a2 2 0 0 0-2-2h-3M4 15v3a2 2 0 0 0 2 2h3M20 15v3a2 2 0 0 1-2 2h-3M4 12h16" />
+    </svg>
+  );
+}
+
 export function DownloadIcon(props: IconProps) {
   return (
     <svg {...base} {...props}>

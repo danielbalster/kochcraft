@@ -1,5 +1,5 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { RecipeState } from './types';
+import type { AssistantSession, RecipeState } from './types';
 
 interface KochcraftDB extends DBSchema {
   settings: {
@@ -18,10 +18,14 @@ interface KochcraftDB extends DBSchema {
     key: string;
     value: unknown;
   };
+  assistantSessions: {
+    key: string;
+    value: AssistantSession;
+  };
 }
 
 const DB_NAME = 'kochcraft';
-const DB_VERSION = 2;
+const DB_VERSION = 3;
 
 let dbPromise: Promise<IDBPDatabase<KochcraftDB>> | null = null;
 
@@ -30,11 +34,13 @@ const memory: {
   recipeState: Map<string, RecipeState>;
   recipeDrafts: Map<string, unknown>;
   editorDatabase: Map<string, unknown>;
+  assistantSessions: Map<string, AssistantSession>;
 } = {
   settings: new Map(),
   recipeState: new Map(),
   recipeDrafts: new Map(),
   editorDatabase: new Map(),
+  assistantSessions: new Map(),
 };
 
 function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
@@ -52,6 +58,9 @@ function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
         }
         if (!database.objectStoreNames.contains('editorDatabase')) {
           database.createObjectStore('editorDatabase');
+        }
+        if (!database.objectStoreNames.contains('assistantSessions')) {
+          database.createObjectStore('assistantSessions');
         }
       },
     });
@@ -180,5 +189,39 @@ export async function putEditorDatabaseEntry(key: string, value: unknown): Promi
     await database.put('editorDatabase', value, key);
   } catch {
     memory.editorDatabase.set(key, value);
+  }
+}
+
+export async function getAssistantSession(key: string): Promise<AssistantSession | undefined> {
+  if (!hasIdb()) {
+    return memory.assistantSessions.get(key);
+  }
+  try {
+    const database = await openDatabase();
+    return await database.get('assistantSessions', key);
+  } catch {
+    return memory.assistantSessions.get(key);
+  }
+}
+
+export async function putAssistantSession(session: AssistantSession): Promise<void> {
+  memory.assistantSessions.set(session.key, session);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('assistantSessions', session, session.key);
+  } catch {
+    memory.assistantSessions.set(session.key, session);
+  }
+}
+
+export async function deleteAssistantSession(key: string): Promise<void> {
+  memory.assistantSessions.delete(key);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.delete('assistantSessions', key);
+  } catch {
+    memory.assistantSessions.delete(key);
   }
 }

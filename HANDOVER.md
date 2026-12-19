@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes and the Prep Requirements feature are implemented and build successfully. Implemented specifications await user approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature and the Assistants feature are implemented and build successfully. Implemented specifications await user approval.
 
 ## Feature Status
 
@@ -30,6 +30,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Sub-Recipes](specs/sub-recipes/state.md) | implemented | approved | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
 | [Dietary Filters](specs/dietary-filters/state.md) | implemented | pending user approval | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
 | [Prep Requirements](specs/prep-requirements/state.md) | implemented | pending user approval | Heat-up times and ingredient state requirements as advance tasks, derived lead time, flow lead segment |
+| [Assistants](specs/assistants/state.md) | implemented | pending user approval | Auto role split, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
 
 ## What Exists
 
@@ -58,6 +59,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Preparation checklist with persistence, merged with generated heat-up tasks and ingredient state requirement tasks; derived lead time and time plan flow lead segment; editor and database authoring for heat-up defaults, recipe overrides and ingredient requirements.
 - Cooking mode with large countdown, one-minute extension, parallel background timers, confirmations, visual/acoustic/vibration/system alerts, progress resume and wake lock.
 - Install page at `/installieren` with QR code, native browser install prompt, Android/iOS guidance, print template and header/home entry points.
+- Assistants mode with typical role split, per-role QR links carrying the full scenario, self-contained QR encoder, in-app camera scanner with manual fallback, local-start role views, relative timelines, task timers, derived `Geliefert` handoffs and local session persistence.
 - Spec-driven workflow with skill, feature documents, handover files and approval tracking.
 - GitHub Actions for CI, GitHub Pages deployment from main, and tagged releases with a zipped PWA build.
 
@@ -78,11 +80,13 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Next Steps
 
-1. Collect user approval for the prep requirements, dietary filters, hygiene notes and touched feature specifications.
-2. Refine heat-up defaults and seed ingredient requirements based on user feedback.
-3. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
-4. Replace generated recipe illustrations with photographs when available.
-5. Continue using the spec-driven-development skill for new features, changes and session close.
+1. Collect user approval for the assistants, prep requirements, dietary filters, hygiene notes and touched feature specifications.
+2. Test assistant QR scanning and role sessions on real Android and iOS phones.
+3. Refine role naming, lane balancing and handoff heuristics based on user feedback.
+4. Refine heat-up defaults and seed ingredient requirements based on user feedback.
+5. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
+6. Replace generated recipe illustrations with photographs when available.
+7. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 
