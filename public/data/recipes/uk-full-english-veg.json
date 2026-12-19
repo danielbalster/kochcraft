@@ -1,0 +1,297 @@
+{
+  "id": "uk-full-english-veg",
+  "title": "Full English Breakfast (vegetarisch)",
+  "description": "Reichhaltiges britisches Frühstück mit Eiern, Pilzen, Tomaten, Baked Beans und Toast. Alles kommt aus einer großen Pfanne.",
+  "images": [
+    "media/recipes/uk-full-english-veg.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Vegetarisch",
+    "Frühstück",
+    "Brunch",
+    "Schnell"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "name": "Baked Beans (Dose)",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Dose (400 g)"
+    },
+    {
+      "id": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "pilze",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "brot",
+      "name": "Toastbrot",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Scheiben",
+      "alternatives": [
+        "Vollkornbrot"
+      ]
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk."
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 25,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "bohnen",
+        "eier",
+        "tomate",
+        "pilze",
+        "brot",
+        "butter",
+        "oel",
+        "salz",
+        "pfeffer",
+        "avocado"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Pilze in Scheiben, Tomaten halbieren. Baked Beans in einem kleinen Topf erwärmen. Toast rösten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "bohnen",
+          "form": "Baked Beans (Dose)"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Öl in einer Pfanne erhitzen. Pilze und Tomaten 4 Minuten anbraten, dabei die Tomaten mit der Schnittfläche nach unten rösten. Eier in die Pfanne geben und auf Wunsch als Spiegeleier stocken lassen. Mit Salz und Pfeffer würzen. Alles mit Baked Beans, Toast und optionaler Avocado anrichten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "bohnen",
+          "form": "Baked Beans (Dose)"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Eier, Tomaten, Champignons und Baked Beans (Dose) auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 12,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz, Pfeffer und Salz und Pfeffer abschmecken. Mit Toastbrot und Avocado bestreut anrichten und sofort servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "brot",
+          "form": "Toastbrot"
+        },
+        {
+          "id": "avocado",
+          "form": "Avocado"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

@@ -66,10 +66,10 @@ Decision: The Recipe Editor spec and UI include a compiler section for editing s
 
 Consequences: Compiler recipes can be authored in-app and exported like normal recipes; editor forms grow by one structured section.
 
-## D-009: Seven seed compilers
+## D-009: Eight seed compilers
 
 Status: Accepted
 
-Decision: Seed content covers Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote (Schnittchen) and Sushi, each with German content, typical combinations and base technique guidance.
+Decision: Seed content covers Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote (Schnittchen), Sushi and Hefebrot (Brot backen), each with German content, typical combinations and base technique guidance.
 
-Consequences: The feature is usable out of the box across Western and Japanese everyday dishes and uses consistent media and schema conventions.
+Consequences: The feature is usable out of the box across cuisines and bread baking, with cuisine-specific options and presets, and uses consistent media and schema conventions.

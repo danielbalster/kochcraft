@@ -1,0 +1,255 @@
+{
+  "id": "brot-ciabatta",
+  "title": "Ciabatta",
+  "description": "Italienische Ciabatta mit grober Porung und knuspriger Kruste. Der feuchte Teig braucht Geduld und ruht lange.",
+  "images": [
+    "media/recipes/brot-ciabatta.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Brot backen",
+    "Vegetarisch",
+    "Backen",
+    "Italien",
+    "Hefeteig"
+  ],
+  "totalMinutes": 180,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Weizenmehl Type 550",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Weizenmehl Type 00"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 360,
+      "unit": "ml"
+    },
+    {
+      "id": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": true,
+      "amount": 7,
+      "unit": "g",
+      "alternatives": [
+        "0,5 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 135
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 135,
+      "durationMinutes": 10
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 145,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 170,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "wasser",
+        "hefe",
+        "salz",
+        "oel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Teig ansetzen und kneten",
+      "instruction": "Hefe in lauwarmem Wasser auflösen. Mit Mehl, Salz und Olivenöl zu einem weichen, klebrigen Teig verrühren und mit bemehlten Händen kurz durchfalten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Weizenmehl Type 550, Lauwarmes Wasser, Frische Hefe und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Stufe zu einem glatten, geschmeidigen Teig kneten.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ist geschmeidig. Jetzt gehen lassen."
+    },
+    {
+      "id": "gehen",
+      "phaseId": "teig",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt 2 Stunden gehen lassen, dabei alle 30 Minuten vorsichtig einmal dehnen und falten.",
+      "durationMinutes": 120,
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        }
+      ],
+      "alertText": "Der Teig ist gegangen. Jetzt formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Teig formen",
+      "instruction": "Teig auf reichlich bemehlter Fläche nicht ausrollen, sondern vorsichtig zu einem Rechteck ziehen und in zwei längliche Ciabatta teilen. Auf das Backblech legen und leicht bemehlen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        }
+      ],
+      "alertText": "Der Teigling ist geformt. Jetzt in den Ofen schieben."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Brot backen",
+      "instruction": "Ciabatta im vorgeheizten Backofen bei 230 °C Ober-/Unterhitze 22–25 Minuten knusprig backen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "230 °C Ober-/Unterhitze",
+      "alertText": "Das Brot ist fertig gebacken. Aus dem Ofen nehmen und auskühlen lassen."
+    },
+    {
+      "id": "auskuehlen",
+      "phaseId": "fertig",
+      "title": "Auskühlen und servieren",
+      "instruction": "Ciabatta kurz abkühlen lassen und in Stücke schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "alertText": "Fertig! Frisches Brot servieren."
+    }
+  ]
+}

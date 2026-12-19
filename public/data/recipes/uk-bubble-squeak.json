@@ -1,0 +1,266 @@
+{
+  "id": "uk-bubble-squeak",
+  "title": "Bubble and Squeak",
+  "description": "Knusprige Pfanne aus Kartoffelpüree und Kohl. Ein klassisches Resteessen, das mit Butter und Zwiebeln besonders lecker wird.",
+  "images": [
+    "media/recipes/uk-bubble-squeak.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Pfanne",
+    "Resteessen"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "name": "Gekochte Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "id": "kohl",
+      "name": "Weißkohl oder Wirsing",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 17
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 27,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "kohl",
+        "zwiebel",
+        "butter",
+        "oel",
+        "salz",
+        "pfeffer",
+        "muskat"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Kartoffeln grob zerdrücken. Kohl in feine Streifen schneiden, Zwiebel würfeln. Kohl in etwas Butter 5 Minuten weich dünsten und abkühlen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Gekochte Kartoffeln"
+        },
+        {
+          "id": "kohl",
+          "form": "Weißkohl oder Wirsing"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Kohl, Kartoffeln und Zwiebel vermengen und mit Salz, Pfeffer und Muskat würzen. Öl und restliche Butter in einer Pfanne erhitzen. Masse hineindrücken und bei mittlerer Hitze 6–8 Minuten von jeder Seite goldbraun und knusprig backen, dabei in Stücke teilen.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Gekochte Kartoffeln"
+        },
+        {
+          "id": "kohl",
+          "form": "Weißkohl oder Wirsing"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Gekochte Kartoffeln und Weißkohl oder Wirsing auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 14,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Bubble and Squeak heiß servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "muskat",
+          "form": "Muskatnuss"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

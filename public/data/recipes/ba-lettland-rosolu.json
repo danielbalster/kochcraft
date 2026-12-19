@@ -1,0 +1,302 @@
+{
+  "id": "ba-lettland-rosolu",
+  "title": "Beeten-Kartoffel-Salat",
+  "description": "Lettischer Rosolu-Salat mit Kartoffeln, Roter Bete, Erbsen, Gewürzgurke und Mayonnaise. Ein sättigender Klassiker für jede Feier.",
+  "images": [
+    "media/recipes/ba-lettland-rosolu.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Salat",
+    "Lettland",
+    "Festlich"
+  ],
+  "totalMinutes": 38,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "rote-bete",
+      "name": "Rote Bete (gekocht)",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Rote Bete aus dem Glas"
+      ]
+    },
+    {
+      "id": "erbsen",
+      "name": "Erbsen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "ei",
+      "name": "Eier",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "extra Tofu (vegan)"
+      ]
+    },
+    {
+      "id": "mayo",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "vegane Mayonnaise"
+      ]
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 30,
+      "durationMinutes": 4
+    },
+    {
+      "id": "fertig",
+      "name": "Mischen und Anrichten",
+      "startMinute": 34,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "rote-bete",
+        "erbsen",
+        "gurke",
+        "zwiebel",
+        "ei",
+        "mayo",
+        "senf",
+        "dill",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "beilage-garen",
+      "phaseId": "vorbereiten",
+      "title": "Beilage garen",
+      "instruction": "Kartoffeln und Rote Bete garen, pellen und vollständig abkühlen lassen. Eier falls verwendet hart kochen und pellen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "rote-bete",
+          "form": "Rote Bete (gekocht)"
+        }
+      ],
+      "alertText": "Die Beilage ist gar. Jetzt abkühlen lassen und den Salat vorbereiten."
+    },
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Salat und Gemüse vorbereiten",
+      "instruction": "Kartoffeln, Rote Bete und Gewürzgurken in kleine Würfel schneiden. Zwiebel fein hacken, Erbsen kurz blanchieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "rote-bete",
+          "form": "Rote Bete (gekocht)"
+        },
+        {
+          "id": "erbsen",
+          "form": "Erbsen"
+        },
+        {
+          "id": "gurke",
+          "form": "Gewürzgurken"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "dressing",
+      "title": "Dressing anrühren",
+      "instruction": "Mayonnaise und Senf in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mayo",
+          "form": "Mayonnaise"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Mischen und anrichten",
+      "instruction": "Mayonnaise mit Senf, Salz und Pfeffer verrühren. Alle Zutaten bis auf die Eier miteinander vermengen und mindestens 30 Minuten kühl ziehen lassen. Mit gehacktem Ei und Dill bestreut servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        }
+      ],
+      "alertText": "Fertig! Salat frisch servieren."
+    }
+  ]
+}

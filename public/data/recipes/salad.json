@@ -2,29 +2,83 @@
   "id": "salad",
   "title": "Salat",
   "description": "Ein guter Salat braucht mehr als Blätter: Blattgemüse, Protein, knackiges Gemüse, Dressing und Crunch. Stelle deinen Salat zusammen – das Grundrezept zeigt, wie du Blätter richtig trocknest und das Dressing ausbalancierst.",
-  "images": ["media/recipes/salad.svg"],
+  "images": [
+    "media/recipes/salad.svg"
+  ],
   "servings": 2,
-  "seasons": ["all"],
-  "tags": ["Hauptgericht", "Vegetarisch", "Food Compiler", "Salat", "Schnell"],
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weitere Rezepte",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Food Compiler",
+    "Salat",
+    "Schnell"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
-    { "id": "salz", "name": "Salz", "mandatory": true },
-    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true }
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
   ],
   "equipment": [
-    { "id": "messer", "mandatory": true },
-    { "id": "schneidebrett", "mandatory": true },
-    { "id": "sieb", "mandatory": true },
-    { "id": "messbecher", "mandatory": false },
-    { "id": "pfanne", "mandatory": false },
-    { "id": "herd", "mandatory": false }
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "pfanne",
+      "mandatory": false
+    },
+    {
+      "id": "herd",
+      "mandatory": false
+    }
   ],
   "phases": [
-    { "id": "vorbereiten", "name": "Vorbereiten", "startMinute": 0, "durationMinutes": 8, "concurrent": true },
-    { "id": "dressing", "name": "Dressing", "startMinute": 0, "durationMinutes": 5, "concurrent": true },
-    { "id": "mischen", "name": "Mischen & Anrichten", "startMinute": 8, "durationMinutes": 7 }
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8,
+      "concurrent": true
+    },
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 0,
+      "durationMinutes": 5,
+      "concurrent": true
+    },
+    {
+      "id": "mischen",
+      "name": "Mischen & Anrichten",
+      "startMinute": 8,
+      "durationMinutes": 7
+    }
   ],
   "preparation": [
     {
@@ -32,7 +86,11 @@
       "title": "Zutaten bereitstellen",
       "description": "Schneidebrett, Sieb und Schüssel bereitstellen. Blattsalat, Gemüse und Protein aus dem Kühlschrank nehmen und waschen.",
       "durationMinutes": 5,
-      "equipmentIds": ["messer", "schneidebrett", "sieb"]
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ]
     }
   ],
   "steps": [
@@ -43,8 +101,15 @@
       "instruction": "Salat gründlich waschen, in einem Sieb abtropfen lassen und anschließend gut trocken schleudern oder auf einem Tuch trocken tupfen. Große Blätter in mundgerechte Stücke zupfen.",
       "durationMinutes": 5,
       "concurrent": true,
-      "equipmentIds": ["sieb"],
-      "ingredients": [{ "id": "salat", "form": "gewaschen und trocken" }],
+      "equipmentIds": [
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "salat",
+          "form": "gewaschen und trocken"
+        }
+      ],
       "alertText": "Salat ist trocken. Trockene Blätter nehmen das Dressing besser auf."
     },
     {
@@ -53,7 +118,10 @@
       "title": "Gemüse vorbereiten",
       "instruction": "Gewähltes Gemüse waschen und in mundgerechte Stücke, Scheiben oder Streifen schneiden. Alles auf dem Brett bereitlegen.",
       "durationMinutes": 4,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "nextHint": "Dressing parallel anrühren."
     },
     {
@@ -63,11 +131,24 @@
       "instruction": "Dressing mit einer Gabel oder im Schraubglas kräftig vermengen und mit Salz und Pfeffer abschmecken. Es soll cremig und ausgewogen sein – Süße, Säure und Salz im Gleichgewicht.",
       "durationMinutes": 4,
       "concurrent": true,
-      "equipmentIds": ["messer", "schneidebrett", "messbecher"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "messbecher"
+      ],
       "ingredients": [
-        { "id": "dressing", "form": "kräftig verrührt" },
-        { "id": "salz", "form": "nach Geschmack" },
-        { "id": "pfeffer", "form": "nach Geschmack" }
+        {
+          "id": "dressing",
+          "form": "kräftig verrührt"
+        },
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
       ],
       "alertText": "Dressing ist abgeschmeckt. Jetzt den Salat mischen."
     },
@@ -77,25 +158,189 @@
       "title": "Salat mischen und anrichten",
       "instruction": "Salat mit dem Dressing vermengen oder das Dressing erst auf dem Teller darübergeben. Protein, Gemüse und Crunch locker darauf verteilen.",
       "durationMinutes": 4,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "ingredients": [
-        { "id": "salat", "form": "mit Dressing vermengt" },
-        { "id": "protein", "form": "auf dem Salat verteilt" }
+        {
+          "id": "salat",
+          "form": "mit Dressing vermengt"
+        },
+        {
+          "id": "protein",
+          "form": "auf dem Salat verteilt"
+        }
       ],
       "alertText": "Fertig! Salat frisch servieren."
     }
   ],
   "compiler": {
     "guidance": [
-      { "id": "salat-trocknen", "title": "Trockene Blätter sind entscheidend", "text": "Wasser verdünnt jedes Dressing. Wasche den Salat gründlich, schleudere ihn aber gut trocken, bevor du ihn mischst." },
-      { "id": "salat-dressing", "title": "Dressing ausbalancieren", "text": "Ein gutes Dressing braucht Öl, Säure und Salz. Probiere und korrigiere, bevor du es über den Salat gibst – nachträglich lässt sich schwer nachwürzen." },
-      { "id": "salat-erst-am-schluss", "title": "Dressing erst am Schluss", "text": "Gib das Dressing erst kurz vor dem Servieren hinzu, damit die Blätter knackig bleiben. Crunch kommt ganz zuletzt darauf." },
-      { "id": "salat-protein", "title": "Protein für die Sättigung", "text": "Für einen Hauptgangsalat braucht es Protein. Gebratene Optionen garen lassen und lauwarm auflegen – so bleibt der Salat frisch.", "slotId": "protein" }
+      {
+        "id": "salat-trocknen",
+        "title": "Trockene Blätter sind entscheidend",
+        "text": "Wasser verdünnt jedes Dressing. Wasche den Salat gründlich, schleudere ihn aber gut trocken, bevor du ihn mischst."
+      },
+      {
+        "id": "salat-dressing",
+        "title": "Dressing ausbalancieren",
+        "text": "Ein gutes Dressing braucht Öl, Säure und Salz. Probiere und korrigiere, bevor du es über den Salat gibst – nachträglich lässt sich schwer nachwürzen."
+      },
+      {
+        "id": "salat-erst-am-schluss",
+        "title": "Dressing erst am Schluss",
+        "text": "Gib das Dressing erst kurz vor dem Servieren hinzu, damit die Blätter knackig bleiben. Crunch kommt ganz zuletzt darauf."
+      },
+      {
+        "id": "salat-protein",
+        "title": "Protein für die Sättigung",
+        "text": "Für einen Hauptgangsalat braucht es Protein. Gebratene Optionen garen lassen und lauwarm auflegen – so bleibt der Salat frisch.",
+        "slotId": "protein"
+      }
     ],
     "presets": [
-      { "id": "salat-griechisch", "name": "Griechischer Salat", "description": "Romana, Feta, Gurke, Tomate und Oliven mit Vinaigrette.", "selection": { "greens": ["romana"], "protein": ["feta"], "vegetables": ["gemuese-gurke", "gemuese-tomate", "gemuese-oliven"], "dressing": ["vinaigrette"], "crunch": [] } },
-      { "id": "salat-haehnchen", "name": "Hähnchen-Salat", "description": "Gemischter Salat mit gebratener Hähnchenbrust und Honig-Senf-Dressing.", "selection": { "greens": ["gemischter"], "protein": ["haehnchen"], "vegetables": ["gemuese-gurke", "gemuese-tomate", "gemuese-mais"], "dressing": ["honig-senf"], "crunch": ["crunch-croutons"] } },
-      { "id": "salat-avocado", "name": "Rucola-Avocado-Salat", "description": "Rucola, Kichererbsen, Avocado und Kürbiskerne.", "selection": { "greens": ["rucola"], "protein": ["kichererbsen"], "vegetables": ["gemuese-avocado", "gemuese-tomate"], "dressing": ["vinaigrette"], "crunch": ["crunch-kerne"] } }
+      {
+        "id": "salat-griechisch",
+        "name": "Griechischer Salat",
+        "description": "Romana, Feta, Gurke, Tomate und Oliven mit Vinaigrette.",
+        "selection": {
+          "greens": [
+            "romana"
+          ],
+          "protein": [
+            "feta"
+          ],
+          "vegetables": [
+            "gemuese-gurke",
+            "gemuese-tomate",
+            "gemuese-oliven"
+          ],
+          "dressing": [
+            "vinaigrette"
+          ],
+          "crunch": []
+        }
+      },
+      {
+        "id": "salat-haehnchen",
+        "name": "Hähnchen-Salat",
+        "description": "Gemischter Salat mit gebratener Hähnchenbrust und Honig-Senf-Dressing.",
+        "selection": {
+          "greens": [
+            "gemischter"
+          ],
+          "protein": [
+            "haehnchen"
+          ],
+          "vegetables": [
+            "gemuese-gurke",
+            "gemuese-tomate",
+            "gemuese-mais"
+          ],
+          "dressing": [
+            "honig-senf"
+          ],
+          "crunch": [
+            "crunch-croutons"
+          ]
+        }
+      },
+      {
+        "id": "salat-avocado",
+        "name": "Rucola-Avocado-Salat",
+        "description": "Rucola, Kichererbsen, Avocado und Kürbiskerne.",
+        "selection": {
+          "greens": [
+            "rucola"
+          ],
+          "protein": [
+            "kichererbsen"
+          ],
+          "vegetables": [
+            "gemuese-avocado",
+            "gemuese-tomate"
+          ],
+          "dressing": [
+            "vinaigrette"
+          ],
+          "crunch": [
+            "crunch-kerne"
+          ]
+        }
+      },
+      {
+        "id": "salat-halloumi",
+        "name": "Halloumi-Salat",
+        "description": "Rucola, Halloumi, Zucchini und Oliven mit Vinaigrette.",
+        "selection": {
+          "greens": [
+            "rucola"
+          ],
+          "protein": [
+            "halloumi"
+          ],
+          "vegetables": [
+            "gemuese-zucchini",
+            "gemuese-paprika",
+            "gemuese-oliven"
+          ],
+          "dressing": [
+            "vinaigrette"
+          ],
+          "crunch": [
+            "crunch-kerne"
+          ]
+        }
+      },
+      {
+        "id": "salat-lachs",
+        "name": "Lachs-Salat",
+        "description": "Gemischter Salat mit Räucherlachs, Avocado und Joghurt-Dressing.",
+        "selection": {
+          "greens": [
+            "gemischter"
+          ],
+          "protein": [
+            "lachs"
+          ],
+          "vegetables": [
+            "gemuese-gurke",
+            "gemuese-avocado",
+            "gemuese-radieschen"
+          ],
+          "dressing": [
+            "joghurt"
+          ],
+          "crunch": [
+            "crunch-croutons"
+          ]
+        }
+      },
+      {
+        "id": "salat-miso",
+        "name": "Miso-Tofu-Salat",
+        "description": "Spinat, Tofu, Rote Bete und Brokkoli mit Miso-Ingwer.",
+        "selection": {
+          "greens": [
+            "spinat"
+          ],
+          "protein": [
+            "tofu"
+          ],
+          "vegetables": [
+            "gemuese-karotte",
+            "gemuese-rote-bete",
+            "gemuese-brokkoli"
+          ],
+          "dressing": [
+            "miso"
+          ],
+          "crunch": [
+            "crunch-kerne"
+          ]
+        }
+      }
     ],
     "slots": [
       {
@@ -104,12 +349,66 @@
         "description": "Das Blattgemüse bildet die Grundlage.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["gemischter"],
+        "defaultOptionIds": [
+          "gemischter"
+        ],
         "options": [
-          { "id": "gemischter", "name": "Gemischter Blattsalat", "description": "Ausgewogene Mischung aus verschiedenen Sorten.", "ingredients": [{ "id": "salat", "name": "Gemischter Blattsalat", "amount": 150, "unit": "g", "mandatory": true }] },
-          { "id": "rucola", "name": "Rucola", "description": "Würzig und kräftig im Geschmack.", "ingredients": [{ "id": "salat", "name": "Rucola", "amount": 100, "unit": "g", "mandatory": true }] },
-          { "id": "romana", "name": "Romanasalat", "description": "Knackige lange Blätter.", "ingredients": [{ "id": "salat", "name": "Romanasalat", "amount": 1, "unit": "Kopf", "mandatory": true }] },
-          { "id": "spinat", "name": "Babyspinat", "description": "Zart und mild.", "ingredients": [{ "id": "salat", "name": "Babyspinat", "amount": 120, "unit": "g", "mandatory": true }] }
+          {
+            "id": "gemischter",
+            "name": "Gemischter Blattsalat",
+            "description": "Ausgewogene Mischung aus verschiedenen Sorten.",
+            "ingredients": [
+              {
+                "id": "salat",
+                "name": "Gemischter Blattsalat",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "rucola",
+            "name": "Rucola",
+            "description": "Würzig und kräftig im Geschmack.",
+            "ingredients": [
+              {
+                "id": "salat",
+                "name": "Rucola",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "romana",
+            "name": "Romanasalat",
+            "description": "Knackige lange Blätter.",
+            "ingredients": [
+              {
+                "id": "salat",
+                "name": "Romanasalat",
+                "amount": 1,
+                "unit": "Kopf",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "spinat",
+            "name": "Babyspinat",
+            "description": "Zart und mild.",
+            "ingredients": [
+              {
+                "id": "salat",
+                "name": "Babyspinat",
+                "amount": 120,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -118,20 +417,51 @@
         "description": "Macht aus dem Salat einen Hauptgang.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["feta"],
+        "defaultOptionIds": [
+          "feta"
+        ],
         "options": [
           {
             "id": "feta",
             "name": "Feta",
             "description": "Würzig und salzig, grob zerbröselt.",
-            "ingredients": [{ "id": "protein", "name": "Feta", "amount": 150, "unit": "g", "mandatory": true }]
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Feta",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
           },
           {
             "id": "haehnchen",
             "name": "Hähnchenbrust",
             "description": "In Streifen gebraten und lauwarm aufgelegt.",
-            "ingredients": [{ "id": "protein", "name": "Hähnchenbrust", "amount": 300, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }, { "id": "herd", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Hähnchenbrust",
+                "amount": 300,
+                "unit": "g",
+                "mandatory": true,
+                "alternatives": [
+                  "Tofu (vegan)",
+                  "Tempeh (vegetarisch)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-braten",
@@ -140,9 +470,19 @@
                 "title": "Hähnchen braten",
                 "instruction": "Hähnchen in Streifen schneiden, salzen und in der Pfanne rundum durchgaren. Kurz ruhen lassen und in Streifen schneiden.",
                 "durationMinutes": 8,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Mittlere bis hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "in Streifen gebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "in Streifen gebraten"
+                  }
+                ]
               }
             ]
           },
@@ -150,20 +490,53 @@
             "id": "kichererbsen",
             "name": "Kichererbsen",
             "description": "Abgetropft und direkt auf den Salat gegeben.",
-            "ingredients": [{ "id": "protein", "name": "Kichererbsen", "amount": 1, "unit": "Dose (400 g)", "mandatory": true }]
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Kichererbsen",
+                "amount": 1,
+                "unit": "Dose (400 g)",
+                "mandatory": true
+              }
+            ]
           },
           {
             "id": "thunfisch",
             "name": "Thunfisch",
             "description": "Aus der Dose, gut abgetropft.",
-            "ingredients": [{ "id": "protein", "name": "Thunfisch in Öl", "amount": 1, "unit": "Dose (150 g)", "mandatory": true }]
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Thunfisch in Öl",
+                "amount": 1,
+                "unit": "Dose (150 g)",
+                "mandatory": true
+              }
+            ]
           },
           {
             "id": "tofu",
             "name": "Tofu",
             "description": "Gewürfelt und goldbraun gebraten.",
-            "ingredients": [{ "id": "protein", "name": "Tofu", "amount": 250, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }, { "id": "herd", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Tofu",
+                "amount": 250,
+                "unit": "g",
+                "mandatory": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-braten-tofu",
@@ -172,9 +545,183 @@
                 "title": "Tofu knusprig braten",
                 "instruction": "Tofu würfeln, trocken tupfen und in der Pfanne rundum goldbraun braten.",
                 "durationMinutes": 6,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "gewürfelt und gebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "gewürfelt und gebraten"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "halloumi",
+            "name": "Halloumi",
+            "description": "In Scheiben goldbraun gebraten und lauwarm aufgelegt.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Halloumi",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "g",
+                "alternatives": [
+                  "Räuchertofu (vegan)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "protein-braten-halloumi",
+                "afterStepId": "salat-waschen",
+                "phaseId": "vorbereiten",
+                "title": "Halloumi braten",
+                "instruction": "Halloumi in Scheiben schneiden, trocken tupfen und in der Pfanne ohne Fett von beiden Seiten goldbraun braten.",
+                "durationMinutes": 6,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
+                "equipmentState": "Mittlere bis hohe Hitze",
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "in Scheiben gebraten"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "falafel",
+            "name": "Falafel",
+            "description": "Knusprig erwärmt und halbiert.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Falafel",
+                "mandatory": true,
+                "amount": 8,
+                "unit": "Stk.",
+                "alternatives": [
+                  "Kichererbsen (vegan)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "protein-erwaermen-falafel",
+                "afterStepId": "salat-waschen",
+                "phaseId": "vorbereiten",
+                "title": "Falafel erwärmen",
+                "instruction": "Falafel in der Pfanne mit wenig Öl rundherum knusprig erwärmen und nach Wunsch halbieren.",
+                "durationMinutes": 6,
+                "equipmentIds": [
+                  "pfanne",
+                  "herd"
+                ],
+                "equipmentState": "Mittlere Hitze",
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "knusprig erwärmt"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "lachs",
+            "name": "Räucherlachs",
+            "description": "In Streifen auf dem Salat verteilt.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Räucherlachs",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Räuchertofu (vegan)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "garnelen",
+            "name": "Garnelen",
+            "description": "Kurz angebraten und lauwarm serviert.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Garnelen",
+                "mandatory": true,
+                "amount": 250,
+                "unit": "g",
+                "alternatives": [
+                  "Herzhaftes Pilztopping (vegan)",
+                  "Tofu (vegetarisch)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "protein-braten-garnelen",
+                "afterStepId": "salat-waschen",
+                "phaseId": "vorbereiten",
+                "title": "Garnelen braten",
+                "instruction": "Garnelen trocken tupfen und in der Pfanne mit wenig Öl 2–3 Minuten von beiden Seiten rosa braten.",
+                "durationMinutes": 4,
+                "equipmentIds": [
+                  "pfanne",
+                  "herd"
+                ],
+                "equipmentState": "Mittlere bis hohe Hitze",
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "gebraten"
+                  }
+                ]
               }
             ]
           }
@@ -188,14 +735,189 @@
         "maxSelections": 4,
         "defaultOptionIds": [],
         "options": [
-          { "id": "gemuese-gurke", "name": "Gurke", "description": "In Scheiben oder gewürfelt.", "ingredients": [{ "id": "gemuese-gurke", "name": "Gurke", "amount": 0.5, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-tomate", "name": "Tomaten", "description": "In Scheiben oder Achteln.", "ingredients": [{ "id": "gemuese-tomate", "name": "Tomaten", "amount": 2, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-paprika", "name": "Paprika", "description": "In feinen Streifen.", "ingredients": [{ "id": "gemuese-paprika", "name": "Paprika", "amount": 1, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-radieschen", "name": "Radieschen", "description": "In dünnen Scheiben.", "ingredients": [{ "id": "gemuese-radieschen", "name": "Radieschen", "amount": 6, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-oliven", "name": "Oliven", "description": "Entsteint, halbiert.", "ingredients": [{ "id": "gemuese-oliven", "name": "Oliven", "amount": 50, "unit": "g", "mandatory": false }] },
-          { "id": "gemuese-mais", "name": "Mais", "description": "Abgetropft.", "ingredients": [{ "id": "gemuese-mais", "name": "Mais", "amount": 100, "unit": "g", "mandatory": false }] },
-          { "id": "gemuese-avocado", "name": "Avocado", "description": "In Scheiben oder gewürfelt.", "ingredients": [{ "id": "gemuese-avocado", "name": "Avocado", "amount": 1, "unit": "Stk.", "mandatory": false }], "tip": "Erst kurz vor dem Servieren schneiden und mit Zitrone beträufeln." },
-          { "id": "gemuese-karotte", "name": "Karotte", "description": "Fein geraspelt.", "ingredients": [{ "id": "gemuese-karotte", "name": "Karotte", "amount": 1, "unit": "Stk.", "mandatory": false }] }
+          {
+            "id": "gemuese-gurke",
+            "name": "Gurke",
+            "description": "In Scheiben oder gewürfelt.",
+            "ingredients": [
+              {
+                "id": "gemuese-gurke",
+                "name": "Gurke",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-tomate",
+            "name": "Tomaten",
+            "description": "In Scheiben oder Achteln.",
+            "ingredients": [
+              {
+                "id": "gemuese-tomate",
+                "name": "Tomaten",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-paprika",
+            "name": "Paprika",
+            "description": "In feinen Streifen.",
+            "ingredients": [
+              {
+                "id": "gemuese-paprika",
+                "name": "Paprika",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-radieschen",
+            "name": "Radieschen",
+            "description": "In dünnen Scheiben.",
+            "ingredients": [
+              {
+                "id": "gemuese-radieschen",
+                "name": "Radieschen",
+                "amount": 6,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-oliven",
+            "name": "Oliven",
+            "description": "Entsteint, halbiert.",
+            "ingredients": [
+              {
+                "id": "gemuese-oliven",
+                "name": "Oliven",
+                "amount": 50,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-mais",
+            "name": "Mais",
+            "description": "Abgetropft.",
+            "ingredients": [
+              {
+                "id": "gemuese-mais",
+                "name": "Mais",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-avocado",
+            "name": "Avocado",
+            "description": "In Scheiben oder gewürfelt.",
+            "ingredients": [
+              {
+                "id": "gemuese-avocado",
+                "name": "Avocado",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ],
+            "tip": "Erst kurz vor dem Servieren schneiden und mit Zitrone beträufeln."
+          },
+          {
+            "id": "gemuese-karotte",
+            "name": "Karotte",
+            "description": "Fein geraspelt.",
+            "ingredients": [
+              {
+                "id": "gemuese-karotte",
+                "name": "Karotte",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-zucchini",
+            "name": "Zucchini",
+            "description": "In Scheiben angebraten.",
+            "ingredients": [
+              {
+                "id": "gemuese-zucchini",
+                "name": "Zucchini",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Stk."
+              }
+            ]
+          },
+          {
+            "id": "gemuese-rote-bete",
+            "name": "Rote Bete",
+            "description": "Gegart und gewürfelt.",
+            "ingredients": [
+              {
+                "id": "gemuese-rote-bete",
+                "name": "Rote Bete",
+                "mandatory": false,
+                "amount": 200,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "gemuese-birne",
+            "name": "Birne",
+            "description": "In dünnen Spalten.",
+            "ingredients": [
+              {
+                "id": "gemuese-birne",
+                "name": "Birne",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Stk."
+              }
+            ]
+          },
+          {
+            "id": "gemuese-kuerbis",
+            "name": "Kürbis",
+            "description": "Geröstet und lauwarm.",
+            "ingredients": [
+              {
+                "id": "gemuese-kuerbis",
+                "name": "Hokkaido-Kürbis",
+                "mandatory": false,
+                "amount": 300,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "gemuese-brokkoli",
+            "name": "Brokkoli",
+            "description": "Kurz blanchiert.",
+            "ingredients": [
+              {
+                "id": "gemuese-brokkoli",
+                "name": "Brokkoli",
+                "mandatory": false,
+                "amount": 200,
+                "unit": "g"
+              }
+            ]
+          }
         ]
       },
       {
@@ -204,16 +926,36 @@
         "description": "Säure, Öl und Süße im Gleichgewicht.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["vinaigrette"],
+        "defaultOptionIds": [
+          "vinaigrette"
+        ],
         "options": [
           {
             "id": "vinaigrette",
             "name": "Vinaigrette",
             "description": "Olivenöl, Balsamico und Senf – der Klassiker.",
             "ingredients": [
-              { "id": "dressing", "name": "Olivenöl", "amount": 3, "unit": "EL", "mandatory": true },
-              { "id": "dressing-essig", "name": "Balsamicoessig", "amount": 1, "unit": "EL", "mandatory": true },
-              { "id": "dressing-senf", "name": "Senf", "amount": 1, "unit": "TL", "mandatory": true }
+              {
+                "id": "dressing",
+                "name": "Olivenöl",
+                "amount": 3,
+                "unit": "EL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-essig",
+                "name": "Balsamicoessig",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-senf",
+                "name": "Senf",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": true
+              }
             ]
           },
           {
@@ -221,8 +963,20 @@
             "name": "Joghurt-Zitrone",
             "description": "Leicht und cremig.",
             "ingredients": [
-              { "id": "dressing", "name": "Naturjoghurt", "amount": 150, "unit": "g", "mandatory": true },
-              { "id": "dressing-zitrone", "name": "Zitrone", "amount": 0.5, "unit": "Stk.", "mandatory": true }
+              {
+                "id": "dressing",
+                "name": "Naturjoghurt",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-zitrone",
+                "name": "Zitrone",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": true
+              }
             ]
           },
           {
@@ -230,10 +984,34 @@
             "name": "Honig-Senf",
             "description": "Süßlich-herb mit Apfelessig.",
             "ingredients": [
-              { "id": "dressing", "name": "Olivenöl", "amount": 3, "unit": "EL", "mandatory": true },
-              { "id": "dressing-essig", "name": "Apfelessig", "amount": 1, "unit": "EL", "mandatory": true },
-              { "id": "dressing-senf", "name": "Senf", "amount": 1, "unit": "TL", "mandatory": true },
-              { "id": "dressing-honig", "name": "Honig", "amount": 1, "unit": "TL", "mandatory": true }
+              {
+                "id": "dressing",
+                "name": "Olivenöl",
+                "amount": 3,
+                "unit": "EL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-essig",
+                "name": "Apfelessig",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-senf",
+                "name": "Senf",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-honig",
+                "name": "Honig",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": true
+              }
             ]
           },
           {
@@ -241,8 +1019,110 @@
             "name": "Caesar-Dressing",
             "description": "Kräftig und cremig.",
             "ingredients": [
-              { "id": "dressing", "name": "Caesar-Dressing", "amount": 4, "unit": "EL", "mandatory": true },
-              { "id": "dressing-zitrone", "name": "Zitrone", "amount": 0.5, "unit": "Stk.", "mandatory": true }
+              {
+                "id": "dressing",
+                "name": "Caesar-Dressing",
+                "amount": 4,
+                "unit": "EL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-zitrone",
+                "name": "Zitrone",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "miso",
+            "name": "Miso-Ingwer",
+            "description": "Umami und frisch.",
+            "ingredients": [
+              {
+                "id": "dressing",
+                "name": "Miso-Paste",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "EL",
+                "alternatives": [
+                  "Sojasauce"
+                ]
+              },
+              {
+                "id": "dressing-oel",
+                "name": "Sesamöl",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "EL"
+              },
+              {
+                "id": "dressing-essig",
+                "name": "Reisessig",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "EL"
+              }
+            ]
+          },
+          {
+            "id": "erdnuss",
+            "name": "Erdnuss-Limette",
+            "description": "Cremig und exotisch.",
+            "ingredients": [
+              {
+                "id": "dressing",
+                "name": "Erdnussbutter",
+                "mandatory": true,
+                "amount": 3,
+                "unit": "EL"
+              },
+              {
+                "id": "dressing-limette",
+                "name": "Limette",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "Stk."
+              },
+              {
+                "id": "dressing-sojasauce",
+                "name": "Sojasauce",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "EL"
+              }
+            ]
+          },
+          {
+            "id": "kraeuter",
+            "name": "Kräuter-Joghurt",
+            "description": "Leicht und cremig.",
+            "ingredients": [
+              {
+                "id": "dressing",
+                "name": "Naturjoghurt",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Sojajoghurt (vegan)"
+                ]
+              },
+              {
+                "id": "dressing-zitrone",
+                "name": "Zitrone",
+                "mandatory": true,
+                "amount": 0.5,
+                "unit": "Stk."
+              },
+              {
+                "id": "dressing-senf",
+                "name": "Senf",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "TL"
+              }
             ]
           }
         ]
@@ -255,10 +1135,90 @@
         "maxSelections": 2,
         "defaultOptionIds": [],
         "options": [
-          { "id": "crunch-croutons", "name": "Croutons", "description": "Knusprig gebackene Brotwürfel.", "ingredients": [{ "id": "crunch-croutons", "name": "Croutons", "amount": 50, "unit": "g", "mandatory": false }] },
-          { "id": "crunch-nuesse", "name": "Walnüsse", "description": "Grob gehackt und kurz geröstet.", "ingredients": [{ "id": "crunch-nuesse", "name": "Walnüsse", "amount": 40, "unit": "g", "mandatory": false }] },
-          { "id": "crunch-kerne", "name": "Kürbiskerne", "description": "Geröstet oder natur.", "ingredients": [{ "id": "crunch-kerne", "name": "Kürbiskerne", "amount": 2, "unit": "EL", "mandatory": false }] },
-          { "id": "crunch-parmesan", "name": "Parmesanspäne", "description": "Dünn gehobelt über dem Salat.", "ingredients": [{ "id": "crunch-parmesan", "name": "Parmesan", "amount": 30, "unit": "g", "mandatory": false }] }
+          {
+            "id": "crunch-croutons",
+            "name": "Croutons",
+            "description": "Knusprig gebackene Brotwürfel.",
+            "ingredients": [
+              {
+                "id": "crunch-croutons",
+                "name": "Croutons",
+                "amount": 50,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "crunch-nuesse",
+            "name": "Walnüsse",
+            "description": "Grob gehackt und kurz geröstet.",
+            "ingredients": [
+              {
+                "id": "crunch-nuesse",
+                "name": "Walnüsse",
+                "amount": 40,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "crunch-kerne",
+            "name": "Kürbiskerne",
+            "description": "Geröstet oder natur.",
+            "ingredients": [
+              {
+                "id": "crunch-kerne",
+                "name": "Kürbiskerne",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "crunch-parmesan",
+            "name": "Parmesanspäne",
+            "description": "Dünn gehobelt über dem Salat.",
+            "ingredients": [
+              {
+                "id": "crunch-parmesan",
+                "name": "Parmesan",
+                "amount": 30,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "crunch-roestzwiebeln",
+            "name": "Röstzwiebeln",
+            "description": "Knusprig und würzig.",
+            "ingredients": [
+              {
+                "id": "crunch-roestzwiebeln",
+                "name": "Röstzwiebeln",
+                "mandatory": false,
+                "amount": 50,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "crunch-sonnenblumen",
+            "name": "Sonnenblumenkerne",
+            "description": "Kurz geröstet.",
+            "ingredients": [
+              {
+                "id": "crunch-sonnenblumen",
+                "name": "Sonnenblumenkerne",
+                "mandatory": false,
+                "amount": 40,
+                "unit": "g"
+              }
+            ]
+          }
         ]
       }
     ]

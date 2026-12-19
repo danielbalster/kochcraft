@@ -1,0 +1,363 @@
+{
+  "id": "ba-russland-blini",
+  "title": "Blini mit Pilzen",
+  "description": "Kleine russische Pfannkuchen mit Pilzfüllung und Sauerrahm. Die Hefe macht die Blini besonders locker.",
+  "images": [
+    "media/recipes/ba-russland-blini.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Russland",
+    "Pfanne"
+  ],
+  "totalMinutes": 31,
+  "leadTimeMinutes": 60,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ]
+    },
+    {
+      "id": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ]
+    },
+    {
+      "id": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": false,
+      "amount": 5,
+      "unit": "g",
+      "alternatives": [
+        "0,5 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "pilze",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Austernpilze"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "sauerrahm",
+      "name": "Sauerrahm",
+      "mandatory": false,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Sojacreme (vegan)"
+      ]
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 18
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 28,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "milch",
+        "eier",
+        "hefe",
+        "zucker",
+        "salz",
+        "butter",
+        "pilze",
+        "zwiebel",
+        "sauerrahm",
+        "dill",
+        "oel",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    },
+    {
+      "id": "blini-teig",
+      "title": "Blini-Teig gehen lassen",
+      "description": "Hefe in lauwarmer Milch mit Zucker auflösen, mit Mehl und Salz zu einem dünnen Teig verrühren und abgedeckt etwa 60 Minuten an einem warmen Ort gehen lassen.",
+      "durationMinutes": 60,
+      "ingredientIds": [
+        "mehl",
+        "milch",
+        "hefe"
+      ],
+      "equipmentIds": [
+        "messer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Hefe in lauwarmer Milch mit Zucker auflösen. Mehl, Eier und Salz zu einem glatten Teig verrühren und abgedeckt 60 Minuten gehen lassen. Pilze in Scheiben, Zwiebeln fein würfeln.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Öl in einer Pfanne erhitzen. Kleine Blini nacheinander von beiden Seiten goldbraun backen. In einer zweiten Pfanne Pilze und Zwiebeln in Butter goldbraun braten, mit Salz und Pfeffer würzen. Blini mit Pilzen füllen, falten und mit Sauerrahm und Dill servieren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "sauerrahm",
+          "form": "Sauerrahm"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Mehl, Milch, Eier und Frische Hefe auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 15,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz, Pfeffer und Salz und Pfeffer abschmecken. Mit Dill bestreut anrichten und sofort servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

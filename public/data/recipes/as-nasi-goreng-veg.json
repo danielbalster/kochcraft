@@ -1,0 +1,409 @@
+{
+  "id": "as-nasi-goreng-veg",
+  "title": "Nasi Goreng (vegetarisch)",
+  "description": "Indonesischer Bratreis mit Tempeh, Gemüse und süßer Sojasauce. Ein schnelles Wokgericht für gekochten Reis.",
+  "images": [
+    "media/recipes/as-nasi-goreng-veg.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Indonesisch",
+    "Schnell"
+  ],
+  "totalMinutes": 36,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "name": "Gekochter Reis",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "tempeh",
+      "name": "Tempeh",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Tofu"
+      ]
+    },
+    {
+      "id": "ei",
+      "name": "Eier",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "extra Tofu (vegan)"
+      ]
+    },
+    {
+      "id": "karotte",
+      "name": "Karotte",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "kecap-manis",
+      "name": "Kecap Manis",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Sojasauce mit 1 TL braunem Zucker"
+      ]
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "sambal",
+      "name": "Sambal Oelek",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "schalotten",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "gurke",
+      "name": "Gurke",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "garen",
+      "name": "Braten",
+      "startMinute": 20,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 30,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "reis",
+        "tempeh",
+        "ei",
+        "karotte",
+        "fruehlingszwiebel",
+        "kecap-manis",
+        "sojasauce",
+        "sambal",
+        "knoblauch",
+        "schalotten",
+        "oel",
+        "gurke",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Tempeh in kleine Würfel schneiden, Karotte fein würfeln. Schalotten und Knoblauch hacken, Frühlingszwiebeln in Ringe schneiden.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schalotten",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "tempeh",
+          "form": "Tempeh"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "kecap-manis",
+          "form": "Kecap Manis"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "sambal",
+          "form": "Sambal Oelek"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Beilage garen."
+    },
+    {
+      "id": "beilage-garen",
+      "phaseId": "vorbereiten",
+      "title": "Beilage garen",
+      "instruction": "Reis garen und abkühlen lassen oder Reis vom Vortag verwenden.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Gekochter Reis"
+        }
+      ],
+      "alertText": "Die Beilage ist gar. Jetzt scharf anbraten."
+    },
+    {
+      "id": "aromen-anbraten",
+      "phaseId": "garen",
+      "title": "Aromen scharf anbraten",
+      "instruction": "Schalotten und Knoblauch im heißen Öl 1 Minute anbraten. Tempeh zugeben und rundherum goldbraun braten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "schalotten",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "braten",
+      "phaseId": "garen",
+      "title": "Hauptzutat und Gemüse braten",
+      "instruction": "Karotte und Ei zugeben und 2 Minuten braten. Reis und Gewürze zugeben und bei hoher Hitze 3–4 Minuten unter Wenden kräftig durchbraten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "tempeh",
+          "form": "Tempeh"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Schalotten und Knoblauchzehen und Tempeh, Eier und Karotte auf der heißen Plancha-Grillplatte unter Wenden kräftig anbraten.",
+          "durationMinutes": 6,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
+    },
+    {
+      "id": "verbinden",
+      "phaseId": "fertig",
+      "title": "Sauce und Beilage verbinden",
+      "instruction": "Kecap Manis, Sojasauce und Sambal Oelek zugeben und alles gleichmäßig vermengen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kecap-manis",
+          "form": "Kecap Manis"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "sambal",
+          "form": "Sambal Oelek"
+        },
+        {
+          "id": "reis",
+          "form": "Gekochter Reis"
+        }
+      ],
+      "alertText": "Alles ist verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Mit Salz und Pfeffer abschmecken, mit Frühlingszwiebeln und Gurkenscheiben servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "gurke",
+          "form": "Gurke"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

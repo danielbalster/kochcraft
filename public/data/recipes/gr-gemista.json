@@ -1,0 +1,354 @@
+{
+  "id": "gr-gemista",
+  "title": "Gemista",
+  "description": "Gefüllte Paprika und Tomaten mit Reis, Kräutern und Tomatensauce. Im Ofen gart alles langsam und aromatisch.",
+  "images": [
+    "media/recipes/gr-gemista.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Ofen",
+    "Gefüllt"
+  ],
+  "totalMinutes": 73,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "paprika",
+      "name": "Paprika",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "reis",
+      "name": "Risottoreis",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "tomatenmark",
+      "name": "Tomatenmark",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "veganer Feta"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 68,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "paprika",
+        "tomate",
+        "reis",
+        "zwiebel",
+        "knoblauch",
+        "petersilie",
+        "dill",
+        "tomatenmark",
+        "oel",
+        "bruehe",
+        "feta",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "pfanne"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Paprika und Tomaten aushöhlen, Deckel aufbewahren, Inneres fein hacken. Zwiebel und Knoblauch hacken und in Olivenöl andünsten. Gehacktes Gemüse, Reis, Tomatenmark, Kräuter, Brühe, Salz und Pfeffer zugeben und kurz aufkochen lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprika"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "reis",
+          "form": "Risottoreis"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Reismasse in die Paprika und Tomaten füllen, nicht zu fest andrücken. Gefüllte Gemüse in eine Auflaufform setzen, Deckel auflegen und etwas Öl darüberträufeln.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika",
+          "form": "Paprika"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "reis",
+          "form": "Risottoreis"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel, Knoblauchzehen, Petersilie und Dill und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Gemista im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze 45 Minuten backen, bis der Reis weich ist.",
+      "durationMinutes": 45,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Form oder das Blech in den Korb der Heißluftfritteuse stellen und bei 170 °C 35 Minuten backen, bis alles goldbraun ist.",
+          "durationMinutes": 35,
+          "equipmentState": "Heißluftfritteuse: 170 °C"
+        }
+      },
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Mit zerbröseltem Feta bestreut warm oder lauwarm servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "feta",
+          "form": "Feta"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

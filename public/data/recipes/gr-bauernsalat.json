@@ -1,0 +1,263 @@
+{
+  "id": "gr-bauernsalat",
+  "title": "Griechischer Bauernsalat",
+  "description": "Horiatiki mit Tomaten, Gurke, Paprika, Feta und Oliven. Ohne Blattsalat, aber mit viel Olivenöl und Oregano.",
+  "images": [
+    "media/recipes/gr-bauernsalat.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Vegetarisch",
+    "Salat",
+    "Sommer",
+    "Schnell"
+  ],
+  "totalMinutes": 18,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tomate",
+      "name": "Reife Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "paprika",
+      "name": "Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "veganer Feta"
+      ]
+    },
+    {
+      "id": "oliven",
+      "name": "Kalamata-Oliven",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "essig",
+      "name": "Rotweinessig",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "oregano",
+      "name": "Getrockneter Oregano",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 10,
+      "durationMinutes": 4
+    },
+    {
+      "id": "fertig",
+      "name": "Mischen und Anrichten",
+      "startMinute": 14,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "tomate",
+        "gurke",
+        "paprika",
+        "zwiebel",
+        "feta",
+        "oliven",
+        "oel",
+        "essig",
+        "oregano",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Salat und Gemüse vorbereiten",
+      "instruction": "Tomaten in Spalten, Gurke in dicke Scheiben, Paprika in Ringe und Zwiebel in feine Streifen schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "tomate",
+          "form": "Reife Tomaten"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "dressing",
+      "title": "Dressing anrühren",
+      "instruction": "Olivenöl, Rotweinessig und Getrockneter Oregano in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "essig",
+          "form": "Rotweinessig"
+        },
+        {
+          "id": "oregano",
+          "form": "Getrockneter Oregano"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Mischen und anrichten",
+      "instruction": "Tomaten, Gurke, Paprika und Zwiebel in einer Schüssel anrichten. Feta als ganzes Stück oder grob zerteilt darauf legen, Oliven verteilen und mit Olivenöl, Essig, Oregano, Salz und Pfeffer würzen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "feta",
+          "form": "Feta"
+        },
+        {
+          "id": "oliven",
+          "form": "Kalamata-Oliven"
+        }
+      ],
+      "alertText": "Fertig! Salat frisch servieren."
+    }
+  ]
+}

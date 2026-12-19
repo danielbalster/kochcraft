@@ -1,0 +1,302 @@
+{
+  "id": "it-saltimbocca",
+  "title": "Saltimbocca alla Romana",
+  "description": "Kalbsschnitzel mit Salbeiblatt und Schinken in Weißweinbutter. Ein schneller römischer Klassiker.",
+  "images": [
+    "media/recipes/it-saltimbocca.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Fleisch",
+    "Hauptgericht",
+    "Schnell",
+    "Klassiker"
+  ],
+  "totalMinutes": 26,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kalbsschnitzel",
+      "name": "Kalbsschnitzel",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "alternatives": [
+        "Hähnchenbrust (vegetarisch)",
+        "Räuchertofu (vegan)"
+      ]
+    },
+    {
+      "id": "schinken",
+      "name": "Prosciutto crudo",
+      "mandatory": true,
+      "amount": 8,
+      "unit": "Scheiben",
+      "alternatives": [
+        "Räuchertofu (vegan)",
+        "veganer Schinken"
+      ]
+    },
+    {
+      "id": "salbei",
+      "name": "Salbeiblätter",
+      "mandatory": true,
+      "amount": 16,
+      "unit": "Blätter"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "weisswein",
+      "name": "Weißwein",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Traubensaft (alkoholfrei)"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "sousvide",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 13
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 23,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kalbsschnitzel",
+        "schinken",
+        "salbei",
+        "butter",
+        "weisswein",
+        "mehl",
+        "zitrone",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Schnitzel dünn klopfen und pfeffern. Mit je einem Salbeiblatt und einer Scheibe Schinken belegen und mit einem Zahnstocher feststecken. Dünn mehlieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kalbsschnitzel",
+          "form": "Kalbsschnitzel"
+        },
+        {
+          "id": "schinken",
+          "form": "Prosciutto crudo"
+        },
+        {
+          "id": "salbei",
+          "form": "Salbeiblätter"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Butter bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Butter in der Pfanne schmelzen. Schnitzel bei mittlerer Hitze auf der Schinkenseite 2 Minuten anbraten, wenden und weitere 2–3 Minuten braten. Herausnehmen und warm halten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "kalbsschnitzel",
+          "form": "Kalbsschnitzel"
+        },
+        {
+          "id": "schinken",
+          "form": "Prosciutto crudo"
+        },
+        {
+          "id": "salbei",
+          "form": "Salbeiblätter"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "weisswein",
+          "form": "Weißwein"
+        },
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Kalbsschnitzel und Prosciutto crudo auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 10,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "sousvide": {
+          "instruction": "Kalbsschnitzel und Prosciutto crudo würzen, vakuumieren und im Sous-Vide-Garer bei 54 °C 45 Minuten garen. Danach in der heißen Pfanne kurz von beiden Seiten scharf anbraten.",
+          "durationMinutes": 45,
+          "equipmentState": "Sous-Vide-Garer: 54 °C"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Weißwein ablöschen, kurz einkochen lassen, Zitronensaft zugeben und die Butter über die Schnitzel träufeln. Mit Salz abschmecken und servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

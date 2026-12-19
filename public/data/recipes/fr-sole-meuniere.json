@@ -1,0 +1,276 @@
+{
+  "id": "fr-sole-meuniere",
+  "title": "Sole Meunière",
+  "description": "Gebratene Seezunge in brauner Butter mit Zitrone und Petersilie. Ein eleganter Klassiker, der nur wenige Zutaten braucht.",
+  "images": [
+    "media/recipes/fr-sole-meuniere.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Fisch",
+    "Hauptgericht",
+    "Schnell"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "seezunge",
+      "name": "Seezungenfilets",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "alternatives": [
+        "Tofu-Steaks (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)",
+        "Kabeljaufilets"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "sousvide",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 25,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "seezunge",
+        "mehl",
+        "butter",
+        "zitrone",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Fischfilets trocken tupfen, salzen und pfeffern. Mehl in einen Teller geben.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "seezunge",
+          "form": "Seezungenfilets"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Butter bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Fisch leicht mehlieren und in der Hälfte der Butter bei mittlerer Hitze von jeder Seite 3–4 Minuten goldbraun braten. Herausnehmen und warm halten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "seezunge",
+          "form": "Seezungenfilets"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Seezungenfilets auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 12,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "sousvide": {
+          "instruction": "Seezungenfilets würzen, vakuumieren und im Sous-Vide-Garer bei 52 °C 25 Minuten garen. Danach in der heißen Pfanne kurz von beiden Seiten scharf anbraten.",
+          "durationMinutes": 25,
+          "equipmentState": "Sous-Vide-Garer: 52 °C"
+        },
+        "airfryer": {
+          "instruction": "Seezungenfilets im Korb der Heißluftfritteuse bei 190 °C 12 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 12,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Restliche Butter in der Pfanne zu brauner Butter schmelzen, Zitronensaft und Petersilie zugeben. Fisch mit der Butter übergießen und sofort servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

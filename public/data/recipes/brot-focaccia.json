@@ -1,0 +1,291 @@
+{
+  "id": "brot-focaccia",
+  "title": "Focaccia",
+  "description": "Luftige italienische Focaccia mit Olivenöl, Rosmarin und grobem Salz. Der Teig ruht lange und wird vor dem Backen mit den Fingern gedrückt.",
+  "images": [
+    "media/recipes/brot-focaccia.svg"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Brot backen",
+    "Vegetarisch",
+    "Backen",
+    "Italien",
+    "Hefeteig"
+  ],
+  "totalMinutes": 150,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Weizenmehl Type 550",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 350,
+      "unit": "ml"
+    },
+    {
+      "id": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": true,
+      "amount": 7,
+      "unit": "g",
+      "alternatives": [
+        "0,5 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "rosmarin",
+      "name": "Rosmarin",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zweige"
+    },
+    {
+      "id": "grobes-salz",
+      "name": "Grobes Meersalz",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "tomaten",
+      "name": "Kirschtomaten",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "g"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 105
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 105,
+      "durationMinutes": 10
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 115,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 140,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "wasser",
+        "hefe",
+        "salz",
+        "oel",
+        "rosmarin",
+        "grobes-salz",
+        "tomaten"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Teig ansetzen und kneten",
+      "instruction": "Hefe in lauwarmem Wasser auflösen. Mit Mehl, Salz und 2 EL Olivenöl zu einem glatten Teig verkneten. Rosmarinnadeln unterkneten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "rosmarin",
+          "form": "Rosmarin"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Weizenmehl Type 550, Lauwarmes Wasser, Frische Hefe und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Stufe zu einem glatten, geschmeidigen Teig kneten. Rosmarin zum Schluss kurz unterkneten.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ist geschmeidig. Jetzt gehen lassen."
+    },
+    {
+      "id": "gehen",
+      "phaseId": "teig",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt 90 Minuten gehen lassen, bis er sich deutlich vergrößert hat.",
+      "durationMinutes": 90,
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        }
+      ],
+      "alertText": "Der Teig ist gegangen. Jetzt formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Teig formen",
+      "instruction": "Teig in eine geölte Form geben, mit geölten Fingern zu einem Rechteck drücken und dabei tiefe Mulden eindrücken. Mit restlichem Olivenöl beträufeln, Rosmarin und optional Kirschtomaten darauf verteilen und mit grobem Salz bestreuen. Nochmals 20 Minuten ruhen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        }
+      ],
+      "alertText": "Der Teigling ist geformt. Jetzt in den Ofen schieben."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Brot backen",
+      "instruction": "Focaccia im vorgeheizten Backofen bei 220 °C Ober-/Unterhitze 20–25 Minuten goldbraun backen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "220 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Den Teigling in den Korb der Heißluftfritteuse legen und bei 190 °C 20 Minuten backen, bis die Kruste goldbraun ist.",
+          "durationMinutes": 20,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Das Brot ist fertig gebacken. Aus dem Ofen nehmen und auskühlen lassen."
+    },
+    {
+      "id": "auskuehlen",
+      "phaseId": "fertig",
+      "title": "Auskühlen und servieren",
+      "instruction": "Focaccia lauwarm in Stücke schneiden und servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "alertText": "Fertig! Frisches Brot servieren."
+    }
+  ]
+}

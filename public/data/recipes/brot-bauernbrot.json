@@ -1,0 +1,291 @@
+{
+  "id": "brot-bauernbrot",
+  "title": "Bauernbrot",
+  "description": "Kräftiges Bauernbrot aus Weizen- und Roggenmehl mit Hefe. Innen saftig, außen herrlich kross.",
+  "images": [
+    "media/recipes/brot-bauernbrot.svg"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Brot backen",
+    "Vegetarisch",
+    "Backen",
+    "Hefeteig",
+    "Roggen"
+  ],
+  "totalMinutes": 165,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "weizenmehl",
+      "name": "Weizenmehl Type 550",
+      "mandatory": true,
+      "amount": 350,
+      "unit": "g"
+    },
+    {
+      "id": "roggenmehl",
+      "name": "Roggenmehl",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 330,
+      "unit": "ml"
+    },
+    {
+      "id": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g",
+      "alternatives": [
+        "1 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "brotgewuerz",
+      "name": "Brotgewürz",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 105
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 105,
+      "durationMinutes": 10
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 115,
+      "durationMinutes": 40
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 155,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "weizenmehl",
+        "roggenmehl",
+        "wasser",
+        "hefe",
+        "salz",
+        "brotgewuerz",
+        "oel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Teig ansetzen und kneten",
+      "instruction": "Hefe in lauwarmem Wasser auflösen. Mit Weizenmehl, Roggenmehl, Salz, Brotgewürz und optional etwas Öl zu einem glatten Teig verkneten und 8 Minuten kräftig kneten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "weizenmehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "roggenmehl",
+          "form": "Roggenmehl"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Weizenmehl Type 550 und Roggenmehl, Lauwarmes Wasser, Frische Hefe und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Stufe zu einem glatten, geschmeidigen Teig kneten.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ist geschmeidig. Jetzt gehen lassen."
+    },
+    {
+      "id": "gehen",
+      "phaseId": "teig",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt 90 Minuten gehen lassen, bis er sich sichtbar vergrößert hat.",
+      "durationMinutes": 90,
+      "ingredients": [
+        {
+          "id": "weizenmehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "roggenmehl",
+          "form": "Roggenmehl"
+        }
+      ],
+      "alertText": "Der Teig ist gegangen. Jetzt formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Teig formen",
+      "instruction": "Teig kurz durchkneten, zu einem länglichen Laib formen und auf das Backblech legen. Leicht bemehlen und einschneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "weizenmehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "roggenmehl",
+          "form": "Roggenmehl"
+        }
+      ],
+      "alertText": "Der Teigling ist geformt. Jetzt in den Ofen schieben."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Brot backen",
+      "instruction": "Im vorgeheizten Backofen bei 220 °C Ober-/Unterhitze 35–40 Minuten backen, bis die Kruste goldbraun ist.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "220 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Den Teigling in den Korb der Heißluftfritteuse legen und bei 190 °C 30 Minuten backen, bis die Kruste goldbraun ist.",
+          "durationMinutes": 30,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Das Brot ist fertig gebacken. Aus dem Ofen nehmen und auskühlen lassen."
+    },
+    {
+      "id": "auskuehlen",
+      "phaseId": "fertig",
+      "title": "Auskühlen und servieren",
+      "instruction": "Bauernbrot auf einem Gitter auskühlen lassen und in Scheiben schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "alertText": "Fertig! Frisches Brot servieren."
+    }
+  ]
+}

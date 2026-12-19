@@ -2,34 +2,122 @@
   "id": "curry",
   "title": "Curry",
   "description": "Curry ist ein Baukasten aus gerösteten Aromen, einer cremigen Basis, Protein und Gemüse. Stelle dir dein Curry zusammen – das Grundrezept zeigt, wie du Gewürze richtig anröstest und die Aromen ausbalancierst.",
-  "images": ["media/recipes/curry.svg"],
+  "images": [
+    "media/recipes/curry.svg"
+  ],
   "servings": 4,
-  "seasons": ["all"],
-  "tags": ["Hauptgericht", "Vegetarisch", "Food Compiler", "Curry", "Meal Prep"],
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Food Compiler",
+    "Curry",
+    "Meal Prep"
+  ],
   "totalMinutes": 30,
   "leadTimeMinutes": 0,
   "bufferMinutes": 10,
   "ingredients": [
-    { "id": "zwiebel", "name": "Zwiebeln", "amount": 2, "unit": "Stk.", "mandatory": true },
-    { "id": "knoblauch", "name": "Knoblauch", "amount": 3, "unit": "Zehen", "mandatory": true },
-    { "id": "ingwer", "name": "Frischer Ingwer", "amount": 20, "unit": "g", "mandatory": true, "alternatives": ["Ingwerpulver (1 TL)"] },
-    { "id": "currypulver", "name": "Currypulver", "amount": 3, "unit": "EL", "mandatory": true, "alternatives": ["Currypaste (2 EL)"] },
-    { "id": "oel", "name": "Öl", "amount": 2, "unit": "EL", "mandatory": true },
-    { "id": "salz", "name": "Salz", "mandatory": true },
-    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true }
+    {
+      "id": "zwiebel",
+      "name": "Zwiebeln",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauch",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": true
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "amount": 20,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Ingwerpulver (1 TL)"
+      ]
+    },
+    {
+      "id": "currypulver",
+      "name": "Currypulver",
+      "amount": 3,
+      "unit": "EL",
+      "mandatory": true,
+      "alternatives": [
+        "Currypaste (2 EL)"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
   ],
   "equipment": [
-    { "id": "messer", "mandatory": true },
-    { "id": "schneidebrett", "mandatory": true },
-    { "id": "topf", "mandatory": true },
-    { "id": "herd", "mandatory": true },
-    { "id": "waage", "mandatory": false },
-    { "id": "messbecher", "mandatory": false }
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
   ],
   "phases": [
-    { "id": "aromen", "name": "Aromen anbraten", "startMinute": 0, "durationMinutes": 5 },
-    { "id": "koecheln", "name": "Curry köcheln", "startMinute": 5, "durationMinutes": 20 },
-    { "id": "abschmecken", "name": "Abschmecken", "startMinute": 25, "durationMinutes": 5 }
+    {
+      "id": "aromen",
+      "name": "Aromen anbraten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "koecheln",
+      "name": "Curry köcheln",
+      "startMinute": 5,
+      "durationMinutes": 20
+    },
+    {
+      "id": "abschmecken",
+      "name": "Abschmecken",
+      "startMinute": 25,
+      "durationMinutes": 5
+    }
   ],
   "preparation": [
     {
@@ -37,15 +125,27 @@
       "title": "Zwiebeln, Knoblauch und Ingwer vorbereiten",
       "description": "Zwiebeln schälen und fein würfeln. Knoblauch und Ingwer schälen und fein hacken. Currypulver abmessen und bereitstellen.",
       "durationMinutes": 10,
-      "ingredientIds": ["zwiebel", "knoblauch", "ingwer", "currypulver"],
-      "equipmentIds": ["messer", "schneidebrett", "waage"]
+      "ingredientIds": [
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "currypulver"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ]
     },
     {
       "id": "beilagen-bereitstellen",
       "title": "Beilagen und Toppings bereitstellen",
       "description": "Reis, Brot oder Joghurt sowie frische Toppings bereitstellen, damit das Curry direkt serviert werden kann.",
       "durationMinutes": 5,
-      "equipmentIds": ["topf", "herd"]
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ]
     }
   ],
   "steps": [
@@ -55,14 +155,32 @@
       "title": "Aromen anbraten",
       "instruction": "Zwiebeln in Öl glasig andünsten. Knoblauch, Ingwer und Currypulver zugeben und 1 Minute unter Rühren mitrösten, bis die Gewürze duften. Nicht anbrennen lassen.",
       "durationMinutes": 5,
-      "equipmentIds": ["topf", "herd"],
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
       "equipmentState": "Mittlere Hitze, ständig rühren",
       "ingredients": [
-        { "id": "zwiebel", "form": "fein gewürfelt" },
-        { "id": "knoblauch", "form": "fein gehackt" },
-        { "id": "ingwer", "form": "fein gehackt" },
-        { "id": "currypulver", "form": "3 EL" },
-        { "id": "oel", "form": "2 EL in den Topf" }
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "ingwer",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "currypulver",
+          "form": "3 EL"
+        },
+        {
+          "id": "oel",
+          "form": "2 EL in den Topf"
+        }
       ],
       "alertText": "Gewürze sind geröstet. Jetzt Basis, Protein und Gemüse zugeben."
     },
@@ -72,12 +190,24 @@
       "title": "Curry köcheln lassen",
       "instruction": "Currybasis und 100 ml Wasser zugeben, aufkochen lassen. Protein und gewähltes Gemüse zugeben und bei kleiner Hitze 20 Minuten offen köcheln lassen, bis alles gar ist. Gelegentlich umrühren.",
       "durationMinutes": 20,
-      "equipmentIds": ["topf", "herd"],
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
       "equipmentState": "Kleine Hitze, offener Topf",
       "ingredients": [
-        { "id": "sauce", "form": "einfüllen" },
-        { "id": "protein", "form": "zugeben" },
-        { "id": "salz", "form": "1 TL" }
+        {
+          "id": "sauce",
+          "form": "einfüllen"
+        },
+        {
+          "id": "protein",
+          "form": "zugeben"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        }
       ],
       "alertText": "Curry ist fertig gegart. Jetzt abschmecken."
     },
@@ -88,24 +218,231 @@
       "instruction": "Curry mit Salz, Pfeffer und frischer Limette abschmecken. Mit Koriander und Chili bestreut servieren. Dazu passen Reis, Naan oder Joghurt.",
       "durationMinutes": 5,
       "ingredients": [
-        { "id": "salz", "form": "nach Geschmack" },
-        { "id": "pfeffer", "form": "nach Geschmack" }
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
       ],
       "alertText": "Fertig! Curry anrichten und servieren."
     }
   ],
   "compiler": {
     "guidance": [
-      { "id": "curry-aromen", "title": "Gewürze rösten, nicht verbrennen", "text": "Currypulver entfaltet sein Aroma erst im heißen Öl. Röste es eine Minute mit Knoblauch und Ingwer – aber rühre ständig, damit nichts anbrennt." },
-      { "id": "curry-koecheln", "title": "Sanft köcheln lassen", "text": "Kleine Hitze und ein offener Topf lassen das Curry eindicken, ohne dass die Kokosmilch ausflockt. Rühre gelegentlich um." },
-      { "id": "curry-basis", "title": "Die Basis bestimmt den Charakter", "text": "Kokos-Tomate ist cremig-fruchtig, Kokos mit Brühe leichter, rote Linsen machen das Curry sämig und sättigend.", "slotId": "base" },
-      { "id": "curry-balance", "title": "Säure und Frische zum Schluss", "text": "Limette, Koriander und Chili geben dem fertigen Curry Frische und Spannung. Schmecke erst zum Schluss ab." }
+      {
+        "id": "curry-aromen",
+        "title": "Gewürze rösten, nicht verbrennen",
+        "text": "Currypulver entfaltet sein Aroma erst im heißen Öl. Röste es eine Minute mit Knoblauch und Ingwer – aber rühre ständig, damit nichts anbrennt."
+      },
+      {
+        "id": "curry-koecheln",
+        "title": "Sanft köcheln lassen",
+        "text": "Kleine Hitze und ein offener Topf lassen das Curry eindicken, ohne dass die Kokosmilch ausflockt. Rühre gelegentlich um."
+      },
+      {
+        "id": "curry-basis",
+        "title": "Die Basis bestimmt den Charakter",
+        "text": "Kokos-Tomate ist cremig-fruchtig, Kokos mit Brühe leichter, rote Linsen machen das Curry sämig und sättigend.",
+        "slotId": "base"
+      },
+      {
+        "id": "curry-balance",
+        "title": "Säure und Frische zum Schluss",
+        "text": "Limette, Koriander und Chili geben dem fertigen Curry Frische und Spannung. Schmecke erst zum Schluss ab."
+      }
     ],
     "presets": [
-      { "id": "curry-kichererbsen", "name": "Kichererbsen-Curry", "description": "Kokos-Tomaten-Basis mit Kichererbsen, Spinat und Reis.", "selection": { "base": ["kokos-tomate"], "protein": ["kichererbsen"], "vegetables": ["gemuese-spinat"], "sides": ["beilage-reis"], "fresh": ["fresh-koriander"] } },
-      { "id": "curry-haehnchen", "name": "Hähnchen-Kokos-Curry", "description": "Cremiges Kokos-Curry mit Hähnchen, Paprika und Zucchini.", "selection": { "base": ["kokos"], "protein": ["haehnchen"], "vegetables": ["gemuese-paprika", "gemuese-zucchini"], "sides": ["beilage-reis"], "fresh": ["fresh-limette"] } },
-      { "id": "curry-tofu", "name": "Gelbes Tofu-Curry", "description": "Mit Kurkuma, Tofu, Karotte und Champignons.", "selection": { "base": ["gelb"], "protein": ["tofu"], "vegetables": ["gemuese-karotte", "gemuese-champignons"], "sides": ["beilage-reis"], "fresh": ["fresh-koriander"] } },
-      { "id": "curry-linsen", "name": "Rotes Linsen-Curry", "description": "Sämige Linsen mit Kartoffeln und Naan.", "selection": { "base": ["linsen"], "protein": ["gemuese"], "vegetables": ["gemuese-kartoffel"], "sides": ["beilage-naan"], "fresh": ["fresh-chili"] } }
+      {
+        "id": "curry-kichererbsen",
+        "name": "Kichererbsen-Curry",
+        "description": "Kokos-Tomaten-Basis mit Kichererbsen, Spinat und Reis.",
+        "selection": {
+          "base": [
+            "kokos-tomate"
+          ],
+          "protein": [
+            "kichererbsen"
+          ],
+          "vegetables": [
+            "gemuese-spinat"
+          ],
+          "sides": [
+            "beilage-reis"
+          ],
+          "fresh": [
+            "fresh-koriander"
+          ]
+        }
+      },
+      {
+        "id": "curry-haehnchen",
+        "name": "Hähnchen-Kokos-Curry",
+        "description": "Cremiges Kokos-Curry mit Hähnchen, Paprika und Zucchini.",
+        "selection": {
+          "base": [
+            "kokos"
+          ],
+          "protein": [
+            "haehnchen"
+          ],
+          "vegetables": [
+            "gemuese-paprika",
+            "gemuese-zucchini"
+          ],
+          "sides": [
+            "beilage-reis"
+          ],
+          "fresh": [
+            "fresh-limette"
+          ]
+        }
+      },
+      {
+        "id": "curry-tofu",
+        "name": "Gelbes Tofu-Curry",
+        "description": "Mit Kurkuma, Tofu, Karotte und Champignons.",
+        "selection": {
+          "base": [
+            "gelb"
+          ],
+          "protein": [
+            "tofu"
+          ],
+          "vegetables": [
+            "gemuese-karotte",
+            "gemuese-champignons"
+          ],
+          "sides": [
+            "beilage-reis"
+          ],
+          "fresh": [
+            "fresh-koriander"
+          ]
+        }
+      },
+      {
+        "id": "curry-linsen",
+        "name": "Rotes Linsen-Curry",
+        "description": "Sämige Linsen mit Kartoffeln und Naan.",
+        "selection": {
+          "base": [
+            "linsen"
+          ],
+          "protein": [
+            "gemuese"
+          ],
+          "vegetables": [
+            "gemuese-kartoffel"
+          ],
+          "sides": [
+            "beilage-naan"
+          ],
+          "fresh": [
+            "fresh-chili"
+          ]
+        }
+      },
+      {
+        "id": "curry-rote-thai",
+        "name": "Rotes Thai-Curry mit Tofu",
+        "description": "Rote Currypaste, Tofu, Paprika und Zucchini mit Reis.",
+        "selection": {
+          "base": [
+            "rote-curry"
+          ],
+          "protein": [
+            "tofu"
+          ],
+          "vegetables": [
+            "gemuese-paprika",
+            "gemuese-zucchini",
+            "gemuese-brokkoli"
+          ],
+          "sides": [
+            "beilage-reis"
+          ],
+          "fresh": [
+            "fresh-thaibasilikum",
+            "fresh-limette"
+          ]
+        }
+      },
+      {
+        "id": "curry-gruene-thai",
+        "name": "Grünes Thai-Curry mit Kichererbsen",
+        "description": "Grüne Currypaste, Kichererbsen, Aubergine und Spinat.",
+        "selection": {
+          "base": [
+            "gruene-curry"
+          ],
+          "protein": [
+            "kichererbsen"
+          ],
+          "vegetables": [
+            "gemuese-aubergine",
+            "gemuese-bohnen",
+            "gemuese-spinat"
+          ],
+          "sides": [
+            "beilage-reis"
+          ],
+          "fresh": [
+            "fresh-thaibasilikum",
+            "fresh-chili"
+          ]
+        }
+      },
+      {
+        "id": "curry-paneer",
+        "name": "Paneer-Curry",
+        "description": "Tomaten-Kokos-Basis mit Paneer, Spinat und Naan.",
+        "selection": {
+          "base": [
+            "kokos-tomate"
+          ],
+          "protein": [
+            "paneer"
+          ],
+          "vegetables": [
+            "gemuese-spinat",
+            "gemuese-karotte",
+            "gemuese-paprika"
+          ],
+          "sides": [
+            "beilage-naan"
+          ],
+          "fresh": [
+            "fresh-koriander"
+          ]
+        }
+      },
+      {
+        "id": "curry-fisch",
+        "name": "Lachs-Kokos-Curry",
+        "description": "Kokos-Brühe, Lachs, Spinat und Karotten mit Reis.",
+        "selection": {
+          "base": [
+            "kokos"
+          ],
+          "protein": [
+            "fisch"
+          ],
+          "vegetables": [
+            "gemuese-spinat",
+            "gemuese-karotte"
+          ],
+          "sides": [
+            "beilage-reis"
+          ],
+          "fresh": [
+            "fresh-limette",
+            "fresh-koriander"
+          ]
+        }
+      }
     ],
     "slots": [
       {
@@ -114,15 +451,29 @@
         "description": "Bestimmt Cremigkeit und Sättigung.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["kokos-tomate"],
+        "defaultOptionIds": [
+          "kokos-tomate"
+        ],
         "options": [
           {
             "id": "kokos-tomate",
             "name": "Kokos-Tomate",
             "description": "Cremig-fruchtig mit Kokosmilch und passierten Tomaten.",
             "ingredients": [
-              { "id": "sauce", "name": "Kokosmilch", "amount": 400, "unit": "ml", "mandatory": true },
-              { "id": "sauce-tomate", "name": "Passierte Tomaten", "amount": 400, "unit": "ml", "mandatory": true }
+              {
+                "id": "sauce",
+                "name": "Kokosmilch",
+                "amount": 400,
+                "unit": "ml",
+                "mandatory": true
+              },
+              {
+                "id": "sauce-tomate",
+                "name": "Passierte Tomaten",
+                "amount": 400,
+                "unit": "ml",
+                "mandatory": true
+              }
             ]
           },
           {
@@ -130,8 +481,20 @@
             "name": "Kokos-Brühe",
             "description": "Leichter und milder mit Kokosmilch und Gemüsebrühe.",
             "ingredients": [
-              { "id": "sauce", "name": "Kokosmilch", "amount": 500, "unit": "ml", "mandatory": true },
-              { "id": "sauce-bruehe", "name": "Gemüsebrühe", "amount": 200, "unit": "ml", "mandatory": true }
+              {
+                "id": "sauce",
+                "name": "Kokosmilch",
+                "amount": 500,
+                "unit": "ml",
+                "mandatory": true
+              },
+              {
+                "id": "sauce-bruehe",
+                "name": "Gemüsebrühe",
+                "amount": 200,
+                "unit": "ml",
+                "mandatory": true
+              }
             ]
           },
           {
@@ -139,9 +502,27 @@
             "name": "Rote Linsen",
             "description": "Sämig und sättigend mit Tomaten und Brühe.",
             "ingredients": [
-              { "id": "sauce", "name": "Rote Linsen", "amount": 200, "unit": "g", "mandatory": true },
-              { "id": "sauce-tomate", "name": "Passierte Tomaten", "amount": 400, "unit": "ml", "mandatory": true },
-              { "id": "sauce-bruehe", "name": "Gemüsebrühe", "amount": 300, "unit": "ml", "mandatory": true }
+              {
+                "id": "sauce",
+                "name": "Rote Linsen",
+                "amount": 200,
+                "unit": "g",
+                "mandatory": true
+              },
+              {
+                "id": "sauce-tomate",
+                "name": "Passierte Tomaten",
+                "amount": 400,
+                "unit": "ml",
+                "mandatory": true
+              },
+              {
+                "id": "sauce-bruehe",
+                "name": "Gemüsebrühe",
+                "amount": 300,
+                "unit": "ml",
+                "mandatory": true
+              }
             ],
             "tip": "Rote Linsen quellen schnell – die Köchelzeit reicht ohne Einweichen."
           },
@@ -150,8 +531,99 @@
             "name": "Gelbes Kokos-Curry",
             "description": "Mild mit Kokosmilch und Kurkuma.",
             "ingredients": [
-              { "id": "sauce", "name": "Kokosmilch", "amount": 400, "unit": "ml", "mandatory": true },
-              { "id": "sauce-kurkuma", "name": "Kurkuma", "amount": 1, "unit": "TL", "mandatory": true }
+              {
+                "id": "sauce",
+                "name": "Kokosmilch",
+                "amount": 400,
+                "unit": "ml",
+                "mandatory": true
+              },
+              {
+                "id": "sauce-kurkuma",
+                "name": "Kurkuma",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "rote-curry",
+            "name": "Rote Kokos-Currypaste",
+            "description": "Thailändisch, scharf und aromatisch.",
+            "ingredients": [
+              {
+                "id": "sauce",
+                "name": "Kokosmilch",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "ml"
+              },
+              {
+                "id": "sauce-currypaste",
+                "name": "Rote Currypaste",
+                "mandatory": true,
+                "amount": 3,
+                "unit": "EL",
+                "alternatives": [
+                  "2 TL rote Currypulver-Mischung"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gruene-curry",
+            "name": "Grüne Kokos-Currypaste",
+            "description": "Frisch, scharf und würzig.",
+            "ingredients": [
+              {
+                "id": "sauce",
+                "name": "Kokosmilch",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "ml"
+              },
+              {
+                "id": "sauce-currypaste",
+                "name": "Grüne Currypaste",
+                "mandatory": true,
+                "amount": 3,
+                "unit": "EL",
+                "alternatives": [
+                  "2 TL grüne Currypulver-Mischung"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "korma",
+            "name": "Korma-Sahne",
+            "description": "Mild und nussig mit Kokosmilch und Mandeln.",
+            "ingredients": [
+              {
+                "id": "sauce",
+                "name": "Kokosmilch",
+                "mandatory": true,
+                "amount": 300,
+                "unit": "ml"
+              },
+              {
+                "id": "sauce-mandeln",
+                "name": "Gemahlene Mandeln",
+                "mandatory": true,
+                "amount": 50,
+                "unit": "g"
+              },
+              {
+                "id": "sauce-sahne",
+                "name": "Sahne",
+                "mandatory": false,
+                "amount": 100,
+                "unit": "ml",
+                "alternatives": [
+                  "Hafercreme (vegan)"
+                ]
+              }
             ]
           }
         ]
@@ -162,20 +634,47 @@
         "description": "Der Herzstück im Curry – pflanzlich oder mit Fleisch.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["kichererbsen"],
+        "defaultOptionIds": [
+          "kichererbsen"
+        ],
         "options": [
           {
             "id": "kichererbsen",
             "name": "Kichererbsen",
             "description": "Abgetropft und direkt mitgekocht.",
-            "ingredients": [{ "id": "protein", "name": "Kichererbsen", "amount": 1, "unit": "Dose (400 g)", "mandatory": true }]
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Kichererbsen",
+                "amount": 1,
+                "unit": "Dose (400 g)",
+                "mandatory": true
+              }
+            ]
           },
           {
             "id": "haehnchen",
             "name": "Hähnchen",
             "description": "In Stücken angebraten und mitgeköchelt.",
-            "ingredients": [{ "id": "protein", "name": "Hähnchenbrust", "amount": 400, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Hähnchenbrust",
+                "amount": 400,
+                "unit": "g",
+                "mandatory": true,
+                "alternatives": [
+                  "Tofu (vegan)",
+                  "Tempeh (vegetarisch)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-anbraten",
@@ -184,9 +683,19 @@
                 "title": "Hähnchen anbraten",
                 "instruction": "Hähnchen in Stücken salzen und in der Pfanne rundum anbraten. Anschließend zum Curry geben und mitköcheln lassen.",
                 "durationMinutes": 6,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "in Stücken angebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "in Stücken angebraten"
+                  }
+                ]
               }
             ]
           },
@@ -194,8 +703,21 @@
             "id": "tofu",
             "name": "Tofu",
             "description": "Würfel, vorher knusprig angebraten.",
-            "ingredients": [{ "id": "protein", "name": "Tofu", "amount": 400, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Tofu",
+                "amount": 400,
+                "unit": "g",
+                "mandatory": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-tofu",
@@ -204,9 +726,19 @@
                 "title": "Tofu knusprig anbraten",
                 "instruction": "Tofu würfeln, trocken tupfen und in der Pfanne goldbraun anbraten, bevor er ins Curry kommt.",
                 "durationMinutes": 6,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "gewürfelt und angebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "gewürfelt und angebraten"
+                  }
+                ]
               }
             ]
           },
@@ -214,8 +746,25 @@
             "id": "lamm",
             "name": "Lamm",
             "description": "In Würfeln scharf angebraten.",
-            "ingredients": [{ "id": "protein", "name": "Lammfleisch", "amount": 400, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Lammfleisch",
+                "amount": 400,
+                "unit": "g",
+                "mandatory": true,
+                "alternatives": [
+                  "Tofu (vegan)",
+                  "Blumenkohl (vegetarisch)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-lamm",
@@ -224,9 +773,19 @@
                 "title": "Lamm anbraten",
                 "instruction": "Lamm in Würfel schneiden, salzen und in der Pfanne scharf anbraten, dann zum Curry geben.",
                 "durationMinutes": 6,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "gewürfelt und angebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "gewürfelt und angebraten"
+                  }
+                ]
               }
             ]
           },
@@ -234,7 +793,15 @@
             "id": "gemuese",
             "name": "Blumenkohl & Süßkartoffel",
             "description": "Herzhafte Gemüsealternative ohne Einlage.",
-            "ingredients": [{ "id": "protein", "name": "Blumenkohl und Süßkartoffel", "amount": 500, "unit": "g", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Blumenkohl und Süßkartoffel",
+                "amount": 500,
+                "unit": "g",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-gemuese",
@@ -243,8 +810,68 @@
                 "title": "Gemüse vorbereiten",
                 "instruction": "Blumenkohl in Röschen teilen, Süßkartoffel würfeln und beides zum Curry geben.",
                 "durationMinutes": 5,
-                "equipmentIds": ["messer", "schneidebrett"],
-                "ingredients": [{ "id": "protein", "form": "in mundgerechten Stücken" }]
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett"
+                ],
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "in mundgerechten Stücken"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "paneer",
+            "name": "Paneer",
+            "description": "In Würfeln, bleibt beim Köcheln bissfest.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Paneer",
+                "mandatory": true,
+                "amount": 300,
+                "unit": "g",
+                "alternatives": [
+                  "Tofu (vegan)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "fisch",
+            "name": "Lachs",
+            "description": "In Stücken, zum Schluss sanft gegart.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Lachsfilet",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "g",
+                "alternatives": [
+                  "Tofu (vegan)",
+                  "Herzhaftes Pilzragout (vegetarisch)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tempeh",
+            "name": "Tempeh",
+            "description": "In Würfeln angebraten.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Tempeh",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "g",
+                "alternatives": [
+                  "Tofu (vegan)"
+                ]
               }
             ]
           }
@@ -258,12 +885,132 @@
         "maxSelections": 4,
         "defaultOptionIds": [],
         "options": [
-          { "id": "gemuese-spinat", "name": "Babyspinat", "description": "Fällt am Ende zusammen.", "ingredients": [{ "id": "gemuese-spinat", "name": "Babyspinat", "amount": 100, "unit": "g", "mandatory": false }] },
-          { "id": "gemuese-paprika", "name": "Paprika", "description": "In Stücken mitgekocht.", "ingredients": [{ "id": "gemuese-paprika", "name": "Paprika", "amount": 1, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-zucchini", "name": "Zucchini", "description": "In halben Scheiben.", "ingredients": [{ "id": "gemuese-zucchini", "name": "Zucchini", "amount": 1, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-karotte", "name": "Karotten", "description": "In dünnen Scheiben.", "ingredients": [{ "id": "gemuese-karotte", "name": "Karotten", "amount": 2, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-champignons", "name": "Champignons", "description": "In Vierteln mitgekocht.", "ingredients": [{ "id": "gemuese-champignons", "name": "Champignons", "amount": 200, "unit": "g", "mandatory": false }] },
-          { "id": "gemuese-kartoffel", "name": "Kartoffeln", "description": "In Würfeln, garen im Curry.", "ingredients": [{ "id": "gemuese-kartoffel", "name": "Kartoffeln", "amount": 300, "unit": "g", "mandatory": false }] }
+          {
+            "id": "gemuese-spinat",
+            "name": "Babyspinat",
+            "description": "Fällt am Ende zusammen.",
+            "ingredients": [
+              {
+                "id": "gemuese-spinat",
+                "name": "Babyspinat",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-paprika",
+            "name": "Paprika",
+            "description": "In Stücken mitgekocht.",
+            "ingredients": [
+              {
+                "id": "gemuese-paprika",
+                "name": "Paprika",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-zucchini",
+            "name": "Zucchini",
+            "description": "In halben Scheiben.",
+            "ingredients": [
+              {
+                "id": "gemuese-zucchini",
+                "name": "Zucchini",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-karotte",
+            "name": "Karotten",
+            "description": "In dünnen Scheiben.",
+            "ingredients": [
+              {
+                "id": "gemuese-karotte",
+                "name": "Karotten",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-champignons",
+            "name": "Champignons",
+            "description": "In Vierteln mitgekocht.",
+            "ingredients": [
+              {
+                "id": "gemuese-champignons",
+                "name": "Champignons",
+                "amount": 200,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-kartoffel",
+            "name": "Kartoffeln",
+            "description": "In Würfeln, garen im Curry.",
+            "ingredients": [
+              {
+                "id": "gemuese-kartoffel",
+                "name": "Kartoffeln",
+                "amount": 300,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-aubergine",
+            "name": "Aubergine",
+            "description": "In Würfeln mitgekocht.",
+            "ingredients": [
+              {
+                "id": "gemuese-aubergine",
+                "name": "Aubergine",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Stk."
+              }
+            ]
+          },
+          {
+            "id": "gemuese-brokkoli",
+            "name": "Brokkoli",
+            "description": "In Röschen, zum Schluss mitgegart.",
+            "ingredients": [
+              {
+                "id": "gemuese-brokkoli",
+                "name": "Brokkoli",
+                "mandatory": false,
+                "amount": 300,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "gemuese-bohnen",
+            "name": "Grüne Bohnen",
+            "description": "In Stücken mitgekocht.",
+            "ingredients": [
+              {
+                "id": "gemuese-bohnen",
+                "name": "Grüne Bohnen",
+                "mandatory": false,
+                "amount": 200,
+                "unit": "g"
+              }
+            ]
+          }
         ]
       },
       {
@@ -274,9 +1021,62 @@
         "maxSelections": 2,
         "defaultOptionIds": [],
         "options": [
-          { "id": "beilage-reis", "name": "Basmatireis", "description": "Locker gekocht als Beilage.", "ingredients": [{ "id": "beilage-reis", "name": "Basmatireis", "amount": 250, "unit": "g", "mandatory": false }] },
-          { "id": "beilage-naan", "name": "Naan-Brot", "description": "Zum Auftunken der Sauce.", "ingredients": [{ "id": "beilage-naan", "name": "Naan-Brot", "amount": 2, "unit": "Stk.", "mandatory": false }] },
-          { "id": "beilage-joghurt", "name": "Naturjoghurt", "description": "Kühlt die Schärfe ab.", "ingredients": [{ "id": "beilage-joghurt", "name": "Naturjoghurt", "amount": 150, "unit": "g", "mandatory": false }] }
+          {
+            "id": "beilage-reis",
+            "name": "Basmatireis",
+            "description": "Locker gekocht als Beilage.",
+            "ingredients": [
+              {
+                "id": "beilage-reis",
+                "name": "Basmatireis",
+                "amount": 250,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "beilage-naan",
+            "name": "Naan-Brot",
+            "description": "Zum Auftunken der Sauce.",
+            "ingredients": [
+              {
+                "id": "beilage-naan",
+                "name": "Naan-Brot",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "beilage-joghurt",
+            "name": "Naturjoghurt",
+            "description": "Kühlt die Schärfe ab.",
+            "ingredients": [
+              {
+                "id": "beilage-joghurt",
+                "name": "Naturjoghurt",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "beilage-roti",
+            "name": "Roti",
+            "description": "Fladenbrot zum Auftunken.",
+            "ingredients": [
+              {
+                "id": "beilage-roti",
+                "name": "Roti-Brot",
+                "mandatory": false,
+                "amount": 2,
+                "unit": "Stk."
+              }
+            ]
+          }
         ]
       },
       {
@@ -287,9 +1087,79 @@
         "maxSelections": 2,
         "defaultOptionIds": [],
         "options": [
-          { "id": "fresh-limette", "name": "Limette", "description": "Ausgepresst für frische Säure.", "ingredients": [{ "id": "fresh-limette", "name": "Limette", "amount": 1, "unit": "Stk.", "mandatory": false }] },
-          { "id": "fresh-koriander", "name": "Koriander", "description": "Grob gehackt über dem Curry.", "ingredients": [{ "id": "fresh-koriander", "name": "Koriander", "amount": 0.5, "unit": "Bund", "mandatory": false }] },
-          { "id": "fresh-chili", "name": "Chili", "description": "In feine Ringe geschnitten.", "ingredients": [{ "id": "fresh-chili", "name": "Chili", "amount": 1, "unit": "Stk.", "mandatory": false }] }
+          {
+            "id": "fresh-limette",
+            "name": "Limette",
+            "description": "Ausgepresst für frische Säure.",
+            "ingredients": [
+              {
+                "id": "fresh-limette",
+                "name": "Limette",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "fresh-koriander",
+            "name": "Koriander",
+            "description": "Grob gehackt über dem Curry.",
+            "ingredients": [
+              {
+                "id": "fresh-koriander",
+                "name": "Koriander",
+                "amount": 0.5,
+                "unit": "Bund",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "fresh-chili",
+            "name": "Chili",
+            "description": "In feine Ringe geschnitten.",
+            "ingredients": [
+              {
+                "id": "fresh-chili",
+                "name": "Chili",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "fresh-thaibasilikum",
+            "name": "Thai-Basilikum",
+            "description": "Frisch über dem Curry.",
+            "ingredients": [
+              {
+                "id": "fresh-thaibasilikum",
+                "name": "Thai-Basilikum",
+                "mandatory": false,
+                "amount": 0.5,
+                "unit": "Bund",
+                "alternatives": [
+                  "Basilikum"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "fresh-erdnuesse",
+            "name": "Erdnüsse",
+            "description": "Grob gehackt als Topping.",
+            "ingredients": [
+              {
+                "id": "fresh-erdnuesse",
+                "name": "Erdnüsse",
+                "mandatory": false,
+                "amount": 40,
+                "unit": "g"
+              }
+            ]
+          }
         ]
       }
     ]

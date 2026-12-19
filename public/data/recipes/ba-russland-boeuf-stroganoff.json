@@ -1,0 +1,338 @@
+{
+  "id": "ba-russland-boeuf-stroganoff",
+  "title": "Bœuf Stroganoff",
+  "description": "Rindfleischstreifen in cremiger Pilz-Senf-Sauce. Ein russischer Klassiker, der in der Pfanne schnell gelingt.",
+  "images": [
+    "media/recipes/ba-russland-boeuf-stroganoff.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Russland",
+    "Schnell"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rindfleisch",
+      "name": "Rindfleisch (dünn geschnitten)",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Tempeh (vegetarisch)",
+        "Champignons (vegetarisch)"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "pilze",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "bruehe",
+      "name": "Rinderbrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe"
+      ]
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ]
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "sousvide",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 25,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "rindfleisch",
+        "zwiebel",
+        "pilze",
+        "butter",
+        "mehl",
+        "bruehe",
+        "sahne",
+        "senf",
+        "gurke",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Fleisch in dünne Streifen schneiden, salzen und pfeffern. Zwiebeln in Ringe, Pilze in Scheiben schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "rindfleisch",
+          "form": "Rindfleisch (dünn geschnitten)"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Butter bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Butter in einer großen Pfanne erhitzen. Fleisch portionsweise bei hoher Hitze 2 Minuten scharf anbraten und herausnehmen. Zwiebeln und Pilze 5 Minuten goldbraun braten, Mehl darüberstäuben, Brühe und Sahne einrühren und 2 Minuten einkochen lassen. Senf und Fleisch zugeben, mit Salz und Pfeffer abschmecken und mit Petersilie und Gewürzgurken servieren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "rindfleisch",
+          "form": "Rindfleisch (dünn geschnitten)"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "bruehe",
+          "form": "Rinderbrühe"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Rindfleisch (dünn geschnitten) und Champignons auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 12,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "sousvide": {
+          "instruction": "Rindfleisch (dünn geschnitten) und Champignons würzen, vakuumieren und im Sous-Vide-Garer bei 55 °C 60 Minuten garen. Danach in der heißen Pfanne kurz von beiden Seiten scharf anbraten.",
+          "durationMinutes": 60,
+          "equipmentState": "Sous-Vide-Garer: 55 °C"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz, Pfeffer und Salz und Pfeffer abschmecken. Mit Petersilie und Gewürzgurken bestreut anrichten und sofort servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "gurke",
+          "form": "Gewürzgurken"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

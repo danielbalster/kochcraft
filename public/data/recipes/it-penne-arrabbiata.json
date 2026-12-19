@@ -1,0 +1,289 @@
+{
+  "id": "it-penne-arrabbiata",
+  "title": "Penne all'Arrabbiata",
+  "description": "Penne in feuriger Tomatensauce mit reichlich Knoblauch und Chili. Schnell gekocht und angenehm scharf.",
+  "images": [
+    "media/recipes/it-penne-arrabbiata.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Scharf",
+    "Pasta"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "penne",
+      "name": "Penne",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "tomate",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "chili",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "1 TL Chiliflocken"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "sauce",
+      "name": "Sauce kochen",
+      "startMinute": 16,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 24,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "penne",
+        "tomate",
+        "knoblauch",
+        "chili",
+        "oel",
+        "zucker",
+        "salz",
+        "pfeffer",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "wasser-aufsetzen",
+      "phaseId": "vorbereiten",
+      "title": "Wasser aufsetzen",
+      "instruction": "Reichlich Wasser in einem großen Topf zum Kochen bringen und kräftig salzen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "alertText": "Das Wasser kocht. Jetzt die Pasta hineingeben."
+    },
+    {
+      "id": "pasta-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Pasta al dente kochen",
+      "instruction": "Penne im kochenden Salzwasser al dente kochen und eine Tasse Kochwasser auffangen.",
+      "durationMinutes": 11,
+      "concurrent": true,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kräftig sprudelndes Wasser",
+      "ingredients": [
+        {
+          "id": "penne",
+          "form": "Penne"
+        }
+      ],
+      "alertText": "Die Pasta ist al dente. Jetzt abgießen und mit der Sauce verbinden."
+    },
+    {
+      "id": "sauce",
+      "phaseId": "sauce",
+      "title": "Sauce ansetzen",
+      "instruction": "Knoblauch und Chili fein hacken. Im Olivenöl bei mittlerer Hitze 1 Minute andünsten. Passierte Tomaten zugeben, mit Salz, Pfeffer und Zucker würzen und 8 Minuten offen köcheln lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
+    },
+    {
+      "id": "verbinden",
+      "phaseId": "fertig",
+      "title": "Pasta und Sauce verbinden",
+      "instruction": "Pasta abgießen und direkt in die Sauce geben. Bei mittlerer Hitze 1 Minute durchschwenken, mit etwas Kochwasser cremig rühren und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles ist cremig verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Pasta auf vorgewärmten Tellern anrichten. Mit Petersilie bestreuen So heiß wie möglich servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Pasta servieren."
+    }
+  ]
+}

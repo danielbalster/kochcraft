@@ -1,0 +1,287 @@
+{
+  "id": "ba-norwegen-pannekaker",
+  "title": "Norwegische Pannekaker",
+  "description": "Dünne norwegische Pfannkuchen mit Blaubeermarmelade. Ein einfaches Familienrezept – süß belegt oder pur.",
+  "images": [
+    "media/recipes/ba-norwegen-pannekaker.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Frühstück",
+    "Norwegen",
+    "Süß"
+  ],
+  "totalMinutes": 31,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ]
+    },
+    {
+      "id": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "alternatives": [
+        "3 EL Kichererbsenmehl mit Wasser (vegan)"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "blaubeermarmelade",
+      "name": "Blaubeermarmelade",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Pflanzensahne (vegan)"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 18
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 28,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "milch",
+        "eier",
+        "zucker",
+        "salz",
+        "butter",
+        "blaubeermarmelade",
+        "sahne"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Mehl, Milch, Eier, Zucker und Salz zu einem glatten Teig verrühren und 15 Minuten ruhen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Butter bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Butter in einer Pfanne schmelzen. Teig dünn eingießen und bei mittlerer Hitze von beiden Seiten goldbraun backen. Pfannkuchen stapeln und warm halten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Mehl, Milch und Eier auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 15,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Pannekaker mit Blaubeermarmelade und optional Sahne servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "blaubeermarmelade",
+          "form": "Blaubeermarmelade"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

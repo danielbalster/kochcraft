@@ -1,0 +1,298 @@
+{
+  "id": "as-kimchi-pancake",
+  "title": "Kimchi-Pancake",
+  "description": "Knuspriger koreanischer Pfannkuchen mit Kimchi und Frühlingszwiebeln. Dazu gibt es eine schnelle Soja-Essig-Dip-Sauce.",
+  "images": [
+    "media/recipes/as-kimchi-pancake.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Koreanisch",
+    "Pfanne"
+  ],
+  "totalMinutes": 26,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "wasser",
+      "name": "Kaltes Wasser",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "kimchi",
+      "name": "Kimchi",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Sauerkraut mit Chili"
+      ]
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "karotte",
+      "name": "Karotte",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "essig",
+      "name": "Reisessig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "sesam",
+      "name": "Sesam",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 13
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 23,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "wasser",
+        "kimchi",
+        "fruehlingszwiebel",
+        "karotte",
+        "sesamoel",
+        "sojasauce",
+        "essig",
+        "sesam",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Kimchi grob hacken, Frühlingszwiebeln in Ringe schneiden, Karotte reiben. Mehl, Wasser und Salz zu einem dünnen Teig rühren und Kimchi, Frühlingszwiebeln und Karotte unterheben.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "kimchi",
+          "form": "Kimchi"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Sesamöl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Sesamöl in einer Pfanne erhitzen. Teig hineingeben und bei mittlerer Hitze von beiden Seiten etwa 4 Minuten knusprig backen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "kimchi",
+          "form": "Kimchi"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "essig",
+          "form": "Reisessig"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Mehl und Kimchi auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 10,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Sojasauce, Essig und Sesamöl zur Dip-Sauce verrühren. Pancake in Stücke schneiden, mit Sesam bestreuen und mit der Sauce servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "sesam",
+          "form": "Sesam"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

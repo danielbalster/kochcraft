@@ -1,0 +1,406 @@
+{
+  "id": "it-lasagne-verdure",
+  "title": "Lasagne Verdure",
+  "description": "Vegetarische Lasagne mit gegrilltem Gemüse, Tomatensauce und Béchamel. Schichtenweise gebacken wird sie herrlich cremig.",
+  "images": [
+    "media/recipes/it-lasagne-verdure.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Ofen"
+  ],
+  "totalMinutes": 73,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lasagneplatten",
+      "name": "Lasagneplatten",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "tomate",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "aubergine",
+      "name": "Aubergine",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "spinat",
+      "name": "Babyspinat",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ]
+    },
+    {
+      "id": "mozzarella",
+      "name": "Mozzarella",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "veganer Mozzarella"
+      ]
+    },
+    {
+      "id": "parmesan",
+      "name": "Parmesan",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "alternatives": [
+        "Hefeflocken (vegan)"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "basilikum",
+      "name": "Basilikum",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 68,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "lasagneplatten",
+        "tomate",
+        "zucchini",
+        "aubergine",
+        "spinat",
+        "zwiebel",
+        "knoblauch",
+        "oel",
+        "butter",
+        "mehl",
+        "milch",
+        "mozzarella",
+        "parmesan",
+        "salz",
+        "pfeffer",
+        "muskat",
+        "basilikum"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zucchini und Aubergine in Scheiben schneiden und in Olivenöl von beiden Seiten anbraten. Zwiebel und Knoblauch fein hacken und in der Pfanne andünsten. Spinat unterheben, bis er zusammenfällt. Tomaten zugeben und 10 Minuten köcheln lassen. Butter schmelzen, Mehl anschwitzen und mit Milch zur glatten Béchamel aufgießen, mit Salz, Pfeffer und Muskat würzen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zucchini",
+          "form": "Zucchini"
+        },
+        {
+          "id": "aubergine",
+          "form": "Aubergine"
+        },
+        {
+          "id": "spinat",
+          "form": "Babyspinat"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "lasagneplatten",
+          "form": "Lasagneplatten"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "In einer Auflaufform abwechselnd etwas Tomatensauce, Lasagneplatten, Gemüse, Béchamel und Mozzarella schichten. Mit Béchamel, Mozzarella und Parmesan abschließen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "zucchini",
+          "form": "Zucchini"
+        },
+        {
+          "id": "aubergine",
+          "form": "Aubergine"
+        },
+        {
+          "id": "spinat",
+          "form": "Babyspinat"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "lasagneplatten",
+          "form": "Lasagneplatten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel und Knoblauchzehen und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Lasagne im vorgeheizten Backofen bei 190 °C Ober-/Unterhitze 40–45 Minuten backen, bis die Oberfläche goldbraun ist und die Nudeln weich sind.",
+      "durationMinutes": 45,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "190 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Form oder das Blech in den Korb der Heißluftfritteuse stellen und bei 170 °C 35 Minuten backen, bis alles goldbraun ist.",
+          "durationMinutes": 35,
+          "equipmentState": "Heißluftfritteuse: 170 °C"
+        }
+      },
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Lasagne 10 Minuten ruhen lassen, mit Basilikum bestreut in Stücke schneiden und servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "muskat",
+          "form": "Muskatnuss"
+        },
+        {
+          "id": "mozzarella",
+          "form": "Mozzarella"
+        },
+        {
+          "id": "parmesan",
+          "form": "Parmesan"
+        },
+        {
+          "id": "basilikum",
+          "form": "Basilikum"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": "as-haehnchen-teriyaki",
+  "title": "Hähnchen-Teriyaki",
+  "description": "Saftige Hähnchenbrust in glänzender Teriyaki-Sauce aus Sojasauce, Mirin und Ingwer. Dazu passt Reis.",
+  "images": [
+    "media/recipes/as-haehnchen-teriyaki.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Japanisch",
+    "Schnell"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrust",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Tempeh (vegetarisch)"
+      ]
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "mirin",
+      "name": "Mirin",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Apfelsaft mit 1 Prise Salz"
+      ]
+    },
+    {
+      "id": "sake",
+      "name": "Sake",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Gemüsebrühe"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "sesam",
+      "name": "Sesam",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "sousvide",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 25,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "haehnchen",
+        "sojasauce",
+        "mirin",
+        "sake",
+        "zucker",
+        "ingwer",
+        "knoblauch",
+        "oel",
+        "fruehlingszwiebel",
+        "sesam"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Hähnchenbrust trocken tupfen. Ingwer und Knoblauch fein reiben. Sojasauce, Mirin, Sake und Zucker verrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrust"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Öl in der Pfanne erhitzen. Hähnchen bei mittlerer Hitze von beiden Seiten 4–5 Minuten braten, bis es gar ist. Ingwer und Knoblauch kurz mitbraten. Sauce angießen und 1–2 Minuten sirupartig einkochen, dabei das Fleisch wenden.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrust"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "mirin",
+          "form": "Mirin"
+        },
+        {
+          "id": "sake",
+          "form": "Sake"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Hähnchenbrust auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 12,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "sousvide": {
+          "instruction": "Hähnchenbrust würzen, vakuumieren und im Sous-Vide-Garer bei 65 °C 60 Minuten garen. Danach in der heißen Pfanne kurz von beiden Seiten scharf anbraten.",
+          "durationMinutes": 60,
+          "equipmentState": "Sous-Vide-Garer: 65 °C"
+        },
+        "airfryer": {
+          "instruction": "Hähnchenbrust im Korb der Heißluftfritteuse bei 190 °C 12 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 12,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Hähnchen in Scheiben schneiden, mit der Teriyaki-Sauce übergießen und mit Frühlingszwiebeln und Sesam bestreut servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "sesam",
+          "form": "Sesam"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

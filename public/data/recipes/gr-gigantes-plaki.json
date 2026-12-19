@@ -1,0 +1,335 @@
+{
+  "id": "gr-gigantes-plaki",
+  "title": "Gigantes Plaki",
+  "description": "Riesenbohnen in Tomatensauce aus dem Ofen. Langsam gebacken werden sie cremig-sämig und herrlich aromatisch.",
+  "images": [
+    "media/recipes/gr-gigantes-plaki.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Ofen",
+    "Hülsenfrüchte"
+  ],
+  "totalMinutes": 73,
+  "leadTimeMinutes": 480,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "name": "Riesenbohnen (getrocknet)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "500 g Riesenbohnen aus dem Glas"
+      ]
+    },
+    {
+      "id": "tomate",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "karotte",
+      "name": "Karotte",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sellerie",
+      "name": "Selleriestange",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "lorbeer",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 68,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "bohnen",
+        "tomate",
+        "zwiebel",
+        "knoblauch",
+        "karotte",
+        "sellerie",
+        "oel",
+        "dill",
+        "petersilie",
+        "lorbeer",
+        "zucker",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech"
+      ]
+    },
+    {
+      "id": "bohnen-einweichen",
+      "title": "Riesenbohnen einweichen",
+      "description": "Riesenbohnen über Nacht in reichlich kaltem Wasser einweichen, am nächsten Tag abgießen und abspülen.",
+      "durationMinutes": 480,
+      "ingredientIds": [
+        "bohnen"
+      ],
+      "equipmentIds": [
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Eingeweichte Bohnen in Salzwasser 20 Minuten vorkochen, abgießen. Zwiebel, Knoblauch, Karotte und Sellerie fein würfeln und in Olivenöl 5 Minuten andünsten. Tomaten, Lorbeer und 200 ml Wasser zugeben und 10 Minuten köcheln lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "sellerie",
+          "form": "Selleriestange"
+        },
+        {
+          "id": "bohnen",
+          "form": "Riesenbohnen (getrocknet)"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Bohnen in eine Auflaufform geben, Tomatensauce darüber gießen und alles vermengen. Mit Salz, Pfeffer und Zucker abschmecken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen",
+          "form": "Riesenbohnen (getrocknet)"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "sellerie",
+          "form": "Selleriestange"
+        }
+      ],
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Gigantes Plaki im vorgeheizten Backofen bei 190 °C Ober-/Unterhitze 45 Minuten backen, bis die Bohnen weich und die Sauce sämig ist.",
+      "durationMinutes": 45,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "190 °C Ober-/Unterhitze",
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Vor dem Servieren mit Dill und Petersilie bestreuen.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "dill",
+          "form": "Dill"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

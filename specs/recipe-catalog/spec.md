@@ -8,11 +8,12 @@ The recipe catalog provides the recipe database, search and seasonal discovery t
 
 - Help the user choose a recipe through free-text search or a seasonal daily suggestion.
 - Show a clear recipe introduction with images, description, timing and portion selection before the flow begins.
+- Let users browse recipes by cuisine category, including a dedicated bread baking section.
 - Keep recipe data and media static so the app needs no backend.
 
 ## Scope
 
-In scope: static recipe files and media, recipe loading, search, daily suggestion by season, recipe cards, and the recipe detail screen.
+In scope: static recipe files and media, recipe loading, search, category browsing, daily suggestion by season, recipe cards, and the recipe detail screen.
 
 Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accounts, and remote recipe feeds.
 
@@ -31,6 +32,12 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 - Search ignores letter case and accents and matches all query terms.
 - Results update as the user types and appear as recipe cards.
 - An empty query shows the full recipe collection.
+
+### Categories
+
+- Recipes carry a cuisine or content category tag, including a `Brot backen` section.
+- The home screen offers category filters with recipe counts and a short category description.
+- Selecting a category filters the recipe grid to that section; searching covers the whole collection.
 
 ### Daily suggestion
 
@@ -55,6 +62,7 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 ## Success Criteria
 
 - Searching for a recipe or ingredient finds matching recipes and shows live results.
+- Category filters show the expected recipes and counts, including the bread baking section.
 - The daily suggestion matches the current season and stays stable during a day.
 - Requesting another suggestion cycles through other seasonal recipes.
 - Opening a recipe shows its description and images, and portion changes persist.

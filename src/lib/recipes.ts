@@ -11,7 +11,7 @@ import type {
   SeasonTag,
 } from './types';
 
-const baseUrl = import.meta.env.BASE_URL;
+const baseUrl = import.meta.env?.BASE_URL ?? '/';
 
 export function assetUrl(path: string): string {
   if (/^(https?:|data:|blob:)/.test(path)) return path;
@@ -50,6 +50,83 @@ export function normalizeText(value: string): string {
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '');
+}
+
+export interface RecipeCategory {
+  id: string;
+  label: string;
+  tag: string;
+  description: string;
+}
+
+export const recipeCategories: RecipeCategory[] = [
+  {
+    id: 'german',
+    label: 'Deutsche Klassiker',
+    tag: 'Deutsche Klassiker',
+    description: 'Herzhafte Klassiker von Kartoffelsalat bis Sauerbraten.',
+  },
+  {
+    id: 'italian',
+    label: 'Italienische Evergreens',
+    tag: 'Italienische Evergreens',
+    description: 'Pasta, Pizza und Risotto – die italienischen Lieblinge.',
+  },
+  {
+    id: 'french',
+    label: 'Französische Klassiker',
+    tag: 'Französische Klassiker',
+    description: 'Bistro-Küche, Ofengerichte und süße Klassiker.',
+  },
+  {
+    id: 'asian',
+    label: 'Asiatische Küche',
+    tag: 'Asiatische Küche',
+    description: 'Japanisch, koreanisch, chinesisch, thailändisch und indonesisch.',
+  },
+  {
+    id: 'indian',
+    label: 'Indische Küche',
+    tag: 'Indische Küche',
+    description: 'Currys, Dals und Biryanis mit viel Gewürz.',
+  },
+  {
+    id: 'british',
+    label: 'Britische Küche',
+    tag: 'Britische Küche',
+    description: 'Pub-Klassiker, Tea Time und Sonntagsbraten.',
+  },
+  {
+    id: 'greek',
+    label: 'Griechische Küche',
+    tag: 'Griechische Küche',
+    description: 'Mediterrane Klassiker von der Vorspeise bis zum Ofengericht.',
+  },
+  {
+    id: 'baltic',
+    label: 'Baltische & Nordische Küche',
+    tag: 'Baltische & Nordische Küche',
+    description: 'Lettland, Finnland, Russland, Schweden, Dänemark und Norwegen.',
+  },
+  {
+    id: 'bread',
+    label: 'Brot backen',
+    tag: 'Brot backen',
+    description: 'Teige, Brote und Gebäck – vom Grundrezept bis zur Spezialität.',
+  },
+  {
+    id: 'more',
+    label: 'Weitere Rezepte',
+    tag: 'Weitere Rezepte',
+    description: 'Bowl, Salat und Compiler-Rezepte für jeden Tag.',
+  },
+];
+
+export function recipeCategory(recipe: Recipe): RecipeCategory {
+  return (
+    recipeCategories.find((category) => recipe.tags.includes(category.tag)) ??
+    recipeCategories[recipeCategories.length - 1]
+  );
 }
 
 export function searchRecipes(recipes: Recipe[], query: string): Recipe[] {

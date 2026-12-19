@@ -1,0 +1,379 @@
+{
+  "id": "as-gado-gado",
+  "title": "Gado-Gado",
+  "description": "Indonesischer Gemüsesalat mit Erdnusssauce, Kartoffeln, Tempeh und knackigem Gemüse. Sättigend und voller Aromen.",
+  "images": [
+    "media/recipes/as-gado-gado.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Salat",
+    "Indonesisch",
+    "Sättigend"
+  ],
+  "totalMinutes": 38,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "bohnen",
+      "name": "Grüne Bohnen",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "kohl",
+      "name": "Spitzkohl",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "gurke",
+      "name": "Gurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sprossen",
+      "name": "Sojasprossen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "tempeh",
+      "name": "Tempeh",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Tofu"
+      ]
+    },
+    {
+      "id": "erdnussbutter",
+      "name": "Erdnussbutter",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Wasser"
+      ]
+    },
+    {
+      "id": "kecap-manis",
+      "name": "Kecap Manis",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Sojasauce mit 1 TL Zucker"
+      ]
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sambal",
+      "name": "Sambal Oelek",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 30,
+      "durationMinutes": 4
+    },
+    {
+      "id": "fertig",
+      "name": "Mischen und Anrichten",
+      "startMinute": 34,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "bohnen",
+        "kohl",
+        "gurke",
+        "sprossen",
+        "tempeh",
+        "erdnussbutter",
+        "kokosmilch",
+        "kecap-manis",
+        "limette",
+        "sambal",
+        "knoblauch",
+        "oel",
+        "erdnuesse",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "beilage-garen",
+      "phaseId": "vorbereiten",
+      "title": "Beilage garen",
+      "instruction": "Kartoffeln in Salzwasser 12 Minuten garen. Bohnen nach 6 Minuten zugeben und mitgaren. Danach abgießen und abkühlen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        }
+      ],
+      "alertText": "Die Beilage ist gar. Jetzt abkühlen lassen und den Salat vorbereiten."
+    },
+    {
+      "id": "topping-garen",
+      "phaseId": "vorbereiten",
+      "title": "Topping garen",
+      "instruction": "Tempeh in Streifen schneiden und in der Pfanne mit etwas Öl rundherum goldbraun braten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "tempeh",
+          "form": "Tempeh"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Tempeh auf der heißen Plancha-Grillplatte von beiden Seiten goldbraun garen.",
+          "durationMinutes": 8,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "airfryer": {
+          "instruction": "Tempeh im Korb der Heißluftfritteuse bei 190 °C 8 Minuten garen, nach der Hälfte wenden.",
+          "durationMinutes": 8,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Das Topping ist gar. Jetzt den Salat vorbereiten."
+    },
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Salat und Gemüse vorbereiten",
+      "instruction": "Kohl in feine Streifen schneiden, Gurke in Scheiben, Sojasprossen waschen. Knoblauch fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kohl",
+          "form": "Spitzkohl"
+        },
+        {
+          "id": "gurke",
+          "form": "Gurke"
+        },
+        {
+          "id": "sprossen",
+          "form": "Sojasprossen"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "dressing",
+      "title": "Dressing anrühren",
+      "instruction": "Erdnussbutter, Kokosmilch, Kecap Manis, Limette und Sambal Oelek in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "erdnussbutter",
+          "form": "Erdnussbutter"
+        },
+        {
+          "id": "kokosmilch",
+          "form": "Kokosmilch"
+        },
+        {
+          "id": "kecap-manis",
+          "form": "Kecap Manis"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "sambal",
+          "form": "Sambal Oelek"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Mischen und anrichten",
+      "instruction": "Erdnussbutter mit Kokosmilch, Kecap Manis, Limettensaft, Sambal, Knoblauch und Salz zu einer cremigen Sauce rühren. Gemüse, Kartoffeln und Tempeh anrichten, Sauce darübergeben und mit Erdnüssen bestreuen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        }
+      ],
+      "alertText": "Fertig! Salat frisch servieren."
+    }
+  ]
+}

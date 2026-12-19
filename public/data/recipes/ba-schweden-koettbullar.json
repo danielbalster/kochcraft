@@ -1,0 +1,333 @@
+{
+  "id": "ba-schweden-koettbullar",
+  "title": "Schwedische Köttbullar",
+  "description": "Hausgemachte Köttbullar in cremiger Rahmsauce mit Senf und Lingonberry. Dazu passen Kartoffelpüree und Preiselbeeren.",
+  "images": [
+    "media/recipes/ba-schweden-koettbullar.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Schweden",
+    "Klassiker"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hack",
+      "name": "Rinderhackfleisch",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Sojagranulat (vegan)",
+        "Champignons (vegetarisch)"
+      ]
+    },
+    {
+      "id": "semmelbroesel",
+      "name": "Semmelbrösel",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "ml"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "ei",
+      "name": "Ei",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Rinderbrühe",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe"
+      ]
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ]
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "lingonberry",
+      "name": "Preiselbeermarmelade",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 17
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 27,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "hack",
+        "semmelbroesel",
+        "milch",
+        "zwiebel",
+        "ei",
+        "butter",
+        "bruehe",
+        "sahne",
+        "senf",
+        "lingonberry",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Semmelbrösel in Milch einweichen. Zwiebel fein würfeln. Hackfleisch, eingeweichte Brösel, Ei, Zwiebel, Salz und Pfeffer zu einer glatten Masse verkneten und daraus kleine Bällchen formen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "hack",
+          "form": "Rinderhackfleisch"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Butter bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Butter in einer Pfanne erhitzen. Köttbullar bei mittlerer Hitze von allen Seiten 6–8 Minuten goldbraun braten und herausnehmen. Bratensatz mit Brühe ablöschen, Sahne und Senf einrühren und 3 Minuten einkochen lassen. Bällchen zurückgeben, mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "hack",
+          "form": "Rinderhackfleisch"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "semmelbroesel",
+          "form": "Semmelbrösel"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "ei",
+          "form": "Ei"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "bruehe",
+          "form": "Rinderbrühe"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Rinderhackfleisch auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 14,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "airfryer": {
+          "instruction": "Rinderhackfleisch im Korb der Heißluftfritteuse bei 190 °C 14 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 14,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Köttbullar mit Rahmsauce und Preiselbeermarmelade servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "lingonberry",
+          "form": "Preiselbeermarmelade"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

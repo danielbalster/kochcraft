@@ -1,0 +1,259 @@
+{
+  "id": "it-spaghetti-carbonara",
+  "title": "Spaghetti Carbonara",
+  "description": "Römische Carbonara mit knusprigem Guanciale, Ei, Pecorino und Pfeffer. Ohne Sahne wird die Sauce nur durch Eier und Kochwasser cremig.",
+  "images": [
+    "media/recipes/it-spaghetti-carbonara.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Fleisch",
+    "Hauptgericht",
+    "Klassiker",
+    "Pasta"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "spaghetti",
+      "name": "Spaghetti",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "guanciale",
+      "name": "Guanciale",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)",
+        "Champignons (vegetarisch)"
+      ]
+    },
+    {
+      "id": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "pecorino",
+      "name": "Pecorino Romano",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Parmesan"
+      ]
+    },
+    {
+      "id": "pfeffer",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 14
+    },
+    {
+      "id": "sauce",
+      "name": "Sauce kochen",
+      "startMinute": 14,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 22,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "spaghetti",
+        "guanciale",
+        "eier",
+        "pecorino",
+        "pfeffer",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "wasser-aufsetzen",
+      "phaseId": "vorbereiten",
+      "title": "Wasser aufsetzen",
+      "instruction": "Reichlich Wasser in einem großen Topf zum Kochen bringen und kräftig salzen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "alertText": "Das Wasser kocht. Jetzt die Pasta hineingeben."
+    },
+    {
+      "id": "pasta-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Pasta al dente kochen",
+      "instruction": "Spaghetti im Salzwasser al dente kochen und eine Tasse Kochwasser auffangen.",
+      "durationMinutes": 9,
+      "concurrent": true,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kräftig sprudelndes Wasser",
+      "ingredients": [
+        {
+          "id": "spaghetti",
+          "form": "Spaghetti"
+        }
+      ],
+      "alertText": "Die Pasta ist al dente. Jetzt abgießen und mit der Sauce verbinden."
+    },
+    {
+      "id": "sauce",
+      "phaseId": "sauce",
+      "title": "Sauce ansetzen",
+      "instruction": "Guanciale in Streifen schneiden und in einer Pfanne ohne Fett bei mittlerer Hitze knusprig auslassen. Pfanne vom Herd nehmen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "guanciale",
+          "form": "Guanciale"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "pecorino",
+          "form": "Pecorino Romano"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Schwarzer Pfeffer"
+        }
+      ],
+      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
+    },
+    {
+      "id": "verbinden",
+      "phaseId": "fertig",
+      "title": "Pasta und Sauce verbinden",
+      "instruction": "Pasta abgießen und direkt in die Sauce geben. Bei mittlerer Hitze 1 Minute durchschwenken, mit etwas Kochwasser cremig rühren und mit Schwarzer Pfeffer und Salz abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "pfeffer",
+          "form": "Schwarzer Pfeffer"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles ist cremig verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Pasta auf vorgewärmten Tellern anrichten. Mit Pecorino Romano bestreuen So heiß wie möglich servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "pecorino",
+          "form": "Pecorino Romano"
+        }
+      ],
+      "alertText": "Fertig! Pasta servieren."
+    }
+  ]
+}

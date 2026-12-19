@@ -1,0 +1,367 @@
+{
+  "id": "ba-finnland-lohikeitto",
+  "title": "Lohikeitto",
+  "description": "Finnische Lachs-Kartoffel-Suppe mit Lauch und Dill. Cremig durch Milch und Sahne, wärmend an kalten Tagen.",
+  "images": [
+    "media/recipes/ba-finnland-lohikeitto.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Fisch",
+    "Suppe",
+    "Finnland"
+  ],
+  "totalMinutes": 38,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lachs",
+      "name": "Lachsfilet",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)"
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauchstangen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "karotte",
+      "name": "Karotte",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ]
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 24
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 34,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "lachs",
+        "kartoffeln",
+        "lauch",
+        "karotte",
+        "butter",
+        "mehl",
+        "milch",
+        "sahne",
+        "bruehe",
+        "dill",
+        "zitrone",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Kartoffeln schälen und würfeln. Lauch in Ringe, Karotte in Scheiben schneiden. Lachs in große Würfel teilen und kaltstellen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "lachs",
+          "form": "Lachsfilet"
+        },
+        {
+          "id": "lauch",
+          "form": "Lauchstangen"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        }
+      ],
+      "alertText": "Zutaten sind vorbereitet. Jetzt den Topf aufsetzen."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen und Hauptzutat andünsten",
+      "instruction": "Butter im Topf schmelzen. Lauch und Karotte 3 Minuten andünsten, Mehl darüberstäuben und kurz anschwitzen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "lauch",
+          "form": "Lauchstangen"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "lachs",
+          "form": "Lachsfilet"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Lauchstangen und Karotte und Kartoffeln und Lachsfilet im Behälter der Küchenmaschine mit Kochfunktion mit Butter bei 120 °C und langsamem Rührwerk 5 Minuten andünsten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+    },
+    {
+      "id": "aufgiessen",
+      "phaseId": "kochen",
+      "title": "Aufgießen und würzen",
+      "instruction": "Brühe und Milch angießen und unter Rühren aufkochen lassen. Kartoffeln zugeben.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        }
+      ],
+      "alertText": "Die Suppe kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Suppe bei mittlerer Hitze 12 Minuten köcheln lassen, bis die Kartoffeln fast weich sind. Lachs und Sahne zugeben und weitere 4 Minuten sanft ziehen lassen, bis der Fisch gar ist.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 15 Minuten garen.",
+          "durationMinutes": 15,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Suppe mit Dill, Zitronensaft, Salz und Pfeffer abschmecken und mit frischem Dill bestreut servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        }
+      ],
+      "alertText": "Fertig! Suppe heiß servieren."
+    }
+  ]
+}

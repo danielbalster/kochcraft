@@ -1,0 +1,374 @@
+{
+  "id": "in-dal-tadka",
+  "title": "Dal Tadka",
+  "description": "Cremiges Linsengericht mit aromatischem Gewürzöl. Kreuzkümmel, Senfsamen und Knoblauch werden in heißem Fett geröstet und über das Dal gegeben.",
+  "images": [
+    "media/recipes/in-dal-tadka.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Hülsenfrüchte",
+    "Indisch"
+  ],
+  "totalMinutes": 43,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "name": "Rote Linsen",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "id": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "ghee",
+      "name": "Ghee oder Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Pflanzenöl"
+      ]
+    },
+    {
+      "id": "kreuzkuemmel",
+      "name": "Kreuzkümmelsamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "senfsamen",
+      "name": "Senfsamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "koriander",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "alternatives": [
+        "Petersilie"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 29
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 39,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "linsen",
+        "wasser",
+        "kurkuma",
+        "ingwer",
+        "knoblauch",
+        "zwiebel",
+        "tomate",
+        "ghee",
+        "kreuzkuemmel",
+        "senfsamen",
+        "chili",
+        "zitrone",
+        "salz",
+        "koriander"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Linsen abspülen. Zwiebel und Knoblauch fein hacken, Ingwer reiben, Tomaten würfeln.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Rote Linsen"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        }
+      ],
+      "alertText": "Zutaten sind vorbereitet. Jetzt den Topf aufsetzen."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen und Hauptzutat andünsten",
+      "instruction": "Zwiebel, Knoblauch und Ingwer im Ghee 3 Minuten andünsten. Kreuzkümmel, Senfsamen, Kurkuma und Chili zugeben und 1 Minute rösten, bis die Samen knacken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "linsen",
+          "form": "Rote Linsen"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "ghee",
+          "form": "Ghee oder Öl"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel, Knoblauchzehen und Frischer Ingwer und Rote Linsen und Tomaten im Behälter der Küchenmaschine mit Kochfunktion mit Ghee oder Öl bei 120 °C und langsamem Rührwerk 5 Minuten andünsten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+    },
+    {
+      "id": "aufgiessen",
+      "phaseId": "kochen",
+      "title": "Aufgießen und würzen",
+      "instruction": "Linsen, Tomaten und Wasser zugeben und aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "wasser",
+          "form": "Wasser"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmelsamen"
+        },
+        {
+          "id": "senfsamen",
+          "form": "Senfsamen"
+        }
+      ],
+      "alertText": "Die Suppe kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Dal bei kleiner Hitze 15–20 Minuten köcheln lassen, bis die Linsen weich zerfallen. Mit Salz und Zitronensaft abschmecken und mit Koriander bestreuen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 20 Minuten garen.",
+          "durationMinutes": 20,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Die Suppe mit Salz, Pfeffer und Zitrone und Salz abschmecken. Mit Koriander bestreut in Schalen füllen und heiß servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Suppe heiß servieren."
+    }
+  ]
+}

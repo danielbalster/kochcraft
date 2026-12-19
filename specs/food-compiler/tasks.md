@@ -8,7 +8,9 @@
 - [x] Implement `useFlowRecipe` and wire all flow pages to the compiled recipe.
 - [x] Build `CompilerPanel` configurator with presets, slots, guidance and compiled summary on the recipe page.
 - [x] Persist selection in recipe state and reset derived flow state on selection changes.
-- [x] Create seed compiler recipes: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote and Sushi with images.
+- [x] Create seed compiler recipes: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote, Sushi and Hefebrot Grundrezept with images.
+- [x] Extend compiler seeds with cuisine-specific options, presets and replacement alternatives.
+- [x] Add explicit pizza dough preparation steps to the Pizza compiler base recipe.
 - [x] Extend Recipe Editor with compiler authoring and compiler validation.
 - [x] Update recipe catalog technical design for the schema extension.
 - [x] Verify with type check, targeted tests and production build.

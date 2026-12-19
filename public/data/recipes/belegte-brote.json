@@ -2,27 +2,73 @@
   "id": "belegte-brote",
   "title": "Belegte Brote & Schnittchen",
   "description": "Belegte Brote sind schnell, vielseitig und perfekt für jede Tageszeit. Wähle Brot, Aufstrich, Belag und frische Ergänzungen – das Grundrezept zeigt, wie du Schnittchen so belegst, dass sie nicht durchweichen.",
-  "images": ["media/recipes/belegte-brote.svg"],
+  "images": [
+    "media/recipes/belegte-brote.svg"
+  ],
   "servings": 2,
-  "seasons": ["all"],
-  "tags": ["Snack", "Vegetarisch", "Food Compiler", "Schnittchen", "Schnell"],
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Snack",
+    "Food Compiler",
+    "Schnittchen",
+    "Schnell"
+  ],
   "totalMinutes": 15,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
-    { "id": "salz", "name": "Salz", "mandatory": true },
-    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true }
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
   ],
   "equipment": [
-    { "id": "messer", "mandatory": true },
-    { "id": "schneidebrett", "mandatory": true },
-    { "id": "topf", "mandatory": false },
-    { "id": "herd", "mandatory": false }
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": false
+    },
+    {
+      "id": "herd",
+      "mandatory": false
+    }
   ],
   "phases": [
-    { "id": "vorbereiten", "name": "Vorbereiten", "startMinute": 0, "durationMinutes": 8 },
-    { "id": "belegen", "name": "Bestreichen & Belegen", "startMinute": 8, "durationMinutes": 4 },
-    { "id": "fertig", "name": "Verzieren & Servieren", "startMinute": 12, "durationMinutes": 3 }
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "belegen",
+      "name": "Bestreichen & Belegen",
+      "startMinute": 8,
+      "durationMinutes": 4
+    },
+    {
+      "id": "fertig",
+      "name": "Verzieren & Servieren",
+      "startMinute": 12,
+      "durationMinutes": 3
+    }
   ],
   "preparation": [
     {
@@ -30,7 +76,10 @@
       "title": "Zutaten bereitstellen",
       "description": "Brot, Aufstrich, Belag und frische Kräuter bereitlegen. Butter rechtzeitig aus dem Kühlschrank nehmen, damit sie streichfähig wird.",
       "durationMinutes": 5,
-      "equipmentIds": ["messer", "schneidebrett"]
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
     }
   ],
   "steps": [
@@ -40,8 +89,16 @@
       "title": "Brot schneiden",
       "instruction": "Brot in gleichmäßige Scheiben schneiden und auf einem Brett oder Teller auslegen. Für kleine Schnittchen die Scheiben halbieren.",
       "durationMinutes": 4,
-      "equipmentIds": ["messer", "schneidebrett"],
-      "ingredients": [{ "id": "brot", "form": "in Scheiben geschnitten" }],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "brot",
+          "form": "in Scheiben geschnitten"
+        }
+      ],
       "alertText": "Brot ist geschnitten. Jetzt den Aufstrich verteilen."
     },
     {
@@ -50,8 +107,16 @@
       "title": "Aufstrich verstreichen",
       "instruction": "Aufstrich dünn auf die Brotscheiben streichen. Er schützt das Brot vor Feuchtigkeit aus dem Belag.",
       "durationMinutes": 2,
-      "equipmentIds": ["messer", "schneidebrett"],
-      "ingredients": [{ "id": "aufstrich", "form": "dünn verstreichen" }],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "aufstrich",
+          "form": "dünn verstreichen"
+        }
+      ],
       "alertText": "Aufstrich ist verteilt. Jetzt den Belag auflegen."
     },
     {
@@ -60,10 +125,19 @@
       "title": "Belag auflegen",
       "instruction": "Belag je nach Sorte in Scheiben schneiden und locker auf den Broten verteilen. Mit Salz und Pfeffer würzen.",
       "durationMinutes": 4,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "ingredients": [
-        { "id": "salz", "form": "nach Geschmack" },
-        { "id": "pfeffer", "form": "nach Geschmack" }
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
       ],
       "nextHint": "Frische Kräuter und Extras kommen ganz zum Schluss."
     },
@@ -73,22 +147,184 @@
       "title": "Verzieren und servieren",
       "instruction": "Mit frischen Kräutern, Senf oder Zitrone abrunden und die Brote direkt servieren. Schnittchen schmecken am besten frisch belegt.",
       "durationMinutes": 2,
-      "equipmentIds": ["messer"],
+      "equipmentIds": [
+        "messer"
+      ],
       "ingredients": [],
       "alertText": "Fertig! Belegte Brote servieren."
     }
   ],
   "compiler": {
     "guidance": [
-      { "id": "brot-auftstrich", "title": "Der Aufstrich schützt das Brot", "text": "Ein dünner Aufstrich aus Butter, Frischkäse oder Hummus verhindert, dass saftige Beläge das Brot durchweichen. Er ist auch Geschmacksträger." },
-      { "id": "brot-belag", "title": "Belag in dünnen Scheiben", "text": "Dünne, gleichmäßige Scheiben lassen sich besser kauen und verdecken das Brot nicht. Weiche Beläge erst kurz vor dem Servieren auflegen.", "slotId": "toppings" },
-      { "id": "brot-wuerzung", "title": "Frische Würze zum Schluss", "text": "Salz, Pfeffer, Kräuter, Senf oder ein Spritzer Zitrone heben einfache Zutaten auf ein neues Niveau." },
-      { "id": "brot-frische", "title": "Frisch belegen", "text": "Belegte Brote verlieren schnell an Knusper. Belege sie erst unmittelbar vor dem Essen oder nimm Belag und Brot getrennt mit." }
+      {
+        "id": "brot-auftstrich",
+        "title": "Der Aufstrich schützt das Brot",
+        "text": "Ein dünner Aufstrich aus Butter, Frischkäse oder Hummus verhindert, dass saftige Beläge das Brot durchweichen. Er ist auch Geschmacksträger."
+      },
+      {
+        "id": "brot-belag",
+        "title": "Belag in dünnen Scheiben",
+        "text": "Dünne, gleichmäßige Scheiben lassen sich besser kauen und verdecken das Brot nicht. Weiche Beläge erst kurz vor dem Servieren auflegen.",
+        "slotId": "toppings"
+      },
+      {
+        "id": "brot-wuerzung",
+        "title": "Frische Würze zum Schluss",
+        "text": "Salz, Pfeffer, Kräuter, Senf oder ein Spritzer Zitrone heben einfache Zutaten auf ein neues Niveau."
+      },
+      {
+        "id": "brot-frische",
+        "title": "Frisch belegen",
+        "text": "Belegte Brote verlieren schnell an Knusper. Belege sie erst unmittelbar vor dem Essen oder nimm Belag und Brot getrennt mit."
+      }
     ],
     "presets": [
-      { "id": "brot-schinken-kaese", "name": "Schinken-Käse-Schnittchen", "description": "Bauernbrot mit Butter, Schinken, Käse, Gurke und Senf.", "selection": { "bread": ["bauernbrot"], "spread": ["butter"], "toppings": ["topping-schinken", "topping-kaese", "topping-gurke"], "finishing": ["finish-senf"] } },
-      { "id": "brot-avocado-ei", "name": "Avocado-Ei-Brot", "description": "Vollkornbrot mit Frischkäse, Avocado, Ei und Radieschen.", "selection": { "bread": ["vollkorn"], "spread": ["frischkaese"], "toppings": ["topping-avocado", "topping-ei", "topping-radieschen"], "finishing": ["finish-schnittlauch"] } },
-      { "id": "brot-lachs", "name": "Lachs-Schnittchen", "description": "Baguette mit Frischkäse, Räucherlachs, Gurke, Kresse und Zitrone.", "selection": { "bread": ["baguette"], "spread": ["frischkaese"], "toppings": ["topping-lachs", "topping-gurke"], "finishing": ["finish-kresse", "finish-zitrone"] } }
+      {
+        "id": "brot-schinken-kaese",
+        "name": "Schinken-Käse-Schnittchen",
+        "description": "Bauernbrot mit Butter, Schinken, Käse, Gurke und Senf.",
+        "selection": {
+          "bread": [
+            "bauernbrot"
+          ],
+          "spread": [
+            "butter"
+          ],
+          "toppings": [
+            "topping-schinken",
+            "topping-kaese",
+            "topping-gurke"
+          ],
+          "finishing": [
+            "finish-senf"
+          ]
+        }
+      },
+      {
+        "id": "brot-avocado-ei",
+        "name": "Avocado-Ei-Brot",
+        "description": "Vollkornbrot mit Frischkäse, Avocado, Ei und Radieschen.",
+        "selection": {
+          "bread": [
+            "vollkorn"
+          ],
+          "spread": [
+            "frischkaese"
+          ],
+          "toppings": [
+            "topping-avocado",
+            "topping-ei",
+            "topping-radieschen"
+          ],
+          "finishing": [
+            "finish-schnittlauch"
+          ]
+        }
+      },
+      {
+        "id": "brot-lachs",
+        "name": "Lachs-Schnittchen",
+        "description": "Baguette mit Frischkäse, Räucherlachs, Gurke, Kresse und Zitrone.",
+        "selection": {
+          "bread": [
+            "baguette"
+          ],
+          "spread": [
+            "frischkaese"
+          ],
+          "toppings": [
+            "topping-lachs",
+            "topping-gurke"
+          ],
+          "finishing": [
+            "finish-kresse",
+            "finish-zitrone"
+          ]
+        }
+      },
+      {
+        "id": "brot-halloumi-pita",
+        "name": "Halloumi-Pita",
+        "description": "Pita mit Hummus, Halloumi, Gurke und Tomate.",
+        "selection": {
+          "bread": [
+            "pita"
+          ],
+          "spread": [
+            "hummus"
+          ],
+          "toppings": [
+            "topping-halloumi",
+            "topping-gurke",
+            "topping-tomate"
+          ],
+          "finishing": [
+            "finish-kresse"
+          ]
+        }
+      },
+      {
+        "id": "brot-tofu-avocado",
+        "name": "Tofu-Avocado-Brot",
+        "description": "Vollkornbrot mit Avocadocreme, Räuchertofu und Radieschen.",
+        "selection": {
+          "bread": [
+            "vollkorn"
+          ],
+          "spread": [
+            "avocado"
+          ],
+          "toppings": [
+            "topping-tofu",
+            "topping-gurke",
+            "topping-radieschen"
+          ],
+          "finishing": [
+            "finish-senf"
+          ]
+        }
+      },
+      {
+        "id": "brot-caprese",
+        "name": "Caprese-Ciabatta",
+        "description": "Ciabatta mit Feta-Creme, Tomate, Rucola und Basilikum.",
+        "selection": {
+          "bread": [
+            "ciabatta"
+          ],
+          "spread": [
+            "feta-creme"
+          ],
+          "toppings": [
+            "topping-tomate",
+            "topping-rucola"
+          ],
+          "finishing": [
+            "finish-basilikum"
+          ]
+        }
+      },
+      {
+        "id": "brot-thunfisch",
+        "name": "Thunfisch-Schnittchen",
+        "description": "Bauernbrot mit Butter, Thunfisch, Gurke und Ei.",
+        "selection": {
+          "bread": [
+            "bauernbrot"
+          ],
+          "spread": [
+            "butter"
+          ],
+          "toppings": [
+            "topping-thunfisch",
+            "topping-gurke",
+            "topping-ei"
+          ],
+          "finishing": [
+            "finish-zitrone"
+          ]
+        }
+      }
     ],
     "slots": [
       {
@@ -97,12 +333,108 @@
         "description": "Die Grundlage – kräftig oder fein.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["bauernbrot"],
+        "defaultOptionIds": [
+          "bauernbrot"
+        ],
         "options": [
-          { "id": "bauernbrot", "name": "Bauernbrot", "description": "Kräftige Kruste, rustikaler Geschmack.", "ingredients": [{ "id": "brot", "name": "Bauernbrot", "amount": 4, "unit": "Scheiben", "mandatory": true }] },
-          { "id": "vollkorn", "name": "Vollkornbrot", "description": "Herzhaft und sättigend.", "ingredients": [{ "id": "brot", "name": "Vollkornbrot", "amount": 4, "unit": "Scheiben", "mandatory": true }] },
-          { "id": "baguette", "name": "Baguette", "description": "Knusprig und fein – ideal für Schnittchen.", "ingredients": [{ "id": "brot", "name": "Baguette", "amount": 0.5, "unit": "Stk.", "mandatory": true }] },
-          { "id": "toast", "name": "Toastbrot", "description": "Weich und mild, gut für Kinder.", "ingredients": [{ "id": "brot", "name": "Toastbrot", "amount": 4, "unit": "Scheiben", "mandatory": true }] }
+          {
+            "id": "bauernbrot",
+            "name": "Bauernbrot",
+            "description": "Kräftige Kruste, rustikaler Geschmack.",
+            "ingredients": [
+              {
+                "id": "brot",
+                "name": "Bauernbrot",
+                "amount": 4,
+                "unit": "Scheiben",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "vollkorn",
+            "name": "Vollkornbrot",
+            "description": "Herzhaft und sättigend.",
+            "ingredients": [
+              {
+                "id": "brot",
+                "name": "Vollkornbrot",
+                "amount": 4,
+                "unit": "Scheiben",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "baguette",
+            "name": "Baguette",
+            "description": "Knusprig und fein – ideal für Schnittchen.",
+            "ingredients": [
+              {
+                "id": "brot",
+                "name": "Baguette",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "toast",
+            "name": "Toastbrot",
+            "description": "Weich und mild, gut für Kinder.",
+            "ingredients": [
+              {
+                "id": "brot",
+                "name": "Toastbrot",
+                "amount": 4,
+                "unit": "Scheiben",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "roggenbrot",
+            "name": "Roggenbrot",
+            "description": "Kräftig und saftig.",
+            "ingredients": [
+              {
+                "id": "brot",
+                "name": "Roggenbrot",
+                "mandatory": true,
+                "amount": 4,
+                "unit": "Scheiben"
+              }
+            ]
+          },
+          {
+            "id": "ciabatta",
+            "name": "Ciabatta",
+            "description": "Fluffig mit knuspriger Kruste.",
+            "ingredients": [
+              {
+                "id": "brot",
+                "name": "Ciabatta",
+                "mandatory": true,
+                "amount": 0.5,
+                "unit": "Stk."
+              }
+            ]
+          },
+          {
+            "id": "pita",
+            "name": "Pita-Brot",
+            "description": "Zum Füllen statt Belegen.",
+            "ingredients": [
+              {
+                "id": "brot",
+                "name": "Pita-Brot",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "Stk."
+              }
+            ]
+          }
         ]
       },
       {
@@ -111,12 +443,118 @@
         "description": "Schützt das Brot und gibt Geschmack.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["butter"],
+        "defaultOptionIds": [
+          "butter"
+        ],
         "options": [
-          { "id": "butter", "name": "Butter", "description": "Klassisch und fein.", "ingredients": [{ "id": "aufstrich", "name": "Butter", "amount": 30, "unit": "g", "mandatory": true }], "tip": "Rechtzeitig temperieren, damit sie sich dünn streichen lässt." },
-          { "id": "frischkaese", "name": "Frischkäse", "description": "Cremig und leicht säuerlich.", "ingredients": [{ "id": "aufstrich", "name": "Frischkäse", "amount": 100, "unit": "g", "mandatory": true }] },
-          { "id": "hummus", "name": "Hummus", "description": "Pflanzlich, würzig und sättigend.", "ingredients": [{ "id": "aufstrich", "name": "Hummus", "amount": 100, "unit": "g", "mandatory": true }] },
-          { "id": "quark", "name": "Kräuterquark", "description": "Leicht und frisch.", "ingredients": [{ "id": "aufstrich", "name": "Kräuterquark", "amount": 120, "unit": "g", "mandatory": true }] }
+          {
+            "id": "butter",
+            "name": "Butter",
+            "description": "Klassisch und fein.",
+            "ingredients": [
+              {
+                "id": "aufstrich",
+                "name": "Butter",
+                "amount": 30,
+                "unit": "g",
+                "mandatory": true
+              }
+            ],
+            "tip": "Rechtzeitig temperieren, damit sie sich dünn streichen lässt."
+          },
+          {
+            "id": "frischkaese",
+            "name": "Frischkäse",
+            "description": "Cremig und leicht säuerlich.",
+            "ingredients": [
+              {
+                "id": "aufstrich",
+                "name": "Frischkäse",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "hummus",
+            "name": "Hummus",
+            "description": "Pflanzlich, würzig und sättigend.",
+            "ingredients": [
+              {
+                "id": "aufstrich",
+                "name": "Hummus",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "quark",
+            "name": "Kräuterquark",
+            "description": "Leicht und frisch.",
+            "ingredients": [
+              {
+                "id": "aufstrich",
+                "name": "Kräuterquark",
+                "amount": 120,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "avocado",
+            "name": "Avocadocreme",
+            "description": "Cremig und frisch.",
+            "ingredients": [
+              {
+                "id": "aufstrich",
+                "name": "Avocado",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "Stk.",
+                "alternatives": [
+                  "Guacamole"
+                ]
+              },
+              {
+                "id": "aufstrich-zitrone",
+                "name": "Zitrone",
+                "mandatory": true,
+                "amount": 0.5,
+                "unit": "Stk."
+              }
+            ]
+          },
+          {
+            "id": "feta-creme",
+            "name": "Feta-Creme",
+            "description": "Würzig und cremig.",
+            "ingredients": [
+              {
+                "id": "aufstrich",
+                "name": "Feta",
+                "mandatory": true,
+                "amount": 100,
+                "unit": "g",
+                "alternatives": [
+                  "veganer Feta"
+                ]
+              },
+              {
+                "id": "aufstrich-joghurt",
+                "name": "Joghurt",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "EL",
+                "alternatives": [
+                  "Sojajoghurt (vegan)"
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -127,18 +565,121 @@
         "maxSelections": 4,
         "defaultOptionIds": [],
         "options": [
-          { "id": "topping-kaese", "name": "Käse", "description": "Gouda oder Bergkäse in dünnen Scheiben.", "ingredients": [{ "id": "topping-kaese", "name": "Gouda oder Bergkäse", "amount": 80, "unit": "g", "mandatory": false }] },
-          { "id": "topping-schinken", "name": "Kochschinken", "description": "Mild und dünn geschnitten.", "ingredients": [{ "id": "topping-schinken", "name": "Kochschinken", "amount": 80, "unit": "g", "mandatory": false }] },
-          { "id": "topping-salami", "name": "Salami", "description": "Würzig und kräftig.", "ingredients": [{ "id": "topping-salami", "name": "Salami", "amount": 60, "unit": "g", "mandatory": false }] },
-          { "id": "topping-gurke", "name": "Gurke", "description": "In dünnen Scheiben.", "ingredients": [{ "id": "topping-gurke", "name": "Salatgurke", "amount": 0.5, "unit": "Stk.", "mandatory": false }] },
-          { "id": "topping-tomate", "name": "Tomate", "description": "In dünnen Scheiben, gut abgetropft.", "ingredients": [{ "id": "topping-tomate", "name": "Tomaten", "amount": 1, "unit": "Stk.", "mandatory": false }] },
-          { "id": "topping-radieschen", "name": "Radieschen", "description": "In feinen Scheiben für Schärfe.", "ingredients": [{ "id": "topping-radieschen", "name": "Radieschen", "amount": 6, "unit": "Stk.", "mandatory": false }] },
+          {
+            "id": "topping-kaese",
+            "name": "Käse",
+            "description": "Gouda oder Bergkäse in dünnen Scheiben.",
+            "ingredients": [
+              {
+                "id": "topping-kaese",
+                "name": "Gouda oder Bergkäse",
+                "amount": 80,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "topping-schinken",
+            "name": "Kochschinken",
+            "description": "Mild und dünn geschnitten.",
+            "ingredients": [
+              {
+                "id": "topping-schinken",
+                "name": "Kochschinken",
+                "amount": 80,
+                "unit": "g",
+                "mandatory": false,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Champignons (vegetarisch)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topping-salami",
+            "name": "Salami",
+            "description": "Würzig und kräftig.",
+            "ingredients": [
+              {
+                "id": "topping-salami",
+                "name": "Salami",
+                "amount": 60,
+                "unit": "g",
+                "mandatory": false,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Champignons (vegetarisch)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topping-gurke",
+            "name": "Gurke",
+            "description": "In dünnen Scheiben.",
+            "ingredients": [
+              {
+                "id": "topping-gurke",
+                "name": "Salatgurke",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "topping-tomate",
+            "name": "Tomate",
+            "description": "In dünnen Scheiben, gut abgetropft.",
+            "ingredients": [
+              {
+                "id": "topping-tomate",
+                "name": "Tomaten",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "topping-radieschen",
+            "name": "Radieschen",
+            "description": "In feinen Scheiben für Schärfe.",
+            "ingredients": [
+              {
+                "id": "topping-radieschen",
+                "name": "Radieschen",
+                "amount": 6,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
           {
             "id": "topping-ei",
             "name": "Ei",
             "description": "Hart gekocht und in Scheiben geschnitten.",
-            "ingredients": [{ "id": "topping-ei", "name": "Eier", "amount": 2, "unit": "Stk.", "mandatory": false }],
-            "equipment": [{ "id": "topf", "mandatory": true }, { "id": "herd", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "topping-ei",
+                "name": "Eier",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ],
+            "equipment": [
+              {
+                "id": "topf",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "ei-kochen",
@@ -152,14 +693,146 @@
                   "minutes": 8,
                   "alertText": "Eier sind hart gekocht. Abschrecken und pellen."
                 },
-                "equipmentIds": ["topf", "herd"],
-                "ingredients": [{ "id": "topping-ei", "form": "hart gekocht" }],
+                "equipmentIds": [
+                  "topf",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "topping-ei",
+                    "form": "hart gekocht"
+                  }
+                ],
                 "nextHint": "Während die Eier kochen, Brot schneiden und Belag vorbereiten."
               }
             ]
           },
-          { "id": "topping-avocado", "name": "Avocado", "description": "In Scheiben oder leicht zerdrückt.", "ingredients": [{ "id": "topping-avocado", "name": "Avocado", "amount": 1, "unit": "Stk.", "mandatory": false }], "tip": "Mit etwas Zitrone beträufeln, damit die Avocado nicht braun wird." },
-          { "id": "topping-lachs", "name": "Räucherlachs", "description": "Fein und salzig – passt gut zu Frischkäse.", "ingredients": [{ "id": "topping-lachs", "name": "Räucherlachs", "amount": 80, "unit": "g", "mandatory": false }] }
+          {
+            "id": "topping-avocado",
+            "name": "Avocado",
+            "description": "In Scheiben oder leicht zerdrückt.",
+            "ingredients": [
+              {
+                "id": "topping-avocado",
+                "name": "Avocado",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ],
+            "tip": "Mit etwas Zitrone beträufeln, damit die Avocado nicht braun wird."
+          },
+          {
+            "id": "topping-lachs",
+            "name": "Räucherlachs",
+            "description": "Fein und salzig – passt gut zu Frischkäse.",
+            "ingredients": [
+              {
+                "id": "topping-lachs",
+                "name": "Räucherlachs",
+                "amount": 80,
+                "unit": "g",
+                "mandatory": false,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Herzhaftes Pilzragout (vegetarisch)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topping-halloumi",
+            "name": "Halloumi",
+            "description": "In Scheiben goldbraun gebraten.",
+            "ingredients": [
+              {
+                "id": "topping-halloumi",
+                "name": "Halloumi",
+                "mandatory": false,
+                "amount": 100,
+                "unit": "g",
+                "alternatives": [
+                  "Räuchertofu (vegan)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topping-tofu",
+            "name": "Räuchertofu",
+            "description": "In dünnen Scheiben.",
+            "ingredients": [
+              {
+                "id": "topping-tofu",
+                "name": "Räuchertofu",
+                "mandatory": false,
+                "amount": 100,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "topping-thunfisch",
+            "name": "Thunfisch",
+            "description": "Aus der Dose, gut abgetropft.",
+            "ingredients": [
+              {
+                "id": "topping-thunfisch",
+                "name": "Thunfisch (Dose)",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Dose (150 g)",
+                "alternatives": [
+                  "Kichererbsen (vegan)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topping-haehnchen",
+            "name": "Hähnchenbrust",
+            "description": "Gegart und in dünnen Scheiben.",
+            "ingredients": [
+              {
+                "id": "topping-haehnchen",
+                "name": "Hähnchenbrust",
+                "mandatory": false,
+                "amount": 100,
+                "unit": "g",
+                "alternatives": [
+                  "Tofu (vegan)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "topping-rote-bete",
+            "name": "Rote Bete",
+            "description": "Gekocht und in dünnen Scheiben.",
+            "ingredients": [
+              {
+                "id": "topping-rote-bete",
+                "name": "Rote Bete",
+                "mandatory": false,
+                "amount": 80,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "topping-rucola",
+            "name": "Rucola",
+            "description": "Frisch aufgelegt.",
+            "ingredients": [
+              {
+                "id": "topping-rucola",
+                "name": "Rucola",
+                "mandatory": false,
+                "amount": 30,
+                "unit": "g"
+              }
+            ]
+          }
         ]
       },
       {
@@ -170,10 +843,90 @@
         "maxSelections": 2,
         "defaultOptionIds": [],
         "options": [
-          { "id": "finish-schnittlauch", "name": "Schnittlauch", "description": "In feine Röllchen geschnitten.", "ingredients": [{ "id": "finish-schnittlauch", "name": "Schnittlauch", "amount": 0.25, "unit": "Bund", "mandatory": false }] },
-          { "id": "finish-kresse", "name": "Kresse", "description": "Frisch abgeschnitten.", "ingredients": [{ "id": "finish-kresse", "name": "Kresse", "amount": 0.5, "unit": "Becher", "mandatory": false }] },
-          { "id": "finish-senf", "name": "Senf", "description": "Ein Klecks neben den Schnittchen.", "ingredients": [{ "id": "finish-senf", "name": "Senf", "amount": 1, "unit": "TL", "mandatory": false }] },
-          { "id": "finish-zitrone", "name": "Zitrone", "description": "Ein Spritzer über dem Belag.", "ingredients": [{ "id": "finish-zitrone", "name": "Zitrone", "amount": 0.5, "unit": "Stk.", "mandatory": false }] }
+          {
+            "id": "finish-schnittlauch",
+            "name": "Schnittlauch",
+            "description": "In feine Röllchen geschnitten.",
+            "ingredients": [
+              {
+                "id": "finish-schnittlauch",
+                "name": "Schnittlauch",
+                "amount": 0.25,
+                "unit": "Bund",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "finish-kresse",
+            "name": "Kresse",
+            "description": "Frisch abgeschnitten.",
+            "ingredients": [
+              {
+                "id": "finish-kresse",
+                "name": "Kresse",
+                "amount": 0.5,
+                "unit": "Becher",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "finish-senf",
+            "name": "Senf",
+            "description": "Ein Klecks neben den Schnittchen.",
+            "ingredients": [
+              {
+                "id": "finish-senf",
+                "name": "Senf",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "finish-zitrone",
+            "name": "Zitrone",
+            "description": "Ein Spritzer über dem Belag.",
+            "ingredients": [
+              {
+                "id": "finish-zitrone",
+                "name": "Zitrone",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "finish-chili",
+            "name": "Chiliflocken",
+            "description": "Eine Prise Schärfe.",
+            "ingredients": [
+              {
+                "id": "finish-chili",
+                "name": "Chiliflocken",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Prise"
+              }
+            ]
+          },
+          {
+            "id": "finish-basilikum",
+            "name": "Basilikum",
+            "description": "Frische Blätter.",
+            "ingredients": [
+              {
+                "id": "finish-basilikum",
+                "name": "Basilikum",
+                "mandatory": false,
+                "amount": 0.5,
+                "unit": "Bund"
+              }
+            ]
+          }
         ]
       }
     ]

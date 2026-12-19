@@ -1,0 +1,307 @@
+{
+  "id": "uk-mushy-peas",
+  "title": "Mushy Peas",
+  "description": "Weich gekochte Erbsen mit Butter und Minze. Die klassische britische Beilage passt zu Fish and Chips und Braten.",
+  "images": [
+    "media/recipes/uk-mushy-peas.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Vegetarisch",
+    "Beilage",
+    "Klassiker",
+    "Schnell"
+  ],
+  "totalMinutes": 59,
+  "leadTimeMinutes": 480,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "erbsen",
+      "name": "Getrocknete Erbsen",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "400 g TK-Erbsen (kürzere Garzeit)"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "minze",
+      "name": "Minze",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 42
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 54,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "erbsen",
+        "wasser",
+        "butter",
+        "zucker",
+        "minze",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    },
+    {
+      "id": "erbsen-einweichen",
+      "title": "Erbsen einweichen",
+      "description": "Getrocknete Erbsen in reichlich kaltem Wasser über Nacht einweichen, dann abgießen und abspülen.",
+      "durationMinutes": 480,
+      "ingredientIds": [
+        "erbsen"
+      ],
+      "equipmentIds": [
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Erbsen abgießen und abspülen. Minze fein hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "erbsen",
+          "form": "Getrocknete Erbsen"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Topf erhitzen."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "kochen",
+      "title": "Aromen und Gewürze anrösten",
+      "instruction": "Wasser mit den Erbsen und einer Prise Zucker aufsetzen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Die Aromen im Behälter der Küchenmaschine mit Kochfunktion mit Butter bei 120 °C und langsamem Rührwerk 4 Minuten andünsten. Zucker zugeben und 1 Minute mitrösten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Die Gewürze sind geröstet. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "anbraten",
+      "phaseId": "kochen",
+      "title": "Hauptzutat anbraten",
+      "instruction": "Erbsen ohne Anbraten direkt aufkochen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "erbsen",
+          "form": "Getrocknete Erbsen"
+        }
+      ],
+      "alertText": "Die Hauptzutat ist angebraten. Jetzt die Flüssigkeit zugeben."
+    },
+    {
+      "id": "augeissen",
+      "phaseId": "kochen",
+      "title": "Flüssigkeit zugeben",
+      "instruction": "Wasser angießen und die Erbsen aufkochen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "wasser",
+          "form": "Wasser"
+        }
+      ],
+      "alertText": "Alles kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Erbsen bei kleiner Hitze 20–25 Minuten köcheln lassen, bis sie weich sind und zerfallen. Überschüssiges Wasser abgießen, aber etwas Flüssigkeit behalten.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, geschlossener Deckel",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 25 Minuten garen.",
+          "durationMinutes": 25,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Erbsen mit Butter und einem Kartoffelstampfer grob zerdrücken, mit Salz und Pfeffer abschmecken und mit Minze bestreuen.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "minze",
+          "form": "Minze"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,384 @@
+{
+  "id": "fr-soupe-au-pistou",
+  "title": "Soupe au Pistou",
+  "description": "Provenzalische Gemüsesuppe mit Bohnen, Kartoffeln und einem Löffel Basilikum-Pistou. Frisch zubereitet schmeckt sie am besten.",
+  "images": [
+    "media/recipes/fr-soupe-au-pistou.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Suppe",
+    "Sommer",
+    "Provenz"
+  ],
+  "totalMinutes": 48,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "weisse-bohnen",
+      "name": "Weiße Bohnen (Dose)",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Dose (400 g)",
+      "alternatives": [
+        "200 g getrocknete Bohnen, eingeweicht"
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "karotten",
+      "name": "Karotten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "EL"
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1.5,
+      "unit": "l"
+    },
+    {
+      "id": "basilikum",
+      "name": "Basilikum",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "parmesan",
+      "name": "Parmesan",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Hefeflocken (vegan)"
+      ]
+    },
+    {
+      "id": "thymian",
+      "name": "Thymian",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Zweige"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 34
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 44,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "weisse-bohnen",
+        "kartoffeln",
+        "zucchini",
+        "karotten",
+        "tomate",
+        "zwiebel",
+        "knoblauch",
+        "oel",
+        "bruehe",
+        "basilikum",
+        "parmesan",
+        "thymian",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Gemüse schälen und in kleine Würfel schneiden. Bohnen abgießen. Zwiebel und 1 Zehe Knoblauch fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "weisse-bohnen",
+          "form": "Weiße Bohnen (Dose)"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "zucchini",
+          "form": "Zucchini"
+        },
+        {
+          "id": "karotten",
+          "form": "Karotten"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "alertText": "Zutaten sind vorbereitet. Jetzt den Topf aufsetzen."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen und Hauptzutat andünsten",
+      "instruction": "Zwiebel und Knoblauchzehen im Topf mit Olivenöl bei mittlerer Hitze 3 Minuten andünsten. Weiße Bohnen (Dose), Kartoffeln, Zucchini, Karotten und Tomaten zugeben und kurz mitbraten, bis alles leicht glänzt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "weisse-bohnen",
+          "form": "Weiße Bohnen (Dose)"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "zucchini",
+          "form": "Zucchini"
+        },
+        {
+          "id": "karotten",
+          "form": "Karotten"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel und Knoblauchzehen und Weiße Bohnen (Dose), Kartoffeln, Zucchini, Karotten und Tomaten im Behälter der Küchenmaschine mit Kochfunktion mit Olivenöl bei 120 °C und langsamem Rührwerk 5 Minuten andünsten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+    },
+    {
+      "id": "aufgiessen",
+      "phaseId": "kochen",
+      "title": "Aufgießen und würzen",
+      "instruction": "Gemüsebrühe angießen. Thymian zugeben und alles aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        }
+      ],
+      "alertText": "Die Suppe kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Die Suppe bei mittlerer Hitze 25 Minuten zugedeckt köcheln lassen, bis Weiße Bohnen (Dose), Kartoffeln, Zucchini, Karotten und Tomaten weich ist. Gelegentlich umrühren.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 25 Minuten garen.",
+          "durationMinutes": 25,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Restlichen Knoblauch mit Basilikum, Parmesan und 4 EL Olivenöl zu einem Pistou zerdrücken oder pürieren. Suppe mit Salz und Pfeffer abschmecken, Pistou unterrühren und mit Basilikum bestreut servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "basilikum",
+          "form": "Basilikum"
+        },
+        {
+          "id": "parmesan",
+          "form": "Parmesan"
+        }
+      ],
+      "alertText": "Fertig! Suppe heiß servieren."
+    }
+  ]
+}

@@ -55,3 +55,11 @@ Status: Accepted
 Decision: All recipe text, tags, season labels, timing labels and screen copy are German.
 
 Consequences: Seed recipes demonstrate the production language and structure for future content.
+
+## D-008: Category tags drive catalog sections
+
+Status: Accepted
+
+Decision: Store the category as the first recipe tag and map known tags to filterable sections on the home screen, with uncategorized recipes grouped under Weitere Rezepte.
+
+Consequences: No schema change is needed, recipes remain searchable and editable, and new sections appear automatically when tagged.

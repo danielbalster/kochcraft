@@ -1,0 +1,320 @@
+{
+  "id": "ba-finnland-lanttulaatikko",
+  "title": "Lanttulaatikko",
+  "description": "Finnischer Steckrübenauflauf mit Kartoffeln und Sahne. Süßlich, cremig und ein traditioneller Bestandteil des Weihnachtsessens.",
+  "images": [
+    "media/recipes/ba-finnland-lanttulaatikko.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Beilage",
+    "Finnland",
+    "Ofen"
+  ],
+  "totalMinutes": 68,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "steckruebe",
+      "name": "Steckrübe",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Kohlrabi"
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ]
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "ei",
+      "name": "Ei",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ]
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "korinthen",
+      "name": "Korinthen",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "brotbroesel",
+      "name": "Semmelbrösel",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 40
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 63,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "steckruebe",
+        "kartoffeln",
+        "sahne",
+        "butter",
+        "ei",
+        "muskat",
+        "korinthen",
+        "brotbroesel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Steckrübe und Kartoffeln schälen, in Stücke schneiden und in Salzwasser 20 Minuten weich kochen. Abgießen und grob zerdrücken. Sahne, Butter, Ei, Muskat, Salz und Pfeffer einrühren und die Korinthen unterheben.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "muskat",
+          "form": "Muskatnuss"
+        },
+        {
+          "id": "steckruebe",
+          "form": "Steckrübe"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Masse in eine Auflaufform geben, glatt streichen und mit Semmelbröseln bestreuen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "steckruebe",
+          "form": "Steckrübe"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "muskat",
+          "form": "Muskatnuss"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Muskatnuss und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Auflauf im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze 40 Minuten backen, bis die Oberfläche goldbraun ist.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Form oder das Blech in den Korb der Heißluftfritteuse stellen und bei 170 °C 32 Minuten backen, bis alles goldbraun ist.",
+          "durationMinutes": 32,
+          "equipmentState": "Heißluftfritteuse: 170 °C"
+        }
+      },
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Lanttulaatikko heiß servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "brotbroesel",
+          "form": "Semmelbrösel"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

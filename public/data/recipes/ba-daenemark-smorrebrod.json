@@ -1,0 +1,290 @@
+{
+  "id": "ba-daenemark-smorrebrod",
+  "title": "Smørrebrød mit Ei und Avocado",
+  "description": "Dänisches Roggenbrot mit Frischkäse, Ei, Avocado und Radieschen. Offene Sandwiches, die mit den Augen essen – perfekt zum Mittagessen.",
+  "images": [
+    "media/recipes/ba-daenemark-smorrebrod.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Frühstück",
+    "Dänemark",
+    "Schnell"
+  ],
+  "totalMinutes": 24,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "brot",
+      "name": "Roggenbrot",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Scheiben"
+    },
+    {
+      "id": "frischkaese",
+      "name": "Frischkäse",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "veganer Frischkäse"
+      ]
+    },
+    {
+      "id": "ei",
+      "name": "Eier",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "extra Avocado (vegan)"
+      ]
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "radieschen",
+      "name": "Radieschen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "name": "Gurke",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "kresse",
+      "name": "Kresse",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Schale"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 16,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "brot",
+        "frischkaese",
+        "ei",
+        "avocado",
+        "radieschen",
+        "gurke",
+        "zitrone",
+        "schnittlauch",
+        "kresse",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Eier 8 Minuten hart kochen, abschrecken, pellen und in Scheiben schneiden. Avocado in Scheiben schneiden, Radieschen und Gurke in dünne Scheiben hobeln.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "brot",
+          "form": "Roggenbrot"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "avocado",
+          "form": "Avocado"
+        },
+        {
+          "id": "radieschen",
+          "form": "Radieschen"
+        },
+        {
+          "id": "gurke",
+          "form": "Gurke"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Masse anrühren."
+    },
+    {
+      "id": "anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Creme anrühren",
+      "instruction": "Frischkäse mit Zitronensaft, Salz und Pfeffer verrühren.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "frischkaese",
+          "form": "Frischkäse"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Die Creme ist fertig. Jetzt schichten und anrichten."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "fertig",
+      "title": "Schichten und anrichten",
+      "instruction": "Brot mit Frischkäse bestreichen und mit Ei, Avocado, Radieschen und Gurke belegen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "brot",
+          "form": "Roggenbrot"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "avocado",
+          "form": "Avocado"
+        },
+        {
+          "id": "radieschen",
+          "form": "Radieschen"
+        },
+        {
+          "id": "gurke",
+          "form": "Gurke"
+        },
+        {
+          "id": "schnittlauch",
+          "form": "Schnittlauch"
+        },
+        {
+          "id": "kresse",
+          "form": "Kresse"
+        }
+      ],
+      "alertText": "Fertig angerichtet. Kurz kühlen und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Mit Schnittlauch und Kresse bestreut servieren.",
+      "durationMinutes": 3,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

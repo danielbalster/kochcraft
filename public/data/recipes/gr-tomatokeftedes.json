@@ -1,0 +1,307 @@
+{
+  "id": "gr-tomatokeftedes",
+  "title": "Tomatokeftedes",
+  "description": "Knusprige Tomatenküchlein nach Santorini-Art. Reife Tomaten, Kräuter und ein Teigmantel ergeben eine sommerliche Vorspeise.",
+  "images": [
+    "media/recipes/gr-tomatokeftedes.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Vegetarisch",
+    "Vorspeise",
+    "Sommer",
+    "Knusprig"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tomate",
+      "name": "Reife Tomaten",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "Stk."
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "minze",
+      "name": "Minze",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "mandatory": false,
+      "amount": 80,
+      "unit": "g",
+      "alternatives": [
+        "veganer Feta"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 25,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "tomate",
+        "fruehlingszwiebel",
+        "minze",
+        "petersilie",
+        "mehl",
+        "backpulver",
+        "feta",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Tomaten fein würfeln, salzen und 10 Minuten ziehen lassen, dann abtropfen. Frühlingszwiebeln und Kräuter fein hacken. Mit Mehl, Backpulver, zerbröseltem Feta, Salz und Pfeffer zu einem Teig verrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "tomate",
+          "form": "Reife Tomaten"
+        },
+        {
+          "id": "feta",
+          "form": "Feta"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "minze",
+          "form": "Minze"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Olivenöl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Öl in der Pfanne erhitzen. Kleine Küchlein formen und bei mittlerer Hitze von beiden Seiten goldbraun und knusprig backen. Auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "tomate",
+          "form": "Reife Tomaten"
+        },
+        {
+          "id": "feta",
+          "form": "Feta"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "minze",
+          "form": "Minze"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "backpulver",
+          "form": "Backpulver"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Reife Tomaten und Feta auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 12,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "airfryer": {
+          "instruction": "Reife Tomaten und Feta im Korb der Heißluftfritteuse bei 190 °C 14 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 14,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Tomatokeftedes warm servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

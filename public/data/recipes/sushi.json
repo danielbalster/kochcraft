@@ -2,34 +2,117 @@
   "id": "sushi",
   "title": "Sushi",
   "description": "Sushi gelingt über den Reis und eine saubere Technik. Wähle Form, Füllung und Extras – das Grundrezept erklärt, wie du den Reis richtig wäschst, würzt, abkühlst und die Rollen sauber formst.",
-  "images": ["media/recipes/sushi.svg"],
+  "images": [
+    "media/recipes/sushi.svg"
+  ],
   "servings": 2,
-  "seasons": ["all"],
-  "tags": ["Hauptgericht", "Japanisch", "Food Compiler", "Sushi"],
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Fisch",
+    "Hauptgericht",
+    "Japanisch",
+    "Food Compiler",
+    "Sushi"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
-    { "id": "reis", "name": "Sushi-Reis", "amount": 200, "unit": "g", "mandatory": true, "alternatives": ["Milchreis"] },
-    { "id": "wasser", "name": "Wasser", "amount": 240, "unit": "ml", "mandatory": true },
-    { "id": "reisessig", "name": "Reisessig", "amount": 30, "unit": "ml", "mandatory": true },
-    { "id": "zucker", "name": "Zucker", "amount": 1, "unit": "EL", "mandatory": true },
-    { "id": "salz", "name": "Salz", "amount": 1, "unit": "TL", "mandatory": true }
+    {
+      "id": "reis",
+      "name": "Sushi-Reis",
+      "amount": 200,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Milchreis"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "amount": 240,
+      "unit": "ml",
+      "mandatory": true
+    },
+    {
+      "id": "reisessig",
+      "name": "Reisessig",
+      "amount": 30,
+      "unit": "ml",
+      "mandatory": true
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true
+    }
   ],
   "equipment": [
-    { "id": "messer", "mandatory": true },
-    { "id": "schneidebrett", "mandatory": true },
-    { "id": "topf", "mandatory": true },
-    { "id": "herd", "mandatory": true },
-    { "id": "schoepfer", "mandatory": true },
-    { "id": "sieb", "mandatory": true },
-    { "id": "messbecher", "mandatory": false },
-    { "id": "waage", "mandatory": false }
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
   ],
   "phases": [
-    { "id": "reis", "name": "Reis vorbereiten", "startMinute": 0, "durationMinutes": 20 },
-    { "id": "rollen", "name": "Füllen & Formen", "startMinute": 20, "durationMinutes": 15 },
-    { "id": "schneiden", "name": "Schneiden & Servieren", "startMinute": 35, "durationMinutes": 5 }
+    {
+      "id": "reis",
+      "name": "Reis vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "rollen",
+      "name": "Füllen & Formen",
+      "startMinute": 20,
+      "durationMinutes": 15
+    },
+    {
+      "id": "schneiden",
+      "name": "Schneiden & Servieren",
+      "startMinute": 35,
+      "durationMinutes": 5
+    }
   ],
   "preparation": [
     {
@@ -37,15 +120,22 @@
       "title": "Reis waschen",
       "description": "Sushi-Reis in kaltem Wasser gründlich waschen, bis das Wasser klar läuft. Danach gut abtropfen lassen.",
       "durationMinutes": 5,
-      "ingredientIds": ["reis"],
-      "equipmentIds": ["sieb"]
+      "ingredientIds": [
+        "reis"
+      ],
+      "equipmentIds": [
+        "sieb"
+      ]
     },
     {
       "id": "zutaten-bereitstellen",
       "title": "Füllung kaltstellen",
       "description": "Fisch und gekühlte Zutaten bis zur Verarbeitung kalt halten. Arbeitsfläche und Schneidebrett gründlich reinigen.",
       "durationMinutes": 5,
-      "equipmentIds": ["messer", "schneidebrett"]
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
     }
   ],
   "steps": [
@@ -55,11 +145,22 @@
       "title": "Sushi-Reis garen",
       "instruction": "Gewaschenen Reis mit 240 ml Wasser in einen Topf geben, aufkochen und bei kleinster Hitze mit Deckel 12 Minuten quellen lassen. Danach vom Herd nehmen und 10 Minuten ruhen lassen.",
       "durationMinutes": 12,
-      "equipmentIds": ["topf", "herd", "waage", "messbecher"],
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "waage",
+        "messbecher"
+      ],
       "equipmentState": "Kleinste Hitze, geschlossener Deckel",
       "ingredients": [
-        { "id": "reis", "form": "gewaschen" },
-        { "id": "wasser", "form": "240 ml" }
+        {
+          "id": "reis",
+          "form": "gewaschen"
+        },
+        {
+          "id": "wasser",
+          "form": "240 ml"
+        }
       ],
       "alertText": "Reis ist gequollen. Deckel abnehmen und 10 Minuten ruhen lassen."
     },
@@ -69,11 +170,24 @@
       "title": "Reis würzen und abkühlen",
       "instruction": "Reisessig mit Zucker und Salz erwärmen, bis sich beides löst. Über den Reis geben, vorsichtig mit dem Schöpfer wenden und auf Zimmertemperatur abkühlen lassen.",
       "durationMinutes": 5,
-      "equipmentIds": ["topf", "herd", "schoepfer"],
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
       "ingredients": [
-        { "id": "reisessig", "form": "erwärmt" },
-        { "id": "zucker", "form": "1 EL" },
-        { "id": "salz", "form": "1 TL" }
+        {
+          "id": "reisessig",
+          "form": "erwärmt"
+        },
+        {
+          "id": "zucker",
+          "form": "1 EL"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        }
       ],
       "alertText": "Reis ist gewürzt. Auf Zimmertemperatur abkühlen lassen."
     },
@@ -83,7 +197,10 @@
       "title": "Füllung vorbereiten",
       "instruction": "Die gewählte Füllung in gleichmäßige, etwa fingerdicke Streifen schneiden. Fisch kalt halten und erst unmittelbar vor dem Formen verarbeiten. Hände und Messer feucht halten.",
       "durationMinutes": 5,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "nextHint": "Jetzt die gewählte Sushi-Form umsetzen."
     },
     {
@@ -92,24 +209,169 @@
       "title": "Schneiden und servieren",
       "instruction": "Sushi mit einem scharfen, angefeuchteten Messer in gleichmäßige Stücke schneiden. Messer nach jedem Schnitt abwischen. Mit Sojasauce, Wasabi und Ingwer servieren.",
       "durationMinutes": 5,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "equipmentState": "Messer feucht, ruhiger Schnitt",
       "alertText": "Fertig! Sushi kühl und frisch servieren."
     }
   ],
   "compiler": {
     "guidance": [
-      { "id": "sushi-reis", "title": "Der Reis ist die eigentliche Kunst", "text": "Wäsche den Reis, bis das Wasser klar läuft. Gare ihn bei kleinster Hitze mit Deckel und lasse ihn danach ohne Hitze quellen. So wird er locker und klebt genau richtig." },
-      { "id": "sushi-wuerzung", "title": "Reisessig erst am Schluss", "text": "Löse Zucker und Salz im erwärmten Reisessig und gib ihn über den fertigen Reis. Wende den Reis vorsichtig mit dem Schöpfer statt zu rühren, damit die Körner heil bleiben." },
-      { "id": "sushi-form", "title": "Die Form bestimmt die Technik", "text": "Maki wird gerollt, Nigiri mit feuchten Händen geformt, Temaki als Tüte gewickelt und California Roll von außen mit Reis umhüllt.", "slotId": "format" },
-      { "id": "sushi-schnitt", "title": "Scharfes Messer, ruhiger Schnitt", "text": "Feuchte das Messer vor jedem Schnitt an und ziehe es in einem Zug durch die Rolle. Drücken quetscht die Füllung heraus." },
-      { "id": "sushi-hygiene", "title": "Frische und Hygiene", "text": "Fisch nur in ausgewiesener Sushi-Qualität verwenden, kalt halten und auf sauberen Flächen arbeiten. Arbeitszeit bei Zimmertemperatur kurz halten." }
+      {
+        "id": "sushi-reis",
+        "title": "Der Reis ist die eigentliche Kunst",
+        "text": "Wäsche den Reis, bis das Wasser klar läuft. Gare ihn bei kleinster Hitze mit Deckel und lasse ihn danach ohne Hitze quellen. So wird er locker und klebt genau richtig."
+      },
+      {
+        "id": "sushi-wuerzung",
+        "title": "Reisessig erst am Schluss",
+        "text": "Löse Zucker und Salz im erwärmten Reisessig und gib ihn über den fertigen Reis. Wende den Reis vorsichtig mit dem Schöpfer statt zu rühren, damit die Körner heil bleiben."
+      },
+      {
+        "id": "sushi-form",
+        "title": "Die Form bestimmt die Technik",
+        "text": "Maki wird gerollt, Nigiri mit feuchten Händen geformt, Temaki als Tüte gewickelt und California Roll von außen mit Reis umhüllt.",
+        "slotId": "format"
+      },
+      {
+        "id": "sushi-schnitt",
+        "title": "Scharfes Messer, ruhiger Schnitt",
+        "text": "Feuchte das Messer vor jedem Schnitt an und ziehe es in einem Zug durch die Rolle. Drücken quetscht die Füllung heraus."
+      },
+      {
+        "id": "sushi-hygiene",
+        "title": "Frische und Hygiene",
+        "text": "Fisch nur in ausgewiesener Sushi-Qualität verwenden, kalt halten und auf sauberen Flächen arbeiten. Arbeitszeit bei Zimmertemperatur kurz halten."
+      }
     ],
     "presets": [
-      { "id": "sushi-lachs-avocado-maki", "name": "Lachs-Avocado-Maki", "description": "Klassische Maki mit Lachs, Avocado, Sojasauce und Wasabi.", "selection": { "format": ["maki"], "filling": ["filling-lachs", "filling-avocado"], "extras": ["extra-sojasauce", "extra-wasabi"] } },
-      { "id": "sushi-california", "name": "California Roll", "description": "Inside-out-Rolle mit Surimi, Avocado und Gurke.", "selection": { "format": ["california"], "filling": ["filling-surimi", "filling-avocado", "filling-gurke"], "extras": ["extra-sojasauce", "extra-ingwer"] } },
-      { "id": "sushi-lachs-nigiri", "name": "Lachs-Nigiri", "description": "Handgeformter Reis mit Lachs.", "selection": { "format": ["nigiri"], "filling": ["filling-lachs"], "extras": ["extra-sojasauce"] } },
-      { "id": "sushi-temaki-gemuese", "name": "Temaki mit Gemüse", "description": "Handrollen mit Avocado, Gurke, Karotte und Sesam.", "selection": { "format": ["temaki"], "filling": ["filling-avocado", "filling-gurke", "filling-karotte"], "extras": ["extra-sesam"] } }
+      {
+        "id": "sushi-lachs-avocado-maki",
+        "name": "Lachs-Avocado-Maki",
+        "description": "Klassische Maki mit Lachs, Avocado, Sojasauce und Wasabi.",
+        "selection": {
+          "format": [
+            "maki"
+          ],
+          "filling": [
+            "filling-lachs",
+            "filling-avocado"
+          ],
+          "extras": [
+            "extra-sojasauce",
+            "extra-wasabi"
+          ]
+        }
+      },
+      {
+        "id": "sushi-california",
+        "name": "California Roll",
+        "description": "Inside-out-Rolle mit Surimi, Avocado und Gurke.",
+        "selection": {
+          "format": [
+            "california"
+          ],
+          "filling": [
+            "filling-surimi",
+            "filling-avocado",
+            "filling-gurke"
+          ],
+          "extras": [
+            "extra-sojasauce",
+            "extra-ingwer"
+          ]
+        }
+      },
+      {
+        "id": "sushi-lachs-nigiri",
+        "name": "Lachs-Nigiri",
+        "description": "Handgeformter Reis mit Lachs.",
+        "selection": {
+          "format": [
+            "nigiri"
+          ],
+          "filling": [
+            "filling-lachs"
+          ],
+          "extras": [
+            "extra-sojasauce"
+          ]
+        }
+      },
+      {
+        "id": "sushi-temaki-gemuese",
+        "name": "Temaki mit Gemüse",
+        "description": "Handrollen mit Avocado, Gurke, Karotte und Sesam.",
+        "selection": {
+          "format": [
+            "temaki"
+          ],
+          "filling": [
+            "filling-avocado",
+            "filling-gurke",
+            "filling-karotte"
+          ],
+          "extras": [
+            "extra-sesam"
+          ]
+        }
+      },
+      {
+        "id": "sushi-tofu-maki",
+        "name": "Tofu-Avocado-Maki",
+        "description": "Maki mit Tofu, Avocado und Gurke.",
+        "selection": {
+          "format": [
+            "maki"
+          ],
+          "filling": [
+            "filling-tofu",
+            "filling-avocado",
+            "filling-gurke"
+          ],
+          "extras": [
+            "extra-sesam",
+            "extra-sojasauce"
+          ]
+        }
+      },
+      {
+        "id": "sushi-shiitake-temaki",
+        "name": "Shiitake-Temaki",
+        "description": "Handrollen mit Shiitake und Avocado.",
+        "selection": {
+          "format": [
+            "temaki"
+          ],
+          "filling": [
+            "filling-shiitake",
+            "filling-avocado"
+          ],
+          "extras": [
+            "extra-sojasauce"
+          ]
+        }
+      },
+      {
+        "id": "sushi-mango-california",
+        "name": "Mango-California-Roll",
+        "description": "Inside-out-Rolle mit Mango, Avocado und Gurke.",
+        "selection": {
+          "format": [
+            "california"
+          ],
+          "filling": [
+            "filling-mango",
+            "filling-avocado",
+            "filling-gurke"
+          ],
+          "extras": [
+            "extra-sesam"
+          ]
+        }
+      }
     ],
     "slots": [
       {
@@ -118,13 +380,23 @@
         "description": "Bestimmt, wie du den Reis formst.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["maki"],
+        "defaultOptionIds": [
+          "maki"
+        ],
         "options": [
           {
             "id": "maki",
             "name": "Maki",
             "description": "Gerollte Rolle mit Nori außen.",
-            "ingredients": [{ "id": "nori", "name": "Nori-Blätter", "amount": 4, "unit": "Blätter", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "nori",
+                "name": "Nori-Blätter",
+                "amount": 4,
+                "unit": "Blätter",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "format-maki",
@@ -133,9 +405,16 @@
                 "title": "Maki rollen",
                 "instruction": "Nori auf eine Sushi-Matte oder ein gefaltetes Tuch legen, dünn mit Reis bestreichen und einen Streifen Füllung in der Mitte auflegen. Mit der Matte fest und gleichmäßig einrollen und den Rand mit Wasser befeuchten.",
                 "durationMinutes": 8,
-                "equipmentIds": ["schneidebrett"],
+                "equipmentIds": [
+                  "schneidebrett"
+                ],
                 "equipmentState": "Hände feucht halten",
-                "ingredients": [{ "id": "nori", "form": "1 Blatt pro Rolle" }]
+                "ingredients": [
+                  {
+                    "id": "nori",
+                    "form": "1 Blatt pro Rolle"
+                  }
+                ]
               }
             ]
           },
@@ -151,9 +430,16 @@
                 "title": "Nigiri formen",
                 "instruction": "Mit feuchten Händen kleine, ovale Reisbällchen formen und mit der Füllung belegen. Leicht andrücken, damit der Belag hält.",
                 "durationMinutes": 8,
-                "equipmentIds": ["schneidebrett"],
+                "equipmentIds": [
+                  "schneidebrett"
+                ],
                 "equipmentState": "Hände leicht feucht",
-                "ingredients": [{ "id": "reis", "form": "zu ovalen Kissen geformt" }]
+                "ingredients": [
+                  {
+                    "id": "reis",
+                    "form": "zu ovalen Kissen geformt"
+                  }
+                ]
               }
             ]
           },
@@ -161,7 +447,15 @@
             "id": "temaki",
             "name": "Temaki (Handrolle)",
             "description": "Tütenförmig gewickelte Handrollen.",
-            "ingredients": [{ "id": "nori", "name": "Nori-Blätter", "amount": 4, "unit": "Blätter", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "nori",
+                "name": "Nori-Blätter",
+                "amount": 4,
+                "unit": "Blätter",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "format-temaki",
@@ -170,9 +464,16 @@
                 "title": "Temaki rollen",
                 "instruction": "Nori-Blätter halbieren, jeweils eine Ecke leicht überlappen, Reis und Füllung auflegen und diagonal zu einer festen Tüte einrollen.",
                 "durationMinutes": 8,
-                "equipmentIds": ["schneidebrett"],
+                "equipmentIds": [
+                  "schneidebrett"
+                ],
                 "equipmentState": "Hände feucht halten",
-                "ingredients": [{ "id": "nori", "form": "halbiert" }]
+                "ingredients": [
+                  {
+                    "id": "nori",
+                    "form": "halbiert"
+                  }
+                ]
               }
             ]
           },
@@ -181,8 +482,20 @@
             "name": "California Roll",
             "description": "Inside-out-Rolle mit Reis außen und Sesam.",
             "ingredients": [
-              { "id": "nori", "name": "Nori-Blätter", "amount": 2, "unit": "Blätter", "mandatory": true },
-              { "id": "format-sesam", "name": "Gerösteter Sesam", "amount": 2, "unit": "EL", "mandatory": false }
+              {
+                "id": "nori",
+                "name": "Nori-Blätter",
+                "amount": 2,
+                "unit": "Blätter",
+                "mandatory": true
+              },
+              {
+                "id": "format-sesam",
+                "name": "Gerösteter Sesam",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": false
+              }
             ],
             "steps": [
               {
@@ -192,11 +505,19 @@
                 "title": "California Roll wenden und rollen",
                 "instruction": "Nori auf eine Matte legen, den Reis gleichmäßig darauf verteilen und mit Sesam bestreuen. Nori mit einer zweiten Matte oder Frischhaltefolie abdecken, wenden, Füllung auflegen und locker zur Inside-out-Rolle aufrollen.",
                 "durationMinutes": 10,
-                "equipmentIds": ["schneidebrett"],
+                "equipmentIds": [
+                  "schneidebrett"
+                ],
                 "equipmentState": "Arbeitsfläche leicht feucht, Rollen locker",
                 "ingredients": [
-                  { "id": "nori", "form": "mit Reis und Sesam belegt" },
-                  { "id": "format-sesam", "form": "außen auf dem Reis" }
+                  {
+                    "id": "nori",
+                    "form": "mit Reis und Sesam belegt"
+                  },
+                  {
+                    "id": "format-sesam",
+                    "form": "außen auf dem Reis"
+                  }
                 ]
               }
             ]
@@ -211,17 +532,182 @@
         "required": true,
         "minSelections": 1,
         "maxSelections": 3,
-        "defaultOptionIds": ["filling-lachs", "filling-avocado"],
+        "defaultOptionIds": [
+          "filling-lachs",
+          "filling-avocado"
+        ],
         "options": [
-          { "id": "filling-lachs", "name": "Lachs", "description": "Frischer Lachs in Sushi-Qualität, in Streifen.", "ingredients": [{ "id": "filling-lachs", "name": "Lachs (Sushi-Qualität)", "amount": 150, "unit": "g", "mandatory": false }], "tip": "Fisch immer kalt halten und zügig verarbeiten." },
-          { "id": "filling-thunfisch", "name": "Thunfisch", "description": "Frischer Thunfisch in Sushi-Qualität.", "ingredients": [{ "id": "filling-thunfisch", "name": "Thunfisch (Sushi-Qualität)", "amount": 150, "unit": "g", "mandatory": false }] },
-          { "id": "filling-avocado", "name": "Avocado", "description": "In schmale Spalten geschnitten.", "ingredients": [{ "id": "filling-avocado", "name": "Avocado", "amount": 1, "unit": "Stk.", "mandatory": false }] },
-          { "id": "filling-gurke", "name": "Gurke", "description": "Entkernt und in Stifte geschnitten.", "ingredients": [{ "id": "filling-gurke", "name": "Salatgurke", "amount": 0.5, "unit": "Stk.", "mandatory": false }] },
-          { "id": "filling-karotte", "name": "Karotte", "description": "In feine Stifte geschnitten.", "ingredients": [{ "id": "filling-karotte", "name": "Karotte", "amount": 1, "unit": "Stk.", "mandatory": false }] },
-          { "id": "filling-ei", "name": "Omelett", "description": "Dünnes Ei-Omelett in Streifen.", "ingredients": [{ "id": "filling-ei", "name": "Eier", "amount": 2, "unit": "Stk.", "mandatory": false }] },
-          { "id": "filling-surimi", "name": "Surimi", "description": "Surimi-Sticks, längs halbiert.", "ingredients": [{ "id": "filling-surimi", "name": "Surimi-Sticks", "amount": 4, "unit": "Stk.", "mandatory": false }] },
-          { "id": "filling-kaese", "name": "Frischkäse", "description": "Cremige Füllung – sparsam dosieren.", "ingredients": [{ "id": "filling-kaese", "name": "Frischkäse", "amount": 80, "unit": "g", "mandatory": false }] },
-          { "id": "filling-mango", "name": "Mango", "description": "Süß und fruchtig, in Streifen.", "ingredients": [{ "id": "filling-mango", "name": "Mango", "amount": 0.5, "unit": "Stk.", "mandatory": false }] }
+          {
+            "id": "filling-lachs",
+            "name": "Lachs",
+            "description": "Frischer Lachs in Sushi-Qualität, in Streifen.",
+            "ingredients": [
+              {
+                "id": "filling-lachs",
+                "name": "Lachs (Sushi-Qualität)",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": false,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Avocado (vegetarisch)"
+                ]
+              }
+            ],
+            "tip": "Fisch immer kalt halten und zügig verarbeiten."
+          },
+          {
+            "id": "filling-thunfisch",
+            "name": "Thunfisch",
+            "description": "Frischer Thunfisch in Sushi-Qualität.",
+            "ingredients": [
+              {
+                "id": "filling-thunfisch",
+                "name": "Thunfisch (Sushi-Qualität)",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": false,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Herzhaftes Pilztopping (vegetarisch)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "filling-avocado",
+            "name": "Avocado",
+            "description": "In schmale Spalten geschnitten.",
+            "ingredients": [
+              {
+                "id": "filling-avocado",
+                "name": "Avocado",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "filling-gurke",
+            "name": "Gurke",
+            "description": "Entkernt und in Stifte geschnitten.",
+            "ingredients": [
+              {
+                "id": "filling-gurke",
+                "name": "Salatgurke",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "filling-karotte",
+            "name": "Karotte",
+            "description": "In feine Stifte geschnitten.",
+            "ingredients": [
+              {
+                "id": "filling-karotte",
+                "name": "Karotte",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "filling-ei",
+            "name": "Omelett",
+            "description": "Dünnes Ei-Omelett in Streifen.",
+            "ingredients": [
+              {
+                "id": "filling-ei",
+                "name": "Eier",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "filling-surimi",
+            "name": "Surimi",
+            "description": "Surimi-Sticks, längs halbiert.",
+            "ingredients": [
+              {
+                "id": "filling-surimi",
+                "name": "Surimi-Sticks",
+                "amount": 4,
+                "unit": "Stk.",
+                "mandatory": false,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Avocado (vegetarisch)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "filling-kaese",
+            "name": "Frischkäse",
+            "description": "Cremige Füllung – sparsam dosieren.",
+            "ingredients": [
+              {
+                "id": "filling-kaese",
+                "name": "Frischkäse",
+                "amount": 80,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "filling-mango",
+            "name": "Mango",
+            "description": "Süß und fruchtig, in Streifen.",
+            "ingredients": [
+              {
+                "id": "filling-mango",
+                "name": "Mango",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "filling-tofu",
+            "name": "Tofu",
+            "description": "In Streifen, mariniert und kurz angebraten.",
+            "ingredients": [
+              {
+                "id": "filling-tofu",
+                "name": "Tofu",
+                "mandatory": false,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Halloumi (vegetarisch)"
+                ]
+              }
+            ],
+            "tip": "Tofu vor dem Braten gut trocken tupfen."
+          },
+          {
+            "id": "filling-shiitake",
+            "name": "Shiitake",
+            "description": "In Streifen, kurz gebraten.",
+            "ingredients": [
+              {
+                "id": "filling-shiitake",
+                "name": "Shiitake-Pilze",
+                "mandatory": false,
+                "amount": 120,
+                "unit": "g"
+              }
+            ]
+          }
         ]
       },
       {
@@ -232,10 +718,76 @@
         "maxSelections": 3,
         "defaultOptionIds": [],
         "options": [
-          { "id": "extra-sesam", "name": "Gerösteter Sesam", "description": "Über oder in die Rollen gestreut.", "ingredients": [{ "id": "extra-sesam", "name": "Gerösteter Sesam", "amount": 1, "unit": "EL", "mandatory": false }] },
-          { "id": "extra-sojasauce", "name": "Sojasauce", "description": "Zum Dippen.", "ingredients": [{ "id": "extra-sojasauce", "name": "Sojasauce", "amount": 4, "unit": "EL", "mandatory": false }] },
-          { "id": "extra-wasabi", "name": "Wasabi", "description": "Scharf und frisch.", "ingredients": [{ "id": "extra-wasabi", "name": "Wasabi", "amount": 1, "unit": "TL", "mandatory": false }] },
-          { "id": "extra-ingwer", "name": "Eingelegter Ingwer", "description": "Zum Neutralisieren zwischen den Bissen.", "ingredients": [{ "id": "extra-ingwer", "name": "Eingelegter Ingwer", "amount": 50, "unit": "g", "mandatory": false }] }
+          {
+            "id": "extra-sesam",
+            "name": "Gerösteter Sesam",
+            "description": "Über oder in die Rollen gestreut.",
+            "ingredients": [
+              {
+                "id": "extra-sesam",
+                "name": "Gerösteter Sesam",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "extra-sojasauce",
+            "name": "Sojasauce",
+            "description": "Zum Dippen.",
+            "ingredients": [
+              {
+                "id": "extra-sojasauce",
+                "name": "Sojasauce",
+                "amount": 4,
+                "unit": "EL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "extra-wasabi",
+            "name": "Wasabi",
+            "description": "Scharf und frisch.",
+            "ingredients": [
+              {
+                "id": "extra-wasabi",
+                "name": "Wasabi",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "extra-ingwer",
+            "name": "Eingelegter Ingwer",
+            "description": "Zum Neutralisieren zwischen den Bissen.",
+            "ingredients": [
+              {
+                "id": "extra-ingwer",
+                "name": "Eingelegter Ingwer",
+                "amount": 50,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "extra-chili",
+            "name": "Chiliflocken",
+            "description": "Für eine angenehme Schärfe.",
+            "ingredients": [
+              {
+                "id": "extra-chili",
+                "name": "Chiliflocken",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Prise"
+              }
+            ]
+          }
         ]
       }
     ]

@@ -1,0 +1,229 @@
+{
+  "id": "fr-mousse-au-chocolat",
+  "title": "Mousse au Chocolat",
+  "description": "Luftige Schokoladenmousse aus dunkler Schokolade, Eiern und Sahne. Gekühlt wird sie besonders cremig.",
+  "images": [
+    "media/recipes/fr-mousse-au-chocolat.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Dessert",
+    "Süß",
+    "Klassiker"
+  ],
+  "totalMinutes": 24,
+  "leadTimeMinutes": 180,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "schokolade",
+      "name": "Dunkle Schokolade",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "vegane Zartbitterschokolade"
+      ]
+    },
+    {
+      "id": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Pflanzensahne (vegan)"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "schokoraspel",
+      "name": "Schokoraspel",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 16,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "schokolade",
+        "eier",
+        "sahne",
+        "zucker",
+        "salz",
+        "schokoraspel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "mousse-kuehlen",
+      "title": "Mousse kühlen",
+      "description": "Mousse zugedeckt mindestens 3 Stunden im Kühlschrank fest werden lassen.",
+      "durationMinutes": 180
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Schokolade grob hacken und über einem Wasserbad schmelzen, dann leicht abkühlen lassen. Eier trennen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Masse anrühren."
+    },
+    {
+      "id": "anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Creme anrühren",
+      "instruction": "Eigelb mit Zucker schaumig schlagen und die lauwarme Schokolade einrühren. Eiweiß mit einer Prise Salz steif schlagen. Sahne steif schlagen und beides vorsichtig unter die Schokoladenmasse heben.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schokolade",
+          "form": "Dunkle Schokolade"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Dunkle Schokolade, Eier, Sahne und Zucker im Behälter der Küchenmaschine mit Kochfunktion auf mittlerer Stufe cremig vermengen.",
+          "durationMinutes": 4,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: mittlere Stufe"
+        }
+      },
+      "alertText": "Die Creme ist fertig. Jetzt schichten und anrichten."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "fertig",
+      "title": "Schichten und anrichten",
+      "instruction": "Mousse in Gläser oder eine Schüssel füllen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schokoraspel",
+          "form": "Schokoraspel"
+        }
+      ],
+      "alertText": "Fertig angerichtet. Kurz kühlen und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Vor dem Servieren mit Schokoraspeln bestreuen.",
+      "durationMinutes": 3,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

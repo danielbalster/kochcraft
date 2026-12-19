@@ -1,0 +1,392 @@
+{
+  "id": "as-pad-thai-garnelen",
+  "title": "Pad Thai mit Garnelen",
+  "description": "Gebratene Reisnudeln mit Garnelen, Ei, Erdnüssen und Tamarindensauce. Der Klassiker aus Bangkok – schnell und aromatisch.",
+  "images": [
+    "media/recipes/as-pad-thai-garnelen.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Fisch",
+    "Hauptgericht",
+    "Thai"
+  ],
+  "totalMinutes": 34,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "garnelen",
+      "name": "Garnelen",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilztopping (vegetarisch)"
+      ]
+    },
+    {
+      "id": "reisnudeln",
+      "name": "Reisnudeln",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "ei",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "sojasprossen",
+      "name": "Sojasprossen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "tamarinde",
+      "name": "Tamarindenpaste",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "2 EL Limettensaft mit 1 EL braunem Zucker"
+      ]
+    },
+    {
+      "id": "fischsauce",
+      "name": "Fischsauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Sojasauce (vegetarisch/vegan)"
+      ]
+    },
+    {
+      "id": "palmzucker",
+      "name": "Palmzucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Brauner Zucker"
+      ]
+    },
+    {
+      "id": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "garen",
+      "name": "Braten",
+      "startMinute": 18,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 28,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "garnelen",
+        "reisnudeln",
+        "ei",
+        "sojasprossen",
+        "fruehlingszwiebel",
+        "knoblauch",
+        "tamarinde",
+        "fischsauce",
+        "palmzucker",
+        "erdnuesse",
+        "limette",
+        "oel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Garnelen trocken tupfen. Knoblauch hacken, Frühlingszwiebeln in Stücke schneiden. Tamarindenpaste, Fischsauce und Palmzucker zu einer Sauce verrühren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "garnelen",
+          "form": "Garnelen"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "sojasprossen",
+          "form": "Sojasprossen"
+        },
+        {
+          "id": "tamarinde",
+          "form": "Tamarindenpaste"
+        },
+        {
+          "id": "fischsauce",
+          "form": "Fischsauce"
+        },
+        {
+          "id": "palmzucker",
+          "form": "Palmzucker"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Beilage garen."
+    },
+    {
+      "id": "beilage-garen",
+      "phaseId": "vorbereiten",
+      "title": "Beilage garen",
+      "instruction": "Reisnudeln in warmem Wasser 20 Minuten einweichen, bis sie weich sind, dann abgießen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reisnudeln",
+          "form": "Reisnudeln"
+        }
+      ],
+      "alertText": "Die Beilage ist gar. Jetzt scharf anbraten."
+    },
+    {
+      "id": "aromen-anbraten",
+      "phaseId": "garen",
+      "title": "Aromen scharf anbraten",
+      "instruction": "Knoblauch im heißen Öl 30 Sekunden anbraten. Garnelen zugeben und von beiden Seiten rosa braten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "braten",
+      "phaseId": "garen",
+      "title": "Hauptzutat und Gemüse braten",
+      "instruction": "Eier hineingeben und stocken lassen. Nudeln und Sauce zugeben und alles 2 Minuten unter Wenden durchschwenken.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "garnelen",
+          "form": "Garnelen"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "sojasprossen",
+          "form": "Sojasprossen"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Knoblauchzehen und Garnelen, Eier und Sojasprossen auf der heißen Plancha-Grillplatte unter Wenden kräftig anbraten.",
+          "durationMinutes": 6,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
+    },
+    {
+      "id": "verbinden",
+      "phaseId": "fertig",
+      "title": "Sauce und Beilage verbinden",
+      "instruction": "Sojasprossen und Frühlingszwiebeln unterheben und 1 Minute mitbraten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "tamarinde",
+          "form": "Tamarindenpaste"
+        },
+        {
+          "id": "fischsauce",
+          "form": "Fischsauce"
+        },
+        {
+          "id": "palmzucker",
+          "form": "Palmzucker"
+        },
+        {
+          "id": "reisnudeln",
+          "form": "Reisnudeln"
+        }
+      ],
+      "alertText": "Alles ist verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Pad Thai auf Tellern anrichten, mit Erdnüssen und Limettenspalten bestreut servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

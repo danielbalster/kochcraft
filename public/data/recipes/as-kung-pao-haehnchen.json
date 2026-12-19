@@ -1,0 +1,363 @@
+{
+  "id": "as-kung-pao-haehnchen",
+  "title": "Kung Pao Hähnchen",
+  "description": "Scharfes Wokgericht mit Hähnchen, Erdnüssen, getrockneten Chilis und Säure. Schnell gebraten und aromatisch.",
+  "images": [
+    "media/recipes/as-kung-pao-haehnchen.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Chinesisch",
+    "Scharf"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrust",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Seitan (vegetarisch)"
+      ]
+    },
+    {
+      "id": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "chili",
+      "name": "Getrocknete Chilis",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "essig",
+      "name": "Reisessig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "staerke",
+      "name": "Speisestärke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Braten",
+      "startMinute": 12,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 22,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "haehnchen",
+        "erdnuesse",
+        "chili",
+        "knoblauch",
+        "ingwer",
+        "fruehlingszwiebel",
+        "sojasauce",
+        "essig",
+        "zucker",
+        "staerke",
+        "oel",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Hähnchen in kleine Würfel schneiden und mit etwas Sojasauce und Speisestärke mischen. Knoblauch, Ingwer und Frühlingszwiebel fein schneiden. Chilis halbieren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Getrocknete Chilis"
+        },
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrust"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "essig",
+          "form": "Reisessig"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "staerke",
+          "form": "Speisestärke"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Beilage garen."
+    },
+    {
+      "id": "aromen-anbraten",
+      "phaseId": "garen",
+      "title": "Aromen scharf anbraten",
+      "instruction": "Chilis, Knoblauch und Ingwer im heißen Öl 30 Sekunden anbraten, bis sie duften.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Getrocknete Chilis"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "braten",
+      "phaseId": "garen",
+      "title": "Hauptzutat und Gemüse braten",
+      "instruction": "Hähnchen zugeben und bei hoher Hitze 3–4 Minuten unter Wenden durchgaren. Erdnüsse zugeben und 1 Minute mitrösten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrust"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Knoblauchzehen, Frischer Ingwer und Getrocknete Chilis und Hähnchenbrust und Erdnüsse auf der heißen Plancha-Grillplatte unter Wenden kräftig anbraten.",
+          "durationMinutes": 6,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
+    },
+    {
+      "id": "verbinden",
+      "phaseId": "fertig",
+      "title": "Sauce und Beilage verbinden",
+      "instruction": "Sojasauce, Essig, Zucker und 2 EL Wasser verrühren, in die Pfanne geben und alles 1 Minute glasig einkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "essig",
+          "form": "Reisessig"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "staerke",
+          "form": "Speisestärke"
+        }
+      ],
+      "alertText": "Alles ist verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Mit Salz abschmecken, Frühlingszwiebeln unterheben und sofort servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,400 @@
+{
+  "id": "in-goan-fish-curry",
+  "title": "Goan Fish Curry",
+  "description": "Fischcurry aus Goa mit Kokosmilch, Tamarinde und Kokos. Mild-säuerlich und aromatisch, in wenigen Minuten gekocht.",
+  "images": [
+    "media/recipes/in-goan-fish-curry.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Fisch",
+    "Hauptgericht",
+    "Kokos"
+  ],
+  "totalMinutes": 42,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fisch",
+      "name": "Weißfischfilet",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)",
+        "Garnelen"
+      ]
+    },
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "tamarinde",
+      "name": "Tamarindenpaste",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "2 EL Limettensaft"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "curryblaetter",
+      "name": "Curryblätter",
+      "mandatory": false,
+      "amount": 8,
+      "unit": "Blätter",
+      "alternatives": [
+        "1 Lorbeerblatt"
+      ]
+    },
+    {
+      "id": "senfsamen",
+      "name": "Senfsamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Kokosöl"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "koriander",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 37,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "fisch",
+        "kokosmilch",
+        "tamarinde",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "tomate",
+        "curryblaetter",
+        "senfsamen",
+        "kurkuma",
+        "chili",
+        "oel",
+        "salz",
+        "koriander"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Fisch in große Würfel schneiden, salzen und kaltstellen. Zwiebel, Knoblauch, Ingwer und Chili fein hacken, Tomaten würfeln.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "fisch",
+          "form": "Weißfischfilet"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Topf erhitzen."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "kochen",
+      "title": "Aromen und Gewürze anrösten",
+      "instruction": "Öl im Topf erhitzen. Senfsamen und Curryblätter kurz anrösten, dann Zwiebel, Knoblauch, Ingwer und Chili zugeben und 3 Minuten andünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "curryblaetter",
+          "form": "Curryblätter"
+        },
+        {
+          "id": "senfsamen",
+          "form": "Senfsamen"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel, Knoblauchzehen und Frischer Ingwer im Behälter der Küchenmaschine mit Kochfunktion mit Öl bei 120 °C und langsamem Rührwerk 4 Minuten andünsten. Curryblätter, Senfsamen, Kurkuma und Chilischote zugeben und 1 Minute mitrösten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Die Gewürze sind geröstet. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "anbraten",
+      "phaseId": "kochen",
+      "title": "Hauptzutat anbraten",
+      "instruction": "Fischstücke vorsichtig zugeben und nur 2 Minuten rundherum anbraten, nicht zerfallen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "fisch",
+          "form": "Weißfischfilet"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        }
+      ],
+      "alertText": "Die Hauptzutat ist angebraten. Jetzt die Flüssigkeit zugeben."
+    },
+    {
+      "id": "augeissen",
+      "phaseId": "kochen",
+      "title": "Flüssigkeit zugeben",
+      "instruction": "Kokosmilch, Tamarindenpaste, Tomaten und Kurkuma zugeben und aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kokosmilch",
+          "form": "Kokosmilch"
+        },
+        {
+          "id": "tamarinde",
+          "form": "Tamarindenpaste"
+        }
+      ],
+      "alertText": "Alles kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Bei kleiner Hitze 8–10 Minuten sanft köcheln lassen, bis der Fisch gar ist. Mit Salz abschmecken und mit Koriander bestreut servieren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, geschlossener Deckel",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 12 Minuten garen.",
+          "durationMinutes": 12,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz, Pfeffer und Salz abschmecken. Mit Koriander bestreut heiß servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -8,7 +8,7 @@ Approval: pending user approval
 - Specification direction was approved by the user before implementation.
 - Recipe schema, selection compilation, persisted selection and flow integration are implemented.
 - Recipe detail page shows the German configurator with guidance, presets, slots and compiled summary.
-- Seven German seed compiler recipes are available: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote and Sushi.
+- Eight German seed compiler recipes are available: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote, Sushi and Hefebrot Grundrezept (Brot backen), extended with cuisine-specific options and presets.
 - Recipe Editor includes compiler authoring and compiler validation.
 - Targeted compiler tests, type check and production build pass.
 

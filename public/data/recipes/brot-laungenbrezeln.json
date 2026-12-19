@@ -1,0 +1,286 @@
+{
+  "id": "brot-laungenbrezeln",
+  "title": "Laugenbrezeln",
+  "description": "Klassische Laugenbrezeln mit knuspriger brauner Haut und grobem Salz. Mit Natron gelingt die typische Laugenfarbe auch ohne Lauge.",
+  "images": [
+    "media/recipes/brot-laungenbrezeln.svg"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Brot backen",
+    "Vegetarisch",
+    "Backen",
+    "Laugengebäck",
+    "Hefeteig"
+  ],
+  "totalMinutes": 98,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Weizenmehl Type 550",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 280,
+      "unit": "ml"
+    },
+    {
+      "id": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": true,
+      "amount": 21,
+      "unit": "g",
+      "alternatives": [
+        "1 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "name": "Weiche Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "natron",
+      "name": "Natron",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "grobes-salz",
+      "name": "Grobes Salz",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 60
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 60,
+      "durationMinutes": 10
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 70,
+      "durationMinutes": 18
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 88,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "wasser",
+        "hefe",
+        "salz",
+        "butter",
+        "natron",
+        "grobes-salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Teig ansetzen und kneten",
+      "instruction": "Hefe in lauwarmem Wasser auflösen. Mit Mehl, Salz und weicher Butter zu einem glatten Teig verkneten und 6 Minuten kneten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "butter",
+          "form": "Weiche Butter"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Weizenmehl Type 550, Lauwarmes Wasser, Frische Hefe und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Stufe zu einem glatten, geschmeidigen Teig kneten. Weiche Butter zum Schluss kurz unterkneten.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ist geschmeidig. Jetzt gehen lassen."
+    },
+    {
+      "id": "gehen",
+      "phaseId": "teig",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt 45 Minuten gehen lassen, bis er sich sichtbar vergrößert hat.",
+      "durationMinutes": 45,
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        }
+      ],
+      "alertText": "Der Teig ist gegangen. Jetzt formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Teig formen",
+      "instruction": "Teig in sechs Portionen teilen, zu langen Strängen rollen und zu Brezeln verschlingen. Brezeln 20 Minuten kühl stellen. Wasser mit Natron aufkochen, die Brezeln 30 Sekunden darin eintauchen, abtropfen lassen, auf das Backblech legen und mit grobem Salz bestreuen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        }
+      ],
+      "alertText": "Der Teigling ist geformt. Jetzt in den Ofen schieben."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Brot backen",
+      "instruction": "Brezeln im vorgeheizten Backofen bei 220 °C Ober-/Unterhitze 15–18 Minuten dunkelgoldbraun backen.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "220 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Den Teigling in den Korb der Heißluftfritteuse legen und bei 190 °C 14 Minuten backen, bis die Kruste goldbraun ist.",
+          "durationMinutes": 14,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Das Brot ist fertig gebacken. Aus dem Ofen nehmen und auskühlen lassen."
+    },
+    {
+      "id": "auskuehlen",
+      "phaseId": "fertig",
+      "title": "Auskühlen und servieren",
+      "instruction": "Laugenbrezeln kurz abkühlen lassen und noch warm servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "alertText": "Fertig! Frisches Brot servieren."
+    }
+  ]
+}

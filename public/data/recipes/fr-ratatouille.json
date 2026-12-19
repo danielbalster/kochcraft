@@ -1,0 +1,347 @@
+{
+  "id": "fr-ratatouille",
+  "title": "Ratatouille",
+  "description": "Provenzalisches Gemüse aus Aubergine, Zucchini, Paprika und Tomaten. Langsam geschmort entfaltet sich der volle Geschmack.",
+  "images": [
+    "media/recipes/fr-ratatouille.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Gemüse",
+    "Ofen"
+  ],
+  "totalMinutes": 68,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "name": "Aubergine",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "paprika",
+      "name": "Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomate",
+      "name": "Reife Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "alternatives": [
+        "1 Dose (400 g) stückige Tomaten"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zweige"
+    },
+    {
+      "id": "rosmarin",
+      "name": "Rosmarin",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Zweig"
+    },
+    {
+      "id": "basilikum",
+      "name": "Basilikum",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 40
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 63,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "aubergine",
+        "zucchini",
+        "paprika",
+        "tomate",
+        "zwiebel",
+        "knoblauch",
+        "oel",
+        "thymian",
+        "rosmarin",
+        "basilikum",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "pfanne"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Gemüse waschen und in etwa 2 cm große Würfel schneiden. Zwiebel und Knoblauch fein hacken. Aubergine und Zucchini in Olivenöl portionsweise kräftig anbraten und in eine Auflaufform geben.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "aubergine",
+          "form": "Aubergine"
+        },
+        {
+          "id": "zucchini",
+          "form": "Zucchini"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprika"
+        },
+        {
+          "id": "tomate",
+          "form": "Reife Tomaten"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Zwiebel und Knoblauch in der Pfanne andünsten, Tomaten und Kräuter zugeben und alles über das gebratene Gemüse geben. Mit Salz und Pfeffer würzen und locker vermengen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine",
+          "form": "Aubergine"
+        },
+        {
+          "id": "zucchini",
+          "form": "Zucchini"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprika"
+        },
+        {
+          "id": "tomate",
+          "form": "Reife Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebeln und Knoblauchzehen und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Ratatouille im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze 40 Minuten backen, bis das Gemüse weich ist.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Form oder das Blech in den Korb der Heißluftfritteuse stellen und bei 170 °C 30 Minuten backen, bis alles goldbraun ist.",
+          "durationMinutes": 30,
+          "equipmentState": "Heißluftfritteuse: 170 °C"
+        }
+      },
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Mit frischem Basilikum bestreut warm oder lauwarm servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        },
+        {
+          "id": "rosmarin",
+          "form": "Rosmarin"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "basilikum",
+          "form": "Basilikum"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "de-linsensuppe",
+  "title": "Linsensuppe mit Gemüse",
+  "description": "Wärmende Linsensuppe mit Wurzelgemüse, Kartoffeln und einem Spritzer Essig. Sättigend, günstig und ideal zum Vorbereiten.",
+  "images": [
+    "media/recipes/de-linsensuppe.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Suppe",
+    "Herbst",
+    "Winter",
+    "Meal Prep"
+  ],
+  "totalMinutes": 48,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "name": "Tellerlinsen",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "rote Linsen (garen schneller)"
+      ]
+    },
+    {
+      "id": "karotten",
+      "name": "Karotten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "sellerie",
+      "name": "Sellerieknolle",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Rapsöl"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1.5,
+      "unit": "l"
+    },
+    {
+      "id": "lorbeer",
+      "name": "Lorbeerblatt",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "essig",
+      "name": "Apfelessig",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 34
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 44,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "linsen",
+        "karotten",
+        "sellerie",
+        "kartoffeln",
+        "zwiebel",
+        "knoblauch",
+        "oel",
+        "bruehe",
+        "lorbeer",
+        "essig",
+        "salz",
+        "pfeffer",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Linsen abspülen. Karotten, Sellerie und Kartoffeln schälen und würfeln. Zwiebel und Knoblauch fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Tellerlinsen"
+        },
+        {
+          "id": "karotten",
+          "form": "Karotten"
+        },
+        {
+          "id": "sellerie",
+          "form": "Sellerieknolle"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauch"
+        }
+      ],
+      "alertText": "Zutaten sind vorbereitet. Jetzt den Topf aufsetzen."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen und Hauptzutat andünsten",
+      "instruction": "Zwiebel und Knoblauch im Topf mit Öl bei mittlerer Hitze 3 Minuten andünsten. Tellerlinsen, Karotten, Sellerieknolle und Kartoffeln zugeben und kurz mitbraten, bis alles leicht glänzt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauch"
+        },
+        {
+          "id": "linsen",
+          "form": "Tellerlinsen"
+        },
+        {
+          "id": "karotten",
+          "form": "Karotten"
+        },
+        {
+          "id": "sellerie",
+          "form": "Sellerieknolle"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel und Knoblauch und Tellerlinsen, Karotten, Sellerieknolle und Kartoffeln im Behälter der Küchenmaschine mit Kochfunktion mit Öl bei 120 °C und langsamem Rührwerk 5 Minuten andünsten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+    },
+    {
+      "id": "aufgiessen",
+      "phaseId": "kochen",
+      "title": "Aufgießen und würzen",
+      "instruction": "Gemüsebrühe angießen. Lorbeerblatt zugeben und alles aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "lorbeer",
+          "form": "Lorbeerblatt"
+        }
+      ],
+      "alertText": "Die Suppe kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Die Suppe bei mittlerer Hitze 25 Minuten zugedeckt köcheln lassen, bis Tellerlinsen, Karotten, Sellerieknolle und Kartoffeln weich ist. Gelegentlich umrühren.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 25 Minuten garen.",
+          "durationMinutes": 25,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Suppe mit Essig, Salz und Pfeffer kräftig abschmecken und mit gehackter Petersilie bestreut servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "essig",
+          "form": "Apfelessig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Suppe heiß servieren."
+    }
+  ]
+}

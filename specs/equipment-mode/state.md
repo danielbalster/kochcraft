@@ -5,7 +5,7 @@ Approval: pending user approval
 
 ## Current State
 
-- Shared equipment catalog with German names and categories.
+- Shared equipment catalog with generic German names and categories, including air fryer, kitchen machine with cooking function, steamer, sous-vide unit and plancha.
 - Recipe equipment requirements with mandatory flags.
 - Equipment selection screen grouping catalog items by category.
 - Mandatory equipment pre-ticked and locked; optional equipment selectable.

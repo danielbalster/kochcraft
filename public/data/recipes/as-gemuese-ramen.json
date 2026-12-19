@@ -1,0 +1,389 @@
+{
+  "id": "as-gemuese-ramen",
+  "title": "Gemüse-Ramen",
+  "description": "Würzige Ramen-Suppe mit Miso-Brühe, Pilzen, Pak Choi und Nudeln. Eine wärmende Mahlzeit, die schnell auf dem Tisch steht.",
+  "images": [
+    "media/recipes/as-gemuese-ramen.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Suppe",
+    "Japanisch",
+    "Nudeln"
+  ],
+  "totalMinutes": 41,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "ramen-nudeln",
+      "name": "Ramen-Nudeln",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Udon-Nudeln"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l"
+    },
+    {
+      "id": "miso",
+      "name": "Miso-Paste",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "pilze",
+      "name": "Shiitake oder Champignons",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Austernpilze"
+      ]
+    },
+    {
+      "id": "pak-choi",
+      "name": "Pak Choi",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "karotte",
+      "name": "Karotte",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "ei",
+      "name": "Eier",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "extra Tofu (vegan)"
+      ]
+    },
+    {
+      "id": "nori",
+      "name": "Nori-Blätter",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Blätter"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 27
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 37,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "ramen-nudeln",
+        "bruehe",
+        "miso",
+        "sojasauce",
+        "ingwer",
+        "knoblauch",
+        "sesamoel",
+        "pilze",
+        "pak-choi",
+        "karotte",
+        "ei",
+        "nori",
+        "fruehlingszwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Ingwer und Knoblauch fein hacken. Pilze in Scheiben, Pak Choi in Streifen, Karotte in dünne Scheiben schneiden. Eier 6 Minuten weich kochen und halbieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "pilze",
+          "form": "Shiitake oder Champignons"
+        },
+        {
+          "id": "pak-choi",
+          "form": "Pak Choi"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "alertText": "Zutaten sind vorbereitet. Jetzt den Topf aufsetzen."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen und Hauptzutat andünsten",
+      "instruction": "Ingwer, Knoblauch und Pilze im Sesamöl 3 Minuten kräftig anbraten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "pilze",
+          "form": "Shiitake oder Champignons"
+        },
+        {
+          "id": "pak-choi",
+          "form": "Pak Choi"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Frischer Ingwer und Knoblauchzehen und Shiitake oder Champignons, Pak Choi und Karotte im Behälter der Küchenmaschine mit Kochfunktion mit Sesamöl bei 120 °C und langsamem Rührwerk 5 Minuten andünsten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+    },
+    {
+      "id": "aufgiessen",
+      "phaseId": "kochen",
+      "title": "Aufgießen und würzen",
+      "instruction": "Brühe und Sojasauce angießen und aufkochen lassen. Pak Choi und Karotte zugeben.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "miso",
+          "form": "Miso-Paste"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        }
+      ],
+      "alertText": "Die Suppe kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "beilage-garen",
+      "phaseId": "kochen",
+      "title": "Beilage garen",
+      "instruction": "Nudeln nach Packungsangabe in Salzwasser garen, abgießen und in Schalen verteilen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "ramen-nudeln",
+          "form": "Ramen-Nudeln"
+        }
+      ],
+      "alertText": "Die Beilage ist gar. Jetzt die Suppe fertigstellen."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Brühe 8 Minuten köcheln lassen. Miso in etwas heißer Brühe auflösen und unterrühren, nicht mehr kochen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 12 Minuten garen.",
+          "durationMinutes": 12,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Heiße Brühe mit Gemüse über die Nudeln gießen. Mit Ei, Frühlingszwiebeln und Nori bestreut servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "nori",
+          "form": "Nori-Blätter"
+        }
+      ],
+      "alertText": "Fertig! Suppe heiß servieren."
+    }
+  ]
+}

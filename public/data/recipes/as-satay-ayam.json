@@ -1,0 +1,328 @@
+{
+  "id": "as-satay-ayam",
+  "title": "Satay Ayam",
+  "description": "Gegrillte Hähnchenspieße mit cremiger Erdnusssauce. Auf der Plancha oder in der Pfanne gelingen sie schnell und saftig.",
+  "images": [
+    "media/recipes/as-satay-ayam.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Indonesisch",
+    "Plancha"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 30,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrust",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Tempeh (vegetarisch)"
+      ]
+    },
+    {
+      "id": "erdnussbutter",
+      "name": "Erdnussbutter",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "kecap-manis",
+      "name": "Kecap Manis",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Sojasauce mit 1 TL braunem Zucker"
+      ]
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sambal",
+      "name": "Sambal Oelek",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 25,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "haehnchen",
+        "erdnussbutter",
+        "kokosmilch",
+        "kecap-manis",
+        "ingwer",
+        "knoblauch",
+        "limette",
+        "sambal",
+        "sojasauce",
+        "oel",
+        "erdnuesse"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    },
+    {
+      "id": "satay-marinieren",
+      "title": "Spieße marinieren",
+      "description": "Hähnchen in Streifen schneiden, auf Spieße stecken und mit Sojasauce, Ingwer und Knoblauch mindestens 30 Minuten marinieren.",
+      "durationMinutes": 30,
+      "ingredientIds": [
+        "haehnchen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Hähnchen in schmale Streifen schneiden und auf Holzspieße stecken (Spieße vorher wässern). Ingwer und Knoblauch fein reiben und mit Sojasauce und 1 EL Öl verrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrust"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Öl in einer Pfanne oder auf der Plancha erhitzen. Spieße bei mittlerer bis hoher Hitze unter Wenden 8–10 Minuten rundherum goldbraun und durchgegart braten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrust"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "erdnussbutter",
+          "form": "Erdnussbutter"
+        },
+        {
+          "id": "kokosmilch",
+          "form": "Kokosmilch"
+        },
+        {
+          "id": "kecap-manis",
+          "form": "Kecap Manis"
+        },
+        {
+          "id": "sambal",
+          "form": "Sambal Oelek"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Hähnchenbrust auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 12,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "airfryer": {
+          "instruction": "Hähnchenbrust im Korb der Heißluftfritteuse bei 190 °C 14 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 14,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Erdnussbutter mit Kokosmilch, Kecap Manis, Sambal, etwas Limettensaft und 2 EL Wasser zur glatten Sauce verrühren. Spieße mit der Sauce und Erdnüssen bestreut servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

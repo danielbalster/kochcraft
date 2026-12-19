@@ -1,0 +1,49 @@
+# Decisions: Recipe Content
+
+## D-001: Category tags as the catalog category source
+
+Status: Accepted
+
+Decision: Represent categories as the first entry of recipe tags and map them in `src/lib/recipes.ts` to filterable category sections on the home screen.
+
+Consequences: Existing recipe schema and editor stay unchanged; categories are searchable and visible on cards.
+
+## D-002: Balanced diet mix per cuisine
+
+Status: Accepted
+
+Decision: Each cuisine category contains about 20 recipes with roughly 15 vegetarian recipes and 5 fish or meat recipes; fish and meat ingredients carry replacement alternatives.
+
+Consequences: Every category offers diverse everyday cooking while staying accessible for vegetarian diets.
+
+## D-003: Dedicated bread baking section with compiler
+
+Status: Accepted
+
+Decision: Add `Brot backen` as its own category section with varied breads and a `Hefebrot Grundrezept` compiler covering flour, leavening, additions and shape.
+
+Consequences: Bread baking has a clear entry point and benefits from the existing Food Compiler flow.
+
+## D-004: Extend Food Compiler content instead of adding new compilers for every cuisine
+
+Status: Accepted
+
+Decision: Enrich the existing Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote and Sushi compilers with dishes and ingredients from the new content, and add one bread compiler.
+
+Consequences: Users find cuisine-specific choices directly in the established configurators; every new option compiles through the existing validation path.
+
+## D-005: Generic appliance names and broader technique coverage
+
+Status: Accepted
+
+Decision: Replace brand names with generic equipment names such as Küchenmaschine mit Kochfunktion and add generic steamer, sous-vide and plancha entries. Offer them as optional equipment with step variants.
+
+Consequences: Content stays vendor-neutral; users with these devices get adapted instructions without forcing the equipment on others.
+
+## D-006: Pizza dough as explicit steps
+
+Status: Accepted
+
+Decision: The Pizza recipe explains yeast activation, kneading, rising, shaping, topping and baking in ordered steps with optional kitchen-machine and air-fryer variants.
+
+Consequences: The base recipe is complete for users and teaches the technique the compiler relies on.

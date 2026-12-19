@@ -1,0 +1,309 @@
+{
+  "id": "uk-beef-wellington",
+  "title": "Beef Wellington",
+  "description": "Rinderfilet in Pilz-Duxelles und Blätterteig. Ein festlicher Klassiker, der sich gut vorbereiten lässt.",
+  "images": [
+    "media/recipes/uk-beef-wellington.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Ofen",
+    "Festlich"
+  ],
+  "totalMinutes": 63,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rinderfilet",
+      "name": "Rinderfilet",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Seitanbraten (vegan)",
+        "Pilzbraten (vegetarisch)"
+      ]
+    },
+    {
+      "id": "pilze",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "schinken",
+      "name": "Schinken",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Scheiben",
+      "alternatives": [
+        "Räuchertofu (vegan)"
+      ]
+    },
+    {
+      "id": "senf",
+      "name": "Dijon-Senf",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige"
+    },
+    {
+      "id": "blätterteig",
+      "name": "Blätterteig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Rolle (275 g)",
+      "alternatives": [
+        "veganer Blätterteig"
+      ]
+    },
+    {
+      "id": "eigelb",
+      "name": "Eigelb",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Pflanzendrink zum Bestreichen (vegan)"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 58,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "rinderfilet",
+        "pilze",
+        "schinken",
+        "senf",
+        "thymian",
+        "blätterteig",
+        "eigelb",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "pfanne"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Rinderfilet salzen, pfeffern und in Öl rundherum kräftig anbraten. Herausnehmen, abkühlen lassen und mit Senf bestreichen. Pilze und Thymian fein hacken und in der Pfanne braten, bis die Flüssigkeit verdampft ist. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schinken",
+          "form": "Schinken"
+        },
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        },
+        {
+          "id": "rinderfilet",
+          "form": "Rinderfilet"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Schinken auf Frischhaltefolie auslegen, Pilzmasse darauf verstreichen und das Filet darauf legen. Fest einrollen und 20 Minuten kühlen. Dann in den Blätterteig einwickeln, mit Eigelb bestreichen und auf das Backblech legen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "rinderfilet",
+          "form": "Rinderfilet"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "schinken",
+          "form": "Schinken"
+        },
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Schinken und Thymian und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Im vorgeheizten Backofen bei 200 °C Ober-/Unterhitze 30–35 Minuten goldbraun backen, bis der Blätterteig knusprig ist.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Wellington 10 Minuten ruhen lassen, in Scheiben schneiden und servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "senf",
+          "form": "Dijon-Senf"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "blätterteig",
+          "form": "Blätterteig"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

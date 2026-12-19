@@ -1,0 +1,294 @@
+{
+  "id": "brot-kartoffelbrot",
+  "title": "Kartoffelbrot",
+  "description": "Saftiges Kartoffelbrot mit weicher Krume. Die Kartoffeln halten das Brot lange frisch.",
+  "images": [
+    "media/recipes/brot-kartoffelbrot.svg"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Brot backen",
+    "Vegetarisch",
+    "Backen",
+    "Hefeteig",
+    "Kartoffel"
+  ],
+  "totalMinutes": 130,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Weizenmehl Type 550",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Gekochte Kartoffeln",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Süßkartoffeln"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g",
+      "alternatives": [
+        "0,5 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "rosmarin",
+      "name": "Rosmarin",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Zweige"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig",
+      "startMinute": 0,
+      "durationMinutes": 75
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 75,
+      "durationMinutes": 10
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 85,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 120,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "kartoffeln",
+        "wasser",
+        "hefe",
+        "salz",
+        "oel",
+        "rosmarin"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Teig ansetzen und kneten",
+      "instruction": "Kartoffeln durch eine Kartoffelpresse drücken oder fein zerdrücken. Mit Mehl, lauwarmem Wasser, Hefe, Salz, Olivenöl und gehacktem Rosmarin zu einem glatten Teig verkneten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Gekochte Kartoffeln"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Weizenmehl Type 550 und Gekochte Kartoffeln, Lauwarmes Wasser, Frische Hefe und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Stufe zu einem glatten, geschmeidigen Teig kneten.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ist geschmeidig. Jetzt gehen lassen."
+    },
+    {
+      "id": "gehen",
+      "phaseId": "teig",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt 60 Minuten gehen lassen, bis er sich sichtbar vergrößert hat.",
+      "durationMinutes": 60,
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Gekochte Kartoffeln"
+        }
+      ],
+      "alertText": "Der Teig ist gegangen. Jetzt formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Teig formen",
+      "instruction": "Teig zu einem runden Laib formen, auf das Backblech legen und leicht bemehlen. Abgedeckt 15 Minuten ruhen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl Type 550"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Gekochte Kartoffeln"
+        }
+      ],
+      "alertText": "Der Teigling ist geformt. Jetzt in den Ofen schieben."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Brot backen",
+      "instruction": "Kartoffelbrot im vorgeheizten Backofen bei 220 °C Ober-/Unterhitze 30–35 Minuten goldbraun backen.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "220 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Den Teigling in den Korb der Heißluftfritteuse legen und bei 190 °C 28 Minuten backen, bis die Kruste goldbraun ist.",
+          "durationMinutes": 28,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Das Brot ist fertig gebacken. Aus dem Ofen nehmen und auskühlen lassen."
+    },
+    {
+      "id": "auskuehlen",
+      "phaseId": "fertig",
+      "title": "Auskühlen und servieren",
+      "instruction": "Brot auf einem Gitter auskühlen lassen und in Scheiben schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "alertText": "Fertig! Frisches Brot servieren."
+    }
+  ]
+}

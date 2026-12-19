@@ -1,88 +1,304 @@
 {
   "id": "pizza",
   "title": "Pizza",
-  "description": "Pizza wie beim Italiener: ein luftiger Teig, eine schlanke Sauce und Käse nach Wahl. Stelle deine Pizza aus typischen Zutaten zusammen – das Grundrezept erklärt Technik und Timing, damit der Boden immer knusprig wird.",
-  "images": ["media/recipes/pizza.svg"],
+  "description": "Pizza wie beim Italiener: ein luftiger Teig aus Mehl, Wasser, Hefe und Olivenöl, eine schlanke Sauce und Käse nach Wahl. Das Grundrezept zeigt Schritt für Schritt, wie du den Teig knetest, gehen lässt, formst und knusprig backst.",
+  "images": [
+    "media/recipes/pizza.svg"
+  ],
   "servings": 2,
-  "seasons": ["all"],
-  "tags": ["Hauptgericht", "Vegetarisch", "Food Compiler", "Pizza"],
-  "totalMinutes": 45,
-  "leadTimeMinutes": 60,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Food Compiler",
+    "Pizza"
+  ],
+  "totalMinutes": 108,
+  "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
-    { "id": "teig-mehl", "name": "Weizenmehl Type 00", "amount": 500, "unit": "g", "mandatory": true, "alternatives": ["Weizenmehl Type 550"] },
-    { "id": "teig-wasser", "name": "Lauwarmes Wasser", "amount": 325, "unit": "ml", "mandatory": true },
-    { "id": "teig-hefe", "name": "Frische Hefe", "amount": 7, "unit": "g", "mandatory": true, "alternatives": ["1 Päckchen Trockenhefe"] },
-    { "id": "teig-salz", "name": "Salz", "amount": 10, "unit": "g", "mandatory": true },
-    { "id": "teig-oel", "name": "Olivenöl", "amount": 2, "unit": "EL", "mandatory": true }
+    {
+      "id": "teig-mehl",
+      "name": "Weizenmehl Type 00",
+      "amount": 500,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Weizenmehl Type 550"
+      ],
+      "note": "plus etwas Mehl zum Bestäuben"
+    },
+    {
+      "id": "teig-wasser",
+      "name": "Lauwarmes Wasser",
+      "amount": 325,
+      "unit": "ml",
+      "mandatory": true,
+      "note": "lauwarm, nicht heiß",
+      "alternatives": [
+        "Milch (für einen weicheren Teig)"
+      ]
+    },
+    {
+      "id": "teig-hefe",
+      "name": "Frische Hefe",
+      "amount": 7,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "1 Päckchen Trockenhefe"
+      ],
+      "note": "kann durch 1 Päckchen Trockenhefe ersetzt werden"
+    },
+    {
+      "id": "teig-salz",
+      "name": "Salz",
+      "amount": 10,
+      "unit": "g",
+      "mandatory": true
+    },
+    {
+      "id": "teig-oel",
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true
+    }
   ],
   "equipment": [
-    { "id": "waage", "mandatory": true },
-    { "id": "messer", "mandatory": true },
-    { "id": "schneidebrett", "mandatory": true },
-    { "id": "backofen", "mandatory": true },
-    { "id": "backblech", "mandatory": true },
-    { "id": "pfanne", "mandatory": false },
-    { "id": "herd", "mandatory": false },
-    { "id": "sieb", "mandatory": false }
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": false
+    },
+    {
+      "id": "herd",
+      "mandatory": false
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    }
   ],
   "phases": [
-    { "id": "teig", "name": "Teig formen", "startMinute": 0, "durationMinutes": 20 },
-    { "id": "belegen", "name": "Belegen", "startMinute": 20, "durationMinutes": 10 },
-    { "id": "backen", "name": "Backen", "startMinute": 30, "durationMinutes": 15 }
+    {
+      "id": "teig",
+      "name": "Teig zubereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "gehen",
+      "name": "Teig gehen lassen",
+      "startMinute": 15,
+      "durationMinutes": 60
+    },
+    {
+      "id": "formen",
+      "name": "Formen und belegen",
+      "startMinute": 75,
+      "durationMinutes": 18
+    },
+    {
+      "id": "backen",
+      "name": "Backen und servieren",
+      "startMinute": 93,
+      "durationMinutes": 15
+    }
   ],
   "preparation": [
     {
-      "id": "teig-gehen",
-      "title": "Teig gehen lassen",
-      "description": "Alle Teigzutaten zu einem glatten Teig verkneten und abgedeckt mindestens 60 Minuten bei Zimmertemperatur gehen lassen. Der Teig soll sich sichtbar vergrößern.",
-      "durationMinutes": 60,
-      "ingredientIds": ["teig-mehl", "teig-wasser", "teig-hefe", "teig-salz", "teig-oel"],
-      "equipmentIds": ["waage", "schneidebrett"]
+      "id": "teigzutaten-bereitstellen",
+      "title": "Teigzutaten abwiegen",
+      "description": "Mehl, Wasser, Hefe, Salz und Olivenöl abwiegen und bereitstellen. Das Wasser sollte lauwarm sein, damit die Hefe aktiv wird.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "teig-mehl",
+        "teig-wasser",
+        "teig-hefe",
+        "teig-salz",
+        "teig-oel"
+      ],
+      "equipmentIds": [
+        "waage",
+        "messbecher"
+      ]
     },
     {
       "id": "ofen-vorheizen",
-      "title": "Ofen vorheizen",
-      "description": "Backofen mit Backblech auf höchster Stufe (250 °C Ober-/Unterhitze) vorheizen. Das Blech soll richtig heiß sein, bevor die Pizza darauf kommt.",
+      "title": "Ofen und Backblech vorheizen",
+      "description": "Backofen mit Backblech auf höchster Stufe (250 °C Ober-/Unterhitze) vorheizen. Das Blech soll richtig heiß sein, bevor die Pizza daraufkommt.",
       "durationMinutes": 10,
-      "equipmentIds": ["backofen", "backblech"]
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ]
     }
   ],
   "steps": [
     {
-      "id": "teig-ausrollen",
+      "id": "teig-hefe",
       "phaseId": "teig",
-      "title": "Teig ausrollen",
-      "instruction": "Den gegangenen Teig auf bemehlter Fläche zu zwei runden Pizzen ausrollen. Den Rand etwa 1 cm breiter und etwas dicker lassen, damit er knusprig aufgeht.",
-      "durationMinutes": 10,
-      "equipmentIds": ["schneidebrett", "waage"],
+      "title": "Hefe im Wasser auflösen",
+      "instruction": "Frische Hefe in den lauwarmen 325 ml Wasser zerbröseln und mit einer Gabel einrühren. 5 Minuten stehen lassen, bis die Flüssigkeit leicht schaumig wird. Bei Trockenhefe diese direkt mit dem Mehl mischen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "teig-hefe",
+          "form": "zerbröselt"
+        },
+        {
+          "id": "teig-wasser",
+          "form": "325 ml, lauwarm"
+        }
+      ],
+      "alertText": "Die Hefe ist aktiv. Jetzt Mehl, Salz und Öl zugeben."
+    },
+    {
+      "id": "teig-kneten",
+      "phaseId": "teig",
+      "title": "Teig kneten",
+      "instruction": "Mehl, Salz und Olivenöl zur Hefemischung geben und alles zu einem glatten Teig verkneten. Auf bemehlter Fläche 8–10 Minuten kräftig kneten, bis der Teig geschmeidig und elastisch ist und sich leicht vom Rand löst. Bei Bedarf einen Esslöffel Wasser oder Mehl ergänzen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "schneidebrett",
+        "waage"
+      ],
       "equipmentState": "Arbeitsfläche bemehlt",
       "ingredients": [
-        { "id": "teig-mehl", "form": "zum Bestäuben" },
-        { "id": "teig-oel", "form": "dünn auf den Rand" }
+        {
+          "id": "teig-mehl",
+          "form": "zum Kneten, plus etwas zum Bestäuben"
+        },
+        {
+          "id": "teig-salz",
+          "form": "10 g"
+        },
+        {
+          "id": "teig-oel",
+          "form": "2 EL"
+        }
       ],
-      "alertText": "Teig ist ausgerollt. Jetzt Sauce und Käse verteilen."
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alle Teigzutaten in den Behälter der Küchenmaschine mit Kochfunktion geben und 8 Minuten auf mittlerer Knetstufe zu einem glatten, geschmeidigen Teig kneten.",
+          "durationMinutes": 8,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ist glatt geknetet. Jetzt abgedeckt gehen lassen."
+    },
+    {
+      "id": "teig-gehen",
+      "phaseId": "gehen",
+      "title": "Teig gehen lassen",
+      "instruction": "Den Teig zu einer Kugel formen, dünn mit Olivenöl einreiben, abdecken und bei Zimmertemperatur mindestens 60 Minuten gehen lassen, bis sich das Volumen deutlich vergrößert hat. In dieser Zeit den Ofen vorheizen.",
+      "durationMinutes": 60,
+      "backgroundTimer": {
+        "label": "Pizzateig gehen lassen",
+        "minutes": 60,
+        "alertText": "Der Teig ist aufgegangen. Jetzt ausrollen, belegen und backen."
+      },
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "teig-oel",
+          "form": "dünn für die Teigkugel"
+        }
+      ],
+      "nextHint": "Ofen auf 250 °C vorheizen und das Backblech mit erhitzen.",
+      "alertText": "Der Teig ist aufgegangen. Jetzt ausrollen und belegen."
+    },
+    {
+      "id": "teig-ausrollen",
+      "phaseId": "formen",
+      "title": "Teig ausrollen",
+      "instruction": "Den gegangenen Teig auf bemehlter Fläche vorsichtig zu zwei runden Pizzen ausrollen. Den Rand etwa 1 cm breiter und etwas dicker lassen, damit er knusprig aufgeht. Den Teig nicht zu fest drücken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schneidebrett",
+        "waage"
+      ],
+      "equipmentState": "Arbeitsfläche bemehlt",
+      "ingredients": [
+        {
+          "id": "teig-mehl",
+          "form": "zum Bestäuben"
+        },
+        {
+          "id": "teig-oel",
+          "form": "dünn auf den Rand"
+        }
+      ],
+      "alertText": "Der Teig ist ausgerollt. Jetzt Sauce und Käse verteilen."
     },
     {
       "id": "sauce-verteilen",
-      "phaseId": "belegen",
+      "phaseId": "formen",
       "title": "Sauce und Käse verteilen",
       "instruction": "Die Sauce dünn auf den Teigböden verstreichen und dabei den Rand frei lassen. Den Käse gleichmäßig darüber verteilen.",
       "durationMinutes": 4,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "ingredients": [
-        { "id": "sauce", "form": "dünn verstreichen" },
-        { "id": "kaese", "form": "zerkleinert oder gerieben" }
+        {
+          "id": "sauce",
+          "form": "dünn verstreichen"
+        },
+        {
+          "id": "kaese",
+          "form": "zerkleinert oder gerieben"
+        }
       ],
       "alertText": "Sauce und Käse sind verteilt. Jetzt die Toppings auflegen."
     },
     {
       "id": "belegen",
-      "phaseId": "belegen",
+      "phaseId": "formen",
       "title": "Toppings auflegen",
       "instruction": "Die gewählten Toppings locker auf dem Käse verteilen. Sparsam belegen – zu viele Zutaten machen den Boden weich.",
       "durationMinutes": 4,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "nextHint": "Pizza zügig in den heißen Ofen schieben."
     },
     {
@@ -91,8 +307,18 @@
       "title": "Pizza knusprig backen",
       "instruction": "Die Pizza auf dem heißen Blech bei 250 °C Ober-/Unterhitze etwa 12 Minuten backen, bis der Rand goldbraun ist und der Käse blubbert.",
       "durationMinutes": 12,
-      "equipmentIds": ["backofen", "backblech"],
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
       "equipmentState": "250 °C Ober-/Unterhitze, heiße Unterlage",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Pizza passend zuschneiden und im Korb der Heißluftfritteuse bei 200 °C 8–10 Minuten backen, bis der Rand goldbraun ist und der Käse blubbert.",
+          "durationMinutes": 9,
+          "equipmentState": "Heißluftfritteuse: 200 °C"
+        }
+      },
       "alertText": "Pizza ist fertig gebacken. Ofen ausschalten und kurz ruhen lassen."
     },
     {
@@ -101,22 +327,192 @@
       "title": "Schneiden und servieren",
       "instruction": "Pizza kurz ruhen lassen, in Stücke schneiden und mit den gewählten Extras servieren.",
       "durationMinutes": 3,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "alertText": "Fertig! Pizza heiß servieren."
     }
   ],
   "compiler": {
     "guidance": [
-      { "id": "pizza-teig", "title": "Der Teig ist das Fundament", "text": "Ein weicher, gut gegangener Teig trägt alle Toppings. Dünn ausrollen und den Rand etwas dicker lassen – so entsteht die typische Kante." },
-      { "id": "pizza-sauce", "title": "Sauce sparsam verwenden", "text": "Zu viel Sauce weicht den Boden auf. Ein dünner Film reicht für Geschmack und Knusprigkeit.", "slotId": "sauce" },
-      { "id": "pizza-hitze", "title": "Heißer Ofen macht den Unterschied", "text": "Backe bei höchster Temperatur auf einer vorgeheizten Unterlage. Der Rand wird knusprig, bevor der Käse zu dunkel wird." },
-      { "id": "pizza-belag", "title": "Weniger ist mehr", "text": "Zwei bis drei Toppings reichen. Feuchte Zutaten wie Pilze vorher anbraten und gut abtropfen lassen.", "slotId": "toppings" }
+      {
+        "id": "pizza-teig",
+        "title": "Der Teig ist das Fundament",
+        "text": "Ein weicher, gut gegangener Teig trägt alle Toppings. Dünn ausrollen und den Rand etwas dicker lassen – so entsteht die typische Kante."
+      },
+      {
+        "id": "pizza-sauce",
+        "title": "Sauce sparsam verwenden",
+        "text": "Zu viel Sauce weicht den Boden auf. Ein dünner Film reicht für Geschmack und Knusprigkeit.",
+        "slotId": "sauce"
+      },
+      {
+        "id": "pizza-hitze",
+        "title": "Heißer Ofen macht den Unterschied",
+        "text": "Backe bei höchster Temperatur auf einer vorgeheizten Unterlage. Der Rand wird knusprig, bevor der Käse zu dunkel wird."
+      },
+      {
+        "id": "pizza-belag",
+        "title": "Weniger ist mehr",
+        "text": "Zwei bis drei Toppings reichen. Feuchte Zutaten wie Pilze vorher anbraten und gut abtropfen lassen.",
+        "slotId": "toppings"
+      }
     ],
     "presets": [
-      { "id": "pizza-margherita", "name": "Pizza Margherita", "description": "Der Klassiker mit Tomatensauce und Mozzarella.", "selection": { "sauce": ["tomate"], "cheese": ["mozzarella"], "toppings": [], "extras": ["basilikum"] } },
-      { "id": "pizza-salami", "name": "Pizza Salami", "description": "Tomatensauce, Mozzarella und Salami.", "selection": { "sauce": ["tomate"], "cheese": ["mozzarella"], "toppings": ["salami"], "extras": [] } },
-      { "id": "pizza-funghi", "name": "Pizza Funghi", "description": "Mit vorher angebratenen Champignons.", "selection": { "sauce": ["tomate"], "cheese": ["mozzarella"], "toppings": ["pilze"], "extras": [] } },
-      { "id": "pizza-verdure", "name": "Pizza Verdure", "description": "Bunte Gemüsepizza mit Rucola obendrauf.", "selection": { "sauce": ["tomate"], "cheese": ["mozzarella"], "toppings": ["paprika", "zwiebel", "oliven"], "extras": ["rucola"] } }
+      {
+        "id": "pizza-margherita",
+        "name": "Pizza Margherita",
+        "description": "Der Klassiker mit Tomatensauce und Mozzarella.",
+        "selection": {
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "mozzarella"
+          ],
+          "toppings": [],
+          "extras": [
+            "basilikum"
+          ]
+        }
+      },
+      {
+        "id": "pizza-salami",
+        "name": "Pizza Salami",
+        "description": "Tomatensauce, Mozzarella und Salami.",
+        "selection": {
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "mozzarella"
+          ],
+          "toppings": [
+            "salami"
+          ],
+          "extras": []
+        }
+      },
+      {
+        "id": "pizza-funghi",
+        "name": "Pizza Funghi",
+        "description": "Mit vorher angebratenen Champignons.",
+        "selection": {
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "mozzarella"
+          ],
+          "toppings": [
+            "pilze"
+          ],
+          "extras": []
+        }
+      },
+      {
+        "id": "pizza-verdure",
+        "name": "Pizza Verdure",
+        "description": "Bunte Gemüsepizza mit Rucola obendrauf.",
+        "selection": {
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "mozzarella"
+          ],
+          "toppings": [
+            "paprika",
+            "zwiebel",
+            "oliven"
+          ],
+          "extras": [
+            "rucola"
+          ]
+        }
+      },
+      {
+        "id": "pizza-quattro-formaggi",
+        "name": "Pizza Quattro Formaggi",
+        "description": "Vier Käsesorten auf Tomatensauce.",
+        "selection": {
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "vier-kaese"
+          ],
+          "toppings": [],
+          "extras": [
+            "parmesan"
+          ]
+        }
+      },
+      {
+        "id": "pizza-tonno",
+        "name": "Pizza Tonno",
+        "description": "Mit Thunfisch, Zwiebeln und Oliven.",
+        "selection": {
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "mozzarella"
+          ],
+          "toppings": [
+            "thunfisch",
+            "zwiebel",
+            "oliven"
+          ],
+          "extras": [
+            "chili-oel"
+          ]
+        }
+      },
+      {
+        "id": "pizza-vegetariana",
+        "name": "Pizza Vegetariana",
+        "description": "Buntes Gemüse mit Rucola obendrauf.",
+        "selection": {
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "mozzarella"
+          ],
+          "toppings": [
+            "paprika",
+            "zucchini",
+            "pilze",
+            "zwiebel"
+          ],
+          "extras": [
+            "rucola"
+          ]
+        }
+      },
+      {
+        "id": "pizza-vegan",
+        "name": "Pizza Vegan",
+        "description": "Tomatensauce, pflanzlicher Reibekäse, Spinat und Brokkoli.",
+        "selection": {
+          "sauce": [
+            "tomate"
+          ],
+          "cheese": [
+            "vegan"
+          ],
+          "toppings": [
+            "spinat",
+            "paprika",
+            "brokkoli"
+          ],
+          "extras": [
+            "chili-oel"
+          ]
+        }
+      }
     ],
     "slots": [
       {
@@ -125,15 +521,29 @@
         "description": "Die Basis auf dem Teig – dünn verstreichen.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["tomate"],
+        "defaultOptionIds": [
+          "tomate"
+        ],
         "options": [
           {
             "id": "tomate",
             "name": "Tomatensauce",
             "description": "Passierte Tomaten mit Oregano – der Klassiker.",
             "ingredients": [
-              { "id": "sauce", "name": "Passierte Tomaten", "amount": 200, "unit": "ml", "mandatory": true },
-              { "id": "oregano", "name": "Getrockneter Oregano", "amount": 1, "unit": "TL", "mandatory": false }
+              {
+                "id": "sauce",
+                "name": "Passierte Tomaten",
+                "amount": 200,
+                "unit": "ml",
+                "mandatory": true
+              },
+              {
+                "id": "oregano",
+                "name": "Getrockneter Oregano",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": false
+              }
             ]
           },
           {
@@ -141,9 +551,27 @@
             "name": "Weiße Sauce",
             "description": "Cremige Crème fraîche mit Knoblauch und Zitrone.",
             "ingredients": [
-              { "id": "sauce", "name": "Crème fraîche", "amount": 200, "unit": "g", "mandatory": true },
-              { "id": "knoblauch", "name": "Knoblauchzehe", "amount": 1, "unit": "Stk.", "mandatory": true },
-              { "id": "sauce-zitrone", "name": "Zitronensaft", "amount": 1, "unit": "EL", "mandatory": false }
+              {
+                "id": "sauce",
+                "name": "Crème fraîche",
+                "amount": 200,
+                "unit": "g",
+                "mandatory": true
+              },
+              {
+                "id": "knoblauch",
+                "name": "Knoblauchzehe",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true
+              },
+              {
+                "id": "sauce-zitrone",
+                "name": "Zitronensaft",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": false
+              }
             ],
             "tip": "Passt besonders gut zu Spinat und Pilzen."
           },
@@ -152,8 +580,20 @@
             "name": "Grünes Pesto",
             "description": "Kräftiges Basilikumpesto statt Tomatensauce.",
             "ingredients": [
-              { "id": "sauce", "name": "Grünes Pesto", "amount": 150, "unit": "g", "mandatory": true },
-              { "id": "pinienkerne", "name": "Pinienkerne", "amount": 2, "unit": "EL", "mandatory": false }
+              {
+                "id": "sauce",
+                "name": "Grünes Pesto",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true
+              },
+              {
+                "id": "pinienkerne",
+                "name": "Pinienkerne",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": false
+              }
             ],
             "tip": "Pesto nur dünn verteilen, damit der Boden knusprig bleibt."
           }
@@ -165,33 +605,81 @@
         "description": "Der Käse schmilzt und verbindet die Toppings.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["mozzarella"],
+        "defaultOptionIds": [
+          "mozzarella"
+        ],
         "options": [
           {
             "id": "mozzarella",
             "name": "Mozzarella",
             "description": "Milder Standardkäse, der schön schmilzt.",
-            "ingredients": [{ "id": "kaese", "name": "Mozzarella", "amount": 200, "unit": "g", "mandatory": true }]
+            "ingredients": [
+              {
+                "id": "kaese",
+                "name": "Mozzarella",
+                "amount": 200,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
           },
           {
             "id": "bufula",
             "name": "Büffelmozzarella",
             "description": "Cremiger und etwas würziger.",
-            "ingredients": [{ "id": "kaese", "name": "Büffelmozzarella", "amount": 250, "unit": "g", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "kaese",
+                "name": "Büffelmozzarella",
+                "amount": 250,
+                "unit": "g",
+                "mandatory": true
+              }
+            ],
             "tip": "Vor dem Verteilen gut abtropfen lassen."
           },
           {
             "id": "vegan",
             "name": "Pflanzlicher Reibekäse",
             "description": "Vegane Alternative, die ebenfalls schmilzt.",
-            "ingredients": [{ "id": "kaese", "name": "Pflanzlicher Reibekäse", "amount": 180, "unit": "g", "mandatory": true }]
+            "ingredients": [
+              {
+                "id": "kaese",
+                "name": "Pflanzlicher Reibekäse",
+                "amount": 180,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
           },
           {
             "id": "feta",
             "name": "Feta",
             "description": "Würziger, salziger Käse für kräftige Pizzen.",
-            "ingredients": [{ "id": "kaese", "name": "Feta", "amount": 200, "unit": "g", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "kaese",
+                "name": "Feta",
+                "amount": 200,
+                "unit": "g",
+                "mandatory": true
+              }
+            ],
             "tip": "Feta nur grob zerbröseln und erst nach der Hälfte der Backzeit ergänzen."
+          },
+          {
+            "id": "vier-kaese",
+            "name": "Vier-Käse-Mischung",
+            "description": "Mozzarella, Gorgonzola, Fontina und Parmesan – kräftig und cremig.",
+            "ingredients": [
+              {
+                "id": "kaese",
+                "name": "Vier-Käse-Mischung",
+                "mandatory": true,
+                "amount": 220,
+                "unit": "g"
+              }
+            ]
           }
         ]
       },
@@ -207,28 +695,64 @@
             "id": "salami",
             "name": "Salami",
             "description": "Herzhafte Salamischeiben.",
-            "ingredients": [{ "id": "salami", "name": "Salami", "amount": 100, "unit": "g", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "salami",
+                "name": "Salami",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": false,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Champignons (vegetarisch)"
+                ]
+              }
+            ]
           },
           {
             "id": "pilze",
             "name": "Champignons",
             "description": "In Scheiben geschnitten und vorher angebraten.",
-            "ingredients": [{ "id": "pilze", "name": "Champignons", "amount": 150, "unit": "g", "mandatory": false }],
+            "ingredients": [
+              {
+                "id": "pilze",
+                "name": "Champignons",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": false
+              }
+            ],
             "equipment": [
-              { "id": "pfanne", "mandatory": true },
-              { "id": "herd", "mandatory": true }
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
             ],
             "steps": [
               {
                 "id": "pilze-braten",
                 "afterStepId": "teig-ausrollen",
-                "phaseId": "belegen",
+                "phaseId": "formen",
                 "title": "Pilze anbraten",
                 "instruction": "Champignons in Scheiben schneiden und in einer trockenen Pfanne kräftig anbraten, bis sie ihr Wasser verlieren. Kurz beiseitestellen.",
                 "durationMinutes": 5,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Hohe Hitze, Pfanne ohne Fett",
-                "ingredients": [{ "id": "pilze", "form": "in Scheiben geschnitten" }]
+                "ingredients": [
+                  {
+                    "id": "pilze",
+                    "form": "in Scheiben geschnitten"
+                  }
+                ]
               }
             ],
             "tip": "Angebratene Pilze machen die Pizza nicht wässrig."
@@ -237,31 +761,155 @@
             "id": "paprika",
             "name": "Paprika",
             "description": "Süße Paprikastreifen.",
-            "ingredients": [{ "id": "paprika", "name": "Paprika", "amount": 1, "unit": "Stk.", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "paprika",
+                "name": "Paprika",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
           },
           {
             "id": "spinat",
             "name": "Babyspinat",
             "description": "Junger Spinat, der im Ofen zusammenfällt.",
-            "ingredients": [{ "id": "spinat", "name": "Babyspinat", "amount": 100, "unit": "g", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "spinat",
+                "name": "Babyspinat",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
           },
           {
             "id": "schinken",
             "name": "Kochschinken",
             "description": "Milder Schinken in Streifen.",
-            "ingredients": [{ "id": "schinken", "name": "Kochschinken", "amount": 100, "unit": "g", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "schinken",
+                "name": "Kochschinken",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": false,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Champignons (vegetarisch)"
+                ]
+              }
+            ]
           },
           {
             "id": "oliven",
             "name": "Oliven",
             "description": "Entsteinte Oliven, halbiert.",
-            "ingredients": [{ "id": "oliven", "name": "Oliven", "amount": 60, "unit": "g", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "oliven",
+                "name": "Oliven",
+                "amount": 60,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
           },
           {
             "id": "zwiebel",
             "name": "Rote Zwiebel",
             "description": "In feine Ringe geschnitten.",
-            "ingredients": [{ "id": "zwiebel", "name": "Rote Zwiebel", "amount": 1, "unit": "Stk.", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "zwiebel",
+                "name": "Rote Zwiebel",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "artischocken",
+            "name": "Artischockenherzen",
+            "description": "Halbiert und gut abgetropft.",
+            "ingredients": [
+              {
+                "id": "artischocken",
+                "name": "Artischockenherzen",
+                "mandatory": false,
+                "amount": 100,
+                "unit": "g",
+                "alternatives": [
+                  "Zucchini (vegetarisch)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "zucchini",
+            "name": "Zucchini",
+            "description": "In dünne Scheiben geschnitten.",
+            "ingredients": [
+              {
+                "id": "zucchini",
+                "name": "Zucchini",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Stk."
+              }
+            ]
+          },
+          {
+            "id": "brokkoli",
+            "name": "Brokkoli",
+            "description": "In kleine Röschen geteilt und kurz vorgegart.",
+            "ingredients": [
+              {
+                "id": "brokkoli",
+                "name": "Brokkoli",
+                "mandatory": false,
+                "amount": 150,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "thunfisch",
+            "name": "Thunfisch",
+            "description": "Thunfisch aus der Dose, gut abgetropft.",
+            "ingredients": [
+              {
+                "id": "thunfisch",
+                "name": "Thunfisch (Dose)",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Dose (150 g)",
+                "alternatives": [
+                  "Kichererbsen (vegetarisch)",
+                  "Herzhaftes Pilztopping (vegan)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tofu",
+            "name": "Räuchertofu",
+            "description": "In Würfel geschnitten und kurz angebraten.",
+            "ingredients": [
+              {
+                "id": "tofu",
+                "name": "Räuchertofu",
+                "mandatory": false,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Halloumi (vegetarisch)"
+                ]
+              }
+            ]
           }
         ]
       },
@@ -277,13 +925,29 @@
             "id": "basilikum",
             "name": "Basilikum",
             "description": "Frische Blätter obendrauf.",
-            "ingredients": [{ "id": "basilikum", "name": "Frisches Basilikum", "amount": 0.5, "unit": "Bund", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "basilikum",
+                "name": "Frisches Basilikum",
+                "amount": 0.5,
+                "unit": "Bund",
+                "mandatory": false
+              }
+            ]
           },
           {
             "id": "rucola",
             "name": "Rucola",
             "description": "Wird erst nach dem Backen aufgelegt.",
-            "ingredients": [{ "id": "rucola", "name": "Rucola", "amount": 50, "unit": "g", "mandatory": false }],
+            "ingredients": [
+              {
+                "id": "rucola",
+                "name": "Rucola",
+                "amount": 50,
+                "unit": "g",
+                "mandatory": false
+              }
+            ],
             "steps": [
               {
                 "id": "rucola-finale",
@@ -292,8 +956,15 @@
                 "title": "Rucola ergänzen",
                 "instruction": "Rucola waschen, trocken schleudern und nach dem Backen auf der heißen Pizza verteilen.",
                 "durationMinutes": 2,
-                "equipmentIds": ["sieb"],
-                "ingredients": [{ "id": "rucola", "form": "gewaschen und trocken" }]
+                "equipmentIds": [
+                  "sieb"
+                ],
+                "ingredients": [
+                  {
+                    "id": "rucola",
+                    "form": "gewaschen und trocken"
+                  }
+                ]
               }
             ]
           },
@@ -301,13 +972,29 @@
             "id": "chili-oel",
             "name": "Chili-Öl",
             "description": "Ein Esslöffel zum Beträufeln.",
-            "ingredients": [{ "id": "chili-oel", "name": "Chili-Öl", "amount": 1, "unit": "EL", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "chili-oel",
+                "name": "Chili-Öl",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": false
+              }
+            ]
           },
           {
             "id": "parmesan",
             "name": "Parmesan",
             "description": "Frisch gerieben über der fertigen Pizza.",
-            "ingredients": [{ "id": "parmesan", "name": "Parmesan", "amount": 40, "unit": "g", "mandatory": false }]
+            "ingredients": [
+              {
+                "id": "parmesan",
+                "name": "Parmesan",
+                "amount": 40,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
           }
         ]
       }

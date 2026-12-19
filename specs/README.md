@@ -28,7 +28,8 @@ A feature is final only after explicit user approval. Completed implementation i
 | Feature | Status | Approval | Summary |
 | --- | --- | --- | --- |
 | [app-shell](app-shell/spec.md) | implemented | pending user approval | Installable German PWA, themes, routing, persistence, hosting |
-| [recipe-catalog](recipe-catalog/spec.md) | implemented | pending user approval | Static recipes, search, seasonal daily suggestion, detail |
+| [recipe-catalog](recipe-catalog/spec.md) | implemented | pending user approval | Static recipes, search, categories, seasonal daily suggestion, detail |
+| [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
 | [ingredient-checkin](ingredient-checkin/spec.md) | implemented | pending user approval | Scaled ingredient checklist with tags and alternatives |
 | [time-management](time-management/spec.md) | implemented | pending user approval | Timing summary and compact concurrent flow graph |
 | [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection and appliance-aware step variants |
@@ -44,7 +45,9 @@ A feature is final only after explicit user approval. Completed implementation i
 - Application and content language: German.
 - Engineering documentation language: English.
 - Core cooking flow is implemented across the recipe catalog and cooking features.
+- Recipe catalog offers category browsing with a dedicated bread baking section.
+- Recipe content covers eight cuisine categories, a bread section, vegetarian/meat balance, replacement alternatives and generic appliance variants.
 - QR-based install onboarding, native install prompt handling and a print-ready poster are implemented.
 - Recipe editor is implemented, including Food Compiler authoring.
-- Food Compiler is implemented with seven German seed compiler recipes.
+- Food Compiler is implemented with eight German seed compiler recipes, including a bread compiler.
 - See `HANDOVER.md` for current focus and next steps.

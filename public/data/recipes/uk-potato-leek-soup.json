@@ -1,0 +1,366 @@
+{
+  "id": "uk-potato-leek-soup",
+  "title": "Potato Leek Soup",
+  "description": "Cremige Kartoffel-Lauch-Suppe. Wärmend, sättigend und mit wenigen Zutaten in einer halben Stunde gekocht.",
+  "images": [
+    "media/recipes/uk-potato-leek-soup.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Vegetarisch",
+    "Suppe",
+    "Comfort Food",
+    "Winter"
+  ],
+  "totalMinutes": 47,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "lauch",
+      "name": "Lauchstangen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l"
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ]
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 29
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 39,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "lauch",
+        "zwiebel",
+        "knoblauch",
+        "butter",
+        "bruehe",
+        "sahne",
+        "muskat",
+        "salz",
+        "pfeffer",
+        "schnittlauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "stabmixer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Lauch putzen, längs halbieren und in Streifen schneiden. Kartoffeln schälen und würfeln. Zwiebel und Knoblauch fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "lauch",
+          "form": "Lauchstangen"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "alertText": "Zutaten sind vorbereitet. Jetzt den Topf aufsetzen."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen und Hauptzutat andünsten",
+      "instruction": "Lauch, Zwiebel und Knoblauch in Butter 4 Minuten andünsten, ohne sie zu bräunen. Kartoffeln zugeben und 2 Minuten mitdünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "lauch",
+          "form": "Lauchstangen"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Lauchstangen, Zwiebel und Knoblauchzehen und Kartoffeln im Behälter der Küchenmaschine mit Kochfunktion mit Butter bei 120 °C und langsamem Rührwerk 5 Minuten andünsten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+    },
+    {
+      "id": "aufgiessen",
+      "phaseId": "kochen",
+      "title": "Aufgießen und würzen",
+      "instruction": "Brühe angießen, Muskat zugeben und aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "muskat",
+          "form": "Muskatnuss"
+        }
+      ],
+      "alertText": "Die Suppe kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Suppe bei mittlerer Hitze 18–20 Minuten köcheln lassen, bis die Kartoffeln weich sind.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 20 Minuten garen.",
+          "durationMinutes": 20,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+    },
+    {
+      "id": "puerieren",
+      "phaseId": "fertig",
+      "title": "Suppe pürieren",
+      "instruction": "Sahne zugeben und die Suppe mit dem Pürierstab fein pürieren. Mit Salz und Pfeffer abschmecken und mit Schnittlauch bestreut servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "stabmixer",
+        "topf"
+      ],
+      "equipmentState": "Pürierstab im Topf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Die Suppe im Behälter der Küchenmaschine mit Kochfunktion auf höchster Stufe 30 Sekunden fein pürieren.",
+          "durationMinutes": 3,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: hohe Stufe"
+        }
+      },
+      "alertText": "Die Suppe ist cremig. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Die Suppe mit Salz, Pfeffer und Sahne, Salz und Pfeffer abschmecken. Mit Schnittlauch bestreut in Schalen füllen und heiß servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "schnittlauch",
+          "form": "Schnittlauch"
+        }
+      ],
+      "alertText": "Fertig! Suppe heiß servieren."
+    }
+  ]
+}

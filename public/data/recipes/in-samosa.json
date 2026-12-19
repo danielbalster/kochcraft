@@ -1,0 +1,406 @@
+{
+  "id": "in-samosa",
+  "title": "Samosa",
+  "description": "Knusprige Teigtaschen mit Kartoffel-Erbsen-Füllung. Aus der Pfanne oder der Heißluftfritteuse, dazu Minz-Joghurt.",
+  "images": [
+    "media/recipes/in-samosa.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Snack",
+    "Indisch",
+    "Knusprig"
+  ],
+  "totalMinutes": 50,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "erbsen",
+      "name": "Erbsen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "garam-masala",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "koriander",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "joghurt",
+      "name": "Naturjoghurt",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ]
+    },
+    {
+      "id": "minze",
+      "name": "Minze",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 20,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 35,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 47,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "oel",
+        "wasser",
+        "kartoffeln",
+        "erbsen",
+        "zwiebel",
+        "ingwer",
+        "kreuzkuemmel",
+        "garam-masala",
+        "chili",
+        "koriander",
+        "joghurt",
+        "minze",
+        "limette",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig",
+      "phaseId": "vorbereiten",
+      "title": "Teig zubereiten",
+      "instruction": "Mehl, 2 EL Öl, Salz und Wasser zu einem festen Teig verkneten und abgedeckt 30 Minuten ruhen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Mehl, Wasser und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 6 Minuten auf mittlerer Stufe zu einem glatten Teig kneten.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ruht. Jetzt die Füllung vorbereiten."
+    },
+    {
+      "id": "fuellung",
+      "phaseId": "vorbereiten",
+      "title": "Füllung vorbereiten",
+      "instruction": "Kartoffeln garen und grob zerdrücken. Zwiebel und Ingwer fein hacken, im restlichen Öl 2 Minuten anbraten. Kreuzkümmel, Garam Masala und Chili zugeben, Kartoffeln und Erbsen unterheben und mit Salz und Koriander abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "erbsen",
+          "form": "Erbsen"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "garam-masala",
+          "form": "Garam Masala"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Die Füllung ist fertig. Jetzt die Teiglinge formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Füllen und formen",
+      "instruction": "Teig dünn ausrollen, in Kreise schneiden, halbieren, zu Tüten rollen, mit der Kartoffelfüllung füllen und die Ränder mit Wasser gut verschließen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "erbsen",
+          "form": "Erbsen"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "garam-masala",
+          "form": "Garam Masala"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alle Teiglinge sind geformt. Jetzt garen."
+    },
+    {
+      "id": "garen",
+      "phaseId": "garen",
+      "title": "Teiglinge garen",
+      "instruction": "Samosa in der Pfanne mit heißem Öl bei mittlerer Hitze unter Wenden 10–12 Minuten goldbraun und knusprig braten. Auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Teiglinge im Korb der Heißluftfritteuse bei 190 °C 12 Minuten goldbraun backen, nach der Hälfte der Zeit wenden.",
+          "durationMinutes": 12,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        },
+        "plancha": {
+          "instruction": "Die Teiglinge auf der heißen Plancha-Grillplatte unter Wenden von allen Seiten goldbraun und durchgegart braten.",
+          "durationMinutes": 10,
+          "equipmentState": "Plancha-Grillplatte: mittlere Hitze"
+        }
+      },
+      "alertText": "Die Teiglinge sind gar. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Joghurt mit Minze und Limettensaft verrühren. Samosas salzen und mit dem Minz-Joghurt anrichten.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "joghurt",
+          "form": "Naturjoghurt"
+        },
+        {
+          "id": "minze",
+          "form": "Minze"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Heiß servieren."
+    }
+  ]
+}

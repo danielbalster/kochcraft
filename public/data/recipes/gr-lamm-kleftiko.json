@@ -1,0 +1,385 @@
+{
+  "id": "gr-lamm-kleftiko",
+  "title": "Lamm-Kleftiko",
+  "description": "Langsam geschmortes Lamm mit Kartoffeln, Tomaten und Kräutern im Ofen. Das Fleisch wird butterzart.",
+  "images": [
+    "media/recipes/gr-lamm-kleftiko.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Ofen",
+    "Schmortopf"
+  ],
+  "totalMinutes": 118,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lammfleisch",
+      "name": "Lammfleisch (Schulter)",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "kg",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Blumenkohl (vegetarisch)"
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen"
+    },
+    {
+      "id": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "paprika",
+      "name": "Paprika",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "weisswein",
+      "name": "Weißwein",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "oregano",
+      "name": "Getrockneter Oregano",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige"
+    },
+    {
+      "id": "rosmarin",
+      "name": "Rosmarin",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Zweig"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "veganer Feta"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 90
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 113,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "lammfleisch",
+        "kartoffeln",
+        "zwiebel",
+        "knoblauch",
+        "tomate",
+        "zucchini",
+        "paprika",
+        "oel",
+        "zitrone",
+        "weisswein",
+        "bruehe",
+        "oregano",
+        "thymian",
+        "rosmarin",
+        "salz",
+        "pfeffer",
+        "feta"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Lamm in große Stücke schneiden. Kartoffeln schälen und halbieren. Zwiebeln in Spalten, Knoblauch in Scheiben, Tomaten würfeln. Alles mit Öl, Oregano, Thymian, Rosmarin, Salz und Pfeffer vermengen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "oregano",
+          "form": "Getrockneter Oregano"
+        },
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        },
+        {
+          "id": "rosmarin",
+          "form": "Rosmarin"
+        },
+        {
+          "id": "lammfleisch",
+          "form": "Lammfleisch (Schulter)"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Fleisch und Gemüse in eine große Auflaufform geben, Weißwein und Brühe angießen und alles vermengen. Form mit Alufolie oder Deckel verschließen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "lammfleisch",
+          "form": "Lammfleisch (Schulter)"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "oregano",
+          "form": "Getrockneter Oregano"
+        },
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        },
+        {
+          "id": "rosmarin",
+          "form": "Rosmarin"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebeln, Knoblauchzehen, Getrockneter Oregano, Thymian und Rosmarin und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Kleftiko im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze 90 Minuten schmoren lassen. Nach 60 Minuten abdecken und offen weitere 20–30 Minuten braten, bis das Fleisch weich und die Oberfläche gebräunt ist.",
+      "durationMinutes": 90,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Mit Zitronensaft abschmecken, optional mit zerbröseltem Feta bestreuen und heiß servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "feta",
+          "form": "Feta"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

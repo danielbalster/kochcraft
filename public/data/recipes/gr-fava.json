@@ -1,0 +1,362 @@
+{
+  "id": "gr-fava",
+  "title": "Fava",
+  "description": "Cremiges Püree aus gelben Erbsen mit Olivenöl und Zitrone. Als Vorspeise mit Brot oder als Beilage serviert.",
+  "images": [
+    "media/recipes/gr-fava.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Vegetarisch",
+    "Vorspeise",
+    "Beilage",
+    "Cremig"
+  ],
+  "totalMinutes": 57,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "gelbe-erbsen",
+      "name": "Gelbe Erbsen (Fava)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "gelbe Linsen"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "lorbeer",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "kapern",
+      "name": "Kapern",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 39
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 49,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "gelbe-erbsen",
+        "wasser",
+        "zwiebel",
+        "knoblauch",
+        "oel",
+        "lorbeer",
+        "zitrone",
+        "dill",
+        "kapern",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "stabmixer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Gelbe Erbsen abspülen. Zwiebel und Knoblauch fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "gelbe-erbsen",
+          "form": "Gelbe Erbsen (Fava)"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        }
+      ],
+      "alertText": "Zutaten sind vorbereitet. Jetzt den Topf aufsetzen."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen und Hauptzutat andünsten",
+      "instruction": "Zwiebel und Knoblauch im Olivenöl 2 Minuten andünsten. Erbsen zugeben und kurz mitdünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "gelbe-erbsen",
+          "form": "Gelbe Erbsen (Fava)"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel und Knoblauchzehe und Gelbe Erbsen (Fava) im Behälter der Küchenmaschine mit Kochfunktion mit Olivenöl bei 120 °C und langsamem Rührwerk 5 Minuten andünsten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+    },
+    {
+      "id": "aufgiessen",
+      "phaseId": "kochen",
+      "title": "Aufgießen und würzen",
+      "instruction": "Wasser und Lorbeer zugeben und aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "wasser",
+          "form": "Wasser"
+        },
+        {
+          "id": "lorbeer",
+          "form": "Lorbeerblatt"
+        }
+      ],
+      "alertText": "Die Suppe kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Fava bei mittlerer Hitze 30 Minuten zugedeckt köcheln lassen, bis die Erbsen weich sind. Lorbeer entfernen.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 30 Minuten garen.",
+          "durationMinutes": 30,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+    },
+    {
+      "id": "puerieren",
+      "phaseId": "fertig",
+      "title": "Suppe pürieren",
+      "instruction": "Fava mit dem Pürierstab zu einem glatten Püree verarbeiten. Mit Zitronensaft, Salz und Pfeffer abschmecken und bei Bedarf mit etwas Wasser glätten. Mit Olivenöl, Dill und Kapern servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "stabmixer",
+        "topf"
+      ],
+      "equipmentState": "Pürierstab im Topf",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Die Suppe im Behälter der Küchenmaschine mit Kochfunktion auf höchster Stufe 30 Sekunden fein pürieren.",
+          "durationMinutes": 3,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: hohe Stufe"
+        }
+      },
+      "alertText": "Die Suppe ist cremig. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Die Suppe mit Salz, Pfeffer und Zitrone, Salz, Pfeffer und Dill abschmecken. Mit Kapern und Olivenöl bestreut in Schalen füllen und heiß servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        },
+        {
+          "id": "kapern",
+          "form": "Kapern"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Fertig! Suppe heiß servieren."
+    }
+  ]
+}

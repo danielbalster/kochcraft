@@ -1,0 +1,216 @@
+{
+  "id": "it-caprese",
+  "title": "Caprese",
+  "description": "Tomaten, Mozzarella und Basilikum mit Olivenöl und Balsamico. Ein einfacher Sommersalat, der von guten Zutaten lebt.",
+  "images": [
+    "media/recipes/it-caprese.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Vegetarisch",
+    "Vorspeise",
+    "Sommer",
+    "Schnell"
+  ],
+  "totalMinutes": 18,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tomate",
+      "name": "Reife Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "mozzarella",
+      "name": "Mozzarella",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "veganer Mozzarella"
+      ]
+    },
+    {
+      "id": "basilikum",
+      "name": "Basilikum",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "balsamico",
+      "name": "Balsamicoessig",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": false
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": false
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 10,
+      "durationMinutes": 4
+    },
+    {
+      "id": "fertig",
+      "name": "Mischen und Anrichten",
+      "startMinute": 14,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "tomate",
+        "mozzarella",
+        "basilikum",
+        "oel",
+        "balsamico",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Salat und Gemüse vorbereiten",
+      "instruction": "Tomaten und Mozzarella in gleich dünne Scheiben schneiden. Basilikumblätter abzupfen und trocken tupfen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "tomate",
+          "form": "Reife Tomaten"
+        },
+        {
+          "id": "mozzarella",
+          "form": "Mozzarella"
+        },
+        {
+          "id": "basilikum",
+          "form": "Basilikum"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "dressing",
+      "title": "Dressing anrühren",
+      "instruction": "Olivenöl und Balsamicoessig in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "balsamico",
+          "form": "Balsamicoessig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Mischen und anrichten",
+      "instruction": "Tomaten und Mozzarella abwechselnd auf Tellern anrichten, mit Olivenöl und Balsamico beträufeln, salzen, pfeffern und mit Basilikum bestreuen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "basilikum",
+          "form": "Basilikum"
+        }
+      ],
+      "alertText": "Fertig! Salat frisch servieren."
+    }
+  ]
+}

@@ -14,7 +14,10 @@
     { "id": "backofen", "name": "Backofen", "category": "Backen" },
     { "id": "backblech", "name": "Backblech oder Auflaufform", "category": "Backen" },
     { "id": "airfryer", "name": "Heißluftfritteuse", "category": "Backen" },
-    { "id": "thermomix", "name": "Thermomix", "category": "Multifunktion" },
+    { "id": "dampfgarer", "name": "Dampfgarer", "category": "Kochen" },
+    { "id": "plancha", "name": "Plancha-Grillplatte", "category": "Kochen" },
+    { "id": "sousvide", "name": "Sous-Vide-Garer", "category": "Multifunktion" },
+    { "id": "kuechenmaschine", "name": "Küchenmaschine mit Kochfunktion", "category": "Multifunktion" },
     { "id": "mixer", "name": "Standmixer", "category": "Multifunktion" },
     { "id": "stabmixer", "name": "Pürierstab", "category": "Multifunktion" }
   ]

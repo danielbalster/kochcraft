@@ -1,0 +1,360 @@
+{
+  "id": "de-rotkohl",
+  "title": "Rotkohl mit Apfel",
+  "description": "Geschmorter Rotkohl mit Apfel, Lorbeer und einem Hauch Nelke. Als Beilage zu Klößen oder als eigenständiges Herbstgericht.",
+  "images": [
+    "media/recipes/de-rotkohl.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Beilage",
+    "Herbst",
+    "Winter"
+  ],
+  "totalMinutes": 64,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rotkohl",
+      "name": "Rotkohl",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "id": "apfel",
+      "name": "Apfel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Birne"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Butterschmalz"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "apfelsaft",
+      "name": "Apfelsaft",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "lorbeer",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "nelken",
+      "name": "Nelken",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "essig",
+      "name": "Rotweinessig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 47
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 59,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "rotkohl",
+        "apfel",
+        "zwiebel",
+        "oel",
+        "bruehe",
+        "apfelsaft",
+        "lorbeer",
+        "nelken",
+        "zucker",
+        "essig",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Rotkohl in feine Streifen schneiden. Apfel schälen und würfeln. Zwiebel fein hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "rotkohl",
+          "form": "Rotkohl"
+        },
+        {
+          "id": "apfel",
+          "form": "Apfel"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Topf erhitzen."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "kochen",
+      "title": "Aromen und Gewürze anrösten",
+      "instruction": "Zwiebel im Topf mit Öl glasig andünsten. Lorbeerblatt, Nelken und Zucker zugeben und 1 Minute unter Rühren mitrösten, bis sie duften.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "lorbeer",
+          "form": "Lorbeerblatt"
+        },
+        {
+          "id": "nelken",
+          "form": "Nelken"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel im Behälter der Küchenmaschine mit Kochfunktion mit Öl bei 120 °C und langsamem Rührwerk 4 Minuten andünsten. Lorbeerblatt, Nelken und Zucker zugeben und 1 Minute mitrösten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Die Gewürze sind geröstet. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "anbraten",
+      "phaseId": "kochen",
+      "title": "Hauptzutat anbraten",
+      "instruction": "Rotkohl und Apfel zugeben und bei hoher Hitze rundum kräftig anbraten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "rotkohl",
+          "form": "Rotkohl"
+        },
+        {
+          "id": "apfel",
+          "form": "Apfel"
+        }
+      ],
+      "alertText": "Die Hauptzutat ist angebraten. Jetzt die Flüssigkeit zugeben."
+    },
+    {
+      "id": "augeissen",
+      "phaseId": "kochen",
+      "title": "Flüssigkeit zugeben",
+      "instruction": "Gemüsebrühe und Apfelsaft angießen und aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "apfelsaft",
+          "form": "Apfelsaft"
+        }
+      ],
+      "alertText": "Alles kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Bei kleiner Hitze 30 Minuten zugedeckt köcheln lassen, bis alles gar und sämig ist. Gelegentlich umrühren.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, geschlossener Deckel",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 30 Minuten garen.",
+          "durationMinutes": 30,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Rotkohl mit Essig, Salz und Pfeffer abschmecken und nach Wunsch noch etwas einkochen lassen.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "essig",
+          "form": "Rotweinessig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

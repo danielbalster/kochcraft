@@ -1,0 +1,391 @@
+{
+  "id": "uk-veg-shepherds-pie",
+  "title": "Vegetarische Shepherd's Pie",
+  "description": "Herzhafter Auflauf mit Linsen-Gemüse-Füllung unter einer krustigen Kartoffelpüree-Decke. Hausmannskost, die wunderbar sättigt.",
+  "images": [
+    "media/recipes/uk-veg-shepherds-pie.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Ofen",
+    "Comfort Food"
+  ],
+  "totalMinutes": 58,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "name": "Braune Linsen",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "Tellerlinsen"
+      ]
+    },
+    {
+      "id": "karotten",
+      "name": "Karotten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "sellerie",
+      "name": "Selleriestangen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "erbsen",
+      "name": "Erbsen",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "tomatenmark",
+      "name": "Tomatenmark",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ]
+    },
+    {
+      "id": "cheddar",
+      "name": "Cheddar",
+      "mandatory": false,
+      "amount": 80,
+      "unit": "g",
+      "alternatives": [
+        "veganer Reibekäse"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 53,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "linsen",
+        "karotten",
+        "sellerie",
+        "erbsen",
+        "zwiebel",
+        "knoblauch",
+        "tomatenmark",
+        "bruehe",
+        "kartoffeln",
+        "butter",
+        "milch",
+        "cheddar",
+        "oel",
+        "thymian",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Kartoffeln schälen, in Salzwasser 20 Minuten garen und zu Püree verarbeiten. Butter und Milch einrühren, mit Salz und Pfeffer abschmecken. Zwiebel, Knoblauch und Gemüse fein würfeln und im Öl 5 Minuten anbraten. Linsen, Tomatenmark, Brühe und Thymian zugeben und 20 Minuten köcheln lassen, bis die Linsen weich sind.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "linsen",
+          "form": "Braune Linsen"
+        },
+        {
+          "id": "karotten",
+          "form": "Karotten"
+        },
+        {
+          "id": "sellerie",
+          "form": "Selleriestangen"
+        },
+        {
+          "id": "erbsen",
+          "form": "Erbsen"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Linsen-Gemüse-Mischung in eine Auflaufform füllen. Kartoffelpüree gleichmäßig darauf verteilen und mit einer Gabel Rillen ziehen. Mit Cheddar bestreuen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Braune Linsen"
+        },
+        {
+          "id": "karotten",
+          "form": "Karotten"
+        },
+        {
+          "id": "sellerie",
+          "form": "Selleriestangen"
+        },
+        {
+          "id": "erbsen",
+          "form": "Erbsen"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel und Knoblauchzehen und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Im vorgeheizten Backofen bei 200 °C Ober-/Unterhitze 30 Minuten backen, bis die Oberfläche goldbraun ist.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Form oder das Blech in den Korb der Heißluftfritteuse stellen und bei 180 °C 25 Minuten backen, bis alles goldbraun ist.",
+          "durationMinutes": 25,
+          "equipmentState": "Heißluftfritteuse: 180 °C"
+        }
+      },
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Shepherd's Pie 5 Minuten ruhen lassen und heiß servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        },
+        {
+          "id": "cheddar",
+          "form": "Cheddar"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

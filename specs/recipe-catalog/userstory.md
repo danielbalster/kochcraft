@@ -30,6 +30,16 @@ Acceptance criteria:
 - I can choose the number of portions and the value is remembered.
 - I can enter any stage of the cooking flow from the recipe detail screen.
 
+## US-5: Browse recipes by category
+
+As a home cook, I want to browse recipes by category so that I can quickly find a cuisine or bread recipes.
+
+Acceptance criteria:
+- The home screen shows category filters with recipe counts.
+- Selecting a category updates the heading, description and recipe grid.
+- A dedicated `Brot backen` section lists bread recipes.
+- Searching across the whole collection still works from any category.
+
 ## US-4: Work with German content
 
 As a German-speaking home cook, I want the interface and recipe content in German so that the app reads naturally.

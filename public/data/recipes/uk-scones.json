@@ -1,0 +1,291 @@
+{
+  "id": "uk-scones",
+  "title": "Scones mit Clotted Cream",
+  "description": "Britische Teigbrötchen für die Tea Time. Warm aus dem Ofen mit Clotted Cream und Marmelade sind sie am besten.",
+  "images": [
+    "media/recipes/uk-scones.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Vegetarisch",
+    "Backen",
+    "Tea Time",
+    "Süß"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "butter",
+      "name": "Kalte Butter",
+      "mandatory": true,
+      "amount": 70,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ]
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "eigelb",
+      "name": "Eigelb",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Pflanzendrink zum Bestreichen (vegan)"
+      ]
+    },
+    {
+      "id": "clotted-cream",
+      "name": "Clotted Cream",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "vegane Sahnecreme"
+      ]
+    },
+    {
+      "id": "marmelade",
+      "name": "Erdbeermarmelade",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 35,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "backpulver",
+        "butter",
+        "milch",
+        "zucker",
+        "salz",
+        "eigelb",
+        "clotted-cream",
+        "marmelade"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Mehl, Backpulver, Zucker und Salz mischen. Kalte Butter in Würfel schneiden und mit den Fingern einarbeiten, bis die Masse krümelig ist. Milch zugeben und rasch zu einem weichen Teig zusammenfügen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "butter",
+          "form": "Kalte Butter"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Teig auf bemehlter Fläche 2 cm dick ausrollen und Kreise ausstechen. Auf das Backblech legen, mit Eigelb bestreichen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "butter",
+          "form": "Kalte Butter"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Scones im vorgeheizten Backofen bei 220 °C Ober-/Unterhitze 10–12 Minuten backen, bis sie aufgegangen und goldbraun sind.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "220 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Form oder das Blech in den Korb der Heißluftfritteuse stellen und bei 190 °C 12 Minuten backen, bis alles goldbraun ist.",
+          "durationMinutes": 12,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Scones halbieren und warm mit Clotted Cream und Marmelade servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "clotted-cream",
+          "form": "Clotted Cream"
+        },
+        {
+          "id": "marmelade",
+          "form": "Erdbeermarmelade"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

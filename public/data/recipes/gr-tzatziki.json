@@ -1,0 +1,252 @@
+{
+  "id": "gr-tzatziki",
+  "title": "Tzatziki",
+  "description": "Cremiger Joghurtdip mit Gurke, Knoblauch und Dill. Passt zu griechischen Gerichten, Brot und Gegrilltem.",
+  "images": [
+    "media/recipes/gr-tzatziki.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Vegetarisch",
+    "Dip",
+    "Vorspeise",
+    "Schnell"
+  ],
+  "totalMinutes": 24,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "joghurt",
+      "name": "Griechischer Joghurt",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ]
+    },
+    {
+      "id": "gurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "essig",
+      "name": "Weißweinessig",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "minze",
+      "name": "Minze",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 16,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "joghurt",
+        "gurke",
+        "knoblauch",
+        "oel",
+        "essig",
+        "dill",
+        "minze",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Gurke grob reiben, salzen und 10 Minuten ziehen lassen, dann gut ausdrücken. Knoblauch fein reiben, Dill und Minze hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Masse anrühren."
+    },
+    {
+      "id": "anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Creme anrühren",
+      "instruction": "Joghurt mit Gurke und Knoblauch glatt rühren.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "joghurt",
+          "form": "Griechischer Joghurt"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "essig",
+          "form": "Weißweinessig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Griechischer Joghurt, Salatgurke und Knoblauchzehen im Behälter der Küchenmaschine mit Kochfunktion auf mittlerer Stufe cremig vermengen.",
+          "durationMinutes": 4,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: mittlere Stufe"
+        }
+      },
+      "alertText": "Die Creme ist fertig. Jetzt schichten und anrichten."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "fertig",
+      "title": "Schichten und anrichten",
+      "instruction": "Tzatziki in eine Schale füllen und glatt streichen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "dill",
+          "form": "Dill"
+        },
+        {
+          "id": "minze",
+          "form": "Minze"
+        }
+      ],
+      "alertText": "Fertig angerichtet. Kurz kühlen und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Mit Olivenöl, Essig, Salz, Pfeffer und Kräutern abschmecken und kühl servieren.",
+      "durationMinutes": 3,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

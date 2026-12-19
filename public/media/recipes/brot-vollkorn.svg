@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Vollkornbrot">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2c1c"/>
+      <stop offset="1" stop-color="#181008"/>
+    </linearGradient>
+    <radialGradient id="plate" cx="0.45" cy="0.42" r="0.7">
+      <stop offset="0" stop-color="#d9a05b"/>
+      <stop offset="1" stop-color="#181008"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <circle cx="400" cy="280" r="190" fill="url(#plate)" opacity="0.92"/>
+  <circle cx="400" cy="280" r="140" fill="none" stroke="#f6ead6" stroke-opacity="0.25" stroke-width="6"/>
+  <circle cx="400" cy="280" r="70" fill="#f6ead6" opacity="0.12"/>
+  <text x="400" y="545" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#f6ead6" opacity="0.9">Vollkornbrot</text>
+</svg>

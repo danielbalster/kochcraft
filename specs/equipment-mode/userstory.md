@@ -20,7 +20,7 @@ Acceptance criteria:
 
 ## US-3: Get appliance-specific cooking steps
 
-As a Thermomix or air-fryer owner, I want adapted instructions when I select my appliance so that I can follow the recipe with that device.
+As an owner of an air fryer, kitchen machine with cooking function, steamer, sous-vide unit or plancha, I want adapted instructions when I select my appliance so that I can follow the recipe with that device.
 
 Acceptance criteria:
 - Selecting a suitable appliance activates its variant for the recipe.

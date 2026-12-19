@@ -1,0 +1,386 @@
+{
+  "id": "as-gebratener-reis",
+  "title": "Gebratener Reis mit Gemüse",
+  "description": "Knusprig gebratener Reis mit Ei, Erbsen und Karotten. Perfekt für Reis vom Vortag – in wenigen Minuten fertig.",
+  "images": [
+    "media/recipes/as-gebratener-reis.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Chinesisch",
+    "Schnell"
+  ],
+  "totalMinutes": 36,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "name": "Gekochter Reis",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Reis vom Vortag"
+      ]
+    },
+    {
+      "id": "ei",
+      "name": "Eier",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "extra Tofu (vegan)"
+      ]
+    },
+    {
+      "id": "erbsen",
+      "name": "Erbsen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "karotte",
+      "name": "Karotte",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "garen",
+      "name": "Braten",
+      "startMinute": 20,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 30,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "reis",
+        "ei",
+        "erbsen",
+        "karotte",
+        "fruehlingszwiebel",
+        "knoblauch",
+        "ingwer",
+        "sojasauce",
+        "sesamoel",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Karotte fein würfeln. Frühlingszwiebeln in Ringe teilen. Knoblauch und Ingwer hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "erbsen",
+          "form": "Erbsen"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Beilage garen."
+    },
+    {
+      "id": "beilage-garen",
+      "phaseId": "vorbereiten",
+      "title": "Beilage garen",
+      "instruction": "Reis garen und gut abkühlen lassen oder gekochten Reis vom Vortag verwenden.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Gekochter Reis"
+        }
+      ],
+      "alertText": "Die Beilage ist gar. Jetzt scharf anbraten."
+    },
+    {
+      "id": "aromen-anbraten",
+      "phaseId": "garen",
+      "title": "Aromen scharf anbraten",
+      "instruction": "Frühlingszwiebelweiß, Knoblauch und Ingwer im heißen Öl 1 Minute anbraten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "braten",
+      "phaseId": "garen",
+      "title": "Hauptzutat und Gemüse braten",
+      "instruction": "Karotte und Erbsen zugeben und 2 Minuten braten. Ei darübergeben und stocken lassen, dann Reis zugeben und alles bei hoher Hitze 3 Minuten unter Wenden kräftig durchbraten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "ei",
+          "form": "Eier"
+        },
+        {
+          "id": "erbsen",
+          "form": "Erbsen"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Frühlingszwiebeln, Knoblauchzehe und Frischer Ingwer und Eier, Erbsen und Karotte auf der heißen Plancha-Grillplatte unter Wenden kräftig anbraten.",
+          "durationMinutes": 6,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
+    },
+    {
+      "id": "verbinden",
+      "phaseId": "fertig",
+      "title": "Sauce und Beilage verbinden",
+      "instruction": "Sojasauce und Sesamöl zugeben und alles gleichmäßig vermengen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        },
+        {
+          "id": "reis",
+          "form": "Gekochter Reis"
+        }
+      ],
+      "alertText": "Alles ist verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Mit Salz und Pfeffer abschmecken, mit Frühlingszwiebelgrün bestreut servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

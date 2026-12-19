@@ -1,0 +1,310 @@
+{
+  "id": "de-spargel-hollandaise",
+  "title": "Spargel mit Sauce Hollandaise",
+  "description": "Zarter Spargel mit klassischer Sauce Hollandaise und Salzkartoffeln. Der Spargel gart im Dampf oder im Dampfgarer schonend.",
+  "images": [
+    "media/recipes/de-spargel-hollandaise.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "spring"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Frühling",
+    "Dampfgarer"
+  ],
+  "totalMinutes": 32,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "spargel",
+      "name": "Weißer Spargel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "kg"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ]
+    },
+    {
+      "id": "eigelb",
+      "name": "Eigelb",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "dampfgarer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 14
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 24,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "spargel",
+        "kartoffeln",
+        "butter",
+        "eigelb",
+        "zitrone",
+        "sahne",
+        "salz",
+        "zucker",
+        "muskat",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "sieb"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Spargel schälen und die holzigen Enden abschneiden. Kartoffeln schälen und in Salzwasser 20 Minuten garen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "spargel",
+          "form": "Weißer Spargel"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Dampf vorbereiten."
+    },
+    {
+      "id": "dampfgaren",
+      "phaseId": "garen",
+      "title": "Im Dampf garen",
+      "instruction": "Spargel im Dampfeinsatz oder Dampfgarer bei 100 °C 12–14 Minuten garen, bis er bissfest ist.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "equipmentState": "100 °C Dampf, Deckel geschlossen",
+      "ingredients": [
+        {
+          "id": "spargel",
+          "form": "Weißer Spargel"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        }
+      ],
+      "variants": {
+        "dampfgarer": {
+          "instruction": "Weißer Spargel und Kartoffeln im Dampfgarer bei 100 °C 14 Minuten garen, bis alles bissfest ist.",
+          "durationMinutes": 14,
+          "equipmentState": "Dampfgarer: 100 °C, 14 Minuten"
+        },
+        "kuechenmaschine": {
+          "instruction": "Weißer Spargel und Kartoffeln im Behälter der Küchenmaschine mit Kochfunktion im Dampfgaraufsatz bei 100 °C 14 Minuten garen.",
+          "durationMinutes": 14,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Dampfgaraufsatz, 100 °C"
+        }
+      },
+      "alertText": "Alles ist bissfest gegart. Jetzt Sauce und Garnitur vorbereiten."
+    },
+    {
+      "id": "sauce",
+      "phaseId": "fertig",
+      "title": "Sauce anrühren",
+      "instruction": "Butter schmelzen. Eigelb mit 1 EL Wasser und Zitronensaft über einem warmen Wasserbad schaumig schlagen, die flüssige Butter langsam einrühren und die Sauce mit Salz, Zucker und Muskat abschmecken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "eigelb",
+          "form": "Eigelb"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "muskat",
+          "form": "Muskatnuss"
+        }
+      ],
+      "alertText": "Die Sauce ist fertig. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Das Gedämpfte auf Tellern anrichten, mit der Sauce beträufeln oder dazu reichen. Mit Petersilie bestreuen Warm servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

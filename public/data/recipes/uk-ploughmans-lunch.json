@@ -1,0 +1,281 @@
+{
+  "id": "uk-ploughmans-lunch",
+  "title": "Ploughman's Lunch",
+  "description": "Britisches Brett mit Cheddar, Brot, Apfel, Gewürzgurken und Chutney. Unkompliziert, sättigend und ideal zum Teilen.",
+  "images": [
+    "media/recipes/uk-ploughmans-lunch.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Vegetarisch",
+    "Snack",
+    "Brett",
+    "Schnell"
+  ],
+  "totalMinutes": 24,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "cheddar",
+      "name": "Cheddar",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "veganer Käse"
+      ]
+    },
+    {
+      "id": "brot",
+      "name": "Bauernbrot",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Scheiben"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ]
+    },
+    {
+      "id": "apfel",
+      "name": "Apfel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "salat",
+      "name": "Rucola oder Salat",
+      "mandatory": false,
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "chutney",
+      "name": "Chutney",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Marmelade mit Senf"
+      ]
+    },
+    {
+      "id": "walnuesse",
+      "name": "Walnüsse",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 16,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "cheddar",
+        "brot",
+        "butter",
+        "apfel",
+        "gurke",
+        "salat",
+        "senf",
+        "chutney",
+        "walnuesse",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Brot in Scheiben schneiden. Cheddar in Stücke oder Scheiben teilen. Apfel in Spalten schneiden, Gurken längs halbieren, Salat waschen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "brot",
+          "form": "Bauernbrot"
+        },
+        {
+          "id": "apfel",
+          "form": "Apfel"
+        },
+        {
+          "id": "gurke",
+          "form": "Gewürzgurken"
+        },
+        {
+          "id": "salat",
+          "form": "Rucola oder Salat"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Masse anrühren."
+    },
+    {
+      "id": "anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Creme anrühren",
+      "instruction": "Butter weich rühren und bereitstellen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "cheddar",
+          "form": "Cheddar"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "chutney",
+          "form": "Chutney"
+        }
+      ],
+      "alertText": "Die Creme ist fertig. Jetzt schichten und anrichten."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "fertig",
+      "title": "Schichten und anrichten",
+      "instruction": "Brot, Cheddar, Apfelspalten, Gurken und Salat auf einem großen Brett oder Teller anrichten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "brot",
+          "form": "Bauernbrot"
+        },
+        {
+          "id": "apfel",
+          "form": "Apfel"
+        },
+        {
+          "id": "gurke",
+          "form": "Gewürzgurken"
+        },
+        {
+          "id": "salat",
+          "form": "Rucola oder Salat"
+        },
+        {
+          "id": "walnuesse",
+          "form": "Walnüsse"
+        }
+      ],
+      "alertText": "Fertig angerichtet. Kurz kühlen und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Senf und Chutney in kleine Schälchen geben, Walnüsse darüberstreuen und alles gemeinsam servieren.",
+      "durationMinutes": 3,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

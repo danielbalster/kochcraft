@@ -36,6 +36,12 @@ Cooking step fields: `id`, `phaseId`, `title`, `instruction`, optional `duration
 
 `src/lib/recipes.ts` loads the index once, fetches all recipe files in parallel and caches the resulting promise. `loadEquipment()` does the same for the equipment catalog. `assetUrl()` prefixes relative paths with `import.meta.env.BASE_URL`.
 
+## Categories
+
+- `recipeCategories` in `src/lib/recipes.ts` defines category ids, German labels, tags and descriptions.
+- `recipeCategory(recipe)` maps a recipe to its category via tags and falls back to `Weitere Rezepte`.
+- `HomePage` computes per-category counts, renders filter chips and filters the grid when a category is selected; search remains global.
+
 ## Search
 
 `normalizeText()` lowercases text, decomposes accents and strips combining marks. `searchRecipes()` splits the query into tokens and keeps recipes whose combined searchable text contains every token.
@@ -49,7 +55,7 @@ Cooking step fields: `id`, `phaseId`, `title`, `instruction`, optional `duration
 
 ## Pages and Components
 
-- `HomePage` — hero, search field, daily suggestion card, results grid and loading/error notes.
+- `HomePage` — hero, search field, category filters, daily suggestion card, results grid and loading/error notes.
 - `RecipeCard` — image, tags, title, description and metadata.
 - `RecipePage` — back link, media gallery, description, metadata, lead-time hint, portion stepper and numbered flow links.
 - `formatMinutes()` renders German duration labels; `ingredientAmountLabel()` renders scaled amounts for check-in and cooking.

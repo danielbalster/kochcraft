@@ -1,0 +1,353 @@
+{
+  "id": "gr-fasolakia",
+  "title": "Fasolakia",
+  "description": "Grüne Bohnen mit Kartoffeln in Tomatensauce. Ein griechisches Alltagsgericht, das warm und lauwarm schmeckt.",
+  "images": [
+    "media/recipes/gr-fasolakia.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Gemüse",
+    "Sommer"
+  ],
+  "totalMinutes": 59,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "name": "Grüne Bohnen",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "tomate",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 42
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 54,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "bohnen",
+        "kartoffeln",
+        "tomate",
+        "zwiebel",
+        "knoblauch",
+        "oel",
+        "dill",
+        "petersilie",
+        "zucker",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Bohnen putzen und in Stücke teilen. Kartoffeln schälen und würfeln. Zwiebel und Knoblauch fein hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Topf erhitzen."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "kochen",
+      "title": "Aromen und Gewürze anrösten",
+      "instruction": "Zwiebel und Knoblauch im Olivenöl 3 Minuten andünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel und Knoblauchzehen im Behälter der Küchenmaschine mit Kochfunktion mit Olivenöl bei 120 °C und langsamem Rührwerk 4 Minuten andünsten. Zucker zugeben und 1 Minute mitrösten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Die Gewürze sind geröstet. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "anbraten",
+      "phaseId": "kochen",
+      "title": "Hauptzutat anbraten",
+      "instruction": "Bohnen und Kartoffeln zugeben und 3 Minuten mitbraten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        }
+      ],
+      "alertText": "Die Hauptzutat ist angebraten. Jetzt die Flüssigkeit zugeben."
+    },
+    {
+      "id": "augeissen",
+      "phaseId": "kochen",
+      "title": "Flüssigkeit zugeben",
+      "instruction": "Passierte Tomaten und 200 ml Wasser angießen und aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "tomate",
+          "form": "Passierte Tomaten"
+        }
+      ],
+      "alertText": "Alles kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Bei mittlerer Hitze 25 Minuten zugedeckt köcheln lassen, bis Bohnen und Kartoffeln weich sind. Mit Salz, Pfeffer und Zucker abschmecken und Dill sowie Petersilie unterheben.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, geschlossener Deckel",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 25 Minuten garen.",
+          "durationMinutes": 25,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz, Pfeffer und Dill, Petersilie, Salz und Pfeffer abschmecken. Mit Dill bestreut heiß servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "dill",
+          "form": "Dill"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

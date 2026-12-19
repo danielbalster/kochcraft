@@ -1,0 +1,370 @@
+{
+  "id": "as-mapo-tofu-veg",
+  "title": "Mapo Tofu (vegetarisch)",
+  "description": "Szechuan-Tofu in würziger Bohnenpaste mit pflanzlichem Hack und Szechuanpfeffer. Scharf, aromatisch und sämig.",
+  "images": [
+    "media/recipes/as-mapo-tofu-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Chinesisch",
+    "Scharf"
+  ],
+  "totalMinutes": 44,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tofu",
+      "name": "Seidentofu",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "sojagranulat",
+      "name": "Sojagranulat",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "note": "in Brühe eingeweicht"
+    },
+    {
+      "id": "doubanjiang",
+      "name": "Doubanjiang",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "staerke",
+      "name": "Speisestärke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "szechuanpfeffer",
+      "name": "Szechuanpfeffer",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 27
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 39,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "tofu",
+        "sojagranulat",
+        "doubanjiang",
+        "sojasauce",
+        "knoblauch",
+        "ingwer",
+        "fruehlingszwiebel",
+        "bruehe",
+        "staerke",
+        "sesamoel",
+        "szechuanpfeffer",
+        "oel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Sojagranulat nach Packungsangabe in Brühe einweichen und gut abtropfen lassen. Tofu in Würfel schneiden. Knoblauch, Ingwer und Frühlingszwiebel fein hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "tofu",
+          "form": "Seidentofu"
+        },
+        {
+          "id": "sojagranulat",
+          "form": "Sojagranulat"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Topf erhitzen."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "kochen",
+      "title": "Aromen und Gewürze anrösten",
+      "instruction": "Knoblauch, Ingwer und Frühlingszwiebelweiß im Öl 1 Minute anbraten. Doubanjiang zugeben und 1 Minute mitrösten, bis es duftet.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "doubanjiang",
+          "form": "Doubanjiang"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "szechuanpfeffer",
+          "form": "Szechuanpfeffer"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Knoblauchzehen, Frischer Ingwer und Frühlingszwiebeln im Behälter der Küchenmaschine mit Kochfunktion mit Öl bei 120 °C und langsamem Rührwerk 4 Minuten andünsten. Doubanjiang, Sojasauce und Szechuanpfeffer zugeben und 1 Minute mitrösten.",
+          "durationMinutes": 5,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Die Gewürze sind geröstet. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "anbraten",
+      "phaseId": "kochen",
+      "title": "Hauptzutat anbraten",
+      "instruction": "Sojagranulat zugeben und bei hoher Hitze 3 Minuten krümelig anbraten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "tofu",
+          "form": "Seidentofu"
+        },
+        {
+          "id": "sojagranulat",
+          "form": "Sojagranulat"
+        }
+      ],
+      "alertText": "Die Hauptzutat ist angebraten. Jetzt die Flüssigkeit zugeben."
+    },
+    {
+      "id": "augeissen",
+      "phaseId": "kochen",
+      "title": "Flüssigkeit zugeben",
+      "instruction": "Brühe und Sojasauce angießen und aufkochen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Tofu vorsichtig unterheben und bei kleiner Hitze 6–8 Minuten ziehen lassen. Speisestärke mit 2 EL Wasser anrühren und die Sauce damit binden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, geschlossener Deckel",
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Alles im Behälter der Küchenmaschine mit Kochfunktion bei 100 °C und langsamem Rührwerk 10 Minuten garen.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Sesamöl und Szechuanpfeffer abschmecken, mit Frühlingszwiebelgrün bestreut servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "staerke",
+          "form": "Speisestärke"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

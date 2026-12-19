@@ -1,0 +1,311 @@
+{
+  "id": "fr-salade-chevre-chaud",
+  "title": "Salade de Chèvre Chaud",
+  "description": "Warmes Ziegenkäsetopping auf gemischtem Salat mit Tomaten, Walnüssen und Honig-Senf-Dressing. Ein Bistro-Klassiker.",
+  "images": [
+    "media/recipes/fr-salade-chevre-chaud.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Salat",
+    "Hauptgericht",
+    "Bistro"
+  ],
+  "totalMinutes": 26,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "salat",
+      "name": "Gemischter Blattsalat",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "ziegenkaese",
+      "name": "Ziegenkäse",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Räuchertofu (vegan)"
+      ]
+    },
+    {
+      "id": "walnuesse",
+      "name": "Walnüsse",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "balsamico",
+      "name": "Balsamicoessig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "senf",
+      "name": "Dijon-Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "honig",
+      "name": "Honig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "alternatives": [
+        "Ahornsirup (vegan)"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "dressing",
+      "name": "Dressing",
+      "startMinute": 18,
+      "durationMinutes": 4
+    },
+    {
+      "id": "fertig",
+      "name": "Mischen und Anrichten",
+      "startMinute": 22,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "salat",
+        "tomate",
+        "zwiebel",
+        "ziegenkaese",
+        "walnuesse",
+        "oel",
+        "balsamico",
+        "senf",
+        "honig",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "topping-garen",
+      "phaseId": "vorbereiten",
+      "title": "Topping garen",
+      "instruction": "Ziegenkäse in Scheiben schneiden und in einer Pfanne mit etwas Honig von beiden Seiten kurz goldbraun braten, bis er leicht schmilzt.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "ziegenkaese",
+          "form": "Ziegenkäse"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Ziegenkäse auf der heißen Plancha-Grillplatte von beiden Seiten goldbraun garen.",
+          "durationMinutes": 8,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "airfryer": {
+          "instruction": "Ziegenkäse im Korb der Heißluftfritteuse bei 190 °C 8 Minuten garen, nach der Hälfte wenden.",
+          "durationMinutes": 8,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Das Topping ist gar. Jetzt den Salat vorbereiten."
+    },
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Salat und Gemüse vorbereiten",
+      "instruction": "Salat waschen und trocken schleudern. Tomaten in Spalten, Zwiebel in feine Ringe schneiden. Walnüsse grob hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "salat",
+          "form": "Gemischter Blattsalat"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "dressing",
+      "title": "Dressing anrühren",
+      "instruction": "Olivenöl, Balsamicoessig, Dijon-Senf und Honig in einer kleinen Schüssel zu einem glatten Dressing verrühren. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "balsamico",
+          "form": "Balsamicoessig"
+        },
+        {
+          "id": "senf",
+          "form": "Dijon-Senf"
+        },
+        {
+          "id": "honig",
+          "form": "Honig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Das Dressing ist fertig. Jetzt alles mischen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Mischen und anrichten",
+      "instruction": "Salat, Tomaten und Zwiebel mit dem Dressing vermengen. Ziegenkäse und Walnüsse darauf verteilen und sofort servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "walnuesse",
+          "form": "Walnüsse"
+        }
+      ],
+      "alertText": "Fertig! Salat frisch servieren."
+    }
+  ]
+}

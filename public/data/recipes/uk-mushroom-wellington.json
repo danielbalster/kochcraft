@@ -1,0 +1,345 @@
+{
+  "id": "uk-mushroom-wellington",
+  "title": "Mushroom Wellington",
+  "description": "Pilz-Walnuss-Füllung im Blätterteig. Ein festlicher vegetarischer Braten, der auch Fleischesser begeistert.",
+  "images": [
+    "media/recipes/uk-mushroom-wellington.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Ofen",
+    "Festlich"
+  ],
+  "totalMinutes": 63,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "pilze",
+      "name": "Champignons oder Waldpilze",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "walnuesse",
+      "name": "Walnüsse",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "spinat",
+      "name": "Babyspinat",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige"
+    },
+    {
+      "id": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "blätterteig",
+      "name": "Blätterteig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Rolle (275 g)",
+      "alternatives": [
+        "veganer Blätterteig"
+      ]
+    },
+    {
+      "id": "eigelb",
+      "name": "Eigelb",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "Pflanzendrink zum Bestreichen (vegan)"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 58,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "pilze",
+        "walnuesse",
+        "spinat",
+        "zwiebel",
+        "knoblauch",
+        "thymian",
+        "senf",
+        "blätterteig",
+        "eigelb",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "pfanne"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Pilze fein hacken und in Öl kräftig anbraten, bis sie ihr Wasser verloren haben. Zwiebel, Knoblauch und Thymian zugeben und 3 Minuten mitbraten. Spinat unterheben, bis er zusammenfällt. Walnüsse grob hacken und mit Senf unter die Masse geben, mit Salz und Pfeffer abschmecken und abkühlen lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons oder Waldpilze"
+        },
+        {
+          "id": "walnuesse",
+          "form": "Walnüsse"
+        },
+        {
+          "id": "spinat",
+          "form": "Babyspinat"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Blätterteig auf einem Backblech auslegen. Füllung längs in die Mitte geben, Teig darüber einschlagen, Ränder gut verschließen und mit Eigelb bestreichen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "pilze",
+          "form": "Champignons oder Waldpilze"
+        },
+        {
+          "id": "walnuesse",
+          "form": "Walnüsse"
+        },
+        {
+          "id": "spinat",
+          "form": "Babyspinat"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "thymian",
+          "form": "Thymian"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebel, Knoblauchzehen und Thymian und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Wellington im vorgeheizten Backofen bei 200 °C Ober-/Unterhitze 35 Minuten goldbraun und knusprig backen.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Form oder das Blech in den Korb der Heißluftfritteuse stellen und bei 180 °C 28 Minuten backen, bis alles goldbraun ist.",
+          "durationMinutes": 28,
+          "equipmentState": "Heißluftfritteuse: 180 °C"
+        }
+      },
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Wellington 5 Minuten ruhen lassen, in Scheiben schneiden und servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "blätterteig",
+          "form": "Blätterteig"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

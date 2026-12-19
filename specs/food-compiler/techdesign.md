@@ -138,6 +138,9 @@ Compiler recipes are regular JSON files in `public/data/recipes/` listed in `ind
 - `curry` — curry base, protein, vegetables, sides.
 - `belegte-brote` — bread, spread, toppings (Belegte Brote/Schnittchen).
 - `sushi` — rice, filling, format, seasoning; technique focus on rice and rolling/slicing.
+- `brot-backen` — flour, leavening, additions, shape; technique focus on kneading, rising, shaping and baking with appliance variants.
+
+Each seed includes cuisine-specific options and presets from the expanded recipe content, and fish or meat options carry replacement alternatives.
 
 Each seed defines German slots, options, presets, guidance and at least one image.
 

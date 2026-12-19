@@ -1,0 +1,111 @@
+import assert from 'node:assert/strict';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import { test } from 'node:test';
+import { validateRecipe } from '../src/lib/recipeValidation.ts';
+import { recipeCategories, recipeCategory } from '../src/lib/recipes.ts';
+import type { Recipe } from '../src/lib/types.ts';
+
+const recipeDir = join(process.cwd(), 'public', 'data', 'recipes');
+const mediaDir = join(process.cwd(), 'public', 'media', 'recipes');
+
+function loadRecipes(): { recipes: Recipe[]; files: string[] } {
+  const index = JSON.parse(readFileSync(join(recipeDir, 'index.json'), 'utf8')) as { recipes: string[] };
+  const recipes = index.recipes.map((file) => JSON.parse(readFileSync(join(recipeDir, file), 'utf8')) as Recipe);
+  return { recipes, files: index.recipes };
+}
+
+test('all recipes are valid and reference existing media', () => {
+  const equipmentCatalog = JSON.parse(
+    readFileSync(join(process.cwd(), 'public', 'data', 'equipment.json'), 'utf8'),
+  ) as { equipment: { id: string }[] };
+  const equipmentIds = new Set(equipmentCatalog.equipment.map((item) => item.id));
+  const images = new Set(readdirSync(mediaDir));
+  const { recipes, files } = loadRecipes();
+  const onDisk = readdirSync(recipeDir).filter((file) => file.endsWith('.json') && file !== 'index.json');
+  assert.deepEqual([...files].sort(), onDisk.sort(), 'every recipe file is listed in index.json');
+
+  for (const recipe of recipes) {
+    const issues = validateRecipe(recipe, { equipmentIds });
+    assert.deepEqual(issues, [], `${recipe.id} should be valid: ${JSON.stringify(issues)}`);
+    assert.ok(recipe.images.length > 0, `${recipe.id} should have an image`);
+    for (const image of recipe.images) {
+      assert.ok(images.has(image.split('/').pop() ?? ''), `${recipe.id} image ${image} should exist`);
+    }
+  }
+});
+
+test('every requested category has at least 20 recipes with 3/4 vegetarian and 1/4 meat or fish', () => {
+  const { recipes } = loadRecipes();
+  const required = recipeCategories.filter((category) => category.id !== 'more' && category.id !== 'bread');
+  for (const category of required) {
+    const inCategory = recipes.filter((recipe) => recipeCategory(recipe).id === category.id);
+    assert.ok(inCategory.length >= 20, `${category.label} should have at least 20 recipes (has ${inCategory.length})`);
+    if (category.id === 'bread') continue;
+    const vegetarian = inCategory.filter((recipe) => recipe.tags.includes('Vegetarisch')).length;
+    const animal = inCategory.filter((recipe) => recipe.tags.includes('Fleisch') || recipe.tags.includes('Fisch')).length;
+    assert.equal(vegetarian + animal, inCategory.length, `${category.label} recipes need a diet tag`);
+    assert.ok(vegetarian >= inCategory.length * 0.7, `${category.label} should be about 3/4 vegetarian`);
+    assert.ok(animal >= inCategory.length * 0.2, `${category.label} should include about 1/4 fish or meat recipes`);
+    assert.ok(vegetarian > animal * 2, `${category.label} should be predominantly vegetarian`);
+  }
+});
+
+test('fish and meat ingredients provide replacement alternatives', () => {
+  const { recipes } = loadRecipes();
+  const proteinPattern =
+    /fleisch|hack|hähnchen|haehnchen|kalb|rind|schwein|lamm|fisch|forelle|lachs|seezunge|kabeljau|garnele|vongole|muschel|schellfisch|guanciale|speck|schinken|sardelle|surimi|salami|prosciutto/i;
+  const isProtein = (name: string) => !/brühe|fond|sauce|öl/i.test(name) && proteinPattern.test(name);
+  const check = (recipeId: string, ingredient: { name: string; alternatives?: string[] }) => {
+    assert.ok(
+      ingredient.alternatives && ingredient.alternatives.length > 0,
+      `${recipeId}: ${ingredient.name} needs replacement alternatives`,
+    );
+  };
+  for (const recipe of recipes) {
+    for (const ingredient of recipe.ingredients.filter((entry) => isProtein(entry.name))) {
+      check(recipe.id, ingredient);
+    }
+    for (const slot of recipe.compiler?.slots ?? []) {
+      for (const option of slot.options) {
+        for (const ingredient of (option.ingredients ?? []).filter((entry) => isProtein(entry.name))) {
+          check(`${recipe.id}/${option.id}`, ingredient);
+        }
+      }
+    }
+  }
+});
+
+test('pizza includes dough preparation steps and appliances are brand-neutral', () => {
+  const { recipes } = loadRecipes();
+  const pizza = recipes.find((recipe) => recipe.id === 'pizza');
+  assert.ok(pizza, 'pizza recipe should exist');
+  const stepIds = pizza.steps.map((step) => step.id);
+  assert.ok(stepIds.includes('teig-hefe'), 'pizza should dissolve the yeast');
+  assert.ok(stepIds.includes('teig-kneten'), 'pizza should knead the dough');
+  assert.ok(stepIds.includes('teig-gehen'), 'pizza should let the dough rise');
+  assert.equal(pizza.steps.find((step) => step.id === 'teig-kneten')?.variants?.kuechenmaschine !== undefined, true);
+
+  const equipment = JSON.parse(
+    readFileSync(join(process.cwd(), 'public', 'data', 'equipment.json'), 'utf8'),
+  ) as { equipment: { id: string; name: string }[] };
+  const equipmentText = JSON.stringify(equipment);
+  const brandPattern = new RegExp(['thermo', 'mix'].join(''), 'i');
+  assert.equal(brandPattern.test(equipmentText), false, 'equipment catalog should not contain brand names');
+  assert.ok(equipment.equipment.some((item) => item.id === 'kuechenmaschine'));
+  assert.ok(equipment.equipment.some((item) => item.id === 'dampfgarer'));
+  assert.ok(equipment.equipment.some((item) => item.id === 'sousvide'));
+  assert.ok(equipment.equipment.some((item) => item.id === 'plancha'));
+  assert.ok(equipment.equipment.some((item) => item.id === 'airfryer'));
+  for (const recipe of recipes) {
+    assert.equal(brandPattern.test(JSON.stringify(recipe)), false, `${recipe.id} should not contain brand names`);
+  }
+});
+
+test('bread section exists and provides a compiler recipe', () => {
+  const { recipes } = loadRecipes();
+  const bread = recipes.filter((recipe) => recipe.tags.includes('Brot backen'));
+  assert.ok(bread.length >= 10, 'bread section should contain a set of bread recipes');
+  const compilerBread = bread.find((recipe) => recipe.id === 'brot-backen');
+  assert.ok(compilerBread?.compiler, 'bread recipes should include a Food Compiler');
+});

@@ -9,22 +9,53 @@ import {
   dailySuggestionRecipes,
   formatMinutes,
   pickDailySuggestion,
+  recipeCategories,
+  recipeCategory,
   recipeSeasonsLabel,
   searchRecipes,
   seasonLabel,
 } from '../lib/recipes';
 import { useRecipes } from '../lib/useRecipes';
 
+function activeCategoryFor(categoryId: string) {
+  if (categoryId === 'all') return null;
+  return recipeCategories.find((category) => category.id === categoryId) ?? null;
+}
+
 export function HomePage() {
   const { recipes, loading, failed } = useRecipes();
   const [query, setQuery] = useState('');
+  const [categoryId, setCategoryId] = useState('all');
   const [offset, setOffset] = useState(0);
   const today = useMemo(() => new Date(), []);
   const season = currentSeason(today);
   const searchResults = useMemo(() => (recipes ? searchRecipes(recipes, query) : []), [recipes, query]);
+  const categoryCounts = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const recipe of recipes ?? []) {
+      const id = recipeCategory(recipe).id;
+      counts.set(id, (counts.get(id) ?? 0) + 1);
+    }
+    return counts;
+  }, [recipes]);
+  const categoryResults = useMemo(
+    () =>
+      recipes
+        ? categoryId === 'all'
+          ? recipes
+          : recipes.filter((recipe) => recipeCategory(recipe).id === categoryId)
+        : [],
+    [recipes, categoryId],
+  );
+  const activeCategory = activeCategoryFor(categoryId);
   const daily = useMemo(() => (recipes ? pickDailySuggestion(recipes, today, offset) : null), [recipes, today, offset]);
   const seasonalCount = useMemo(() => (recipes ? dailySuggestionRecipes(recipes, today).length : 0), [recipes, today]);
   const searching = query.trim().length > 0;
+  const displayedRecipes = searching ? searchResults : categoryResults;
+  const selectCategory = (nextCategoryId: string) => {
+    setCategoryId(nextCategoryId);
+    setQuery('');
+  };
 
   return (
     <div className="page page-home">
@@ -93,13 +124,41 @@ export function HomePage() {
 
       {!loading && !failed ? (
         <section className="section" aria-labelledby="recipe-list-heading">
+          <nav className="category-filter" aria-label="Rezeptkategorien">
+            <button
+              type="button"
+              className={`category-chip${categoryId === 'all' && !searching ? ' active' : ''}`}
+              onClick={() => selectCategory('all')}
+            >
+              Alle Rezepte
+              <span className="category-chip-count">{recipes?.length ?? 0}</span>
+            </button>
+            {recipeCategories.map((category) => {
+              const count = categoryCounts.get(category.id) ?? 0;
+              if (count === 0) return null;
+              return (
+                <button
+                  type="button"
+                  key={category.id}
+                  className={`category-chip${categoryId === category.id && !searching ? ' active' : ''}`}
+                  onClick={() => selectCategory(category.id)}
+                >
+                  {category.label}
+                  <span className="category-chip-count">{count}</span>
+                </button>
+              );
+            })}
+          </nav>
           <div className="section-head">
-            <h2 id="recipe-list-heading">{searching ? 'Suchergebnisse' : 'Alle Rezepte'}</h2>
-            <span className="section-count">{searchResults.length} Rezepte</span>
+            <h2 id="recipe-list-heading">
+              {searching ? 'Suchergebnisse' : activeCategory ? activeCategory.label : 'Alle Rezepte'}
+            </h2>
+            <span className="section-count">{displayedRecipes.length} Rezepte</span>
           </div>
-          {searchResults.length > 0 ? (
+          {!searching && activeCategory ? <p className="section-note">{activeCategory.description}</p> : null}
+          {displayedRecipes.length > 0 ? (
             <div className="recipe-grid">
-              {searchResults.map((recipe) => (
+              {displayedRecipes.map((recipe) => (
                 <RecipeCard recipe={recipe} key={recipe.id} />
               ))}
             </div>

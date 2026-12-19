@@ -1,0 +1,342 @@
+{
+  "id": "in-masala-dosa",
+  "title": "Masala Dosa",
+  "description": "Knusprige Dosa aus fermentiertem Reis-Linsen-Teig, gefüllt mit Kartoffel-Masala. Dazu passt eine kühle Kokoschutney.",
+  "images": [
+    "media/recipes/in-masala-dosa.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Südindisch",
+    "Fermentiert"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 480,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "name": "Reis für den Teig",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Dosa-Fertigteig"
+      ]
+    },
+    {
+      "id": "urad-dal",
+      "name": "Urad Dal (schwarze Linsen)",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "erbsen",
+      "name": "Erbsen",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "senfsamen",
+      "name": "Senfsamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "curryblaetter",
+      "name": "Curryblätter",
+      "mandatory": false,
+      "amount": 6,
+      "unit": "Blätter"
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": false,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "koriander",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 17
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 27,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "reis",
+        "urad-dal",
+        "wasser",
+        "kartoffeln",
+        "zwiebel",
+        "erbsen",
+        "senfsamen",
+        "kurkuma",
+        "curryblaetter",
+        "ingwer",
+        "oel",
+        "salz",
+        "koriander"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    },
+    {
+      "id": "dosa-teig",
+      "title": "Dosa-Teig ansetzen und fermentieren",
+      "description": "Reis und Urad Dal waschen, mehrere Stunden einweichen, fein zu einem cremigen Teig pürieren, salzen und über Nacht an einem warmen Ort fermentieren lassen, bis der Teig leicht aufgegangen ist.",
+      "durationMinutes": 480,
+      "ingredientIds": [
+        "reis",
+        "urad-dal",
+        "wasser"
+      ],
+      "equipmentIds": [
+        "mixer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Fermentierten Dosa-Teig bereitstellen. Kartoffeln garen und grob zerdrücken. Zwiebel, Ingwer und Koriander hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "senfsamen",
+          "form": "Senfsamen"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "curryblaetter",
+          "form": "Curryblätter"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Öl bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Öl in einer Pfanne erhitzen. Senfsamen und Curryblätter kurz anrösten, bis sie knacken. Zwiebel und Ingwer 2 Minuten anbraten, Kurkuma, Erbsen und Kartoffeln zugeben und alles zu einer Kartoffel-Masala vermengen. Pfanne erneut leicht fetten und eine dünne Schicht Dosa-Teig wie einen Crêpe 2–3 Minuten knusprig backen. Mit der Kartoffelfüllung belegen, falten und servieren.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "senfsamen",
+          "form": "Senfsamen"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "curryblaetter",
+          "form": "Curryblätter"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "erbsen",
+          "form": "Erbsen"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Kartoffeln auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 14,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz, Pfeffer und Salz abschmecken. Mit Koriander bestreut anrichten und sofort servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

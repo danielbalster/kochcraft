@@ -1,0 +1,245 @@
+{
+  "id": "fr-creme-brulee",
+  "title": "Crème brûlée",
+  "description": "Feine Vanillecreme mit knuspriger Karamellkruste. Im Wasserbad gebacken bleibt die Creme zart und cremig.",
+  "images": [
+    "media/recipes/fr-creme-brulee.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Französische Klassiker",
+    "Vegetarisch",
+    "Dessert",
+    "Süß",
+    "Klassiker"
+  ],
+  "totalMinutes": 63,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ]
+    },
+    {
+      "id": "eigelb",
+      "name": "Eigelb",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "vanille",
+      "name": "Vanilleschote",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "1 TL Vanilleextrakt"
+      ]
+    },
+    {
+      "id": "zucker-kruste",
+      "name": "Brauner Zucker",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 58,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "sahne",
+        "eigelb",
+        "zucker",
+        "vanille",
+        "zucker-kruste"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Vanilleschote längs aufschlitzen, Mark auskratzen und mit der Sahne in einem Topf kurz erhitzen, nicht kochen. 10 Minuten ziehen lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "vanille",
+          "form": "Vanilleschote"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "eigelb",
+          "form": "Eigelb"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Eigelb mit Zucker verrühren, die warme Vanillesahne langsam einrühren und durch ein Sieb in vier ofenfeste Förmchen gießen. Förmchen in eine Auflaufform stellen und so viel heißes Wasser angießen, dass sie bis zur Hälfte im Wasserbad stehen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "eigelb",
+          "form": "Eigelb"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "vanille",
+          "form": "Vanilleschote"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Vanilleschote und die vorbereiteten Zutaten im Behälter der Küchenmaschine mit Kochfunktion kurz vermengen und in die Form geben.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
+        }
+      },
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Im vorgeheizten Backofen bei 150 °C Ober-/Unterhitze etwa 35 Minuten stocken lassen. Die Creme soll in der Mitte noch leicht wackeln.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "150 °C Ober-/Unterhitze",
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Creme kalt stellen, vor dem Servieren mit braunem Zucker bestreuen und die Oberfläche mit einem Küchenbrenner oder unter starker Oberhitze karamellisieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "zucker-kruste",
+          "form": "Brauner Zucker"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

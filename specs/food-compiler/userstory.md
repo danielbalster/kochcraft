@@ -2,7 +2,7 @@
 
 ## US-1: Configure a compiler recipe
 
-As a home cook, I want to choose components in slots such as sauce and toppings so that I can build a pizza, pasta, bowl, salad, curry, sandwich or sushi that fits my taste and pantry.
+As a home cook, I want to choose components in slots such as sauce and toppings so that I can build a pizza, pasta, bowl, salad, curry, sandwich, sushi or bread that fits my taste and pantry.
 
 Acceptance criteria:
 - Compiler recipes appear in the normal catalog and open on the recipe detail page.

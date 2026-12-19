@@ -7,6 +7,6 @@
 - [x] Add hint badges and info box for variant-capable equipment.
 - [x] Implement variant-aware step resolution with instruction, duration and equipment state overrides.
 - [x] Persist equipment selection per recipe and merge mandatory ids.
-- [x] Add variant seeding for Thermomix and air fryer recipes.
+- [x] Add variant seeding for kitchen machine, air fryer, steamer, sous-vide and plancha recipes.
 - [x] Add navigation between time plan, equipment and preparation.
 - [ ] Review and approve the equipment mode feature with the user.

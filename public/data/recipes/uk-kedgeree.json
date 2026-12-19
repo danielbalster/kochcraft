@@ -1,0 +1,347 @@
+{
+  "id": "uk-kedgeree",
+  "title": "Kedgeree",
+  "description": "Curry-Reis mit geräuchertem Schellfisch und Eiern. Ein britisch-indisches Gericht, das sich aus Resten wunderbar zubereiten lässt.",
+  "images": [
+    "media/recipes/uk-kedgeree.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Fisch",
+    "Hauptgericht",
+    "Frühstück"
+  ],
+  "totalMinutes": 42,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fisch",
+      "name": "Geräuchertes Schellfischfilet",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)"
+      ]
+    },
+    {
+      "id": "reis",
+      "name": "Langkornreis",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "currypulver",
+      "name": "Currypulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 24
+    },
+    {
+      "id": "garen",
+      "name": "Braten",
+      "startMinute": 24,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 36,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "fisch",
+        "reis",
+        "eier",
+        "butter",
+        "zwiebel",
+        "currypulver",
+        "petersilie",
+        "zitrone",
+        "salz",
+        "pfeffer",
+        "muskat"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Fisch in Stücke teilen und kaltstellen. Zwiebel fein hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "currypulver",
+          "form": "Currypulver"
+        },
+        {
+          "id": "fisch",
+          "form": "Geräuchertes Schellfischfilet"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Beilage garen."
+    },
+    {
+      "id": "beilage-garen",
+      "phaseId": "vorbereiten",
+      "title": "Beilage garen",
+      "instruction": "Reis nach Packungsangabe garen, abgießen und beiseitestellen. Eier 7 Minuten weich kochen, abschrecken, pellen und vierteln.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Langkornreis"
+        }
+      ],
+      "alertText": "Die Beilage ist gar. Jetzt scharf anbraten."
+    },
+    {
+      "id": "aromen-anbraten",
+      "phaseId": "garen",
+      "title": "Aromen scharf anbraten",
+      "instruction": "Zwiebel in Butter 2 Minuten andünsten. Currypulver zugeben und 1 Minute unter Rühren rösten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "currypulver",
+          "form": "Currypulver"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "braten",
+      "phaseId": "garen",
+      "title": "Hauptzutat und Gemüse braten",
+      "instruction": "Fischstücke vorsichtig zugeben und 3 Minuten gar ziehen lassen. Reis und Eier unterheben und alles 2 Minuten unter Wenden erhitzen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "fisch",
+          "form": "Geräuchertes Schellfischfilet"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "muskat",
+          "form": "Muskatnuss"
+        }
+      ],
+      "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
+    },
+    {
+      "id": "verbinden",
+      "phaseId": "fertig",
+      "title": "Sauce und Beilage verbinden",
+      "instruction": "Mit Zitronensaft, Salz, Pfeffer und Muskat abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "reis",
+          "form": "Langkornreis"
+        }
+      ],
+      "alertText": "Alles ist verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Kedgeree auf Tellern anrichten, mit Petersilie bestreuen und mit Zitronenspalten servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

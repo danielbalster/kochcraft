@@ -81,6 +81,6 @@ Out of scope: voice control, remote appliance control, and multi-recipe cooking 
 - Adding a minute extends a running step or background timer without stopping the clock.
 - Expired timers show a prominent visual state, play a tone, vibrate where available and send a system notification when permitted.
 - Step confirmations advance the flow and start the next step timer.
-- With Thermomix or air fryer selected, the adapted steps are displayed and timed accordingly.
+- With kitchen machine, air fryer, steamer, sous-vide unit or plancha selected, the adapted steps are displayed and timed accordingly.
 - Reloading or reopening the page resumes the current step and remaining timer times.
 - The cooking screen stays readable and operable on a mobile phone in both themes.

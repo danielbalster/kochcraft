@@ -1,0 +1,324 @@
+{
+  "id": "ba-russland-wareniki",
+  "title": "Wareniki mit Kartoffelfüllung",
+  "description": "Hausgemachte Teigtaschen mit Kartoffel-Pilz-Füllung, serviert mit Sauerrahm und Butterzwiebeln. Ein russischer Wohlfühlklassiker.",
+  "images": [
+    "media/recipes/ba-russland-wareniki.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Baltische & Nordische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Russland",
+    "Teigtaschen"
+  ],
+  "totalMinutes": 46,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "wasser",
+      "name": "Warmes Wasser",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "pilze",
+      "name": "Champignons",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenmargarine (vegan)"
+      ]
+    },
+    {
+      "id": "sauerrahm",
+      "name": "Sauerrahm",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Sojacreme (vegan)"
+      ]
+    },
+    {
+      "id": "dill",
+      "name": "Dill",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "dampfgarer",
+      "mandatory": false
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 20,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 35,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 43,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "wasser",
+        "salz",
+        "kartoffeln",
+        "zwiebel",
+        "pilze",
+        "butter",
+        "sauerrahm",
+        "dill",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig",
+      "phaseId": "vorbereiten",
+      "title": "Teig zubereiten",
+      "instruction": "Mehl, warmes Wasser und Salz zu einem glatten, geschmeidigen Teig verkneten. Abgedeckt 30 Minuten ruhen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Mehl, Wasser und Salz in den Behälter der Küchenmaschine mit Kochfunktion geben und 6 Minuten auf mittlerer Stufe zu einem glatten Teig kneten.",
+          "durationMinutes": 6,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Knetstufe"
+        }
+      },
+      "alertText": "Der Teig ruht. Jetzt die Füllung vorbereiten."
+    },
+    {
+      "id": "fuellung",
+      "phaseId": "vorbereiten",
+      "title": "Füllung vorbereiten",
+      "instruction": "Kartoffeln garen und zerdrücken. Zwiebel fein hacken, Pilze würfeln und beides in etwas Butter goldbraun braten. Mit den Kartoffeln vermengen und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        }
+      ],
+      "alertText": "Die Füllung ist fertig. Jetzt die Teiglinge formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Füllen und formen",
+      "instruction": "Teig dünn ausrollen, Kreise ausstechen, etwas Füllung in die Mitte geben, den Rand befeuchten und fest verschließen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        }
+      ],
+      "alertText": "Alle Teiglinge sind geformt. Jetzt garen."
+    },
+    {
+      "id": "garen",
+      "phaseId": "garen",
+      "title": "Teiglinge garen",
+      "instruction": "Wareniki in siedendem Salzwasser 6–8 Minuten garen, bis sie an die Oberfläche steigen. Mit einer Schaumkelle herausheben und abtropfen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "variants": {
+        "dampfgarer": {
+          "instruction": "Die Teiglinge im Dampfgarer bei 100 °C 12 Minuten garen.",
+          "durationMinutes": 12,
+          "equipmentState": "Dampfgarer: 100 °C"
+        }
+      },
+      "alertText": "Die Teiglinge sind gar. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Restliche Butter schmelzen und die restlichen Zwiebeln darin goldbraun rösten. Wareniki mit Butterzwiebeln und Sauerrahm anrichten und mit Dill bestreuen.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "sauerrahm",
+          "form": "Sauerrahm"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        }
+      ],
+      "alertText": "Fertig! Heiß servieren."
+    }
+  ]
+}

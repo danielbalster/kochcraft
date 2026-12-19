@@ -1,0 +1,262 @@
+{
+  "id": "as-nasu-dengaku",
+  "title": "Nasu Dengaku",
+  "description": "Gebackene Aubergine mit süß-salziger Miso-Glasur. Weich im Inneren, karamellisiert an der Oberfläche – eine feine japanische Beilage.",
+  "images": [
+    "media/recipes/as-nasu-dengaku.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Beilage",
+    "Japanisch",
+    "Ofen"
+  ],
+  "totalMinutes": 48,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "name": "Auberginen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "miso",
+      "name": "Miso-Paste",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "mirin",
+      "name": "Mirin",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Apfelsaft mit 1 Prise Salz"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "sesam",
+      "name": "Sesam",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebel",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 23,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 43,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "aubergine",
+        "miso",
+        "mirin",
+        "zucker",
+        "sesamoel",
+        "sesam",
+        "fruehlingszwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Auberginen längs halbieren und die Schnittfläche rautenförmig einschneiden. Mit etwas Sesamöl bestreichen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "miso",
+          "form": "Miso-Paste"
+        },
+        {
+          "id": "mirin",
+          "form": "Mirin"
+        },
+        {
+          "id": "aubergine",
+          "form": "Auberginen"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+    },
+    {
+      "id": "zusammenstellen",
+      "phaseId": "vorbereiten",
+      "title": "In der Form anrichten",
+      "instruction": "Miso, Mirin und Zucker verrühren. Auberginen mit der Schnittfläche nach oben auf das Blech legen und mit der Miso-Glasur bestreichen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine",
+          "form": "Auberginen"
+        },
+        {
+          "id": "miso",
+          "form": "Miso-Paste"
+        },
+        {
+          "id": "mirin",
+          "form": "Mirin"
+        }
+      ],
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen backen",
+      "instruction": "Im vorgeheizten Backofen bei 200 °C Ober-/Unterhitze 18–20 Minuten backen, bis die Auberginen weich sind und die Glasur karamellisiert.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Form oder das Blech in den Korb der Heißluftfritteuse stellen und bei 190 °C 15 Minuten backen, bis alles goldbraun ist.",
+          "durationMinutes": 15,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+    },
+    {
+      "id": "fertigstellen",
+      "phaseId": "fertig",
+      "title": "Fertigstellen und servieren",
+      "instruction": "Mit Sesam und Frühlingszwiebel bestreut servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        },
+        {
+          "id": "sesam",
+          "form": "Sesam"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebel"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

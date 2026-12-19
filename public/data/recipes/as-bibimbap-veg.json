@@ -1,0 +1,404 @@
+{
+  "id": "as-bibimbap-veg",
+  "title": "Bibimbap (vegetarisch)",
+  "description": "Koreanische Reisschale mit buntem Gemüse, Spiegelei und Gochujang-Sauce. Alles wird separat angebraten und dann in der Schale vermengt.",
+  "images": [
+    "media/recipes/as-bibimbap-veg.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Koreanisch",
+    "Reis"
+  ],
+  "totalMinutes": 42,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "name": "Sushireis oder Rundkornreis",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "spinat",
+      "name": "Babyspinat",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "karotte",
+      "name": "Karotte",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "pilze",
+      "name": "Shiitake oder Champignons",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "sprossen",
+      "name": "Sojasprossen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "ei",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "extra Tofu (vegan)"
+      ]
+    },
+    {
+      "id": "gochujang",
+      "name": "Gochujang",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Sambal Oelek mit 1 TL Zucker"
+      ]
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "sesam",
+      "name": "Sesam",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 24
+    },
+    {
+      "id": "garen",
+      "name": "Braten",
+      "startMinute": 24,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 36,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "reis",
+        "spinat",
+        "karotte",
+        "gurke",
+        "pilze",
+        "sprossen",
+        "ei",
+        "gochujang",
+        "sesamoel",
+        "sojasauce",
+        "knoblauch",
+        "sesam",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Karotte in feine Streifen, Gurke in Scheiben, Pilze in Scheiben schneiden. Spinat und Sprossen waschen. Knoblauch hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "spinat",
+          "form": "Babyspinat"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "pilze",
+          "form": "Shiitake oder Champignons"
+        },
+        {
+          "id": "sprossen",
+          "form": "Sojasprossen"
+        },
+        {
+          "id": "gochujang",
+          "form": "Gochujang"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Beilage garen."
+    },
+    {
+      "id": "beilage-garen",
+      "phaseId": "vorbereiten",
+      "title": "Beilage garen",
+      "instruction": "Reis waschen und nach Packungsangabe garen. Danach abgedeckt 5 Minuten ausdampfen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Sushireis oder Rundkornreis"
+        }
+      ],
+      "alertText": "Die Beilage ist gar. Jetzt scharf anbraten."
+    },
+    {
+      "id": "aromen-anbraten",
+      "phaseId": "garen",
+      "title": "Aromen scharf anbraten",
+      "instruction": "Knoblauchzehe im heißen Pfannenboden mit Sesamöl bei hoher Hitze 1–2 Minuten unter Rühren anbraten, bis sie duften.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        }
+      ],
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+    },
+    {
+      "id": "braten",
+      "phaseId": "garen",
+      "title": "Hauptzutat und Gemüse braten",
+      "instruction": "Gemüse portionsweise in einer heißen Pfanne mit etwas Sesamöl 2–3 Minuten bissfest anbraten, dabei separat halten und leicht salzen. Zum Schluss Eier als Spiegeleier braten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "spinat",
+          "form": "Babyspinat"
+        },
+        {
+          "id": "karotte",
+          "form": "Karotte"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "pilze",
+          "form": "Shiitake oder Champignons"
+        },
+        {
+          "id": "sprossen",
+          "form": "Sojasprossen"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Knoblauchzehe und Babyspinat, Karotte, Salatgurke, Shiitake oder Champignons und Sojasprossen auf der heißen Plancha-Grillplatte unter Wenden kräftig anbraten.",
+          "durationMinutes": 6,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        }
+      },
+      "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
+    },
+    {
+      "id": "verbinden",
+      "phaseId": "fertig",
+      "title": "Sauce und Beilage verbinden",
+      "instruction": "Gochujang mit Sesamöl, Sojasauce, Knoblauch und 2 EL Wasser zu einer Sauce verrühren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "gochujang",
+          "form": "Gochujang"
+        },
+        {
+          "id": "sesamoel",
+          "form": "Sesamöl"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "reis",
+          "form": "Sushireis oder Rundkornreis"
+        }
+      ],
+      "alertText": "Alles ist verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Reis in Schalen geben, Gemüse und Ei kreisförmig darauf anordnen, Sauce darübergeben und mit Sesam bestreut servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "sesam",
+          "form": "Sesam"
+        },
+        {
+          "id": "ei",
+          "form": "Eier"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "id": "uk-fish-and-chips",
+  "title": "Fish and Chips",
+  "description": "Knuspriger Bierteig-Fisch mit goldbraunen Kartoffelchips. Der britische Klassiker mit Essig und Remoulade.",
+  "images": [
+    "media/recipes/uk-fish-and-chips.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Britische Küche",
+    "Fisch",
+    "Hauptgericht",
+    "Pub-Klassiker"
+  ],
+  "totalMinutes": 34,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fisch",
+      "name": "Kabeljaufilets",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)",
+        "Halloumi (vegetarisch)"
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "bier",
+      "name": "Bier",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "ml",
+      "alternatives": [
+        "Sprudelwasser"
+      ]
+    },
+    {
+      "id": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl zum Frittieren",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "essig",
+      "name": "Maltessig",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Apfelessig"
+      ]
+    },
+    {
+      "id": "remoulade",
+      "name": "Remoulade",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "g"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 21
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 31,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "fisch",
+        "kartoffeln",
+        "mehl",
+        "bier",
+        "backpulver",
+        "oel",
+        "salz",
+        "pfeffer",
+        "essig",
+        "remoulade"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Kartoffeln in dicke Stifte schneiden, 10 Minuten in Salzwasser ziehen lassen, gut abtrocknen. Fischfilets in handliche Stücke schneiden, trocken tupfen und salzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "fisch",
+          "form": "Kabeljaufilets"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Öl zum Frittieren bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl zum Frittieren"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Öl im Topf auf 180 °C erhitzen. Kartoffelstifte in zwei Portionen 6–7 Minuten goldbraun frittieren und auf Küchenpapier abtropfen lassen. Mehl, Bier und Backpulver zu einem dickflüssigen Teig verrühren. Fischstücke im Teig wenden und portionsweise 4–5 Minuten knusprig goldbraun frittieren. Auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "fisch",
+          "form": "Kabeljaufilets"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "bier",
+          "form": "Bier"
+        },
+        {
+          "id": "backpulver",
+          "form": "Backpulver"
+        }
+      ],
+      "variants": {
+        "airfryer": {
+          "instruction": "Kabeljaufilets und Kartoffeln im Korb der Heißluftfritteuse bei 190 °C 22 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 22,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Fish and Chips mit Salz und Essig abschmecken und mit Remoulade servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "essig",
+          "form": "Maltessig"
+        },
+        {
+          "id": "remoulade",
+          "form": "Remoulade"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

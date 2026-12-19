@@ -1,0 +1,282 @@
+{
+  "id": "as-miso-suppe",
+  "title": "Miso-Suppe mit Tofu",
+  "description": "Aromatische japanische Suppe mit Miso, Seidentofu und Frühlingszwiebeln. Die Miso-Paste wird erst zum Schluss eingerührt, damit ihre Aromen erhalten bleiben.",
+  "images": [
+    "media/recipes/as-miso-suppe.svg"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Suppe",
+    "Japanisch",
+    "Schnell"
+  ],
+  "totalMinutes": 31,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe oder Dashi",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "id": "miso",
+      "name": "Helle Miso-Paste",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "dunkle Miso-Paste"
+      ]
+    },
+    {
+      "id": "tofu",
+      "name": "Seidentofu",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "fester Tofu"
+      ]
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": false,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "wakame",
+      "name": "Wakame-Algen",
+      "mandatory": false,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "sesam",
+      "name": "Sesam",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 17
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 27,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "bruehe",
+        "miso",
+        "tofu",
+        "fruehlingszwiebel",
+        "ingwer",
+        "wakame",
+        "sesam"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Frühlingszwiebeln in feine Ringe schneiden. Ingwer reiben. Tofu würfeln. Wakame in kaltem Wasser 5 Minuten einweichen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "tofu",
+          "form": "Seidentofu"
+        },
+        {
+          "id": "wakame",
+          "form": "Wakame-Algen"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        }
+      ],
+      "alertText": "Zutaten sind vorbereitet. Jetzt den Topf aufsetzen."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen und Hauptzutat andünsten",
+      "instruction": "Frühlingszwiebelweiß und Ingwer mit einem Schuss Öl 1 Minute andünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "tofu",
+          "form": "Seidentofu"
+        },
+        {
+          "id": "wakame",
+          "form": "Wakame-Algen"
+        }
+      ],
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+    },
+    {
+      "id": "aufgiessen",
+      "phaseId": "kochen",
+      "title": "Aufgießen und würzen",
+      "instruction": "Brühe angießen und aufkochen lassen. Wakame abtropfen lassen und zugeben.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe oder Dashi"
+        },
+        {
+          "id": "miso",
+          "form": "Helle Miso-Paste"
+        }
+      ],
+      "alertText": "Die Suppe kocht. Jetzt die Hitze reduzieren."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Köcheln lassen",
+      "instruction": "Tofu in die Brühe geben und 5 Minuten bei kleiner Hitze ziehen lassen. Nicht mehr stark kochen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Miso-Paste in einer Tasse heißer Brühe auflösen, in die Suppe rühren und sofort servieren. Mit Frühlingszwiebelgrün und Sesam bestreuen.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "miso",
+          "form": "Helle Miso-Paste"
+        },
+        {
+          "id": "sesam",
+          "form": "Sesam"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        }
+      ],
+      "alertText": "Fertig! Suppe heiß servieren."
+    }
+  ]
+}

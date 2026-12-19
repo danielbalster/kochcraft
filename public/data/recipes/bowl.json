@@ -2,32 +2,96 @@
   "id": "bowl",
   "title": "Bowl",
   "description": "Eine Bowl ist so gut wie ihr Aufbau: Basis, Protein, Gemüse, Dressing und Crunch. Stelle deine Schale aus typischen Komponenten zusammen – das Grundrezept zeigt, wie du die Basis gelingt und alles ausgewogen anrichtest.",
-  "images": ["media/recipes/bowl.svg"],
+  "images": [
+    "media/recipes/bowl.svg"
+  ],
   "servings": 2,
-  "seasons": ["all"],
-  "tags": ["Hauptgericht", "Vegetarisch", "Food Compiler", "Bowl", "Meal Prep"],
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weitere Rezepte",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Food Compiler",
+    "Bowl",
+    "Meal Prep"
+  ],
   "totalMinutes": 25,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
-    { "id": "salz", "name": "Salz", "mandatory": true },
-    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true },
-    { "id": "oel", "name": "Olivenöl", "amount": 1, "unit": "EL", "mandatory": false }
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": false
+    }
   ],
   "equipment": [
-    { "id": "messer", "mandatory": true },
-    { "id": "schneidebrett", "mandatory": true },
-    { "id": "topf", "mandatory": true },
-    { "id": "herd", "mandatory": true },
-    { "id": "sieb", "mandatory": true },
-    { "id": "pfanne", "mandatory": false },
-    { "id": "messbecher", "mandatory": false },
-    { "id": "waage", "mandatory": false }
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
   ],
   "phases": [
-    { "id": "basis", "name": "Basis vorbereiten", "startMinute": 0, "durationMinutes": 15 },
-    { "id": "protein", "name": "Protein garen", "startMinute": 5, "durationMinutes": 10 },
-    { "id": "montage", "name": "Anrichten", "startMinute": 15, "durationMinutes": 10 }
+    {
+      "id": "basis",
+      "name": "Basis vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "protein",
+      "name": "Protein garen",
+      "startMinute": 5,
+      "durationMinutes": 10
+    },
+    {
+      "id": "montage",
+      "name": "Anrichten",
+      "startMinute": 15,
+      "durationMinutes": 10
+    }
   ],
   "preparation": [
     {
@@ -35,7 +99,10 @@
       "title": "Arbeitsfläche und Schneidebrett vorbereiten",
       "description": "Schneidebrett, scharfes Messer und Schalen bereitstellen. Alle Zutaten waschen und in Reichweite legen.",
       "durationMinutes": 5,
-      "equipmentIds": ["messer", "schneidebrett"]
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
     }
   ],
   "steps": [
@@ -45,11 +112,21 @@
       "title": "Basis garen",
       "instruction": "Basis nach Packungsangabe garen. Reis vorher waschen, bis das Wasser klar läuft. Danach abgießen, kurz ausdampfen lassen und mit einer Prise Salz abschmecken.",
       "durationMinutes": 15,
-      "equipmentIds": ["topf", "herd", "sieb"],
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
       "equipmentState": "Mittlere Hitze, leichter Deckel",
       "ingredients": [
-        { "id": "basis", "form": "nach Packungsangabe gegart" },
-        { "id": "salz", "form": "1 Prise" }
+        {
+          "id": "basis",
+          "form": "nach Packungsangabe gegart"
+        },
+        {
+          "id": "salz",
+          "form": "1 Prise"
+        }
       ],
       "alertText": "Basis ist gar. Kurz ausdampfen lassen und beiseitestellen."
     },
@@ -60,8 +137,16 @@
       "instruction": "Gewähltes Gemüse waschen und in mundgerechte Stücke, Scheiben oder Streifen schneiden. Alles sauber getrennt auf dem Brett anordnen.",
       "durationMinutes": 8,
       "concurrent": true,
-      "equipmentIds": ["messer", "schneidebrett"],
-      "ingredients": [{ "id": "salz", "form": "Prise zum Abschmecken" }],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Prise zum Abschmecken"
+        }
+      ],
       "nextHint": "Gemüse wartet, während die Basis fertig gart."
     },
     {
@@ -70,11 +155,24 @@
       "title": "Dressing anrühren",
       "instruction": "Dressing mit 2 bis 3 EL Wasser glatt rühren und mit Salz und Pfeffer abschmecken. Frische Kräuter fein hacken und unterheben.",
       "durationMinutes": 4,
-      "equipmentIds": ["messer", "schneidebrett", "messbecher"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "messbecher"
+      ],
       "ingredients": [
-        { "id": "dressing", "form": "mit Wasser cremig gerührt" },
-        { "id": "salz", "form": "nach Geschmack" },
-        { "id": "pfeffer", "form": "nach Geschmack" }
+        {
+          "id": "dressing",
+          "form": "mit Wasser cremig gerührt"
+        },
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
       ],
       "alertText": "Dressing ist fertig. Jetzt die Bowl anrichten."
     },
@@ -84,26 +182,196 @@
       "title": "Bowl anrichten",
       "instruction": "Basis in Schalen geben. Protein und Gemüse in getrennten Bereichen darauf anordnen, Dressing darüberträufeln und mit Crunch bestreuen.",
       "durationMinutes": 5,
-      "equipmentIds": ["messer", "schneidebrett"],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
       "ingredients": [
-        { "id": "basis", "form": "in die Schalen gegeben" },
-        { "id": "protein", "form": "in Bereichen angeordnet" },
-        { "id": "dressing", "form": "darübergeträufelt" }
+        {
+          "id": "basis",
+          "form": "in die Schalen gegeben"
+        },
+        {
+          "id": "protein",
+          "form": "in Bereichen angeordnet"
+        },
+        {
+          "id": "dressing",
+          "form": "darübergeträufelt"
+        }
       ],
       "alertText": "Fertig! Bowl anrichten und genießen."
     }
   ],
   "compiler": {
     "guidance": [
-      { "id": "bowl-basis", "title": "Die Basis richtig garen", "text": "Spüle Reis und Quinoa vor dem Garen, bis das Wasser klar läuft. Nach dem Garen kurz ausdampfen lassen – so wird die Basis locker statt matschig." },
-      { "id": "bowl-balance", "title": "Ausgewogen aufbauen", "text": "Ein Drittel Basis, ein Drittel Protein und ein Drittel Gemüse ergeben eine sättigende Schale. Dressing und Crunch geben den letzten Schliff." },
-      { "id": "bowl-protein", "title": "Protein mit Charakter", "text": "Brate Protein kräftig an, damit es Textur bekommt. Kichererbsen und Tofu profitieren besonders von hoher Hitze." },
-      { "id": "bowl-dressing", "title": "Dressing erst am Schluss", "text": "Rühre das Dressing frisch an und gib es beim Anrichten darüber. So bleiben Crunch und Gemüse knackig.", "slotId": "sauce" }
+      {
+        "id": "bowl-basis",
+        "title": "Die Basis richtig garen",
+        "text": "Spüle Reis und Quinoa vor dem Garen, bis das Wasser klar läuft. Nach dem Garen kurz ausdampfen lassen – so wird die Basis locker statt matschig."
+      },
+      {
+        "id": "bowl-balance",
+        "title": "Ausgewogen aufbauen",
+        "text": "Ein Drittel Basis, ein Drittel Protein und ein Drittel Gemüse ergeben eine sättigende Schale. Dressing und Crunch geben den letzten Schliff."
+      },
+      {
+        "id": "bowl-protein",
+        "title": "Protein mit Charakter",
+        "text": "Brate Protein kräftig an, damit es Textur bekommt. Kichererbsen und Tofu profitieren besonders von hoher Hitze."
+      },
+      {
+        "id": "bowl-dressing",
+        "title": "Dressing erst am Schluss",
+        "text": "Rühre das Dressing frisch an und gib es beim Anrichten darüber. So bleiben Crunch und Gemüse knackig.",
+        "slotId": "sauce"
+      }
     ],
     "presets": [
-      { "id": "bowl-kichererbsen-tahini", "name": "Kichererbsen-Tahini-Bowl", "description": "Reis, knusprige Kichererbsen, Tomate, Gurke und Avocado mit Tahini-Dressing.", "selection": { "basis": ["reis"], "protein": ["kichererbsen"], "vegetables": ["gemuese-tomate", "gemuese-gurke", "gemuese-avocado"], "sauce": ["tahini"], "crunch": ["crunch-kerne"] } },
-      { "id": "bowl-haehnchen-reis", "name": "Hähnchen-Reis-Bowl", "description": "Herzhaft mit Joghurt-Kräuter-Dressing und Sesam.", "selection": { "basis": ["reis"], "protein": ["haehnchen"], "vegetables": ["gemuese-gurke", "gemuese-karotte", "gemuese-mais"], "sauce": ["joghurt"], "crunch": ["crunch-sesam"] } },
-      { "id": "bowl-tofu-erdnuss", "name": "Tofu-Erdnuss-Bowl", "description": "Quinoa, knuspriger Tofu, Rotkohl und Erdnussdressing.", "selection": { "basis": ["quinoa"], "protein": ["tofu"], "vegetables": ["gemuese-rotkohl", "gemuese-karotte", "gemuese-fruehlingszwiebel"], "sauce": ["erdnuss"], "crunch": ["crunch-erdnuesse"] } }
+      {
+        "id": "bowl-kichererbsen-tahini",
+        "name": "Kichererbsen-Tahini-Bowl",
+        "description": "Reis, knusprige Kichererbsen, Tomate, Gurke und Avocado mit Tahini-Dressing.",
+        "selection": {
+          "basis": [
+            "reis"
+          ],
+          "protein": [
+            "kichererbsen"
+          ],
+          "vegetables": [
+            "gemuese-tomate",
+            "gemuese-gurke",
+            "gemuese-avocado"
+          ],
+          "sauce": [
+            "tahini"
+          ],
+          "crunch": [
+            "crunch-kerne"
+          ]
+        }
+      },
+      {
+        "id": "bowl-haehnchen-reis",
+        "name": "Hähnchen-Reis-Bowl",
+        "description": "Herzhaft mit Joghurt-Kräuter-Dressing und Sesam.",
+        "selection": {
+          "basis": [
+            "reis"
+          ],
+          "protein": [
+            "haehnchen"
+          ],
+          "vegetables": [
+            "gemuese-gurke",
+            "gemuese-karotte",
+            "gemuese-mais"
+          ],
+          "sauce": [
+            "joghurt"
+          ],
+          "crunch": [
+            "crunch-sesam"
+          ]
+        }
+      },
+      {
+        "id": "bowl-tofu-erdnuss",
+        "name": "Tofu-Erdnuss-Bowl",
+        "description": "Quinoa, knuspriger Tofu, Rotkohl und Erdnussdressing.",
+        "selection": {
+          "basis": [
+            "quinoa"
+          ],
+          "protein": [
+            "tofu"
+          ],
+          "vegetables": [
+            "gemuese-rotkohl",
+            "gemuese-karotte",
+            "gemuese-fruehlingszwiebel"
+          ],
+          "sauce": [
+            "erdnuss"
+          ],
+          "crunch": [
+            "crunch-erdnuesse"
+          ]
+        }
+      },
+      {
+        "id": "bowl-falafel",
+        "name": "Falafel-Bowl",
+        "description": "Couscous, Falafel, Gurke, Tomate und Kimchi mit Tahini.",
+        "selection": {
+          "basis": [
+            "couscous"
+          ],
+          "protein": [
+            "falafel"
+          ],
+          "vegetables": [
+            "gemuese-gurke",
+            "gemuese-tomate",
+            "gemuese-kimchi"
+          ],
+          "sauce": [
+            "tahini"
+          ],
+          "crunch": [
+            "crunch-kerne"
+          ]
+        }
+      },
+      {
+        "id": "bowl-halloumi",
+        "name": "Halloumi-Bowl",
+        "description": "Bulgur, Halloumi, Zucchini und Avocado mit Miso-Ingwer.",
+        "selection": {
+          "basis": [
+            "bulgur"
+          ],
+          "protein": [
+            "halloumi"
+          ],
+          "vegetables": [
+            "gemuese-zucchini",
+            "gemuese-paprika",
+            "gemuese-avocado"
+          ],
+          "sauce": [
+            "miso"
+          ],
+          "crunch": [
+            "crunch-sesam"
+          ]
+        }
+      },
+      {
+        "id": "bowl-teriyaki-tofu",
+        "name": "Tofu-Miso-Bowl",
+        "description": "Reis, Tofu, Brokkoli und Karotte mit Miso-Ingwer.",
+        "selection": {
+          "basis": [
+            "reis"
+          ],
+          "protein": [
+            "tofu"
+          ],
+          "vegetables": [
+            "gemuese-brokkoli",
+            "gemuese-karotte",
+            "gemuese-fruehlingszwiebel"
+          ],
+          "sauce": [
+            "miso"
+          ],
+          "crunch": [
+            "crunch-sesam"
+          ]
+        }
+      }
     ],
     "slots": [
       {
@@ -112,12 +380,67 @@
         "description": "Getreide oder Pseudogetreide als Sättigungsgrundlage.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["reis"],
+        "defaultOptionIds": [
+          "reis"
+        ],
         "options": [
-          { "id": "reis", "name": "Reis", "description": "Locker gekocht oder als Klebreis.", "ingredients": [{ "id": "basis", "name": "Reis", "amount": 200, "unit": "g", "mandatory": true }] },
-          { "id": "quinoa", "name": "Quinoa", "description": "Nussig und proteinreich.", "ingredients": [{ "id": "basis", "name": "Quinoa", "amount": 180, "unit": "g", "mandatory": true }], "tip": "Vor dem Garen gründlich abspülen, damit die Bitterstoffe verschwinden." },
-          { "id": "couscous", "name": "Couscous", "description": "Quillt in heißer Brühe in wenigen Minuten.", "ingredients": [{ "id": "basis", "name": "Couscous", "amount": 180, "unit": "g", "mandatory": true }] },
-          { "id": "bulgur", "name": "Bulgur", "description": "Feiner Weizengrieß mit leichter Konsistenz.", "ingredients": [{ "id": "basis", "name": "Bulgur", "amount": 180, "unit": "g", "mandatory": true }] }
+          {
+            "id": "reis",
+            "name": "Reis",
+            "description": "Locker gekocht oder als Klebreis.",
+            "ingredients": [
+              {
+                "id": "basis",
+                "name": "Reis",
+                "amount": 200,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "quinoa",
+            "name": "Quinoa",
+            "description": "Nussig und proteinreich.",
+            "ingredients": [
+              {
+                "id": "basis",
+                "name": "Quinoa",
+                "amount": 180,
+                "unit": "g",
+                "mandatory": true
+              }
+            ],
+            "tip": "Vor dem Garen gründlich abspülen, damit die Bitterstoffe verschwinden."
+          },
+          {
+            "id": "couscous",
+            "name": "Couscous",
+            "description": "Quillt in heißer Brühe in wenigen Minuten.",
+            "ingredients": [
+              {
+                "id": "basis",
+                "name": "Couscous",
+                "amount": 180,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "bulgur",
+            "name": "Bulgur",
+            "description": "Feiner Weizengrieß mit leichter Konsistenz.",
+            "ingredients": [
+              {
+                "id": "basis",
+                "name": "Bulgur",
+                "amount": 180,
+                "unit": "g",
+                "mandatory": true
+              }
+            ]
+          }
         ]
       },
       {
@@ -126,14 +449,29 @@
         "description": "Der satte Kern der Bowl – pflanzlich oder mit Fisch und Fleisch.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["kichererbsen"],
+        "defaultOptionIds": [
+          "kichererbsen"
+        ],
         "options": [
           {
             "id": "kichererbsen",
             "name": "Kichererbsen",
             "description": "Abgetropft und knusprig angebraten.",
-            "ingredients": [{ "id": "protein", "name": "Kichererbsen", "amount": 1, "unit": "Dose (400 g)", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Kichererbsen",
+                "amount": 1,
+                "unit": "Dose (400 g)",
+                "mandatory": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-kichererbsen",
@@ -142,9 +480,18 @@
                 "title": "Kichererbsen knusprig anbraten",
                 "instruction": "Kichererbsen abgießen, abspülen und gut abtropfen lassen. In der Pfanne mit etwas Öl und Paprikapulver 5 Minuten rundum knusprig anbraten.",
                 "durationMinutes": 5,
-                "equipmentIds": ["sieb", "pfanne", "herd"],
+                "equipmentIds": [
+                  "sieb",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Mittlere bis hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "abgetropft und knusprig gebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "abgetropft und knusprig gebraten"
+                  }
+                ]
               }
             ]
           },
@@ -152,8 +499,25 @@
             "id": "haehnchen",
             "name": "Hähnchenbrust",
             "description": "In Streifen goldbraun gebraten.",
-            "ingredients": [{ "id": "protein", "name": "Hähnchenbrust", "amount": 300, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Hähnchenbrust",
+                "amount": 300,
+                "unit": "g",
+                "mandatory": true,
+                "alternatives": [
+                  "Tofu (vegan)",
+                  "Tempeh (vegetarisch)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-haehnchen",
@@ -162,9 +526,19 @@
                 "title": "Hähnchen braten",
                 "instruction": "Hähnchen in Streifen schneiden, salzen und in der Pfanne rundum goldbraun durchbraten. Kurz ruhen lassen.",
                 "durationMinutes": 8,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Mittlere bis hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "in Streifen gebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "in Streifen gebraten"
+                  }
+                ]
               }
             ]
           },
@@ -172,8 +546,21 @@
             "id": "tofu",
             "name": "Tofu",
             "description": "Würfel mit bissfester Kruste.",
-            "ingredients": [{ "id": "protein", "name": "Tofu", "amount": 300, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Tofu",
+                "amount": 300,
+                "unit": "g",
+                "mandatory": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-tofu",
@@ -182,9 +569,19 @@
                 "title": "Tofu knusprig anbraten",
                 "instruction": "Tofu in Würfel schneiden, trocken tupfen und in der Pfanne rundum knusprig anbraten.",
                 "durationMinutes": 6,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "gewürfelt und knusprig gebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "gewürfelt und knusprig gebraten"
+                  }
+                ]
               }
             ],
             "tip": "Tofu vorher pressen oder sehr gut abtupfen – so wird er richtig kross."
@@ -193,8 +590,25 @@
             "id": "lachs",
             "name": "Lachs",
             "description": "Mit knuspriger Haut gebraten.",
-            "ingredients": [{ "id": "protein", "name": "Lachsfilet", "amount": 250, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Lachsfilet",
+                "amount": 250,
+                "unit": "g",
+                "mandatory": true,
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Herzhaftes Pilzragout (vegetarisch)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-lachs",
@@ -203,9 +617,17 @@
                 "title": "Lachs garen",
                 "instruction": "Lachs salzen und in der Pfanne auf der Hautseite 4 Minuten knusprig braten, wenden und kurz fertig garen.",
                 "durationMinutes": 8,
-                "equipmentIds": ["pfanne", "herd"],
+                "equipmentIds": [
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Mittlere Hitze, Hautseite zuerst",
-                "ingredients": [{ "id": "protein", "form": "in Stücken gegart" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "in Stücken gegart"
+                  }
+                ]
               }
             ]
           },
@@ -213,8 +635,25 @@
             "id": "rind",
             "name": "Rinderhüfte",
             "description": "Kurz und scharf gebraten.",
-            "ingredients": [{ "id": "protein", "name": "Rinderhüfte", "amount": 300, "unit": "g", "mandatory": true }],
-            "equipment": [{ "id": "pfanne", "mandatory": true }],
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Rinderhüfte",
+                "amount": 300,
+                "unit": "g",
+                "mandatory": true,
+                "alternatives": [
+                  "Sojagranulat (vegan)",
+                  "Tempeh (vegetarisch)"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
             "steps": [
               {
                 "id": "protein-rind",
@@ -223,9 +662,70 @@
                 "title": "Rindfleisch anbraten",
                 "instruction": "Rindfleisch in Streifen schneiden, salzen und in der heißen Pfanne 2 Minuten pro Seite scharf anbraten.",
                 "durationMinutes": 6,
-                "equipmentIds": ["messer", "schneidebrett", "pfanne", "herd"],
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "pfanne",
+                  "herd"
+                ],
                 "equipmentState": "Hohe Hitze",
-                "ingredients": [{ "id": "protein", "form": "in Streifen gebraten" }]
+                "ingredients": [
+                  {
+                    "id": "protein",
+                    "form": "in Streifen gebraten"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "halloumi",
+            "name": "Halloumi",
+            "description": "In Scheiben goldbraun gebraten.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Halloumi",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "g",
+                "alternatives": [
+                  "Räuchertofu (vegan)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "falafel",
+            "name": "Falafel",
+            "description": "Knusprig erwärmt und halbiert.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Falafel",
+                "mandatory": true,
+                "amount": 8,
+                "unit": "Stk.",
+                "alternatives": [
+                  "Kichererbsen (vegan)"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "edamame",
+            "name": "Edamame",
+            "description": "Gedämpft und leicht gesalzen.",
+            "ingredients": [
+              {
+                "id": "protein",
+                "name": "Edamame",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "g",
+                "alternatives": [
+                  "Erbsen"
+                ]
               }
             ]
           }
@@ -239,14 +739,178 @@
         "maxSelections": 4,
         "defaultOptionIds": [],
         "options": [
-          { "id": "gemuese-tomate", "name": "Tomaten", "description": "Gehackt oder in Spalten.", "ingredients": [{ "id": "gemuese-tomate", "name": "Tomaten", "amount": 2, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-gurke", "name": "Gurke", "description": "In feinen Scheiben.", "ingredients": [{ "id": "gemuese-gurke", "name": "Gurke", "amount": 0.5, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-karotte", "name": "Karotten", "description": "Geraspelt oder in feinen Streifen.", "ingredients": [{ "id": "gemuese-karotte", "name": "Karotten", "amount": 2, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-avocado", "name": "Avocado", "description": "In Scheiben oder gewürfelt.", "ingredients": [{ "id": "gemuese-avocado", "name": "Avocado", "amount": 1, "unit": "Stk.", "mandatory": false }], "tip": "Erst kurz vor dem Anrichten schneiden und mit Zitrone beträufeln." },
-          { "id": "gemuese-rotkohl", "name": "Rotkohl", "description": "Fein geschnitten für Biss und Farbe.", "ingredients": [{ "id": "gemuese-rotkohl", "name": "Rotkohl", "amount": 100, "unit": "g", "mandatory": false }] },
-          { "id": "gemuese-mais", "name": "Mais", "description": "Abgetropft, süß und knackig.", "ingredients": [{ "id": "gemuese-mais", "name": "Mais", "amount": 100, "unit": "g", "mandatory": false }] },
-          { "id": "gemuese-paprika", "name": "Paprika", "description": "In Streifen geschnitten.", "ingredients": [{ "id": "gemuese-paprika", "name": "Paprika", "amount": 1, "unit": "Stk.", "mandatory": false }] },
-          { "id": "gemuese-fruehlingszwiebel", "name": "Frühlingszwiebeln", "description": "In feinen Ringen.", "ingredients": [{ "id": "gemuese-fruehlingszwiebel", "name": "Frühlingszwiebeln", "amount": 2, "unit": "Stk.", "mandatory": false }] }
+          {
+            "id": "gemuese-tomate",
+            "name": "Tomaten",
+            "description": "Gehackt oder in Spalten.",
+            "ingredients": [
+              {
+                "id": "gemuese-tomate",
+                "name": "Tomaten",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-gurke",
+            "name": "Gurke",
+            "description": "In feinen Scheiben.",
+            "ingredients": [
+              {
+                "id": "gemuese-gurke",
+                "name": "Gurke",
+                "amount": 0.5,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-karotte",
+            "name": "Karotten",
+            "description": "Geraspelt oder in feinen Streifen.",
+            "ingredients": [
+              {
+                "id": "gemuese-karotte",
+                "name": "Karotten",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-avocado",
+            "name": "Avocado",
+            "description": "In Scheiben oder gewürfelt.",
+            "ingredients": [
+              {
+                "id": "gemuese-avocado",
+                "name": "Avocado",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ],
+            "tip": "Erst kurz vor dem Anrichten schneiden und mit Zitrone beträufeln."
+          },
+          {
+            "id": "gemuese-rotkohl",
+            "name": "Rotkohl",
+            "description": "Fein geschnitten für Biss und Farbe.",
+            "ingredients": [
+              {
+                "id": "gemuese-rotkohl",
+                "name": "Rotkohl",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-mais",
+            "name": "Mais",
+            "description": "Abgetropft, süß und knackig.",
+            "ingredients": [
+              {
+                "id": "gemuese-mais",
+                "name": "Mais",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-paprika",
+            "name": "Paprika",
+            "description": "In Streifen geschnitten.",
+            "ingredients": [
+              {
+                "id": "gemuese-paprika",
+                "name": "Paprika",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-fruehlingszwiebel",
+            "name": "Frühlingszwiebeln",
+            "description": "In feinen Ringen.",
+            "ingredients": [
+              {
+                "id": "gemuese-fruehlingszwiebel",
+                "name": "Frühlingszwiebeln",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "gemuese-brokkoli",
+            "name": "Brokkoli",
+            "description": "In Röschen, kurz blanchiert.",
+            "ingredients": [
+              {
+                "id": "gemuese-brokkoli",
+                "name": "Brokkoli",
+                "mandatory": false,
+                "amount": 200,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "gemuese-mango",
+            "name": "Mango",
+            "description": "Gewürfelt für eine fruchtige Süße.",
+            "ingredients": [
+              {
+                "id": "gemuese-mango",
+                "name": "Mango",
+                "mandatory": false,
+                "amount": 0.5,
+                "unit": "Stk."
+              }
+            ]
+          },
+          {
+            "id": "gemuese-kimchi",
+            "name": "Kimchi",
+            "description": "Scharf fermentiert für den Kick.",
+            "ingredients": [
+              {
+                "id": "gemuese-kimchi",
+                "name": "Kimchi",
+                "mandatory": false,
+                "amount": 100,
+                "unit": "g",
+                "alternatives": [
+                  "Sauerkraut"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gemuese-zucchini",
+            "name": "Zucchini",
+            "description": "In Scheiben angebraten.",
+            "ingredients": [
+              {
+                "id": "gemuese-zucchini",
+                "name": "Zucchini",
+                "mandatory": false,
+                "amount": 1,
+                "unit": "Stk."
+              }
+            ]
+          }
         ]
       },
       {
@@ -255,15 +919,29 @@
         "description": "Verbindet alle Komponenten.",
         "selection": "single",
         "required": true,
-        "defaultOptionIds": ["tahini"],
+        "defaultOptionIds": [
+          "tahini"
+        ],
         "options": [
           {
             "id": "tahini",
             "name": "Tahini-Zitrone",
             "description": "Cremig, nussig und frisch.",
             "ingredients": [
-              { "id": "dressing", "name": "Tahini", "amount": 3, "unit": "EL", "mandatory": true },
-              { "id": "dressing-zitrone", "name": "Zitrone", "amount": 1, "unit": "Stk.", "mandatory": true }
+              {
+                "id": "dressing",
+                "name": "Tahini",
+                "amount": 3,
+                "unit": "EL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-zitrone",
+                "name": "Zitrone",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true
+              }
             ]
           },
           {
@@ -271,8 +949,20 @@
             "name": "Joghurt-Kräuter",
             "description": "Leicht und kühl.",
             "ingredients": [
-              { "id": "dressing", "name": "Naturjoghurt", "amount": 150, "unit": "g", "mandatory": true },
-              { "id": "dressing-kraeuter", "name": "Frische Kräuter", "amount": 0.5, "unit": "Bund", "mandatory": false }
+              {
+                "id": "dressing",
+                "name": "Naturjoghurt",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-kraeuter",
+                "name": "Frische Kräuter",
+                "amount": 0.5,
+                "unit": "Bund",
+                "mandatory": false
+              }
             ]
           },
           {
@@ -280,9 +970,27 @@
             "name": "Soja-Ingwer",
             "description": "Salzig-würzig mit Ingwer und Limette.",
             "ingredients": [
-              { "id": "dressing", "name": "Sojasauce", "amount": 2, "unit": "EL", "mandatory": true },
-              { "id": "dressing-ingwer", "name": "Frischer Ingwer", "amount": 15, "unit": "g", "mandatory": true },
-              { "id": "dressing-limette", "name": "Limette", "amount": 1, "unit": "Stk.", "mandatory": false }
+              {
+                "id": "dressing",
+                "name": "Sojasauce",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-ingwer",
+                "name": "Frischer Ingwer",
+                "amount": 15,
+                "unit": "g",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-limette",
+                "name": "Limette",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": false
+              }
             ]
           },
           {
@@ -290,9 +998,75 @@
             "name": "Erdnuss-Limette",
             "description": "Reichhaltig mit säuerlicher Spitze.",
             "ingredients": [
-              { "id": "dressing", "name": "Erdnussmus", "amount": 2, "unit": "EL", "mandatory": true },
-              { "id": "dressing-limette", "name": "Limette", "amount": 1, "unit": "Stk.", "mandatory": true },
-              { "id": "dressing-sojasauce", "name": "Sojasauce", "amount": 1, "unit": "EL", "mandatory": true }
+              {
+                "id": "dressing",
+                "name": "Erdnussmus",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-limette",
+                "name": "Limette",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true
+              },
+              {
+                "id": "dressing-sojasauce",
+                "name": "Sojasauce",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": true
+              }
+            ]
+          },
+          {
+            "id": "miso",
+            "name": "Miso-Ingwer",
+            "description": "Würzig-umami mit Miso und Ingwer.",
+            "ingredients": [
+              {
+                "id": "dressing",
+                "name": "Miso-Paste",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "EL",
+                "alternatives": [
+                  "Sojasauce"
+                ]
+              },
+              {
+                "id": "dressing-ingwer",
+                "name": "Frischer Ingwer",
+                "mandatory": true,
+                "amount": 10,
+                "unit": "g"
+              }
+            ]
+          },
+          {
+            "id": "wasabi",
+            "name": "Wasabi-Joghurt",
+            "description": "Cremig und leicht scharf.",
+            "ingredients": [
+              {
+                "id": "dressing",
+                "name": "Naturjoghurt",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Sojajoghurt (vegan)"
+                ]
+              },
+              {
+                "id": "dressing-wasabi",
+                "name": "Wasabi",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "TL"
+              }
             ]
           }
         ]
@@ -305,10 +1079,76 @@
         "maxSelections": 2,
         "defaultOptionIds": [],
         "options": [
-          { "id": "crunch-kerne", "name": "Kürbiskerne", "description": "Geröstet oder natur.", "ingredients": [{ "id": "crunch-kerne", "name": "Kürbiskerne", "amount": 2, "unit": "EL", "mandatory": false }] },
-          { "id": "crunch-sesam", "name": "Sesam", "description": "Kurz in der Pfanne geröstet.", "ingredients": [{ "id": "crunch-sesam", "name": "Sesam", "amount": 1, "unit": "EL", "mandatory": false }] },
-          { "id": "crunch-erdnuesse", "name": "Erdnüsse", "description": "Grob gehackt.", "ingredients": [{ "id": "crunch-erdnuesse", "name": "Erdnüsse", "amount": 2, "unit": "EL", "mandatory": false }] },
-          { "id": "crunch-roestzwiebeln", "name": "Röstzwiebeln", "description": "Fertig gekauft oder selbst geröstet.", "ingredients": [{ "id": "crunch-roestzwiebeln", "name": "Röstzwiebeln", "amount": 2, "unit": "EL", "mandatory": false }] }
+          {
+            "id": "crunch-kerne",
+            "name": "Kürbiskerne",
+            "description": "Geröstet oder natur.",
+            "ingredients": [
+              {
+                "id": "crunch-kerne",
+                "name": "Kürbiskerne",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "crunch-sesam",
+            "name": "Sesam",
+            "description": "Kurz in der Pfanne geröstet.",
+            "ingredients": [
+              {
+                "id": "crunch-sesam",
+                "name": "Sesam",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "crunch-erdnuesse",
+            "name": "Erdnüsse",
+            "description": "Grob gehackt.",
+            "ingredients": [
+              {
+                "id": "crunch-erdnuesse",
+                "name": "Erdnüsse",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "crunch-roestzwiebeln",
+            "name": "Röstzwiebeln",
+            "description": "Fertig gekauft oder selbst geröstet.",
+            "ingredients": [
+              {
+                "id": "crunch-roestzwiebeln",
+                "name": "Röstzwiebeln",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": false
+              }
+            ]
+          },
+          {
+            "id": "crunch-sprossen",
+            "name": "Sojasprossen",
+            "description": "Frisch und knackig.",
+            "ingredients": [
+              {
+                "id": "crunch-sprossen",
+                "name": "Sojasprossen",
+                "mandatory": false,
+                "amount": 100,
+                "unit": "g"
+              }
+            ]
+          }
         ]
       }
     ]

@@ -1,0 +1,304 @@
+{
+  "id": "gr-loukoumades",
+  "title": "Loukoumades",
+  "description": "Goldbraune Hefebällchen mit Honig, Zimt und Walnüssen. Die griechischen Teigkrapfen sind außen knusprig und innen luftig.",
+  "images": [
+    "media/recipes/gr-loukoumades.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Griechische Küche",
+    "Vegetarisch",
+    "Dessert",
+    "Süß",
+    "Gebäck"
+  ],
+  "totalMinutes": 31,
+  "leadTimeMinutes": 60,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "hefe",
+      "name": "Frische Hefe",
+      "mandatory": true,
+      "amount": 7,
+      "unit": "g",
+      "alternatives": [
+        "1 Päckchen Trockenhefe"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Lauwarmes Wasser",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "oel",
+      "name": "Öl zum Frittieren",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l"
+    },
+    {
+      "id": "honig",
+      "name": "Honig",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Zuckersirup (vegan)"
+      ]
+    },
+    {
+      "id": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "walnuesse",
+      "name": "Walnüsse",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "sesam",
+      "name": "Sesam",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 18
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 28,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "hefe",
+        "wasser",
+        "zucker",
+        "salz",
+        "oel",
+        "honig",
+        "zimt",
+        "walnuesse",
+        "sesam"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    },
+    {
+      "id": "teig-gehen",
+      "title": "Teig gehen lassen",
+      "description": "Hefe in lauwarmem Wasser mit Zucker auflösen, mit Mehl und Salz zu einem weichen Teig verrühren und abgedeckt etwa 60 Minuten gehen lassen, bis sich der Teig sichtbar vergrößert hat.",
+      "durationMinutes": 60,
+      "ingredientIds": [
+        "mehl",
+        "hefe",
+        "wasser"
+      ],
+      "equipmentIds": [
+        "messer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Hefe in lauwarmem Wasser mit Zucker auflösen. Mehl und Salz zugeben und einen weichen Teig rühren. Abgedeckt 60 Minuten gehen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Öl zum Frittieren bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl zum Frittieren"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Hauptzutat hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Hauptzutat garen",
+      "instruction": "Öl in einem Topf auf 170 °C erhitzen. Mit einem Teelöffel kleine Teigportionen abstechen und portionsweise 3–4 Minuten goldbraun frittieren, dabei wenden. Auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "wasser",
+          "form": "Lauwarmes Wasser"
+        },
+        {
+          "id": "hefe",
+          "form": "Frische Hefe"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "honig",
+          "form": "Honig"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        }
+      ],
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Loukoumades mit Honig beträufeln und mit Zimt, Walnüssen und Sesam bestreut warm servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "honig",
+          "form": "Honig"
+        },
+        {
+          "id": "walnuesse",
+          "form": "Walnüsse"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

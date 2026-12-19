@@ -18,7 +18,7 @@ Deep Cuisine is a German progressive web app for guided cooking. It runs entirel
 - **Session handover:** When the user asks to close the session, follow the skill's close-session protocol: update touched feature state and tasks, update `specs/README.md` and rewrite `HANDOVER.md`. Do not start new work during handover.
 - **Documentation rules:** Record successes and current state. Do not document failures, known issues or bug logs. Do not hardcode operational numbers such as file sizes, checksums or operation durations. Do not record historical facts or changelogs; git owns history. Use present tense.
 - **Lean engineering:** Keep dependencies and testing lean. Prefer TypeScript checks and a production build; add targeted tests only where behavior is subtle or risky.
-- **Commits and publishing:** Commit or push only when the user asks or when the current task explicitly requires publishing to GitHub Pages.
+- **Commits and publishing:** Always commit and push completed work so the user can test it on GitHub Pages, unless the user explicitly asks not to push.
 
 ## Commands
 

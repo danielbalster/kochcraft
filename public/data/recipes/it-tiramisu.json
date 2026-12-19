@@ -1,0 +1,247 @@
+{
+  "id": "it-tiramisu",
+  "title": "Tiramisu",
+  "description": "Klassisches Tiramisu aus Espresso, Löffelbiskuits und Mascarponecreme. Über Nacht gekühlt schmeckt es am besten.",
+  "images": [
+    "media/recipes/it-tiramisu.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Vegetarisch",
+    "Dessert",
+    "Süß",
+    "Klassiker"
+  ],
+  "totalMinutes": 24,
+  "leadTimeMinutes": 240,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mascarpone",
+      "name": "Mascarpone",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "vegane Mascarpone"
+      ]
+    },
+    {
+      "id": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 70,
+      "unit": "g"
+    },
+    {
+      "id": "loeffelbiskuits",
+      "name": "Löffelbiskuits",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "espresso",
+      "name": "Starker Espresso",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "starker Kaffee"
+      ]
+    },
+    {
+      "id": "kakao",
+      "name": "Kakaopulver",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 16,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mascarpone",
+        "eier",
+        "zucker",
+        "loeffelbiskuits",
+        "espresso",
+        "kakao",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "tiramisu-kuehlen",
+      "title": "Tiramisu kühlen",
+      "description": "Tiramisu abgedeckt mindestens 4 Stunden, idealerweise über Nacht, im Kühlschrank durchziehen lassen.",
+      "durationMinutes": 240
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Espresso zubereiten und abkühlen lassen. Eier trennen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "loeffelbiskuits",
+          "form": "Löffelbiskuits"
+        },
+        {
+          "id": "espresso",
+          "form": "Starker Espresso"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Masse anrühren."
+    },
+    {
+      "id": "anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Creme anrühren",
+      "instruction": "Eigelb mit Zucker schaumig schlagen. Mascarpone löffelweise unterrühren. Eiweiß steif schlagen und vorsichtig unterheben.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "mascarpone",
+          "form": "Mascarpone"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "kakao",
+          "form": "Kakaopulver"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Mascarpone, Eier und Zucker im Behälter der Küchenmaschine mit Kochfunktion auf mittlerer Stufe cremig vermengen.",
+          "durationMinutes": 4,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: mittlere Stufe"
+        }
+      },
+      "alertText": "Die Creme ist fertig. Jetzt schichten und anrichten."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "fertig",
+      "title": "Schichten und anrichten",
+      "instruction": "Löffelbiskuits kurz in den Espresso tauchen und den Boden einer Form damit auslegen. Mascarponecreme darauf verteilen, zweite Lage Biskuits und restliche Creme schichten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "loeffelbiskuits",
+          "form": "Löffelbiskuits"
+        },
+        {
+          "id": "espresso",
+          "form": "Starker Espresso"
+        }
+      ],
+      "alertText": "Fertig angerichtet. Kurz kühlen und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Vor dem Servieren mit Kakao bestäuben und in Stücke schneiden.",
+      "durationMinutes": 3,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

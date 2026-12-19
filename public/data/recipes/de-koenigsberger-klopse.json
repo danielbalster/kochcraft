@@ -1,0 +1,351 @@
+{
+  "id": "de-koenigsberger-klopse",
+  "title": "Königsberger Klopse",
+  "description": "Zarte Hackfleischklöße in heller Kapernsauce mit Zitrone und Sahne. Die Klopse ziehen in Brühe gar und die Sauce wird daraus gebunden.",
+  "images": [
+    "media/recipes/de-koenigsberger-klopse.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Klassiker",
+    "Ostpreußen"
+  ],
+  "totalMinutes": 52,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Rinderhackfleisch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Sojagranulat-Klöße (vegan)",
+        "Linsen-Klöße (vegetarisch)"
+      ]
+    },
+    {
+      "id": "broetchen",
+      "name": "Altbackenes Brötchen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "ei",
+      "name": "Ei",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "bruehe",
+      "name": "Fleischbrühe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l",
+      "alternatives": [
+        "Gemüsebrühe"
+      ]
+    },
+    {
+      "id": "kapern",
+      "name": "Kapern",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ]
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "formen",
+      "name": "Formen",
+      "startMinute": 20,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 35,
+      "durationMinutes": 14
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 49,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "hackfleisch",
+        "broetchen",
+        "ei",
+        "zwiebel",
+        "bruehe",
+        "kapern",
+        "sahne",
+        "zitrone",
+        "butter",
+        "mehl",
+        "salz",
+        "pfeffer",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig",
+      "phaseId": "vorbereiten",
+      "title": "Teig zubereiten",
+      "instruction": "Brötchen in Wasser einweichen und gut ausdrücken. Mit Hackfleisch, Ei, fein gewürfelter Zwiebel, Salz und Pfeffer zu einer glatten Masse verkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Rinderhackfleisch"
+        }
+      ],
+      "alertText": "Der Teig ruht. Jetzt die Füllung vorbereiten."
+    },
+    {
+      "id": "fuellung",
+      "phaseId": "vorbereiten",
+      "title": "Füllung vorbereiten",
+      "instruction": "Die Masse 10 Minuten kühl ruhen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "broetchen",
+          "form": "Altbackenes Brötchen"
+        },
+        {
+          "id": "ei",
+          "form": "Ei"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        }
+      ],
+      "alertText": "Die Füllung ist fertig. Jetzt die Teiglinge formen."
+    },
+    {
+      "id": "formen",
+      "phaseId": "formen",
+      "title": "Füllen und formen",
+      "instruction": "Mit feuchten Händen 8 gleichmäßige Klopse formen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Rinderhackfleisch"
+        },
+        {
+          "id": "broetchen",
+          "form": "Altbackenes Brötchen"
+        },
+        {
+          "id": "ei",
+          "form": "Ei"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        }
+      ],
+      "alertText": "Alle Teiglinge sind geformt. Jetzt garen."
+    },
+    {
+      "id": "garen",
+      "phaseId": "garen",
+      "title": "Teiglinge garen",
+      "instruction": "Brühe erhitzen. Klopse hineingeben und bei kleiner Hitze 12–14 Minuten gar ziehen lassen. Mit dem Schaumlöffel herausnehmen und die Brühe aufbewahren.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "alertText": "Die Teiglinge sind gar. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Butter schmelzen, Mehl darin anschwitzen und mit der Kochbrühe zur glatten Sauce aufgießen. Sahne, Kapern und Zitronensaft zugeben, mit Salz und Pfeffer abschmecken. Klopse in die Sauce geben und mit Petersilie bestreuen.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Fleischbrühe"
+        },
+        {
+          "id": "kapern",
+          "form": "Kapern"
+        },
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Heiß servieren."
+    }
+  ]
+}

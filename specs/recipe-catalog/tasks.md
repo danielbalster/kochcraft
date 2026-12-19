@@ -11,4 +11,6 @@
 - [x] Build recipe detail screen with media, description, metadata, lead-time hint and portion stepper.
 - [x] Persist portion selection per recipe.
 - [x] Link recipe detail to all flow screens.
+- [x] Add category tags and home screen category filters with counts and descriptions.
+- [x] Add the bread baking section to the catalog.
 - [ ] Review and approve the recipe catalog feature with the user.

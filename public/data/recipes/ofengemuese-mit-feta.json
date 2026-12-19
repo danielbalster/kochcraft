@@ -2,39 +2,168 @@
   "id": "ofengemuese-mit-feta",
   "title": "Ofengemüse mit Feta",
   "description": "Buntes Gemüse vom Blech mit würzigem Feta. Ein unkompliziertes Sommer- und Herbstgericht, das größtenteils von selbst im Ofen gart – alternativ aus der Heißluftfritteuse.",
-  "images": ["media/recipes/ofengemuese-mit-feta.svg"],
+  "images": [
+    "media/recipes/ofengemuese-mit-feta.svg"
+  ],
   "servings": 4,
-  "seasons": ["summer", "autumn"],
-  "tags": ["Hauptgericht", "Vegetarisch", "Ofen", "Sommer", "Herbst"],
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Ofen",
+    "Sommer",
+    "Herbst"
+  ],
   "totalMinutes": 40,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
-    { "id": "kartoffeln", "name": "Kartoffeln", "amount": 600, "unit": "g", "mandatory": true, "alternatives": ["Süßkartoffeln"] },
-    { "id": "zucchini", "name": "Zucchini", "amount": 2, "unit": "Stk.", "mandatory": true },
-    { "id": "paprika", "name": "Paprika", "amount": 2, "unit": "Stk.", "mandatory": true, "alternatives": ["Aubergine"] },
-    { "id": "rote-zwiebel", "name": "Rote Zwiebeln", "amount": 2, "unit": "Stk.", "mandatory": true },
-    { "id": "knoblauch", "name": "Knoblauch", "amount": 3, "unit": "Zehen", "mandatory": false },
-    { "id": "feta", "name": "Feta", "amount": 200, "unit": "g", "mandatory": true, "alternatives": ["Räuchertofu (vegan)"] },
-    { "id": "oel", "name": "Olivenöl", "amount": 4, "unit": "EL", "mandatory": true, "alternatives": ["Rapsöl"] },
-    { "id": "salz", "name": "Salz", "mandatory": true },
-    { "id": "pfeffer", "name": "Pfeffer", "mandatory": true },
-    { "id": "paprikapulver", "name": "Paprikapulver", "amount": 2, "unit": "TL", "mandatory": true, "alternatives": ["Kräuter der Provence"] },
-    { "id": "thymian", "name": "Thymian", "amount": 2, "unit": "Zweige", "mandatory": false, "alternatives": ["Rosmarin"] },
-    { "id": "chili", "name": "Chiliflocken", "amount": 1, "unit": "Prise", "mandatory": false }
+    {
+      "id": "kartoffeln",
+      "name": "Kartoffeln",
+      "amount": 600,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Süßkartoffeln"
+      ]
+    },
+    {
+      "id": "zucchini",
+      "name": "Zucchini",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true
+    },
+    {
+      "id": "paprika",
+      "name": "Paprika",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "alternatives": [
+        "Aubergine"
+      ]
+    },
+    {
+      "id": "rote-zwiebel",
+      "name": "Rote Zwiebeln",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauch",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": false
+    },
+    {
+      "id": "feta",
+      "name": "Feta",
+      "amount": 200,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Räuchertofu (vegan)"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Olivenöl",
+      "amount": 4,
+      "unit": "EL",
+      "mandatory": true,
+      "alternatives": [
+        "Rapsöl"
+      ]
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "paprikapulver",
+      "name": "Paprikapulver",
+      "amount": 2,
+      "unit": "TL",
+      "mandatory": true,
+      "alternatives": [
+        "Kräuter der Provence"
+      ]
+    },
+    {
+      "id": "thymian",
+      "name": "Thymian",
+      "amount": 2,
+      "unit": "Zweige",
+      "mandatory": false,
+      "alternatives": [
+        "Rosmarin"
+      ]
+    },
+    {
+      "id": "chili",
+      "name": "Chiliflocken",
+      "amount": 1,
+      "unit": "Prise",
+      "mandatory": false
+    }
   ],
   "equipment": [
-    { "id": "messer", "mandatory": true },
-    { "id": "schneidebrett", "mandatory": true },
-    { "id": "backblech", "mandatory": true },
-    { "id": "backofen", "mandatory": true },
-    { "id": "schaeler", "mandatory": false },
-    { "id": "airfryer", "mandatory": false },
-    { "id": "waage", "mandatory": false }
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": false
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
   ],
   "phases": [
-    { "id": "garen", "name": "Im Ofen garen", "startMinute": 0, "durationMinutes": 32 },
-    { "id": "ueberbacken", "name": "Feta überbacken", "startMinute": 32, "durationMinutes": 8 }
+    {
+      "id": "garen",
+      "name": "Im Ofen garen",
+      "startMinute": 0,
+      "durationMinutes": 32
+    },
+    {
+      "id": "ueberbacken",
+      "name": "Feta überbacken",
+      "startMinute": 32,
+      "durationMinutes": 8
+    }
   ],
   "preparation": [
     {
@@ -42,24 +171,47 @@
       "title": "Gemüse waschen und schneiden",
       "description": "Kartoffeln schälen und in Spalten schneiden. Zucchini und Paprika waschen, putzen und in mundgerechte Stücke schneiden. Zwiebeln in Spalten teilen.",
       "durationMinutes": 15,
-      "ingredientIds": ["kartoffeln", "zucchini", "paprika", "rote-zwiebel"],
-      "equipmentIds": ["messer", "schneidebrett", "schaeler"]
+      "ingredientIds": [
+        "kartoffeln",
+        "zucchini",
+        "paprika",
+        "rote-zwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
     },
     {
       "id": "feta-vorbereiten",
       "title": "Feta vorbereiten",
       "description": "Feta in Würfel schneiden oder grob zerbröckeln und kühl stellen.",
       "durationMinutes": 2,
-      "ingredientIds": ["feta"],
-      "equipmentIds": ["messer", "schneidebrett"]
+      "ingredientIds": [
+        "feta"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
     },
     {
       "id": "gewuerzmischung",
       "title": "Öl-Gewürz-Mischung anrühren",
       "description": "Olivenöl mit Salz, Pfeffer, Paprikapulver und optional Knoblauch und Thymian in einer großen Schüssel verrühren.",
       "durationMinutes": 3,
-      "ingredientIds": ["oel", "salz", "pfeffer", "paprikapulver", "knoblauch", "thymian"],
-      "equipmentIds": ["waage"]
+      "ingredientIds": [
+        "oel",
+        "salz",
+        "pfeffer",
+        "paprikapulver",
+        "knoblauch",
+        "thymian"
+      ],
+      "equipmentIds": [
+        "waage"
+      ]
     }
   ],
   "steps": [
@@ -70,12 +222,30 @@
       "instruction": "Das vorbereitete Gemüse in die Schüssel mit der Öl-Gewürz-Mischung geben und alles gründlich vermengen.",
       "equipmentIds": [],
       "ingredients": [
-        { "id": "kartoffeln", "form": "in Spalten" },
-        { "id": "zucchini", "form": "in Stücken" },
-        { "id": "paprika", "form": "in Stücken" },
-        { "id": "rote-zwiebel", "form": "in Spalten" },
-        { "id": "oel", "form": "4 EL" },
-        { "id": "paprikapulver", "form": "2 TL" }
+        {
+          "id": "kartoffeln",
+          "form": "in Spalten"
+        },
+        {
+          "id": "zucchini",
+          "form": "in Stücken"
+        },
+        {
+          "id": "paprika",
+          "form": "in Stücken"
+        },
+        {
+          "id": "rote-zwiebel",
+          "form": "in Spalten"
+        },
+        {
+          "id": "oel",
+          "form": "4 EL"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "2 TL"
+        }
       ],
       "nextHint": "Backofen auf 200 °C Ober-/Unterhitze vorheizen."
     },
@@ -85,7 +255,10 @@
       "title": "Gemüse im Ofen garen",
       "instruction": "Gemüse auf dem Backblech gleichmäßig verteilen und im vorgeheizten Backofen bei 200 °C Ober-/Unterhitze 32 Minuten garen. Nach der Hälfte der Zeit einmal wenden.",
       "durationMinutes": 32,
-      "equipmentIds": ["backofen", "backblech"],
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
       "equipmentState": "200 °C Ober-/Unterhitze, mittlere Schiene",
       "variants": {
         "airfryer": {
@@ -102,11 +275,20 @@
       "title": "Feta überbacken",
       "instruction": "Feta über dem Gemüse verteilen und weitere 8 Minuten überbacken, bis der Käse goldbraun ist.",
       "durationMinutes": 8,
-      "equipmentIds": ["backofen", "backblech"],
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
       "equipmentState": "200 °C Ober-/Unterhitze",
       "ingredients": [
-        { "id": "feta", "form": "zerbröckelt" },
-        { "id": "chili", "form": "optional zum Bestreuen" }
+        {
+          "id": "feta",
+          "form": "zerbröckelt"
+        },
+        {
+          "id": "chili",
+          "form": "optional zum Bestreuen"
+        }
       ],
       "variants": {
         "airfryer": {
