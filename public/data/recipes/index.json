@@ -28,6 +28,10 @@
     "de-kaiserschmarrn.json",
     "de-sauerbraten.json",
     "de-wiener-schnitzel.json",
+    "de-haehnchen-schnitzel.json",
+    "de-sellerie-schnitzel.json",
+    "de-zucchini-schnitzel.json",
+    "de-gemueseschnitzel.json",
     "de-koenigsberger-klopse.json",
     "de-rinderrouladen.json",
     "de-forelle-muellerin.json",
@@ -92,6 +96,7 @@
     "as-kung-pao-haehnchen.json",
     "as-pad-thai-garnelen.json",
     "as-satay-ayam.json",
+    "as-chinesisch-fruehlingsrollen.json",
     "in-dal-tadka.json",
     "in-dal-makhani.json",
     "in-palak-paneer.json",
@@ -327,6 +332,7 @@
     "basis-gruene-currypaste.json",
     "basis-rote-currypaste.json",
     "basis-kartoffelpuree.json",
-    "basis-apfelmus.json"
+    "basis-apfelmus.json",
+    "basis-schnitzelpanade.json"
   ]
 }

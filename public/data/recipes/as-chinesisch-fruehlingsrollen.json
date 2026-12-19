@@ -1,0 +1,481 @@
+{
+  "id": "as-chinesisch-fruehlingsrollen",
+  "title": "Frühlingsrollen",
+  "description": "Knusprige chinesische Frühlingsrollen mit Chinakohl, Möhren, Champignons und Glasnudeln, auf der Rollmatte gewickelt und goldbraun frittiert. Dazu süß-scharfe Chilisauce.",
+  "images": [
+    "media/recipes/as-chinesisch-fruehlingsrollen.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Chinesisch",
+    "Frühlingsrollen",
+    "Knusprig",
+    "Snack"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fruehlingsrollenteig",
+      "name": "Frühlingsrollenteig (rechteckige Blätter)",
+      "mandatory": true,
+      "amount": 12,
+      "unit": "Blätter",
+      "alternatives": [
+        "Filoteig (dünne Blätter, doppelt gelegt)"
+      ]
+    },
+    {
+      "id": "chinakohl",
+      "catalogId": "chinakohl",
+      "name": "Chinakohl",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "champignons",
+      "catalogId": "champignon-braun",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Mu-Err-Pilze (eingelegt)",
+        "Shiitake-Pilze"
+      ]
+    },
+    {
+      "id": "glasnudeln",
+      "catalogId": "glasnudeln",
+      "name": "Glasnudeln",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "fruehlingszwiebeln",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehe"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "sesamoel",
+      "name": "Sesamöl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl zum Frittieren",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l",
+      "alternatives": [
+        "Öl zum Bestreichen für die Heißluftfritteuse"
+      ]
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "chilisauce",
+      "name": "Süß-scharfe Chilisauce",
+      "mandatory": false,
+      "amount": 4,
+      "unit": "EL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "rollmatte",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": false
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "rollen",
+      "name": "Rollen",
+      "startMinute": 25,
+      "durationMinutes": 15
+    },
+    {
+      "id": "frittieren",
+      "name": "Frittieren",
+      "startMinute": 40,
+      "durationMinutes": 12
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 52,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Rollmatte und Schüsseln bereitstellen.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "fruehlingsrollenteig",
+        "chinakohl",
+        "moehren",
+        "champignons",
+        "glasnudeln",
+        "fruehlingszwiebeln",
+        "knoblauch",
+        "ingwer",
+        "sojasauce",
+        "sesamoel",
+        "mehl",
+        "wasser",
+        "oel",
+        "salz",
+        "pfeffer",
+        "chilisauce"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "rollmatte"
+      ]
+    },
+    {
+      "id": "rollplatz-einrichten",
+      "title": "Rollplatz einrichten",
+      "description": "Rollmatte, feuchtes Tuch und die Mehl-Wasser-Paste zum Verschließen der Rollen griffbereit aufstellen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "rollmatte",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fuellung-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Füllung vorbereiten",
+      "instruction": "Glasnudeln in heißem Wasser 10 Minuten einweichen, abgießen und grob klein schneiden. Chinakohl, Möhren und Champignons in feine Streifen schneiden, Frühlingszwiebeln in Ringe, Knoblauch und Ingwer fein hacken. Mehl mit Wasser zu einer glatten Paste verrühren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "glasnudeln",
+          "form": "eingeweicht und klein geschnitten"
+        },
+        {
+          "id": "chinakohl",
+          "form": "in feinen Streifen"
+        },
+        {
+          "id": "moehren",
+          "form": "in feinen Streifen"
+        },
+        {
+          "id": "champignons",
+          "form": "in Scheiben"
+        },
+        {
+          "id": "fruehlingszwiebeln",
+          "form": "in Ringen"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "ingwer",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "mehl",
+          "form": "mit Wasser verrührt"
+        },
+        {
+          "id": "wasser",
+          "form": "mit Mehl verrührt"
+        }
+      ],
+      "alertText": "Die Füllung ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "fuellung-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Füllung anbraten",
+      "instruction": "Sesamöl in der Pfanne erhitzen. Knoblauch, Ingwer und Frühlingszwiebeln 1 Minute andünsten, Champignons, Chinakohl und Möhren zugeben und 5 Minuten bei hoher Hitze braten. Glasnudeln und Sojasauce unterheben, mit Salz und Pfeffer abschmecken und die Füllung in einer Schüssel vollständig auskühlen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schuessel"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "sesamoel",
+          "form": "in die Pfanne"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "ingwer",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "fruehlingszwiebeln",
+          "form": "in Ringen"
+        },
+        {
+          "id": "champignons",
+          "form": "in Scheiben"
+        },
+        {
+          "id": "chinakohl",
+          "form": "in feinen Streifen"
+        },
+        {
+          "id": "moehren",
+          "form": "in feinen Streifen"
+        },
+        {
+          "id": "glasnudeln",
+          "form": "klein geschnitten"
+        },
+        {
+          "id": "sojasauce",
+          "form": "unterheben"
+        },
+        {
+          "id": "salz",
+          "form": "zum Abschmecken"
+        },
+        {
+          "id": "pfeffer",
+          "form": "zum Abschmecken"
+        }
+      ],
+      "alertText": "Die Füllung muss abkühlen, bevor du rollst – so weicht der Teig nicht auf."
+    },
+    {
+      "id": "rollen",
+      "phaseId": "rollen",
+      "title": "Frühlingsrollen wickeln",
+      "instruction": "Ein Teigblatt rautenförmig auf die Rollmatte legen. Etwa 2 EL Füllung im unteren Drittel verteilen, die untere Ecke über die Füllung schlagen, die Seiten einschlagen und straff aufrollen. Den letzten Rand mit Mehl-Wasser-Paste bestreichen und gut andrücken. Mit den übrigen Blättern wiederholen und die Rollen mit einem feuchten Tuch abdecken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "rollmatte",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "fruehlingsrollenteig",
+          "form": "auf der Rollmatte"
+        },
+        {
+          "id": "chinakohl",
+          "form": "als Füllung"
+        },
+        {
+          "id": "moehren",
+          "form": "als Füllung"
+        },
+        {
+          "id": "champignons",
+          "form": "als Füllung"
+        },
+        {
+          "id": "glasnudeln",
+          "form": "als Füllung"
+        },
+        {
+          "id": "mehl",
+          "form": "als Klebepaste"
+        },
+        {
+          "id": "wasser",
+          "form": "als Klebepaste"
+        }
+      ],
+      "alertText": "Alle Rollen sind gewickelt. Jetzt das Öl erhitzen."
+    },
+    {
+      "id": "frittieren",
+      "phaseId": "frittieren",
+      "title": "Goldbraun frittieren",
+      "instruction": "Pflanzenöl im Topf auf etwa 175 °C erhitzen. Frühlingsrollen portionsweise mit der Schaumkelle einlegen und unter gelegentlichem Wenden 4–5 Minuten goldbraun und knusprig frittieren. Herausheben und auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Öltemperatur ca. 175 °C",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "zum Frittieren"
+        },
+        {
+          "id": "fruehlingsrollenteig",
+          "form": "gewickelt"
+        }
+      ],
+      "variants": {
+        "fritteuse": {
+          "instruction": "Frühlingsrollen portionsweise im Frittierkorb bei 175 °C 4–5 Minuten goldbraun frittieren und auf Küchenpapier abtropfen lassen.",
+          "durationMinutes": 8,
+          "equipmentState": "Fritteuse: 175 °C"
+        },
+        "airfryer": {
+          "instruction": "Frühlingsrollen rundum mit etwas Öl bestreichen und im Korb der Heißluftfritteuse bei 190 °C 10 Minuten knusprig garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 12,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Rollen sind goldbraun. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Anrichten und servieren",
+      "instruction": "Frühlingsrollen halbieren oder ganz anrichten und mit süß-scharfer Chilisauce servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "chilisauce",
+          "form": "zum Dippen"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

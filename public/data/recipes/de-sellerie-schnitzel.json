@@ -1,0 +1,365 @@
+{
+  "id": "de-sellerie-schnitzel",
+  "title": "Sellerieschnitzel",
+  "description": "Panierte Scheiben vom Knollensellerie, kurz vorgegart, dünn geklopft und goldbraun gebraten. Der vegetarische Schnitzelklassiker mit Zitrone und Petersilie.",
+  "images": [
+    "media/recipes/de-sellerie-schnitzel.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Schnitzel",
+    "Sellerie"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Knollensellerie",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ]
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "3 EL Kichererbsenmehl mit Wasser (vegan)"
+      ]
+    },
+    {
+      "id": "semmelbroesel",
+      "name": "Semmelbrösel",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Panko",
+        "Kräuterpanier",
+        "Parmesanpanier",
+        "Sesampanier"
+      ]
+    },
+    {
+      "id": "butterschmalz",
+      "name": "Butterschmalz",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenöl"
+      ]
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "schnitzelklopfer",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 15,
+      "durationMinutes": 13
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 28,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "sellerie",
+        "mehl",
+        "eier",
+        "semmelbroesel",
+        "butterschmalz",
+        "zitrone",
+        "salz",
+        "pfeffer",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Topf, Pfanne und Schüsseln griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Sellerie schälen und schneiden",
+      "instruction": "Knollensellerie schälen, in etwa 1 cm dicke Scheiben schneiden und salzen. Mehl, verquirlte Eier und Semmelbrösel in drei Schüsseln bereitstellen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "sellerie",
+          "form": "in Scheiben"
+        },
+        {
+          "id": "mehl",
+          "form": "in eine Schüssel"
+        },
+        {
+          "id": "eier",
+          "form": "verquirlt in eine Schüssel"
+        },
+        {
+          "id": "semmelbroesel",
+          "form": "in eine Schüssel"
+        },
+        {
+          "id": "salz",
+          "form": "zum Würzen"
+        }
+      ],
+      "alertText": "Der Sellerie ist geschnitten. Jetzt kurz vorgaren."
+    },
+    {
+      "id": "blanchieren",
+      "phaseId": "vorbereiten",
+      "title": "Sellerie kurz vorgaren",
+      "instruction": "Selleriescheiben in leicht gesalzenem Wasser 4–5 Minuten kochen, bis sie knapp weich sind. Abgießen, gut abtropfen und trocken tupfen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "equipmentState": "Leicht sprudelndes Salzwasser",
+      "ingredients": [
+        {
+          "id": "sellerie",
+          "form": "vorgegart"
+        },
+        {
+          "id": "salz",
+          "form": "im Kochwasser"
+        }
+      ],
+      "alertText": "Der Sellerie ist vorgegart. Jetzt dünn klopfen und panieren."
+    },
+    {
+      "id": "panieren",
+      "phaseId": "fertig",
+      "title": "Klopfen und panieren",
+      "instruction": "Selleriescheiben zwischen Frischhaltefolie mit dem Schnitzelklopfer vorsichtig dünn klopfen, mit Pfeffer würzen und erst in Mehl, dann in Ei und zuletzt in der gewählten Panade wenden. Panier leicht andrücken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schnitzelklopfer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "sellerie",
+          "form": "dünn geklopft"
+        },
+        {
+          "id": "mehl",
+          "form": "zum Mehlieren"
+        },
+        {
+          "id": "eier",
+          "form": "zum Wenden"
+        },
+        {
+          "id": "semmelbroesel",
+          "form": "als Panade"
+        },
+        {
+          "id": "pfeffer",
+          "form": "zum Würzen"
+        }
+      ],
+      "alertText": "Die Scheiben sind paniert. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "braten",
+      "phaseId": "fertig",
+      "title": "Goldbraun braten",
+      "instruction": "Butterschmalz in der Pfanne bei mittlerer bis hoher Hitze erhitzen. Sellerieschnitzel hineingeben und bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butterschmalz",
+          "form": "in der Pfanne"
+        },
+        {
+          "id": "sellerie",
+          "form": "paniert"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Panierte Selleriescheiben auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 8,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "airfryer": {
+          "instruction": "Panierte Selleriescheiben im Korb der Heißluftfritteuse bei 190 °C 12 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 12,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Schnitzel sind gar. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Anrichten und servieren",
+      "instruction": "Sellerieschnitzel auf Küchenpapier abtropfen lassen und mit Zitrone und Petersilie servieren.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "in Spalten"
+        },
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        },
+        {
+          "id": "salz",
+          "form": "zum Abschmecken"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

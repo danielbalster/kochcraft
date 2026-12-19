@@ -1,0 +1,384 @@
+{
+  "id": "basis-schnitzelpanade",
+  "title": "Schnitzel-Panade",
+  "description": "Panierstraße mit verschiedenen Panaden zur Wahl: klassische Semmelbrösel, Panko, Kräuter, Parmesan, Sesam oder Cornflakes. Passt zu Kalbs-, Hähnchen-, Sellerie- und Zucchinischetzeln.",
+  "images": [
+    "media/recipes/basis-schnitzelpanade.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte",
+    "Panade",
+    "Schnitzel"
+  ],
+  "totalMinutes": 5,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ]
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "3 EL Kichererbsenmehl mit Wasser (vegan)"
+      ]
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "panieren",
+      "name": "Panieren",
+      "startMinute": 0,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "panierstrasse",
+      "phaseId": "panieren",
+      "title": "Panierstraße aufbauen",
+      "instruction": "Drei Schüsseln bereitstellen: Die erste mit Mehl, die zweite mit verquirlten Eiern, die dritte für die gewählte Panade. Mehl und Eier mit Salz und Pfeffer würzen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "in die erste Schüssel"
+        },
+        {
+          "id": "eier",
+          "form": "verquirlt in die zweite Schüssel"
+        },
+        {
+          "id": "salz",
+          "form": "zum Würzen"
+        },
+        {
+          "id": "pfeffer",
+          "form": "zum Würzen"
+        }
+      ],
+      "alertText": "Die Panierstraße steht. Jetzt die Panade mischen."
+    },
+    {
+      "id": "panieren",
+      "phaseId": "panieren",
+      "title": "Schnitzel panieren",
+      "instruction": "Schnitzel zuerst in Mehl wenden, überschüssiges Mehl abklopfen, dann durch das Ei ziehen und zuletzt in der Panade wenden. Die Panier leicht andrücken und sofort weiterverarbeiten.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "zum Mehlieren"
+        },
+        {
+          "id": "eier",
+          "form": "zum Wenden"
+        }
+      ],
+      "alertText": "Fertig paniert. Jetzt direkt braten oder frittieren."
+    }
+  ],
+  "compiler": {
+    "guidance": [
+      {
+        "id": "panade-trocken",
+        "title": "Trockene Panade hält besser",
+        "text": "Klopfe überschüssiges Ei vor dem Wenden in die Panade leicht ab und drücke die Brösel nur locker an. So wird die Panier gleichmäßig und bleibt knusprig.",
+        "slotId": "panade"
+      }
+    ],
+    "slots": [
+      {
+        "id": "panade",
+        "name": "Panade",
+        "description": "Wähle die Panade passend zu deinem Schnitzel.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": [
+          "klassisch"
+        ],
+        "options": [
+          {
+            "id": "klassisch",
+            "name": "Klassische Semmelbrösel-Panade",
+            "description": "Der Klassiker für Wiener, Hähnchen- und Gemüseschnitzel.",
+            "ingredients": [
+              {
+                "id": "semmelbroesel",
+                "name": "Semmelbrösel",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Panko"
+                ]
+              }
+            ],
+            "steps": [
+              {
+                "id": "panade-klassisch",
+                "afterStepId": "panierstrasse",
+                "phaseId": "panieren",
+                "title": "Semmelbrösel einrichten",
+                "instruction": "Semmelbrösel in die dritte Schüssel geben und mit einer Gabel locker auflockern.",
+                "durationMinutes": 1,
+                "equipmentIds": [
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "semmelbroesel",
+                    "form": "in die dritte Schüssel"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "panko",
+            "name": "Panko-Panade",
+            "description": "Extra luftige, grobe japanische Brösel für besonders knusprige Schnitzel.",
+            "ingredients": [
+              {
+                "id": "panko",
+                "name": "Panko (Semmelbrösel grob)",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g"
+              }
+            ],
+            "steps": [
+              {
+                "id": "panade-panko",
+                "afterStepId": "panierstrasse",
+                "phaseId": "panieren",
+                "title": "Panko einrichten",
+                "instruction": "Panko in die dritte Schüssel geben und gleichmäßig verteilen.",
+                "durationMinutes": 1,
+                "equipmentIds": [
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "panko",
+                    "form": "in die dritte Schüssel"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "kraeuter",
+            "name": "Kräuter-Panade",
+            "description": "Semmelbrösel mit frischen Kräutern für Schnitzel mit pflanzlichem Aroma.",
+            "ingredients": [
+              {
+                "id": "semmelbroesel",
+                "name": "Semmelbrösel",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g"
+              },
+              {
+                "id": "kraeuter",
+                "name": "Frische Kräuter (Petersilie, Schnittlauch)",
+                "mandatory": true,
+                "amount": 3,
+                "unit": "EL"
+              }
+            ],
+            "steps": [
+              {
+                "id": "panade-kraeuter",
+                "afterStepId": "panierstrasse",
+                "phaseId": "panieren",
+                "title": "Kräuter unter die Brösel mischen",
+                "instruction": "Semmelbrösel und fein gehackte Kräuter in die dritte Schüssel geben und locker vermengen.",
+                "durationMinutes": 2,
+                "equipmentIds": [
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "semmelbroesel",
+                    "form": "in die dritte Schüssel"
+                  },
+                  {
+                    "id": "kraeuter",
+                    "form": "unter die Brösel"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "parmesan",
+            "name": "Parmesan-Panade",
+            "description": "Herzhaft mit fein geriebenem Parmesan – passt besonders zu Kalb und Gemüse.",
+            "ingredients": [
+              {
+                "id": "semmelbroesel",
+                "name": "Semmelbrösel",
+                "mandatory": true,
+                "amount": 120,
+                "unit": "g"
+              },
+              {
+                "id": "parmesan",
+                "catalogId": "parmesan",
+                "name": "Parmesan",
+                "mandatory": true,
+                "amount": 50,
+                "unit": "g"
+              }
+            ],
+            "steps": [
+              {
+                "id": "panade-parmesan",
+                "afterStepId": "panierstrasse",
+                "phaseId": "panieren",
+                "title": "Parmesan unter die Brösel mischen",
+                "instruction": "Semmelbrösel und fein geriebenen Parmesan in die dritte Schüssel geben und locker vermengen.",
+                "durationMinutes": 2,
+                "equipmentIds": [
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "semmelbroesel",
+                    "form": "in die dritte Schüssel"
+                  },
+                  {
+                    "id": "parmesan",
+                    "form": "fein gerieben"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sesam",
+            "name": "Sesam-Panade",
+            "description": "Nussig-knusprig mit geröstetem Sesam.",
+            "ingredients": [
+              {
+                "id": "semmelbroesel",
+                "name": "Semmelbrösel",
+                "mandatory": true,
+                "amount": 120,
+                "unit": "g"
+              },
+              {
+                "id": "sesam",
+                "catalogId": "sesam",
+                "name": "Sesamsamen",
+                "mandatory": true,
+                "amount": 3,
+                "unit": "EL"
+              }
+            ],
+            "steps": [
+              {
+                "id": "panade-sesam",
+                "afterStepId": "panierstrasse",
+                "phaseId": "panieren",
+                "title": "Sesam unter die Brösel mischen",
+                "instruction": "Semmelbrösel und Sesamsamen in die dritte Schüssel geben und locker vermengen.",
+                "durationMinutes": 2,
+                "equipmentIds": [
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "semmelbroesel",
+                    "form": "in die dritte Schüssel"
+                  },
+                  {
+                    "id": "sesam",
+                    "form": "unter die Brösel"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "cornflakes",
+            "name": "Cornflakes-Panade",
+            "description": "Extracranchig mit grob zerbröselten Cornflakes.",
+            "ingredients": [
+              {
+                "id": "cornflakes",
+                "name": "Cornflakes",
+                "mandatory": true,
+                "amount": 120,
+                "unit": "g"
+              }
+            ],
+            "steps": [
+              {
+                "id": "panade-cornflakes",
+                "afterStepId": "panierstrasse",
+                "phaseId": "panieren",
+                "title": "Cornflakes zerbröseln",
+                "instruction": "Cornflakes in einen Gefrierbeutel geben und mit den Händen oder einem Nudelholz grob zerbröseln. In die dritte Schüssel geben.",
+                "durationMinutes": 2,
+                "equipmentIds": [
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "cornflakes",
+                    "form": "grob zerbröselt"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

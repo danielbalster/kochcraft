@@ -29,6 +29,9 @@
     { "id": "blender", "name": "Elektrischer Blender", "category": "Multifunktion" },
     { "id": "stabmixer", "name": "Stabmixer (Pürierstab)", "category": "Multifunktion" },
     { "id": "entsafter", "name": "Entsafter", "category": "Multifunktion" },
-    { "id": "fermentationsglas", "name": "Fermentationsglas", "category": "Vorbereitung" }
+    { "id": "fermentationsglas", "name": "Fermentationsglas", "category": "Vorbereitung" },
+    { "id": "schnitzelklopfer", "name": "Fleischklopfer (Schnitzelklopfer)", "category": "Vorbereitung" },
+    { "id": "rollmatte", "name": "Rollmatte (für Frühlings- und Sushirollen)", "category": "Vorbereitung" },
+    { "id": "fritteuse", "name": "Fritteuse", "category": "Kochen" }
   ]
 }

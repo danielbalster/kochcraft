@@ -1,0 +1,328 @@
+{
+  "id": "de-zucchini-schnitzel",
+  "title": "Zucchinischetzel",
+  "description": "Längs geschnittene Zucchinischeiben in knuspriger Panier, schnell in der Pfanne oder aus der Heißluftfritteuse gebraten. Dazu Zitrone und frische Kräuter.",
+  "images": [
+    "media/recipes/de-zucchini-schnitzel.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Schnitzel",
+    "Zucchini",
+    "Schnell"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zucchini",
+      "catalogId": "zucchini",
+      "name": "Zucchini",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "Aubergine",
+        "Knollensellerie"
+      ]
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ]
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "3 EL Kichererbsenmehl mit Wasser (vegan)"
+      ]
+    },
+    {
+      "id": "semmelbroesel",
+      "name": "Semmelbrösel",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "alternatives": [
+        "Panko",
+        "Kräuterpanier",
+        "Parmesanpanier",
+        "Sesampanier"
+      ]
+    },
+    {
+      "id": "parmesan",
+      "catalogId": "parmesan",
+      "name": "Parmesan",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "butterschmalz",
+      "name": "Butterschmalz",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenöl"
+      ]
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 12
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 22,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "zucchini",
+        "mehl",
+        "eier",
+        "semmelbroesel",
+        "parmesan",
+        "butterschmalz",
+        "zitrone",
+        "salz",
+        "pfeffer",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zucchini schneiden und salzen",
+      "instruction": "Zucchini waschen, längs in etwa 0,5 cm dicke Scheiben schneiden und salzen. Auf Küchenpapier 10 Minuten ziehen lassen, damit Wasser austritt, dann trocken tupfen. Mehl, verquirlte Eier und Semmelbrösel in drei Schüsseln geben; Parmesan bei Bedarf unter die Brösel mischen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "zucchini",
+          "form": "längs in Scheiben"
+        },
+        {
+          "id": "salz",
+          "form": "zum Bestreuen"
+        },
+        {
+          "id": "mehl",
+          "form": "in eine Schüssel"
+        },
+        {
+          "id": "eier",
+          "form": "verquirlt in eine Schüssel"
+        },
+        {
+          "id": "semmelbroesel",
+          "form": "in eine Schüssel"
+        },
+        {
+          "id": "parmesan",
+          "form": "optional unter die Brösel"
+        }
+      ],
+      "alertText": "Die Zucchini ist vorbereitet. Jetzt panieren."
+    },
+    {
+      "id": "panieren",
+      "phaseId": "fertig",
+      "title": "Zucchini panieren",
+      "instruction": "Zucchinischeiben erst in Mehl, dann in Ei und zuletzt in der gewählten Panade wenden. Die Panier leicht andrücken und pfeffern.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "zucchini",
+          "form": "paniert"
+        },
+        {
+          "id": "mehl",
+          "form": "zum Mehlieren"
+        },
+        {
+          "id": "eier",
+          "form": "zum Wenden"
+        },
+        {
+          "id": "semmelbroesel",
+          "form": "als Panade"
+        },
+        {
+          "id": "pfeffer",
+          "form": "zum Würzen"
+        }
+      ],
+      "alertText": "Die Scheiben sind paniert. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "braten",
+      "phaseId": "fertig",
+      "title": "Goldbraun braten",
+      "instruction": "Butterschmalz in der Pfanne bei mittlerer bis hoher Hitze erhitzen. Zucchinischeiben hineingeben und bei mittlerer Hitze von beiden Seiten etwa 2–3 Minuten goldbraun backen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butterschmalz",
+          "form": "in der Pfanne"
+        },
+        {
+          "id": "zucchini",
+          "form": "paniert"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Panierte Zucchinischeiben auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 7,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "airfryer": {
+          "instruction": "Panierte Zucchinischeiben im Korb der Heißluftfritteuse bei 190 °C 10 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 10,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Zucchinischetzel sind gar. Jetzt anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Anrichten und servieren",
+      "instruction": "Zucchinischetzel auf Küchenpapier abtropfen lassen und mit Zitrone und gehackter Petersilie servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "in Spalten"
+        },
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        },
+        {
+          "id": "salz",
+          "form": "zum Abschmecken"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}

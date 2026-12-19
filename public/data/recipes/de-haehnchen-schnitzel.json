@@ -1,0 +1,338 @@
+{
+  "id": "de-haehnchen-schnitzel",
+  "title": "Hähnchenschnitzel",
+  "description": "Dünn geklopftes Hähnchenbrustschnitzel in knuspriger Panier, klassisch in Butterschmalz gebraten. Die Panade lässt sich von Semmelbröseln bis Panko, Kräutern oder Parmesan variieren.",
+  "images": [
+    "media/recipes/de-haehnchen-schnitzel.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Schnitzel",
+    "Schnell"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchenbrust",
+      "name": "Hähnchenbrustfilet",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Kalbsschnitzel",
+        "Putenbrustfilet",
+        "Sellerieschnitzel (vegetarisch)",
+        "Zucchinischetzel (vegetarisch)"
+      ]
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ]
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "3 EL Kichererbsenmehl mit Wasser (vegan)"
+      ]
+    },
+    {
+      "id": "semmelbroesel",
+      "name": "Semmelbrösel",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Panko",
+        "Kräuterpanier",
+        "Parmesanpanier",
+        "Sesampanier",
+        "Cornflakes-Panier"
+      ]
+    },
+    {
+      "id": "butterschmalz",
+      "name": "Butterschmalz",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenöl"
+      ]
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schnitzelklopfer",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 25,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "haehnchenbrust",
+        "mehl",
+        "eier",
+        "semmelbroesel",
+        "butterschmalz",
+        "zitrone",
+        "salz",
+        "pfeffer",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schnitzelklopfer"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schüsseln und Pfanne griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Schnitzel klopfen und Panierstraße aufbauen",
+      "instruction": "Hähnchenbrust längs halbieren, zwischen Frischhaltefolie legen und mit dem Schnitzelklopfer gleichmäßig dünn klopfen. Salzen und pfeffern. Mehl, verquirlte Eier und Semmelbrösel in drei Schüsseln geben; für Kräuter-, Parmesan- oder Sesampanier die Zutaten direkt unter die Brösel mischen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schnitzelklopfer",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchenbrust",
+          "form": "dünn geklopft"
+        },
+        {
+          "id": "mehl",
+          "form": "in eine Schüssel"
+        },
+        {
+          "id": "eier",
+          "form": "verquirlt in eine Schüssel"
+        },
+        {
+          "id": "semmelbroesel",
+          "form": "in eine Schüssel"
+        },
+        {
+          "id": "salz",
+          "form": "zum Würzen"
+        },
+        {
+          "id": "pfeffer",
+          "form": "zum Würzen"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "fertig",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Butterschmalz bei mittlerer bis hoher Hitze erhitzen, bis sie heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butterschmalz",
+          "form": "Butterschmalz"
+        }
+      ],
+      "alertText": "Die Pfanne ist heiß. Jetzt die Schnitzel hineingeben."
+    },
+    {
+      "id": "garen",
+      "phaseId": "fertig",
+      "title": "Panieren und goldbraun braten",
+      "instruction": "Schnitzel erst in Mehl, dann in Ei und zuletzt in der gewählten Panade wenden, die Panier leicht andrücken. In heißem Butterschmalz bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "haehnchenbrust",
+          "form": "paniert"
+        },
+        {
+          "id": "mehl",
+          "form": "zum Mehlieren"
+        },
+        {
+          "id": "eier",
+          "form": "zum Wenden"
+        },
+        {
+          "id": "semmelbroesel",
+          "form": "als Panade"
+        },
+        {
+          "id": "butterschmalz",
+          "form": "im heißen Fett"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Paniertes Hähnchenschnitzel auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "durationMinutes": 12,
+          "equipmentState": "Plancha-Grillplatte: hohe Hitze"
+        },
+        "airfryer": {
+          "instruction": "Paniertes Hähnchenschnitzel im Korb der Heißluftfritteuse bei 190 °C 12 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 12,
+          "equipmentState": "Heißluftfritteuse: 190 °C"
+        }
+      },
+      "alertText": "Die Schnitzel sind gar. Jetzt abschmecken und anrichten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Abschmecken und servieren",
+      "instruction": "Schnitzel auf Küchenpapier abtropfen lassen, mit Zitrone und Petersilie servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}
