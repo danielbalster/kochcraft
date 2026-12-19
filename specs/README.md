@@ -46,6 +46,7 @@ A feature is final only after explicit user approval. Completed implementation i
 - Engineering documentation language: English.
 - Core cooking flow is implemented across the recipe catalog and cooking features.
 - Recipe catalog offers category browsing with a dedicated bread baking section.
+- Equipment screens show only recipe-relevant equipment, with curated recipe equipment lists.
 - Recipe content covers eight cuisine categories, a bread section, vegetarian/meat balance, replacement alternatives and generic appliance variants.
 - QR-based install onboarding, native install prompt handling and a print-ready poster are implemented.
 - Recipe editor is implemented, including Food Compiler authoring, automatic ids, browser-hosted ingredient/equipment/processing/unit databases, JSON import/export with conflict branching, and the `window.deepCuisine` machine interface.

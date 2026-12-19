@@ -142,10 +142,6 @@
     {
       "id": "schuessel",
       "mandatory": false
-    },
-    {
-      "id": "knoblauchpresse",
-      "mandatory": false
     }
   ],
   "phases": [

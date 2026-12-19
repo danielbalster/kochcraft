@@ -138,15 +138,7 @@
       "mandatory": false
     },
     {
-      "id": "schoepfer",
-      "mandatory": false
-    },
-    {
       "id": "schuessel",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

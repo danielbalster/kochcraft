@@ -158,10 +158,6 @@
     {
       "id": "zitruspresse",
       "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
-      "mandatory": false
     }
   ],
   "phases": [

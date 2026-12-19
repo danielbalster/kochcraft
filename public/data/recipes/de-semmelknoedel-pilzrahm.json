@@ -159,10 +159,6 @@
     {
       "id": "muskatreibe",
       "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
-      "mandatory": false
     }
   ],
   "phases": [

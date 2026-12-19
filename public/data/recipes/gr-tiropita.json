@@ -126,23 +126,11 @@
       "mandatory": false
     },
     {
-      "id": "messbecher",
-      "mandatory": false
-    },
-    {
-      "id": "schoepfer",
-      "mandatory": false
-    },
-    {
       "id": "schuessel",
       "mandatory": false
     },
     {
       "id": "muskatreibe",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

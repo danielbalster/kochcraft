@@ -329,3 +329,16 @@ export function variantEquipmentIds(recipe: Recipe): string[] {
   }
   return Array.from(ids);
 }
+
+export function recipeEquipmentIds(recipe: Recipe): string[] {
+  const ids = new Set<string>();
+  for (const item of recipe.equipment) ids.add(item.id);
+  for (const id of variantEquipmentIds(recipe)) ids.add(id);
+  for (const step of recipe.steps) {
+    for (const id of step.equipmentIds ?? []) ids.add(id);
+  }
+  for (const task of recipe.preparation) {
+    for (const id of task.equipmentIds ?? []) ids.add(id);
+  }
+  return Array.from(ids);
+}

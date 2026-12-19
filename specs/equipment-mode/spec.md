@@ -7,7 +7,7 @@ Equipment mode lets the user declare which kitchen equipment is available so tha
 ## Goals
 
 - Pre-select the mandatory equipment for a recipe.
-- Let the user tick additional available equipment from a shared catalog.
+- Let the user tick additional equipment that makes sense for the recipe.
 - Adapt cooking steps when a recipe provides a variant for a selected appliance, such as a kitchen machine with cooking function, air fryer, steamer, sous-vide unit or plancha.
 - Persist the equipment selection per recipe.
 
@@ -28,11 +28,13 @@ Out of scope: appliance connectivity, remote control of kitchen devices, and inv
 
 - A recipe lists equipment items with a mandatory flag.
 - Mandatory equipment is pre-ticked and cannot be unticked.
-- Optional equipment from the recipe and the wider catalog can be ticked by the user.
+- Only equipment relevant to the recipe is offered: its listed equipment, variant-capable appliances and equipment referenced by its steps or preparation tasks.
+- Optional relevant equipment can be ticked by the user; unrelated catalog items are hidden.
 
 ### Selection screen
 
 - Equipment is grouped by category.
+- The screen shows only equipment relevant to the recipe; the wider catalog is not displayed in full.
 - Mandatory items show a German mandatory badge.
 - Equipment that unlocks a recipe variant carries a hint badge.
 - An info box explains which appliances adapt the cooking steps and whether a matching variant is currently active.
@@ -59,3 +61,4 @@ Out of scope: appliance connectivity, remote control of kitchen devices, and inv
 - Ticking the air fryer on Ofengemüse mit Feta activates the air-fryer variant.
 - Starting cooking mode with the variant appliance selected shows the adapted instructions and durations.
 - The equipment selection survives reloads.
+- Recipes show no equipment or accessories that their content does not use, such as a garlic press when garlic is chopped or a baker's oven for a stovetop dish.

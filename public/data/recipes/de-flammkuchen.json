@@ -127,10 +127,6 @@
       "mandatory": false
     },
     {
-      "id": "plancha",
-      "mandatory": false
-    },
-    {
       "id": "waage",
       "mandatory": false
     },
@@ -139,19 +135,11 @@
       "mandatory": false
     },
     {
-      "id": "schoepfer",
-      "mandatory": false
-    },
-    {
       "id": "schuessel",
       "mandatory": false
     },
     {
       "id": "muskatreibe",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

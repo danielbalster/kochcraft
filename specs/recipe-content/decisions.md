@@ -55,3 +55,11 @@ Status: Accepted
 Decision: Expand the editor ingredient database with detailed vegetarian base ingredients covering chili varieties, onion and allium types, grains, potato types, feta varieties, paprika grades, pepper types, herbs, spices and mushroom varieties, including usage notes. Extend the equipment catalog with preparation and multifunction appliances such as electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill. Add a vegetarian Kimchi recipe with ingredients, equipment, timing and media.
 
 Consequences: Vegetarian recipes build on a rich, searchable reference database; Kimchi is available as a standalone fermented side dish and reuses the expanded equipment catalog.
+
+## D-008: Equipment reflects actual recipe use
+
+Status: Accepted
+
+Decision: Curate recipe equipment lists so accessories and appliances appear only when the recipe ingredients, instructions or step variants use them. Choose one suitable blending device where applicable, add referenced equipment such as a mixer or measuring cup to the recipe, and omit unused accessories and variant appliances without variants.
+
+Consequences: Recipe equipment screens and cooking steps show tools that fit the dish, without unrelated accessories or duplicate appliances.

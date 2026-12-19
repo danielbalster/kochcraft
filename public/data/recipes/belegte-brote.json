@@ -42,22 +42,6 @@
     {
       "id": "schneidebrett",
       "mandatory": true
-    },
-    {
-      "id": "topf",
-      "mandatory": false
-    },
-    {
-      "id": "herd",
-      "mandatory": false
-    },
-    {
-      "id": "schuessel",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
-      "mandatory": false
     }
   ],
   "phases": [

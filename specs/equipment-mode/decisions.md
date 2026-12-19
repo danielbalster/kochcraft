@@ -18,11 +18,11 @@ Consequences: Recipe requirements cannot be accidentally disabled, and stored se
 
 ## D-003: Optional equipment selectable from the whole catalog
 
-Status: Accepted
+Status: Superseded
 
 Decision: Show all catalog equipment grouped by category; any non-mandatory item can be ticked.
 
-Consequences: Users can express their full kitchen setup and unlock appliance variants without the recipe listing every possible device.
+Consequences: Superseded by D-008; unrelated catalog items are no longer displayed on recipe equipment screens.
 
 ## D-004: Step variants keyed by equipment id
 
@@ -55,3 +55,11 @@ Status: Accepted
 Decision: Show variant-capable equipment in the selection screen with a hint badge and an explanatory info box.
 
 Consequences: Users discover appliance variants without having to read cooking steps first.
+
+## D-008: Show only recipe-relevant equipment
+
+Status: Accepted
+
+Decision: The equipment screen filters the shared catalog to equipment relevant to the current recipe. Relevant items are the recipe's declared equipment, variant-capable appliances and equipment referenced by recipe steps or preparation tasks. Recipe data itself lists accessories only where the recipe content uses them.
+
+Consequences: Users see a focused selection that matches the dish; the shared catalog remains the source of names and categories for the editor and recipe authoring.

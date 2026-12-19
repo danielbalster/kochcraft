@@ -9,12 +9,13 @@ Acceptance criteria:
 - Mandatory items cannot be unticked.
 - Equipment is grouped by category with German names.
 
-## US-2: Add equipment from my kitchen
+## US-2: Add matching equipment from my kitchen
 
-As a home cook, I want to tick the appliances I own so that the recipe uses them where suitable.
+As a home cook, I want to tick the appliances I own that fit the recipe so that the recipe uses them where suitable.
 
 Acceptance criteria:
-- Any optional catalog item can be ticked and unticked.
+- Only equipment relevant to the recipe is shown; unrelated catalog items are hidden.
+- Any optional relevant item can be ticked and unticked.
 - The selection is saved per recipe and restored later.
 - A hint marks equipment that adapts the recipe steps.
 

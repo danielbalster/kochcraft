@@ -127,10 +127,6 @@
     {
       "id": "schuessel",
       "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
-      "mandatory": false
     }
   ],
   "phases": [

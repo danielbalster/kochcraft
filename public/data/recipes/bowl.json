@@ -64,10 +64,6 @@
       "mandatory": true
     },
     {
-      "id": "pfanne",
-      "mandatory": false
-    },
-    {
       "id": "messbecher",
       "mandatory": false
     },
@@ -77,10 +73,6 @@
     },
     {
       "id": "schuessel",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

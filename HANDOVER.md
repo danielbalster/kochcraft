@@ -20,7 +20,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Recipe Content](specs/recipe-content/state.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
 | [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | pending user approval | Scaled checklist, mandatory/optional, alternatives |
 | [Time Management](specs/time-management/state.md) | implemented | pending user approval | Summary cards, lead time, buffer, compact flow graph |
-| [Equipment Mode](specs/equipment-mode/state.md) | implemented | pending user approval | Generic catalog, mandatory pre-selection, appliance variants |
+| [Equipment Mode](specs/equipment-mode/state.md) | implemented | pending user approval | Generic catalog, mandatory pre-selection, recipe-relevant equipment, appliance variants |
 | [Preparation Mode](specs/preparation-mode/state.md) | implemented | pending user approval | Relaxed advance-task checklist |
 | [Cooking Mode](specs/cooking-mode/state.md) | implemented | pending user approval | Step flow, timers, parallel timers, alerts, resume |
 | [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, auto ids, local reference databases, merge/branch, machine interface, validation, export, compiler authoring |
@@ -38,7 +38,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Ingredient database expanded with detailed vegetarian base ingredients: chili and paprika grades, onion and garlic varieties, grains, potato types, feta varieties, pepper types, herbs, spices and mushrooms.
 - Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl and fermentation glass.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
-- Existing recipes link ingredients to the ingredient reference database and include matching accessories such as bowl, garlic press, spice mill, mortar, nutmeg grater, potato ricer, citrus press, juicer, electric blender and stick blender.
+- Existing recipes link ingredients to the ingredient reference database and list only accessories and appliances that match their content.
 - Food Compiler configurator on recipe pages with slots, presets, guidance and compiled recipe summary.
 - German seed compiler recipes with images: Pizza, Pasta, Bowl, Salat, Curry, Belegte Brote & Schnittchen, Sushi and Hefebrot Grundrezept (Brot backen), extended with cuisine-specific options and presets.
 - Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping, topping and baking.
@@ -48,7 +48,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Machine interface at `window.deepCuisine` for databases, catalog recipes, drafts, validation, merge and JSON exchange.
 - Ingredient check-in with scaled amounts, mandatory/optional tags and alternatives.
 - Time plan with total, lead, buffer, start-before-serving and compact concurrent flow graph.
-- Equipment selection with mandatory pre-ticking and appliance-specific step variants for kitchen machine with cooking function, air fryer, steamer, sous-vide unit and plancha; catalog uses generic names without brands.
+- Equipment selection with mandatory pre-ticking, recipe-relevant equipment filtering and appliance-specific step variants for kitchen machine with cooking function, air fryer, steamer, sous-vide unit and plancha; catalog uses generic names without brands.
 - Preparation checklist with persistence.
 - Cooking mode with large countdown, one-minute extension, parallel background timers, confirmations, visual/acoustic/vibration/system alerts, progress resume and wake lock.
 - Install page at `/installieren` with QR code, native browser install prompt, Android/iOS guidance, print template and header/home entry points.

@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { validateRecipe } from '../src/lib/recipeValidation.ts';
-import { recipeCategories, recipeCategory } from '../src/lib/recipes.ts';
+import { recipeCategories, recipeCategory, recipeEquipmentIds } from '../src/lib/recipes.ts';
 import type { Recipe } from '../src/lib/types.ts';
 
 const recipeDir = join(process.cwd(), 'public', 'data', 'recipes');
@@ -108,6 +108,48 @@ test('bread section exists and provides a compiler recipe', () => {
   assert.ok(bread.length >= 10, 'bread section should contain a set of bread recipes');
   const compilerBread = bread.find((recipe) => recipe.id === 'brot-backen');
   assert.ok(compilerBread?.compiler, 'bread recipes should include a Food Compiler');
+});
+
+test('referenced recipe equipment is declared and part of the recipe equipment set', () => {
+  const { recipes } = loadRecipes();
+  for (const recipe of recipes) {
+    const declared = new Set(recipe.equipment.map((item) => item.id));
+    for (const slot of recipe.compiler?.slots ?? []) {
+      for (const option of slot.options) {
+        for (const item of option.equipment ?? []) declared.add(item.id);
+      }
+    }
+    const collectStep = (step: { equipmentIds?: string[]; variants?: Record<string, unknown> }, target: string[]) => {
+      target.push(...(step.equipmentIds ?? []), ...Object.keys(step.variants ?? {}));
+    };
+    const referenced: string[] = [];
+    const baseReferenced: string[] = [];
+    recipe.steps.forEach((step) => {
+      collectStep(step, referenced);
+      collectStep(step, baseReferenced);
+    });
+    recipe.preparation.forEach((task) => {
+      const ids = task.equipmentIds ?? [];
+      referenced.push(...ids);
+      baseReferenced.push(...ids);
+    });
+    for (const slot of recipe.compiler?.slots ?? []) {
+      for (const option of slot.options) {
+        (option.steps ?? []).forEach((step) => collectStep(step, referenced));
+        for (const task of option.preparation ?? []) referenced.push(...(task.equipmentIds ?? []));
+      }
+    }
+    for (const id of referenced) {
+      assert.ok(declared.has(id), `${recipe.id}: referenced equipment ${id} is not declared`);
+    }
+    const relevant = new Set(recipeEquipmentIds(recipe));
+    for (const item of recipe.equipment) {
+      assert.ok(relevant.has(item.id), `${recipe.id}: declared equipment ${item.id} is missing from recipeEquipmentIds`);
+    }
+    for (const id of baseReferenced) {
+      assert.ok(relevant.has(id), `${recipe.id}: referenced equipment ${id} is missing from recipeEquipmentIds`);
+    }
+  }
 });
 
 test('recipe ingredient catalog references exist in the seed database', () => {

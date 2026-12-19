@@ -154,19 +154,7 @@
       "mandatory": false
     },
     {
-      "id": "messbecher",
-      "mandatory": false
-    },
-    {
-      "id": "schoepfer",
-      "mandatory": false
-    },
-    {
       "id": "schuessel",
-      "mandatory": false
-    },
-    {
-      "id": "knoblauchpresse",
       "mandatory": false
     }
   ],

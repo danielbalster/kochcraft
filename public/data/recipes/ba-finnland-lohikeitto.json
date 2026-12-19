@@ -162,19 +162,7 @@
       "mandatory": false
     },
     {
-      "id": "schoepfer",
-      "mandatory": false
-    },
-    {
-      "id": "schuessel",
-      "mandatory": false
-    },
-    {
       "id": "zitruspresse",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

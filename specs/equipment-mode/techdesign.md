@@ -32,13 +32,14 @@ Record<string, { instruction: string; durationMinutes?: number; equipmentState?:
 - `getSelectedEquipment(recipe, stored)` returns the stored selection merged with mandatory ids, or mandatory ids when nothing is stored.
 - `resolveStep(step, selectedEquipmentIds)` finds the first matching variant key, applies its overrides and returns the resolved step with `variantEquipmentId`.
 - `recipeHasVariants(recipe)` and `variantEquipmentIds(recipe)` drive hints on the selection screen.
+- `recipeEquipmentIds(recipe)` collects the declared recipe equipment, variant ids and equipment ids referenced by steps and preparation tasks; the selection screen filters the catalog to this set.
 
 ## Screen
 
 `EquipmentPage` at `/rezept/:id/geraete`:
 
 - Loads recipe collection, equipment catalog and recipe state.
-- Groups catalog items by category while preserving catalog order.
+- Filters the catalog to `recipeEquipmentIds(recipe)` and groups the remaining items by category while preserving catalog order.
 - Renders each item as a checkbox row with mandatory badge and variant hint badge.
 - Mandatory checkboxes are checked and disabled.
 - Toggling an optional item updates the stored selection through `useRecipeState`.

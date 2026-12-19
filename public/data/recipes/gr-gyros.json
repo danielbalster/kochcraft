@@ -156,19 +156,7 @@
       "mandatory": false
     },
     {
-      "id": "knoblauchpresse",
-      "mandatory": false
-    },
-    {
       "id": "zitruspresse",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
-      "mandatory": false
-    },
-    {
-      "id": "moerser",
       "mandatory": false
     }
   ],

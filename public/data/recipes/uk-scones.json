@@ -132,10 +132,6 @@
       "mandatory": false
     },
     {
-      "id": "schoepfer",
-      "mandatory": false
-    },
-    {
       "id": "schuessel",
       "mandatory": false
     }

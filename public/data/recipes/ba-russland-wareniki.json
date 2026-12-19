@@ -137,10 +137,6 @@
       "mandatory": false
     },
     {
-      "id": "gewuerzmuehle",
-      "mandatory": false
-    },
-    {
       "id": "kartoffelpresse",
       "mandatory": false
     }

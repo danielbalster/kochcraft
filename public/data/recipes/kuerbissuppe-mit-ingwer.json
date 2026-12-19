@@ -149,19 +149,7 @@
       "mandatory": false
     },
     {
-      "id": "schuessel",
-      "mandatory": false
-    },
-    {
-      "id": "knoblauchpresse",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
-      "mandatory": false
-    },
-    {
-      "id": "blender",
+      "id": "pfanne",
       "mandatory": false
     }
   ],

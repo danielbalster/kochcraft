@@ -15,7 +15,7 @@ Approval: pending user approval
 - Tests validate all recipes, category counts and diet mix, alternatives, brand neutrality, pizza dough steps and the bread compiler.
 - The ingredient database covers vegetarian base ingredients in detail (chili, paprika grades, onions and alliums, grains, potato types, feta varieties, peppers, herbs, spices and mushrooms) with German usage guidance; equipment adds electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill.
 - A vegetarian Kimchi recipe with ingredients, equipment, step timing and illustration is included.
-- Existing recipes and compiler option ingredients link to ingredient database entries via `catalogId`; recipes add matching accessories (bowl, garlic press, spice mill, mortar, nutmeg grater, potato ricer, citrus press, juicer, electric blender, stick blender) where suitable.
+- Existing recipes and compiler option ingredients link to ingredient database entries via `catalogId`; recipe equipment lists include only tools and accessories that the recipe content actually uses, and variant appliances match declared step variants.
 
 ## Open Questions
 

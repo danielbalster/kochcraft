@@ -19,3 +19,5 @@
 - [x] Link existing recipe and compiler ingredients to the ingredient reference database via catalogId.
 - [x] Assign matching accessories from the expanded equipment catalog to existing recipes.
 - [x] Add a test for ingredient catalog reference integrity.
+- [x] Curate recipe equipment lists to remove unused accessories, duplicate appliances and variant appliances without variants.
+- [x] Declare equipment referenced in steps and preparation and add a reference integrity test for recipe equipment.

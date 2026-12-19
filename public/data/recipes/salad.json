@@ -52,19 +52,7 @@
       "mandatory": false
     },
     {
-      "id": "pfanne",
-      "mandatory": false
-    },
-    {
-      "id": "herd",
-      "mandatory": false
-    },
-    {
       "id": "schuessel",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

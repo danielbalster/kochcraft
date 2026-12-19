@@ -66,5 +66,6 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 ### Existing recipe adaptation
 
 - Existing recipes link their ingredients to matching entries in the ingredient reference database via `catalogId`, including compiler option ingredients.
-- Existing recipes add matching kitchen accessories from the equipment catalog where suitable: bowl, garlic press, spice mill, mortar, nutmeg grater, potato ricer, citrus press, juicer, electric blender and stick blender.
+- Existing recipes add kitchen accessories from the equipment catalog only where the recipe content justifies their use: bowl for mixing tasks, garlic press for pressed garlic, spice mill for freshly ground spices or peppercorns, mortar for crushing, nutmeg grater for nutmeg, potato ricer for mashed potatoes, citrus press for citrus juice, and blender or stick blender for puréed dishes.
+- Unused accessories, redundant appliance duplicates and variant appliances without a matching step variant are omitted; equipment referenced in steps or preparation is declared on the recipe.
 - Recipe validation tests verify that every referenced catalog id exists in the seed database.

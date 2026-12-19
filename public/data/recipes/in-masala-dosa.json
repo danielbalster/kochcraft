@@ -152,23 +152,11 @@
       "mandatory": false
     },
     {
-      "id": "moerser",
-      "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
-      "mandatory": false
-    },
-    {
-      "id": "blender",
-      "mandatory": false
-    },
-    {
-      "id": "stabmixer",
-      "mandatory": false
-    },
-    {
       "id": "kartoffelpresse",
+      "mandatory": false
+    },
+    {
+      "id": "mixer",
       "mandatory": false
     }
   ],

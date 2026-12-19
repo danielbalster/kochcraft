@@ -167,10 +167,6 @@
       "mandatory": true
     },
     {
-      "id": "plancha",
-      "mandatory": false
-    },
-    {
       "id": "kuechenmaschine",
       "mandatory": false
     },
@@ -183,15 +179,7 @@
       "mandatory": false
     },
     {
-      "id": "schoepfer",
-      "mandatory": false
-    },
-    {
       "id": "schuessel",
-      "mandatory": false
-    },
-    {
-      "id": "knoblauchpresse",
       "mandatory": false
     },
     {

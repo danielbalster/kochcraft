@@ -143,10 +143,6 @@
       "mandatory": false
     },
     {
-      "id": "knoblauchpresse",
-      "mandatory": false
-    },
-    {
       "id": "zitruspresse",
       "mandatory": false
     }

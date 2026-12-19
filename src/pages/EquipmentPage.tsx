@@ -6,6 +6,7 @@ import {
   equipmentName,
   getMandatoryEquipmentIds,
   getSelectedEquipment,
+  recipeEquipmentIds,
   recipeHasVariants,
   variantEquipmentIds,
 } from '../lib/recipes';
@@ -40,8 +41,10 @@ export function EquipmentPage() {
 
   const mandatoryIds = getMandatoryEquipmentIds(recipe);
   const selected = getSelectedEquipment(recipe, state.equipment);
+  const relevantIds = new Set(recipeEquipmentIds(recipe));
   const categories: { name: string; items: typeof catalog }[] = [];
   for (const item of catalog) {
+    if (!relevantIds.has(item.id)) continue;
     let category = categories.find((entry) => entry.name === item.category);
     if (!category) {
       category = { name: item.category, items: [] };
@@ -72,8 +75,8 @@ export function EquipmentPage() {
         <span className="eyebrow">Küchenausstattung</span>
         <h1>Geräte auswählen</h1>
         <p>
-          Pflichtgeräte für {recipe.title} sind bereits angehakt. Zusätzliche Geräte kannst du auswählen – manche
-          Rezepte passen ihre Schritte dann automatisch an.
+          Für {recipe.title} werden nur die passenden Geräte angezeigt. Pflichtgeräte sind bereits angehakt, optionale
+          Geräte kannst du ergänzen – manche Rezepte passen ihre Schritte dann automatisch an.
         </p>
       </header>
 

@@ -103,14 +103,6 @@
     {
       "id": "schuessel",
       "mandatory": false
-    },
-    {
-      "id": "gewuerzmuehle",
-      "mandatory": false
-    },
-    {
-      "id": "moerser",
-      "mandatory": false
     }
   ],
   "phases": [
