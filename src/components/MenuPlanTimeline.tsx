@@ -4,7 +4,6 @@ import {
   deriveMenuLaneWaits,
   menuDeliveriesForTask,
   menuHandoffsForTask,
-  menuOffsetLabel,
   menuRoleById,
   menuRoleTasks,
   menuTaskActiveMinutes,
@@ -12,6 +11,7 @@ import {
   menuTaskEndOffset,
   menuTaskSpanMinutes,
   menuTaskWaitMinutes,
+  menuTimeLabel,
 } from '../lib/menus';
 import { formatMinutes } from '../lib/recipes';
 import type { MenuPlan, MenuTask } from '../lib/types';
@@ -24,14 +24,15 @@ interface MenuPlanTimelineProps {
 
 function taskTooltip(plan: MenuPlan, task: MenuTask): string {
   const roleName = (id: string) => menuRoleById(plan, id)?.name ?? id;
+  const timeLabel = (offset: number) => menuTimeLabel(offset, plan.serveAt);
   const entry = plan.entries.find((item) => item.id === task.entryId);
   const deliveries = menuDeliveriesForTask(plan, task.key).map(
-    (handoff) => `Liefern ${menuOffsetLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}`,
+    (handoff) => `Liefern ${timeLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}`,
   );
   return [
     `${entry ? `${entry.courseTitle}: ${entry.recipe.title}` : task.recipeId} – ${task.title}`,
-    `Start ${menuOffsetLabel(task.startOffsetMinutes)}`,
-    `Ende ${menuOffsetLabel(menuTaskEndOffset(task))}`,
+    `Start ${timeLabel(task.startOffsetMinutes)}`,
+    `Ende ${timeLabel(menuTaskEndOffset(task))}`,
     menuTaskActivity(task) === 'waiting' ? 'Warten' : 'Arbeit',
     ...(task.comment ? [`Notiz: ${task.comment}`] : []),
     ...deliveries,
@@ -41,6 +42,11 @@ function taskTooltip(plan: MenuPlan, task: MenuTask): string {
 export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTimelineProps) {
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
+  const [zoom, setZoom] = useState(1);
+  const timeLabel = (offset: number) => menuTimeLabel(offset, plan.serveAt);
+  const changeZoom = (delta: number) => {
+    setZoom((current) => Math.max(1, Math.min(4, Math.round((current + delta) * 2) / 2)));
+  };
   const minOffset = plan.tasks.reduce(
     (min, task) => Math.min(min, task.startOffsetMinutes),
     Math.min(0, -plan.startBeforeServeMinutes),
@@ -90,29 +96,61 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
 
   return (
     <div className="plan-timeline menu-plan-timeline">
-      <div className="plan-timeline-rows">
-        <div className="plan-lane plan-lane-axis">
-          <div className="plan-lane-label" />
-          <div className="plan-axis">
-            <div className="plan-axis-line" />
-            {ticks.map((tick, index) => {
-              const left = total > 0 ? (tick.value / total) * 100 : 0;
-              const isFirst = index === 0;
-              const isLast = index === ticks.length - 1;
-              return (
-                <span
-                  key={tick.value}
-                  className={`plan-tick${isFirst ? ' plan-tick-first' : ''}${isLast ? ' plan-tick-last' : ''}`}
-                  style={{ left: `${left}%` }}
-                >
-                  {menuOffsetLabel(tick.value - total)}
-                </span>
-              );
-            })}
-          </div>
+      <div className="plan-timeline-toolbar">
+        <span className="fine-print">
+          {plan.serveAt
+            ? `Uhrzeiten beziehen sich auf das Servieren um ${plan.serveAt} Uhr.`
+            : 'Zeiten relativ zum Servieren. Lege eine Servierzeit fest, um Uhrzeiten anzuzeigen.'}
+        </span>
+        <div className="plan-zoom-controls" role="group" aria-label="Zeitplan-Zoom">
+          <button
+            type="button"
+            className="button button-small button-ghost"
+            onClick={() => changeZoom(-0.5)}
+            disabled={zoom <= 1}
+            aria-label="Zeitplan verkleinern"
+          >
+            −
+          </button>
+          <span className="plan-zoom-value" aria-live="polite">
+            {zoom}×
+          </span>
+          <button
+            type="button"
+            className="button button-small button-ghost"
+            onClick={() => changeZoom(0.5)}
+            disabled={zoom >= 4}
+            aria-label="Zeitplan vergrößern"
+          >
+            +
+          </button>
         </div>
+      </div>
 
-        {plan.roles.map((role, roleIndex) => {
+      <div className="plan-timeline-scroll">
+        <div className="plan-timeline-rows" style={{ width: `${zoom * 100}%` }}>
+          <div className="plan-lane plan-lane-axis">
+            <div className="plan-lane-label" />
+            <div className="plan-axis">
+              <div className="plan-axis-line" />
+              {ticks.map((tick, index) => {
+                const left = total > 0 ? (tick.value / total) * 100 : 0;
+                const isFirst = index === 0;
+                const isLast = index === ticks.length - 1;
+                return (
+                  <span
+                    key={tick.value}
+                    className={`plan-tick${isFirst ? ' plan-tick-first' : ''}${isLast ? ' plan-tick-last' : ''}`}
+                    style={{ left: `${left}%` }}
+                  >
+                    {timeLabel(tick.value - total)}
+                  </span>
+                );
+              })}
+            </div>
+          </div>
+
+          {plan.roles.map((role, roleIndex) => {
           const tasks = menuRoleTasks(plan, role.id);
           const tone = roleTone(roleIndex);
           const waits = deriveMenuLaneWaits(plan, role.id).filter(
@@ -151,7 +189,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                     key={wait.id}
                     className={`plan-lane-wait-${wait.reason === 'holding' ? 'holding' : 'handoff'}`}
                     style={spanStyle(wait.startMinutes, wait.endMinutes, 1.5)}
-                    title={`${wait.label} · ${menuOffsetLabel(wait.startMinutes)} bis ${menuOffsetLabel(wait.endMinutes)}`}
+                    title={`${wait.label} · ${timeLabel(wait.startMinutes)} bis ${timeLabel(wait.endMinutes)}`}
                   />
                 ))}
                 {tasks.map((task) => {
@@ -195,13 +233,14 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                     key={handoff.id}
                     className="plan-lane-delivery"
                     style={{ left: `${offsetPercent(handoff.deadlineOffsetMinutes)}%` }}
-                    title={`Liefern ${menuOffsetLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}: ${handoff.label}`}
+                    title={`Liefern ${timeLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}: ${handoff.label}`}
                   />
                 ))}
               </div>
             </div>
           );
-        })}
+          })}
+        </div>
       </div>
 
       <ul className="plan-legend" aria-label="Legende">
@@ -230,8 +269,10 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
       <details className="plan-assign" open>
         <summary>Aufgaben zuweisen ({orderedTasks.length})</summary>
         <p className="fine-print">
-          Ziehe eine Aufgabe in die Spur einer Rolle oder wähle die Rolle direkt. Alle Zeiten beziehen sich auf den
-          Servierzeitpunkt.
+          Ziehe eine Aufgabe in die Spur einer Rolle oder wähle die Rolle direkt.{' '}
+          {plan.serveAt
+            ? `Uhrzeiten beziehen sich auf das Servieren um ${plan.serveAt} Uhr.`
+            : 'Alle Zeiten beziehen sich auf den Servierzeitpunkt.'}
         </p>
         <ul className="plan-task-list">
           {sortedTasks.map((task) => {
@@ -257,19 +298,19 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                   </div>
                   <span className="fine-print">
                     {entry ? `${entry.courseTitle} · ${entry.recipe.title} · ` : ''}
-                    {kindLabel} · Start {menuOffsetLabel(task.startOffsetMinutes)} · Ende{' '}
-                    {menuOffsetLabel(menuTaskEndOffset(task))}
+                    {kindLabel} · Start {timeLabel(task.startOffsetMinutes)} · Ende{' '}
+                    {timeLabel(menuTaskEndOffset(task))}
                   </span>
                   {deliveries.map((handoff) => (
                     <span className="plan-task-delivery" key={handoff.id}>
-                      Liefern {menuOffsetLabel(handoff.deadlineOffsetMinutes)} an{' '}
+                      Liefern {timeLabel(handoff.deadlineOffsetMinutes)} an{' '}
                       {roleName(handoff.toRoleId)}: {handoff.label}
                     </span>
                   ))}
                   {waitings.map((handoff) => (
                     <span className="plan-task-waiting" key={handoff.id}>
                       Wartet auf {roleName(handoff.fromRoleId)}: {handoff.label} · Lieferung{' '}
-                      {menuOffsetLabel(handoff.deadlineOffsetMinutes)}
+                      {timeLabel(handoff.deadlineOffsetMinutes)}
                     </span>
                   ))}
                   {onCommentChange ? (

@@ -48,7 +48,10 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - Shared equipment constraints are respected: tasks occupying the same appliance or equipment resource do not overlap while that resource is in single capacity.
 - The plan reports the overall start-before-serving duration as the earliest task start to serving, including lead time.
 - Busy work, process waits, handoff waits and holding waits until serving are distinguished and visualized like in the recipe time plan.
-- The timeline axis shows negative offsets relative to serving and shows wall-clock times when a serving clock time is configured.
+- The global timeline can be zoomed from 1× to 4× and scrolls horizontally, so dense menus and narrow screens stay readable.
+- The timeline axis shows negative offsets relative to serving when no serving clock time is set.
+- When a serving clock time is configured, the timeline axis, task tooltips, task list, delivery deadlines, role cards and role view show absolute clock times derived from the serving time, including wrapping past midnight, so every participant knows exactly when to start, deliver and finish.
+- The plan summary shows the absolute start time before serving when a serving clock time is configured.
 - Without assistants, the menu shows one Chef lane covering all courses and recipes.
 - With one or more assistants, the menu shows Chef and assistant lanes across all entries; automatic global role assignment is deterministic, names roles from typical lanes and balances workload across the whole menu, filling unused lanes with meaningful tasks.
 - Tasks can be dragged between lanes or reassigned through a role selector in the menu task list; assignments persist on the menu and drive the menu role plan and QR payload; a reset action restores automatic assignment.
@@ -66,6 +69,7 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 ### Team mode and QR handoff
 
 - A stepper in the menu plan sets the assistant count from zero to the maximum; the count and assignments persist on the menu.
+- Assistants can be renamed with real names per menu in the menu editor and in the team QR setup; custom names are saved with the menu, shown in lanes, role selectors, handoff labels, role cards and role views, carried in the QR payload and dropped together with comments when the assistant count shrinks. Chef keeps the name `Chef`.
 - With assistants, the menu setup at `/menue/:id/assistenz` shows one preview per role with ordered tasks, durations, courses and ingredients.
 - The setup provides one QR code per role, including Chef, rendered large enough to scan or photograph.
 - Each QR link points to `#/menue/assistenz?d=<payload>` and embeds a versioned compact menu scenario: menu name, courses, recipe entries with portions, compiler selection, included sub-recipes, assistant count, role id and role task assignments. Recipe content, explicit subtasks and processings stay referenced by id and are rebuilt on the receiving device together with tasks, schedule and handoffs.
@@ -102,6 +106,8 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - The global timeline places all recipes backwards from the serving time, shows lead time and constraints, and updates when serving time, entry configuration or assignments change.
 - Without assistants, the Chef lane covers every task of every course and can be started on the same device with checks, timers and resume.
 - With assistants, each role lane shows balanced tasks across the whole menu; moving a task to another lane updates the schedule, deadlines, handoffs and QR payload.
+- The global timeline zooms and scrolls horizontally; with a serving time like `20:00`, the timeline, plan, delivery deadlines, role cards and role view show absolute clock times such as `19:30` instead of relative offsets.
+- Renamed assistants appear with their custom names across lanes, handoffs, role cards, role views and participant devices.
 - Each role opens on a phone by scanning its QR code, shows the same menu scenario, and works through its tasks locally with timeline, timers and `Geliefert` confirmations.
 - Task comments and role comments are saved with the menu, visible in the timeline and role views, and carried by the QR payload to participant devices.
 - All screens remain readable on narrow mobile screens in both themes and all texts are German.

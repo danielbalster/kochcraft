@@ -89,3 +89,23 @@ Acceptance criteria:
 - The shared role view shows the role comment prominently and task comments on the matching task cards.
 - Comments are embedded in the QR payload and appear identically on participant devices.
 - Removing assistants drops their role comments; clearing a field removes the comment.
+
+## US-10: Zoom the timeline and see exact clock times
+
+As a menu planner, I want to zoom and horizontally scroll the global timeline and see absolute clock times when I set a serving time, so that everyone knows exactly when to start, deliver and finish.
+
+Acceptance criteria:
+- The global timeline offers zoom controls from 1× to 4× and scrolls horizontally.
+- With a serving time such as `20:00`, timeline axis labels, tooltips, task list start/end times, delivery and waiting deadlines, role cards and the role view show absolute clock times derived from serving, including crossing midnight.
+- Without a serving time, relative offsets to serving remain in the plan and relative times from local start remain in the role view.
+- The plan summary shows the absolute start clock time when a serving time is set.
+
+## US-11: Rename assistants for a menu
+
+As a master chef, I want to rename the menu's assistant roles with real names, so that every lane, handoff and phone clearly shows who is meant.
+
+Acceptance criteria:
+- Assistant roles can be renamed in the menu editor and in the team QR setup; Chef stays `Chef`.
+- Custom names are saved with the menu and appear in lanes, role selectors, handoff labels, role cards and role views.
+- QR payloads carry the custom names so participant devices show the same names.
+- Removing assistants drops their custom names; clearing a name falls back to the derived role name.

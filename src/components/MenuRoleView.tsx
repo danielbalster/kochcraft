@@ -12,6 +12,7 @@ import {
   menuRoleTotalMinutes,
   menuTaskByKey,
   menuTaskEndOffset,
+  menuTimeLabel,
 } from '../lib/menus';
 import {
   equipmentName,
@@ -50,15 +51,18 @@ function RoleTimeline({ plan, roleId }: { plan: MenuPlan; roleId: string }) {
   const waitings = plan.handoffs.filter((handoff) => handoff.toRoleId === roleId);
   const local = (minutes: number) => minutes - roleStart;
   const localLabel = (minutes: number) => `+${formatMinutes(Math.max(0, Math.round(local(minutes))))}`;
+  const labelFor = (minutes: number) =>
+    plan.serveAt ? menuTimeLabel(minutes, plan.serveAt) : localLabel(minutes);
 
   return (
     <section className="card assistant-timeline-card" aria-labelledby="menu-timeline-heading">
       <div className="section-head">
         <h2 id="menu-timeline-heading">Dein Menü-Zeitplan</h2>
-        <span className="section-count">ab deinem Start</span>
+        <span className="section-count">{plan.serveAt ? 'geplante Uhrzeiten' : 'ab deinem Start'}</span>
       </div>
       <p className="fine-print">
-        Geplantes Servieren: <strong>{localLabel(0)}</strong> nach deinem Start.
+        Geplantes Servieren: <strong>{labelFor(0)}</strong>
+        {plan.serveAt ? ' Uhr' : ' nach deinem Start'}.
       </p>
       {tasks.length === 0 ? (
         <p className="empty-note">Dieser Rolle sind keine Aufgaben zugeordnet.</p>
@@ -75,13 +79,13 @@ function RoleTimeline({ plan, roleId }: { plan: MenuPlan; roleId: string }) {
               <div className="assistant-timeline-row" key={task.key}>
                 <div className="assistant-timeline-label">
                   <span>{task.title}</span>
-                  <span className="fine-print">{localLabel(task.startOffsetMinutes)}</span>
+                  <span className="fine-print">{labelFor(task.startOffsetMinutes)}</span>
                 </div>
                 <div className="assistant-timeline-track">
                   <div
                     className="assistant-timeline-bar"
                     style={{ left: `${left}%`, width: `${Math.min(100 - left, width)}%` }}
-                    title={`${task.title} · ${localLabel(task.startOffsetMinutes)}`}
+                    title={`${task.title} · ${labelFor(task.startOffsetMinutes)}`}
                   />
                   {taskDeliveries.map((handoff) => (
                     <span
@@ -110,7 +114,7 @@ function RoleTimeline({ plan, roleId }: { plan: MenuPlan; roleId: string }) {
           <div className="assistant-timeline-row">
             <div className="assistant-timeline-label">
               <span>Servieren</span>
-              <span className="fine-print">{localLabel(0)}</span>
+              <span className="fine-print">{labelFor(0)}</span>
             </div>
             <div className="assistant-timeline-track">
               <span
@@ -129,7 +133,7 @@ function RoleTimeline({ plan, roleId }: { plan: MenuPlan; roleId: string }) {
           <ul>
             {deliveries.map((handoff) => (
               <li key={handoff.id}>
-                <span className="assistant-deadline">{localLabel(handoff.deadlineOffsetMinutes)}</span>
+                <span className="assistant-deadline">{labelFor(handoff.deadlineOffsetMinutes)}</span>
                 <span>
                   {handoff.label} an {roleName(handoff.toRoleId)}
                 </span>
@@ -145,7 +149,7 @@ function RoleTimeline({ plan, roleId }: { plan: MenuPlan; roleId: string }) {
           <ul>
             {waitings.map((handoff) => (
               <li key={handoff.id}>
-                <span className="assistant-deadline">{localLabel(handoff.deadlineOffsetMinutes)}</span>
+                <span className="assistant-deadline">{labelFor(handoff.deadlineOffsetMinutes)}</span>
                 <span>
                   {roleName(handoff.fromRoleId)}: {handoff.label}
                 </span>
@@ -195,6 +199,8 @@ export function MenuRoleView({
 
   const localOffset = (minutes: number) => minutes - roleStart;
   const localLabel = (minutes: number) => `+${formatMinutes(Math.max(0, Math.round(localOffset(minutes))))}`;
+  const timeLabel = (minutes: number) =>
+    plan.serveAt ? menuTimeLabel(minutes, plan.serveAt) : localLabel(minutes);
 
   useWakeLock(Boolean(loaded && started && (currentTask || backgroundTimers.length > 0)));
 
@@ -491,13 +497,14 @@ export function MenuRoleView({
         <section className="card assistant-start-card" aria-labelledby="menu-start-heading">
           <h2 id="menu-start-heading">Bereit für deinen Part im Menü?</h2>
           <p>
-            Ihr arbeitet in derselben Küche, deshalb startet jedes Gerät für sich. Dein Menü-Zeitplan, der
-            Servierzeitpunkt und alle Timer laufen ab dem Moment, in dem du START drückst.
+            {plan.serveAt
+              ? `Die angezeigten Uhrzeiten richten sich nach dem geplanten Servieren um ${plan.serveAt} Uhr. Deine Timer laufen ab dem Moment, in dem du START drückst.`
+              : 'Ihr arbeitet in derselben Küche, deshalb startet jedes Gerät für sich. Dein Menü-Zeitplan, der Servierzeitpunkt und alle Timer laufen ab dem Moment, in dem du START drückst.'}
           </p>
           <div className="info-box">
             <strong>Rolle {role.name}:</strong> {roleTaskList.length} Aufgaben, davon{' '}
-            {plan.handoffs.filter((handoff) => handoff.fromRoleId === roleId).length} Lieferungen an andere Rollen.
-            Geplantes Servieren bei {localLabel(0)}.
+            {plan.handoffs.filter((handoff) => handoff.fromRoleId === roleId).length} Lieferungen an andere Rollen.{' '}
+            {plan.serveAt ? `Geplantes Servieren um ${plan.serveAt} Uhr.` : `Geplantes Servieren bei ${localLabel(0)}.`}
           </div>
           <button type="button" className="button button-primary button-large" onClick={startSession}>
             <TimerIcon width={20} height={20} />
@@ -600,8 +607,8 @@ export function MenuRoleView({
                             {formatMinutes(task.durationMinutes)}
                           </span>
                         ) : null}
-                        <span className="pill pill-soft">ab {localLabel(task.startOffsetMinutes)}</span>
-                        <span className="pill pill-soft">bis {localLabel(menuTaskEndOffset(task))}</span>
+                        <span className="pill pill-soft">ab {timeLabel(task.startOffsetMinutes)}</span>
+                        <span className="pill pill-soft">bis {timeLabel(menuTaskEndOffset(task))}</span>
                       </div>
                     </div>
                   </div>
@@ -637,7 +644,7 @@ export function MenuRoleView({
                     <div className="assistant-handoff-list">
                       {taskDeliveries.map((handoff) => (
                         <div className="assistant-delivery-note" key={handoff.id}>
-                          <strong>Liefern bis {localLabel(handoff.deadlineOffsetMinutes)}</strong>
+                          <strong>Liefern bis {timeLabel(handoff.deadlineOffsetMinutes)}</strong>
                           <span>
                             {handoff.label} an {menuRoleById(plan, handoff.toRoleId)?.name ?? 'andere Rolle'}
                           </span>
@@ -659,7 +666,7 @@ export function MenuRoleView({
                               <strong>{handoff.label}</strong>
                               <span>
                                 von {menuRoleById(plan, handoff.fromRoleId)?.name ?? 'anderer Rolle'} · geplant{' '}
-                                {localLabel(handoff.deadlineOffsetMinutes)}
+                                {timeLabel(handoff.deadlineOffsetMinutes)}
                               </span>
                             </div>
                             <button

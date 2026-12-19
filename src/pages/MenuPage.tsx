@@ -17,6 +17,7 @@ import {
   STANDARD_MENU_COURSES,
   buildMenuPlan,
   clampMenuAssistantCount,
+  formatServeOffset,
   menuOffsetLabel,
   newMenuCourseId,
   newMenuEntryId,
@@ -324,7 +325,16 @@ export function MenuPage() {
       const roleComments = Object.fromEntries(
         Object.entries(current.roleComments ?? {}).filter(([roleId]) => validRoleIds.has(roleId)),
       );
-      return { ...current, assistantCount: next, taskAssignments: assignments, roleComments };
+      const roleNames = Object.fromEntries(
+        Object.entries(current.roleNames ?? {}).filter(([roleId]) => validRoleIds.has(roleId)),
+      );
+      return {
+        ...current,
+        assistantCount: next,
+        taskAssignments: assignments,
+        roleComments,
+        roleNames,
+      };
     });
   };
 
@@ -361,6 +371,13 @@ export function MenuPage() {
       }
       return { ...current, roleComments: next };
     });
+  };
+
+  const setRoleName = (roleId: string, name: string) => {
+    mutateMenu((current) => ({
+      ...current,
+      roleNames: { ...(current.roleNames ?? {}), [roleId]: name },
+    }));
   };
 
   const missingStandard = STANDARD_MENU_COURSES.filter(
@@ -662,7 +679,11 @@ export function MenuPage() {
                 <TimerIcon width={16} height={16} /> Start vor dem Servieren
               </span>
               <strong>{formatMinutes(plan.startBeforeServeMinutes)}</strong>
-              <span className="stat-hint">früheste Aufgabe bis zum Servieren</span>
+              <span className="stat-hint">
+                {formatServeOffset(menu.serveAt, -plan.startBeforeServeMinutes)
+                  ? `Start um ${formatServeOffset(menu.serveAt, -plan.startBeforeServeMinutes)} Uhr`
+                  : 'früheste Aufgabe bis zum Servieren'}
+              </span>
             </article>
             <article className="stat-card">
               <span className="stat-label">
@@ -728,22 +749,38 @@ export function MenuPage() {
               ))}
             </div>
             <div className="menu-role-comments">
-              {plan.roles.map((role) => (
-                <label className="field" key={role.id}>
-                  <span>{role.kind === 'chef' ? 'Kommentar für dich (Chef)' : `Kommentar für ${role.name}`}</span>
-                  <textarea
-                    className="textarea textarea-small"
-                    rows={2}
-                    value={menu.roleComments?.[role.id] ?? ''}
-                    placeholder={
-                      role.kind === 'chef'
-                        ? 'Eigene Notiz für die Chef-Rolle'
-                        : `Hinweis für ${role.name} – erscheint im QR-Code und in der Rollen-Ansicht`
-                    }
-                    onChange={(event) => setRoleComment(role.id, event.target.value)}
-                  />
-                </label>
-              ))}
+              {plan.roles.map((role) => {
+                const customName = menu.roleNames?.[role.id];
+                return (
+                  <div className="menu-role-edit" key={role.id}>
+                    {role.kind === 'assistant' ? (
+                      <label className="field">
+                        <span>Name der Assistenz</span>
+                        <input
+                          className="input"
+                          value={customName !== undefined ? customName : role.name}
+                          placeholder={role.name}
+                          onChange={(event) => setRoleName(role.id, event.target.value)}
+                        />
+                      </label>
+                    ) : null}
+                    <label className="field">
+                      <span>{role.kind === 'chef' ? 'Kommentar für dich (Chef)' : `Kommentar für ${role.name}`}</span>
+                      <textarea
+                        className="textarea textarea-small"
+                        rows={2}
+                        value={menu.roleComments?.[role.id] ?? ''}
+                        placeholder={
+                          role.kind === 'chef'
+                            ? 'Eigene Notiz für die Chef-Rolle'
+                            : `Hinweis für ${role.name} – erscheint im QR-Code und in der Rollen-Ansicht`
+                        }
+                        onChange={(event) => setRoleComment(role.id, event.target.value)}
+                      />
+                    </label>
+                  </div>
+                );
+              })}
             </div>
             <div className="button-row">
               <Link to={`/menue/${menu.id}/assistenz`} className="button button-soft">

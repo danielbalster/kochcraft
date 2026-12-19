@@ -5,12 +5,16 @@ import {
   buildMenuPlan,
   clampMenuAssistantCount,
   deriveMenuLaneWaits,
+  formatServeOffset,
   menuFromScenario,
+  menuOffsetLabel,
   menuRoleStartOffset,
   menuRoleTasks,
   menuTaskActiveMinutes,
   menuTaskEndOffset,
   menuTaskSpanMinutes,
+  menuTimeLabel,
+  parseServeTime,
 } from '../src/lib/menus.ts';
 import {
   buildMenuLink,
@@ -344,6 +348,57 @@ test('menu task and role comments stay with the plan and round-trip through the 
   );
   assert.equal(rebuilt.tasks.find((entry) => entry.key === task.key)?.comment, 'Teller vorwärmen');
   assert.equal(rebuilt.roleComments['assist-1'], 'Bitte den Herd im Blick behalten.');
+});
+
+test('serve time helpers produce absolute clock labels around serving and wrap midnight', () => {
+  assert.equal(parseServeTime('20:00'), 1200);
+  assert.equal(parseServeTime('09:05'), 545);
+  assert.equal(parseServeTime('24:00'), null);
+  assert.equal(parseServeTime('20:60'), null);
+  assert.equal(parseServeTime(''), null);
+  assert.equal(parseServeTime(undefined), null);
+  assert.equal(formatServeOffset('20:00', -90), '18:30');
+  assert.equal(formatServeOffset('20:00', 0), '20:00');
+  assert.equal(formatServeOffset('23:30', 60), '00:30');
+  assert.equal(formatServeOffset(undefined, -30), null);
+  assert.equal(menuTimeLabel(-30, '20:00'), '19:30');
+  assert.equal(menuTimeLabel(-30, undefined), menuOffsetLabel(-30));
+  assert.equal(menuTimeLabel(0, undefined), 'Servieren');
+});
+
+test('custom assistant names override derived role names and travel in the payload', () => {
+  const menu: Menu = {
+    ...sampleMenu(2),
+    roleNames: {
+      'assist-1': 'Anna',
+      'assist-2': 'Ben',
+      'assist-9': 'Verwaist',
+    },
+  };
+  const plan = buildMenuPlan({ menu, recipesById: recipesById() });
+  assert.deepEqual(
+    plan.roles.map((role) => role.name),
+    ['Chef', 'Anna', 'Ben'],
+  );
+  for (const handoff of plan.handoffs) {
+    assert.ok(!handoff.label.includes('Assistenz'));
+  }
+  const payload = createMenuPayload(plan, 'assist-1');
+  const decoded = decodeMenuPayload(encodeMenuPayload(payload));
+  assert.equal(decoded.ok, true);
+  if (!decoded.ok) return;
+  assert.deepEqual(
+    decoded.payload.roles.map((role) => role.name),
+    ['Chef', 'Anna', 'Ben'],
+  );
+  const rebuilt = applyMenuRolePlan(
+    buildMenuPlan({ menu: menuFromScenario(decoded.payload.scenario), recipesById: recipesById() }),
+    decoded.payload.roles,
+  );
+  assert.deepEqual(
+    rebuilt.roles.map((role) => role.name),
+    ['Chef', 'Anna', 'Ben'],
+  );
 });
 
 test('applyMenuRolePlan reproduces payload assignments and reschedules', () => {

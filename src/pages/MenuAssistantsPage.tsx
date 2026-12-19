@@ -6,9 +6,9 @@ import {
   MAX_MENU_ASSISTANTS,
   buildMenuPlan,
   clampMenuAssistantCount,
-  menuOffsetLabel,
   menuRoleTasks,
   menuRoleTotalMinutes,
+  menuTimeLabel,
 } from '../lib/menus';
 import {
   buildMenuLink,
@@ -124,6 +124,9 @@ export function MenuAssistantsPage() {
       roleComments: Object.fromEntries(
         Object.entries(menu.roleComments ?? {}).filter(([roleId]) => validRoleIds.has(roleId)),
       ),
+      roleNames: Object.fromEntries(
+        Object.entries(menu.roleNames ?? {}).filter(([roleId]) => validRoleIds.has(roleId)),
+      ),
     });
   };
 
@@ -135,6 +138,10 @@ export function MenuAssistantsPage() {
       delete next[roleId];
     }
     putMenu({ ...menu, roleComments: next });
+  };
+
+  const setRoleName = (roleId: string, name: string) => {
+    putMenu({ ...menu, roleNames: { ...(menu.roleNames ?? {}), [roleId]: name } });
   };
 
   const activeEntry = fullscreenRole ? qrEntries.find((entry) => entry.roleId === fullscreenRole) : undefined;
@@ -231,6 +238,21 @@ export function MenuAssistantsPage() {
                   </span>
                   <span>{tasks.length} Aufgaben</span>
                 </div>
+                {role.kind === 'assistant' ? (
+                  <label className="field">
+                    <span>Name der Assistenz</span>
+                    <input
+                      className="input"
+                      value={
+                        menu.roleNames && Object.prototype.hasOwnProperty.call(menu.roleNames, role.id)
+                          ? menu.roleNames[role.id]
+                          : role.name
+                      }
+                      placeholder={role.name}
+                      onChange={(event) => setRoleName(role.id, event.target.value)}
+                    />
+                  </label>
+                ) : null}
                 <label className="field">
                   <span>{role.kind === 'chef' ? 'Kommentar für dich (Chef)' : `Kommentar für ${role.name}`}</span>
                   <textarea
@@ -245,7 +267,9 @@ export function MenuAssistantsPage() {
                   {tasks.slice(0, 5).map((task) => (
                     <li key={task.key}>
                       <span>{task.title}</span>
-                      <span className="fine-print">{menuOffsetLabel(task.startOffsetMinutes)}</span>
+                      <span className="fine-print">
+                        {menuTimeLabel(task.startOffsetMinutes, plan.serveAt)}
+                      </span>
                     </li>
                   ))}
                   {tasks.length > 5 ? <li className="fine-print">und {tasks.length - 5} weitere ...</li> : null}

@@ -79,3 +79,19 @@ Status: Accepted
 Decision: Menus store task comments keyed by menu task key and role comments keyed by role id. They are editable in the menu timeline task list, the menu editor role section and the team QR setup, displayed on role cards and in the shared role view, embedded in the compact QR payload, and rebuilt with the plan on participant devices. Comments of removed roles are filtered when the assistant count shrinks.
 
 Consequences: Kitchen-specific notes travel with the menu across reloads and to all participant devices without sync. Clearing a comment removes the key; whitespace-only comments are treated as empty.
+
+## D-011: Zoomable horizontal timeline and absolute clock times from serving
+
+Status: Accepted
+
+Decision: The global menu timeline renders inside a horizontal scroll container whose inner timeline width scales with a 1× to 4× zoom control. When a serving time (`HH:MM`) is set, all task, delivery and waiting labels in the timeline, plan task list, tooltips, role cards and role view are derived as absolute clock times from the serving time; without a serving time they keep relative offsets to serving (in the plan) and to the device's local start (in the role view).
+
+Consequences: Dense menus stay readable on phones and desktop, and participants know exactly when to start, deliver and finish. Clock times wrap modulo 24 hours for long lead times crossing midnight. The planned clock times are anchored to the serving time; local timers still count down from each device's START.
+
+## D-012: Custom assistant names per menu
+
+Status: Accepted
+
+Decision: Menus store custom assistant names keyed by role id (`assist-N`). Assistant roles can be renamed in the menu editor and in the team QR setup; the derived role name is the fallback when no custom name is set. Custom names are applied when the plan is built, appear in lanes, handoff labels, role cards and role views, travel in the QR payload's role names and are filtered together with other role data when the assistant count shrinks. Chef remains `Chef`.
+
+Consequences: Real names make delegation in the kitchen clearer while role ids remain stable for assignments, comments and session keys.

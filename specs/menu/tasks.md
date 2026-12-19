@@ -33,3 +33,14 @@
 - [x] Display role comments and task comments in the shared menu role view.
 - [x] Add styles and targeted tests for comment persistence and payload round-trip.
 - [x] Run type check, tests and production build; update state and request user review.
+
+## Timeline Zoom, Clock Times and Assistant Names Addition
+
+- [x] Add serve-time parsing and absolute clock label helpers including midnight wrapping.
+- [x] Add zoom controls and horizontal scrolling wrapper to the global timeline.
+- [x] Show absolute clock times in the timeline axis, tooltips, task list, delivery and waiting labels, plan summary, role cards and shared role view when a serving time is set.
+- [x] Add custom assistant role names to the menu model, plan derivation and QR payload role names.
+- [x] Add assistant name inputs to the menu editor and team setup role cards and filter removed roles on count shrink.
+- [x] Duplicate menus with cloned comments and custom names.
+- [x] Add styles and targeted tests for clock helpers and custom assistant names.
+- [x] Run type check, tests and production build; update state and request user review.

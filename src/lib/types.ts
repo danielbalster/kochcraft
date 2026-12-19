@@ -399,6 +399,7 @@ export interface Menu {
   taskAssignments: Record<string, string>;
   taskComments?: Record<string, string>;
   roleComments?: Record<string, string>;
+  roleNames?: Record<string, string>;
 }
 
 export type MenuLaneWaitReason = 'handoff' | 'process' | 'holding';

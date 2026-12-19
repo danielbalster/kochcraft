@@ -6,6 +6,7 @@ import {
   buildMenuPlan,
   countMenuRecipes,
   createEmptyMenu,
+  formatServeOffset,
   newMenuCourseId,
   newMenuEntryId,
   newMenuId,
@@ -36,6 +37,9 @@ function duplicateMenu(source: Menu): Menu {
       })),
     })),
     taskAssignments: {},
+    taskComments: source.taskComments ? { ...source.taskComments } : undefined,
+    roleComments: source.roleComments ? { ...source.roleComments } : undefined,
+    roleNames: source.roleNames ? { ...source.roleNames } : undefined,
   };
 }
 
@@ -164,7 +168,11 @@ export function MenusPage() {
                           {menu.serveAt ? `Servieren ${menu.serveAt} Uhr` : 'Servierzeit offen'}
                         </span>
                         {startBefore !== undefined ? (
-                          <span>Start {formatMinutes(startBefore)} vor dem Servieren</span>
+                          <span>
+                            {formatServeOffset(menu.serveAt, -startBefore)
+                              ? `Start ${formatServeOffset(menu.serveAt, -startBefore)} Uhr (${formatMinutes(startBefore)} vorher)`
+                              : `Start ${formatMinutes(startBefore)} vor dem Servieren`}
+                          </span>
                         ) : null}
                         {menu.assistantCount > 0 ? (
                           <span>{menu.assistantCount} Assistenten</span>

@@ -83,6 +83,7 @@ export function createEmptyMenu(id: string, name = 'Neues Menü'): Menu {
     taskAssignments: {},
     taskComments: {},
     roleComments: {},
+    roleNames: {},
   };
 }
 
@@ -154,6 +155,32 @@ export function menuOffsetLabel(minutes: number): string {
   const rounded = Math.round(minutes);
   if (rounded === 0) return 'Servieren';
   return `−${formatMinutes(Math.abs(rounded))}`;
+}
+
+export function parseServeTime(serveAt?: string): number | null {
+  if (!serveAt) return null;
+  const match = serveAt.trim().match(/^(\d{1,2}):(\d{2})$/);
+  if (!match) return null;
+  const hours = Number(match[1]);
+  const minutes = Number(match[2]);
+  if (!Number.isFinite(hours) || !Number.isFinite(minutes)) return null;
+  if (hours < 0 || hours > 23 || minutes < 0 || minutes > 59) return null;
+  return hours * 60 + minutes;
+}
+
+export function formatServeOffset(serveAt: string | undefined, offsetMinutes: number): string | null {
+  const base = parseServeTime(serveAt);
+  if (base === null) return null;
+  const total = (((base + Math.round(offsetMinutes)) % 1440) + 1440) % 1440;
+  const hours = Math.floor(total / 60);
+  const minutes = total % 60;
+  return `${`${hours}`.padStart(2, '0')}:${`${minutes}`.padStart(2, '0')}`;
+}
+
+export function menuTimeLabel(offsetMinutes: number, serveAt?: string): string {
+  const clock = formatServeOffset(serveAt, offsetMinutes);
+  if (clock !== null) return clock;
+  return menuOffsetLabel(offsetMinutes);
 }
 
 export interface BuildMenuPlanInput {
@@ -514,6 +541,11 @@ function assignMenuRoles(
   });
 
   const roleIds = new Set(roles.map((role) => role.id));
+  for (const role of roles) {
+    if (role.kind !== 'assistant') continue;
+    const customName = menu.roleNames?.[role.id]?.trim();
+    if (customName) role.name = customName;
+  }
   for (const task of tasks) {
     const target = menu.taskAssignments[task.key];
     if (target && roleIds.has(target)) task.roleId = target;
