@@ -32,25 +32,26 @@
 - [x] Add Paneer-, Chicken-, Lamm- and Fisch-Varianten für Korma und Kadai sowie Palak Tofu und Gemüse-Korma.
 - [x] Expand the ingredient database with Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln.
 - [x] Add frisch geraspelte Rote Bete, Mango, Sprossen, karamellisierte Zwiebeln and Mais to the Bowl and Salat compilers.
-- [x] Generate pixel-art preview images for all new recipes with the pixel-previews script and verify tests, type check and build.
+- [x] Generate realistic editorial preview images for all new recipes with the recipe-previews script and verify tests, type check and build.
 - [x] Introduce the Blitzschnell category and add Brokkoli aus der Mikrowelle plus microwave equipment with hygiene notes.
 - [x] Add the Auflauf Food Compiler with noodle/potato bases, sauce, cheese, vegetable and protein slots and presets.
 - [x] Add missing German and French culinary-training standards and the classic base sauces Velouté, Espagnole and Béarnaise.
-- [x] Generate pixel-art preview images incrementally for all new recipes and verify tests, type check and build.
+- [x] Generate realistic editorial preview images incrementally for all new recipes and verify tests, type check and build.
 - [x] Add German, world, Arabic, Indian, Asian, British, Southeast Asian, everyday and base recipes from the requested repertoire while keeping existing duplicates unchanged.
-- [x] Add Muffinform equipment with a hygiene note and generate pixel-art previews incrementally for every new recipe.
+- [x] Add Muffinform equipment with a hygiene note and generate realistic editorial previews incrementally for every new recipe.
 - [x] Verify tests, type check and build after the extended recipe additions.
 - [x] Add Waldorfsalat, Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen as German classic recipes.
-- [x] Generate pixel-art previews incrementally for the new recipes with the pixel-previews script.
+- [x] Generate realistic editorial previews incrementally for the new recipes with the recipe-previews script.
 - [x] Verify tests, type check and build after the Waldorfsalat and fruit pancake additions.
 - [x] Add Sanddorn recipes to the German classics.
 - [x] Add Inlagd sill, Senapssill, Rentier recipes and vegetarian Nordic companions to the Baltic and Nordic cuisine.
 - [x] Add typical Balkan recipes to the world classics and add Sanddorn, Preiselbeeren and Rentierfleisch to the ingredient database.
-- [x] Generate pixel-art previews incrementally for the new recipes with the pixel-previews script and advance the editor seed version.
+- [x] Generate realistic editorial previews incrementally for the new recipes with the recipe-previews script and advance the editor seed version.
 - [x] Verify tests, type check and build after the Sill, Sanddorn, Balkan and Rentier additions.
 - [x] Add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei as German classics and Tamagoyaki (Tamago) as an Asian side dish.
-- [x] Generate pixel-art previews incrementally for the new egg recipes with the pixel-previews script.
+- [x] Generate realistic editorial previews incrementally for the new egg recipes with the recipe-previews script.
 - [x] Verify tests, type check and build after the egg recipe additions.
 - [x] Add Sülzen, Terrinen, westfälische, bayerische, norddeutsche, friesische, thüringische, sächsische, Nordsee- und Campinggerichte with matching equipment and ingredient flags.
-- [x] Generate pixel-art previews incrementally for every new recipe with the pixel-previews script.
+- [x] Generate realistic editorial previews incrementally for every new recipe with the recipe-previews script.
 - [x] Verify tests, type check and build after the regional and camping recipe additions.
+- [x] Replace pixel-art previews with realistic editorial WebP previews for all recipes, update recipe image references and PWA precaching, and verify tests, type check and build.

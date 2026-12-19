@@ -127,3 +127,11 @@ Status: Accepted
 Decision: Add Sülzen (Schweinesülze, Gemüsesülze), Terrinen (Leberterrine, Gemüsetterrine), Westphalian dishes (Töttchen, Pfefferpotthast, Pickert, Pumpernickel), Bavarian dishes (Obatzter, Weißwurst, Dampfnudeln), North German and Frisian dishes (Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen), Thuringian dishes (Thüringer Klöße, Thüringer Rostbratwurst), Saxon dishes (Sächsische Quarkkeulchen, Dresdner Stollen) and North Sea dishes (Sylter Krabbensalat, Norderneyer Fischsuppe) as German classics or bread content, plus quick camping dishes under `Blitzschnell`. Add `Campingkocher` and `Campinggeschirr` to the equipment catalog and advance the editor seed version.
 
 Consequences: The catalog covers the requested regional German and North Sea repertoire with a preserved vegetarian balance in the German category, while camping recipes remain separated in the quick category; every new recipe carries an incrementally generated pixel-art preview.
+
+## D-017: Realistic editorial WebP recipe previews
+
+Status: Accepted
+
+Decision: Replace the pixel-art preview pipeline with realistic editorial food photographs: render at 1024x768 with the existing local ComfyUI Z-Image-Turbo workflow (8 steps, cfg 1, AuraFlow shift 3) using an editorial food-photography prompt and no pixel post-processing, convert with `sharp` to 768x576 WebP (quality 80) under `public/media/recipes/<id>.webp`, and generate incrementally with the `recipe-previews` script. Recipe JSON image references point to the WebP files and the PWA precache includes WebP. Own food photographs remain a deferred input that takes precedence over generated previews when available.
+
+Consequences: All recipe previews share a photorealistic editorial style instead of pixel art; the script is resumable per recipe, removes the pixel options, and keeps the deterministic per-recipe seed. A style LoRA is deferred until after the photoreal baseline.

@@ -6,12 +6,12 @@ Approval: pending user approval
 ## Current State
 
 - The German classics add Sülzen (Schweine-, Gemüsesülze), Terrinen (Leber-, Gemüsetterrine), Westphalian dishes (Töttchen, Pfefferpotthast, Pickert), Bavarian dishes (Obatzter, Weißwurst, Dampfnudeln), North German and Frisian dishes (Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen), Thuringian dishes (Thüringer Klöße, Rostbratwurst), Saxon dishes (Quarkkeulchen, Dresdner Stollen) and North Sea dishes (Sylter Krabbensalat, Norderneyer Fischsuppe); Pumpernickel joins the bread section and quick camping dishes join `Blitzschnell`. The equipment catalog adds `Campingkocher` and `Campinggeschirr`, and the seed version advances.
-- The German classics add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei, and the Asian cuisine adds Tamagoyaki (Tamago), each with incrementally generated pixel-art preview images.
+- The German classics add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei, and the Asian cuisine adds Tamagoyaki (Tamago), each with incrementally generated realistic editorial preview images.
 - The German classics add Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen and Sanddorn-Hähnchen mit Kartoffelstampf.
 - The Baltic and Nordic cuisine adds Inlagd sill, Senapssill, Poronkäristys, Bidos, Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål and Risgrøt.
 - The world classics add Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma with the `Balkan` tag.
 - The ingredient database adds Sanddorn, Preiselbeeren and Rentierfleisch with dietary flags and German usage notes; `public/data/editor/version.json` advances the seed version.
-- All new recipes carry incrementally generated pixel-art preview images under `public/media/recipes/`.
+- All new recipes carry incrementally generated realistic editorial preview images under `public/media/recipes/`.
 
 ## Existing State
 
@@ -22,7 +22,7 @@ Approval: pending user approval
 - Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping and baking.
 - Equipment catalog uses generic names and covers air fryer, kitchen machine with cooking function, steamer, sous-vide and plancha.
 - Existing Food Compiler recipes are extended with cuisine-specific options and presets; the bread compiler is added.
-- Recipe illustrations are pixel-art previews under `public/media/recipes/`, generated incrementally with the `pixel-previews` script.
+- Recipe previews are realistic editorial WebP images under `public/media/recipes/`, generated incrementally with the `recipe-previews` script.
 - The collection includes Smash Burger, American Pancakes, homemade Weizentortillas, Quesadillas, Burritos, Enchiladas, `Fenchel mit Red Snapper`, Mettigel, Heringssalat, Matjessalat, a vegetarian Schwarzbrot-Lasagne, Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf, a Couscous-Salat compiler, and Korma, Kadai and Palak variants with paneer, chicken, fish, lamb or Tofu/Gemüse.
 - The ingredient database adds Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln; the Bowl and Salat compilers expose geraspelte Rote Bete, Mango, Avocado, Sprossen, karamellisierte Zwiebeln and Mais.
 - Tests validate all recipes, category counts and diet mix, alternatives, brand neutrality, pizza dough steps and the bread compiler.
@@ -33,14 +33,14 @@ Approval: pending user approval
 - A `Blitzschnell` category provides `Brokkoli aus der Mikrowelle` with the microwave and microwave-safe lidded dish added to the equipment catalog.
 - An `Auflauf` Food Compiler configures noodle or potato bases, five sauces, six cheeses, ten vegetables and protein options with presets and guidance.
 - German and French culinary-training standards are complemented by Bratkartoffeln, Kartoffelklöße, Sauerkraut, Gurkensalat, Apfelkuchen, Käsekuchen, Schweinebraten, Rindergulasch, Frikadellen, Omelette aux fines herbes, Soufflé au fromage, Pommes frites, Crème caramel, Gougère, Piperade, Pot-au-feu, Blanquette de veau, Bouillabaisse, Cassoulet and the classic sauces Velouté, Espagnole and Béarnaise.
-- All new recipes have incrementally generated pixel-art preview images.
+- All new recipes have incrementally generated realistic editorial preview images.
 - Extended repertoire adds Wurzelgemüse-Eintopf, Struwen, Kartoffelsalat Essig-Öl and Mayonnaise, Braunkohl mit Pinkel, Kartoffelomelett, Hirtensalat, Hünkar Beğendi, Ćevapčići (meat and vegetarian), Pulled Pork, Tortilla de patatas, Chili con/sin Carne, Süßkartoffelpommes, Dolma, Bamya, Süßkartoffel-Kichererbsen-Curry, Reisblatt-Frühlingsrollen, Glasnudel- und Algensalat, classic Shepherd's Pie, Bun Cha, Gemüsemuffins, Gemüse-Bratlinge, Garam Masala, Gemüsebrühe and a guide for roasting sesame and pine nuts.
 - Equipment catalog includes `Muffinform`; all regional categories retain their vegetarian and fish or meat balance.
-- The German classics add Waldorfsalat, Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with step timing, equipment, dietary flags and incrementally generated pixel-art preview images.
+- The German classics add Waldorfsalat, Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with step timing, equipment, dietary flags and incrementally generated realistic editorial preview images.
 
 ## Open Questions
 
-- Whether real photographs should replace the generated pixel-art illustrations later.
+- Whether real photographs should replace the generated editorial previews later.
 
 ## Next Steps
 

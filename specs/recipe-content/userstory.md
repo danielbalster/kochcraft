@@ -84,7 +84,7 @@ Acceptance criteria:
 - The `Auflauf` compiler lets me pick noodles or potatoes, sauces, cheese, many vegetables including broccoli, cauliflower, tomatoes and onions, and optional minced meat, chicken, ham, tofu or no protein.
 - German standards such as Bratkartoffeln, Kartoffelklöße, Sauerkraut, Schweinebraten, Rindergulasch and Frikadellen are available.
 - French standards such as Omelette aux fines herbes, Soufflé au fromage, Pot-au-feu, Blanquette de veau, Bouillabaisse and Cassoulet are available, alongside Velouté, Espagnole and Béarnaise base sauces.
-- Every new recipe has a generated pixel-art preview image.
+- Every new recipe has a generated realistic editorial preview image.
 
 ## US-10: Cook extended everyday, world and base repertoire
 
@@ -92,7 +92,7 @@ As a home cook, I want the remaining requested German, world, Arabic, Indian, As
 
 Acceptance criteria:
 - Wurzelgemüse-Eintopf, Hirtensalat, Gemüsemuffins, Dolma, Hünkar Beğendi, Bamya, Süßkartoffel-Kichererbsen-Curry, Gemüse-Bratlinge, Ćevapčići (meat and vegetarian), Pulled Pork, Chili con/sin Carne, Struwen, Kartoffelsalat Essig-Öl/Mayonnaise, Braunkohl mit Pinkel, Kartoffelomelett, Tortilla de patatas, classic Shepherd's Pie, Bun Cha, Reisblatt-Frühlingsrollen, Süßkartoffelpommes, Glasnudel- und Algensalat and the base recipes Garam Masala, Gemüsebrühe and Sesam/Pinienkerne rösten are available.
-- Every new recipe has a generated pixel-art preview image.
+- Every new recipe has a generated realistic editorial preview image.
 - Existing duplicates such as Frikadellen/Köfte, Falafel, Sauerteig, Ramen, Miso-Suppe, Pho, Tom Kha, Pad Thai, Sellerieschnitzel, Flammkuchen and Kartoffelpüree remain in the catalog.
 
 ## US-11: Cook Waldorfsalat and fruit pancakes
@@ -102,7 +102,7 @@ As a home cook, I want Waldorfsalat and Apfel-, Birnen- and Pflaumen-Pfannkuchen
 Acceptance criteria:
 - Waldorfsalat with Staudensellerie, Äpfeln, Walnüssen, Mayonnaise and Sahne is available.
 - Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with fresh fruit, Zimt and Puderzucker are available.
-- Every new recipe has a generated pixel-art preview image.
+- Every new recipe has a generated realistic editorial preview image.
 
 ## US-12: Cook with sill, Sanddorn, Balkan classics and Rentier
 
@@ -114,7 +114,7 @@ Acceptance criteria:
 - Poronkäristys and Bidos are available as Rentier dishes, alongside vegetarian Nordic companions that keep the category balanced.
 - Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma are available as Balkan recipes.
 - Sanddorn, Preiselbeeren and Rentierfleisch are available in the ingredient database.
-- Every new recipe has a generated pixel-art preview image.
+- Every new recipe has a generated realistic editorial preview image.
 
 ## US-13: Cook basic egg dishes and Tamagoyaki
 
@@ -124,7 +124,7 @@ Acceptance criteria:
 - Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei are available in the German classics.
 - Tamagoyaki (Tamago) is available in the Asian cuisine as a side dish.
 - Boiled eggs specify cooking times for soft and hard yolks and provide a timer.
-- Every new recipe has a generated pixel-art preview image.
+- Every new recipe has a generated realistic editorial preview image.
 
 ## US-14: Cook regional German, North Sea and camping dishes
 
@@ -136,4 +136,4 @@ Acceptance criteria:
 - Bavarian, North German, Frisian, Thuringian and Saxon dishes are available, including Obatzter, Weißwurst, Dampfnudeln, Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen, Thüringer Klöße, Thüringer Rostbratwurst, Sächsische Quarkkeulchen and Dresdner Stollen.
 - Sylter Krabbensalat and Norderneyer Fischsuppe represent North Sea island cuisine.
 - Camping recipes for noodles, beans chilli, flatbread and fish foil packets use the dedicated camping equipment.
-- Every new recipe has a generated pixel-art preview image.
+- Every new recipe has a generated realistic editorial preview image.

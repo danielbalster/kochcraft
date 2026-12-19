@@ -9,7 +9,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.ts",
     "preview": "vite preview",
-    "pixel-previews": "node scripts/generate-pixel-previews.mjs"
+    "recipe-previews": "node scripts/generate-recipe-previews.mjs"
   },
   "dependencies": {
     "idb": "^8.0.4",
@@ -21,6 +21,7 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
     "typescript": "~5.9.3",
     "vite": "^8.4.4",
     "vite-plugin-pwa": "^2.0.0"

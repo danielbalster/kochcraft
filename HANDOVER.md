@@ -44,9 +44,10 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Home screen with search, category filters with counts and descriptions, season-based daily suggestion, randomized discovery carousel and shuffled, finite-paginated recipe browsing.
 - Expanded German recipe collection: Deutsche Klassiker, Italienische Evergreens, Französische Klassiker, Asiatische Küche, Indische Küche, Britische Küche, Griechische Küche, Baltische & Nordische Küche, Afrikanische Küche, Arabische Küche and Südostasiatische Küche, each with at least 20 recipes in a 3/4 vegetarian and 1/4 fish or meat balance, plus Weltklassiker, a `Blitzschnell` quick section, a Brot backen section and a vegetarian Kimchi recipe. Added everyday dishes: Smash Burger, Pancakes, Tortillas, Quesadillas, Burritos, Enchiladas, Fenchel mit Red Snapper, Mettigel, Heringssalat, Matjessalat, Schwarzbrot-Lasagne, Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf, a Couscous-Salat compiler, Korma/Kadai/Palak variants, a microwave broccoli recipe, the Auflauf Food Compiler, German training classics (Bratkartoffeln, Kartoffelklöße, Sauerkraut, Gurkensalat, Apfelkuchen, Käsekuchen, Schweinebraten, Rindergulasch, Frikadellen) and French training classics (Omelette aux fines herbes, Soufflé au fromage, Pommes frites, Crème caramel, Gougère, Piperade, Pot-au-feu, Blanquette de veau, Bouillabaisse, Cassoulet and the base sauces Velouté, Espagnole, Béarnaise).
 - Ingredient database expanded with detailed vegetarian base ingredients: chili and paprika grades, onion and garlic varieties, grains, potato types, feta varieties, pepper types, lentil, salad and vegetable varieties, herbs, spices and mushrooms, plus Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen, karamellisierte Zwiebeln, Sanddorn, Preiselbeeren and Rentierfleisch; every seed ingredient is used in at least one recipe or compiler option.
-- Added Sanddorn recipes (Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen, Sanddorn-Hähnchen mit Kartoffelstampf), Swedish sill recipes (Inlagd sill, Senapssill), Rentier recipes (Poronkäristys, Bidos) with vegetarian Nordic companions (Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål, Risgrøt), and typical Balkan recipes (Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica, Sarma), each with an incrementally generated pixel-art preview.
-- Added basic egg recipes: Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei in the German classics plus Tamagoyaki (Tamago) in the Asian cuisine, each with an incrementally generated pixel-art preview.
-- Added regional German, North Sea and camping recipes: Schweine- and Gemüsesülze, Leber- and Gemüsetterrine, Töttchen, Pfefferpotthast, Pickert, Pumpernickel, Obatzter, Weißwurst, Dampfnudeln, Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen, Thüringer Klöße, Thüringer Rostbratwurst, Sächsische Quarkkeulchen, Dresdner Stollen, Sylter Krabbensalat, Norderneyer Fischsuppe and four camping dishes under `Blitzschnell`, with camping stove and cookware added to the equipment catalog and incrementally generated pixel-art previews for every recipe.
+- Added Sanddorn recipes (Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen, Sanddorn-Hähnchen mit Kartoffelstampf), Swedish sill recipes (Inlagd sill, Senapssill), Rentier recipes (Poronkäristys, Bidos) with vegetarian Nordic companions (Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål, Risgrøt), and typical Balkan recipes (Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica, Sarma), each with an incrementally generated realistic editorial WebP preview.
+- Added basic egg recipes: Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei in the German classics plus Tamagoyaki (Tamago) in the Asian cuisine, each with an incrementally generated realistic editorial WebP preview.
+- Added regional German, North Sea and camping recipes: Schweine- and Gemüsesülze, Leber- and Gemüsetterrine, Töttchen, Pfefferpotthast, Pickert, Pumpernickel, Obatzter, Weißwurst, Dampfnudeln, Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen, Thüringer Klöße, Thüringer Rostbratwurst, Sächsische Quarkkeulchen, Dresdner Stollen, Sylter Krabbensalat, Norderneyer Fischsuppe and four camping dishes under `Blitzschnell`, with camping stove and cookware added to the equipment catalog and incrementally generated realistic editorial WebP previews for every recipe.
+- Every recipe preview is a realistic editorial WebP photograph under `public/media/recipes/`, generated incrementally with `npm run recipe-previews` through local ComfyUI Z-Image-Turbo and converted with `sharp`.
 - Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl, fermentation glass, microwave, microwave-safe lidded dish, camping stove and camping cookware.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
 - Existing recipes link ingredients to the ingredient reference database and list only accessories and appliances that match their content.
@@ -83,12 +84,13 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - `npm test`
 - `npm run build`
 - `npm run preview`
+- `npm run recipe-previews`
 
 ## Open Points Needing User Input
 
 - Review and approve the Catalog Info Pages feature.
 - Review and approve the Step Tests feature, including common templates and seeded checks.
-- Confirm whether generated SVG recipe illustrations should be replaced with photographs.
+- Provide own food photographs where available; they take precedence over the generated realistic editorial recipe previews.
 - Review and approve the Menu feature.
 - Review and approve the Menu Service Photos feature.
 - Review and approve the updated Time Management, Assistants and Recipe Editor specifications, including assistant lanes, drag assignment, processings action verbs and preparation subtasks.
@@ -107,7 +109,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 6. Refine menu scheduling equipment capacity assumptions and holding-wait presentation based on user feedback.
 7. Refine heat-up defaults and seed ingredient requirements based on user feedback.
 8. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
-9. Replace generated recipe illustrations with photographs when available.
+9. Use own food photographs as recipe previews where available, replacing the generated editorial previews.
 10. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session

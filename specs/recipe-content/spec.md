@@ -19,7 +19,7 @@ Kochcraft ships a broad, German-language recipe collection that spans twelve reg
 
 In scope: recipe JSON content, category tags and category navigation, media illustrations, bread baking section, pizza dough preparation steps, replacement alternatives, Food Compiler seed options and presets, equipment catalog and variants, expanded ingredient database for German-sourced varieties.
 
-Out of scope: photographs, external recipe feeds, user-generated recipes, and new cooking-flow behavior.
+Out of scope: own food photographs, external recipe feeds, user-generated recipes, and new cooking-flow behavior.
 
 ## Functional Requirements
 
@@ -54,7 +54,7 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 
 - The German classics provide Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei as standalone basic recipes.
 - The Asian cuisine provides Tamagoyaki (Tamago) as a Japanese rolled omelette side dish.
-- Each egg recipe includes German step instructions, timing, equipment, dietary flags and an incrementally generated pixel-art preview.
+- Each egg recipe includes German step instructions, timing, equipment, dietary flags and an incrementally generated realistic editorial preview.
 
 ### Regional German, North Sea and camping dishes
 
@@ -62,7 +62,7 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - Westphalian, Bavarian, North German, Frisian, Thuringian and Saxon regional dishes are represented in the German classics, with Pumpernickel in the bread section.
 - North Sea dishes from Sylt and Norderney cover a Krabbensalat and a Fischsuppe.
 - Quick camping dishes are available under `Blitzschnell` with dedicated camping stove and camping cookware equipment.
-- Every new recipe includes step instructions, timing, equipment, dietary flags and an incrementally generated pixel-art preview.
+- Every new recipe includes step instructions, timing, equipment, dietary flags and an incrementally generated realistic editorial preview.
 
 ## Success Criteria
 
@@ -96,7 +96,7 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - German soups and stews cover Erbsen-, Linsen-, Möhren-, Kartoffel-, Grünkohl- and Wirsing-Eintopf alongside Gemüseeintopf.
 - The Indian section provides Dal Makhani, Palak, Tikka Masala, Korma and Kadai dishes with paneer, chicken, fish, lamb or vegetable options.
 - A Couscous-Salat compiler offers roher roter Paprika or gegrillte Zucchini, Rucola, an Essig-Dressing and Feta from sheep or goat milk.
-- Every new recipe ships with a pixel-art preview image generated incrementally by the `pixel-previews` script.
+- Every new recipe ships with a realistic editorial preview image generated incrementally by the `recipe-previews` script.
 
 ### Additional cuisine dishes and bowl ingredients
 
@@ -119,7 +119,7 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - Missing German culinary-training standards are added: Bratkartoffeln, Kartoffelklöße, Sauerkraut, Gurkensalat, Apfelkuchen, Käsekuchen, Schweinebraten, Rindergulasch and Frikadellen.
 - Missing French culinary-training standards are added: Omelette aux fines herbes, Soufflé au fromage, Pommes frites, Crème caramel, Gougère, Piperade, Pot-au-feu, Blanquette de veau, Bouillabaisse and Cassoulet, plus the classic sauces Velouté, Espagnole and Béarnaise as base recipes.
 - The German and French categories retain their vegetarian and fish or meat balance after the additions.
-- Every new recipe ships with a pixel-art preview image generated incrementally with the `pixel-previews` script.
+- Every new recipe ships with a realistic editorial preview image generated incrementally with the `recipe-previews` script.
 
 ### Extended everyday, world and base repertoire
 
@@ -128,7 +128,7 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - The Arabic section adds Dolma with minced meat and Bamya okra stew; the Indian section adds Süßkartoffel-Kichererbsen-Curry; the Asian section adds Reisblatt-Frühlingsrollen from the air fryer and Glasnudel- und Algensalat; the British section adds a classic Shepherd's Pie; the Southeast Asian section adds Bun Cha.
 - Everyday recipes add Gemüsemuffins and Gemüse-Bratlinge.
 - Base recipes add Garam Masala, Gemüsebrühe and a guide to roasting sesame and pine nuts.
-- The equipment catalog adds `Muffinform` with a hygiene note; every new recipe has an incrementally generated pixel-art preview.
+- The equipment catalog adds `Muffinform` with a hygiene note; every new recipe has an incrementally generated realistic editorial preview.
 - Recipes already covered in the catalog (Frikadellen/Buletten/Köfte, Falafel, Sauerteig, Chicken Teriyaki, Ramen, Miso-Suppe, Pho, Tom Kha, Pad Thai, Sellerieschnitzel, Flammkuchen, Kartoffelpüree and the vegetarian Shepherd's Pie) stay unchanged.
 
 ### Waldorfsalat and fruit pancakes
@@ -136,7 +136,7 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - The German classics add Waldorfsalat with Staudensellerie, Äpfeln, Walnüssen, Mayonnaise and Sahne on Kopfsalatblättern.
 - The German classics add Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with fresh fruit, Pfannkuchenteig, Zimt and Puderzucker.
 - Recipes already covered in the catalog stay unchanged.
-- Every new recipe ships with a pixel-art preview image generated incrementally with the `pixel-previews` script.
+- Every new recipe ships with a realistic editorial preview image generated incrementally with the `recipe-previews` script.
 
 ### Sill, Sanddorn, Balkan and Rentier repertoire
 
@@ -146,4 +146,4 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - The Baltic and Nordic cuisine adds the vegetarian companions Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål and Risgrøt so the category keeps its vegetarian and fish or meat balance.
 - The world classics add typical Balkan recipes with the `Balkan` tag: Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma.
 - The ingredient database adds Sanddorn, Preiselbeeren and Rentierfleisch with German descriptions, dietary flags and usage notes, and the editor seed version advances.
-- Every new recipe ships with a pixel-art preview image generated incrementally with the `pixel-previews` script.
+- Every new recipe ships with a realistic editorial preview image generated incrementally with the `recipe-previews` script.

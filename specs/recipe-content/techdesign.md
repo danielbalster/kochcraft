@@ -14,7 +14,7 @@
 - Shared cooking archetypes generate consistent preparation, timing and step structures; dish-specific instructions, overrides and alerts keep the content specific.
 - Fish and meat ingredients always provide plant-based replacement alternatives.
 - Optional appliance variants are keyed by equipment id: `kuechenmaschine`, `airfryer`, `dampfgarer`, `sousvide` and `plancha`.
-- Generated illustrations are SVGs under `public/media/recipes/<id>.svg` in the same visual language as the seed images.
+- Recipe previews are 768x576 WebP files under `public/media/recipes/<id>.webp`, rendered at 1024x768 with local ComfyUI Z-Image-Turbo (8 steps, cfg 1, AuraFlow shift 3) and resized and converted with `sharp`.
 
 ## Equipment Catalog
 
@@ -38,7 +38,7 @@
 - `public/data/editor/ingredients.json` extends the seed database with detailed German entries for vegetarian base ingredients, including preparation, storage, stock, freshness, cooling, nutrition, allergies, background and tags.
 - The seed version in `public/data/editor/version.json` advances so existing editor databases merge the new entries automatically.
 - `public/data/equipment.json` adds generic entries for preparation and multifunction tools without brand names.
-- `public/data/recipes/as-kimchi.json` is listed in `index.json`, uses `public/media/recipes/as-kimchi.png`, and carries the `Asiatische Küche` and `Vegetarisch` tags.
+- `public/data/recipes/as-kimchi.json` is listed in `index.json`, uses `public/media/recipes/as-kimchi.webp`, and carries the `Asiatische Küche` and `Vegetarisch` tags.
 
 ## Dietary Flags and Hygiene Data
 
@@ -61,7 +61,7 @@
 - `recipeCategories` in `src/lib/recipes.ts` adds `african`, `arabic`, `southeast-asian` and `world` entries with their German tags and descriptions.
 - `public/data/editor/ingredients.json` adds 70 entries across `Gewürze & Würzmittel`, `Hülsenfrüchte & Vorrat`, `Salat & Blattgemüse`, `Gemüse`, `Konserven & Vorrat`, `Getreide & Backzutaten` and `Kräuter`, including new pepper, lentil, salad and vegetable varieties with German usage notes.
 - `public/data/editor/version.json` advances the seed version so editor databases merge the new ingredient entries.
-- New recipes carry matching `catalogId` references, replacement alternatives for fish and meat ingredients and generated pixel-art previews under `public/media/recipes/`.
+- New recipes carry matching `catalogId` references, replacement alternatives for fish and meat ingredients and generated realistic editorial previews under `public/media/recipes/`.
 - `tests/recipeContent.test.ts` requires at least 20 recipes for each regional category and the 3/4 vegetarian and 1/4 fish or meat balance, and verifies that every seed ingredient is referenced by at least one recipe.
 
 ## Everyday Dishes, Indian Variants and Bowl Ingredients
@@ -69,7 +69,7 @@
 - `public/data/recipes/` adds German soups and stews (`de-moehreneintopf`, `de-kartoffelsuppe`, `de-gruenkohleintopf`, `de-wirsingeintopf`), `de-mettigel`, `de-heringssalat`, `de-matjessalat`, world classics and Mexican dishes (`wk-amerikanisch-smash-burger`, `wk-amerikanisch-pancakes`, `wk-mexikanisch-tortillas`, `wk-mexikanisch-quesadillas`, `wk-mexikanisch-quesadillas-haehnchen`, `wk-mexikanisch-burritos`, `wk-mexikanisch-enchiladas`, `wk-mediterran-fenchel-red-snapper`), `it-lasagne-schwarzbrot`, Indian Korma/Kadai/Palak variants and the `couscous-salat` Food Compiler.
 - `public/data/editor/ingredients.json` adds Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen and karamellisierte Zwiebeln with dietary flags and German usage notes; `public/data/editor/version.json` advances the seed version.
 - `bowl.json` and `salad.json` extend their vegetable slots and presets with geraspelte Rote Bete, Mango, Avocado, Sprossen, karamellisierte Zwiebeln and Mais; compiler option ingredients reference the new catalog entries.
-- New recipe illustrations are generated incrementally via `npm run pixel-previews -- --only <ids>` and stored as pixel-art PNGs.
+- New recipe previews are generated incrementally via `npm run recipe-previews -- --only <ids>` and stored as realistic editorial WebP images.
 
 ## Blitzschnell, Auflauf Compiler and Training Standards
 
@@ -81,7 +81,7 @@
 - French standards: `fr-omelette-fines-herbes`, `fr-souffle-au-fromage`, `fr-pommes-frites`, `fr-creme-caramel`, `fr-gougere`, `fr-piperade`, `fr-pot-au-feu`, `fr-blanquette-de-veau`, `fr-bouillabaisse`, `fr-cassoulet`.
 - Base sauces: `basis-sauce-veloute`, `basis-sauce-espagnole`, `basis-sauce-bearnaise`.
 - `tests/recipeContent.test.ts` excludes the quick category from the cuisine minimum-count rule and checks the Blitzschnell/microwave setup and the Auflauf compiler slots; `tests/foodCompiler.test.ts` expects eleven seed compilers.
-- All new PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+- All new WebP previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.
 
 ## Extended Everyday, World and Base Recipes
 
@@ -91,13 +91,13 @@
 - Base additions: `basis-garam-masala`, `basis-gemuesebruehe`, `basis-sesam-pinienkerne-roesten`.
 - `public/data/equipment.json` adds `muffinform` with a hygiene note; `public/data/editor/version.json` advances the seed version.
 - Air fryer recipes (`as-reisblatt-fruehlingsrollen`, `wk-suesskartoffelpommes`) declare `airfryer` as mandatory equipment.
-- All new recipes use pixel-art previews generated incrementally with `npm run pixel-previews -- --only <ids>`.
+- All new recipes use realistic editorial WebP previews generated incrementally with `npm run recipe-previews -- --only <ids>`.
 
 ## Waldorfsalat and Fruit Pancakes
 
 - German additions: `de-waldorfsalat`, `de-apfel-pfannkuchen`, `de-birnen-pfannkuchen`, `de-pflaumen-pfannkuchen`.
 - The recipes reference existing seed ingredients such as `sellerie-stange`, `walnuss`, `kopfsalat`, `sahne`, `weizenmehl`, `milch`, `eier`, `butter`, `zucker`, `backpulver`, `zimt` and `honig` via `catalogId`; fresh fruit, lemon, mayonnaise, vanilla sugar and powdered sugar are recipe ingredients without a seed entry.
-- All four PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+- All four WebP previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.
 
 ## Sill, Sanddorn, Balkan and Rentier Repertoire
 
@@ -106,7 +106,7 @@
 - World additions: `wk-balkan-ajvar`, `wk-balkan-sopska-salat`, `wk-balkan-prebranac`, `wk-balkan-sirnica`, `wk-balkan-punjena-paprika`, `wk-balkan-djuvec`, `wk-balkan-pljeskavica`, `wk-balkan-sarma`.
 - `public/data/editor/ingredients.json` adds `sanddorn`, `preiselbeeren` and `rentier` with full German knowledge fields and dietary flags; `public/data/editor/version.json` advances the seed version so editor databases merge the entries.
 - Fish and meat ingredients carry replacement alternatives; ingredient catalog references point to the seed database where matching entries exist.
-- All new PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+- All new WebP previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.
 
 ## Egg Basics
 
@@ -114,7 +114,7 @@
 - Asian addition: `as-japanisch-tamagoyaki`.
 - Recipes reference existing seed ingredients (`eier`, `butter`, `milch`, `schnittlauch`, `salz`, `pfeffer-schwarz`, `sojasauce`, `zucker`, `olivenoel` where matching) and non-seed ingredients such as Mirin and neutral oil without a catalog id where needed.
 - Boiled egg recipes use the `topf`, `herd` and `schoepfer` equipment with an in-step background timer for the cooking time.
-- All six PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+- All six WebP previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.
 
 ## Regional German, North Sea and Camping Repertoire
 
@@ -127,4 +127,4 @@
 - Nordsee: `de-sylter-krabbensalat`, `de-norderneyer-fischsuppe`.
 - Camping under `Blitzschnell`: `blitzschnell-camping-nudeln-mit-tomatensauce`, `blitzschnell-camping-bohnen-chili`, `blitzschnell-camping-fladenbrot`, `blitzschnell-camping-fisch-im-folienpaket`.
 - `public/data/equipment.json` adds `campingkocher` and `campinggeschirr` with hygiene notes; `public/data/editor/version.json` advances the seed version so editor databases merge the entries.
-- Meat and fish ingredients carry replacement alternatives; all new PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+- Meat and fish ingredients carry replacement alternatives; all new PNG previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.
