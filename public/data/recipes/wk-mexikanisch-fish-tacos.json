@@ -1,0 +1,434 @@
+{
+  "id": "wk-mexikanisch-fish-tacos",
+  "title": "Fish Tacos",
+  "description": "Knusprig gebratene Fischstreifen in Mais-Tortillas mit Avocado, Spitzkohl, Limetten-Joghurt und Koriander.",
+  "images": [
+    "media/recipes/wk-mexikanisch-fish-tacos.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Fisch",
+    "Mexikanisch",
+    "Tacos",
+    "Fisch",
+    "Limette"
+  ],
+  "totalMinutes": 41,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fisch",
+      "name": "Fischfilet (Weißfisch)",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Tofu",
+        "Blumenkohl"
+      ]
+    },
+    {
+      "id": "tortillas",
+      "name": "Mais-Tortillas",
+      "mandatory": true,
+      "amount": 8,
+      "unit": "Stk."
+    },
+    {
+      "id": "spitzkohl",
+      "catalogId": "spitzkohl",
+      "name": "Spitzkohl",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "avocado",
+      "catalogId": "avocado",
+      "name": "Avocado",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 24
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 24,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 36,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "fisch",
+        "tortillas",
+        "spitzkohl",
+        "avocado",
+        "gurke",
+        "joghurt",
+        "knoblauch",
+        "limette",
+        "mehl",
+        "kreuzkuemmel",
+        "paprika",
+        "chili",
+        "koriander",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "knoblauchpresse",
+        "zitruspresse",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fisch-panieren",
+      "phaseId": "vorbereiten",
+      "title": "Fisch vorbereiten",
+      "instruction": "Fischfilet in Streifen schneiden, salzen und pfeffern. Mehl mit Kreuzkümmel, Paprikapulver und Chilipulver mischen und die Fischstreifen darin wenden.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "fisch",
+          "form": "Fischfilet (Weißfisch)"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "mehl",
+          "form": "Weizenmehl"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprikapulver geräuchert"
+        },
+        {
+          "id": "chili",
+          "form": "Chilipulver"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Beilagen und Sauce vorbereiten."
+    },
+    {
+      "id": "beilagen-und-sauce",
+      "phaseId": "vorbereiten",
+      "title": "Beilagen und Sauce vorbereiten",
+      "instruction": "Spitzkohl und Gurke in feine Streifen schneiden. Avocado in Scheiben schneiden. Joghurt mit gepresstem Knoblauch, Limettensaft, Salz und Pfeffer verrühren. Koriander hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "knoblauchpresse",
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "spitzkohl",
+          "form": "Spitzkohl"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "avocado",
+          "form": "Avocado"
+        },
+        {
+          "id": "joghurt",
+          "form": "Joghurt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Fisch kross braten."
+    },
+    {
+      "id": "fisch-braten",
+      "phaseId": "garen",
+      "title": "Fisch kross braten",
+      "instruction": "Öl in einer Pfanne erhitzen. Fischstreifen 3 Minuten pro Seite goldbraun und gar braten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "fisch",
+          "form": "Fischfilet (Weißfisch)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tortillas erwärmen."
+    },
+    {
+      "id": "tortillas-erwaermen",
+      "phaseId": "garen",
+      "title": "Tortillas erwärmen",
+      "instruction": "Tortillas in einer trockenen Pfanne je 30 Sekunden pro Seite erwärmen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "tortillas",
+          "form": "Mais-Tortillas"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tacos belegen."
+    },
+    {
+      "id": "tacos-belegen",
+      "phaseId": "fertig",
+      "title": "Tacos belegen",
+      "instruction": "Tortillas mit Spitzkohl, Gurke, Fisch, Avocado und Koriander füllen. Mit Limetten-Joghurt beträufeln und sofort servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "tortillas",
+          "form": "Mais-Tortillas"
+        },
+        {
+          "id": "spitzkohl",
+          "form": "Spitzkohl"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "fisch",
+          "form": "Fischfilet (Weißfisch)"
+        },
+        {
+          "id": "avocado",
+          "form": "Avocado"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "joghurt",
+          "form": "Joghurt"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

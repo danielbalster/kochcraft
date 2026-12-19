@@ -1,0 +1,378 @@
+{
+  "id": "af-marokko-linsensalat",
+  "title": "Marokkanischer Linsensalat",
+  "description": "Frischer Salat aus Belugalinsen, Rucola, Radicchio, Endivie und Gurke mit Kreuzkümmel-Zitronen-Dressing.",
+  "images": [
+    "media/recipes/af-marokko-linsensalat.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Salat",
+    "Marokkanisch",
+    "Linsen",
+    "Leicht"
+  ],
+  "totalMinutes": 43,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "catalogId": "linse-beluga",
+      "name": "Belugalinsen",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "rucola",
+      "catalogId": "rucola",
+      "name": "Rucola",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "radicchio",
+      "catalogId": "radicchio",
+      "name": "Radicchio",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Kopf"
+    },
+    {
+      "id": "endivie",
+      "catalogId": "endivie",
+      "name": "Endivie",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze (frisch)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "harissa",
+      "catalogId": "harissa",
+      "name": "Harissa",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 34
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 34,
+      "durationMinutes": 9
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "linsen",
+        "rucola",
+        "radicchio",
+        "endivie",
+        "gurke",
+        "tomaten",
+        "zwiebel",
+        "minze",
+        "zitrone",
+        "olivenoel",
+        "kreuzkuemmel",
+        "harissa",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "sieb",
+        "schuessel",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "linsen-garen",
+      "phaseId": "vorbereiten",
+      "title": "Linsen bissfest garen",
+      "instruction": "Belugalinsen in einem Sieb abspülen, in Salzwasser 20 Minuten bissfest garen, abgießen und abkühlen lassen.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Belugalinsen"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat und Gemüse vorbereiten."
+    },
+    {
+      "id": "salat-waschen",
+      "phaseId": "vorbereiten",
+      "title": "Salat und Gemüse vorbereiten",
+      "instruction": "Rucola, Radicchio und Endivie waschen, trocken schleudern und in mundgerechte Stücke zupfen. Gurke und Tomaten würfeln, Zwiebel in feine Ringe schneiden. Minze zupfen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "rucola",
+          "form": "Rucola"
+        },
+        {
+          "id": "radicchio",
+          "form": "Radicchio"
+        },
+        {
+          "id": "endivie",
+          "form": "Endivie"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Dressing anrühren."
+    },
+    {
+      "id": "dressing-mischen",
+      "phaseId": "fertig",
+      "title": "Dressing anrühren",
+      "instruction": "Zitrone auspressen. Olivenöl, Zitronensaft, Kreuzkümmel, Harissa, Salz und Pfeffer in einer Schüssel verrühren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "harissa",
+          "form": "Harissa"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat mischen und servieren."
+    },
+    {
+      "id": "salat-mischen",
+      "phaseId": "fertig",
+      "title": "Salat mischen und servieren",
+      "instruction": "Linsen, Blattsalate, Gemüse und Minze mit dem Dressing vermengen. Kurz ziehen lassen und frisch servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Belugalinsen"
+        },
+        {
+          "id": "rucola",
+          "form": "Rucola"
+        },
+        {
+          "id": "radicchio",
+          "form": "Radicchio"
+        },
+        {
+          "id": "endivie",
+          "form": "Endivie"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

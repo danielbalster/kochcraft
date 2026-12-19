@@ -21,3 +21,8 @@
 - [x] Add a test for ingredient catalog reference integrity.
 - [x] Curate recipe equipment lists to remove unused accessories, duplicate appliances and variant appliances without variants.
 - [x] Declare equipment referenced in steps and preparation and add a reference integrity test for recipe equipment.
+- [x] Add 20 recipes each for African, Arabic and Southeast Asian cuisine with a 3/4 vegetarian share and fish or meat alternatives.
+- [x] Add 10 world classic recipes with an 8/2 vegetarian and fish or meat balance.
+- [x] Expand the ingredient database with additional German-available pepper, lentil, salad and vegetable varieties.
+- [x] Use every seed ingredient in at least one recipe or compiler option and enforce this with a content test.
+- [x] Add category filters and recipe content for the new cuisines and verify tests, type check and build.

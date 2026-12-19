@@ -1,0 +1,375 @@
+{
+  "id": "ar-fisch-sayadieh",
+  "title": "Sayadieh",
+  "description": "Zarter Weißfisch auf gewürztem Reis mit karamellisierten Zwiebeln, Kreuzkümmel und Kurkuma.",
+  "images": [
+    "media/recipes/ar-fisch-sayadieh.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Fisch",
+    "Arabisch",
+    "Fisch",
+    "Reis",
+    "Zwiebeln"
+  ],
+  "totalMinutes": 49,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fisch",
+      "name": "Fischfilet (Weißfisch)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Tofu",
+        "Austernpilze"
+      ]
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis-basmati",
+      "name": "Basmatireis",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1.5,
+      "unit": "TL"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "baharat",
+      "catalogId": "baharat",
+      "name": "Baharat",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "ml"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "mandeln",
+      "name": "Mandeln",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 17
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 17,
+      "durationMinutes": 27
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 44,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "fisch",
+        "reis",
+        "zwiebel",
+        "knoblauch",
+        "kreuzkuemmel",
+        "kurkuma",
+        "baharat",
+        "bruehe",
+        "olivenoel",
+        "petersilie",
+        "zitrone",
+        "mandeln",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "sieb",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zwiebeln-karamellisieren",
+      "phaseId": "vorbereiten",
+      "title": "Zwiebeln karamellisieren",
+      "instruction": "Zwiebeln in dünne Ringe schneiden. 3 EL Olivenöl in einer großen Pfanne erhitzen und die Zwiebeln bei mittlerer Hitze 15 Minuten goldbraun und weich schmoren. Hälfte herausnehmen und warm halten.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Reis anrösten und garen."
+    },
+    {
+      "id": "reis-anroesten",
+      "phaseId": "garen",
+      "title": "Reis anrösten und garen",
+      "instruction": "Knoblauch zu den verbliebenen Zwiebeln geben, 1 Minute mitbraten. Kreuzkümmel, Kurkuma und Baharat zugeben, dann Reis einrühren und 1 Minute anrösten. Gemüsebrühe angießen, salzen und 15 Minuten zugedeckt bei kleiner Hitze quellen lassen.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "sieb"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "baharat",
+          "form": "Baharat"
+        },
+        {
+          "id": "reis",
+          "form": "Basmatireis"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Fisch garen."
+    },
+    {
+      "id": "fisch-braten",
+      "phaseId": "garen",
+      "title": "Fisch garen",
+      "instruction": "Restliches Olivenöl in einer zweiten Pfanne erhitzen. Fischfilets trocken tupfen, salzen, pfeffern und 4 Minuten pro Seite goldbraun und gar braten.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "messer",
+        "schneidebrett"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "fisch",
+          "form": "Fischfilet (Weißfisch)"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Sayadieh anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Sayadieh anrichten",
+      "instruction": "Reis auf Teller verteilen, Fisch darauflegen und mit den karamellisierten Zwiebeln, Petersilie, Zitronenspalten und gerösteten Mandeln belegen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Basmatireis"
+        },
+        {
+          "id": "fisch",
+          "form": "Fischfilet (Weißfisch)"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "mandeln",
+          "form": "Mandeln"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,465 @@
+{
+  "id": "af-suedafrika-bobotie",
+  "title": "Bobotie",
+  "description": "Südafrikanischer Hackauflauf mit Curry, Paradieskörnern und süß-säuerlicher Note, bedeckt mit goldbraunem Eierguss.",
+  "images": [
+    "media/recipes/af-suedafrika-bobotie.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Fleisch",
+    "Südafrikanisch",
+    "Auflauf",
+    "Hackfleisch",
+    "Ofen"
+  ],
+  "totalMinutes": 61,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Rinderhackfleisch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Sojahack",
+        "Linsen-Hack (vegetarisch)"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "apfel",
+      "name": "Apfel",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "curry",
+      "name": "Currypulver",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "paradieskoerner",
+      "catalogId": "pfeffer-paradieskoerner",
+      "name": "Paradieskörner",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment (Nelkenpfeffer)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Blatt"
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "brot",
+      "name": "Weißbrot (altbacken)",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Scheiben"
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 47
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 57,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "hackfleisch",
+        "zwiebel",
+        "knoblauch",
+        "apfel",
+        "curry",
+        "paprikapulver",
+        "kreuzkuemmel",
+        "paradieskoerner",
+        "piment",
+        "lorbeer",
+        "essig",
+        "tomaten",
+        "brot",
+        "milch",
+        "eier",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "pfanne",
+        "herd",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "brot-einweichen",
+      "phaseId": "vorbereiten",
+      "title": "Brot und Zwiebeln vorbereiten",
+      "instruction": "Brot in 100 ml Milch einweichen. Zwiebeln, Knoblauch und Apfel fein würfeln.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "brot",
+          "form": "Weißbrot (altbacken)"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "apfel",
+          "form": "Apfel"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hackfleisch anbraten."
+    },
+    {
+      "id": "fleisch-anbraten",
+      "phaseId": "garen",
+      "title": "Hackfleisch anbraten",
+      "instruction": "Öl in einer Pfanne erhitzen. Zwiebeln und Knoblauch 3 Minuten andünsten. Hackfleisch zugeben und krümelig anbraten. Curry, Paprikapulver, Kreuzkümmel, Paradieskörner und Piment 1 Minute mitrösten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "hackfleisch",
+          "form": "Rinderhackfleisch"
+        },
+        {
+          "id": "curry",
+          "form": "Currypulver"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "Paprikapulver geräuchert"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "paradieskoerner",
+          "form": "Paradieskörner"
+        },
+        {
+          "id": "piment",
+          "form": "Piment (Nelkenpfeffer)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Füllung abschmecken."
+    },
+    {
+      "id": "fuellung-mischen",
+      "phaseId": "garen",
+      "title": "Füllung abschmecken",
+      "instruction": "Tomaten, Essig, Apfel und das ausgedrückte Brot einrühren. 5 Minuten einkochen lassen, mit Salz und Pfeffer abschmecken und das Lorbeerblatt einlegen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "essig",
+          "form": "Essig"
+        },
+        {
+          "id": "apfel",
+          "form": "Apfel"
+        },
+        {
+          "id": "brot",
+          "form": "Weißbrot (altbacken)"
+        },
+        {
+          "id": "lorbeer",
+          "form": "Lorbeerblatt"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Eierguss anrühren."
+    },
+    {
+      "id": "guss-vorbereiten",
+      "phaseId": "garen",
+      "title": "Eierguss anrühren",
+      "instruction": "Restliche Milch mit den Eiern verquirlen und leicht salzen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Bobotie backen."
+    },
+    {
+      "id": "bobotie-backen",
+      "phaseId": "garen",
+      "title": "Bobotie backen",
+      "instruction": "Fleischmasse in eine Auflaufform geben, Eierguss darüber verteilen und im vorgeheizten Backofen bei 180 °C 25 Minuten goldbraun backen.",
+      "durationMinutes": 27,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Rinderhackfleisch"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Lorbeerblatt entfernen und den Bobotie in Stücke schneiden. Warm servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "lorbeer",
+          "form": "Lorbeerblatt"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

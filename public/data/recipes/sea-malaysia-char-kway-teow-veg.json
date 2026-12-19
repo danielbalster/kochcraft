@@ -1,0 +1,377 @@
+{
+  "id": "sea-malaysia-char-kway-teow-veg",
+  "title": "Char Kway Teow",
+  "description": "Gebratene Reisbandnudeln mit Tofu, Spitzkohl, Sojasprossen und geröstetem Knoblauch im Wok.",
+  "images": [
+    "media/recipes/sea-malaysia-char-kway-teow-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Malaysisch",
+    "Nudeln",
+    "Wok",
+    "Tofu"
+  ],
+  "totalMinutes": 42,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "nudeln",
+      "catalogId": "reisbandnudeln",
+      "name": "Reisbandnudeln",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "tofu",
+      "catalogId": "tofu",
+      "name": "Tofu (fest)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "spitzkohl",
+      "catalogId": "spitzkohl",
+      "name": "Spitzkohl",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "sojasprossen",
+      "name": "Sojasprossen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "kecap",
+      "name": "Süße Sojasauce (Kecap Manis)",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "2 TL Honig mit 1 TL Sojasauce"
+      ]
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 27
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 27,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 39,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "nudeln",
+        "tofu",
+        "spitzkohl",
+        "sojasprossen",
+        "fruehlingszwiebel",
+        "knoblauch",
+        "chili",
+        "sojasauce",
+        "kecap",
+        "limette",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "pfanne",
+        "herd",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "nudeln-einweichen",
+      "phaseId": "vorbereiten",
+      "title": "Nudeln einweichen",
+      "instruction": "Reisbandnudeln in warmem Wasser 15 Minuten einweichen, bis sie geschmeidig sind, dann abgießen.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "nudeln",
+          "form": "Reisbandnudeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse und Tofu schneiden."
+    },
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse und Tofu schneiden",
+      "instruction": "Tofu würfeln, Spitzkohl in Streifen schneiden. Knoblauch, Frühlingszwiebeln und Chili fein hacken. Sojasprossen waschen und abtropfen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "spitzkohl",
+          "form": "Spitzkohl"
+        },
+        {
+          "id": "sojasprossen",
+          "form": "Sojasprossen"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tofu anbraten."
+    },
+    {
+      "id": "tofu-anbraten",
+      "phaseId": "garen",
+      "title": "Tofu anbraten",
+      "instruction": "Öl im Wok stark erhitzen. Tofu 4 Minuten goldbraun braten. Knoblauch, Frühlingszwiebeln und Chili zugeben und 1 Minute mitbraten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Nudeln und Kohl pfannenrühren."
+    },
+    {
+      "id": "nudeln-braten",
+      "phaseId": "garen",
+      "title": "Nudeln und Kohl pfannenrühren",
+      "instruction": "Spitzkohl zugeben und 2 Minuten braten. Nudeln, Sojasauce und Kecap Manis einrühren und 3 Minuten kräftig wenden, bis die Nudeln heiß und leicht glasiert sind.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig wenden",
+      "ingredients": [
+        {
+          "id": "spitzkohl",
+          "form": "Spitzkohl"
+        },
+        {
+          "id": "nudeln",
+          "form": "Reisbandnudeln"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "kecap",
+          "form": "Süße Sojasauce (Kecap Manis)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Sojasprossen unterheben und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Sojasprossen unterheben und servieren",
+      "instruction": "Sojasprossen unterheben, mit Limettensaft, Salz und Pfeffer abschmecken und sofort servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "sojasprossen",
+          "form": "Sojasprossen"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

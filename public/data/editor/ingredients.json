@@ -2308,5 +2308,1338 @@
       "Scharf",
       "Vorrat"
     ]
+  },
+  {
+    "id": "pfeffer-lang",
+    "name": "Langer Pfeffer",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Stangen vor dem Gebrauch leicht anstoßen oder mahlen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Scharf-würziger Pfeffer aus Indien und Südostasien, auch Pippali genannt.",
+    "tags": [
+      "Gewürz",
+      "Scharf",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "pfeffer-kubeben",
+    "name": "Kubebenpfeffer",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Beeren im Mörser zerstoßen, um das Aroma freizusetzen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Fruchtig-harziges Pfefferbeergewürz aus Java, auch in der arabischen Küche geschätzt.",
+    "tags": [
+      "Gewürz",
+      "Fruchtig",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "pfeffer-paradieskoerner",
+    "name": "Paradieskörner (Melegueta-Pfeffer)",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Frisch mahlen oder ganze Körner in Schmorgerichten mitkochen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Westafrikanisches Pfeffergewürz mit Ingwernote, bekannt aus der Küche Ghanas und Nigerias.",
+    "tags": [
+      "Gewürz",
+      "Westafrikanisch",
+      "Scharf"
+    ]
+  },
+  {
+    "id": "pfeffer-aleppo",
+    "name": "Aleppo-Pfeffer (Pul Biber)",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Ölig-fein über Joghurt, Eier und Gemüse streuen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Milder, fruchtiger Chilisort aus Syrien und der Türkei, in Deutschland als Pul Biber verbreitet.",
+    "tags": [
+      "Gewürz",
+      "Mild",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "linse-rot",
+    "name": "Rote Linsen",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Nicht einweichen; vor dem Kochen abspülen.",
+    "storage": "Trocken, kühl und luftdicht in Vorratsdosen lagern.",
+    "stock": "Vorrat für Suppen, Eintöpfe und Salate.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen; nach dem Garen im Kühlschrank lagern.",
+    "nutrition": "Reich an pflanzlichem Eiweiß, Ballaststoffen und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Geschälte Linsen, die schnell zerfallen und Suppen sowie Dals sämig machen.",
+    "tags": [
+      "Hülsenfrucht",
+      "Schnell",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "linse-gruen",
+    "name": "Grüne Linsen",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Abspülen und nach Wunsch kurz einweichen.",
+    "storage": "Trocken, kühl und luftdicht in Vorratsdosen lagern.",
+    "stock": "Vorrat für Suppen, Eintöpfe und Salate.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen; nach dem Garen im Kühlschrank lagern.",
+    "nutrition": "Reich an pflanzlichem Eiweiß, Ballaststoffen und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Formstabile Linsen für Suppen und Eintöpfe, die Biss behalten.",
+    "tags": [
+      "Hülsenfrucht",
+      "Eintopf",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "linse-beluga",
+    "name": "Belugalinsen",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Gründlich abspülen; nicht zu weich kochen.",
+    "storage": "Trocken, kühl und luftdicht in Vorratsdosen lagern.",
+    "stock": "Vorrat für Suppen, Eintöpfe und Salate.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen; nach dem Garen im Kühlschrank lagern.",
+    "nutrition": "Reich an pflanzlichem Eiweiß, Ballaststoffen und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Kleine schwarze Linsen mit nussigem Aroma, ideal für Salate.",
+    "tags": [
+      "Hülsenfrucht",
+      "Salat",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "linse-puy",
+    "name": "Puy-Linsen",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Ohne Einweichen abspülen und bissfest garen.",
+    "storage": "Trocken, kühl und luftdicht in Vorratsdosen lagern.",
+    "stock": "Vorrat für Suppen, Eintöpfe und Salate.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen; nach dem Garen im Kühlschrank lagern.",
+    "nutrition": "Reich an pflanzlichem Eiweiß, Ballaststoffen und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Grüne Linsen aus der französischen Auvergne mit pfeffriger Note.",
+    "tags": [
+      "Hülsenfrucht",
+      "Bissfest",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "linse-gelb",
+    "name": "Gelbe Linsen",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Abspülen und rasch garen; sie werden schnell weich.",
+    "storage": "Trocken, kühl und luftdicht in Vorratsdosen lagern.",
+    "stock": "Vorrat für Suppen, Eintöpfe und Salate.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen; nach dem Garen im Kühlschrank lagern.",
+    "nutrition": "Reich an pflanzlichem Eiweiß, Ballaststoffen und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Geschälte Linsen für Cremesuppen und Eintöpfe mit goldener Farbe.",
+    "tags": [
+      "Hülsenfrucht",
+      "Suppe",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "linse-braun",
+    "name": "Braune Linsen",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Abspülen und in reichlich Wasser bissfest garen.",
+    "storage": "Trocken, kühl und luftdicht in Vorratsdosen lagern.",
+    "stock": "Vorrat für Suppen, Eintöpfe und Salate.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen; nach dem Garen im Kühlschrank lagern.",
+    "nutrition": "Reich an pflanzlichem Eiweiß, Ballaststoffen und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Klassische Linsensorte für Eintöpfe, Mujaddara und Koshari.",
+    "tags": [
+      "Hülsenfrucht",
+      "Eintopf",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "augenbohne",
+    "name": "Schwarzaugenbohnen (Augenbohnen)",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Über Nacht einweichen, Wasser wechseln, dann gründlich abspülen.",
+    "storage": "Trocken, kühl und luftdicht in Vorratsdosen lagern.",
+    "stock": "Vorrat für Suppen, Eintöpfe und Salate.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen; nach dem Garen im Kühlschrank lagern.",
+    "nutrition": "Reich an pflanzlichem Eiweiß, Ballaststoffen und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Westafrikanische Hülsenfrucht, Grundlage für Akara und viele Eintöpfe.",
+    "tags": [
+      "Hülsenfrucht",
+      "Westafrikanisch",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "favabohne",
+    "name": "Favabohnen (Dicke Bohnen)",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Getrocknet einweichen oder als Konserve abspülen.",
+    "storage": "Trocken, kühl und luftdicht in Vorratsdosen lagern.",
+    "stock": "Vorrat für Suppen, Eintöpfe und Salate.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen; nach dem Garen im Kühlschrank lagern.",
+    "nutrition": "Reich an pflanzlichem Eiweiß, Ballaststoffen und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Alte Mittelmeer-Hülsenfrucht, in Ägypten als Foul Mudammas bekannt.",
+    "tags": [
+      "Hülsenfrucht",
+      "Arabisch",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "kopfsalat",
+    "name": "Kopfsalat",
+    "category": "Salat & Blattgemüse",
+    "defaultUnit": "Kopf",
+    "preparation": "Blätter lösen, waschen, trocken schleudern und von Hand zerpflücken.",
+    "storage": "Im Gemüsefach des Kühlschranks lagern.",
+    "stock": "Frisch für Salate und Beilagen.",
+    "freshness": "Frisch einige Tage haltbar, je nach Sorte.",
+    "cooling": "Im Kühlschrank bei 4–8 °C lagern; vor dem Verzehr waschen.",
+    "nutrition": "Reich an Wasser, Ballaststoffen und Vitaminen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Milder Blattsalat für frische Rollen, Salate und Beilagen.",
+    "tags": [
+      "Salat",
+      "Blattgemüse",
+      "Rohkost"
+    ]
+  },
+  {
+    "id": "romana",
+    "name": "Römersalat (Romana)",
+    "category": "Salat & Blattgemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Blätter waschen, trocken schleudern und in mundgerechte Stücke zupfen.",
+    "storage": "Im Gemüsefach des Kühlschranks lagern.",
+    "stock": "Frisch für Salate und Beilagen.",
+    "freshness": "Frisch einige Tage haltbar, je nach Sorte.",
+    "cooling": "Im Kühlschrank bei 4–8 °C lagern; vor dem Verzehr waschen.",
+    "nutrition": "Reich an Wasser, Ballaststoffen und Vitaminen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Knackiger Salat mit kräftigen Blättern, ideal für Fattoush und Wraps.",
+    "tags": [
+      "Salat",
+      "Knackig",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "rucola",
+    "name": "Rucola",
+    "category": "Salat & Blattgemüse",
+    "defaultUnit": "Bund",
+    "preparation": "Waschen, trocken schleudern und die Stiele nach Geschmack entfernen.",
+    "storage": "Im Gemüsefach des Kühlschranks lagern.",
+    "stock": "Frisch für Salate und Beilagen.",
+    "freshness": "Frisch einige Tage haltbar, je nach Sorte.",
+    "cooling": "Im Kühlschrank bei 4–8 °C lagern; vor dem Verzehr waschen.",
+    "nutrition": "Reich an Wasser, Ballaststoffen und Vitaminen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Würzig-nussiges Blattgemüse für Salate, Pasta und Linsenbowls.",
+    "tags": [
+      "Salat",
+      "Würzig",
+      "Mediterran"
+    ]
+  },
+  {
+    "id": "feldsalat",
+    "name": "Feldsalat",
+    "category": "Salat & Blattgemüse",
+    "defaultUnit": "Bund",
+    "preparation": "Gründlich waschen, Wurzeln abschneiden und trocken schleudern.",
+    "storage": "Im Gemüsefach des Kühlschranks lagern.",
+    "stock": "Frisch für Salate und Beilagen.",
+    "freshness": "Frisch einige Tage haltbar, je nach Sorte.",
+    "cooling": "Im Kühlschrank bei 4–8 °C lagern; vor dem Verzehr waschen.",
+    "nutrition": "Reich an Wasser, Ballaststoffen und Vitaminen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Zarter Wintersalat mit nussigem Geschmack, auch Ackersalat genannt.",
+    "tags": [
+      "Salat",
+      "Winter",
+      "Blattgemüse"
+    ]
+  },
+  {
+    "id": "eisbergsalat",
+    "name": "Eisbergsalat",
+    "category": "Salat & Blattgemüse",
+    "defaultUnit": "Kopf",
+    "preparation": "In Streifen oder Blätter schneiden und kalt wässern für extra Knack.",
+    "storage": "Im Gemüsefach des Kühlschranks lagern.",
+    "stock": "Frisch für Salate und Beilagen.",
+    "freshness": "Frisch einige Tage haltbar, je nach Sorte.",
+    "cooling": "Im Kühlschrank bei 4–8 °C lagern; vor dem Verzehr waschen.",
+    "nutrition": "Reich an Wasser, Ballaststoffen und Vitaminen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Knackiger Salat mit frischem Biss, beliebt in Sandwiches und asiatischen Gerichten.",
+    "tags": [
+      "Salat",
+      "Knackig",
+      "Blattgemüse"
+    ]
+  },
+  {
+    "id": "endivie",
+    "name": "Endivie",
+    "category": "Salat & Blattgemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Blätter trennen, waschen und die bitteren Ansätze abschneiden.",
+    "storage": "Im Gemüsefach des Kühlschranks lagern.",
+    "stock": "Frisch für Salate und Beilagen.",
+    "freshness": "Frisch einige Tage haltbar, je nach Sorte.",
+    "cooling": "Im Kühlschrank bei 4–8 °C lagern; vor dem Verzehr waschen.",
+    "nutrition": "Reich an Wasser, Ballaststoffen und Vitaminen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Leicht bitterer Salat, der mit Zitrone und Öl besonders frisch schmeckt.",
+    "tags": [
+      "Salat",
+      "Herbst",
+      "Bitter"
+    ]
+  },
+  {
+    "id": "radicchio",
+    "name": "Radicchio",
+    "category": "Salat & Blattgemüse",
+    "defaultUnit": "Kopf",
+    "preparation": "In schmale Streifen schneiden oder Blätter für Salatschalen lösen.",
+    "storage": "Im Gemüsefach des Kühlschranks lagern.",
+    "stock": "Frisch für Salate und Beilagen.",
+    "freshness": "Frisch einige Tage haltbar, je nach Sorte.",
+    "cooling": "Im Kühlschrank bei 4–8 °C lagern; vor dem Verzehr waschen.",
+    "nutrition": "Reich an Wasser, Ballaststoffen und Vitaminen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Rotvioletter Salat mit leicht bitterem Aroma, bereichert jeden gemischten Salat.",
+    "tags": [
+      "Salat",
+      "Bitter",
+      "Farbe"
+    ]
+  },
+  {
+    "id": "salatgurke",
+    "name": "Salatgurke",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Waschen, nach Wunsch schälen und in Scheiben oder Würfel schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Frische Gurke für Salate, Dips und Sommerrollen.",
+    "tags": [
+      "Gemüse",
+      "Salat",
+      "Sommer"
+    ]
+  },
+  {
+    "id": "aubergine",
+    "name": "Aubergine",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "In Scheiben oder Würfel schneiden, salzen und Wasser abtropfen lassen.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Mildes Nachtschattengewächs, unverzichtbar für Mutabbal, Zaalouk und Makloubeh.",
+    "tags": [
+      "Gemüse",
+      "Mediterran",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "blumenkohl",
+    "name": "Blumenkohl",
+    "category": "Gemüse",
+    "defaultUnit": "Kopf",
+    "preparation": "In Röschen teilen und waschen; Röschen gleichmäßig groß schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Milder Kohl für Ofengerichte, Eintöpfe und Gemüsepfannen.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "brokkoli",
+    "name": "Brokkoli",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "In Röschen teilen, waschen und je nach Gericht kurz blanchieren.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Grüner Kohl mit nussigem Aroma, schnell gegart und vielseitig.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Schnell"
+    ]
+  },
+  {
+    "id": "spinat",
+    "name": "Blattspinat",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Gründlich waschen und je nach Rezept frisch oder kurz gegart verwenden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Nährstoffreiches Blattgemüse für Suppen, Eintöpfe und Füllungen.",
+    "tags": [
+      "Gemüse",
+      "Blattgemüse",
+      "Eisen"
+    ]
+  },
+  {
+    "id": "mangold",
+    "name": "Mangold",
+    "category": "Gemüse",
+    "defaultUnit": "Bund",
+    "preparation": "Blätter von Stielen trennen, waschen und grob schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Blattgemüse mit kräftigen Stielen, beliebt in mediterranen und afrikanischen Eintöpfen.",
+    "tags": [
+      "Gemüse",
+      "Blattgemüse",
+      "Saison"
+    ]
+  },
+  {
+    "id": "pak-choi",
+    "name": "Pak Choi",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Waschen, Strunk abschneiden und Blätter samt Stielen in Stücke schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Asiatischer Kohl mit mildem, knackigem Geschmack, ideal für Suppen und Pfannen.",
+    "tags": [
+      "Gemüse",
+      "Asiatisch",
+      "Schnell"
+    ]
+  },
+  {
+    "id": "okra",
+    "name": "Okra",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Kappen abschneiden, ungewaschen abwischen, um Schleimbildung zu begrenzen.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Grüne Schote, die in westafrikanischen, arabischen und südostasiatischen Eintöpfen typisch ist.",
+    "tags": [
+      "Gemüse",
+      "Westafrikanisch",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "kuerbis-hokkaido",
+    "name": "Hokkaido-Kürbis",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Waschen, Kerne entfernen und mit Schale würfeln.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Fester Orangenspeisekürbis, der mit Schale gegart werden kann.",
+    "tags": [
+      "Gemüse",
+      "Kürbis",
+      "Herbst"
+    ]
+  },
+  {
+    "id": "kuerbis-butternuss",
+    "name": "Butternusskürbis",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Schälen, Kerne entfernen und in gleichmäßige Würfel schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Butterzarter Kürbis mit nussigem Aroma für Currys, Eintöpfe und Ofengerichte.",
+    "tags": [
+      "Gemüse",
+      "Kürbis",
+      "Herbst"
+    ]
+  },
+  {
+    "id": "fenchelknolle",
+    "name": "Fenchelknolle",
+    "category": "Gemüse",
+    "defaultUnit": "Knolle",
+    "preparation": "Strunk entfernen, Knolle vierteln oder in Spalten schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Aromatische Knolle mit Anisnote, die Salate und Schmorgerichte verfeinert.",
+    "tags": [
+      "Gemüse",
+      "Mediterran",
+      "Aromatisch"
+    ]
+  },
+  {
+    "id": "sellerie-knolle",
+    "name": "Knollensellerie",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Schälen und in Würfel oder Stifte schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Würzige Knolle, die Eintöpfen und Couscous Tiefe gibt.",
+    "tags": [
+      "Gemüse",
+      "Wurzelgemüse",
+      "Winter"
+    ]
+  },
+  {
+    "id": "sellerie-stange",
+    "name": "Staudensellerie",
+    "category": "Gemüse",
+    "defaultUnit": "Stange",
+    "preparation": "Waschen, Fäden bei Bedarf abziehen und in feine Stücke schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Knackige Stangen mit feiner Sellerienote für Suppen und Salate.",
+    "tags": [
+      "Gemüse",
+      "Stangengemüse",
+      "Suppe"
+    ]
+  },
+  {
+    "id": "rosenkohl",
+    "name": "Rosenkohl",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Äußere Blätter entfernen, Strunk leicht einkürzen und waschen.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Kleiner Winterkohl mit nussigem Geschmack, gebraten oder geschmort beliebt.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Winter"
+    ]
+  },
+  {
+    "id": "gruenkohl",
+    "name": "Grünkohl",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Kräftige Blätter waschen, Stiele entfernen und grob hacken.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Robuster Winterkohl, in Äthiopien als Gomen und in Norddeutschland als Grünkohl bekannt.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Winter"
+    ]
+  },
+  {
+    "id": "kohlrabi",
+    "name": "Kohlrabi",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Blätter und Stielansatz entfernen, Knolle schälen und in Stifte schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Zarter Kohl mit mildem Geschmack, roh im Salat oder gegart.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Mild"
+    ]
+  },
+  {
+    "id": "pastinake",
+    "name": "Pastinake",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Schälen oder gründlich bürsten und in Würfel oder Scheiben schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Süßlich-nussige Wurzel, die im Winter Eintöpfe und Ofengerichte bereichert.",
+    "tags": [
+      "Gemüse",
+      "Wurzelgemüse",
+      "Winter"
+    ]
+  },
+  {
+    "id": "steckruebe",
+    "name": "Steckrübe",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Schälen und in Würfel oder Stifte schneiden, dann weich schmoren.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Klassisches Wintergemüse mit kräftigem, leicht süßem Aroma.",
+    "tags": [
+      "Gemüse",
+      "Wurzelgemüse",
+      "Winter"
+    ]
+  },
+  {
+    "id": "spitzkohl",
+    "name": "Spitzkohl",
+    "category": "Gemüse",
+    "defaultUnit": "Kopf",
+    "preparation": "Vierteln, Strunk entfernen und in feine Streifen schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Zarter Kohlkopf, der sich schnell garen lässt und Salaten sowie Pfannen Struktur gibt.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Schnell"
+    ]
+  },
+  {
+    "id": "wirsing",
+    "name": "Wirsing",
+    "category": "Gemüse",
+    "defaultUnit": "Kopf",
+    "preparation": "Blätter lösen, Mittelrippen entfernen und in Streifen schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Kräftiger Krauskohl für Eintöpfe, Pfannen und Schmorgerichte.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Herbst"
+    ]
+  },
+  {
+    "id": "mais",
+    "name": "Maiskolben",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Körner vom Kolben schneiden oder den Kolben direkt garen.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Süßer Mais, frisch vom Kolben oder als Zutat für Salate und Eintöpfe.",
+    "tags": [
+      "Gemüse",
+      "Sommer",
+      "Sättigungsbeilage"
+    ]
+  },
+  {
+    "id": "kochbanane",
+    "name": "Kochbanane (Plantain)",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Schälen und in Scheiben oder Stücke schneiden; nur gegart verzehren.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Stärkereiche Banane, in Westafrika und der Karibik als Beilage und Snack beliebt.",
+    "tags": [
+      "Gemüse",
+      "Westafrikanisch",
+      "Sättigungsbeilage"
+    ]
+  },
+  {
+    "id": "yamswurzel",
+    "name": "Yamswurzel",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Schälen, klebrige Schicht abspülen und in Stücke schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Stärkehaltige Knolle, die in westafrikanischen Eintöpfen und Pürees verwendet wird.",
+    "tags": [
+      "Gemüse",
+      "Westafrikanisch",
+      "Sättigungsbeilage"
+    ]
+  },
+  {
+    "id": "bohnen-gruen",
+    "name": "Grüne Bohnen",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Enden abschneiden, waschen und je nach Rezept ganz lassen oder schräg schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Knackige Hülsenfrüchte, die kurz gegart in Salaten, Eintöpfen und Pfannen glänzen.",
+    "tags": [
+      "Gemüse",
+      "Hülsenfrucht",
+      "Sommer"
+    ]
+  },
+  {
+    "id": "papaya",
+    "name": "Grüne Papaya",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Schälen, halbieren, Kerne entfernen und in feine Stifte hobeln.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Unreife Papaya für würzige Salate wie Som Tam; in Asienmärkten frisch erhältlich.",
+    "tags": [
+      "Gemüse",
+      "Asiatisch",
+      "Salat"
+    ]
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Halbieren, Stein entfernen und Fruchtfleisch in Scheiben oder Würfel schneiden.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht mit Obst zusammen.",
+    "stock": "Frischgemüse für den täglichen Bedarf.",
+    "freshness": "Je nach Sorte einige Tage bis Wochen haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks lagern, soweit empfindlich.",
+    "nutrition": "Liefert Ballaststoffe, Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Cremige Frucht für Salate, Bowls, Guacamole und Tacos.",
+    "tags": [
+      "Gemüse",
+      "Cremig",
+      "Mexikanisch"
+    ]
+  },
+  {
+    "id": "tahin",
+    "name": "Tahin (Sesammus)",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "EL",
+    "preparation": "Vor Gebrauch gut umrühren; bei Bedarf mit Zitronensaft oder Wasser cremig rühren.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Hinweise auf der Verpackung beachten.",
+    "background": "Sesampaste aus der levantinischen Küche, Basis für Hummus und Tahinsaucen.",
+    "tags": [
+      "Vorrat",
+      "Sesam",
+      "Arabisch",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "tamarinde",
+    "name": "Tamarindenpaste",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "EL",
+    "preparation": "In warmem Wasser einweichen, durch ein Sieb streichen und nach Rezept dosieren.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Hinweise auf der Verpackung beachten.",
+    "background": "Säuerliche Fruchtpaste aus Südostasien und Afrika, typisch für Saucen und Suppen.",
+    "tags": [
+      "Vorrat",
+      "Sauer",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "berbere",
+    "name": "Berbere-Gewürzmischung",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "In heißem Öl kurz anrösten, bis die Gewürze duften.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Scharfe äthiopische Gewürzmischung mit Chili, Kreuzkümmel, Kardamom und Nelken.",
+    "tags": [
+      "Gewürz",
+      "Äthiopisch",
+      "Scharf"
+    ]
+  },
+  {
+    "id": "ras-el-hanout",
+    "name": "Ras el-Hanout",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Zu Beginn mit Zwiebeln oder Gemüse anrösten, damit sich die Aromen entfalten.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Marokkanische Gewürzmischung aus über einem Dutzend Gewürzen, oft mit Rosenknospen.",
+    "tags": [
+      "Gewürz",
+      "Marokkanisch",
+      "Orient"
+    ]
+  },
+  {
+    "id": "baharat",
+    "name": "Baharat",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Kurz in Öl anrösten oder direkt an Saucen und Reis geben.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Arabische Alltagsgewürzmischung aus Piment, Pfeffer, Kreuzkümmel und Zimt.",
+    "tags": [
+      "Gewürz",
+      "Arabisch",
+      "Würzig"
+    ]
+  },
+  {
+    "id": "zaatar",
+    "name": "Za'atar",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Mit Olivenöl zu einer Paste anrühren oder über Fladenbrot streuen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Levantinische Mischung aus Thymian, Oregano, Sumach und Sesam.",
+    "tags": [
+      "Gewürz",
+      "Arabisch",
+      "Kräuterig"
+    ]
+  },
+  {
+    "id": "sumach",
+    "name": "Sumach",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Vor dem Servieren über Salat oder Joghurt streuen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Rote, säuerliche Gewürzbeere aus dem Mittelmeerraum, typisch für Fattoush und Musakhan.",
+    "tags": [
+      "Gewürz",
+      "Säuerlich",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "harissa",
+    "name": "Harissa",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "TL",
+    "preparation": "Mit Olivenöl verrühren und die Dosierung nach Schärfe wählen.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Hinweise auf der Verpackung beachten.",
+    "background": "Nordafrikanische Chilipaste aus roten Paprika, Knoblauch und Gewürzen.",
+    "tags": [
+      "Vorrat",
+      "Scharf",
+      "Nordafrikanisch"
+    ]
+  },
+  {
+    "id": "datteln",
+    "name": "Datteln",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Entsteinen, wenn nötig, und grob oder fein hacken.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Hinweise auf der Verpackung beachten.",
+    "background": "Zuckersüße Früchte, die in der arabischen und nordafrikanischen Küche süßen und sättigen.",
+    "tags": [
+      "Vorrat",
+      "Süß",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "granatapfelsirup",
+    "name": "Granatapfelsirup",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "EL",
+    "preparation": "Zum Abschmecken von Dressings und Marinaden direkt aus der Flasche dosieren.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Hinweise auf der Verpackung beachten.",
+    "background": "Dunkler, süß-säuerlicher Sirup, der arabischen Salaten und Gerichten Tiefe verleiht.",
+    "tags": [
+      "Vorrat",
+      "Säuerlich",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "sesam",
+    "name": "Sesamsamen",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "TL",
+    "preparation": "In der Pfanne kurz goldbraun rösten und erst dann verwenden.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Hinweise auf der Verpackung beachten.",
+    "background": "Nussige Samen zum Bestreuen von Brot, Salaten und Desserts.",
+    "tags": [
+      "Vorrat",
+      "Samen",
+      "Topping"
+    ]
+  },
+  {
+    "id": "kokosraspeln",
+    "name": "Kokosraspeln",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Zum Rösten in der Pfanne trocken goldbraun braten.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Hinweise auf der Verpackung beachten.",
+    "background": "Getrocknetes Kokosfleisch, das asiatischen Gerichten Süße und Textur gibt.",
+    "tags": [
+      "Vorrat",
+      "Kokos",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "weinblaetter",
+    "name": "Weinblätter (eingelegt)",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "Stk.",
+    "preparation": "Vor dem Füllen abspülen und kurz in heißem Wasser einweichen, falls sie salzig sind.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Hinweise auf der Verpackung beachten.",
+    "background": "Eingelegte Weinblätter für gefüllte Röllchen aus der levantinischen Küche.",
+    "tags": [
+      "Vorrat",
+      "Arabisch",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "filoteig",
+    "name": "Filoteig",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "Blatt",
+    "preparation": "Aufgetaute Blätter mit etwas Öl bestreichen und stets mit einem Tuch abdecken.",
+    "storage": "Trocken, kühl und luftdicht lagern.",
+    "stock": "Vorrat für Beilagen, Teige und Suppen.",
+    "freshness": "Bei trockener Lagerung mehrere Monate haltbar.",
+    "cooling": "Nicht kühlen; vor Feuchtigkeit und Vorratsschädlingen schützen.",
+    "nutrition": "Reich an Kohlenhydraten und pflanzlichem Eiweiß.",
+    "allergies": "Glutenhaltiges Getreide.",
+    "background": "Hauchdünner Teig für Baklava und andere süße oder herzhafte Blätterteige.",
+    "tags": [
+      "Backen",
+      "Teig",
+      "Arabisch"
+    ]
+  },
+  {
+    "id": "reisnudeln",
+    "name": "Reisnudeln",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "In heißem Wasser 5–8 Minuten einweichen, bis sie biegsam sind.",
+    "storage": "Trocken, kühl und luftdicht lagern.",
+    "stock": "Vorrat für Beilagen, Teige und Suppen.",
+    "freshness": "Bei trockener Lagerung mehrere Monate haltbar.",
+    "cooling": "Nicht kühlen; vor Feuchtigkeit und Vorratsschädlingen schützen.",
+    "nutrition": "Reich an Kohlenhydraten und pflanzlichem Eiweiß.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Glutenfreie Nudeln, die in Vietnam, Thailand und den Philippinen zu Suppen und Pfannen gehören.",
+    "tags": [
+      "Nudeln",
+      "Asiatisch",
+      "Glutenfrei"
+    ]
+  },
+  {
+    "id": "glasnudeln",
+    "name": "Glasnudeln",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Mit heißem Wasser überbrühen, 5 Minuten quellen lassen und abgießen.",
+    "storage": "Trocken, kühl und luftdicht lagern.",
+    "stock": "Vorrat für Beilagen, Teige und Suppen.",
+    "freshness": "Bei trockener Lagerung mehrere Monate haltbar.",
+    "cooling": "Nicht kühlen; vor Feuchtigkeit und Vorratsschädlingen schützen.",
+    "nutrition": "Reich an Kohlenhydraten und pflanzlichem Eiweiß.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Durchsichtige Mungbohnennudeln für Sommerrollen, Suppen und Pfannen.",
+    "tags": [
+      "Nudeln",
+      "Asiatisch",
+      "Glutenfrei"
+    ]
+  },
+  {
+    "id": "reisbandnudeln",
+    "name": "Reisbandnudeln",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "In warmem Wasser einweichen, bis sie geschmeidig sind, dann abtropfen lassen.",
+    "storage": "Trocken, kühl und luftdicht lagern.",
+    "stock": "Vorrat für Beilagen, Teige und Suppen.",
+    "freshness": "Bei trockener Lagerung mehrere Monate haltbar.",
+    "cooling": "Nicht kühlen; vor Feuchtigkeit und Vorratsschädlingen schützen.",
+    "nutrition": "Reich an Kohlenhydraten und pflanzlichem Eiweiß.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Breite Reisnudeln für gebratene Gerichte wie Char Kway Teow.",
+    "tags": [
+      "Nudeln",
+      "Asiatisch",
+      "Glutenfrei"
+    ]
+  },
+  {
+    "id": "maismehl",
+    "name": "Maisgrieß (fein)",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "In kochendes Wasser unter ständigem Rühren einstreuen, damit keine Klümpchen entstehen.",
+    "storage": "Trocken, kühl und luftdicht lagern.",
+    "stock": "Vorrat für Beilagen, Teige und Suppen.",
+    "freshness": "Bei trockener Lagerung mehrere Monate haltbar.",
+    "cooling": "Nicht kühlen; vor Feuchtigkeit und Vorratsschädlingen schützen.",
+    "nutrition": "Reich an Kohlenhydraten und pflanzlichem Eiweiß.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Feiner Maisgrieß für Ugali und andere Maisbreie in Ost- und Südafrika.",
+    "tags": [
+      "Getreide",
+      "Afrikanisch",
+      "Glutenfrei"
+    ]
+  },
+  {
+    "id": "tofu",
+    "name": "Tofu (fest)",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Abtropfen, in einem Küchentuch pressen und vor dem Braten in Würfel schneiden.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Soja.",
+    "background": "Bohnenquark aus Sojamilch, der marinierte Aromen gut aufnimmt.",
+    "tags": [
+      "Vegetarisch",
+      "Protein",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "erdnuesse",
+    "name": "Erdnüsse",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Trocken rösten oder ungesalzen hacken; salzige Erdnüsse nur abgespült verwenden.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Erdnüsse (Schalenfrüchte).",
+    "background": "Beliebte Zutat in westafrikanischen Eintöpfen und südostasiatischen Salaten.",
+    "tags": [
+      "Vorrat",
+      "Protein",
+      "Westafrikanisch",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "galgant",
+    "name": "Galgant (frisch)",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "g",
+    "preparation": "Waschen, schälen und in dünne Scheiben oder feine Streifen schneiden.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Verwandter des Ingwers mit scharfer, citrusartiger Note für thailändische und vietnamesische Gerichte.",
+    "tags": [
+      "Gewürz",
+      "Asiatisch",
+      "Frisch"
+    ]
+  },
+  {
+    "id": "zitronengras",
+    "name": "Zitronengras",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Stange",
+    "preparation": "Äußere Blätter entfernen, Stängel anquetschen und in Stücke schneiden.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Frisches Zitrusaroma für Suppen und Currys in Südostasien.",
+    "tags": [
+      "Gewürz",
+      "Asiatisch",
+      "Zitrusig"
+    ]
+  },
+  {
+    "id": "limettenblaetter",
+    "name": "Limettenblätter",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Stk.",
+    "preparation": "Frische Blätter leicht einreißen, damit das Aroma austritt.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für die Küche.",
+    "freshness": "Gemahlen aromatisch einige Monate, ganz deutlich länger.",
+    "cooling": "Nicht kühlen; vor Wärme und Licht schützen.",
+    "nutrition": "Als Gewürz mengenmäßig gering, liefert aber ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Duftende Kaffirblätter für südostasiatische Currys und Suppen.",
+    "tags": [
+      "Gewürz",
+      "Asiatisch",
+      "Zitrusig"
+    ]
+  },
+  {
+    "id": "minze",
+    "name": "Minze (frisch)",
+    "category": "Kräuter",
+    "defaultUnit": "Bund",
+    "preparation": "Blätter waschen, trocken tupfen und erst kurz vor dem Servieren zupfen.",
+    "storage": "In feuchtem Tuch im Kühlschrank lagern.",
+    "stock": "Frisch für Garnituren und Aromen.",
+    "freshness": "Frisch wenige Tage haltbar.",
+    "cooling": "Im Kühlschrank lagern; vor dem Gebrauch waschen und trocken tupfen.",
+    "nutrition": "Reich an Vitaminen und ätherischen Ölen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Frische Minze kühlt Salate, Sommerrollen und Tees.",
+    "tags": [
+      "Kräuter",
+      "Frisch",
+      "Arabisch",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "walnuss",
+    "name": "Walnüsse",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Grob hacken und in der Pfanne kurz rösten, bis sie duften.",
+    "storage": "Trocken und verschlossen lagern; angebrochene Packungen kühl halten.",
+    "stock": "Vorrat für schnelle Gerichte und Saucen.",
+    "freshness": "Je nach Produkt mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Angebrochene Ware im Kühlschrank lagern und zügig verbrauchen.",
+    "nutrition": "Liefert Energie und je nach Produkt Eiweiß oder Fett.",
+    "allergies": "Walnüsse (Schalenfrüchte).",
+    "background": "Herbe Nüsse, die Baklava und anderen Desserts Struktur geben.",
+    "tags": [
+      "Vorrat",
+      "Nüsse",
+      "Backen"
+    ]
   }
 ]

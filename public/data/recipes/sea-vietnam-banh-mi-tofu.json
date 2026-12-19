@@ -1,0 +1,393 @@
+{
+  "id": "sea-vietnam-banh-mi-tofu",
+  "title": "Bánh Mì mit Tofu",
+  "description": "Knuspriges Baguette mit gebratenem Tofu, eingelegtem Daikon, Möhren, Gurke, Koriander und leichter Chilisauce.",
+  "images": [
+    "media/recipes/sea-vietnam-banh-mi-tofu.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Vietnamesisch",
+    "Sandwich",
+    "Tofu",
+    "Pickles"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "baguette",
+      "name": "Baguette",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "tofu",
+      "catalogId": "tofu",
+      "name": "Tofu (fest)",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "daikon",
+      "catalogId": "daikon",
+      "name": "Daikon (Rettich)",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "eisbergsalat",
+      "catalogId": "eisbergsalat",
+      "name": "Eisbergsalat",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "Kopf"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze (frisch)",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 24,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "baguette",
+        "tofu",
+        "daikon",
+        "moehren",
+        "gurke",
+        "eisbergsalat",
+        "koriander",
+        "minze",
+        "essig",
+        "zucker",
+        "sojasauce",
+        "knoblauch",
+        "chili",
+        "mayonnaise",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "pfanne",
+        "herd",
+        "knoblauchpresse",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pickles-machen",
+      "phaseId": "vorbereiten",
+      "title": "Pickles ansetzen",
+      "instruction": "Daikon und Möhren in feine Stifte hobeln. Mit Essig, Zucker und einer Prise Salz mischen und 10 Minuten ziehen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "daikon",
+          "form": "Daikon (Rettich)"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhren"
+        },
+        {
+          "id": "essig",
+          "form": "Essig"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tofu kross braten."
+    },
+    {
+      "id": "tofu-braten",
+      "phaseId": "garen",
+      "title": "Tofu kross braten",
+      "instruction": "Tofu abtropfen, trocken pressen und in scheiben schneiden. Öl in einer Pfanne erhitzen und den Tofu 4 Minuten pro Seite goldbraun braten. Mit Sojasauce, gepresstem Knoblauch, Chili und Pfeffer würzen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "knoblauchpresse"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Baguette belegen."
+    },
+    {
+      "id": "baguette-belegen",
+      "phaseId": "fertig",
+      "title": "Baguette belegen",
+      "instruction": "Baguette längs aufschneiden und leicht toasten. Eisbergsalat, Gurke, Tofu, Pickles, Koriander und Minze einlegen. Nach Wunsch mit Mayonnaise bestreichen und einstecken.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "backofen",
+        "backblech",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "baguette",
+          "form": "Baguette"
+        },
+        {
+          "id": "eisbergsalat",
+          "form": "Eisbergsalat"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "daikon",
+          "form": "Daikon (Rettich)"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhren"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "mayonnaise",
+          "form": "Mayonnaise"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

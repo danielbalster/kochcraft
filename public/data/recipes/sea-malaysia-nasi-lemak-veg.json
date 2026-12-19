@@ -1,0 +1,407 @@
+{
+  "id": "sea-malaysia-nasi-lemak-veg",
+  "title": "Nasi Lemak",
+  "description": "Kokosreis mit fruchtig-scharfem Sambal, Erdnüssen, Kokosraspeln, Gurke und Ei. Malaysischer Klassiker für jede Tageszeit.",
+  "images": [
+    "media/recipes/sea-malaysia-nasi-lemak-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Malaysisch",
+    "Reis",
+    "Kokos",
+    "Scharf"
+  ],
+  "totalMinutes": 58,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "catalogId": "reis-jasmin",
+      "name": "Jasminreis",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "kokosmilch",
+      "catalogId": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "ml"
+    },
+    {
+      "id": "kokosraspeln",
+      "catalogId": "kokosraspeln",
+      "name": "Kokosraspeln",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "erdnuesse",
+      "catalogId": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "tamarinde",
+      "catalogId": "tamarinde",
+      "name": "Tamarindenpaste",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "2 EL Limettensaft mit 1 TL braunem Zucker"
+      ]
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "limettenblaetter",
+      "catalogId": "limettenblaetter",
+      "name": "Limettenblätter",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 38
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 53,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "reis",
+        "kokosmilch",
+        "kokosraspeln",
+        "gurke",
+        "erdnuesse",
+        "eier",
+        "zwiebel",
+        "knoblauch",
+        "chili",
+        "tamarinde",
+        "zucker",
+        "limettenblaetter",
+        "oel",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "topf",
+        "herd",
+        "pfanne"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "reis-waschen",
+      "phaseId": "vorbereiten",
+      "title": "Reis vorbereiten",
+      "instruction": "Jasminreis waschen, bis das Wasser klar läuft, und abtropfen lassen. Gurke in Scheiben schneiden. Eier 8 Minuten hart kochen und pellen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "sieb",
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Jasminreis"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kokosreis kochen."
+    },
+    {
+      "id": "kokosreis-kochen",
+      "phaseId": "garen",
+      "title": "Kokosreis kochen",
+      "instruction": "Reis mit Kokosmilch, 200 ml Wasser, Limettenblättern und 1 TL Salz in einem Topf aufkochen. Zugedeckt 15 Minuten bei kleiner Hitze quellen lassen und 5 Minuten ruhen lassen.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Jasminreis"
+        },
+        {
+          "id": "kokosmilch",
+          "form": "Kokosmilch"
+        },
+        {
+          "id": "limettenblaetter",
+          "form": "Limettenblätter"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Sambal kochen."
+    },
+    {
+      "id": "sambal-kochen",
+      "phaseId": "garen",
+      "title": "Sambal kochen",
+      "instruction": "Zwiebeln, Knoblauch und Chili fein hacken. 2 EL Öl in einer Pfanne erhitzen und die Aromaten 3 Minuten anbraten. Tamarindenpaste mit 2 EL Wasser anrühren, einrühren, Zucker und Salz zugeben und 5 Minuten einkochen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "tamarinde",
+          "form": "Tamarindenpaste"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Erdnüsse und Kokosraspeln rösten."
+    },
+    {
+      "id": "toppings-roesten",
+      "phaseId": "garen",
+      "title": "Erdnüsse und Kokosraspeln rösten",
+      "instruction": "Restliches Öl in einer Pfanne erhitzen, Erdnüsse und Kokosraspeln 3 Minuten goldbraun rösten und salzen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "kokosraspeln",
+          "form": "Kokosraspeln"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Nasi Lemak anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Nasi Lemak anrichten",
+      "instruction": "Kokosreis auf Teller geben und mit Sambal, Gurke, halbierten Eiern, Erdnüssen und Kokosraspeln anrichten.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Jasminreis"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "kokosraspeln",
+          "form": "Kokosraspeln"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

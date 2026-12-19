@@ -1,0 +1,323 @@
+{
+  "id": "sea-indonesien-perkedel-kentang",
+  "title": "Perkedel Kentang",
+  "description": "Knusprige Kartoffelbällchen mit Knoblauch, Frühlingszwiebeln und Koriander, gebraten bis sie goldbraun sind.",
+  "images": [
+    "media/recipes/sea-indonesien-perkedel-kentang.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Indonesisch",
+    "Kartoffeln",
+    "Fingerfood",
+    "Beilage"
+  ],
+  "totalMinutes": 49,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-halbfestkochend",
+      "name": "Halbfestkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Ei",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl zum Braten",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 36
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 46,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kartoffeln",
+        "mehl",
+        "eier",
+        "fruehlingszwiebel",
+        "knoblauch",
+        "koriander",
+        "kreuzkuemmel",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "sieb",
+        "schuessel",
+        "knoblauchpresse",
+        "pfanne",
+        "schoepfer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "garen",
+      "title": "Kartoffeln garen",
+      "instruction": "Kartoffeln schälen, würfeln und in Salzwasser 15 Minuten weich kochen. Abgießen und gut ausdampfen lassen.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Halbfestkochende Kartoffeln"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Masse herstellen."
+    },
+    {
+      "id": "masse-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Masse herstellen",
+      "instruction": "Kartoffeln mit einer Gabel zerdrücken. Ei, Mehl, fein geschnittene Frühlingszwiebeln, gepressten Knoblauch, gehackten Koriander, Kreuzkümmel, Salz und Pfeffer unterkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel",
+        "knoblauchpresse",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Halbfestkochende Kartoffeln"
+        },
+        {
+          "id": "eier",
+          "form": "Ei"
+        },
+        {
+          "id": "mehl",
+          "form": "Weizenmehl"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Perkedel braten."
+    },
+    {
+      "id": "perkedel-braten",
+      "phaseId": "garen",
+      "title": "Perkedel braten",
+      "instruction": "Öl in einer Pfanne auf 170 °C erhitzen. Aus der Masse flache Bällchen formen und in Portionen 3–4 Minuten pro Seite goldbraun braten.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "170 °C",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl zum Braten"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abtropfen und servieren."
+    },
+    {
+      "id": "abtropfen",
+      "phaseId": "fertig",
+      "title": "Abtropfen und servieren",
+      "instruction": "Perkedel auf Küchenpapier abtropfen lassen und warm servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schoepfer"
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

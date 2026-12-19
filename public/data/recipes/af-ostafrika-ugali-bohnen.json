@@ -1,0 +1,355 @@
+{
+  "id": "af-ostafrika-ugali-bohnen",
+  "title": "Ugali mit Bohnen in Kokostomate",
+  "description": "Fester Maisbrei mit cremigem Bohneneintopf in Kokos-Tomaten-Sauce. Ein ostafrikanisches Alltagsgericht, das lange satt hält.",
+  "images": [
+    "media/recipes/af-ostafrika-ugali-bohnen.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Ostafrikanisch",
+    "Mais",
+    "Bohnen",
+    "Eintopf"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "maismehl",
+      "catalogId": "maismehl",
+      "name": "Maisgrieß (fein)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "bohnen",
+      "name": "Rote Kidneybohnen (Konserve)",
+      "mandatory": true,
+      "amount": 480,
+      "unit": "g"
+    },
+    {
+      "id": "kokosmilch",
+      "catalogId": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "maismehl",
+        "bohnen",
+        "kokosmilch",
+        "tomaten",
+        "passierte-tomaten",
+        "zwiebel",
+        "knoblauch",
+        "kurkuma",
+        "koriander",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "herd",
+        "schoepfer",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "bohnen-eintopf-start",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Zwiebel und Knoblauch fein würfeln. Tomaten hacken. Kidneybohnen abgießen und abspülen. Koriander hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "bohnen",
+          "form": "Rote Kidneybohnen (Konserve)"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Bohnen in Kokostomate schmoren."
+    },
+    {
+      "id": "bohnen-koecheln",
+      "phaseId": "garen",
+      "title": "Bohnen in Kokostomate schmoren",
+      "instruction": "Öl im Topf erhitzen, Zwiebel und Knoblauch 3 Minuten andünsten. Tomaten, passierte Tomaten, Kurkuma, Kokosmilch und Bohnen zugeben. 15 Minuten bei kleiner Hitze köcheln lassen und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "kokosmilch",
+          "form": "Kokosmilch"
+        },
+        {
+          "id": "bohnen",
+          "form": "Rote Kidneybohnen (Konserve)"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Ugali rühren."
+    },
+    {
+      "id": "ugali-ruehren",
+      "phaseId": "garen",
+      "title": "Ugali rühren",
+      "instruction": "500 ml Wasser mit 1 TL Salz im Topf aufkochen. Maisgrieß unter ständigem Rühren mit einem Kochlöffel einstreuen und 8 Minuten bei kleiner Hitze rühren, bis ein fester Brei entsteht.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Kleine Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "maismehl",
+          "form": "Maisgrieß (fein)"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Zur Kugel formen und servieren."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Zur Kugel formen und servieren",
+      "instruction": "Ugali in eine Schüssel drücken, stürzen und in Stücke schneiden. Zusammen mit dem Bohneneintopf und Koriander servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "maismehl",
+          "form": "Maisgrieß (fein)"
+        },
+        {
+          "id": "bohnen",
+          "form": "Rote Kidneybohnen (Konserve)"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

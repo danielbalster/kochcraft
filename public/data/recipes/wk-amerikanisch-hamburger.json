@@ -1,0 +1,394 @@
+{
+  "id": "wk-amerikanisch-hamburger",
+  "title": "Hamburger Classic",
+  "description": "Saftiges Rindfleisch-Patty mit Cheddar, Salat, Tomate, Essiggurke und Burgersauce im getoasteten Brötchen.",
+  "images": [
+    "media/recipes/wk-amerikanisch-hamburger.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Fleisch",
+    "Amerikanisch",
+    "Burger",
+    "Rindfleisch",
+    "Grill"
+  ],
+  "totalMinutes": 33,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Rinderhackfleisch",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Patty",
+        "Bohnen-Patty"
+      ]
+    },
+    {
+      "id": "broetchen",
+      "name": "Burgerbrötchen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Cheddar (Scheiben)",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Scheiben"
+    },
+    {
+      "id": "salat",
+      "catalogId": "eisbergsalat",
+      "name": "Eisbergsalat",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "Kopf"
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "ketchup",
+      "name": "Tomatenketchup",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 16
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 16,
+      "durationMinutes": 13
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 29,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "hackfleisch",
+        "broetchen",
+        "kaese",
+        "salat",
+        "tomate",
+        "zwiebel",
+        "gurke",
+        "senf",
+        "ketchup",
+        "mayonnaise",
+        "butter",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "hackfleisch-formen",
+      "phaseId": "vorbereiten",
+      "title": "Patties formen",
+      "instruction": "Rinderhackfleisch mit Salz und Pfeffer sanft verkneten und zu 4 Patties formen. In der Mitte jeweils eine leichte Mulde drücken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Rinderhackfleisch"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Belag und Sauce vorbereiten."
+    },
+    {
+      "id": "gemuese-und-sauce",
+      "phaseId": "vorbereiten",
+      "title": "Belag und Sauce vorbereiten",
+      "instruction": "Eisbergsalat in Streifen schneiden, Tomaten und Zwiebel in Scheiben schneiden, Gewürzgurken längs halbieren. Senf, Ketchup und Mayonnaise zur Burgersauce verrühren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salat",
+          "form": "Eisbergsalat"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "gurke",
+          "form": "Gewürzgurken"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "ketchup",
+          "form": "Tomatenketchup"
+        },
+        {
+          "id": "mayonnaise",
+          "form": "Mayonnaise"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Patties braten."
+    },
+    {
+      "id": "patties-braten",
+      "phaseId": "garen",
+      "title": "Patties braten",
+      "instruction": "Öl in einer Pfanne stark erhitzen. Patties 3–4 Minuten pro Seite braten. In den letzten 2 Minuten je eine Scheibe Cheddar auflegen und schmelzen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "hackfleisch",
+          "form": "Rinderhackfleisch"
+        },
+        {
+          "id": "kaese",
+          "form": "Cheddar (Scheiben)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Brötchen toasten."
+    },
+    {
+      "id": "broetchen-toasten",
+      "phaseId": "garen",
+      "title": "Brötchen toasten",
+      "instruction": "Burgerbrötchen halbieren und mit Butter bestrichen in einer Pfanne 1–2 Minuten goldbraun toasten.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "broetchen",
+          "form": "Burgerbrötchen"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hamburger bauen."
+    },
+    {
+      "id": "burger-bauen",
+      "phaseId": "fertig",
+      "title": "Hamburger bauen",
+      "instruction": "Brötchen mit Burgersauce bestreichen, Salat, Tomate, Patty mit Cheddar, Zwiebel und Gurke schichten und servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "broetchen",
+          "form": "Burgerbrötchen"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "ketchup",
+          "form": "Tomatenketchup"
+        },
+        {
+          "id": "mayonnaise",
+          "form": "Mayonnaise"
+        },
+        {
+          "id": "salat",
+          "form": "Eisbergsalat"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "hackfleisch",
+          "form": "Rinderhackfleisch"
+        },
+        {
+          "id": "kaese",
+          "form": "Cheddar (Scheiben)"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "gurke",
+          "form": "Gewürzgurken"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

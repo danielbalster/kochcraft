@@ -1,0 +1,336 @@
+{
+  "id": "af-westafrika-plantain-salsa",
+  "title": "Gebratene Kochbananen mit Tomaten-Paprika-Salsa",
+  "description": "Karamellisierte Kochbananen mit einer frischen, leicht scharfen Salsa aus Tomaten, Paprika und Limette.",
+  "images": [
+    "media/recipes/af-westafrika-plantain-salsa.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Westafrikanisch",
+    "Kochbanane",
+    "Beilage",
+    "Salsa"
+  ],
+  "totalMinutes": 29,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kochbanane",
+      "catalogId": "kochbanane",
+      "name": "Kochbananen (reif)",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 22,
+      "durationMinutes": 7
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kochbanane",
+        "tomaten",
+        "paprika",
+        "zwiebel",
+        "knoblauch",
+        "chili",
+        "limette",
+        "koriander",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse",
+        "schuessel",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "salsa-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Salsa vorbereiten",
+      "instruction": "Tomaten, Paprika, Zwiebel, Knoblauch und Chili fein würfeln. Koriander hacken, Limette auspressen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salsa mischen."
+    },
+    {
+      "id": "salsa-mischen",
+      "phaseId": "fertig",
+      "title": "Salsa mischen",
+      "instruction": "Tomaten, Paprika, Zwiebel, Knoblauch, Chili, Koriander und Limettensaft in einer Schüssel vermengen und mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kochbananen braten."
+    },
+    {
+      "id": "plantain-braten",
+      "phaseId": "garen",
+      "title": "Kochbananen braten",
+      "instruction": "Kochbananen schälen und schräg in Scheiben schneiden. Öl in einer Pfanne erhitzen und die Scheiben bei mittlerer Hitze 3–4 Minuten pro Seite goldbraun und weich braten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "kochbanane",
+          "form": "Kochbananen (reif)"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten",
+      "instruction": "Kochbananen auf Teller geben, leicht salzen und mit der Salsa servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

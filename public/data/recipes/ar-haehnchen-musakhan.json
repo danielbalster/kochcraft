@@ -1,0 +1,354 @@
+{
+  "id": "ar-haehnchen-musakhan",
+  "title": "Musakhan",
+  "description": "Palästinensisches Ofenhähnchen auf Fladenbrot mit geschmorten Zwiebeln, Sumach und langem Pfeffer.",
+  "images": [
+    "media/recipes/ar-haehnchen-musakhan.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Fleisch",
+    "Arabisch",
+    "Hähnchen",
+    "Ofen",
+    "Sumach"
+  ],
+  "totalMinutes": 71,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenschenkel",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Tofu",
+        "Blumenkohl"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebeln",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "sumach",
+      "catalogId": "sumach",
+      "name": "Sumach",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "langer-pfeffer",
+      "catalogId": "pfeffer-lang",
+      "name": "Langer Pfeffer",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment (Nelkenpfeffer)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "fladenbrot",
+      "name": "Fladenbrot",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "mandeln",
+      "name": "Mandeln",
+      "mandatory": false,
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 8,
+      "durationMinutes": 59
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 67,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "haehnchen",
+        "zwiebel",
+        "sumach",
+        "langer-pfeffer",
+        "piment",
+        "fladenbrot",
+        "olivenoel",
+        "petersilie",
+        "mandeln",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "backofen",
+        "backblech",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "haehnchen-wuerzen",
+      "phaseId": "vorbereiten",
+      "title": "Hähnchen würzen",
+      "instruction": "Hähnchenschenkel salzen, pfeffern, mit der Hälfte des Sumachs, langem Pfeffer und Piment einreiben und mit 2 EL Olivenöl bestreichen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenschenkel"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "sumach",
+          "form": "Sumach"
+        },
+        {
+          "id": "langer-pfeffer",
+          "form": "Langer Pfeffer"
+        },
+        {
+          "id": "piment",
+          "form": "Piment (Nelkenpfeffer)"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hähnchen garen."
+    },
+    {
+      "id": "haehnchen-backen",
+      "phaseId": "garen",
+      "title": "Hähnchen garen",
+      "instruction": "Hähnchen im Backofen bei 200 °C 30 Minuten goldbraun braten, bis es durchgegart ist und etwas Bratensaft entsteht.",
+      "durationMinutes": 32,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenschenkel"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Zwiebeln mit Sumach schmoren."
+    },
+    {
+      "id": "zwiebeln-schmoren",
+      "phaseId": "garen",
+      "title": "Zwiebeln mit Sumach schmoren",
+      "instruction": "Zwiebeln in Ringe schneiden. Restliches Olivenöl in einer Pfanne erhitzen und die Zwiebeln 15 Minuten weich und goldbraun schmoren. Restlichen Sumach unterrühren und salzen.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebeln"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "sumach",
+          "form": "Sumach"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Fladenbrot belegen und backen."
+    },
+    {
+      "id": "musakhan-backen",
+      "phaseId": "garen",
+      "title": "Fladenbrot belegen und backen",
+      "instruction": "Fladenbrot auf ein Blech legen, mit Zwiebeln belegen und das Hähnchen daraufsetzen. Bratensaft und etwas Olivenöl darüberträufeln und 8 Minuten im Ofen überbacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "fladenbrot",
+          "form": "Fladenbrot"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebeln"
+        },
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenschenkel"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mit Mandeln und Petersilie servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Mandeln und Petersilie servieren",
+      "instruction": "Musakhan mit gerösteten Mandeln und Petersilie bestreut heiß servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "mandeln",
+          "form": "Mandeln"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

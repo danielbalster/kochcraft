@@ -1,0 +1,370 @@
+{
+  "id": "ar-aegypten-linsensuppe",
+  "title": "Ägyptische Linsensuppe",
+  "description": "Samtige gelbe Linsensuppe mit Kreuzkümmel, Kurkuma und weißem Pfeffer. Warm, sättigend und mit frischer Zitrone abgeschmeckt.",
+  "images": [
+    "media/recipes/ar-aegypten-linsensuppe.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Ägyptisch",
+    "Suppe",
+    "Linsen",
+    "Cremig"
+  ],
+  "totalMinutes": 43,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "catalogId": "linse-gelb",
+      "name": "Gelbe Linsen",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhre",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "kartoffel",
+      "catalogId": "kartoffel",
+      "name": "Kartoffel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 900,
+      "unit": "ml"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1.5,
+      "unit": "TL"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "weisser-pfeffer",
+      "catalogId": "pfeffer-weiss",
+      "name": "Weißer Pfeffer",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 28
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 38,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "linsen",
+        "zwiebel",
+        "knoblauch",
+        "moehre",
+        "kartoffel",
+        "tomaten",
+        "bruehe",
+        "kreuzkuemmel",
+        "kurkuma",
+        "weisser-pfeffer",
+        "olivenoel",
+        "zitrone",
+        "petersilie",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "herd",
+        "stabmixer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Zwiebel, Knoblauch, Möhre und Kartoffel fein würfeln. Linsen abspülen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "moehre",
+          "form": "Möhre"
+        },
+        {
+          "id": "kartoffel",
+          "form": "Kartoffel"
+        },
+        {
+          "id": "linsen",
+          "form": "Gelbe Linsen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse andünsten."
+    },
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "garen",
+      "title": "Gemüse andünsten",
+      "instruction": "Olivenöl im Topf erhitzen. Zwiebel, Knoblauch, Möhre und Kartoffel 5 Minuten andünsten. Kreuzkümmel, Kurkuma und weißen Pfeffer zugeben und 1 Minute mitrösten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "moehre",
+          "form": "Möhre"
+        },
+        {
+          "id": "kartoffel",
+          "form": "Kartoffel"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "weisser-pfeffer",
+          "form": "Weißer Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Linsensuppe kochen."
+    },
+    {
+      "id": "suppe-koecheln",
+      "phaseId": "garen",
+      "title": "Linsensuppe kochen",
+      "instruction": "Linsen, passierte Tomaten und Gemüsebrühe zugeben, aufkochen und 20 Minuten bei kleiner Hitze köcheln lassen, bis alles weich ist.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Gelbe Linsen"
+        },
+        {
+          "id": "tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Pürieren und abschmecken."
+    },
+    {
+      "id": "puerieren",
+      "phaseId": "fertig",
+      "title": "Pürieren und abschmecken",
+      "instruction": "Suppe mit dem Stabmixer fein pürieren. Mit Salz und Zitronensaft abschmecken und mit Petersilie bestreut servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "stabmixer"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

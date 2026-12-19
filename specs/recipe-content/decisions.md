@@ -63,3 +63,11 @@ Status: Accepted
 Decision: Curate recipe equipment lists so accessories and appliances appear only when the recipe ingredients, instructions or step variants use them. Choose one suitable blending device where applicable, add referenced equipment such as a mixer or measuring cup to the recipe, and omit unused accessories and variant appliances without variants.
 
 Consequences: Recipe equipment screens and cooking steps show tools that fit the dish, without unrelated accessories or duplicate appliances.
+
+## D-009: Additional cuisine categories and German-available ingredient varieties
+
+Status: Accepted
+
+Decision: Add the categories `Afrikanische Küche`, `Arabische Küche`, `Südostasiatische Küche` (20 recipes each with a 3/4 vegetarian share) and `Weltklassiker` (10 recipes with an 8/2 vegetarian to fish or meat split). Expand the ingredient database with additional pepper, lentil, salad and vegetable varieties that are available in Germany, and require every ingredient in the seed database to be used in at least one recipe or compiler option.
+
+Consequences: The catalog offers four additional browsable sections with varied dishes; ingredient entries stay practical for German shopping and no seed ingredient remains unused. The recipe content test checks category counts, the world classics minimum and full ingredient usage.

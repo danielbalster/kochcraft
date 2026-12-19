@@ -1,0 +1,403 @@
+{
+  "id": "sea-vietnam-pho-bo",
+  "title": "Phở Bò",
+  "description": "Aromatische vietnamesische Reisnudelsuppe mit dünn geschnittenem Rindfleisch, Sternanis, Zimt und frischen Kräutern.",
+  "images": [
+    "media/recipes/sea-vietnam-pho-bo.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Fleisch",
+    "Vietnamesisch",
+    "Suppe",
+    "Rindfleisch",
+    "Reisnudeln"
+  ],
+  "totalMinutes": 41,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "nudeln",
+      "catalogId": "reisnudeln",
+      "name": "Reisnudeln",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "rindfleisch",
+      "name": "Rinderbrust (dünn geschnitten)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Tofu",
+        "Austernpilze"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "galgant",
+      "catalogId": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "sternanis",
+      "catalogId": "sternanis",
+      "name": "Sternanis",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "id": "nelken",
+      "catalogId": "nelken",
+      "name": "Nelken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Kardamom",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Kapseln"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1500,
+      "unit": "ml"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 8,
+      "durationMinutes": 29
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 37,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "nudeln",
+        "rindfleisch",
+        "zwiebel",
+        "ingwer",
+        "galgant",
+        "sternanis",
+        "zimt",
+        "nelken",
+        "kardamom",
+        "bruehe",
+        "sojasauce",
+        "limette",
+        "koriander",
+        "fruehlingszwiebel",
+        "chili",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "sieb",
+        "schoepfer",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "bruehe-aromatisieren",
+      "phaseId": "vorbereiten",
+      "title": "Aromaten rösten",
+      "instruction": "Zwiebeln halbieren, Ingwer und Galgant in Scheiben schneiden. In einem trockenen Topf 4 Minuten anrösten. Sternanis, Zimt, Nelken und Kardamom zugeben und 1 Minute mitrösten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "sternanis",
+          "form": "Sternanis"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        },
+        {
+          "id": "nelken",
+          "form": "Nelken"
+        },
+        {
+          "id": "kardamom",
+          "form": "Kardamom"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Brühe ziehen lassen."
+    },
+    {
+      "id": "bruehe-ziehen",
+      "phaseId": "garen",
+      "title": "Brühe ziehen lassen",
+      "instruction": "Gemüsebrühe angießen und 20 Minuten bei kleiner Hitze ziehen lassen. Durch ein Sieb gießen und mit Sojasauce und Salz abschmecken.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Nudeln und Rindfleisch garen."
+    },
+    {
+      "id": "nudeln-und-fleisch",
+      "phaseId": "garen",
+      "title": "Nudeln und Rindfleisch garen",
+      "instruction": "Reisnudeln nach Packungsangabe 5 Minuten garen und auf Schalen verteilen. Dünne Rindfleischstreifen auf die Nudeln legen und die kochende Brühe darüber schöpfen, damit das Fleisch gar zieht.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Brühe kochend",
+      "ingredients": [
+        {
+          "id": "nudeln",
+          "form": "Reisnudeln"
+        },
+        {
+          "id": "rindfleisch",
+          "form": "Rinderbrust (dünn geschnitten)"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mit Kräutern garnieren."
+    },
+    {
+      "id": "garnieren",
+      "phaseId": "fertig",
+      "title": "Mit Kräutern garnieren",
+      "instruction": "Mit Limettensaft, Koriander, Frühlingszwiebeln, Chili und Pfeffer abschmecken und sofort servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

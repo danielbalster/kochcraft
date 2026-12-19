@@ -1,0 +1,318 @@
+{
+  "id": "wk-tuerkisch-baklava",
+  "title": "Baklava",
+  "description": "Hauchdünner Filoteig mit Walnüssen, Butter und Zitronensirup – knusprig, süß und aromatisch.",
+  "images": [
+    "media/recipes/wk-tuerkisch-baklava.svg"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Türkisch",
+    "Dessert",
+    "Walnuss",
+    "Backen"
+  ],
+  "totalMinutes": 182,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "filoteig",
+      "catalogId": "filoteig",
+      "name": "Filoteig",
+      "mandatory": true,
+      "amount": 12,
+      "unit": "Blätter"
+    },
+    {
+      "id": "walnuss",
+      "catalogId": "walnuss",
+      "name": "Walnüsse",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter (geschmolzen)",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "honig",
+      "catalogId": "honig",
+      "name": "Honig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 30,
+      "durationMinutes": 31
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 61,
+      "durationMinutes": 121
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "filoteig",
+        "walnuss",
+        "butter",
+        "zucker",
+        "honig",
+        "zimt",
+        "zitrone",
+        "wasser"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "zitruspresse",
+        "backblech",
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fuellung-und-sirup",
+      "phaseId": "vorbereiten",
+      "title": "Nussfüllung und Sirup vorbereiten",
+      "instruction": "Walnüsse fein hacken und mit Zimt mischen. Zucker, Wasser und Zitronensaft in einem Topf 5 Minuten zu einem Sirup kochen und abkühlen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "walnuss",
+          "form": "Walnüsse"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "wasser",
+          "form": "Wasser"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Filoteig schichten."
+    },
+    {
+      "id": "teig-schichten",
+      "phaseId": "vorbereiten",
+      "title": "Filoteig schichten",
+      "instruction": "Auflaufform mit geschmolzener Butter einfetten. 6 Filoteigblätter einzeln mit Butter bestreichen und in die Form legen. Walnussmischung gleichmäßig darauf verteilen und mit den restlichen 6 gebutterten Blättern bedecken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "backblech",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter (geschmolzen)"
+        },
+        {
+          "id": "filoteig",
+          "form": "Filoteig"
+        },
+        {
+          "id": "walnuss",
+          "form": "Walnüsse"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Baklava einschneiden."
+    },
+    {
+      "id": "baklava-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Baklava einschneiden",
+      "instruction": "Baklava in Rauten schneiden und mit restlicher Butter beträufeln.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "filoteig",
+          "form": "Filoteig"
+        },
+        {
+          "id": "butter",
+          "form": "Butter (geschmolzen)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Baklava backen."
+    },
+    {
+      "id": "baklava-backen",
+      "phaseId": "garen",
+      "title": "Baklava backen",
+      "instruction": "Im vorgeheizten Backofen bei 180 °C 30 Minuten goldbraun backen.",
+      "durationMinutes": 31,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "filoteig",
+          "form": "Filoteig"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mit Sirup tränken."
+    },
+    {
+      "id": "sirup-triangulieren",
+      "phaseId": "fertig",
+      "title": "Mit Sirup tränken",
+      "instruction": "Backofen ausschalten. Baklava aus dem Ofen nehmen, warmen Sirup mit Honig über die heiße Baklava gießen und mindestens 2 Stunden ziehen lassen.",
+      "durationMinutes": 121,
+      "ingredients": [
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "wasser",
+          "form": "Wasser"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "honig",
+          "form": "Honig"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

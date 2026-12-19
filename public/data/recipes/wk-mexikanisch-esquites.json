@@ -1,0 +1,309 @@
+{
+  "id": "wk-mexikanisch-esquites",
+  "title": "Esquites",
+  "description": "Mexikanischer Straßenmais mit Butter, cremiger Mayo, Feta, Chili und Limette im Becher serviert.",
+  "images": [
+    "media/recipes/wk-mexikanisch-esquites.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Mexikanisch",
+    "Mais",
+    "Street Food",
+    "Sommer"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mais",
+      "catalogId": "mais",
+      "name": "Maiskolben",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "feta",
+      "catalogId": "feta-kuh",
+      "name": "Feta (Kuhmilch)",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "cayennepfeffer",
+      "catalogId": "cayennepfeffer",
+      "name": "Cayennepfeffer",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "TL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 20,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "mais",
+        "butter",
+        "mayonnaise",
+        "feta",
+        "chili",
+        "cayennepfeffer",
+        "limette",
+        "knoblauch",
+        "koriander",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse",
+        "pfanne",
+        "herd",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "mais-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Mais vorbereiten",
+      "instruction": "Maiskörner von den Kolben schneiden. Knoblauch fein hacken, Koriander hacken, Limette auspressen. Feta zerbröseln.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "mais",
+          "form": "Maiskolben"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "feta",
+          "form": "Feta (Kuhmilch)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mais rösten."
+    },
+    {
+      "id": "mais-roesten",
+      "phaseId": "garen",
+      "title": "Mais rösten",
+      "instruction": "Butter in einer Pfanne bei mittlerer bis hoher Hitze schmelzen. Mais und Knoblauch zugeben und 6 Minuten rösten, bis der Mais stellenweise goldbraun ist.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "mais",
+          "form": "Maiskolben"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Cremig anrühren und servieren."
+    },
+    {
+      "id": "cremig-mischen",
+      "phaseId": "fertig",
+      "title": "Cremig anrühren und servieren",
+      "instruction": "Pfanne vom Herd nehmen. Mayonnaise, Limettensaft, Chili, Cayennepfeffer, Salz und Pfeffer einrühren. Mit Feta und Koriander bestreuen und warm servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mayonnaise",
+          "form": "Mayonnaise"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "chili",
+          "form": "Chilipulver"
+        },
+        {
+          "id": "cayennepfeffer",
+          "form": "Cayennepfeffer"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "feta",
+          "form": "Feta (Kuhmilch)"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

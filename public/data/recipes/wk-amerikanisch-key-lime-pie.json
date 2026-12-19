@@ -1,0 +1,289 @@
+{
+  "id": "wk-amerikanisch-key-lime-pie",
+  "title": "Key Lime Pie",
+  "description": "Cremige Limetten-Tarte mit Butterkeksboden und luftiger Sahnehaube.",
+  "images": [
+    "media/recipes/wk-amerikanisch-key-lime-pie.svg"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Amerikanisch",
+    "Dessert",
+    "Limette",
+    "Backen"
+  ],
+  "totalMinutes": 167,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kekse",
+      "catalogId": "butterkekse",
+      "name": "Butterkekse",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter (geschmolzen)",
+      "mandatory": true,
+      "amount": 90,
+      "unit": "g"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 220,
+      "unit": "g"
+    },
+    {
+      "id": "kondensmilch",
+      "name": "Gezuckerte Kondensmilch",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "Stk."
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 25,
+      "durationMinutes": 136
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 161,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kekse",
+        "butter",
+        "zucker",
+        "kondensmilch",
+        "eier",
+        "limette",
+        "sahne",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "backofen",
+        "backblech",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "boden-machen",
+      "phaseId": "vorbereiten",
+      "title": "Keksboden herstellen",
+      "instruction": "Butterkekse fein zerbröseln und mit geschmolzener Butter und 40 g Zucker mischen. In eine eingefettete Tarte- oder Kuchenform drücken und im Backofen bei 175 °C 10 Minuten backen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "175 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "kekse",
+          "form": "Butterkekse"
+        },
+        {
+          "id": "butter",
+          "form": "Butter (geschmolzen)"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Limettenfüllung anrühren."
+    },
+    {
+      "id": "fuellung-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Limettenfüllung anrühren",
+      "instruction": "Limetten auspressen und 150 ml Saft abmessen. Kondensmilch mit Limettensaft, 3 Eigelb, restlichem Zucker und einer Prise Salz verrühren, bis die Masse cremig dicker wird.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "kondensmilch",
+          "form": "Gezuckerte Kondensmilch"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Pie backen."
+    },
+    {
+      "id": "pie-backen",
+      "phaseId": "garen",
+      "title": "Pie backen",
+      "instruction": "Füllung in die Kuchenform geben und bei 175 °C 15 Minuten backen, bis die Oberfläche gerade gestockt ist. Vollständig abkühlen lassen und anschließend 2 Stunden kühlen.",
+      "durationMinutes": 136,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "175 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "kondensmilch",
+          "form": "Gezuckerte Kondensmilch"
+        },
+        {
+          "id": "eier",
+          "form": "Eier"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Sahne steif schlagen."
+    },
+    {
+      "id": "sahnehaube",
+      "phaseId": "fertig",
+      "title": "Sahne steif schlagen",
+      "instruction": "Sahne steif schlagen und auf dem gekühlten Pie verteilen. Mit etwas Limettenabrieb bestreuen und servieren.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "id": "af-westafrika-rindereintopf",
+  "title": "Westafrikanischer Rindereintopf mit Okra",
+  "description": "Kräftiger Rindereintopf mit Okra, Tomaten, Ingwer und gerösteten Erdnüssen. Langsam geschmort wird das Fleisch butterzart.",
+  "images": [
+    "media/recipes/af-westafrika-rindereintopf.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Fleisch",
+    "Westafrikanisch",
+    "Rindfleisch",
+    "Eintopf",
+    "Okra"
+  ],
+  "totalMinutes": 71,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rindfleisch",
+      "name": "Rindergulasch",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Sojafleisch",
+        "Kichererbsen"
+      ]
+    },
+    {
+      "id": "okra",
+      "catalogId": "okra",
+      "name": "Okra",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "erdnuesse",
+      "catalogId": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver rosenscharf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "moerser",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 52
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 67,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "rindfleisch",
+        "okra",
+        "tomaten",
+        "passierte-tomaten",
+        "erdnuesse",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "paprikapulver",
+        "chili",
+        "bruehe",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "moerser",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Rindergulasch trocken tupfen. Okra abwischen und in Stücke schneiden. Tomaten hacken. Zwiebel, Knoblauch, Ingwer und Chili fein hacken. Erdnüsse zerstoßen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "moerser"
+      ],
+      "ingredients": [
+        {
+          "id": "rindfleisch",
+          "form": "Rindergulasch"
+        },
+        {
+          "id": "okra",
+          "form": "Okra"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Fleisch scharf anbraten."
+    },
+    {
+      "id": "fleisch-anbraten",
+      "phaseId": "garen",
+      "title": "Fleisch scharf anbraten",
+      "instruction": "Öl im Topf erhitzen. Rindfleisch in Portionen rundum kräftig anbraten und herausnehmen. Zwiebel, Knoblauch, Ingwer und Chili im Bratensatz 3 Minuten andünsten. Paprikapulver und Erdnüsse 1 Minute mitrösten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "rindfleisch",
+          "form": "Rindergulasch"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "Paprikapulver rosenscharf"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tomate und Brühe zugeben."
+    },
+    {
+      "id": "eintopf-schmoren",
+      "phaseId": "garen",
+      "title": "Tomate und Brühe zugeben",
+      "instruction": "Tomaten und passierte Tomaten einrühren, 3 Minuten einkochen lassen. Fleisch zurückgeben, Gemüsebrühe angießen, salzen und 25 Minuten zugedeckt schmoren.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "rindfleisch",
+          "form": "Rindergulasch"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Okra schonend garen."
+    },
+    {
+      "id": "okra-gaaren",
+      "phaseId": "garen",
+      "title": "Okra schonend garen",
+      "instruction": "Okra zugeben und weitere 10 Minuten offen köcheln lassen, bis das Fleisch weich und die Okra gar ist.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "okra",
+          "form": "Okra"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz und Pfeffer abschmecken und den Eintopf heiß servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

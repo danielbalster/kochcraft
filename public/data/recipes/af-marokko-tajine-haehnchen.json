@@ -1,0 +1,420 @@
+{
+  "id": "af-marokko-tajine-haehnchen",
+  "title": "Hähnchen-Tajine mit Zitrone und Oliven",
+  "description": "Marokkanische Hähnchen-Tajine mit Hokkaido-Kürbis, Kichererbsen, Zitrone, Oliven und warmen Gewürzen.",
+  "images": [
+    "media/recipes/af-marokko-tajine-haehnchen.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Fleisch",
+    "Marokkanisch",
+    "Hähnchen",
+    "Tajine",
+    "Kürbis"
+  ],
+  "totalMinutes": 63,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenschenkel",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Kichererbsen",
+        "Aubergine"
+      ]
+    },
+    {
+      "id": "kuerbis",
+      "catalogId": "kuerbis-hokkaido",
+      "name": "Hokkaido-Kürbis",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen (Konserve)",
+      "mandatory": true,
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "ras-el-hanout",
+      "catalogId": "ras-el-hanout",
+      "name": "Ras el-Hanout",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "safran",
+      "catalogId": "safran",
+      "name": "Safran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "oliven",
+      "name": "Grüne Oliven",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 60,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "haehnchen",
+        "kuerbis",
+        "kichererbsen",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "kurkuma",
+        "ras-el-hanout",
+        "zimt",
+        "safran",
+        "zitrone",
+        "oliven",
+        "koriander",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Kürbis waschen, Kerne entfernen und würfeln. Zwiebel, Knoblauch und Ingwer fein hacken. Zitrone in Scheiben schneiden. Kichererbsen abspülen. Koriander hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kuerbis",
+          "form": "Hokkaido-Kürbis"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hähnchen anbraten."
+    },
+    {
+      "id": "haehnchen-anbraten",
+      "phaseId": "garen",
+      "title": "Hähnchen anbraten",
+      "instruction": "Olivenöl im Bräter erhitzen. Hähnchenschenkel rundum 5 Minuten kräftig anbraten, herausnehmen und beiseitestellen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenschenkel"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse und Gewürze anbraten."
+    },
+    {
+      "id": "gemuese-gewuerze",
+      "phaseId": "garen",
+      "title": "Gemüse und Gewürze anbraten",
+      "instruction": "Zwiebel, Knoblauch und Ingwer im Bratensatz 3 Minuten andünsten. Kurkuma, Ras el-Hanout, Zimt und Safran zugeben und 1 Minute mitrösten. Kürbis und Kichererbsen zugeben und kurz anbraten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "ras-el-hanout",
+          "form": "Ras el-Hanout"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        },
+        {
+          "id": "safran",
+          "form": "Safran"
+        },
+        {
+          "id": "kuerbis",
+          "form": "Hokkaido-Kürbis"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Alles schmoren."
+    },
+    {
+      "id": "tajine-schmoren",
+      "phaseId": "garen",
+      "title": "Alles schmoren",
+      "instruction": "Hähnchen zurück in den Bräter geben, 300 ml Wasser angießen, salzen und pfeffern. Zitronenscheiben und Oliven darauf verteilen und 30 Minuten zugedeckt bei kleiner Hitze schmoren.",
+      "durationMinutes": 32,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenschenkel"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "oliven",
+          "form": "Grüne Oliven"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mit Koriander servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Koriander servieren",
+      "instruction": "Tajine mit Salz abschmecken, mit Koriander bestreuen und heiß servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

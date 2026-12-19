@@ -1,0 +1,284 @@
+{
+  "id": "ar-mutabbal",
+  "title": "Mutabbal",
+  "description": "Rauchig-cremige Auberginencreme mit Tahin, Knoblauch und Zitrone. Ein klassischer Mezze-Dip.",
+  "images": [
+    "media/recipes/ar-mutabbal.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Dip",
+    "Aubergine",
+    "Mezze"
+  ],
+  "totalMinutes": 44,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "catalogId": "aubergine",
+      "name": "Auberginen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "tahin",
+      "catalogId": "tahin",
+      "name": "Tahin",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "granatapfelsirup",
+      "catalogId": "granatapfelsirup",
+      "name": "Granatapfelsirup",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 5,
+      "durationMinutes": 32
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 37,
+      "durationMinutes": 7
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "aubergine",
+        "tahin",
+        "knoblauch",
+        "zitrone",
+        "olivenoel",
+        "kreuzkuemmel",
+        "salz",
+        "pfeffer",
+        "granatapfelsirup"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "mixer",
+        "knoblauchpresse",
+        "zitruspresse",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "auberginen-roesten",
+      "phaseId": "garen",
+      "title": "Auberginen rösten",
+      "instruction": "Auberginen waschen, mit der Gabel einstechen und im Ofen bei 220 °C 30 Minuten rösten, bis die Haut dunkel und das Innere weich ist.",
+      "durationMinutes": 32,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "220 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "aubergine",
+          "form": "Auberginen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Fruchtfleisch lösen."
+    },
+    {
+      "id": "fruchtfleisch-loesen",
+      "phaseId": "vorbereiten",
+      "title": "Fruchtfleisch lösen",
+      "instruction": "Auberginen kurz abkühlen lassen, halbieren und das weiche Fruchtfleisch mit einem Löffel herausschaben.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine",
+          "form": "Auberginen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Creme mischen."
+    },
+    {
+      "id": "mutabbal-mischen",
+      "phaseId": "fertig",
+      "title": "Creme mischen",
+      "instruction": "Auberginenfleisch mit Tahin, gepresstem Knoblauch, Zitronensaft, Kreuzkümmel, Salz und Pfeffer im Mixer glatt pürieren. Mit Olivenöl und einem Klecks Granatapfelsirup anrichten.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "mixer",
+        "knoblauchpresse",
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine",
+          "form": "Auberginen"
+        },
+        {
+          "id": "tahin",
+          "form": "Tahin"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "granatapfelsirup",
+          "form": "Granatapfelsirup"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

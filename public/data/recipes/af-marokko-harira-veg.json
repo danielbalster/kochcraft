@@ -1,0 +1,446 @@
+{
+  "id": "af-marokko-harira-veg",
+  "title": "Harira mit Kichererbsen und Linsen",
+  "description": "Marokkanische Tomatensuppe mit grünen Linsen, Kichererbsen, Sellerie und Kräutern. Sättigend und würzig – ohne Fleisch.",
+  "images": [
+    "media/recipes/af-marokko-harira-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Suppe",
+    "Marokkanisch",
+    "Hülsenfrüchte",
+    "Ramadan"
+  ],
+  "totalMinutes": 52,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "catalogId": "linse-gruen",
+      "name": "Grüne Linsen",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen (Konserve)",
+      "mandatory": true,
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sellerie-stange",
+      "catalogId": "sellerie-stange",
+      "name": "Staudensellerie",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stangen"
+    },
+    {
+      "id": "sellerie-knolle",
+      "catalogId": "sellerie-knolle",
+      "name": "Knollensellerie",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhre",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "ras-el-hanout",
+      "catalogId": "ras-el-hanout",
+      "name": "Ras el-Hanout",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 33
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 48,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "linsen",
+        "kichererbsen",
+        "tomaten",
+        "passierte-tomaten",
+        "zwiebel",
+        "sellerie-stange",
+        "sellerie-knolle",
+        "moehre",
+        "knoblauch",
+        "ingwer",
+        "koriander",
+        "petersilie",
+        "ras-el-hanout",
+        "kurkuma",
+        "zimt",
+        "bruehe",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-hacken",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse und Kräuter vorbereiten",
+      "instruction": "Zwiebel, Sellerie, Möhre, Knoblauch und Ingwer fein würfeln. Tomaten grob hacken. Kichererbsen abgießen und abspülen. Kräuter fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "sellerie-stange",
+          "form": "Staudensellerie"
+        },
+        {
+          "id": "sellerie-knolle",
+          "form": "Knollensellerie"
+        },
+        {
+          "id": "moehre",
+          "form": "Möhre"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse andünsten."
+    },
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "garen",
+      "title": "Gemüse andünsten",
+      "instruction": "Olivenöl im großen Topf erhitzen. Zwiebel, Sellerie, Möhre, Knoblauch und Ingwer 5 Minuten andünsten. Ras el-Hanout, Kurkuma und Zimt 1 Minute mitrösten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "sellerie-stange",
+          "form": "Staudensellerie"
+        },
+        {
+          "id": "sellerie-knolle",
+          "form": "Knollensellerie"
+        },
+        {
+          "id": "moehre",
+          "form": "Möhre"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "ras-el-hanout",
+          "form": "Ras el-Hanout"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tomate, Linsen und Brühe aufkochen."
+    },
+    {
+      "id": "suppe-koecheln",
+      "phaseId": "garen",
+      "title": "Tomate, Linsen und Brühe aufkochen",
+      "instruction": "Tomaten, passierte Tomaten, Linsen, Kichererbsen und Gemüsebrühe zugeben und aufkochen. Bei kleiner Hitze 25 Minuten köcheln lassen, bis die Linsen weich sind.",
+      "durationMinutes": 27,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "linsen",
+          "form": "Grüne Linsen"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und Kräuter einrühren."
+    },
+    {
+      "id": "kraeuter-einruehren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und Kräuter einrühren",
+      "instruction": "Suppe mit Salz und Pfeffer abschmecken. Koriander und Petersilie unterrühren und die Harira heiß servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "id": "af-westafrika-erdnuss-eintopf-veg",
+  "title": "Erdnusseintopf mit Süßkartoffel und Spinat",
+  "description": "Cremiger westafrikanischer Erdnusseintopf mit Süßkartoffel, Spinat und Hirse. Herzhaft, sättigend und wunderbar samtig.",
+  "images": [
+    "media/recipes/af-westafrika-erdnuss-eintopf-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Westafrikanisch",
+    "Erdnuss",
+    "Eintopf",
+    "Süßkartoffel"
+  ],
+  "totalMinutes": 65,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "suesskartoffel",
+      "catalogId": "suesskartoffel",
+      "name": "Süßkartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "id": "spinat",
+      "catalogId": "spinat",
+      "name": "Blattspinat",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "erdnuesse",
+      "catalogId": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g"
+    },
+    {
+      "id": "hirse",
+      "catalogId": "hirse",
+      "name": "Hirse",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "ml"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "moerser",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 60,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "suesskartoffel",
+        "spinat",
+        "tomaten",
+        "passierte-tomaten",
+        "erdnuesse",
+        "hirse",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "bruehe",
+        "chili",
+        "koriander",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "moerser",
+        "topf",
+        "herd",
+        "sieb"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Süßkartoffeln schälen und würfeln. Zwiebel, Knoblauch, Ingwer und Chili fein hacken. Erdnüsse im Mörser grob zerstoßen. Spinat waschen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "moerser"
+      ],
+      "ingredients": [
+        {
+          "id": "suesskartoffel",
+          "form": "Süßkartoffeln"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "spinat",
+          "form": "Blattspinat"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen anbraten."
+    },
+    {
+      "id": "aromen-anbraten",
+      "phaseId": "garen",
+      "title": "Aromen anbraten",
+      "instruction": "Öl im Topf erhitzen. Zwiebel, Knoblauch, Ingwer und Chili 3 Minuten andünsten. Tomaten und passierte Tomaten zugeben und 5 Minuten einkochen lassen.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Süßkartoffel und Erdnuss schmoren."
+    },
+    {
+      "id": "eintopf-koecheln",
+      "phaseId": "garen",
+      "title": "Süßkartoffel und Erdnuss schmoren",
+      "instruction": "Süßkartoffeln, zerstoßene Erdnüsse und Gemüsebrühe zugeben, aufkochen und 20 Minuten bei kleiner Hitze zugedeckt köcheln lassen, bis die Süßkartoffeln weich sind.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "suesskartoffel",
+          "form": "Süßkartoffeln"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hirse nebenher garen."
+    },
+    {
+      "id": "hirse-kochen",
+      "phaseId": "garen",
+      "title": "Hirse nebenher garen",
+      "instruction": "Hirse in einem Sieb abspülen und in 350 ml Salzwasser 12 Minuten quellen lassen. Anschließend vom Herd nehmen und zugedeckt ziehen lassen.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "hirse",
+          "form": "Hirse"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Spinat unterheben und abschmecken."
+    },
+    {
+      "id": "spinat-unterheben",
+      "phaseId": "fertig",
+      "title": "Spinat unterheben und abschmecken",
+      "instruction": "Spinat in den Eintopf geben und 2 Minuten zusammenfallen lassen. Mit Salz und Pfeffer abschmecken. Mit Hirse und Koriander servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "spinat",
+          "form": "Blattspinat"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

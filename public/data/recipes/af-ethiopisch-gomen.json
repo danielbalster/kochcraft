@@ -1,0 +1,320 @@
+{
+  "id": "af-ethiopisch-gomen",
+  "title": "Gomen Wat",
+  "description": "Äthiopischer Grünkohl-Eintopf mit Wirsing, Mangold, Kardamom und Ingwer. Kräftig, würzig und voller grünem Gemüse.",
+  "images": [
+    "media/recipes/af-ethiopisch-gomen.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Eintopf",
+    "Äthiopisch",
+    "Grünkohl",
+    "Winter"
+  ],
+  "totalMinutes": 46,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "gruenkohl",
+      "catalogId": "gruenkohl",
+      "name": "Grünkohl",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "wirsing",
+      "catalogId": "wirsing",
+      "name": "Wirsing",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "mangold",
+      "catalogId": "mangold",
+      "name": "Mangold",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Kardamom",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 27
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 42,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "gruenkohl",
+        "wirsing",
+        "mangold",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "kurkuma",
+        "kardamom",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-waschen",
+      "phaseId": "vorbereiten",
+      "title": "Kohl und Mangold vorbereiten",
+      "instruction": "Grünkohl und Wirsing waschen, Stiele entfernen und in feine Streifen schneiden. Mangold waschen, Blätter grob hacken. Zwiebeln, Knoblauch und Ingwer fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "gruenkohl",
+          "form": "Grünkohl"
+        },
+        {
+          "id": "wirsing",
+          "form": "Wirsing"
+        },
+        {
+          "id": "mangold",
+          "form": "Mangold"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen andünsten."
+    },
+    {
+      "id": "aromen-anduensten",
+      "phaseId": "garen",
+      "title": "Aromen andünsten",
+      "instruction": "Öl im Topf erhitzen. Zwiebeln, Knoblauch und Ingwer 4 Minuten glasig andünsten. Kurkuma und Kardamom zugeben und 1 Minute mitrösten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "kardamom",
+          "form": "Kardamom"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kohl schmoren."
+    },
+    {
+      "id": "kohl-schmoren",
+      "phaseId": "garen",
+      "title": "Kohl schmoren",
+      "instruction": "Grünkohl, Wirsing und Mangold zugeben, 100 ml Wasser angießen und 20 Minuten bei kleiner Hitze zugedeckt schmoren, bis der Kohl weich ist. Gelegentlich umrühren.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "gruenkohl",
+          "form": "Grünkohl"
+        },
+        {
+          "id": "wirsing",
+          "form": "Wirsing"
+        },
+        {
+          "id": "mangold",
+          "form": "Mangold"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz und Pfeffer abschmecken. Den Kohl locker auflockern und als Beilage oder Hauptgericht servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "id": "sea-thailand-som-tam",
+  "title": "Som Tam",
+  "description": "Grüner Papayasalat mit Erdnüssen, Tomaten, grünen Bohnen, Chili und Limette. Frisch, scharf und säuerlich.",
+  "images": [
+    "media/recipes/sea-thailand-som-tam.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Thailändisch",
+    "Salat",
+    "Papaya",
+    "Scharf"
+  ],
+  "totalMinutes": 24,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "papaya",
+      "catalogId": "papaya",
+      "name": "Grüne Papaya",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "bohnen",
+      "catalogId": "bohnen-gruen",
+      "name": "Grüne Bohnen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Palmzucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Brauner Zucker"
+      ]
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "erdnuesse",
+      "catalogId": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "moerser",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 15,
+      "durationMinutes": 9
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "papaya",
+        "tomaten",
+        "bohnen",
+        "knoblauch",
+        "chili",
+        "limette",
+        "zucker",
+        "sojasauce",
+        "erdnuesse",
+        "koriander",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "moerser",
+        "zitruspresse",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "papaya-hobeln",
+      "phaseId": "vorbereiten",
+      "title": "Papaya und Gemüse vorbereiten",
+      "instruction": "Papaya schälen, halbieren und Kerne entfernen. Fruchtfleisch in feine Stifte hobeln. Grüne Bohnen in kurze Stücke schneiden, Tomaten halbieren. Knoblauch und Chili im Mörser grob zerstoßen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "moerser"
+      ],
+      "ingredients": [
+        {
+          "id": "papaya",
+          "form": "Grüne Papaya"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Dressing herstellen."
+    },
+    {
+      "id": "dressing-mischen",
+      "phaseId": "fertig",
+      "title": "Dressing herstellen",
+      "instruction": "Limettensaft, Zucker, Sojasauce und Salz mischen, bis sich der Zucker löst.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "zucker",
+          "form": "Palmzucker"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat mischen und anrichten."
+    },
+    {
+      "id": "salat-stampfen",
+      "phaseId": "fertig",
+      "title": "Salat mischen und anrichten",
+      "instruction": "Papaya, Bohnen, Tomaten, Knoblauch und Chili mit dem Dressing vermengen und leicht mit dem Mörser andrücken. Erdnüsse und Koriander unterheben und frisch servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "moerser",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "papaya",
+          "form": "Grüne Papaya"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

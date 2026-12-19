@@ -1,0 +1,319 @@
+{
+  "id": "af-ethiopisch-misir-wot",
+  "title": "Misir Wot",
+  "description": "Scharfer äthiopischer Linseneintopf mit Berbere, Zwiebeln und Tomate. Rote Linsen machen ihn sämig und wärmend.",
+  "images": [
+    "media/recipes/af-ethiopisch-misir-wot.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Eintopf",
+    "Äthiopisch",
+    "Scharf",
+    "Hülsenfrüchte"
+  ],
+  "totalMinutes": 53,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "catalogId": "linse-rot",
+      "name": "Rote Linsen",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "berbere",
+      "catalogId": "berbere",
+      "name": "Berbere",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 10,
+      "durationMinutes": 38
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 48,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "linsen",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "berbere",
+        "tomaten",
+        "bruehe",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zwiebeln fein würfeln. Knoblauch und Ingwer fein hacken. Linsen in einem Sieb abspülen und abtropfen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "linsen",
+          "form": "Rote Linsen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Zwiebeln langsam rösten."
+    },
+    {
+      "id": "zwiebeln-roesten",
+      "phaseId": "garen",
+      "title": "Zwiebeln langsam rösten",
+      "instruction": "Öl im Topf bei mittlerer Hitze erhitzen. Zwiebeln 8 Minuten goldbraun rösten, dabei regelmäßig umrühren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen und Berbere anrösten."
+    },
+    {
+      "id": "berbere-anroesten",
+      "phaseId": "garen",
+      "title": "Aromen und Berbere anrösten",
+      "instruction": "Knoblauch, Ingwer und Berbere zugeben und 2 Minuten unter Rühren mitrösten, bis die Gewürze duften.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "berbere",
+          "form": "Berbere"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tomate und Linsen schmoren."
+    },
+    {
+      "id": "linsen-schmoren",
+      "phaseId": "garen",
+      "title": "Tomate und Linsen schmoren",
+      "instruction": "Passierte Tomaten und Gemüsebrühe angießen, Linsen zugeben und aufkochen. Bei kleiner Hitze 25 Minuten zugedeckt köcheln lassen, bis die Linsen weich sind.",
+      "durationMinutes": 27,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "linsen",
+          "form": "Rote Linsen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz und Pfeffer abschmecken. Bei Bedarf etwas Wasser ergänzen und den Eintopf heiß in Schalen servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

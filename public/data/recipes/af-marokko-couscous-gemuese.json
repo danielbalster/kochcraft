@@ -1,0 +1,458 @@
+{
+  "id": "af-marokko-couscous-gemuese",
+  "title": "Gemüse-Couscous mit Ras el-Hanout",
+  "description": "Marokkanischer Couscous mit Kichererbsen, Wintergemüse, Kürbis und Datteln. Ras el-Hanout und Fenchel geben dem Gericht Orient-Note.",
+  "images": [
+    "media/recipes/af-marokko-couscous-gemuese.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Marokkanisch",
+    "Couscous",
+    "Ofengemüse",
+    "Herbst"
+  ],
+  "totalMinutes": 64,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "couscous",
+      "catalogId": "couscous",
+      "name": "Couscous",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen (Konserve)",
+      "mandatory": true,
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "pastinake",
+      "catalogId": "pastinake",
+      "name": "Pastinaken",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "steckruebe",
+      "catalogId": "steckruebe",
+      "name": "Steckrübe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "kohlrabi",
+      "catalogId": "kohlrabi",
+      "name": "Kohlrabi",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "kuerbis",
+      "catalogId": "kuerbis-butternuss",
+      "name": "Butternusskürbis",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "fenchel",
+      "catalogId": "fenchelknolle",
+      "name": "Fenchelknolle",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "rosenkohl",
+      "catalogId": "rosenkohl",
+      "name": "Rosenkohl",
+      "mandatory": false,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "ras-el-hanout",
+      "catalogId": "ras-el-hanout",
+      "name": "Ras el-Hanout",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "datteln",
+      "catalogId": "datteln",
+      "name": "Datteln",
+      "mandatory": false,
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 20,
+      "durationMinutes": 39
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 59,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "couscous",
+        "kichererbsen",
+        "moehren",
+        "pastinake",
+        "steckruebe",
+        "kohlrabi",
+        "kuerbis",
+        "fenchel",
+        "rosenkohl",
+        "zwiebel",
+        "knoblauch",
+        "tomaten",
+        "bruehe",
+        "ras-el-hanout",
+        "datteln",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "sieb",
+        "topf",
+        "herd",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Möhren, Pastinaken, Steckrübe und Kohlrabi schälen und in Stücke schneiden. Kürbis und Fenchel würfeln. Rosenkohl halbieren. Zwiebeln und Knoblauch fein hacken. Kichererbsen abspülen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "moehren",
+          "form": "Möhren"
+        },
+        {
+          "id": "pastinake",
+          "form": "Pastinaken"
+        },
+        {
+          "id": "steckruebe",
+          "form": "Steckrübe"
+        },
+        {
+          "id": "kohlrabi",
+          "form": "Kohlrabi"
+        },
+        {
+          "id": "kuerbis",
+          "form": "Butternusskürbis"
+        },
+        {
+          "id": "fenchel",
+          "form": "Fenchelknolle"
+        },
+        {
+          "id": "rosenkohl",
+          "form": "Rosenkohl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse mit Gewürzen anbraten."
+    },
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "garen",
+      "title": "Gemüse mit Gewürzen anbraten",
+      "instruction": "Olivenöl im großen Topf erhitzen. Zwiebeln und Knoblauch 3 Minuten andünsten. Ras el-Hanout zugeben, 1 Minute rösten, dann das vorbereitete Gemüse zugeben und 5 Minuten unter Rühren anbraten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ras-el-hanout",
+          "form": "Ras el-Hanout"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhren"
+        },
+        {
+          "id": "pastinake",
+          "form": "Pastinaken"
+        },
+        {
+          "id": "steckruebe",
+          "form": "Steckrübe"
+        },
+        {
+          "id": "kohlrabi",
+          "form": "Kohlrabi"
+        },
+        {
+          "id": "kuerbis",
+          "form": "Butternusskürbis"
+        },
+        {
+          "id": "fenchel",
+          "form": "Fenchelknolle"
+        },
+        {
+          "id": "rosenkohl",
+          "form": "Rosenkohl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mit Tomate und Brühe schmoren."
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "garen",
+      "title": "Mit Tomate und Brühe schmoren",
+      "instruction": "Passierte Tomaten und Gemüsebrühe angießen, Kichererbsen und Datteln zugeben, salzen und 20 Minuten zugedeckt schmoren, bis das Gemüse weich ist.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        },
+        {
+          "id": "datteln",
+          "form": "Datteln"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Couscous quellen lassen."
+    },
+    {
+      "id": "couscous-quellen",
+      "phaseId": "garen",
+      "title": "Couscous quellen lassen",
+      "instruction": "Couscous in einer Schüssel mit 350 ml kochendem Wasser übergießen, 5 Minuten quellen lassen und anschließend mit einer Gabel auflockern.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "couscous",
+          "form": "Couscous"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten und abschmecken."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten und abschmecken",
+      "instruction": "Gemüse mit Salz und Pfeffer abschmecken. Couscous auf Teller verteilen und das Gemüse samt Sauce darübergeben.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

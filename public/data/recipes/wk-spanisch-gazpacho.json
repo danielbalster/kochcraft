@@ -1,0 +1,292 @@
+{
+  "id": "wk-spanisch-gazpacho",
+  "title": "Gazpacho Andaluz",
+  "description": "Kalte andalusische Tomatensuppe mit Gurke, Paprika, Knoblauch und Olivenöl. Erfrischend an heißen Tagen.",
+  "images": [
+    "media/recipes/wk-spanisch-gazpacho.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Spanisch",
+    "Suppe",
+    "Tomate",
+    "Sommer"
+  ],
+  "totalMinutes": 53,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Reife Tomaten",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g"
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "brot",
+      "name": "Weißbrot (altbacken)",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Scheiben"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 15,
+      "durationMinutes": 38
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "tomaten",
+        "gurke",
+        "paprika",
+        "zwiebel",
+        "knoblauch",
+        "brot",
+        "olivenoel",
+        "essig",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "mixer"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Tomaten grob hacken, Gurke und Paprika würfeln, Zwiebel und Knoblauch fein hacken. Brot in Wasser einweichen und ausdrücken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Reife Tomaten"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "brot",
+          "form": "Weißbrot (altbacken)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Suppe pürieren."
+    },
+    {
+      "id": "suppe-puerieren",
+      "phaseId": "fertig",
+      "title": "Suppe pürieren",
+      "instruction": "Alle Zutaten mit Olivenöl, Essig, Salz und Pfeffer im Mixer 2 Minuten fein pürieren. Bei Bedarf etwas kaltes Wasser zugeben, bis die Suppe trinkbar cremig ist.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "mixer",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Reife Tomaten"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "brot",
+          "form": "Weißbrot (altbacken)"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "essig",
+          "form": "Essig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kühlen und servieren."
+    },
+    {
+      "id": "kuehlen",
+      "phaseId": "fertig",
+      "title": "Kühlen und servieren",
+      "instruction": "Suppe abgedeckt mindestens 30 Minuten im Kühlschrank kühlen. Gut durchrühren, mit Salz und Essig abschmecken und eiskalt servieren.",
+      "durationMinutes": 32,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "essig",
+          "form": "Essig"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

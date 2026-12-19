@@ -1,0 +1,403 @@
+{
+  "id": "sea-kambodscha-amok-veg",
+  "title": "Amok",
+  "description": "Kambodschanisches Kokos-Curry mit Tofu, Butternusskürbis, Zitronengras und Galgant, sanft gedämpft.",
+  "images": [
+    "media/recipes/sea-kambodscha-amok-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Kambodschanisch",
+    "Curry",
+    "Kokos",
+    "Tofu"
+  ],
+  "totalMinutes": 49,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kokosmilch",
+      "catalogId": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "tofu",
+      "catalogId": "tofu",
+      "name": "Tofu (fest)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "kuerbis",
+      "catalogId": "kuerbis-butternuss",
+      "name": "Butternusskürbis",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "schalotte",
+      "catalogId": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zitronengras",
+      "catalogId": "zitronengras",
+      "name": "Zitronengras",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "id": "galgant",
+      "catalogId": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "limettenblaetter",
+      "catalogId": "limettenblaetter",
+      "name": "Limettenblätter",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 18,
+      "durationMinutes": 27
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 45,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kokosmilch",
+        "tofu",
+        "kuerbis",
+        "schalotte",
+        "knoblauch",
+        "zitronengras",
+        "galgant",
+        "kurkuma",
+        "chili",
+        "limettenblaetter",
+        "koriander",
+        "bruehe",
+        "sojasauce",
+        "limette",
+        "zucker",
+        "oel",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "mixer",
+        "schaeler",
+        "topf",
+        "herd",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "paste-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Gewürzpaste herstellen",
+      "instruction": "Schalotten, Knoblauch, Zitronengras, Galgant, Kurkuma und Chili fein hacken und im Mixer zu einer Paste verarbeiten. Kürbis schälen und würfeln, Tofu würfeln.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "mixer",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "schalotte",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "kuerbis",
+          "form": "Butternusskürbis"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kokosbasis kochen."
+    },
+    {
+      "id": "curry-basis",
+      "phaseId": "garen",
+      "title": "Kokosbasis kochen",
+      "instruction": "Öl im Topf erhitzen. Gewürzpaste 3 Minuten bei mittlerer Hitze anrösten. Kokosmilch, Gemüsebrühe und Limettenblätter zugeben und aufkochen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "kokosmilch",
+          "form": "Kokosmilch"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "limettenblaetter",
+          "form": "Limettenblätter"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tofu und Kürbis schmoren."
+    },
+    {
+      "id": "amok-schmoren",
+      "phaseId": "garen",
+      "title": "Tofu und Kürbis schmoren",
+      "instruction": "Kürbis und Tofu in die Sauce geben und 18 Minuten zugedeckt bei kleiner Hitze garen, bis der Kürbis weich ist.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "kuerbis",
+          "form": "Butternusskürbis"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Amok mit Sojasauce, Limettensaft, Zucker und Salz abschmecken und mit Koriander bestreut servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

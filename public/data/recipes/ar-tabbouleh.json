@@ -1,0 +1,300 @@
+{
+  "id": "ar-tabbouleh",
+  "title": "Tabbouleh",
+  "description": "Frischer Petersiliensalat mit Bulgur, Minze, Tomaten und Gurke in Zitronen-Olivenöl-Dressing.",
+  "images": [
+    "media/recipes/ar-tabbouleh.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Salat",
+    "Bulgur",
+    "Leicht"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bulgur",
+      "catalogId": "bulgur",
+      "name": "Bulgur (fein)",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Bund"
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze (frisch)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 31
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 31,
+      "durationMinutes": 14
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "bulgur",
+        "petersilie",
+        "minze",
+        "tomaten",
+        "gurke",
+        "fruehlingszwiebel",
+        "zitrone",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "bulgur-quellen",
+      "phaseId": "vorbereiten",
+      "title": "Bulgur quellen lassen",
+      "instruction": "Bulgur mit 150 ml heißem Wasser übergießen und 15 Minuten quellen lassen. Anschließend auf einem Sieb abtropfen und locker mit der Gabel auflockern.",
+      "durationMinutes": 16,
+      "equipmentIds": [
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "bulgur",
+          "form": "Bulgur (fein)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kräuter und Gemüse schneiden."
+    },
+    {
+      "id": "kraeuter-gemuese",
+      "phaseId": "vorbereiten",
+      "title": "Kräuter und Gemüse schneiden",
+      "instruction": "Petersilie und Minze waschen, trocken schütteln und fein hacken. Tomaten und Gurke fein würfeln, Frühlingszwiebeln in feine Ringe schneiden.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Dressing anrühren und Salat mischen."
+    },
+    {
+      "id": "dressing-mischen",
+      "phaseId": "fertig",
+      "title": "Dressing anrühren und Salat mischen",
+      "instruction": "Zitrone auspressen und mit Olivenöl, Salz und Pfeffer verrühren. Bulgur, Kräuter und Gemüse in einer Schüssel mit dem Dressing mischen und 10 Minuten ziehen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "bulgur",
+          "form": "Bulgur (fein)"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Frisch servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Frisch servieren",
+      "instruction": "Tabbouleh vor dem Servieren noch einmal mischen und kalt oder lauwarm servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

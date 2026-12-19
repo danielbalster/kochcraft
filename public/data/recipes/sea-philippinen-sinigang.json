@@ -1,0 +1,373 @@
+{
+  "id": "sea-philippinen-sinigang",
+  "title": "Sinigang na Gulay",
+  "description": "Säuerliche philippinische Gemüsesuppe mit Tamarinde, Okra, Spinat, Staudensellerie und Chili.",
+  "images": [
+    "media/recipes/sea-philippinen-sinigang.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Philippinisch",
+    "Suppe",
+    "Tamarinde",
+    "Gemüse"
+  ],
+  "totalMinutes": 39,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tamarinde",
+      "catalogId": "tamarinde",
+      "name": "Tamarindenpaste",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "2 EL Limettensaft mit 1 TL braunem Zucker"
+      ]
+    },
+    {
+      "id": "okra",
+      "catalogId": "okra",
+      "name": "Okra",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "spinat",
+      "catalogId": "spinat",
+      "name": "Blattspinat",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-stange",
+      "name": "Staudensellerie",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stangen"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1200,
+      "unit": "ml"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 35,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "tamarinde",
+        "okra",
+        "spinat",
+        "sellerie",
+        "tomaten",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "chili",
+        "bruehe",
+        "sojasauce",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Okra abwischen und in Stücke schneiden, Sellerie in Scheiben schneiden, Tomaten halbieren. Zwiebel, Knoblauch, Ingwer und Chili fein hacken. Spinat waschen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "okra",
+          "form": "Okra"
+        },
+        {
+          "id": "sellerie",
+          "form": "Staudensellerie"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "spinat",
+          "form": "Blattspinat"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Brühe ansetzen."
+    },
+    {
+      "id": "suppe-ansetzen",
+      "phaseId": "garen",
+      "title": "Brühe ansetzen",
+      "instruction": "Öl im Topf erhitzen. Zwiebel, Knoblauch, Ingwer und Chili 3 Minuten andünsten. Tomaten zugeben und 2 Minuten mitbraten. Gemüsebrühe angießen und aufkochen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse garen."
+    },
+    {
+      "id": "gemuese-garen",
+      "phaseId": "garen",
+      "title": "Gemüse garen",
+      "instruction": "Sellerie und Okra zugeben und 8 Minuten köcheln lassen. Tamarindenpaste einrühren und weitere 3 Minuten garen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "sellerie",
+          "form": "Staudensellerie"
+        },
+        {
+          "id": "okra",
+          "form": "Okra"
+        },
+        {
+          "id": "tamarinde",
+          "form": "Tamarindenpaste"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Spinat zugeben und abschmecken."
+    },
+    {
+      "id": "spinat-zugeben",
+      "phaseId": "fertig",
+      "title": "Spinat zugeben und abschmecken",
+      "instruction": "Spinat unterheben und 1 Minute zusammenfallen lassen. Mit Sojasauce, Salz und Pfeffer abschmecken und heiß servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "spinat",
+          "form": "Blattspinat"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "id": "ar-hummus",
+  "title": "Hummus bi Tahini",
+  "description": "Cremige Kichererbsencreme mit Tahin, Knoblauch, Zitrone und Olivenöl, garniert mit rosa Pfefferbeeren.",
+  "images": [
+    "media/recipes/ar-hummus.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Dip",
+    "Kichererbsen",
+    "Mezze"
+  ],
+  "totalMinutes": 18,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen (Konserve)",
+      "mandatory": true,
+      "amount": 480,
+      "unit": "g"
+    },
+    {
+      "id": "tahin",
+      "catalogId": "tahin",
+      "name": "Tahin",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-rosa",
+      "name": "Rosa Pfefferbeeren",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 8,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kichererbsen",
+        "tahin",
+        "knoblauch",
+        "zitrone",
+        "olivenoel",
+        "kreuzkuemmel",
+        "paprika",
+        "pfeffer",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "zitruspresse",
+        "mixer",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kichererbsen-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Kichererbsen vorbereiten",
+      "instruction": "Kichererbsen abgießen und abspülen. Zitrone auspressen, Knoblauch fein hacken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "sieb",
+        "zitruspresse",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hummus cremig pürieren."
+    },
+    {
+      "id": "hummus-puerieren",
+      "phaseId": "fertig",
+      "title": "Hummus cremig pürieren",
+      "instruction": "Kichererbsen, Tahin, Knoblauch, Zitronensaft, Kreuzkümmel, Salz und 4 EL kaltes Wasser im Mixer 2 Minuten cremig pürieren. Bei Bedarf weiteres Wasser zugeben.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "mixer",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        },
+        {
+          "id": "tahin",
+          "form": "Tahin"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten",
+      "instruction": "Hummus auf einen Teller streichen, eine Mulde eindrücken, Olivenöl darübergeben und mit Paprikapulver und rosa Pfefferbeeren bestreuen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprikapulver edelsüß"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Rosa Pfefferbeeren"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

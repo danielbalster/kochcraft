@@ -1,0 +1,388 @@
+{
+  "id": "sea-indonesien-sayur-asem",
+  "title": "Sayur Asem",
+  "description": "Sauer-scharfer indonesischer Gemüseeintopf mit Tamarinde, Spitzkohl, grünen Bohnen, Kürbis und Mais.",
+  "images": [
+    "media/recipes/sea-indonesien-sayur-asem.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Indonesisch",
+    "Eintopf",
+    "Tamarinde",
+    "Gemüse"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tamarinde",
+      "catalogId": "tamarinde",
+      "name": "Tamarindenpaste",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "2 EL Limettensaft mit 1 TL braunem Zucker"
+      ]
+    },
+    {
+      "id": "spitzkohl",
+      "catalogId": "spitzkohl",
+      "name": "Spitzkohl",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "bohnen",
+      "catalogId": "bohnen-gruen",
+      "name": "Grüne Bohnen",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "kuerbis",
+      "catalogId": "kuerbis-butternuss",
+      "name": "Butternusskürbis",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "mais",
+      "catalogId": "mais",
+      "name": "Maiskolben",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "galgant",
+      "catalogId": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1000,
+      "unit": "ml"
+    },
+    {
+      "id": "erdnuesse",
+      "catalogId": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 18,
+      "durationMinutes": 22
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "tamarinde",
+        "spitzkohl",
+        "bohnen",
+        "kuerbis",
+        "mais",
+        "zwiebel",
+        "knoblauch",
+        "chili",
+        "galgant",
+        "bruehe",
+        "erdnuesse",
+        "zucker",
+        "koriander",
+        "oel",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Spitzkohl in Streifen schneiden, grüne Bohnen in Stücke schneiden. Kürbis würfeln, Maiskörner vom Kolben schneiden. Schalotten, Knoblauch, Chili und Galgant fein hacken.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "spitzkohl",
+          "form": "Spitzkohl"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "kuerbis",
+          "form": "Butternusskürbis"
+        },
+        {
+          "id": "mais",
+          "form": "Maiskolben"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen andünsten."
+    },
+    {
+      "id": "aromen-anduensten",
+      "phaseId": "garen",
+      "title": "Aromen andünsten",
+      "instruction": "Öl im Topf erhitzen. Schalotten, Knoblauch, Chili und Galgant 4 Minuten andünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse in der Brühe garen."
+    },
+    {
+      "id": "eintopf-kochen",
+      "phaseId": "garen",
+      "title": "Gemüse in der Brühe garen",
+      "instruction": "Gemüsebrühe angießen und aufkochen. Kürbis und Mais zugeben und 8 Minuten köcheln lassen. Bohnen und Spitzkohl zugeben und weitere 6 Minuten garen.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "kuerbis",
+          "form": "Butternusskürbis"
+        },
+        {
+          "id": "mais",
+          "form": "Maiskolben"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "spitzkohl",
+          "form": "Spitzkohl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken",
+      "instruction": "Tamarindenpaste mit etwas heißer Brühe anrühren und einrühren. Mit Zucker und Salz abschmecken, Erdnüsse und Koriander unterheben und heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tamarinde",
+          "form": "Tamarindenpaste"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

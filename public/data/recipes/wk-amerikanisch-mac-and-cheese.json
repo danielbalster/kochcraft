@@ -1,0 +1,352 @@
+{
+  "id": "wk-amerikanisch-mac-and-cheese",
+  "title": "Mac and Cheese",
+  "description": "Cremige Käsenudeln mit Cheddar, Senf und Muskat, überbacken mit goldbrauner Kruste.",
+  "images": [
+    "media/recipes/wk-amerikanisch-mac-and-cheese.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Amerikanisch",
+    "Pasta",
+    "Käse",
+    "Ofen"
+  ],
+  "totalMinutes": 47,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "pasta",
+      "catalogId": "pasta",
+      "name": "Makkaroni",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Cheddar",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "brokkoli",
+      "catalogId": "brokkoli",
+      "name": "Brokkoli",
+      "mandatory": false,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 32
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 44,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "pasta",
+        "kaese",
+        "milch",
+        "butter",
+        "mehl",
+        "senf",
+        "muskat",
+        "paprika",
+        "brokkoli",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "sieb",
+        "muskatreibe",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "nudeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Nudeln kochen",
+      "instruction": "Makkaroni in reichlich Salzwasser 8 Minuten bissfest kochen, abgießen und abtropfen lassen. Brokkoli falls verwendet in Röschen teilen und 2 Minuten blanchieren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "pasta",
+          "form": "Makkaroni"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "brokkoli",
+          "form": "Brokkoli"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Käsesauce anrühren."
+    },
+    {
+      "id": "sauce-anruehren",
+      "phaseId": "garen",
+      "title": "Käsesauce anrühren",
+      "instruction": "Butter im Topf schmelzen, Mehl einstreuen und 2 Minuten unter Rühren anschwitzen. Milch unter ständigem Rühren angießen und 5 Minuten köcheln lassen, bis die Sauce bindet.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "mehl",
+          "form": "Weizenmehl"
+        },
+        {
+          "id": "milch",
+          "form": "Milch"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Käse einrühren."
+    },
+    {
+      "id": "kaese-einruehren",
+      "phaseId": "garen",
+      "title": "Käse einrühren",
+      "instruction": "Topf vom Herd nehmen. Cheddar gerieben einrühren, bis er geschmolzen ist. Mit Senf, Muskatnuss, Paprikapulver, Salz und Pfeffer abschmecken. Nudeln und Brokkoli unterheben.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "muskatreibe"
+      ],
+      "ingredients": [
+        {
+          "id": "kaese",
+          "form": "Cheddar"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "muskat",
+          "form": "Muskatnuss"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprikapulver edelsüß"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "pasta",
+          "form": "Makkaroni"
+        },
+        {
+          "id": "brokkoli",
+          "form": "Brokkoli"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Überbacken."
+    },
+    {
+      "id": "ueberbacken",
+      "phaseId": "garen",
+      "title": "Überbacken",
+      "instruction": "Mac and Cheese in eine Auflaufform füllen und im vorgeheizten Backofen bei 200 °C 15 Minuten backen, bis die Oberfläche goldbraun ist.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "pasta",
+          "form": "Makkaroni"
+        },
+        {
+          "id": "kaese",
+          "form": "Cheddar"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Warm servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Warm servieren",
+      "instruction": "Kurz abkühlen lassen und direkt aus der Form servieren.",
+      "durationMinutes": 3,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

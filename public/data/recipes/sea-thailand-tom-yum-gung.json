@@ -1,0 +1,347 @@
+{
+  "id": "sea-thailand-tom-yum-gung",
+  "title": "Tom Yum Gung",
+  "description": "Scharf-saure thailändische Garnelensuppe mit Zitronengras, Galgant, Limettenblättern und Pilzen.",
+  "images": [
+    "media/recipes/sea-thailand-tom-yum-gung.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Fisch",
+    "Thailändisch",
+    "Suppe",
+    "Garnelen",
+    "Scharf"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "garnelen",
+      "name": "Garnelen",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Tofu",
+        "Austernpilze"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1200,
+      "unit": "ml"
+    },
+    {
+      "id": "zitronengras",
+      "catalogId": "zitronengras",
+      "name": "Zitronengras",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stangen"
+    },
+    {
+      "id": "galgant",
+      "catalogId": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "limettenblaetter",
+      "catalogId": "limettenblaetter",
+      "name": "Limettenblätter",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "pilze",
+      "catalogId": "champignon",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 19
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 31,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "garnelen",
+        "bruehe",
+        "zitronengras",
+        "galgant",
+        "limettenblaetter",
+        "pilze",
+        "tomaten",
+        "chili",
+        "limette",
+        "sojasauce",
+        "koriander",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse",
+        "topf",
+        "herd",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zitronengras anquetschen und in Stücke schneiden, Galgant in Scheiben schneiden. Pilze und Tomaten halbieren. Chili fein hacken. Limetten auspressen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Brühe aromatisieren."
+    },
+    {
+      "id": "bruehe-aromatisieren",
+      "phaseId": "garen",
+      "title": "Brühe aromatisieren",
+      "instruction": "Gemüsebrühe mit Zitronengras, Galgant und Limettenblättern aufkochen und 10 Minuten bei mittlerer Hitze ziehen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "limettenblaetter",
+          "form": "Limettenblätter"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Garnelen und Pilze garen."
+    },
+    {
+      "id": "garnelen-garen",
+      "phaseId": "garen",
+      "title": "Garnelen und Pilze garen",
+      "instruction": "Pilze und Tomaten in die Brühe geben und 3 Minuten köcheln lassen. Garnelen zugeben und 3–4 Minuten garen, bis sie rosa und fest sind.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "pilze",
+          "form": "Champignons"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "garnelen",
+          "form": "Garnelen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Scharf-sauer abschmecken."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Scharf-sauer abschmecken",
+      "instruction": "Mit Limettensaft, Sojasauce, Chili und Salz abschmecken. Mit Koriander bestreut heiß servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "id": "sea-thailand-pad-krapow-veg",
+  "title": "Pad Krapow mit Pilzen",
+  "description": "Scharfes thailändisches Basilikum-Stir-Fry mit Austernpilzen, Tofu und Brokkoli. Schnell, würzig und aromatisch.",
+  "images": [
+    "media/recipes/sea-thailand-pad-krapow-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Thailändisch",
+    "Pfanne",
+    "Tofu",
+    "Scharf"
+  ],
+  "totalMinutes": 31,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "pilze",
+      "catalogId": "austernseitling",
+      "name": "Austernseitlinge",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "tofu",
+      "catalogId": "tofu",
+      "name": "Tofu (fest)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "brokkoli",
+      "catalogId": "brokkoli",
+      "name": "Brokkoli",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "basilikum",
+      "catalogId": "basilikum",
+      "name": "Thai-Basilikum",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 27,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "pilze",
+        "tofu",
+        "brokkoli",
+        "paprika",
+        "zwiebel",
+        "knoblauch",
+        "chili",
+        "basilikum",
+        "sojasauce",
+        "zucker",
+        "limette",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Austernseitlinge zerpflücken, Tofu würfeln, Brokkoli in Röschen teilen und Paprika in Streifen schneiden. Zwiebel, Knoblauch und Chili fein hacken. Basilikum zupfen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "pilze",
+          "form": "Austernseitlinge"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "brokkoli",
+          "form": "Brokkoli"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "basilikum",
+          "form": "Thai-Basilikum"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tofu anbraten."
+    },
+    {
+      "id": "tofu-braten",
+      "phaseId": "garen",
+      "title": "Tofu anbraten",
+      "instruction": "Öl im Wok oder in einer Pfanne stark erhitzen. Tofu 4 Minuten rundum goldbraun braten und herausnehmen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Pilze und Gemüse pfannenrühren."
+    },
+    {
+      "id": "gemuese-braten",
+      "phaseId": "garen",
+      "title": "Pilze und Gemüse pfannenrühren",
+      "instruction": "Pilze, Brokkoli und Paprika 4 Minuten kräftig anbraten. Zwiebel, Knoblauch und Chili zugeben und 2 Minuten mitbraten. Sojasauce und Zucker einrühren.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig wenden",
+      "ingredients": [
+        {
+          "id": "pilze",
+          "form": "Austernseitlinge"
+        },
+        {
+          "id": "brokkoli",
+          "form": "Brokkoli"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tofu und Basilikum unterheben."
+    },
+    {
+      "id": "basilikum-unterheben",
+      "phaseId": "fertig",
+      "title": "Tofu und Basilikum unterheben",
+      "instruction": "Tofu zurückgeben, Basilikum unterheben und mit Limettensaft, Salz und Pfeffer abschmecken. Sofort servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "basilikum",
+          "form": "Thai-Basilikum"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

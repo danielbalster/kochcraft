@@ -1,0 +1,390 @@
+{
+  "id": "ar-fattoush",
+  "title": "Fattoush",
+  "description": "Gemischter Salat aus Römersalat, Feldsalat, Gurke und Tomaten mit Sumach, Granatapfelsirup und geröstetem Fladenbrot.",
+  "images": [
+    "media/recipes/ar-fattoush.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Salat",
+    "Sumach",
+    "Sommer"
+  ],
+  "totalMinutes": 33,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "romana",
+      "catalogId": "romana",
+      "name": "Römersalat",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "feldsalat",
+      "catalogId": "feldsalat",
+      "name": "Feldsalat",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze (frisch)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "sumach",
+      "catalogId": "sumach",
+      "name": "Sumach",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "granatapfelsirup",
+      "catalogId": "granatapfelsirup",
+      "name": "Granatapfelsirup",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "fladenbrot",
+      "name": "Fladenbrot",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "feta",
+      "catalogId": "feta-ziege",
+      "name": "Feta (Ziegenmilch)",
+      "mandatory": false,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 25,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "romana",
+        "feldsalat",
+        "gurke",
+        "tomaten",
+        "fruehlingszwiebel",
+        "minze",
+        "petersilie",
+        "sumach",
+        "granatapfelsirup",
+        "zitrone",
+        "olivenoel",
+        "fladenbrot",
+        "feta",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backofen",
+        "backblech",
+        "zitruspresse",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "brot-roesten",
+      "phaseId": "garen",
+      "title": "Fladenbrot rösten",
+      "instruction": "Fladenbrot in mundgerechte Stücke reißen und im Ofen bei 200 °C 8 Minuten goldbraun und knusprig rösten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "fladenbrot",
+          "form": "Fladenbrot"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat und Gemüse vorbereiten."
+    },
+    {
+      "id": "salat-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Salat und Gemüse vorbereiten",
+      "instruction": "Römersalat und Feldsalat waschen, trocken schleudern und zupfen. Gurke, Tomaten und Frühlingszwiebeln schneiden. Minze und Petersilie hacken. Feta zerbröseln.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "romana",
+          "form": "Römersalat"
+        },
+        {
+          "id": "feldsalat",
+          "form": "Feldsalat"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "feta",
+          "form": "Feta (Ziegenmilch)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Dressing anrühren."
+    },
+    {
+      "id": "dressing-mischen",
+      "phaseId": "fertig",
+      "title": "Dressing anrühren",
+      "instruction": "Zitrone auspressen, mit Olivenöl, Granatapfelsirup, Sumach, Salz und Pfeffer verrühren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "granatapfelsirup",
+          "form": "Granatapfelsirup"
+        },
+        {
+          "id": "sumach",
+          "form": "Sumach"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat anrichten."
+    },
+    {
+      "id": "salat-mischen",
+      "phaseId": "fertig",
+      "title": "Salat anrichten",
+      "instruction": "Gemüse, Kräuter und Fladenbrotstücke mit dem Dressing vermengen und mit Feta bestreuen. Sofort servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "romana",
+          "form": "Römersalat"
+        },
+        {
+          "id": "feldsalat",
+          "form": "Feldsalat"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "fladenbrot",
+          "form": "Fladenbrot"
+        },
+        {
+          "id": "feta",
+          "form": "Feta (Ziegenmilch)"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -2,20 +2,22 @@
 
 ## Purpose
 
-Deep Cuisine ships a broad, German-language recipe collection that spans eight regional cuisines plus a dedicated bread baking section, so the catalog offers everyday variety, clearly tagged categories and vegetarian-friendly alternatives.
+Deep Cuisine ships a broad, German-language recipe collection that spans twelve regional and classic cuisine categories plus a dedicated bread baking section, so the catalog offers everyday variety, clearly tagged categories and vegetarian-friendly alternatives.
 
 ## Goals
 
-- Provide at least 20 recipes for each requested cuisine category: German classics, Italian evergreens, French classics, Asian, Indian, British, Greek, and Baltic/Nordic.
+- Provide at least 20 recipes for each requested cuisine category: German classics, Italian evergreens, French classics, Asian, Indian, British, Greek, Baltic/Nordic, African, Arabic and Southeast Asian.
+- Provide 10 recipes for the world classics category.
 - Keep every cuisine category at roughly three quarters vegetarian recipes and one quarter fish or meat recipes.
 - Offer replacement alternatives for fish and meat whenever a dish can be prepared without them.
 - Dedicate a distinct section to bread baking with a Food Compiler base recipe and varied bread recipes.
 - Consider air fryer, multifunction kitchen machine with cooking function, steamer, sous-vide and plancha in equipment lists and optional step variants.
 - Keep all brand names out of recipe content and the equipment catalog.
+- Use ingredients that can be bought in Germany and expand pepper, lentil, salad and vegetable varieties with every entry used in at least one recipe.
 
 ## Scope
 
-In scope: recipe JSON content, category tags and category navigation, media illustrations, bread baking section, pizza dough preparation steps, replacement alternatives, Food Compiler seed options and presets, equipment catalog and variants.
+In scope: recipe JSON content, category tags and category navigation, media illustrations, bread baking section, pizza dough preparation steps, replacement alternatives, Food Compiler seed options and presets, equipment catalog and variants, expanded ingredient database for German-sourced varieties.
 
 Out of scope: photographs, external recipe feeds, user-generated recipes, and new cooking-flow behavior.
 
@@ -23,7 +25,7 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 
 ### Cuisine categories
 
-- Each of the eight cuisine categories contains at least 20 recipes.
+- Each of the eleven regional cuisine categories contains at least 20 recipes; `Weltklassiker` contains 10 recipes.
 - Every recipe carries its category as the first tag and its diet as the second tag.
 - About three quarters of recipes in each cuisine category are vegetarian; about one quarter contain fish or meat.
 - Fish and meat ingredients list plant-based replacement alternatives where the dish allows it.
@@ -50,7 +52,7 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 
 ## Success Criteria
 
-- Every requested cuisine category shows at least 20 recipes in the catalog filter.
+- Every requested cuisine category shows at least 20 recipes in the catalog filter; `Weltklassiker` shows 10 recipes.
 - Each cuisine category provides a vegetarian share of about 3/4 and a fish or meat share of about 1/4.
 - Selecting `Brot backen` shows the bread baking section with its compiler recipe.
 - All recipes and compiler recipes validate against the equipment catalog and reference existing images.
@@ -69,3 +71,11 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - Existing recipes add kitchen accessories from the equipment catalog only where the recipe content justifies their use: bowl for mixing tasks, garlic press for pressed garlic, spice mill for freshly ground spices or peppercorns, mortar for crushing, nutmeg grater for nutmeg, potato ricer for mashed potatoes, citrus press for citrus juice, and blender or stick blender for puréed dishes.
 - Unused accessories, redundant appliance duplicates and variant appliances without a matching step variant are omitted; equipment referenced in steps or preparation is declared on the recipe.
 - Recipe validation tests verify that every referenced catalog id exists in the seed database.
+
+### Additional cuisines and ingredient varieties
+
+- `Afrikanische Küche`, `Arabische Küche` and `Südostasiatische Küche` each provide at least 20 recipes with a vegetarian share of about three quarters and a fish or meat share of about one quarter.
+- `Weltklassiker` provides 10 international classic recipes with the same vegetarian and fish or meat balance.
+- Recipes use ingredients that can be purchased in Germany through supermarkets, Asian and African shops or well-stocked spice retailers.
+- The ingredient database expands pepper varieties (`Langer Pfeffer`, `Kubebenpfeffer`, `Paradieskörner`, `Aleppo-Pfeffer`), lentil varieties (`Rote Linsen`, `Grüne Linsen`, `Belugalinsen`, `Puy-Linsen`, `Gelbe Linsen`, `Braune Linsen`, `Schwarzaugenbohnen`, `Favabohnen`), salad and leaf vegetables (`Kopfsalat`, `Römersalat`, `Rucola`, `Feldsalat`, `Eisbergsalat`, `Endivie`, `Radicchio`) and further vegetables such as aubergine, broccoli, pak choi, okra, squashes and root vegetables.
+- Every ingredient in the seed database is referenced by at least one recipe ingredient or compiler option.

@@ -1,0 +1,361 @@
+{
+  "id": "ar-koefte-lamm",
+  "title": "Lamm-Koefte",
+  "description": "Gewürzte Lammhackbällchen in einer fruchtigen Tomatensauce mit Baharat und frischer Petersilie.",
+  "images": [
+    "media/recipes/ar-koefte-lamm.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Fleisch",
+    "Arabisch",
+    "Lamm",
+    "Hackfleisch",
+    "Tomatensauce"
+  ],
+  "totalMinutes": 51,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Lammhackfleisch",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Linsen-Hack (vegetarisch)",
+        "Sojahack"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "baharat",
+      "catalogId": "baharat",
+      "name": "Baharat",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 33
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 48,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "hackfleisch",
+        "zwiebel",
+        "knoblauch",
+        "petersilie",
+        "kreuzkuemmel",
+        "baharat",
+        "tomaten",
+        "passierte-tomaten",
+        "bruehe",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "masse-zubereiten",
+      "phaseId": "vorbereiten",
+      "title": "Koefte-Masse vorbereiten",
+      "instruction": "Eine Zwiebel und Knoblauch fein hacken, Petersilie grob hacken. Hackfleisch mit der Hälfte von Zwiebel, Knoblauch, Petersilie, Kreuzkümmel, 1 TL Baharat, Salz und Pfeffer verkneten und kleine Bällchen formen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Lammhackfleisch"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "baharat",
+          "form": "Baharat"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Koefte rundum anbraten."
+    },
+    {
+      "id": "bällchen-anbraten",
+      "phaseId": "garen",
+      "title": "Koefte rundum anbraten",
+      "instruction": "Olivenöl in einer Pfanne erhitzen und die Bällchen portionsweise rundum kräftig anbraten. Herausnehmen und beiseitestellen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "hackfleisch",
+          "form": "Lammhackfleisch"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tomatensauce kochen."
+    },
+    {
+      "id": "sauce-kochen",
+      "phaseId": "garen",
+      "title": "Tomatensauce kochen",
+      "instruction": "Restliche Zwiebel im Bratensatz 3 Minuten andünsten. Tomaten und passierte Tomaten zugeben, 5 Minuten einkochen lassen. Gemüsebrühe, restliches Baharat, Salz und Pfeffer einrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "baharat",
+          "form": "Baharat"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Koefte in der Sauce schmoren."
+    },
+    {
+      "id": "koefte-schmoren",
+      "phaseId": "garen",
+      "title": "Koefte in der Sauce schmoren",
+      "instruction": "Bällchen zurück in die Pfanne geben und zugedeckt 12 Minuten bei kleiner Hitze in der Sauce garen.",
+      "durationMinutes": 13,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "hackfleisch",
+          "form": "Lammhackfleisch"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mit Petersilie servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Petersilie servieren",
+      "instruction": "Mit Salz abschmecken, mit restlicher Petersilie bestreuen und heiß servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

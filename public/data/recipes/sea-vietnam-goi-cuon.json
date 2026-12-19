@@ -1,0 +1,402 @@
+{
+  "id": "sea-vietnam-goi-cuon",
+  "title": "Gỏi Cuốn",
+  "description": "Frische vietnamesische Sommerrollen mit Tofu, Glasnudeln, Kopfsalat und Kräutern, dazu Erdnuss-Sesam-Dip.",
+  "images": [
+    "media/recipes/sea-vietnam-goi-cuon.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "spring",
+    "summer"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Vietnamesisch",
+    "Sommerrollen",
+    "Tofu",
+    "Leicht"
+  ],
+  "totalMinutes": 43,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reispapier",
+      "name": "Reispapier",
+      "mandatory": true,
+      "amount": 12,
+      "unit": "Blätter"
+    },
+    {
+      "id": "glasnudeln",
+      "catalogId": "glasnudeln",
+      "name": "Glasnudeln",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "tofu",
+      "catalogId": "tofu",
+      "name": "Tofu (fest)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "kopfsalat",
+      "catalogId": "kopfsalat",
+      "name": "Kopfsalat",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Kopf"
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhre",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze (frisch)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "erdnuesse",
+      "catalogId": "erdnuesse",
+      "name": "Erdnüsse",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "sesam",
+      "catalogId": "sesam",
+      "name": "Sesamsamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 23
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 23,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "reispapier",
+        "glasnudeln",
+        "tofu",
+        "kopfsalat",
+        "gurke",
+        "moehren",
+        "minze",
+        "koriander",
+        "erdnuesse",
+        "sesam",
+        "sojasauce",
+        "limette",
+        "zucker",
+        "knoblauch",
+        "chili"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "pfanne",
+        "herd",
+        "zitruspresse",
+        "knoblauchpresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "glasnudeln-quellen",
+      "phaseId": "vorbereiten",
+      "title": "Glasnudeln quellen lassen",
+      "instruction": "Glasnudeln mit heißem Wasser überbrühen, 5 Minuten quellen lassen, abgießen und abkühlen lassen. Anschließend grob schneiden.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "glasnudeln",
+          "form": "Glasnudeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse und Tofu vorbereiten."
+    },
+    {
+      "id": "gemuese-und-tofu",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse und Tofu vorbereiten",
+      "instruction": "Tofu in feine Streifen schneiden. Salat in Streifen schneiden, Gurke und Möhre in Stifte schneiden. Kräuter zupfen. Erdnüsse hacken und Sesam kurz rösten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "kopfsalat",
+          "form": "Kopfsalat"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhre"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "sesam",
+          "form": "Sesamsamen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Erdnuss-Dip anrühren."
+    },
+    {
+      "id": "dip-anruehren",
+      "phaseId": "fertig",
+      "title": "Erdnuss-Dip anrühren",
+      "instruction": "Erdnüsse, Sesam, Sojasauce, Limettensaft, Zucker, gepressten Knoblauch und Chili zu einer dicklichen Sauce verrühren. Bei Bedarf etwas Wasser zugeben.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "zitruspresse",
+        "knoblauchpresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "erdnuesse",
+          "form": "Erdnüsse"
+        },
+        {
+          "id": "sesam",
+          "form": "Sesamsamen"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehe"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Sommerrollen wickeln."
+    },
+    {
+      "id": "rollen-wickeln",
+      "phaseId": "fertig",
+      "title": "Sommerrollen wickeln",
+      "instruction": "Reispapier kurz in warmes Wasser tauchen, auf ein Tuch legen, mit Kräutern, Salat, Glasnudeln, Tofu, Gurke und Möhre belegen und fest aufrollen. Mit dem Dip servieren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "reispapier",
+          "form": "Reispapier"
+        },
+        {
+          "id": "kopfsalat",
+          "form": "Kopfsalat"
+        },
+        {
+          "id": "glasnudeln",
+          "form": "Glasnudeln"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhre"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

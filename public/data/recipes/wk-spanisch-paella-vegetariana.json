@@ -1,0 +1,408 @@
+{
+  "id": "wk-spanisch-paella-vegetariana",
+  "title": "Paella Vegetariana",
+  "description": "Vegetarische spanische Reis- pfanne mit Safran, Paprika, grünen Bohnen, Erbsen und Kichererbsen.",
+  "images": [
+    "media/recipes/wk-spanisch-paella-vegetariana.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Spanisch",
+    "Reis",
+    "Safran",
+    "Vegetarisch"
+  ],
+  "totalMinutes": 48,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "catalogId": "reis-rundkorn",
+      "name": "Rundkornreis",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 900,
+      "unit": "ml"
+    },
+    {
+      "id": "safran",
+      "catalogId": "safran",
+      "name": "Safran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml"
+    },
+    {
+      "id": "erbsen",
+      "catalogId": "erbsen-tiefkuehl",
+      "name": "Tiefkühlerbsen",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "bohnen",
+      "catalogId": "bohnen-gruen",
+      "name": "Grüne Bohnen",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen (Konserve)",
+      "mandatory": true,
+      "amount": 240,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "schalotte",
+      "catalogId": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 42,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "reis",
+        "bruehe",
+        "safran",
+        "paprika",
+        "tomaten",
+        "passierte-tomaten",
+        "erbsen",
+        "bohnen",
+        "kichererbsen",
+        "knoblauch",
+        "schalotte",
+        "olivenoel",
+        "zitrone",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "pfanne",
+        "herd",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "safran-bruehe",
+      "phaseId": "vorbereiten",
+      "title": "Safranbrühe vorbereiten",
+      "instruction": "Safran in 2 EL warmer Gemüsebrühe einweichen. Paprika und Tomaten würfeln, Schalotten und Knoblauch fein hacken. Grüne Bohnen schneiden, Kichererbsen abspülen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "safran",
+          "form": "Safran"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "schalotte",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse anbraten."
+    },
+    {
+      "id": "gemuese-anbraten",
+      "phaseId": "garen",
+      "title": "Gemüse anbraten",
+      "instruction": "Olivenöl in einer großen Pfanne erhitzen. Schalotten und Knoblauch 3 Minuten andünsten. Paprika und Tomaten zugeben und 4 Minuten mitbraten. Passierte Tomaten einrühren und 2 Minuten einkochen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "schalotte",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Reis und Brühe zugeben."
+    },
+    {
+      "id": "reis-und-bruehe",
+      "phaseId": "garen",
+      "title": "Reis und Brühe zugeben",
+      "instruction": "Reis einrühren und 1 Minute anrösten. Safranbrühe, restliche Gemüsebrühe, Bohnen, Erbsen und Kichererbsen zugeben, salzen und pfeffern. Bei mittlerer Hitze 18 Minuten ohne Rühren garen, bis der Reis weich und die Flüssigkeit aufgenommen ist.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, nicht rühren",
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Rundkornreis"
+        },
+        {
+          "id": "safran",
+          "form": "Safran"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "erbsen",
+          "form": "Tiefkühlerbsen"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (Konserve)"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Ruhen lassen und servieren."
+    },
+    {
+      "id": "ruhen-lassen",
+      "phaseId": "fertig",
+      "title": "Ruhen lassen und servieren",
+      "instruction": "Pfanne vom Herd nehmen und 5 Minuten zugedeckt ruhen lassen. Mit Zitronenspalten und Petersilie servieren.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

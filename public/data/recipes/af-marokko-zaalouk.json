@@ -1,0 +1,322 @@
+{
+  "id": "af-marokko-zaalouk",
+  "title": "Zaalouk",
+  "description": "Marokkanischer Dip aus geschmorten Auberginen und Tomaten mit Kreuzkümmel, Knoblauch und Koriander.",
+  "images": [
+    "media/recipes/af-marokko-zaalouk.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Marokkanisch",
+    "Dip",
+    "Aubergine",
+    "Mezze"
+  ],
+  "totalMinutes": 44,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "catalogId": "aubergine",
+      "name": "Auberginen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "harissa",
+      "catalogId": "harissa",
+      "name": "Harissa",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "aubergine",
+        "tomaten",
+        "passierte-tomaten",
+        "knoblauch",
+        "zwiebel",
+        "kreuzkuemmel",
+        "paprika",
+        "koriander",
+        "harissa",
+        "olivenoel",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "auberginen-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Auberginen und Tomaten vorbereiten",
+      "instruction": "Auberginen in Würfel schneiden, salzen und 10 Minuten Wasser ziehen lassen. Tomaten hacken, Zwiebel und Knoblauch fein würfeln. Koriander hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine",
+          "form": "Auberginen"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Auberginen anbraten."
+    },
+    {
+      "id": "auberginen-braten",
+      "phaseId": "garen",
+      "title": "Auberginen anbraten",
+      "instruction": "Olivenöl im Topf erhitzen. Auberginen abtropfen lassen und 6 Minuten rundum goldbraun braten.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "aubergine",
+          "form": "Auberginen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tomaten und Gewürze schmoren."
+    },
+    {
+      "id": "zaalouk-schmoren",
+      "phaseId": "garen",
+      "title": "Tomaten und Gewürze schmoren",
+      "instruction": "Zwiebel und Knoblauch zugeben, 2 Minuten andünsten. Kreuzkümmel, Paprikapulver und Harissa zugeben, dann Tomaten und passierte Tomaten einrühren. 15 Minuten bei kleiner Hitze schmoren, bis alles weich ist.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprikapulver edelsüß"
+        },
+        {
+          "id": "harissa",
+          "form": "Harissa"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Grob zerdrücken und abschmecken."
+    },
+    {
+      "id": "zerdruecken",
+      "phaseId": "fertig",
+      "title": "Grob zerdrücken und abschmecken",
+      "instruction": "Auberginen mit dem Löffel grob zerdrücken, mit Salz abschmecken und Koriander unterheben. Lauwarm mit Fladenbrot servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "aubergine",
+          "form": "Auberginen"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

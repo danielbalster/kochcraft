@@ -46,4 +46,12 @@
 - Compiler option ingredients receive the same catalog references.
 - Equipment lists keep optional accessories only where the recipe content justifies them: `schuessel` for mixing, dough, dressing or marinade tasks, `knoblauchpresse` for pressed garlic, `gewuerzmuehle` for freshly ground pepper or peppercorns, `moerser` for crushing, `muskatreibe` for nutmeg, `zitruspresse` for citrus juice, `kartoffelpresse` for mashed potatoes, and one suitable blender or stick blender for puréed dishes.
 - Variant appliances (`kuechenmaschine`, `airfryer`, `dampfgarer`, `sousvide`, `plancha`) appear only when the recipe or a compiler option provides a matching step variant. Equipment ids referenced by steps or preparation tasks are declared on the recipe, including `mixer` for the dosa batter and measuring cups where liquid volumes are measured.
-- `tests/recipeContent.test.ts` checks that all referenced catalog ids exist in the ingredient seed database and that equipment referenced by steps and preparation is declared and covered by the recipe equipment set.
+- `tests/recipeContent.test.ts` checks that all referenced catalog ids exist in the ingredient seed database, that every seed ingredient is used by at least one recipe or compiler option, and that equipment referenced by steps and preparation is declared and covered by the recipe equipment set.
+
+## Additional Cuisines and Ingredients
+
+- `recipeCategories` in `src/lib/recipes.ts` adds `african`, `arabic`, `southeast-asian` and `world` entries with their German tags and descriptions.
+- `public/data/editor/ingredients.json` adds 70 entries across `Gewürze & Würzmittel`, `Hülsenfrüchte & Vorrat`, `Salat & Blattgemüse`, `Gemüse`, `Konserven & Vorrat`, `Getreide & Backzutaten` and `Kräuter`, including new pepper, lentil, salad and vegetable varieties with German usage notes.
+- `public/data/editor/version.json` advances the seed version so editor databases merge the new ingredient entries.
+- New recipes carry matching `catalogId` references, replacement alternatives for fish and meat ingredients and generated SVG illustrations under `public/media/recipes/`.
+- `tests/recipeContent.test.ts` requires 20 recipes for each regional category, 10 for `Weltklassiker`, the 3/4 vegetarian and 1/4 fish or meat balance, and verifies that every seed ingredient is referenced by at least one recipe.

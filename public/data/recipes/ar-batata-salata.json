@@ -1,0 +1,282 @@
+{
+  "id": "ar-batata-salata",
+  "title": "Batata Salata",
+  "description": "Warm-kalter Kartoffelsalat mit Frühkartoffeln, Frühlingzwiebeln, Minze, Petersilie und Zitronen-Olivenöl-Dressing.",
+  "images": [
+    "media/recipes/ar-batata-salata.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Salat",
+    "Kartoffeln",
+    "Leicht"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-frueh",
+      "name": "Frühkartoffeln",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "g"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze (frisch)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 6
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 6,
+      "durationMinutes": 24
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 30,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kartoffeln",
+        "fruehlingszwiebel",
+        "minze",
+        "petersilie",
+        "zitrone",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "sieb",
+        "zitruspresse",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "garen",
+      "title": "Kartoffeln garen",
+      "instruction": "Frühkartoffeln gründlich waschen, in Salzwasser 20 Minuten garen, abgießen und etwas abkühlen lassen. Anschließend in Scheiben schneiden.",
+      "durationMinutes": 24,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Frühkartoffeln"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kräuter und Frühlingszwiebeln vorbereiten."
+    },
+    {
+      "id": "kraeuter-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Kräuter und Frühlingszwiebeln vorbereiten",
+      "instruction": "Frühlingszwiebeln in feine Ringe schneiden. Minze und Petersilie hacken. Zitrone auspressen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat anrühren."
+    },
+    {
+      "id": "salat-mischen",
+      "phaseId": "fertig",
+      "title": "Salat anrühren",
+      "instruction": "Olivenöl, Zitronensaft, Salz und Pfeffer in einer Schüssel verrühren. Kartoffelscheiben, Frühlingszwiebeln und Kräuter zugeben und vorsichtig vermengen. Lauwarm servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Frühkartoffeln"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

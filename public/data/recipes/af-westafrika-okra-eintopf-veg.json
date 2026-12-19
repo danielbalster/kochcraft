@@ -1,0 +1,385 @@
+{
+  "id": "af-westafrika-okra-eintopf-veg",
+  "title": "Okra-Eintopf mit Mais und Yamswurzel",
+  "description": "Westafrikanischer Gemüseeintopf mit Okra, Maiskolben, Yamswurzel und Tomate. Deftig, sättigend und voller Textur.",
+  "images": [
+    "media/recipes/af-westafrika-okra-eintopf-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Westafrikanisch",
+    "Eintopf",
+    "Okra",
+    "Mais"
+  ],
+  "totalMinutes": 54,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "okra",
+      "catalogId": "okra",
+      "name": "Okra",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "mais",
+      "catalogId": "mais",
+      "name": "Maiskolben",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "yamswurzel",
+      "catalogId": "yamswurzel",
+      "name": "Yamswurzel",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-gelb",
+      "name": "Paprikapulver gelb",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "ml"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 18,
+      "durationMinutes": 32
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 50,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "okra",
+        "mais",
+        "yamswurzel",
+        "tomaten",
+        "passierte-tomaten",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "paprikapulver",
+        "chili",
+        "bruehe",
+        "oel",
+        "salz",
+        "pfeffer",
+        "koriander"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Okra abwischen und in Stücke schneiden. Maiskörner vom Kolben schneiden. Yamswurzel schälen und würfeln. Tomaten hacken, Zwiebel, Knoblauch, Ingwer und Chili fein hacken.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "okra",
+          "form": "Okra"
+        },
+        {
+          "id": "mais",
+          "form": "Maiskolben"
+        },
+        {
+          "id": "yamswurzel",
+          "form": "Yamswurzel"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromen andünsten."
+    },
+    {
+      "id": "aromen-anduensten",
+      "phaseId": "garen",
+      "title": "Aromen andünsten",
+      "instruction": "Öl im Topf erhitzen. Zwiebel, Knoblauch, Ingwer und Chili 3 Minuten andünsten. Paprikapulver zugeben und 1 Minute mitrösten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "Paprikapulver gelb"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse schmoren."
+    },
+    {
+      "id": "eintopf-koecheln",
+      "phaseId": "garen",
+      "title": "Gemüse schmoren",
+      "instruction": "Tomaten und passierte Tomaten zugeben, 5 Minuten einkochen. Yamswurzel, Okra, Mais und Gemüsebrühe zugeben, aufkochen und 20 Minuten bei kleiner Hitze köcheln lassen, bis alles weich ist.",
+      "durationMinutes": 27,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "yamswurzel",
+          "form": "Yamswurzel"
+        },
+        {
+          "id": "okra",
+          "form": "Okra"
+        },
+        {
+          "id": "mais",
+          "form": "Maiskolben"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz und Pfeffer abschmecken und nach Wunsch mit Koriander bestreuen. Heiß servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

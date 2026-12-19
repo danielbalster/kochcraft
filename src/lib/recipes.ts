@@ -109,6 +109,30 @@ export const recipeCategories: RecipeCategory[] = [
     description: 'Lettland, Finnland, Russland, Schweden, Dänemark und Norwegen.',
   },
   {
+    id: 'african',
+    label: 'Afrikanische Küche',
+    tag: 'Afrikanische Küche',
+    description: 'Nord-, west-, ost- und südafrikanische Klassiker von Misir Wot bis Bobotie.',
+  },
+  {
+    id: 'arabic',
+    label: 'Arabische Küche',
+    tag: 'Arabische Küche',
+    description: 'Mezze, Reisgerichte und Schmorgerichte aus der Levante, Ägypten und den Golfstaaten.',
+  },
+  {
+    id: 'southeast-asian',
+    label: 'Südostasiatische Küche',
+    tag: 'Südostasiatische Küche',
+    description: 'Vietnam, Thailand, Malaysia, Indonesien, Philippinen, Myanmar, Kambodscha und Singapur.',
+  },
+  {
+    id: 'world',
+    label: 'Weltklassiker',
+    tag: 'Weltklassiker',
+    description: 'Internationale Klassiker von Mac and Cheese bis Baklava.',
+  },
+  {
     id: 'bread',
     label: 'Brot backen',
     tag: 'Brot backen',

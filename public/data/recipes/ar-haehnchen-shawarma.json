@@ -1,0 +1,426 @@
+{
+  "id": "ar-haehnchen-shawarma",
+  "title": "Hähnchen-Shawarma",
+  "description": "Mariniertes Hähnchen mit Baharat, Piment und Knoblauch, serviert mit Joghurt-Knoblauch-Sauce und knackigem Salat.",
+  "images": [
+    "media/recipes/ar-haehnchen-shawarma.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Fleisch",
+    "Arabisch",
+    "Hähnchen",
+    "Grill",
+    "Joghurt"
+  ],
+  "totalMinutes": 91,
+  "leadTimeMinutes": 60,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenbrustfilet",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Tofu",
+        "Blumenkohl"
+      ]
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "baharat",
+      "catalogId": "baharat",
+      "name": "Baharat",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment (Nelkenpfeffer)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "TL"
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "eisbergsalat",
+      "catalogId": "eisbergsalat",
+      "name": "Eisbergsalat",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Kopf"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 70
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 70,
+      "durationMinutes": 11
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 81,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "haehnchen",
+        "joghurt",
+        "knoblauch",
+        "zitrone",
+        "baharat",
+        "piment",
+        "paprika",
+        "kreuzkuemmel",
+        "zimt",
+        "essig",
+        "olivenoel",
+        "eisbergsalat",
+        "tomaten",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "knoblauchpresse",
+        "zitruspresse",
+        "schuessel",
+        "pfanne",
+        "herd"
+      ]
+    },
+    {
+      "id": "vorab-vorbereiten",
+      "title": "Hähnchen marinieren",
+      "description": "Hähnchenstreifen mindestens 60 Minuten, besser über Nacht, in der Marinade im Kühlschrank ziehen lassen.",
+      "durationMinutes": 60,
+      "ingredientIds": [
+        "haehnchen"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "marinade-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Marinade anrühren",
+      "instruction": "Knoblauch pressen, Zitrone auspressen. Olivenöl, Baharat, Piment, Paprikapulver, Kreuzkümmel, Zimt, Essig, Zitronensaft, Salz und Pfeffer verrühren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "knoblauchpresse",
+        "zitruspresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "baharat",
+          "form": "Baharat"
+        },
+        {
+          "id": "piment",
+          "form": "Piment (Nelkenpfeffer)"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprikapulver edelsüß"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        },
+        {
+          "id": "essig",
+          "form": "Essig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hähnchen marinieren."
+    },
+    {
+      "id": "haehnchen-marinieren",
+      "phaseId": "vorbereiten",
+      "title": "Hähnchen marinieren",
+      "instruction": "Hähnchenbrust in schmale Streifen schneiden und mindestens 60 Minuten in der Marinade ziehen lassen.",
+      "durationMinutes": 62,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "equipmentState": "Kühlschrank",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrustfilet"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hähnchen kross braten."
+    },
+    {
+      "id": "haehnchen-braten",
+      "phaseId": "garen",
+      "title": "Hähnchen kross braten",
+      "instruction": "Mariniertes Hähnchen in einer heißen Pfanne 8–10 Minuten rundum kräftig braten, bis es durchgegart und stellenweise gebräunt ist.",
+      "durationMinutes": 11,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrustfilet"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Joghurt-Knoblauch-Sauce anrühren."
+    },
+    {
+      "id": "sauce-anruehren",
+      "phaseId": "fertig",
+      "title": "Joghurt-Knoblauch-Sauce anrühren",
+      "instruction": "Joghurt mit gepresstem Knoblauch, Salz und etwas Zitronensaft verrühren. Eisbergsalat in Streifen und Tomaten in Würfel schneiden.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "knoblauchpresse",
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "joghurt",
+          "form": "Joghurt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "eisbergsalat",
+          "form": "Eisbergsalat"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Shawarma servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Shawarma servieren",
+      "instruction": "Hähnchen mit Salat, Tomaten und Joghurtsauce anrichten und nach Wunsch in Fladenbrot wickeln.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenbrustfilet"
+        },
+        {
+          "id": "eisbergsalat",
+          "form": "Eisbergsalat"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "joghurt",
+          "form": "Joghurt"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

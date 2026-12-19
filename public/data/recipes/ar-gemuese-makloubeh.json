@@ -1,0 +1,452 @@
+{
+  "id": "ar-gemuese-makloubeh",
+  "title": "Gemüse-Makloubeh",
+  "description": "Würziges Reisgericht mit Blumenkohl, Aubergine, Kartoffeln und Wildreis, gestürzt und mit Gemüsebrühe aromatisiert.",
+  "images": [
+    "media/recipes/ar-gemuese-makloubeh.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Reis",
+    "Ofengemüse",
+    "Blumenkohl"
+  ],
+  "totalMinutes": 86,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "catalogId": "reis-basmati",
+      "name": "Basmatireis",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "wildreis",
+      "catalogId": "reis-wild",
+      "name": "Wildreis",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "blumenkohl",
+      "catalogId": "blumenkohl",
+      "name": "Blumenkohl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Kopf"
+    },
+    {
+      "id": "aubergine",
+      "catalogId": "aubergine",
+      "name": "Aubergine",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "baharat",
+      "catalogId": "baharat",
+      "name": "Baharat",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 750,
+      "unit": "ml"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 18,
+      "durationMinutes": 63
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 81,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "reis",
+        "wildreis",
+        "blumenkohl",
+        "aubergine",
+        "kartoffeln",
+        "moehren",
+        "zwiebel",
+        "knoblauch",
+        "baharat",
+        "kreuzkuemmel",
+        "kurkuma",
+        "bruehe",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "herd",
+        "backblech",
+        "backofen"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Blumenkohl in Röschen teilen. Aubergine und Kartoffeln würfeln, Möhren in Scheiben schneiden. Zwiebeln und Knoblauch fein hacken. Reis und Wildreis abspülen.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "blumenkohl",
+          "form": "Blumenkohl"
+        },
+        {
+          "id": "aubergine",
+          "form": "Aubergine"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhren"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "reis",
+          "form": "Basmatireis"
+        },
+        {
+          "id": "wildreis",
+          "form": "Wildreis"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gemüse anbraten."
+    },
+    {
+      "id": "gemuese-braten",
+      "phaseId": "garen",
+      "title": "Gemüse anbraten",
+      "instruction": "2 EL Olivenöl im Topf erhitzen. Blumenkohl, Aubergine, Kartoffeln und Möhren portionsweise goldbraun anbraten und herausnehmen. Zwiebel und Knoblauch im Bratensatz 2 Minuten andünsten. Baharat, Kreuzkümmel und Kurkuma zugeben und 1 Minute mitrösten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "blumenkohl",
+          "form": "Blumenkohl"
+        },
+        {
+          "id": "aubergine",
+          "form": "Aubergine"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhren"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "baharat",
+          "form": "Baharat"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Reis und Gemüse schichten."
+    },
+    {
+      "id": "reis-schichten",
+      "phaseId": "garen",
+      "title": "Reis und Gemüse schichten",
+      "instruction": "Ofen auf 180 °C vorheizen. Gemüse in eine Auflaufform schichten, Reis und Wildreis darüber verteilen. Gemüsebrühe mit Salz und Pfeffer verquirlen und vorsichtig angießen. Restliches Olivenöl darüberträufeln.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "blumenkohl",
+          "form": "Blumenkohl"
+        },
+        {
+          "id": "aubergine",
+          "form": "Aubergine"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhren"
+        },
+        {
+          "id": "reis",
+          "form": "Basmatireis"
+        },
+        {
+          "id": "wildreis",
+          "form": "Wildreis"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Makloubeh backen."
+    },
+    {
+      "id": "makloubeh-backen",
+      "phaseId": "garen",
+      "title": "Makloubeh backen",
+      "instruction": "Die Form abdecken und im Backofen 35 Minuten garen, bis der Reis weich ist. 5 Minuten ruhen lassen.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Basmatireis"
+        },
+        {
+          "id": "wildreis",
+          "form": "Wildreis"
+        },
+        {
+          "id": "blumenkohl",
+          "form": "Blumenkohl"
+        },
+        {
+          "id": "aubergine",
+          "form": "Aubergine"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Kartoffeln"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhren"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Stürzen und servieren."
+    },
+    {
+      "id": "stuerzen",
+      "phaseId": "fertig",
+      "title": "Stürzen und servieren",
+      "instruction": "Makloubeh vorsichtig auf eine Platte stürzen und heiß servieren.",
+      "durationMinutes": 5,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

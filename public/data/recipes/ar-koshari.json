@@ -1,0 +1,359 @@
+{
+  "id": "ar-koshari",
+  "title": "Koshari",
+  "description": "Ägyptischer Straßenklassiker aus Linsen, Reis und Nudeln mit würziger Tomatensauce und knusprigen Röstzwiebeln.",
+  "images": [
+    "media/recipes/ar-koshari.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Ägyptisch",
+    "Linsen",
+    "Reis",
+    "Nudeln"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "catalogId": "linse-puy",
+      "name": "Puy-Linsen",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis",
+      "name": "Reis",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "nudeln",
+      "catalogId": "pasta",
+      "name": "Kleine Nudeln",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 14
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 14,
+      "durationMinutes": 37
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 51,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "linsen",
+        "reis",
+        "nudeln",
+        "zwiebel",
+        "knoblauch",
+        "tomaten",
+        "passierte-tomaten",
+        "essig",
+        "kreuzkuemmel",
+        "koriander",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "topf",
+        "sieb"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zwiebeln-roesten",
+      "phaseId": "vorbereiten",
+      "title": "Röstzwiebeln vorbereiten",
+      "instruction": "Zwiebeln in dünne Ringe schneiden. Die Hälfte in 4 EL Olivenöl bei mittlerer Hitze 12 Minuten goldbraun und knusprig rösten, abtropfen lassen. Restliche Zwiebel fein würfeln.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Linsen, Reis und Nudeln garen."
+    },
+    {
+      "id": "linsen-reis-kochen",
+      "phaseId": "garen",
+      "title": "Linsen, Reis und Nudeln garen",
+      "instruction": "Linsen und Reis getrennt in Salzwasser garen, bis sie weich sind. Nudeln nach Packungsangabe bissfest kochen. Alles abgießen und warm halten.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Puy-Linsen"
+        },
+        {
+          "id": "reis",
+          "form": "Reis"
+        },
+        {
+          "id": "nudeln",
+          "form": "Kleine Nudeln"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tomatensauce kochen."
+    },
+    {
+      "id": "sosse-kochen",
+      "phaseId": "garen",
+      "title": "Tomatensauce kochen",
+      "instruction": "Fein gewürfelte Zwiebel und Knoblauch im restlichen Olivenöl 3 Minuten andünsten. Tomaten und passierte Tomaten zugeben, 10 Minuten einkochen lassen. Mit Kreuzkümmel, Essig, Salz und Pfeffer abschmecken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "essig",
+          "form": "Essig"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Koshari anrichten."
+    },
+    {
+      "id": "schichten",
+      "phaseId": "fertig",
+      "title": "Koshari anrichten",
+      "instruction": "Linsen, Reis und Nudeln auf Teller schichten, Tomatensauce darübergeben und mit knusprigen Röstzwiebeln und Koriander bestreuen.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Puy-Linsen"
+        },
+        {
+          "id": "reis",
+          "form": "Reis"
+        },
+        {
+          "id": "nudeln",
+          "form": "Kleine Nudeln"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebeln"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

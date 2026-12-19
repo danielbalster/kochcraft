@@ -1,0 +1,667 @@
+{
+  "id": "wk-amerikanisch-veggie-burger",
+  "title": "Veggie-Burger mit Pilz-Patty",
+  "description": "Saftiges Pilz-Patty aus Waldpilzen, Haferflocken und Buchweizen mit Kräuter-Aioli und eingelegten Zwiebeln im Burgerbrötchen.",
+  "images": [
+    "media/recipes/wk-amerikanisch-veggie-burger.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Amerikanisch",
+    "Burger",
+    "Pilze",
+    "Vegetarisch"
+  ],
+  "totalMinutes": 70,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "broetchen",
+      "name": "Burgerbrötchen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "champignons",
+      "catalogId": "champignon-braun",
+      "name": "Braune Champignons",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "steinpilz",
+      "catalogId": "steinpilz",
+      "name": "Steinpilz (frisch)",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "pfifferling",
+      "catalogId": "pfifferling",
+      "name": "Pfifferlinge",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g"
+    },
+    {
+      "id": "steinpilz-getrocknet",
+      "catalogId": "steinpilz-getrocknet",
+      "name": "Steinpilze (getrocknet)",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "morchel",
+      "catalogId": "morchel",
+      "name": "Morcheln",
+      "mandatory": false,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "portobello",
+      "catalogId": "portobello",
+      "name": "Portobello",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "haferflocken",
+      "catalogId": "haferflocken",
+      "name": "Haferflocken",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "buchweizen",
+      "catalogId": "buchweizen",
+      "name": "Buchweizen",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "kartoffel",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel-rot",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ei",
+      "catalogId": "eier",
+      "name": "Ei",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenschrot mit Wasser"
+      ]
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "wacholder",
+      "catalogId": "wacholderbeeren",
+      "name": "Wacholderbeeren",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "franz-knoblauch",
+      "catalogId": "knoblauch-franzoesisch",
+      "name": "Französischer Knoblauch",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "schwarzer-knoblauch",
+      "catalogId": "knoblauch-fermentiert",
+      "name": "Fermentierter Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "baerlauch",
+      "catalogId": "baerlauch",
+      "name": "Bärlauch",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "estragon",
+      "catalogId": "estragon",
+      "name": "Estragon",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zweige"
+    },
+    {
+      "id": "liebstoeckel",
+      "catalogId": "liebstoeckel",
+      "name": "Liebstöckel",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Blätter"
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "moerser",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 52
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 52,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 64,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "broetchen",
+        "champignons",
+        "steinpilz",
+        "pfifferling",
+        "steinpilz-getrocknet",
+        "morchel",
+        "portobello",
+        "haferflocken",
+        "buchweizen",
+        "kartoffel",
+        "zwiebel",
+        "zwiebel-rot",
+        "knoblauch",
+        "ei",
+        "senf",
+        "paprika",
+        "tomate",
+        "gurke",
+        "essig",
+        "zucker",
+        "wacholder",
+        "franz-knoblauch",
+        "schwarzer-knoblauch",
+        "baerlauch",
+        "estragon",
+        "liebstoeckel",
+        "mayonnaise",
+        "joghurt",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "schaeler",
+        "pfanne",
+        "schuessel",
+        "moerser",
+        "knoblauchpresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pilze-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Pilze und Kartoffeln vorbereiten",
+      "instruction": "Champignons, Steinpilze, Pfifferlinge und Morcheln putzen und fein hacken. Getrocknete Steinpilze in warmem Wasser einweichen und hacken. Kartoffeln schälen, weich kochen und zerdrücken. Zwiebel, Knoblauch und rote Zwiebel fein schneiden.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "champignons",
+          "form": "Braune Champignons"
+        },
+        {
+          "id": "steinpilz",
+          "form": "Steinpilz (frisch)"
+        },
+        {
+          "id": "pfifferling",
+          "form": "Pfifferlinge"
+        },
+        {
+          "id": "morchel",
+          "form": "Morcheln"
+        },
+        {
+          "id": "steinpilz-getrocknet",
+          "form": "Steinpilze (getrocknet)"
+        },
+        {
+          "id": "kartoffel",
+          "form": "Mehligkochende Kartoffeln"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "zwiebel-rot",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Patty-Masse formen."
+    },
+    {
+      "id": "patty-masse",
+      "phaseId": "vorbereiten",
+      "title": "Patty-Masse formen",
+      "instruction": "Pilze in einer Pfanne ohne Öl 6 Minuten trocken braten, bis die Feuchtigkeit verdampft ist. Mit Pfeffer, Paprikapulver und Salz würzen. Mit zerdrückter Kartoffel, Haferflocken, grob gemahlenem Buchweizen, Senf, Zwiebel, Knoblauch und Ei verkneten und 4 Patties formen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schuessel",
+        "moerser"
+      ],
+      "ingredients": [
+        {
+          "id": "champignons",
+          "form": "Braune Champignons"
+        },
+        {
+          "id": "steinpilz",
+          "form": "Steinpilz (frisch)"
+        },
+        {
+          "id": "pfifferling",
+          "form": "Pfifferlinge"
+        },
+        {
+          "id": "morchel",
+          "form": "Morcheln"
+        },
+        {
+          "id": "steinpilz-getrocknet",
+          "form": "Steinpilze (getrocknet)"
+        },
+        {
+          "id": "kartoffel",
+          "form": "Mehligkochende Kartoffeln"
+        },
+        {
+          "id": "haferflocken",
+          "form": "Haferflocken"
+        },
+        {
+          "id": "buchweizen",
+          "form": "Buchweizen"
+        },
+        {
+          "id": "senf",
+          "form": "Senf"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ei",
+          "form": "Ei"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprikapulver geräuchert"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Zwiebel-Pickles und Kräuter-Aioli anrühren."
+    },
+    {
+      "id": "pickles-und-aioli",
+      "phaseId": "vorbereiten",
+      "title": "Zwiebel-Pickles und Kräuter-Aioli anrühren",
+      "instruction": "Rote Zwiebel in feine Ringe schneiden. Mit Essig, Zucker, Wacholderbeeren und einer Prise Salz mischen und 10 Minuten ziehen lassen. Mayonnaise mit Joghurt, gepresstem französischem Knoblauch, zerquetschtem fermentiertem Knoblauch, fein geschnittenem Bärlauch, Estragon und Liebstöckel verrühren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "knoblauchpresse"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel-rot",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "essig",
+          "form": "Essig"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        },
+        {
+          "id": "wacholder",
+          "form": "Wacholderbeeren"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "mayonnaise",
+          "form": "Mayonnaise"
+        },
+        {
+          "id": "joghurt",
+          "form": "Joghurt"
+        },
+        {
+          "id": "franz-knoblauch",
+          "form": "Französischer Knoblauch"
+        },
+        {
+          "id": "schwarzer-knoblauch",
+          "form": "Fermentierter Knoblauch"
+        },
+        {
+          "id": "baerlauch",
+          "form": "Bärlauch"
+        },
+        {
+          "id": "estragon",
+          "form": "Estragon"
+        },
+        {
+          "id": "liebstoeckel",
+          "form": "Liebstöckel"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Patties kross braten."
+    },
+    {
+      "id": "patties-braten",
+      "phaseId": "garen",
+      "title": "Patties kross braten",
+      "instruction": "Öl in einer Pfanne erhitzen und die Patties bei mittlerer Hitze 4–5 Minuten pro Seite goldbraun braten. Portobello falls verwendet parallel 3 Minuten pro Seite braten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "portobello",
+          "form": "Portobello"
+        },
+        {
+          "id": "champignons",
+          "form": "Braune Champignons"
+        },
+        {
+          "id": "steinpilz",
+          "form": "Steinpilz (frisch)"
+        },
+        {
+          "id": "pfifferling",
+          "form": "Pfifferlinge"
+        },
+        {
+          "id": "morchel",
+          "form": "Morcheln"
+        },
+        {
+          "id": "steinpilz-getrocknet",
+          "form": "Steinpilze (getrocknet)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Burger belegen."
+    },
+    {
+      "id": "burger-bauen",
+      "phaseId": "fertig",
+      "title": "Burger belegen",
+      "instruction": "Brötchen halbieren und kurz toasten. Mit Aioli bestreichen, Tomaten- und Gurkenscheiben, Patty und eingelegte Zwiebeln schichten und den Burger schließen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "broetchen",
+          "form": "Burgerbrötchen"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "id": "ar-foul-mudammas",
+  "title": "Foul Mudammas",
+  "description": "Wärmender Favabohnen-Brei mit Knoblauch, Zitrone, Kreuzkümmel und Olivenöl. Herzhaftes Frühstück oder Mezze-Gericht.",
+  "images": [
+    "media/recipes/ar-foul-mudammas.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Favabohnen",
+    "Frühstück",
+    "Mezze"
+  ],
+  "totalMinutes": 19,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "favabohnen",
+      "catalogId": "favabohne",
+      "name": "Favabohnen (Konserve)",
+      "mandatory": true,
+      "amount": 480,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomate",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 10,
+      "durationMinutes": 9
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "favabohnen",
+        "knoblauch",
+        "zitrone",
+        "kreuzkuemmel",
+        "olivenoel",
+        "petersilie",
+        "tomaten",
+        "chili",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "topf",
+        "herd",
+        "knoblauchpresse",
+        "zitruspresse",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "bohnen-erwaermen",
+      "phaseId": "vorbereiten",
+      "title": "Favabohnen vorbereiten",
+      "instruction": "Favabohnen abgießen und abspülen. Mit 150 ml Wasser in einem Topf 8 Minuten sanft erwärmen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "sieb",
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "favabohnen",
+          "form": "Favabohnen (Konserve)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Bohnen würzen und zerdrücken."
+    },
+    {
+      "id": "bohnen-zerdruecken",
+      "phaseId": "fertig",
+      "title": "Bohnen würzen und zerdrücken",
+      "instruction": "Knoblauch pressen, Zitrone auspressen. Knoblauch, Zitronensaft, Kreuzkümmel, Salz und Pfeffer zu den Bohnen geben und mit einer Gabel grob zerdrücken. Nach Bedarf etwas Wasser für die gewünschte Konsistenz einrühren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "knoblauchpresse",
+        "zitruspresse",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "favabohnen",
+          "form": "Favabohnen (Konserve)"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten",
+      "instruction": "Foul in Schalen füllen, mit Olivenöl beträufeln und mit Petersilie, Tomate und Chili bestreuen. Mit Fladenbrot servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomate"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

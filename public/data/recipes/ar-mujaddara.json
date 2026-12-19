@@ -1,0 +1,301 @@
+{
+  "id": "ar-mujaddara",
+  "title": "Mujaddara",
+  "description": "Herzhaftes Linsengericht mit Reis, gerösteten Zwiebeln und Baharat. Einfach, sättigend und voller Aroma.",
+  "images": [
+    "media/recipes/ar-mujaddara.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Linsen",
+    "Reis",
+    "Hauptgericht"
+  ],
+  "totalMinutes": 52,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "catalogId": "linse-braun",
+      "name": "Braune Linsen",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis-basmati",
+      "name": "Basmatireis",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebeln",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "baharat",
+      "catalogId": "baharat",
+      "name": "Baharat",
+      "mandatory": true,
+      "amount": 1.5,
+      "unit": "TL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 14
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 14,
+      "durationMinutes": 34
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 48,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "linsen",
+        "reis",
+        "zwiebel",
+        "knoblauch",
+        "baharat",
+        "kreuzkuemmel",
+        "olivenoel",
+        "bruehe",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "sieb",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zwiebeln-roestzwiebeln",
+      "phaseId": "vorbereiten",
+      "title": "Zwiebeln rösten",
+      "instruction": "Zwiebeln in dünne Ringe schneiden. Olivenöl in einer Pfanne erhitzen und die Zwiebeln bei mittlerer Hitze 12 Minuten goldbraun und knusprig rösten, dabei regelmäßig wenden. Auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Linsen vorkochen."
+    },
+    {
+      "id": "linsen-garen",
+      "phaseId": "garen",
+      "title": "Linsen vorkochen",
+      "instruction": "Linsen abspülen und mit der Gemüsebrühe in einem Topf 15 Minuten köcheln lassen, bis sie fast weich sind.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "sieb",
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Braune Linsen"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Reis zugeben und quellen lassen."
+    },
+    {
+      "id": "reis-zuoo",
+      "phaseId": "garen",
+      "title": "Reis zugeben und quellen lassen",
+      "instruction": "Reis, Knoblauch, Baharat, Kreuzkümmel, Salz und Pfeffer zu den Linsen geben. Zugedeckt bei kleiner Hitze 15 Minuten quellen lassen, bis Linsen und Reis weich sind. Bei Bedarf etwas Wasser ergänzen.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Basmatireis"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "baharat",
+          "form": "Baharat"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mit Röstzwiebeln servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Röstzwiebeln servieren",
+      "instruction": "Mujaddara mit einer Gabel auflockern, auf Teller geben und großzügig mit den Röstzwiebeln bestreuen.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebeln"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

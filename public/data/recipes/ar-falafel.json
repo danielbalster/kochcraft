@@ -1,0 +1,343 @@
+{
+  "id": "ar-falafel",
+  "title": "Falafel",
+  "description": "Knusprige Kichererbsenbällchen mit Petersilie, Koriander und Kreuzkümmel. Außen kross, innen grün und aromatisch.",
+  "images": [
+    "media/recipes/ar-falafel.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Kichererbsen",
+    "Fingerfood",
+    "Mezze"
+  ],
+  "totalMinutes": 43,
+  "leadTimeMinutes": 480,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Kichererbsen (getrocknet)",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Bund"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "koriandersamen",
+      "catalogId": "koriandersamen",
+      "name": "Koriandersamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl zum Braten",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 25,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kichererbsen",
+        "zwiebel",
+        "knoblauch",
+        "petersilie",
+        "koriander",
+        "kreuzkuemmel",
+        "koriandersamen",
+        "backpulver",
+        "mehl",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "schuessel",
+        "mixer",
+        "topf",
+        "herd",
+        "schoepfer"
+      ]
+    },
+    {
+      "id": "vorab-vorbereiten",
+      "title": "Kichererbsen über Nacht einweichen",
+      "description": "Kichererbsen über Nacht in reichlich kaltem Wasser einweichen und abgießen.",
+      "durationMinutes": 480,
+      "ingredientIds": [
+        "kichererbsen"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kichererbsen-einweichen",
+      "phaseId": "vorbereiten",
+      "title": "Kichererbsen einweichen",
+      "instruction": "Kichererbsen über Nacht in reichlich Wasser einweichen, abgießen und trocken tupfen. Nicht vorkochen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "sieb",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (getrocknet)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Falafelmasse herstellen."
+    },
+    {
+      "id": "masse-mahlen",
+      "phaseId": "vorbereiten",
+      "title": "Falafelmasse herstellen",
+      "instruction": "Kichererbsen mit Zwiebel, Knoblauch, Petersilie und Koriander im Mixer grob fein mahlen. Kreuzkümmel, gemahlenen Koriander, Backpulver, Mehl, Salz und Pfeffer unterkneten und die Masse 30 Minuten kühlen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "mixer",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kichererbsen",
+          "form": "Kichererbsen (getrocknet)"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "koriandersamen",
+          "form": "Koriandersamen"
+        },
+        {
+          "id": "backpulver",
+          "form": "Backpulver"
+        },
+        {
+          "id": "mehl",
+          "form": "Weizenmehl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Falafel frittieren."
+    },
+    {
+      "id": "falafel-frittieren",
+      "phaseId": "garen",
+      "title": "Falafel frittieren",
+      "instruction": "Öl in einem Topf auf 170 °C erhitzen. Aus der Masse walnussgroße Bällchen formen und in Portionen 3–4 Minuten goldbraun frittieren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "170 °C",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl zum Braten"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abtropfen und servieren."
+    },
+    {
+      "id": "abtropfen",
+      "phaseId": "fertig",
+      "title": "Abtropfen und servieren",
+      "instruction": "Falafel mit der Schaumkelle herausnehmen, auf Küchenpapier abtropfen lassen und warm servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schoepfer"
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

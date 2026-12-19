@@ -1,0 +1,318 @@
+{
+  "id": "ar-batata-harra",
+  "title": "Batata Harra",
+  "description": "Knusprige Kartoffelwürfel mit Knoblauch, Chili, Aleppo-Pfeffer, Koriander und Rosmarin.",
+  "images": [
+    "media/recipes/ar-batata-harra.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Kartoffeln",
+    "Scharf",
+    "Beilage"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "aleppo",
+      "catalogId": "pfeffer-aleppo",
+      "name": "Aleppo-Pfeffer (Pul Biber)",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "rosmarin",
+      "catalogId": "rosmarin-gerebelt",
+      "name": "Rosmarin (gerebelt)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 17
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 32,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kartoffeln",
+        "knoblauch",
+        "chili",
+        "aleppo",
+        "rosmarin",
+        "koriander",
+        "olivenoel",
+        "zitrone",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "sieb",
+        "pfanne",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-wuerfeln",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln vorbereiten",
+      "instruction": "Kartoffeln schälen und in 2 cm große Würfel schneiden. In Salzwasser 5 Minuten blanchieren, abgießen und abtropfen lassen. Knoblauch, Chili und Koriander fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "Festkochende Kartoffeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Kartoffeln kross braten."
+    },
+    {
+      "id": "kartoffeln-braten",
+      "phaseId": "garen",
+      "title": "Kartoffeln kross braten",
+      "instruction": "Olivenöl in einer Pfanne erhitzen. Kartoffelwürfel bei mittlerer bis hoher Hitze 12 Minuten rundum goldbraun braten.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "Festkochende Kartoffeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Knoblauch und Gewürze zugeben."
+    },
+    {
+      "id": "gewuerze-zugeben",
+      "phaseId": "garen",
+      "title": "Knoblauch und Gewürze zugeben",
+      "instruction": "Knoblauch, Chili, Aleppo-Pfeffer und Rosmarin zu den Kartoffeln geben und 2 Minuten unter Rühren mitbraten.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "aleppo",
+          "form": "Aleppo-Pfeffer (Pul Biber)"
+        },
+        {
+          "id": "rosmarin",
+          "form": "Rosmarin (gerebelt)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Mit Koriander und Zitrone servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Mit Koriander und Zitrone servieren",
+      "instruction": "Mit Salz abschmecken, Zitrone darüber auspressen und Koriander unterheben. Sofort servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "id": "af-westafrika-jollof-reis-veg",
+  "title": "Vegetarischer Jollof-Reis",
+  "description": "Westafrikanischer Tomatenreis mit Paprika, Ingwer und kräftigen Gewürzen. Der Reis zieht in der würzigen Tomatenbrühe voll Aroma.",
+  "images": [
+    "media/recipes/af-westafrika-jollof-reis-veg.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Westafrikanisch",
+    "Reis",
+    "Tomate",
+    "Eintopf"
+  ],
+  "totalMinutes": 57,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reis",
+      "catalogId": "reis",
+      "name": "Langkornreis",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver rosenscharf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "cayennepfeffer",
+      "catalogId": "cayennepfeffer",
+      "name": "Cayennepfeffer",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 450,
+      "unit": "ml"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 39
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 51,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "reis",
+        "tomaten",
+        "passierte-tomaten",
+        "paprika",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "paprikapulver",
+        "cayennepfeffer",
+        "kreuzkuemmel",
+        "bruehe",
+        "oel",
+        "salz",
+        "pfeffer",
+        "koriander"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "stabmixer",
+        "schuessel",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Tomaten, Paprika, Zwiebel, Knoblauch und Ingwer grob schneiden. Reis in einem Sieb waschen und abtropfen lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "reis",
+          "form": "Langkornreis"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tomatenbasis herstellen."
+    },
+    {
+      "id": "tomatenbasis-puerieren",
+      "phaseId": "garen",
+      "title": "Tomatenbasis herstellen",
+      "instruction": "Tomaten, Paprika, Zwiebel, Knoblauch und Ingwer mit einem Stabmixer zu einer glatten Paste pürieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "stabmixer",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gewürzbasis anrösten."
+    },
+    {
+      "id": "basis-anroesten",
+      "phaseId": "garen",
+      "title": "Gewürzbasis anrösten",
+      "instruction": "Öl im Topf erhitzen. Die Tomatenpaste 10 Minuten unter Rühren anrösten, bis sie dunkler wird und duftet. Paprikapulver, Cayennepfeffer und Kreuzkümmel zugeben und 1 Minute mitrösten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "paprika",
+          "form": "Rote Paprika"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "Paprikapulver rosenscharf"
+        },
+        {
+          "id": "cayennepfeffer",
+          "form": "Cayennepfeffer"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Reis in der Tomatenbrühe garen."
+    },
+    {
+      "id": "reis-quellen",
+      "phaseId": "garen",
+      "title": "Reis in der Tomatenbrühe garen",
+      "instruction": "Passierte Tomaten und Gemüsebrühe angießen, Salz und Pfeffer zugeben und aufkochen. Reis einrühren, zugedeckt bei kleiner Hitze 18 Minuten quellen lassen, bis die Flüssigkeit aufgesogen ist.",
+      "durationMinutes": 22,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "reis",
+          "form": "Langkornreis"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Auflockern und servieren."
+    },
+    {
+      "id": "auflockern",
+      "phaseId": "fertig",
+      "title": "Auflockern und servieren",
+      "instruction": "Reis mit einer Gabel auflockern, 5 Minuten ruhen lassen und mit Koriander bestreut servieren.",
+      "durationMinutes": 6,
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Langkornreis"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

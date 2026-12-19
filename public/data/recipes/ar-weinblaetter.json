@@ -1,0 +1,314 @@
+{
+  "id": "ar-weinblaetter",
+  "title": "Gefüllte Weinblätter",
+  "description": "Zarte Weinblätter gefüllt mit Reis, Kräutern, Tomate und Zitrone. Klassische levantinische Vorspeise.",
+  "images": [
+    "media/recipes/ar-weinblaetter.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Reis",
+    "Mezze",
+    "Weinblätter"
+  ],
+  "totalMinutes": 92,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "weinblaetter",
+      "catalogId": "weinblaetter",
+      "name": "Weinblätter (eingelegt)",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "Stk."
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis-rundkorn",
+      "name": "Rundkornreis",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomate",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "minze",
+      "catalogId": "minze",
+      "name": "Minze (frisch)",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 40
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 40,
+      "durationMinutes": 42
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 82,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "weinblaetter",
+        "reis",
+        "zwiebel",
+        "tomaten",
+        "petersilie",
+        "minze",
+        "dill",
+        "zitrone",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fuellung-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Füllung mischen",
+      "instruction": "Reis abspülen. Zwiebel fein würfeln, Tomate fein hacken. Kräuter hacken. Reis, Zwiebel, Tomate, Kräuter, 2 EL Olivenöl, Salz und Pfeffer verrühren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Rundkornreis"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomate"
+        },
+        {
+          "id": "petersilie",
+          "form": "Petersilie"
+        },
+        {
+          "id": "minze",
+          "form": "Minze (frisch)"
+        },
+        {
+          "id": "dill",
+          "form": "Dill"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Weinblätter füllen und rollen."
+    },
+    {
+      "id": "weinblaetter-rollen",
+      "phaseId": "vorbereiten",
+      "title": "Weinblätter füllen und rollen",
+      "instruction": "Weinblätter abspülen und abtropfen lassen. Je etwa 1 TL Füllung auf ein Blatt geben, Seiten einklappen und fest aufrollen. Restliche Blätter in den Topfboden legen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "weinblaetter",
+          "form": "Weinblätter (eingelegt)"
+        },
+        {
+          "id": "reis",
+          "form": "Rundkornreis"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Weinblätter garen."
+    },
+    {
+      "id": "rollen-garen",
+      "phaseId": "garen",
+      "title": "Weinblätter garen",
+      "instruction": "Röllchen dicht in den Topf schichten. Mit Wasser bedecken, mit Zitronenscheiben belegen, 2 EL Olivenöl darüberträufeln und mit einem Teller beschweren. 40 Minuten bei kleiner Hitze sanft köcheln lassen.",
+      "durationMinutes": 42,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messer"
+      ],
+      "equipmentState": "Kleine Hitze, geschlossener Deckel",
+      "ingredients": [
+        {
+          "id": "weinblaetter",
+          "form": "Weinblätter (eingelegt)"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abkühlen und servieren."
+    },
+    {
+      "id": "abkuehlen",
+      "phaseId": "fertig",
+      "title": "Abkühlen und servieren",
+      "instruction": "Weinblätter 10 Minuten im Topf ruhen lassen, dann lauwarm oder kalt servieren.",
+      "durationMinutes": 10,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

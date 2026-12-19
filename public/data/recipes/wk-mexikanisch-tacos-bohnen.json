@@ -1,0 +1,394 @@
+{
+  "id": "wk-mexikanisch-tacos-bohnen",
+  "title": "Tacos mit Bohnen und Avocado",
+  "description": "Weiche Mais-Tortillas mit würzigen Kidneybohnen, Avocado, Salat, Tomate und Limette.",
+  "images": [
+    "media/recipes/wk-mexikanisch-tacos-bohnen.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weltklassiker",
+    "Vegetarisch",
+    "Mexikanisch",
+    "Tacos",
+    "Bohnen",
+    "Avocado"
+  ],
+  "totalMinutes": 34,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tortillas",
+      "name": "Mais-Tortillas",
+      "mandatory": true,
+      "amount": 8,
+      "unit": "Stk."
+    },
+    {
+      "id": "bohnen",
+      "name": "Kidneybohnen (Konserve)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g"
+    },
+    {
+      "id": "avocado",
+      "catalogId": "avocado",
+      "name": "Avocado",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "salat",
+      "catalogId": "eisbergsalat",
+      "name": "Eisbergsalat",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "Kopf"
+    },
+    {
+      "id": "mais",
+      "catalogId": "mais",
+      "name": "Maiskolben",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 14
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 29,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "tortillas",
+        "bohnen",
+        "avocado",
+        "tomaten",
+        "zwiebel",
+        "knoblauch",
+        "salat",
+        "mais",
+        "kreuzkuemmel",
+        "paprika",
+        "limette",
+        "koriander",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse",
+        "pfanne",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Zwiebel und Knoblauch fein hacken. Tomaten und Salat in Streifen schneiden. Maiskörner vom Kolben schneiden. Avocado halbieren, in Scheiben schneiden und mit Limettensaft beträufeln. Koriander hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "salat",
+          "form": "Eisbergsalat"
+        },
+        {
+          "id": "mais",
+          "form": "Maiskolben"
+        },
+        {
+          "id": "avocado",
+          "form": "Avocado"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Bohnen würzen und anbraten."
+    },
+    {
+      "id": "bohnen-anbraten",
+      "phaseId": "garen",
+      "title": "Bohnen würzen und anbraten",
+      "instruction": "Öl in einer Pfanne erhitzen. Zwiebel und Knoblauch 3 Minuten andünsten. Kreuzkümmel und Paprikapulver zugeben, 1 Minute mitrösten. Bohnen und Mais zugeben und 5 Minuten unter Rühren erhitzen. Mit Salz, Pfeffer und Limettensaft abschmecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "paprika",
+          "form": "Paprikapulver geräuchert"
+        },
+        {
+          "id": "bohnen",
+          "form": "Kidneybohnen (Konserve)"
+        },
+        {
+          "id": "mais",
+          "form": "Maiskolben"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tortillas erwärmen."
+    },
+    {
+      "id": "tortillas-erwaermen",
+      "phaseId": "garen",
+      "title": "Tortillas erwärmen",
+      "instruction": "Mais-Tortillas in einer trockenen Pfanne je 30 Sekunden pro Seite erwärmen, bis sie weich und warm sind.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "tortillas",
+          "form": "Mais-Tortillas"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tacos füllen."
+    },
+    {
+      "id": "tacos-fuellen",
+      "phaseId": "fertig",
+      "title": "Tacos füllen",
+      "instruction": "Tortillas mit Bohnen, Salat, Tomaten, Avocado und Koriander füllen und mit Limettenspalten servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "tortillas",
+          "form": "Mais-Tortillas"
+        },
+        {
+          "id": "bohnen",
+          "form": "Kidneybohnen (Konserve)"
+        },
+        {
+          "id": "salat",
+          "form": "Eisbergsalat"
+        },
+        {
+          "id": "tomaten",
+          "form": "Tomaten"
+        },
+        {
+          "id": "avocado",
+          "form": "Avocado"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

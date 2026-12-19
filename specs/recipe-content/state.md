@@ -5,8 +5,9 @@ Approval: pending user approval
 
 ## Current State
 
-- Eight cuisine categories each provide at least 20 recipes: Deutsche Klassiker, Italienische Evergreens, Französische Klassiker, Asiatische Küche, Indische Küche, Britische Küche, Griechische Küche and Baltische & Nordische Küche.
+- Eleven regional cuisine categories each provide at least 20 recipes: Deutsche Klassiker, Italienische Evergreens, Französische Klassiker, Asiatische Küche, Indische Küche, Britische Küche, Griechische Küche, Baltische & Nordische Küche, Afrikanische Küche, Arabische Küche and Südostasiatische Küche; Weltklassiker provides 10 recipes.
 - Each cuisine category carries roughly 3/4 vegetarian recipes and 1/4 fish or meat recipes with replacement alternatives.
+- The ingredient database adds German-available pepper, lentil, salad and vegetable varieties; every seed ingredient is used in at least one recipe or compiler option.
 - The home screen offers category filters and a dedicated `Brot backen` section with twelve bread recipes, including the `Hefebrot Grundrezept` Food Compiler.
 - Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping and baking.
 - Equipment catalog uses generic names and covers air fryer, kitchen machine with cooking function, steamer, sous-vide and plancha.

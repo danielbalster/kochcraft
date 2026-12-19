@@ -1,0 +1,305 @@
+{
+  "id": "ar-lubia-btahini",
+  "title": "Lubia bil Tahini",
+  "description": "Grüne Bohnen in einer cremigen Tahin-Tomatensauce mit Knoblauch, Bohnenkraut und Zitrone.",
+  "images": [
+    "media/recipes/ar-lubia-btahini.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Vegetarisch",
+    "Arabisch",
+    "Grüne Bohnen",
+    "Tahin",
+    "Hauptgericht"
+  ],
+  "totalMinutes": 36,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "catalogId": "bohnen-gruen",
+      "name": "Grüne Bohnen",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g"
+    },
+    {
+      "id": "tahin",
+      "catalogId": "tahin",
+      "name": "Tahin",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Gelbe Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "bohnenkraut",
+      "catalogId": "bohnenkraut",
+      "name": "Bohnenkraut",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zweige"
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 21
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 33,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "bohnen",
+        "tahin",
+        "knoblauch",
+        "zwiebel",
+        "passierte-tomaten",
+        "bohnenkraut",
+        "zitrone",
+        "olivenoel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse",
+        "topf",
+        "herd",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "bohnen-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Bohnen und Aromen vorbereiten",
+      "instruction": "Grüne Bohnen waschen, Enden abschneiden und schräg halbieren. Zwiebel und Knoblauch fein hacken. Zitrone auspressen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Bohnen andünsten."
+    },
+    {
+      "id": "bohnen-anduensten",
+      "phaseId": "garen",
+      "title": "Bohnen andünsten",
+      "instruction": "Olivenöl im Topf erhitzen. Zwiebel, Knoblauch und Bohnenkraut 3 Minuten andünsten. Grüne Bohnen zugeben und 3 Minuten mitbraten.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Gelbe Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "bohnenkraut",
+          "form": "Bohnenkraut"
+        },
+        {
+          "id": "bohnen",
+          "form": "Grüne Bohnen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tahin-Tomatensauce kochen."
+    },
+    {
+      "id": "sauce-kochen",
+      "phaseId": "garen",
+      "title": "Tahin-Tomatensauce kochen",
+      "instruction": "Passierte Tomaten und 100 ml Wasser angießen und 10 Minuten köcheln lassen. Tahin mit Zitronensaft verrühren, in die Sauce einrühren und 3 Minuten mitkochen. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 14,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schuessel"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "passierte-tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "tahin",
+          "form": "Tahin"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Warm servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Warm servieren",
+      "instruction": "Lubia bil Tahini warm als Hauptgericht mit Fladenbrot oder als Beilage servieren.",
+      "durationMinutes": 3,
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

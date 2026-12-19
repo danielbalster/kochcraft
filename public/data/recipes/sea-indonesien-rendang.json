@@ -1,0 +1,409 @@
+{
+  "id": "sea-indonesien-rendang",
+  "title": "Rendang",
+  "description": "Langsam geschmortes Rindfleisch in einer dick eingekochten Kokos-Gewürzsauce mit Zitronengras, Galgant und Tamarinde.",
+  "images": [
+    "media/recipes/sea-indonesien-rendang.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Fleisch",
+    "Indonesisch",
+    "Rindfleisch",
+    "Schmortopf",
+    "Kokos"
+  ],
+  "totalMinutes": 87,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rindfleisch",
+      "name": "Rindergulasch",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "g",
+      "alternatives": [
+        "Jackfrucht",
+        "Tofu"
+      ]
+    },
+    {
+      "id": "kokosmilch",
+      "catalogId": "kokosmilch",
+      "name": "Kokosmilch",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "kokosraspeln",
+      "catalogId": "kokosraspeln",
+      "name": "Kokosraspeln",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "schalotte",
+      "name": "Schalotten",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "galgant",
+      "catalogId": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "zitronengras",
+      "catalogId": "zitronengras",
+      "name": "Zitronengras",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stangen"
+    },
+    {
+      "id": "limettenblaetter",
+      "catalogId": "limettenblaetter",
+      "name": "Limettenblätter",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "tamarinde",
+      "catalogId": "tamarinde",
+      "name": "Tamarindenpaste",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "2 EL Limettensaft mit 1 TL braunem Zucker"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 68
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 83,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "rindfleisch",
+        "kokosmilch",
+        "kokosraspeln",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "galgant",
+        "zitronengras",
+        "limettenblaetter",
+        "kurkuma",
+        "chili",
+        "tamarinde",
+        "bruehe",
+        "oel",
+        "salz",
+        "zucker"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "mixer",
+        "pfanne",
+        "herd",
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "paste-mahlen",
+      "phaseId": "vorbereiten",
+      "title": "Gewürzpaste herstellen",
+      "instruction": "Schalotten, Knoblauch, Ingwer, Galgant, Zitronengras und Chili fein schneiden und im Mixer zu einer Paste mahlen. Kokosraspeln trocken in einer Pfanne goldbraun rösten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "mixer",
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "kokosraspeln",
+          "form": "Kokosraspeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gewürzpaste anrösten."
+    },
+    {
+      "id": "paste-anbraten",
+      "phaseId": "garen",
+      "title": "Gewürzpaste anrösten",
+      "instruction": "Öl im Topf erhitzen. Gewürzpaste, Kurkuma und geröstete Kokosraspeln 5 Minuten bei mittlerer Hitze anrösten, bis sie dunkler wird und duftet.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Schalotten"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "kokosraspeln",
+          "form": "Kokosraspeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Rendang einkochen."
+    },
+    {
+      "id": "rendang-schmoren",
+      "phaseId": "garen",
+      "title": "Rendang einkochen",
+      "instruction": "Rindfleisch zugeben und rundum mit der Paste umschließen. Kokosmilch, Gemüsebrühe, Limettenblätter und Tamarindenpaste einrühren und aufkochen. 60 Minuten mit halb offenem Deckel bei kleiner Hitze schmoren, bis die Sauce fast eingekocht und das Fleisch weich ist.",
+      "durationMinutes": 62,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, halb offen",
+      "ingredients": [
+        {
+          "id": "rindfleisch",
+          "form": "Rindergulasch"
+        },
+        {
+          "id": "kokosmilch",
+          "form": "Kokosmilch"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "limettenblaetter",
+          "form": "Limettenblätter"
+        },
+        {
+          "id": "tamarinde",
+          "form": "Tamarindenpaste"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Mit Salz und Zucker abschmecken, bis die Sauce dunkel und sämig ist. Rendang heiß mit Reis servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

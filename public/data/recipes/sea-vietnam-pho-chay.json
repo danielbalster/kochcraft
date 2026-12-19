@@ -1,0 +1,491 @@
+{
+  "id": "sea-vietnam-pho-chay",
+  "title": "Phở Chay",
+  "description": "Vegetarische vietnamesische Reisnudelsuppe mit Shiitake, Pak Choi, aromatischer Brühe und frischen Kräutern.",
+  "images": [
+    "media/recipes/sea-vietnam-pho-chay.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Vietnamesisch",
+    "Suppe",
+    "Reisnudeln",
+    "Pilze"
+  ],
+  "totalMinutes": 54,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "reisnudeln",
+      "catalogId": "reisnudeln",
+      "name": "Reisnudeln",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "shiitake",
+      "catalogId": "shiitake",
+      "name": "Shiitake",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g"
+    },
+    {
+      "id": "enoki",
+      "catalogId": "enoki",
+      "name": "Enoki-Pilze",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "mu-err",
+      "catalogId": "mu-err-pilze",
+      "name": "Mu-Err-Pilze (getrocknet)",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "pak-choi",
+      "catalogId": "pak-choi",
+      "name": "Pak Choi",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "galgant",
+      "catalogId": "galgant",
+      "name": "Galgant (frisch)",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g"
+    },
+    {
+      "id": "zitronengras",
+      "catalogId": "zitronengras",
+      "name": "Zitronengras",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "id": "sternanis",
+      "catalogId": "sternanis",
+      "name": "Sternanis",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "fenchelsamen",
+      "catalogId": "fenchelsamen",
+      "name": "Fenchelsamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "nelken",
+      "catalogId": "nelken",
+      "name": "Nelken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk."
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1500,
+      "unit": "ml"
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch-gruen",
+      "catalogId": "knoblauch-gruen",
+      "name": "Grüner Knoblauch",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stange"
+    },
+    {
+      "id": "limettenblaetter",
+      "catalogId": "limettenblaetter",
+      "name": "Limettenblätter",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 18,
+      "durationMinutes": 32
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 50,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "reisnudeln",
+        "shiitake",
+        "enoki",
+        "mu-err",
+        "pak-choi",
+        "zwiebel",
+        "ingwer",
+        "galgant",
+        "zitronengras",
+        "sternanis",
+        "fenchelsamen",
+        "nelken",
+        "zimt",
+        "bruehe",
+        "sojasauce",
+        "limette",
+        "koriander",
+        "fruehlingszwiebel",
+        "knoblauch-gruen",
+        "limettenblaetter",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "topf",
+        "herd",
+        "sieb",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pilze-und-gewuerze",
+      "phaseId": "vorbereiten",
+      "title": "Pilze und Gewürze vorbereiten",
+      "instruction": "Shiitake, Enoki und Pak Choi putzen und schneiden. Mu-Err-Pilze in warmem Wasser 15 Minuten einweichen, abgießen und grob hacken. Zwiebel, Ingwer, Galgant und Zitronengras schneiden. Kräuter hacken.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "shiitake",
+          "form": "Shiitake"
+        },
+        {
+          "id": "enoki",
+          "form": "Enoki-Pilze"
+        },
+        {
+          "id": "mu-err",
+          "form": "Mu-Err-Pilze (getrocknet)"
+        },
+        {
+          "id": "pak-choi",
+          "form": "Pak Choi"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "knoblauch-gruen",
+          "form": "Grüner Knoblauch"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Aromatische Brühe ziehen lassen."
+    },
+    {
+      "id": "bruehe-ziehen",
+      "phaseId": "garen",
+      "title": "Aromatische Brühe ziehen lassen",
+      "instruction": "Zwiebel, Ingwer und Galgant in einem trockenen Topf 2 Minuten anrösten. Gemüsebrühe, Zitronengras, Sternanis, Fenchelsamen, Nelken, Zimt und Limettenblätter zugeben und 20 Minuten bei kleiner Hitze ziehen lassen.",
+      "durationMinutes": 23,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "galgant",
+          "form": "Galgant (frisch)"
+        },
+        {
+          "id": "zitronengras",
+          "form": "Zitronengras"
+        },
+        {
+          "id": "sternanis",
+          "form": "Sternanis"
+        },
+        {
+          "id": "fenchelsamen",
+          "form": "Fenchelsamen"
+        },
+        {
+          "id": "nelken",
+          "form": "Nelken"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "limettenblaetter",
+          "form": "Limettenblätter"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Reisnudeln und Gemüse garen."
+    },
+    {
+      "id": "nudeln-garen",
+      "phaseId": "garen",
+      "title": "Reisnudeln und Gemüse garen",
+      "instruction": "Brühe durch ein Sieb gießen und zurück in den Topf geben. Sojasauce und Salz einrühren. Reisnudeln nach Packungsangabe 5 Minuten in heißer Brühe garen, Pilze und Pak Choi die letzten 2 Minuten mitziehen lassen.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "reisnudeln",
+          "form": "Reisnudeln"
+        },
+        {
+          "id": "shiitake",
+          "form": "Shiitake"
+        },
+        {
+          "id": "enoki",
+          "form": "Enoki-Pilze"
+        },
+        {
+          "id": "mu-err",
+          "form": "Mu-Err-Pilze (getrocknet)"
+        },
+        {
+          "id": "pak-choi",
+          "form": "Pak Choi"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten",
+      "instruction": "Pho in tiefe Schalen füllen und mit Limettensaft, Koriander, Frühlingszwiebeln und grünem Knoblauch bestreuen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "koriander",
+          "form": "Koriander"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "knoblauch-gruen",
+          "form": "Grüner Knoblauch"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

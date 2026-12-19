@@ -1,0 +1,315 @@
+{
+  "id": "af-westafrika-akara",
+  "title": "Akara",
+  "description": "Locker gebratene Bällchen aus Schwarzaugenbohnen mit Zwiebel und Gewürzen. Ein westafrikanischer Klassiker zum Teilen.",
+  "images": [
+    "media/recipes/af-westafrika-akara.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Vegetarisch",
+    "Westafrikanisch",
+    "Bohnen",
+    "Fingerfood",
+    "Abendessen"
+  ],
+  "totalMinutes": 44,
+  "leadTimeMinutes": 480,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "catalogId": "augenbohne",
+      "name": "Schwarzaugenbohnen",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "zwiebel-weiss",
+      "catalogId": "zwiebel-weiss",
+      "name": "Weiße Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 10,
+      "unit": "g"
+    },
+    {
+      "id": "reismehl",
+      "catalogId": "reismehl",
+      "name": "Reismehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "oel",
+      "name": "Öl zum Braten",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "mixer",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 25,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "bohnen",
+        "zwiebel-weiss",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "reismehl",
+        "chili",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "mixer",
+        "topf",
+        "herd",
+        "schoepfer"
+      ]
+    },
+    {
+      "id": "vorab-vorbereiten",
+      "title": "Bohnen über Nacht einweichen",
+      "description": "Schwarzaugenbohnen über Nacht in reichlich kaltem Wasser einweichen.",
+      "durationMinutes": 480,
+      "ingredientIds": [
+        "bohnen"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "bohnen-pellen",
+      "phaseId": "vorbereiten",
+      "title": "Bohnen einweichen und häuten",
+      "instruction": "Schwarzaugenbohnen über Nacht einweichen, abgießen und die Bohnenhaut durch Reiben zwischen den Händen entfernen. Abspülen und gut abtropfen lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen",
+          "form": "Schwarzaugenbohnen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Bohnen mit Zwiebeln pürieren."
+    },
+    {
+      "id": "bohnen-puerieren",
+      "phaseId": "vorbereiten",
+      "title": "Bohnen mit Zwiebeln pürieren",
+      "instruction": "Bohnen mit weißer Zwiebel, roter Zwiebel, Knoblauch, Ingwer und Chili in einem Mixer zu einer dicklichen Paste pürieren. Reismehl, Salz und Pfeffer einrühren und die Masse 5 Minuten ruhen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "mixer",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen",
+          "form": "Schwarzaugenbohnen"
+        },
+        {
+          "id": "zwiebel-weiss",
+          "form": "Weiße Zwiebel"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "reismehl",
+          "form": "Reismehl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Akara ausbacken."
+    },
+    {
+      "id": "akara-frittieren",
+      "phaseId": "garen",
+      "title": "Akara ausbacken",
+      "instruction": "Öl in einem Topf auf 170 °C erhitzen. Mit zwei Löffeln kleine Portionen der Masse ins heiße Öl setzen und 4–5 Minuten rundum goldbraun frittieren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "170 °C",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl zum Braten"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Abtropfen und servieren."
+    },
+    {
+      "id": "abtropfen",
+      "phaseId": "fertig",
+      "title": "Abtropfen und servieren",
+      "instruction": "Akara mit der Schaumkelle herausnehmen, auf Küchenpapier abtropfen lassen und warm servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schoepfer"
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

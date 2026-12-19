@@ -1,0 +1,355 @@
+{
+  "id": "af-ethiopisch-doro-wot",
+  "title": "Doro Wot",
+  "description": "Würziges äthiopisches Hähnchengericht mit viel Berbere, Zwiebeln, Ingwer und Kubebenpfeffer. Langsam geschmort wird es besonders tief im Geschmack.",
+  "images": [
+    "media/recipes/af-ethiopisch-doro-wot.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Afrikanische Küche",
+    "Fleisch",
+    "Äthiopisch",
+    "Hähnchen",
+    "Schmortopf",
+    "Scharf"
+  ],
+  "totalMinutes": 69,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenschenkel",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Tofu",
+        "Kichererbsen"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebeln",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen"
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g"
+    },
+    {
+      "id": "berbere",
+      "catalogId": "berbere",
+      "name": "Berbere",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "TL"
+    },
+    {
+      "id": "kubeben",
+      "catalogId": "pfeffer-kubeben",
+      "name": "Kubebenpfeffer",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Kardamom",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml"
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g"
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml"
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier (hartgekocht)",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 50
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 65,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "haehnchen",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "berbere",
+        "kubeben",
+        "kardamom",
+        "tomaten",
+        "butter",
+        "bruehe",
+        "eier",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zwiebeln fein würfeln. Knoblauch und Ingwer fein hacken. Hähnchenschenkel trocken tupfen. Eier falls verwendet 8 Minuten hart kochen und pellen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenschenkel"
+        },
+        {
+          "id": "eier",
+          "form": "Eier (hartgekocht)"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Zwiebeln langsam schmoren."
+    },
+    {
+      "id": "zwiebeln-schmoren",
+      "phaseId": "garen",
+      "title": "Zwiebeln langsam schmoren",
+      "instruction": "Butter im Topf bei mittlerer Hitze schmelzen. Zwiebeln zugeben und 12 Minuten unter Rühren goldbraun schmoren.",
+      "durationMinutes": 13,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebeln"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Gewürze anrösten."
+    },
+    {
+      "id": "gewuerze-anroesten",
+      "phaseId": "garen",
+      "title": "Gewürze anrösten",
+      "instruction": "Knoblauch und Ingwer zugeben, 2 Minuten mitbraten. Berbere, Kubebenpfeffer und Kardamom einrühren und 2 Minuten anrösten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "berbere",
+          "form": "Berbere"
+        },
+        {
+          "id": "kubeben",
+          "form": "Kubebenpfeffer"
+        },
+        {
+          "id": "kardamom",
+          "form": "Kardamom"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Hähnchen schmoren."
+    },
+    {
+      "id": "haehnchen-schmoren",
+      "phaseId": "garen",
+      "title": "Hähnchen schmoren",
+      "instruction": "Hähnchenschenkel zugeben und rundum mit der Gewürzpaste umschließen. Passierte Tomaten und Gemüsebrühe angießen und 30 Minuten zugedeckt bei kleiner Hitze schmoren, bis das Fleisch weich ist.",
+      "durationMinutes": 32,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenschenkel"
+        },
+        {
+          "id": "tomaten",
+          "form": "Passierte Tomaten"
+        },
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Eier zugeben und abschmecken."
+    },
+    {
+      "id": "eier-wenden",
+      "phaseId": "fertig",
+      "title": "Eier zugeben und abschmecken",
+      "instruction": "Hartgekochte Eier halbieren, mit der Schnittfläche nach unten in die Sauce setzen und 3 Minuten erwärmen. Mit Salz abschmecken und servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "Eier (hartgekocht)"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

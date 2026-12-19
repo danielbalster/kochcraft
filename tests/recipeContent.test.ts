@@ -35,12 +35,13 @@ test('all recipes are valid and reference existing media', () => {
   }
 });
 
-test('every requested category has at least 20 recipes with 3/4 vegetarian and 1/4 meat or fish', () => {
+test('every requested category has the required recipe count with 3/4 vegetarian and 1/4 meat or fish', () => {
   const { recipes } = loadRecipes();
   const required = recipeCategories.filter((category) => category.id !== 'more' && category.id !== 'bread');
   for (const category of required) {
     const inCategory = recipes.filter((recipe) => recipeCategory(recipe).id === category.id);
-    assert.ok(inCategory.length >= 20, `${category.label} should have at least 20 recipes (has ${inCategory.length})`);
+    const minimum = category.id === 'world' ? 10 : 20;
+    assert.ok(inCategory.length >= minimum, `${category.label} should have at least ${minimum} recipes (has ${inCategory.length})`);
     if (category.id === 'bread') continue;
     const vegetarian = inCategory.filter((recipe) => recipe.tags.includes('Vegetarisch')).length;
     const animal = inCategory.filter((recipe) => recipe.tags.includes('Fleisch') || recipe.tags.includes('Fisch')).length;
@@ -150,6 +151,28 @@ test('referenced recipe equipment is declared and part of the recipe equipment s
       assert.ok(relevant.has(id), `${recipe.id}: referenced equipment ${id} is missing from recipeEquipmentIds`);
     }
   }
+});
+
+test('every ingredient in the seed database is used by at least one recipe', () => {
+  const catalog = JSON.parse(
+    readFileSync(join(process.cwd(), 'public', 'data', 'editor', 'ingredients.json'), 'utf8'),
+  ) as { id: string }[];
+  const { recipes } = loadRecipes();
+  const used = new Set<string>();
+  for (const recipe of recipes) {
+    for (const ingredient of recipe.ingredients) {
+      if (ingredient.catalogId) used.add(ingredient.catalogId);
+    }
+    for (const slot of recipe.compiler?.slots ?? []) {
+      for (const option of slot.options) {
+        for (const ingredient of option.ingredients ?? []) {
+          if (ingredient.catalogId) used.add(ingredient.catalogId);
+        }
+      }
+    }
+  }
+  const unused = catalog.filter((item) => !used.has(item.id)).map((item) => item.id);
+  assert.deepEqual(unused, [], `unused seed ingredients: ${unused.join(', ')}`);
 });
 
 test('recipe ingredient catalog references exist in the seed database', () => {

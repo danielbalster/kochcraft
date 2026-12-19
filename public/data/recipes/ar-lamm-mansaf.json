@@ -1,0 +1,378 @@
+{
+  "id": "ar-lamm-mansaf",
+  "title": "Mansaf",
+  "description": "Jordanisches Festgericht mit zartem Lamm in warmer Joghurtsauce auf gewürztem Reis, bestreut mit Mandeln.",
+  "images": [
+    "media/recipes/ar-lamm-mansaf.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Arabische Küche",
+    "Fleisch",
+    "Arabisch",
+    "Jordanisch",
+    "Lamm",
+    "Reis"
+  ],
+  "totalMinutes": 84,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lamm",
+      "name": "Lammfleisch (Keule)",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "g",
+      "alternatives": [
+        "Kichererbsen",
+        "Sojafleisch"
+      ]
+    },
+    {
+      "id": "reis",
+      "catalogId": "reis-basmati",
+      "name": "Basmatireis",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g"
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Joghurt",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g"
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "baharat",
+      "catalogId": "baharat",
+      "name": "Baharat",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL"
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Kardamom",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL"
+    },
+    {
+      "id": "mandeln",
+      "name": "Mandeln",
+      "mandatory": false,
+      "amount": 60,
+      "unit": "g"
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g"
+    },
+    {
+      "id": "gemuesebruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "ml"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 12,
+      "durationMinutes": 67
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 79,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "lamm",
+        "reis",
+        "joghurt",
+        "knoblauch",
+        "kurkuma",
+        "baharat",
+        "kardamom",
+        "zimt",
+        "mandeln",
+        "butter",
+        "gemuesebruehe",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd",
+        "sieb",
+        "schuessel",
+        "pfanne"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "lamm-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Lamm anbraten",
+      "instruction": "Lammfleisch in Würfel schneiden, salzen und pfeffern. In einem Topf ohne Fett kräftig anbraten. Knoblauch fein hacken und 1 Minute mitbraten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "lamm",
+          "form": "Lammfleisch (Keule)"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Lamm schmoren."
+    },
+    {
+      "id": "lamm-schmoren",
+      "phaseId": "garen",
+      "title": "Lamm schmoren",
+      "instruction": "Gemüsebrühe angießen, Baharat, Kardamom und Zimt zugeben und 40 Minuten zugedeckt bei kleiner Hitze schmoren, bis das Fleisch butterzart ist.",
+      "durationMinutes": 42,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "lamm",
+          "form": "Lammfleisch (Keule)"
+        },
+        {
+          "id": "gemuesebruehe",
+          "form": "Gemüsebrühe"
+        },
+        {
+          "id": "baharat",
+          "form": "Baharat"
+        },
+        {
+          "id": "kardamom",
+          "form": "Kardamom"
+        },
+        {
+          "id": "zimt",
+          "form": "Zimt"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Reis garen."
+    },
+    {
+      "id": "reis-kochen",
+      "phaseId": "garen",
+      "title": "Reis garen",
+      "instruction": "Reis abspülen und in Salzwasser mit Kurkuma 15 Minuten quellen lassen, bis er weich ist.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "sieb",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Basmatireis"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Joghurtsauce vorbereiten."
+    },
+    {
+      "id": "joghurtsauce",
+      "phaseId": "garen",
+      "title": "Joghurtsauce vorbereiten",
+      "instruction": "Joghurt in einer Schüssel glatt rühren. Etwas heiße Schmorsauce unter ständigem Rühren einarbeiten, damit der Joghurt nicht gerinnt. Joghurt zurück in den Topf geben und 5 Minuten bei kleiner Hitze erwärmen. Nicht kochen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "joghurt",
+          "form": "Joghurt"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten",
+      "instruction": "Reis auf einer Platte verteilen, Lamm darauflegen, Joghurtsauce darübergeben und mit gerösteten Mandeln bestreuen. Heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "reis",
+          "form": "Basmatireis"
+        },
+        {
+          "id": "lamm",
+          "form": "Lammfleisch (Keule)"
+        },
+        {
+          "id": "joghurt",
+          "form": "Joghurt"
+        },
+        {
+          "id": "mandeln",
+          "form": "Mandeln"
+        },
+        {
+          "id": "butter",
+          "form": "Butter"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

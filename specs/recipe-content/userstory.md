@@ -53,3 +53,13 @@ Acceptance criteria:
 - Paprika powder entries explain when to use edelsüß, rosenscharf, gelb and smoked.
 - The equipment catalog lists the requested preparation appliances.
 - The vegetarian Kimchi recipe provides ingredients, equipment, steps and an illustration.
+
+## US-7: Cook African, Arabic, Southeast Asian and world classic dishes
+
+As a home cook, I want additional regional cuisines and world classics with ingredients I can buy in Germany, so that I can discover varied dishes and shop for them locally.
+
+Acceptance criteria:
+- `Afrikanische Küche`, `Arabische Küche` and `Südostasiatische Küche` each offer at least 20 recipes with a balanced vegetarian share.
+- `Weltklassiker` offers 10 international classic recipes.
+- Additional pepper, lentil, salad and vegetable varieties are available in the ingredient database and used in recipes.
+- Every ingredient in the seed database is used in at least one recipe or compiler option.

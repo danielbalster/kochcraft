@@ -1,0 +1,389 @@
+{
+  "id": "sea-singapur-mie-goreng",
+  "title": "Mie Goreng",
+  "description": "Gebratene Nudeln mit Tofu, Spitzkohl, Möhren, Sojasprossen und würziger Sojasauce.",
+  "images": [
+    "media/recipes/sea-singapur-mie-goreng.svg"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Südostasiatische Küche",
+    "Vegetarisch",
+    "Singapur",
+    "Nudeln",
+    "Wok",
+    "Tofu"
+  ],
+  "totalMinutes": 31,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "nudeln",
+      "catalogId": "reisnudeln",
+      "name": "Reisnudeln",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g"
+    },
+    {
+      "id": "tofu",
+      "catalogId": "tofu",
+      "name": "Tofu (fest)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "spitzkohl",
+      "catalogId": "spitzkohl",
+      "name": "Spitzkohl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g"
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhre",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sojasprossen",
+      "name": "Sojasprossen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g"
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk."
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen"
+    },
+    {
+      "id": "chili",
+      "catalogId": "chilischote",
+      "name": "Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL"
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL"
+    },
+    {
+      "id": "limette",
+      "name": "Limette",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk."
+    },
+    {
+      "id": "sesam",
+      "catalogId": "sesam",
+      "name": "Sesamsamen",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL"
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL"
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 15,
+      "durationMinutes": 13
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 28,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "nudeln",
+        "tofu",
+        "spitzkohl",
+        "moehren",
+        "sojasprossen",
+        "fruehlingszwiebel",
+        "knoblauch",
+        "chili",
+        "sojasauce",
+        "zucker",
+        "limette",
+        "sesam",
+        "oel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "pfanne",
+        "herd",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Reisnudeln in warmem Wasser 5 Minuten einweichen und abtropfen lassen. Tofu, Spitzkohl und Möhre in feine Stifte schneiden. Knoblauch, Frühlingszwiebeln und Chili hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "nudeln",
+          "form": "Reisnudeln"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "spitzkohl",
+          "form": "Spitzkohl"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhre"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Tofu und Gemüse anbraten."
+    },
+    {
+      "id": "tofu-und-gemuese",
+      "phaseId": "garen",
+      "title": "Tofu und Gemüse anbraten",
+      "instruction": "Öl im Wok erhitzen. Tofu 4 Minuten goldbraun braten. Knoblauch, Frühlingszwiebeln und Chili zugeben, 1 Minute mitbraten. Spitzkohl und Möhre zugeben und 3 Minuten pfannenrühren.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "tofu",
+          "form": "Tofu (fest)"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "Frühlingszwiebeln"
+        },
+        {
+          "id": "chili",
+          "form": "Chilischote"
+        },
+        {
+          "id": "spitzkohl",
+          "form": "Spitzkohl"
+        },
+        {
+          "id": "moehren",
+          "form": "Möhre"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Nudeln und Sauce schwenken."
+    },
+    {
+      "id": "nudeln-schwenken",
+      "phaseId": "garen",
+      "title": "Nudeln und Sauce schwenken",
+      "instruction": "Nudeln, Sojasauce und Zucker zugeben und 3 Minuten kräftig wenden, bis die Nudeln heiß und gleichmäßig glasiert sind.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Hohe Hitze, ständig wenden",
+      "ingredients": [
+        {
+          "id": "nudeln",
+          "form": "Reisnudeln"
+        },
+        {
+          "id": "sojasauce",
+          "form": "Sojasauce"
+        },
+        {
+          "id": "zucker",
+          "form": "Zucker"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Sojasprossen unterheben und servieren."
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Sojasprossen unterheben und servieren",
+      "instruction": "Sojasprossen und Sesam unterheben, mit Limettensaft, Salz und Pfeffer abschmecken und sofort servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "sojasprossen",
+          "form": "Sojasprossen"
+        },
+        {
+          "id": "sesam",
+          "form": "Sesamsamen"
+        },
+        {
+          "id": "limette",
+          "form": "Limette"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}
