@@ -486,6 +486,20 @@ export function DatabaseManager({
                           onChange={(event) => patchSelected({ category: event.target.value })}
                         />
                       </label>
+                      <label className="field">
+                        <span>Vorheizen (Min.)</span>
+                        <input
+                          className="input"
+                          type="number"
+                          min={0}
+                          value={(selected as StoredEquipmentItem).heatUpMinutes ?? ''}
+                          onChange={(event) =>
+                            patchSelected({
+                              heatUpMinutes: event.target.value === '' ? undefined : Number(event.target.value),
+                            })
+                          }
+                        />
+                      </label>
                       <label className="field field-wide">
                         <span>Beschreibung</span>
                         <textarea

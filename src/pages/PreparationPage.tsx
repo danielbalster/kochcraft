@@ -4,7 +4,8 @@ import { CompilerNotice } from '../components/CompilerNotice';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import { primeAudio } from '../lib/audio';
 import { requestNotificationPermission } from '../lib/notifications';
-import { equipmentName, formatMinutes, getIngredient } from '../lib/recipes';
+import { preparationChecklist } from '../lib/prepRequirements';
+import { equipmentName, formatMinutes, getIngredient, getSelectedEquipment } from '../lib/recipes';
 import { useEquipment } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
@@ -35,7 +36,12 @@ export function PreparationPage() {
   }
 
   const done = state.preparationDone ?? {};
-  const doneCount = recipe.preparation.filter((task) => done[task.id]).length;
+  const checklist = preparationChecklist(
+    recipe,
+    catalog ?? [],
+    getSelectedEquipment(recipe, state.equipment),
+  );
+  const doneCount = checklist.filter((task) => done[task.id]).length;
   const portions = state.portions ?? recipe.servings;
 
   const toggleTask = (taskId: string) => {
@@ -70,7 +76,7 @@ export function PreparationPage() {
         <div className="checkin-progress">
           <div className="checkin-progress-head">
             <strong>
-              {doneCount} von {recipe.preparation.length} Aufgaben erledigt
+              {doneCount} von {checklist.length} Aufgaben erledigt
             </strong>
             <span>
               {portions} {portions === 1 ? 'Portion' : 'Portionen'}
@@ -79,14 +85,14 @@ export function PreparationPage() {
           <div className="progress-track">
             <div
               className="progress-fill"
-              style={{ width: `${(doneCount / Math.max(recipe.preparation.length, 1)) * 100}%` }}
+              style={{ width: `${(doneCount / Math.max(checklist.length, 1)) * 100}%` }}
             />
           </div>
         </div>
       </section>
 
       <ol className="prep-list">
-        {recipe.preparation.map((task, index) => {
+        {checklist.map((task, index) => {
           const checked = Boolean(done[task.id]);
           const ingredients = (task.ingredientIds ?? [])
             .map((ingredientId) => getIngredient(recipe, ingredientId))

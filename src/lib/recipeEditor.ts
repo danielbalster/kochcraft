@@ -1,4 +1,4 @@
-import type { Recipe, SeasonTag } from './types';
+import type { IngredientPrepRequirement, Recipe, SeasonTag } from './types';
 
 export interface DraftImage {
   id: string;
@@ -121,6 +121,24 @@ export function isRecipeLike(value: unknown): value is Recipe {
   );
 }
 
+function normalizePrepRequirement(value: unknown): IngredientPrepRequirement | undefined {
+  if (!value || typeof value !== 'object') return undefined;
+  const record = value as Record<string, unknown>;
+  const label = typeof record.label === 'string' ? record.label : '';
+  const description =
+    typeof record.description === 'string' && record.description.trim() ? record.description : undefined;
+  const durationMinutes =
+    typeof record.durationMinutes === 'number' && Number.isFinite(record.durationMinutes)
+      ? record.durationMinutes
+      : undefined;
+  if (!label.trim() && !description && durationMinutes === undefined) return undefined;
+  return { label, description, durationMinutes };
+}
+
+function normalizeHeatUp(value: unknown): number | undefined {
+  return typeof value === 'number' && Number.isFinite(value) ? value : undefined;
+}
+
 export function normalizeImportedRecipe(recipe: Recipe): Recipe {
   return {
     ...recipe,
@@ -135,8 +153,13 @@ export function normalizeImportedRecipe(recipe: Recipe): Recipe {
     ingredients: (recipe.ingredients ?? []).map((ingredient) => ({
       ...ingredient,
       mandatory: Boolean(ingredient.mandatory),
+      prepRequirement: normalizePrepRequirement(ingredient.prepRequirement),
     })),
-    equipment: (recipe.equipment ?? []).map((item) => ({ ...item, mandatory: Boolean(item.mandatory) })),
+    equipment: (recipe.equipment ?? []).map((item) => ({
+      ...item,
+      mandatory: Boolean(item.mandatory),
+      heatUpMinutes: normalizeHeatUp(item.heatUpMinutes),
+    })),
     phases: recipe.phases ?? [],
     preparation: recipe.preparation ?? [],
     steps: recipe.steps ?? [],

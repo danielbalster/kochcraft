@@ -118,13 +118,15 @@
       "id": "plancha",
       "name": "Plancha-Grillplatte",
       "category": "Kochen",
-      "hygiene": "Nach rohem Fleisch oder Fisch sofort heiß reinigen und Fettreste entfernen; vor dem nächsten Garen vollständig erhitzen."
+      "hygiene": "Nach rohem Fleisch oder Fisch sofort heiß reinigen und Fettreste entfernen; vor dem nächsten Garen vollständig erhitzen.",
+      "heatUpMinutes": 10
     },
     {
       "id": "backofen",
       "name": "Backofen",
       "category": "Backen",
-      "hygiene": "Krümel und Fettreste regelmäßig entfernen; nach dem Garen von Fleisch oder Fisch Backbleche und Roste gründlich reinigen."
+      "hygiene": "Krümel und Fettreste regelmäßig entfernen; nach dem Garen von Fleisch oder Fisch Backbleche und Roste gründlich reinigen.",
+      "heatUpMinutes": 15
     },
     {
       "id": "backblech",
@@ -136,13 +138,15 @@
       "id": "airfryer",
       "name": "Heißluftfritteuse",
       "category": "Backen",
-      "hygiene": "Frittierkorb und Auffangschale nach jedem Gebrauch mit heißem Wasser und Spülmittel reinigen und Fettreste nicht stehen lassen."
+      "hygiene": "Frittierkorb und Auffangschale nach jedem Gebrauch mit heißem Wasser und Spülmittel reinigen und Fettreste nicht stehen lassen.",
+      "heatUpMinutes": 5
     },
     {
       "id": "sousvide",
       "name": "Sous-Vide-Garer",
       "category": "Multifunktion",
-      "hygiene": "Beutel mit rohem Fleisch oder Fisch außen gründlich trocknen; das Wasserbecken nach dem Garen reinigen und desinfizieren."
+      "hygiene": "Beutel mit rohem Fleisch oder Fisch außen gründlich trocknen; das Wasserbecken nach dem Garen reinigen und desinfizieren.",
+      "heatUpMinutes": 15
     },
     {
       "id": "kuechenmaschine",
@@ -196,7 +200,8 @@
       "id": "fritteuse",
       "name": "Fritteuse",
       "category": "Kochen",
-      "hygiene": "Öl regelmäßig wechseln und Körbe nach Gebrauch reinigen; rohe und frittierte Speisen mit getrenntem Besteck handhaben."
+      "hygiene": "Öl regelmäßig wechseln und Körbe nach Gebrauch reinigen; rohe und frittierte Speisen mit getrenntem Besteck handhaben.",
+      "heatUpMinutes": 10
     },
     {
       "id": "mikrowelle",

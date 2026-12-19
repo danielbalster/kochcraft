@@ -1,3 +1,4 @@
+import { effectiveLeadTimeMinutes } from './prepRequirements.ts';
 import type {
   CookingStep,
   Ingredient,
@@ -90,6 +91,7 @@ function cloneIngredient(ingredient: Ingredient, id: string, scale: number): Ing
     ...ingredient,
     id,
     alternatives: ingredient.alternatives ? [...ingredient.alternatives] : undefined,
+    prepRequirement: ingredient.prepRequirement ? { ...ingredient.prepRequirement } : undefined,
   };
   if (ingredient.amount !== undefined) {
     copy.amount = roundAmount(ingredient.amount * scale);
@@ -103,6 +105,7 @@ function mergeEquipment(base: RecipeEquipment[], additions: RecipeEquipment[]): 
     const existing = next.find((item) => item.id === addition.id);
     if (existing) {
       existing.mandatory = existing.mandatory || addition.mandatory;
+      existing.heatUpMinutes = existing.heatUpMinutes ?? addition.heatUpMinutes;
     } else {
       next.push({ ...addition });
     }
@@ -209,7 +212,12 @@ function resolveNode(
     equipment = mergeEquipment(equipment, block.equipment);
   }
 
-  let leadTimeMinutes = recipe.leadTimeMinutes;
+  let leadTimeMinutes = effectiveLeadTimeMinutes({
+    ...recipe,
+    ingredients,
+    equipment,
+    preparation,
+  });
   for (const block of blocks) {
     leadTimeMinutes = Math.max(leadTimeMinutes, block.leadTimeMinutes);
   }

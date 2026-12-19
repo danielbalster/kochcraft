@@ -88,12 +88,23 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
       add(context, `${label} verweist auf ein unbekanntes Basisrezept "${ingredient.subRecipeId}".`);
     }
   };
+  const validatePrepRequirement = (ingredient: Ingredient, context: ValidationSection, label: string) => {
+    const requirement = ingredient.prepRequirement;
+    if (!requirement) return;
+    if (!isNonEmpty(requirement.label)) {
+      add(context, `${label} braucht eine Bezeichnung für den Vorbereitungszustand.`);
+    }
+    if (!isNonNegative(requirement.durationMinutes)) {
+      add(context, `Wartezeit von ${label} darf nicht negativ sein.`);
+    }
+  };
   for (const ingredient of recipe.ingredients) {
     if (!isNonEmpty(ingredient.id)) add('ingredients', 'Eine Zutat hat keine ID.');
     if (!isNonEmpty(ingredient.name)) add('ingredients', `Zutat "${ingredient.id || 'ohne ID'}" hat keinen Namen.`);
     if (!isNonNegative(ingredient.amount)) {
       add('ingredients', `Menge von "${ingredient.name || ingredient.id}" darf nicht negativ sein.`);
     }
+    validatePrepRequirement(ingredient, 'ingredients', `Zutat "${ingredient.name || ingredient.id}"`);
     validateSubRecipeReference(ingredient, 'ingredients', `Zutat "${ingredient.name || ingredient.id}"`);
   }
   if (recipesById) {
@@ -110,6 +121,9 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     if (!isNonEmpty(item.id)) add('equipment', 'Ein Gerät hat keine ID.');
     if (catalogIds && !catalogIds.has(item.id)) {
       add('equipment', `Gerät "${item.id}" ist nicht im Katalog vorhanden.`);
+    }
+    if (!isNonNegative(item.heatUpMinutes)) {
+      add('equipment', `Vorheizzeit von "${item.id}" darf nicht negativ sein.`);
     }
   }
 
@@ -258,6 +272,14 @@ function validateCompiler(
         if (!isNonNegative(ingredient.amount)) {
           add('compiler', `Menge in Option "${option.name || option.id}" darf nicht negativ sein.`);
         }
+        if (ingredient.prepRequirement) {
+          if (!isNonEmpty(ingredient.prepRequirement.label)) {
+            add('compiler', `Zutat in Option "${option.name || option.id}" braucht eine Bezeichnung für den Vorbereitungszustand.`);
+          }
+          if (!isNonNegative(ingredient.prepRequirement.durationMinutes)) {
+            add('compiler', `Wartezeit einer Zutat in Option "${option.name || option.id}" darf nicht negativ sein.`);
+          }
+        }
         if (ingredient.subRecipeId !== undefined) {
           if (!isNonEmpty(ingredient.subRecipeId)) {
             add('compiler', `Zutat in Option "${option.name || option.id}" hat eine leere Basisrezept-Referenz.`);
@@ -271,6 +293,9 @@ function validateCompiler(
       for (const item of option.equipment ?? []) {
         if (catalogIds && !catalogIds.has(item.id)) {
           add('compiler', `Gerät "${item.id}" in Option "${option.name || option.id}" ist nicht im Katalog vorhanden.`);
+        }
+        if (!isNonNegative(item.heatUpMinutes)) {
+          add('compiler', `Vorheizzeit von "${item.id}" in Option "${option.name || option.id}" darf nicht negativ sein.`);
         }
       }
       const optionPhaseIds = new Set(basePhaseIds);

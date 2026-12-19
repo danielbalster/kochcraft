@@ -10,6 +10,12 @@ export interface DietFlags {
   kosher?: boolean;
 }
 
+export interface IngredientPrepRequirement {
+  label: string;
+  description?: string;
+  durationMinutes?: number;
+}
+
 export interface Ingredient extends DietFlags {
   id: string;
   catalogId?: string;
@@ -20,11 +26,13 @@ export interface Ingredient extends DietFlags {
   mandatory: boolean;
   alternatives?: string[];
   note?: string;
+  prepRequirement?: IngredientPrepRequirement;
 }
 
 export interface RecipeEquipment {
   id: string;
   mandatory: boolean;
+  heatUpMinutes?: number;
 }
 
 export interface EquipmentItem {
@@ -35,6 +43,7 @@ export interface EquipmentItem {
   usage?: string;
   notes?: string;
   hygiene?: string;
+  heatUpMinutes?: number;
 }
 
 export interface EquipmentCatalog {

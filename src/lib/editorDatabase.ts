@@ -357,6 +357,10 @@ function normalizeCollectionItem<T extends StoredItem>(
       usage: typeof record.usage === 'string' ? record.usage : undefined,
       notes: typeof record.notes === 'string' ? record.notes : undefined,
       hygiene: typeof record.hygiene === 'string' ? record.hygiene : undefined,
+      heatUpMinutes:
+        typeof record.heatUpMinutes === 'number' && Number.isFinite(record.heatUpMinutes)
+          ? record.heatUpMinutes
+          : undefined,
       ...meta,
     };
     return item as T;

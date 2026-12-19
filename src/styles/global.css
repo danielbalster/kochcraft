@@ -2619,6 +2619,18 @@ ol {
   cursor: pointer;
 }
 
+.editor-heatup-field {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.input-small {
+  width: 76px;
+  padding: 5px 8px;
+  font-size: 0.82rem;
+}
+
 .editor-details {
   border-top: 1px dashed var(--border);
   padding-top: 10px;

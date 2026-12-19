@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, and the dietary filters with kitchen hygiene notes are implemented and build successfully. Specifications touched in the latest feature change await user approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes and the Prep Requirements feature are implemented and build successfully. Implemented specifications await user approval.
 
 ## Feature Status
 
@@ -29,6 +29,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Development Workflow](specs/development-workflow/state.md) | implemented | approved | Skill, specs, approval gate, handover |
 | [Sub-Recipes](specs/sub-recipes/state.md) | implemented | approved | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
 | [Dietary Filters](specs/dietary-filters/state.md) | implemented | pending user approval | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
+| [Prep Requirements](specs/prep-requirements/state.md) | implemented | pending user approval | Heat-up times and ingredient state requirements as advance tasks, derived lead time, flow lead segment |
 
 ## What Exists
 
@@ -54,7 +55,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Ingredient check-in with scaled amounts, mandatory/optional tags and alternatives.
 - Time plan with total, lead, buffer, start-before-serving and compact concurrent flow graph.
 - Equipment selection with mandatory pre-ticking, recipe-relevant equipment filtering and appliance-specific step variants for kitchen machine with cooking function, air fryer, steamer, sous-vide unit and plancha; catalog uses generic names without brands.
-- Preparation checklist with persistence.
+- Preparation checklist with persistence, merged with generated heat-up tasks and ingredient state requirement tasks; derived lead time and time plan flow lead segment; editor and database authoring for heat-up defaults, recipe overrides and ingredient requirements.
 - Cooking mode with large countdown, one-minute extension, parallel background timers, confirmations, visual/acoustic/vibration/system alerts, progress resume and wake lock.
 - Install page at `/installieren` with QR code, native browser install prompt, Android/iOS guidance, print template and header/home entry points.
 - Spec-driven workflow with skill, feature documents, handover files and approval tracking.
@@ -77,10 +78,11 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Next Steps
 
-1. Collect user approval for the dietary filters, hygiene notes and touched feature specifications.
-2. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
-3. Replace generated recipe illustrations with photographs when available.
-4. Continue using the spec-driven-development skill for new features, changes and session close.
+1. Collect user approval for the prep requirements, dietary filters, hygiene notes and touched feature specifications.
+2. Refine heat-up defaults and seed ingredient requirements based on user feedback.
+3. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
+4. Replace generated recipe illustrations with photographs when available.
+5. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 

@@ -41,6 +41,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | [development-workflow](development-workflow/spec.md) | implemented | approved | Spec-driven skill, approval gate and session handover |
 | [sub-recipes](sub-recipes/spec.md) | implemented | approved | Reusable component recipes referenced from parent ingredients, optional full include |
 | [dietary-filters](dietary-filters/spec.md) | implemented | pending user approval | Persisted global vegan/vegetarian/halal/kosher flags and filters for recipes and ingredients, kitchen hygiene notes |
+| [prep-requirements](prep-requirements/spec.md) | implemented | pending user approval | Appliance heat-up times and ingredient state requirements as advance tasks, derived lead time and flow lead segment |
 
 ## Current Snapshot
 
@@ -57,4 +58,5 @@ A feature is final only after explicit user approval. Completed implementation i
 - Food Compiler is implemented with eleven German seed compiler recipes, including a bread compiler, Couscous-Salat and the Auflauf compiler for noodle or potato bases, sauces, cheeses, vegetables and proteins.
 - Sub-recipes are implemented: first-class `Basisrezepte` recipes referenced from parent ingredients, pre-made by default and optionally merged into the parent flow; dressings, sauces, doughs, marinades, pastes and bases are extracted across the recipe collection and compiler options.
 - Dietary flags (vegan, vegetarian, halal, kosher) cover all ingredients, a persisted global filter applies strictly to recipes, compiler options, check-in and the editor database, and equipment entries carry kitchen hygiene notes with general hygiene rules.
+- Prep requirements are implemented: appliance heat-up defaults with recipe overrides and per-recipe ingredient state requirements feed generated preparation tasks, derived lead time and the flow lead segment, with editor authoring and validation.
 - See `HANDOVER.md` for current focus and next steps.

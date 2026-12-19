@@ -46,7 +46,12 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "prepRequirement": {
+        "label": "Abspülen",
+        "description": "Reis waschen, bis das Wasser klar läuft, und abtropfen lassen.",
+        "durationMinutes": 5
+      }
     },
     {
       "id": "zwiebel",

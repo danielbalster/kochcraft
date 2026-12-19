@@ -131,7 +131,12 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "prepRequirement": {
+        "label": "Zimmertemperatur",
+        "description": "Butter rechtzeitig aus dem Kühlschrank nehmen, damit sie weich ist.",
+        "durationMinutes": 30
+      }
     }
   ],
   "equipment": [

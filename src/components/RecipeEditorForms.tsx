@@ -6,6 +6,7 @@ import type {
   CompilerOptionStep,
   EquipmentItem,
   Ingredient,
+  IngredientPrepRequirement,
   Phase,
   PreparationTask,
   Recipe,
@@ -229,6 +230,16 @@ export function IngredientListEditor({
       ...ingredients,
       { id: makeId('zutat'), name: '', mandatory: true },
     ]);
+  const updateRequirement = (index: number, patch: Partial<IngredientPrepRequirement>) => {
+    const current = ingredients[index].prepRequirement;
+    const merged: IngredientPrepRequirement = { label: '', ...(current ?? {}), ...patch };
+    const label = merged.label.trim();
+    const description = merged.description?.trim() ? merged.description : undefined;
+    const next = label || description || merged.durationMinutes !== undefined
+      ? { label, description, durationMinutes: merged.durationMinutes }
+      : undefined;
+    update(index, { prepRequirement: next });
+  };
   const catalogById = new Map(ingredientCatalog.map((item) => [item.id, item]));
   const subRecipeOptions = recipes
     .filter((recipe) => recipe.id !== currentRecipeId)
@@ -358,6 +369,37 @@ export function IngredientListEditor({
                   <span>Hinweis</span>
                   <input className="input" value={ingredient.note ?? ''} onChange={(e) => update(index, { note: e.target.value })} />
                 </label>
+                <label className="field">
+                  <span>Vorbereitungszustand</span>
+                  <input
+                    className="input"
+                    placeholder="z. B. Zimmertemperatur"
+                    value={ingredient.prepRequirement?.label ?? ''}
+                    onChange={(e) => updateRequirement(index, { label: e.target.value })}
+                  />
+                </label>
+                <label className="field">
+                  <span>Wartezeit (Min.)</span>
+                  <input
+                    className="input"
+                    type="number"
+                    min={0}
+                    value={ingredient.prepRequirement?.durationMinutes ?? ''}
+                    onChange={(e) =>
+                      updateRequirement(index, {
+                        durationMinutes: e.target.value === '' ? undefined : Number(e.target.value),
+                      })
+                    }
+                  />
+                </label>
+                <label className="field field-wide">
+                  <span>Beschreibung des Zustands</span>
+                  <input
+                    className="input"
+                    value={ingredient.prepRequirement?.description ?? ''}
+                    onChange={(e) => updateRequirement(index, { description: e.target.value })}
+                  />
+                </label>
                 {DIET_FLAG_ORDER.map((flag) => {
                   const value = ingredient[flag];
                   return (
@@ -471,6 +513,15 @@ export function EquipmentPicker({
   const setMandatory = (id: string, mandatory: boolean) => {
     onChange(value.map((item) => (item.id === id ? { ...item, mandatory } : item)));
   };
+  const setHeatUp = (id: string, heatUpMinutes: number | undefined) => {
+    onChange(
+      value.map((item) =>
+        item.id === id
+          ? { ...item, heatUpMinutes: heatUpMinutes === undefined || Number.isNaN(heatUpMinutes) ? undefined : heatUpMinutes }
+          : item,
+      ),
+    );
+  };
   return (
     <div className="check-picker">
       {catalog.map((item) => {
@@ -482,14 +533,31 @@ export function EquipmentPicker({
               <span>{item.name}</span>
             </label>
             {selected ? (
-              <label className="checkbox-inline checkbox-inline-small">
-                <input
-                  type="checkbox"
-                  checked={selected.mandatory}
-                  onChange={(event) => setMandatory(item.id, event.target.checked)}
-                />
-                <span>Pflicht</span>
-              </label>
+              <>
+                <label className="checkbox-inline checkbox-inline-small">
+                  <input
+                    type="checkbox"
+                    checked={selected.mandatory}
+                    onChange={(event) => setMandatory(item.id, event.target.checked)}
+                  />
+                  <span>Pflicht</span>
+                </label>
+                <label className="editor-inline-row editor-heatup-field">
+                  <span className="fine-print">
+                    Vorheizen (Min.){item.heatUpMinutes !== undefined ? `, Standard ${item.heatUpMinutes}` : ''}
+                  </span>
+                  <input
+                    className="input input-small"
+                    type="number"
+                    min={0}
+                    placeholder={item.heatUpMinutes !== undefined ? String(item.heatUpMinutes) : '–'}
+                    value={selected.heatUpMinutes ?? ''}
+                    onChange={(event) =>
+                      setHeatUp(item.id, event.target.value === '' ? undefined : Number(event.target.value))
+                    }
+                  />
+                </label>
+              </>
             ) : null}
           </div>
         );
@@ -507,6 +575,18 @@ export function EquipmentPicker({
               onChange={(event) => setMandatory(item.id, event.target.checked)}
             />
             <span>Pflicht</span>
+          </label>
+          <label className="editor-inline-row editor-heatup-field">
+            <span className="fine-print">Vorheizen (Min.)</span>
+            <input
+              className="input input-small"
+              type="number"
+              min={0}
+              value={item.heatUpMinutes ?? ''}
+              onChange={(event) =>
+                setHeatUp(item.id, event.target.value === '' ? undefined : Number(event.target.value))
+              }
+            />
           </label>
         </div>
       ))}

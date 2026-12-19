@@ -1,0 +1,79 @@
+# Spec: Prep Requirements
+
+## Purpose
+
+Prep requirements cover kitchen tools that need advance heat-up and ingredients that must reach a specific state or temperature before use, such as an oven to preheat or butter at room temperature.
+
+## Goals
+
+- Make appliance heat-up times visible and checkable before cooking starts.
+- Make ingredient state requirements such as room temperature, draining or rinsing visible where ingredients are gathered and prepared.
+- Feed every advance requirement into the derived lead time and the time plan flow graph.
+- Keep the definitions authorable in the Recipe Editor and the reference databases.
+
+## Scope
+
+In scope: catalog heat-up defaults per appliance, per-recipe heat-up overrides, per-recipe ingredient state requirements, generated advance tasks in the preparation checklist, derived lead time, time plan flow graph lead segment, hints on recipe detail and ingredient check-in, editor authoring, validation and seed content.
+
+Out of scope: live countdown timers or alerts for heat-up and resting during cooking, appliance control, and catalog-wide ingredient requirement defaults.
+
+## Functional Requirements
+
+### Appliance heat-up
+
+- Equipment catalog items may define a default heat-up time in minutes.
+- A recipe equipment entry may override the catalog heat-up time; an override of zero disables the heat-up task for that recipe.
+- Selected equipment with an effective heat-up time generates an advance task named after the appliance with the heat-up duration.
+- Only equipment that is selected for the recipe contributes a heat-up task: mandatory equipment always, optional equipment only when ticked on the equipment screen.
+- Appliances that typically need heat-up, such as oven, plancha, air fryer, sous-vide circulator and deep fryer, carry catalog defaults.
+
+### Ingredient state requirements
+
+- A recipe ingredient may carry one state requirement with a German label, an optional description and an optional duration in minutes.
+- Requirements cover states such as room temperature, draining, rinsing or soaking.
+- Ingredients without a requirement generate no task and show no badge.
+- Each requirement generates an advance task linked to the ingredient, with the ingredient name and requirement label as task title.
+
+### Advance tasks
+
+- The preparation checklist merges explicit recipe preparation tasks with generated heat-up and ingredient requirement tasks.
+- Generated tasks appear in a deterministic order: heat-up tasks first, then explicit preparation tasks, then ingredient requirement tasks.
+- Generated tasks carry the same card layout, duration pill, ingredient and equipment tags and persisted completion as explicit tasks.
+- Task completion is stored per recipe in the existing preparation progress and survives reloads.
+
+### Derived lead time
+
+- The effective lead time is the longest advance duration: generated heat-up tasks, generated ingredient requirement tasks and explicit preparation tasks of an hour or more.
+- The recipe's manual lead time remains a minimum; the effective value is never lower than it.
+- The effective lead time drives the recipe detail meta, time plan summary, start-before-serving value and compiler summary.
+- Compiler compilation and sub-recipe resolution derive the lead time from their merged ingredients, preparation and equipment.
+
+### Time plan flow graph
+
+- When an effective lead time exists, the flow graph shows a lead segment before the recipe phases containing the advance tasks as phase bars.
+- Recipe phases are shifted by the effective lead time and the axis covers lead plus active time.
+- Without lead time the flow graph stays unchanged.
+
+### Visibility
+
+- Recipe detail shows a preparation requirements hint listing ingredient state requirements and appliance heat-up hints with durations.
+- Ingredient check-in shows a badge for the requirement label on the affected ingredient row.
+- Preparation checklist shows the generated tasks with their duration, description, ingredient tag or equipment tag.
+- Time plan lead-time hint lists the advance tasks with durations.
+
+### Authoring and validation
+
+- The Recipe Editor ingredient form edits the state requirement label, description and duration.
+- The Recipe Editor equipment selection edits the per-recipe heat-up override.
+- The editor equipment database form edits the catalog heat-up default.
+- Recipe validation reports a missing requirement label and negative durations or heat-up times.
+- Imported recipes and imported editor databases preserve the new fields through normalization.
+- The `window.kochcraft` machine interface exposes the new fields in recipe and database payloads.
+
+## Success Criteria
+
+- A recipe using the oven shows a heat-up task, includes the heat-up duration in the lead time and displays a lead segment in the time plan.
+- A recipe ingredient with room temperature, draining or rinsing shows its badge in the check-in, a hint on recipe detail and a checkable preparation task.
+- Ticking an optional appliance with a catalog heat-up time adds its heat-up task and raises the effective lead time where applicable.
+- An oven override of zero removes the heat-up task and its lead-time contribution.
+- All seed recipes remain valid and build successfully.

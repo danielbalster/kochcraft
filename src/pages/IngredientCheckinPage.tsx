@@ -6,7 +6,7 @@ import { DietaryFilterBar } from '../components/DietaryFilterBar';
 import { SubRecipePanel } from '../components/SubRecipePanel';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import { ingredientMatchesDiet } from '../lib/dietary';
-import { ingredientAmountLabel } from '../lib/recipes';
+import { formatMinutes, ingredientAmountLabel } from '../lib/recipes';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
 import type { Ingredient, IngredientCheck } from '../lib/types';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
@@ -166,6 +166,14 @@ export function IngredientCheckinPage() {
                     <span className="ingredient-name">{displayName}</span>
                     {activeAlternative ? <span className="pill pill-soft">Alternative</span> : null}
                     {ingredient.subRecipeId ? <span className="pill pill-soft">Basisrezept</span> : null}
+                    {ingredient.prepRequirement?.label?.trim() ? (
+                      <span className="pill pill-soft" title={ingredient.prepRequirement.description}>
+                        {ingredient.prepRequirement.label}
+                        {ingredient.prepRequirement.durationMinutes
+                          ? ` · ${formatMinutes(ingredient.prepRequirement.durationMinutes)}`
+                          : ''}
+                      </span>
+                    ) : null}
                     <span className={`pill ${ingredient.mandatory ? 'pill-mandatory' : 'pill-optional'}`}>
                       {ingredient.mandatory ? 'Pflicht' : 'Optional'}
                     </span>

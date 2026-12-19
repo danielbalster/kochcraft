@@ -30,7 +30,12 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "prepRequirement": {
+        "label": "Abtropfen",
+        "description": "Kichererbsen abgießen, abspülen und gut abtropfen lassen.",
+        "durationMinutes": 5
+      }
     },
     {
       "id": "dressing",
@@ -87,7 +92,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "prepRequirement": {
+        "label": "Waschen & trocknen",
+        "description": "Blattsalat waschen, gut abtropfen lassen und trocken schleudern."
+      }
     },
     {
       "id": "mandeln",

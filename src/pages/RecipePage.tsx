@@ -8,16 +8,20 @@ import {
   assetUrl,
   formatMinutes,
   getMandatoryEquipmentIds,
+  getSelectedEquipment,
   recipeSeasonsLabel,
 } from '../lib/recipes';
 import { primeAudio } from '../lib/audio';
 import { recipeDietFlags, recipeMatchesDiet } from '../lib/dietary';
+import { effectiveLeadTimeMinutes, leadTimeTasks } from '../lib/prepRequirements';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
 import { requestNotificationPermission } from '../lib/notifications';
+import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function RecipePage() {
   const { id } = useParams();
+  const catalogData = useEquipmentCatalog();
   const { activeFlags, hasActiveFilters, clearFlags } = useDietaryFilters();
   const {
     recipe,
@@ -35,7 +39,7 @@ export function RecipePage() {
   } = useFlowRecipe(id);
   const portions = recipe ? state.portions ?? recipe.servings : 1;
 
-  if (!loaded) {
+  if (!loaded || !catalogData) {
     return (
       <div className="page">
         <p className="status-note">Rezept wird geladen ...</p>
@@ -55,8 +59,14 @@ export function RecipePage() {
 
   const mandatoryEquipment = getMandatoryEquipmentIds(recipe);
   const equipmentCount = mandatoryEquipment.length;
-  const hasLeadTime = recipe.leadTimeMinutes > 0;
-  const leadPrep = recipe.preparation.filter((task) => (task.durationMinutes ?? 0) >= 60);
+  const catalog = catalogData.equipment;
+  const selectedEquipment = getSelectedEquipment(recipe, state.equipment);
+  const leadTimeMinutes = effectiveLeadTimeMinutes(recipe, catalog, selectedEquipment);
+  const hasLeadTime = leadTimeMinutes > 0;
+  const leadTasks = leadTimeTasks(recipe, catalog, selectedEquipment);
+  const ingredientRequirements = recipe.ingredients.filter(
+    (ingredient) => Boolean(ingredient.prepRequirement?.label?.trim()),
+  );
 
   const changePortions = (delta: number) => {
     if (!loaded) return;
@@ -156,15 +166,32 @@ export function RecipePage() {
             </span>
             <span>
               <TimerIcon width={18} height={18} />
-              {hasLeadTime ? `Vorlauf ${formatMinutes(recipe.leadTimeMinutes)}` : 'Kein Vorlauf'}
+              {hasLeadTime ? `Vorlauf ${formatMinutes(leadTimeMinutes)}` : 'Kein Vorlauf'}
             </span>
             <span>{recipeSeasonsLabel(recipe)}</span>
           </div>
 
-          {hasLeadTime && leadPrep.length > 0 ? (
+          {hasLeadTime && leadTasks.length > 0 ? (
             <div className="info-box">
               <strong>Vorlauf einplanen:</strong>{' '}
-              {leadPrep.map((task) => task.title).join(', ')}
+              {leadTasks
+                .map((task) => `${task.title} (${formatMinutes(task.durationMinutes ?? 0)})`)
+                .join(', ')}
+            </div>
+          ) : null}
+
+          {ingredientRequirements.length > 0 ? (
+            <div className="info-box">
+              <strong>Zutaten vorbereiten:</strong>{' '}
+              {ingredientRequirements
+                .map((ingredient) => {
+                  const requirement = ingredient.prepRequirement!;
+                  const duration = requirement.durationMinutes
+                    ? ` (${formatMinutes(requirement.durationMinutes)})`
+                    : '';
+                  return `${ingredient.name}: ${requirement.label}${duration}`;
+                })
+                .join(', ')}
             </div>
           ) : null}
 

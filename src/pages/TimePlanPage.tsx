@@ -3,14 +3,21 @@ import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
 import { ChevronRightIcon, ClockIcon, TimerIcon } from '../components/Icons';
 import { FlowGraph } from '../components/FlowGraph';
-import { formatMinutes } from '../lib/recipes';
+import {
+  effectiveLeadTimeMinutes,
+  flowPhasesWithLead,
+  leadTimeTasks,
+} from '../lib/prepRequirements';
+import { formatMinutes, getSelectedEquipment } from '../lib/recipes';
+import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
 
 export function TimePlanPage() {
   const { id } = useParams();
-  const { recipe, loaded, ready, missingSlots } = useFlowRecipe(id);
+  const catalogData = useEquipmentCatalog();
+  const { recipe, state, loaded, ready, missingSlots } = useFlowRecipe(id);
 
-  if (!loaded) {
+  if (!loaded || !catalogData) {
     return (
       <div className="page">
         <p className="status-note">Zeitplan wird geladen ...</p>
@@ -31,8 +38,12 @@ export function TimePlanPage() {
     return <CompilerNotice recipe={recipe} missingSlots={missingSlots} />;
   }
 
-  const startBefore = recipe.leadTimeMinutes + recipe.totalMinutes;
-  const leadTasks = recipe.preparation.filter((task) => (task.durationMinutes ?? 0) >= 60);
+  const catalog = catalogData.equipment;
+  const selectedEquipment = getSelectedEquipment(recipe, state.equipment);
+  const leadTimeMinutes = effectiveLeadTimeMinutes(recipe, catalog, selectedEquipment);
+  const startBefore = leadTimeMinutes + recipe.totalMinutes;
+  const leadTasks = leadTimeTasks(recipe, catalog, selectedEquipment);
+  const flow = flowPhasesWithLead(recipe, leadTasks, leadTimeMinutes);
 
   return (
     <div className="page page-timeplan">
@@ -54,8 +65,8 @@ export function TimePlanPage() {
           <span className="stat-label">
             <ClockIcon width={16} height={16} /> Vorlauf
           </span>
-          <strong>{formatMinutes(recipe.leadTimeMinutes)}</strong>
-          <span className="stat-hint">{recipe.leadTimeMinutes > 0 ? 'vorher beginnen' : 'nicht nötig'}</span>
+          <strong>{formatMinutes(leadTimeMinutes)}</strong>
+          <span className="stat-hint">{leadTimeMinutes > 0 ? 'vorher beginnen' : 'nicht nötig'}</span>
         </article>
         <article className="stat-card">
           <span className="stat-label">Puffer</span>
@@ -71,7 +82,7 @@ export function TimePlanPage() {
         </article>
       </section>
 
-      {recipe.leadTimeMinutes > 0 ? (
+      {leadTimeMinutes > 0 ? (
         <div className="info-box">
           <strong>Vorlauf:</strong>{' '}
           {leadTasks.length > 0
@@ -83,9 +94,9 @@ export function TimePlanPage() {
       <section className="card flow-card" aria-labelledby="flow-graph-heading">
         <div className="section-head">
           <h2 id="flow-graph-heading">Ablauf</h2>
-          <span className="section-count">{formatMinutes(recipe.totalMinutes)}</span>
+          <span className="section-count">{formatMinutes(flow.totalMinutes)}</span>
         </div>
-        <FlowGraph phases={recipe.phases} totalMinutes={recipe.totalMinutes} />
+        <FlowGraph phases={flow.phases} totalMinutes={flow.totalMinutes} />
       </section>
 
       <div className="page-actions">

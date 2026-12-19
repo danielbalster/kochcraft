@@ -1,3 +1,4 @@
+import { effectiveLeadTimeMinutes } from './prepRequirements.ts';
 import type {
   CompilerOption,
   CompilerOptionStep,
@@ -125,12 +126,14 @@ function mergeIngredients(base: Ingredient[], additions: Ingredient[] | undefine
   const next: Ingredient[] = base.map((ingredient) => ({
     ...ingredient,
     alternatives: ingredient.alternatives ? [...ingredient.alternatives] : undefined,
+    prepRequirement: ingredient.prepRequirement ? { ...ingredient.prepRequirement } : undefined,
   }));
   for (const addition of additions) {
     const index = next.findIndex((ingredient) => ingredient.id === addition.id);
     const copy: Ingredient = {
       ...addition,
       alternatives: addition.alternatives ? [...addition.alternatives] : undefined,
+      prepRequirement: addition.prepRequirement ? { ...addition.prepRequirement } : undefined,
     };
     if (index === -1) {
       next.push(copy);
@@ -149,7 +152,11 @@ function mergeEquipment(base: RecipeEquipment[], additions: RecipeEquipment[] | 
     if (index === -1) {
       next.push({ ...addition });
     } else {
-      next[index] = { ...next[index], mandatory: next[index].mandatory || addition.mandatory };
+      next[index] = {
+        ...next[index],
+        mandatory: next[index].mandatory || addition.mandatory,
+        heatUpMinutes: next[index].heatUpMinutes ?? addition.heatUpMinutes,
+      };
     }
   }
   return next;
@@ -236,6 +243,7 @@ export function compileRecipe(recipe: Recipe, selection?: CompilerSelection): Re
     ingredients: recipe.ingredients.map((ingredient) => ({
       ...ingredient,
       alternatives: ingredient.alternatives ? [...ingredient.alternatives] : undefined,
+      prepRequirement: ingredient.prepRequirement ? { ...ingredient.prepRequirement } : undefined,
     })),
     equipment: recipe.equipment.map((item) => ({ ...item })),
     preparation: recipe.preparation.map((task) => ({
@@ -257,7 +265,6 @@ export function compileRecipe(recipe: Recipe, selection?: CompilerSelection): Re
   };
 
   let timingChanged = false;
-  let optionLeadTime = 0;
 
   for (const slot of recipe.compiler!.slots) {
     const selectedIds = effective[slot.id] ?? [];
@@ -267,11 +274,6 @@ export function compileRecipe(recipe: Recipe, selection?: CompilerSelection): Re
       applyOption(state, option);
       if ((option.phases && option.phases.length > 0) || (option.steps ?? []).some((step) => step.durationMinutes !== undefined)) {
         timingChanged = true;
-      }
-      for (const task of option.preparation ?? []) {
-        if ((task.durationMinutes ?? 0) >= 60) {
-          optionLeadTime = Math.max(optionLeadTime, task.durationMinutes ?? 0);
-        }
       }
     }
   }
@@ -286,6 +288,12 @@ export function compileRecipe(recipe: Recipe, selection?: CompilerSelection): Re
   }
 
   const { compiler: _compiler, ...base } = recipe;
+  const leadTimeMinutes = effectiveLeadTimeMinutes({
+    ...recipe,
+    ingredients: state.ingredients,
+    equipment: state.equipment,
+    preparation: state.preparation,
+  });
   return {
     ...base,
     images: [...recipe.images],
@@ -298,7 +306,7 @@ export function compileRecipe(recipe: Recipe, selection?: CompilerSelection): Re
     preparation: state.preparation,
     steps: state.steps,
     totalMinutes,
-    leadTimeMinutes: Math.max(recipe.leadTimeMinutes, optionLeadTime),
+    leadTimeMinutes,
   };
 }
 
