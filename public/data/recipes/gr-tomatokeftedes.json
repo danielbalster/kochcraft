@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "tomate",
+      "catalogId": "tomate",
       "name": "Reife Tomaten",
       "mandatory": true,
       "amount": 5,
@@ -29,6 +30,7 @@
     },
     {
       "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -43,6 +45,7 @@
     },
     {
       "id": "petersilie",
+      "catalogId": "petersilie",
       "name": "Petersilie",
       "mandatory": true,
       "amount": 0.5,
@@ -50,6 +53,7 @@
     },
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 5,
@@ -57,6 +61,7 @@
     },
     {
       "id": "backpulver",
+      "catalogId": "backpulver",
       "name": "Backpulver",
       "mandatory": true,
       "amount": 0.5,
@@ -64,6 +69,7 @@
     },
     {
       "id": "feta",
+      "catalogId": "feta-schaf",
       "name": "Feta",
       "mandatory": false,
       "amount": 80,
@@ -74,6 +80,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 4,
@@ -81,11 +88,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -117,6 +126,14 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

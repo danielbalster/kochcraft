@@ -23,6 +23,7 @@
   "ingredients": [
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "amount": 2,
       "unit": "Stk.",
@@ -30,6 +31,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauch",
       "amount": 3,
       "unit": "Zehen",
@@ -37,6 +39,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "amount": 20,
       "unit": "g",
@@ -64,11 +67,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -96,6 +101,18 @@
     },
     {
       "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

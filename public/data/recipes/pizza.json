@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "teig-mehl",
+      "catalogId": "weizenmehl",
       "name": "Weizenmehl Type 00",
       "amount": 500,
       "unit": "g",
@@ -44,6 +45,7 @@
     },
     {
       "id": "teig-hefe",
+      "catalogId": "hefe",
       "name": "Frische Hefe",
       "amount": 7,
       "unit": "g",
@@ -55,6 +57,7 @@
     },
     {
       "id": "teig-salz",
+      "catalogId": "salz",
       "name": "Salz",
       "amount": 10,
       "unit": "g",
@@ -62,6 +65,7 @@
     },
     {
       "id": "teig-oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "amount": 2,
       "unit": "EL",
@@ -107,6 +111,10 @@
     },
     {
       "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],
@@ -539,6 +547,7 @@
               },
               {
                 "id": "oregano",
+                "catalogId": "oregano",
                 "name": "Getrockneter Oregano",
                 "amount": 1,
                 "unit": "TL",
@@ -560,6 +569,7 @@
               },
               {
                 "id": "knoblauch",
+                "catalogId": "knoblauch",
                 "name": "Knoblauchzehe",
                 "amount": 1,
                 "unit": "Stk.",
@@ -616,6 +626,7 @@
             "ingredients": [
               {
                 "id": "kaese",
+                "catalogId": "kaese",
                 "name": "Mozzarella",
                 "amount": 200,
                 "unit": "g",
@@ -630,6 +641,7 @@
             "ingredients": [
               {
                 "id": "kaese",
+                "catalogId": "kaese",
                 "name": "Büffelmozzarella",
                 "amount": 250,
                 "unit": "g",
@@ -645,6 +657,7 @@
             "ingredients": [
               {
                 "id": "kaese",
+                "catalogId": "kaese",
                 "name": "Pflanzlicher Reibekäse",
                 "amount": 180,
                 "unit": "g",
@@ -659,6 +672,7 @@
             "ingredients": [
               {
                 "id": "kaese",
+                "catalogId": "kaese",
                 "name": "Feta",
                 "amount": 200,
                 "unit": "g",
@@ -674,6 +688,7 @@
             "ingredients": [
               {
                 "id": "kaese",
+                "catalogId": "kaese",
                 "name": "Vier-Käse-Mischung",
                 "mandatory": true,
                 "amount": 220,
@@ -716,6 +731,7 @@
             "ingredients": [
               {
                 "id": "pilze",
+                "catalogId": "champignon",
                 "name": "Champignons",
                 "amount": 150,
                 "unit": "g",
@@ -764,6 +780,7 @@
             "ingredients": [
               {
                 "id": "paprika",
+                "catalogId": "paprika",
                 "name": "Paprika",
                 "amount": 1,
                 "unit": "Stk.",
@@ -824,6 +841,7 @@
             "ingredients": [
               {
                 "id": "zwiebel",
+                "catalogId": "zwiebel-rot",
                 "name": "Rote Zwiebel",
                 "amount": 1,
                 "unit": "Stk.",
@@ -855,6 +873,7 @@
             "ingredients": [
               {
                 "id": "zucchini",
+                "catalogId": "zucchini",
                 "name": "Zucchini",
                 "mandatory": false,
                 "amount": 1,
@@ -928,6 +947,7 @@
             "ingredients": [
               {
                 "id": "basilikum",
+                "catalogId": "basilikum",
                 "name": "Frisches Basilikum",
                 "amount": 0.5,
                 "unit": "Bund",
@@ -989,6 +1009,7 @@
             "ingredients": [
               {
                 "id": "parmesan",
+                "catalogId": "parmesan",
                 "name": "Parmesan",
                 "amount": 40,
                 "unit": "g",

@@ -14,6 +14,7 @@ Approval: pending user approval
 - Ingredient database entries include preparation, storage, stock, freshness, cooling, nutrition, allergies and background fields and cover detailed vegetarian base ingredients.
 - The equipment seed includes preparation and multifunction accessories such as mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill and electric blender.
 - Recipe ingredients can select database entries with default unit and knowledge preview; units and processing forms use dropdowns with custom options.
+- Catalog recipes and compiler option ingredients reference matching ingredient database entries via `catalogId`.
 - Catalog recipe picker filters by name, category and tag with a search button.
 - Database JSON export and import merge with conflict branching; new seed versions merge on load with branch-on-conflict.
 - Machine interface exposes databases, catalog recipes, drafts and validation at `window.deepCuisine`.

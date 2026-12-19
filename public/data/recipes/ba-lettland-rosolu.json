@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 500,
@@ -53,6 +54,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -60,6 +62,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Eier",
       "mandatory": false,
       "amount": 2,
@@ -80,6 +83,7 @@
     },
     {
       "id": "senf",
+      "catalogId": "senf",
       "name": "Senf",
       "mandatory": true,
       "amount": 1,
@@ -87,6 +91,7 @@
     },
     {
       "id": "dill",
+      "catalogId": "dill",
       "name": "Dill",
       "mandatory": false,
       "amount": 0.5,
@@ -94,11 +99,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -123,6 +130,14 @@
     {
       "id": "herd",
       "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
     }
   ],
   "phases": [

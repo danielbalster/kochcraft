@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "kichererbsen",
+      "catalogId": "kichererbse",
       "name": "Kichererbsen (Dose)",
       "mandatory": true,
       "amount": 2,
@@ -32,6 +33,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "passierte-tomaten",
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 400,
@@ -39,6 +41,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -46,6 +49,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
@@ -53,6 +57,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 20,
@@ -77,6 +82,7 @@
     },
     {
       "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
       "name": "Kreuzkümmel",
       "mandatory": true,
       "amount": 1,
@@ -84,6 +90,7 @@
     },
     {
       "id": "korianderpulver",
+      "catalogId": "koriandersamen",
       "name": "Korianderpulver",
       "mandatory": true,
       "amount": 1,
@@ -91,6 +98,7 @@
     },
     {
       "id": "kurkuma",
+      "catalogId": "kurkuma",
       "name": "Kurkuma",
       "mandatory": true,
       "amount": 0.5,
@@ -98,6 +106,7 @@
     },
     {
       "id": "chili",
+      "catalogId": "chilischote",
       "name": "Chilischote",
       "mandatory": false,
       "amount": 1,
@@ -112,11 +121,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "koriander",
+      "catalogId": "korianderblatt",
       "name": "Koriander",
       "mandatory": false,
       "amount": 0.5,
@@ -154,6 +165,26 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

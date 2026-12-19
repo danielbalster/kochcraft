@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 300,
@@ -36,6 +37,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Ei",
       "mandatory": true,
       "amount": 1,
@@ -54,6 +56,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -61,6 +64,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 1,
@@ -68,6 +72,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": false,
       "amount": 40,
@@ -88,6 +93,7 @@
     },
     {
       "id": "dill",
+      "catalogId": "dill",
       "name": "Dill",
       "mandatory": false,
       "amount": 0.5,
@@ -95,11 +101,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -131,6 +139,18 @@
     },
     {
       "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

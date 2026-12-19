@@ -16,3 +16,6 @@
 - [x] Extend the equipment catalog with preparation and multifunction accessories.
 - [x] Add the vegetarian Kimchi recipe with ingredients, equipment, steps and illustration.
 - [x] Verify with tests, type check and production build.
+- [x] Link existing recipe and compiler ingredients to the ingredient reference database via catalogId.
+- [x] Assign matching accessories from the expanded equipment catalog to existing recipes.
+- [x] Add a test for ingredient catalog reference integrity.

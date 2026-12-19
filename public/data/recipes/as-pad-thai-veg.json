@@ -39,6 +39,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Eier",
       "mandatory": false,
       "amount": 2,
@@ -56,6 +57,7 @@
     },
     {
       "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -63,6 +65,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -80,6 +83,7 @@
     },
     {
       "id": "sojasauce",
+      "catalogId": "sojasauce",
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 2,
@@ -152,6 +156,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
       "mandatory": false
     }
   ],

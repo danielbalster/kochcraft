@@ -21,6 +21,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 200,
@@ -31,6 +32,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Kalte Butter",
       "mandatory": true,
       "amount": 100,
@@ -41,6 +43,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Ei",
       "mandatory": true,
       "amount": 1,
@@ -55,6 +58,7 @@
     },
     {
       "id": "zucchini",
+      "catalogId": "zucchini",
       "name": "Zucchini",
       "mandatory": true,
       "amount": 1,
@@ -62,6 +66,7 @@
     },
     {
       "id": "paprika",
+      "catalogId": "paprika",
       "name": "Paprika",
       "mandatory": true,
       "amount": 1,
@@ -69,6 +74,7 @@
     },
     {
       "id": "lauch",
+      "catalogId": "lauch",
       "name": "Lauch",
       "mandatory": true,
       "amount": 1,
@@ -76,6 +82,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -83,6 +90,7 @@
     },
     {
       "id": "eier",
+      "catalogId": "eier",
       "name": "Eier",
       "mandatory": true,
       "amount": 3,
@@ -90,6 +98,7 @@
     },
     {
       "id": "sahne",
+      "catalogId": "sahne",
       "name": "Sahne",
       "mandatory": true,
       "amount": 200,
@@ -100,6 +109,7 @@
     },
     {
       "id": "kaese",
+      "catalogId": "kaese",
       "name": "Geriebener Käse",
       "mandatory": true,
       "amount": 100,
@@ -110,6 +120,7 @@
     },
     {
       "id": "muskat",
+      "catalogId": "muskatnuss",
       "name": "Muskatnuss",
       "mandatory": true,
       "amount": 1,
@@ -117,11 +128,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -157,6 +170,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

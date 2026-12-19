@@ -43,6 +43,7 @@
     },
     {
       "id": "kaese",
+      "catalogId": "kaese",
       "name": "Geriebener Käse",
       "mandatory": true,
       "amount": 150,
@@ -53,6 +54,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 30,
@@ -63,6 +65,7 @@
     },
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 20,
@@ -70,6 +73,7 @@
     },
     {
       "id": "milch",
+      "catalogId": "milch",
       "name": "Milch",
       "mandatory": true,
       "amount": 250,
@@ -80,6 +84,7 @@
     },
     {
       "id": "senf",
+      "catalogId": "senf",
       "name": "Dijon-Senf",
       "mandatory": false,
       "amount": 1,
@@ -87,6 +92,7 @@
     },
     {
       "id": "muskat",
+      "catalogId": "muskatnuss",
       "name": "Muskatnuss",
       "mandatory": true,
       "amount": 1,
@@ -94,16 +100,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "schnittlauch",
+      "catalogId": "schnittlauch",
       "name": "Schnittlauch",
       "mandatory": false,
       "amount": 0.5,
@@ -133,6 +142,18 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

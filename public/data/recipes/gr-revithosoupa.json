@@ -23,6 +23,7 @@
   "ingredients": [
     {
       "id": "kichererbsen",
+      "catalogId": "kichererbse",
       "name": "Kichererbsen (getrocknet)",
       "mandatory": true,
       "amount": 250,
@@ -33,6 +34,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -40,6 +42,7 @@
     },
     {
       "id": "karotte",
+      "catalogId": "moehre",
       "name": "Karotte",
       "mandatory": true,
       "amount": 1,
@@ -54,6 +57,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "passierte-tomaten",
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 200,
@@ -61,6 +65,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 3,
@@ -68,6 +73,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 1,
@@ -75,6 +81,7 @@
     },
     {
       "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
       "name": "Lorbeerblatt",
       "mandatory": true,
       "amount": 1,
@@ -82,6 +89,7 @@
     },
     {
       "id": "oregano",
+      "catalogId": "oregano",
       "name": "Getrockneter Oregano",
       "mandatory": true,
       "amount": 1,
@@ -89,6 +97,7 @@
     },
     {
       "id": "thymian",
+      "catalogId": "thymian",
       "name": "Thymian",
       "mandatory": false,
       "amount": 1,
@@ -103,6 +112,7 @@
     },
     {
       "id": "petersilie",
+      "catalogId": "petersilie",
       "name": "Petersilie",
       "mandatory": true,
       "amount": 0.5,
@@ -110,11 +120,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -150,6 +162,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

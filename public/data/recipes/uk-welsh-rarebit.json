@@ -32,6 +32,7 @@
     },
     {
       "id": "kaese",
+      "catalogId": "kaese",
       "name": "Cheddar",
       "mandatory": true,
       "amount": 200,
@@ -42,6 +43,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 20,
@@ -52,6 +54,7 @@
     },
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 1,
@@ -69,6 +72,7 @@
     },
     {
       "id": "senf",
+      "catalogId": "senf",
       "name": "Senf",
       "mandatory": true,
       "amount": 1,
@@ -86,11 +90,13 @@
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "schnittlauch",
+      "catalogId": "schnittlauch",
       "name": "Schnittlauch",
       "mandatory": false,
       "amount": 0.5,
@@ -120,6 +126,14 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

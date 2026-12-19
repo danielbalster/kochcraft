@@ -22,16 +22,19 @@
   "ingredients": [
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "amount": 2,
       "unit": "EL",
@@ -69,6 +72,14 @@
     },
     {
       "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],
@@ -482,6 +493,7 @@
               },
               {
                 "id": "knoblauch",
+                "catalogId": "knoblauch",
                 "name": "Knoblauch",
                 "amount": 2,
                 "unit": "Zehen",
@@ -558,6 +570,7 @@
               },
               {
                 "id": "chili",
+                "catalogId": "chilischote",
                 "name": "Chilischote",
                 "amount": 1,
                 "unit": "Stk.",
@@ -579,6 +592,7 @@
               },
               {
                 "id": "knoblauch",
+                "catalogId": "knoblauch",
                 "name": "Knoblauch",
                 "mandatory": true,
                 "amount": 2,
@@ -586,6 +600,7 @@
               },
               {
                 "id": "chili",
+                "catalogId": "chilischote",
                 "name": "Chilischote",
                 "mandatory": false,
                 "amount": 1,
@@ -765,6 +780,7 @@
             "ingredients": [
               {
                 "id": "basilikum",
+                "catalogId": "basilikum",
                 "name": "Frisches Basilikum",
                 "amount": 0.5,
                 "unit": "Bund",
@@ -807,6 +823,7 @@
             "ingredients": [
               {
                 "id": "pilze",
+                "catalogId": "champignon",
                 "name": "Champignons",
                 "amount": 150,
                 "unit": "g",
@@ -906,6 +923,7 @@
             "ingredients": [
               {
                 "id": "zucchini",
+                "catalogId": "zucchini",
                 "name": "Zucchini",
                 "mandatory": false,
                 "amount": 1,
@@ -920,6 +938,7 @@
             "ingredients": [
               {
                 "id": "feta",
+                "catalogId": "feta-schaf",
                 "name": "Feta",
                 "mandatory": false,
                 "amount": 100,

@@ -36,6 +36,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Ei",
       "mandatory": true,
       "amount": 1,
@@ -46,6 +47,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true,
       "amount": 1,
@@ -53,6 +55,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 2,
@@ -63,6 +66,7 @@
     },
     {
       "id": "champignons",
+      "catalogId": "champignon",
       "name": "Champignons",
       "mandatory": true,
       "amount": 250,
@@ -70,6 +74,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -84,6 +89,7 @@
     },
     {
       "id": "kaese",
+      "catalogId": "kaese",
       "name": "Geriebener Käse",
       "mandatory": true,
       "amount": 120,
@@ -94,11 +100,13 @@
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "petersilie",
+      "catalogId": "petersilie",
       "name": "Petersilie",
       "mandatory": false,
       "amount": 0.5,
@@ -128,6 +136,14 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

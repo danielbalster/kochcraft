@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 300,
@@ -29,6 +30,7 @@
     },
     {
       "id": "backpulver",
+      "catalogId": "backpulver",
       "name": "Backpulver",
       "mandatory": true,
       "amount": 2,
@@ -36,6 +38,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Kalte Butter",
       "mandatory": true,
       "amount": 70,
@@ -46,6 +49,7 @@
     },
     {
       "id": "milch",
+      "catalogId": "milch",
       "name": "Milch",
       "mandatory": true,
       "amount": 150,
@@ -56,6 +60,7 @@
     },
     {
       "id": "zucker",
+      "catalogId": "zucker",
       "name": "Zucker",
       "mandatory": true,
       "amount": 2,
@@ -63,6 +68,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true,
       "amount": 1,
@@ -127,6 +133,10 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],

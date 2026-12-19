@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 300,
@@ -74,6 +75,7 @@
     },
     {
       "id": "kokosmilch",
+      "catalogId": "kokosmilch",
       "name": "Kokosmilch",
       "mandatory": false,
       "amount": 100,
@@ -108,6 +110,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 1,
@@ -129,6 +132,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     }
@@ -165,6 +169,18 @@
     {
       "id": "topf",
       "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
     }
   ],
   "phases": [

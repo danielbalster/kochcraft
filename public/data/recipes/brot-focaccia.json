@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 500,
@@ -36,6 +37,7 @@
     },
     {
       "id": "hefe",
+      "catalogId": "hefe",
       "name": "Frische Hefe",
       "mandatory": true,
       "amount": 7,
@@ -46,6 +48,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true,
       "amount": 10,
@@ -53,6 +56,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 5,
@@ -60,6 +64,7 @@
     },
     {
       "id": "rosmarin",
+      "catalogId": "rosmarin-frisch",
       "name": "Rosmarin",
       "mandatory": true,
       "amount": 3,
@@ -67,6 +72,7 @@
     },
     {
       "id": "grobes-salz",
+      "catalogId": "salz",
       "name": "Grobes Meersalz",
       "mandatory": false,
       "amount": 1,
@@ -74,6 +80,7 @@
     },
     {
       "id": "tomaten",
+      "catalogId": "tomate",
       "name": "Kirschtomaten",
       "mandatory": false,
       "amount": 150,
@@ -115,6 +122,10 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],

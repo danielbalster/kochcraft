@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 500,
@@ -39,6 +40,7 @@
     },
     {
       "id": "hefe",
+      "catalogId": "hefe",
       "name": "Frische Hefe",
       "mandatory": true,
       "amount": 7,
@@ -49,6 +51,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true,
       "amount": 10,
@@ -56,6 +59,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 3,
@@ -93,6 +97,10 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],

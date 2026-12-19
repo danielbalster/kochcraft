@@ -28,6 +28,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 500,
@@ -35,6 +36,7 @@
     },
     {
       "id": "linsen",
+      "catalogId": "linse",
       "name": "Braune Linsen",
       "mandatory": true,
       "amount": 200,
@@ -45,6 +47,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "passierte-tomaten",
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 400,
@@ -52,6 +55,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -59,6 +63,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -76,6 +81,7 @@
     },
     {
       "id": "zimt",
+      "catalogId": "zimt",
       "name": "Zimt",
       "mandatory": false,
       "amount": 1,
@@ -83,6 +89,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 4,
@@ -90,6 +97,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 40,
@@ -100,6 +108,7 @@
     },
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 40,
@@ -107,6 +116,7 @@
     },
     {
       "id": "milch",
+      "catalogId": "milch",
       "name": "Milch",
       "mandatory": true,
       "amount": 500,
@@ -117,6 +127,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Ei",
       "mandatory": false,
       "amount": 1,
@@ -124,6 +135,7 @@
     },
     {
       "id": "kaese",
+      "catalogId": "kaese",
       "name": "Geriebener Käse",
       "mandatory": false,
       "amount": 80,
@@ -134,16 +146,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "muskat",
+      "catalogId": "muskatnuss",
       "name": "Muskatnuss",
       "mandatory": true,
       "amount": 1,
@@ -197,6 +212,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

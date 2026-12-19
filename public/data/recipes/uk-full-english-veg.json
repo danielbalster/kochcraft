@@ -29,6 +29,7 @@
     },
     {
       "id": "eier",
+      "catalogId": "eier",
       "name": "Eier",
       "mandatory": true,
       "amount": 2,
@@ -36,6 +37,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "tomate",
       "name": "Tomaten",
       "mandatory": true,
       "amount": 2,
@@ -43,6 +45,7 @@
     },
     {
       "id": "pilze",
+      "catalogId": "champignon",
       "name": "Champignons",
       "mandatory": true,
       "amount": 150,
@@ -60,6 +63,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": false,
       "amount": 20,
@@ -77,11 +81,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
@@ -116,6 +122,14 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

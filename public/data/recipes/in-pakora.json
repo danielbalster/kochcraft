@@ -36,6 +36,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffel",
       "mandatory": true,
       "amount": 1,
@@ -43,6 +44,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -64,6 +66,7 @@
     },
     {
       "id": "kurkuma",
+      "catalogId": "kurkuma",
       "name": "Kurkuma",
       "mandatory": true,
       "amount": 0.5,
@@ -71,6 +74,7 @@
     },
     {
       "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
       "name": "Kreuzkümmel",
       "mandatory": true,
       "amount": 1,
@@ -78,6 +82,7 @@
     },
     {
       "id": "chili",
+      "catalogId": "chilipulver",
       "name": "Chilipulver",
       "mandatory": false,
       "amount": 0.5,
@@ -95,6 +100,7 @@
     },
     {
       "id": "joghurt",
+      "catalogId": "joghurt",
       "name": "Naturjoghurt",
       "mandatory": true,
       "amount": 150,
@@ -119,6 +125,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     }
@@ -146,6 +153,22 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

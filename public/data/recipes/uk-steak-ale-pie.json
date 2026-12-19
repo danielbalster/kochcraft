@@ -33,6 +33,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -40,6 +41,7 @@
     },
     {
       "id": "karotten",
+      "catalogId": "moehre",
       "name": "Karotten",
       "mandatory": true,
       "amount": 2,
@@ -47,6 +49,7 @@
     },
     {
       "id": "pilze",
+      "catalogId": "champignon",
       "name": "Champignons",
       "mandatory": true,
       "amount": 200,
@@ -74,6 +77,7 @@
     },
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 30,
@@ -81,6 +85,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 30,
@@ -91,6 +96,7 @@
     },
     {
       "id": "thymian",
+      "catalogId": "thymian",
       "name": "Thymian",
       "mandatory": true,
       "amount": 2,
@@ -118,11 +124,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -166,6 +174,14 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

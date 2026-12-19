@@ -21,6 +21,7 @@
   "ingredients": [
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 800,
@@ -36,6 +37,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -43,6 +45,7 @@
     },
     {
       "id": "essig",
+      "catalogId": "essig",
       "name": "Apfelessig",
       "mandatory": true,
       "amount": 3,
@@ -50,6 +53,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 3,
@@ -60,6 +64,7 @@
     },
     {
       "id": "senf",
+      "catalogId": "senf",
       "name": "Senf",
       "mandatory": true,
       "amount": 1,
@@ -67,6 +72,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 100,
@@ -74,16 +80,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": false
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": false
     },
     {
       "id": "schnittlauch",
+      "catalogId": "schnittlauch",
       "name": "Schnittlauch",
       "mandatory": false,
       "amount": 1,
@@ -110,6 +119,14 @@
     {
       "id": "herd",
       "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
     }
   ],
   "phases": [

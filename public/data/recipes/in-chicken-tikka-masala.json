@@ -33,6 +33,7 @@
     },
     {
       "id": "joghurt",
+      "catalogId": "joghurt",
       "name": "Naturjoghurt",
       "mandatory": true,
       "amount": 200,
@@ -43,6 +44,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "passierte-tomaten",
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 400,
@@ -50,6 +52,7 @@
     },
     {
       "id": "sahne",
+      "catalogId": "sahne",
       "name": "Sahne",
       "mandatory": true,
       "amount": 150,
@@ -60,6 +63,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -67,6 +71,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
@@ -74,6 +79,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 20,
@@ -81,6 +87,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 30,
@@ -98,6 +105,7 @@
     },
     {
       "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
       "name": "Paprikapulver",
       "mandatory": true,
       "amount": 1,
@@ -105,6 +113,7 @@
     },
     {
       "id": "kurkuma",
+      "catalogId": "kurkuma",
       "name": "Kurkuma",
       "mandatory": true,
       "amount": 0.5,
@@ -112,6 +121,7 @@
     },
     {
       "id": "chili",
+      "catalogId": "chilipulver",
       "name": "Chilipulver",
       "mandatory": false,
       "amount": 0.5,
@@ -126,11 +136,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "koriander",
+      "catalogId": "korianderblatt",
       "name": "Koriander",
       "mandatory": false,
       "amount": 0.5,
@@ -172,6 +184,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
       "mandatory": false
     }
   ],

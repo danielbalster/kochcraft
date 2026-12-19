@@ -42,6 +42,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "passierte-tomaten",
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 400,
@@ -49,6 +50,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -56,6 +58,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -63,6 +66,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 15,
@@ -70,6 +74,7 @@
     },
     {
       "id": "sahne",
+      "catalogId": "sahne",
       "name": "Sahne",
       "mandatory": false,
       "amount": 100,
@@ -97,6 +102,7 @@
     },
     {
       "id": "kurkuma",
+      "catalogId": "kurkuma",
       "name": "Kurkuma",
       "mandatory": true,
       "amount": 0.5,
@@ -104,6 +110,7 @@
     },
     {
       "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
       "name": "Kreuzkümmel",
       "mandatory": true,
       "amount": 1,
@@ -111,6 +118,7 @@
     },
     {
       "id": "korianderpulver",
+      "catalogId": "koriandersamen",
       "name": "Korianderpulver",
       "mandatory": true,
       "amount": 1,
@@ -118,6 +126,7 @@
     },
     {
       "id": "chili",
+      "catalogId": "chilipulver",
       "name": "Chilipulver",
       "mandatory": false,
       "amount": 0.5,
@@ -125,11 +134,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "koriander",
+      "catalogId": "korianderblatt",
       "name": "Koriander",
       "mandatory": false,
       "amount": 0.5,
@@ -167,6 +178,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

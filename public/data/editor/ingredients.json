@@ -2269,5 +2269,44 @@
       "Fermentiert",
       "Beilage"
     ]
+  },
+  {
+    "id": "chilischote",
+    "name": "Chilischote (frisch)",
+    "category": "Chili & Paprika",
+    "defaultUnit": "Stk.",
+    "preparation": "Waschen, Stiel und Kerne nach Bedarf entfernen und fein hacken oder in Ringe schneiden. Zum Schärfen mitbraten oder roh als Garnitur verwenden; Kerne und weiße Innenhäute tragen die meiste Schärfe.",
+    "storage": "Im Kühlschrank in einem Papiertuch oder offenen Behälter lagern, damit sich kein Kondenswasser bildet.",
+    "stock": "Frische Schärfe für Pfannengerichte, Currys, Salsas und Marinaden.",
+    "freshness": "Im Kühlschrank etwa ein bis zwei Wochen haltbar; getrocknet deutlich länger.",
+    "cooling": "Kühl lagern, nicht einfrieren, wenn die Schote später frisch verwendet werden soll.",
+    "nutrition": "Enthält Vitamin C, Provitamin A und Capsaicin.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Frische Chilischoten gibt es in milden Sorten wie Spitzpaprika bis zu sehr scharfen Sorten wie Habanero; die Schärfe variiert stark je nach Sorte und Reifegrad.",
+    "tags": [
+      "Chili",
+      "Gemüse",
+      "Scharf"
+    ]
+  },
+  {
+    "id": "chili-getrocknet",
+    "name": "Getrocknete Chilis",
+    "category": "Chili & Paprika",
+    "defaultUnit": "Stk.",
+    "preparation": "In warmem Wasser 20 bis 30 Minuten einweichen, abtropfen lassen und fein hacken; oder trocken zerstoßen und in Öl anrösten. Für Pasten und Saucen mit dem Einweichwasser pürieren.",
+    "storage": "Trocken, dunkel und luftdicht lagern, vor Feuchtigkeit schützen.",
+    "stock": "Vorrat für Pasten, Schmorgerichte und selbst gemachte Chiliflocken.",
+    "freshness": "Ganz getrocknet mehrere Monate bis ein Jahr aromatisch haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Enthält Capsaicin und Carotinoide; durch das Trocknen konzentriert sich das Aroma.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Getrocknete Chilis wie Ancho, Guajillo oder Chipotle bilden in der mexikanischen und asiatischen Küche die Basis für Pasten und Saucen; Chipotle ist geräuchert.",
+    "tags": [
+      "Chili",
+      "Gewürz",
+      "Scharf",
+      "Vorrat"
+    ]
   }
 ]

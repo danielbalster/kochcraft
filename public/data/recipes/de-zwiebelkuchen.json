@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 350,
@@ -29,6 +30,7 @@
     },
     {
       "id": "hefe",
+      "catalogId": "hefe",
       "name": "Frische Hefe",
       "mandatory": true,
       "amount": 21,
@@ -39,6 +41,7 @@
     },
     {
       "id": "milch",
+      "catalogId": "milch",
       "name": "Lauwarme Milch",
       "mandatory": true,
       "amount": 150,
@@ -46,6 +49,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Weiche Butter",
       "mandatory": true,
       "amount": 60,
@@ -56,6 +60,7 @@
     },
     {
       "id": "zucker",
+      "catalogId": "zucker",
       "name": "Zucker",
       "mandatory": true,
       "amount": 1,
@@ -63,6 +68,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 800,
@@ -70,6 +76,7 @@
     },
     {
       "id": "sahne",
+      "catalogId": "sahne",
       "name": "Sahne",
       "mandatory": true,
       "amount": 200,
@@ -80,6 +87,7 @@
     },
     {
       "id": "eier",
+      "catalogId": "eier",
       "name": "Eier",
       "mandatory": true,
       "amount": 2,
@@ -87,6 +95,7 @@
     },
     {
       "id": "kuemmel",
+      "catalogId": "kuemmel",
       "name": "Kümmel",
       "mandatory": true,
       "amount": 1,
@@ -94,16 +103,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "muskat",
+      "catalogId": "muskatnuss",
       "name": "Muskatnuss",
       "mandatory": false,
       "amount": 1,
@@ -141,6 +153,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
       "mandatory": false
     }
   ],

@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 250,
@@ -43,6 +44,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 400,
@@ -57,6 +59,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -64,6 +67,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 10,
@@ -71,6 +75,7 @@
     },
     {
       "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
       "name": "Kreuzkümmel",
       "mandatory": true,
       "amount": 1,
@@ -85,6 +90,7 @@
     },
     {
       "id": "chili",
+      "catalogId": "chilischote",
       "name": "Chilischote",
       "mandatory": false,
       "amount": 1,
@@ -92,6 +98,7 @@
     },
     {
       "id": "koriander",
+      "catalogId": "korianderblatt",
       "name": "Koriander",
       "mandatory": false,
       "amount": 0.5,
@@ -99,6 +106,7 @@
     },
     {
       "id": "joghurt",
+      "catalogId": "joghurt",
       "name": "Naturjoghurt",
       "mandatory": false,
       "amount": 150,
@@ -123,6 +131,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     }
@@ -158,6 +167,26 @@
     },
     {
       "id": "kuechenmaschine",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
+    },
+    {
+      "id": "kartoffelpresse",
       "mandatory": false
     }
   ],

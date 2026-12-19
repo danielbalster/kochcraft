@@ -40,6 +40,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "passierte-tomaten",
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 600,
@@ -47,6 +48,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -54,6 +56,7 @@
     },
     {
       "id": "karotte",
+      "catalogId": "moehre",
       "name": "Karotte",
       "mandatory": true,
       "amount": 1,
@@ -68,6 +71,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -75,6 +79,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 2,
@@ -82,6 +87,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 40,
@@ -92,6 +98,7 @@
     },
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 40,
@@ -99,6 +106,7 @@
     },
     {
       "id": "milch",
+      "catalogId": "milch",
       "name": "Milch",
       "mandatory": true,
       "amount": 500,
@@ -119,6 +127,7 @@
     },
     {
       "id": "parmesan",
+      "catalogId": "parmesan",
       "name": "Parmesan",
       "mandatory": true,
       "amount": 80,
@@ -129,16 +138,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "muskat",
+      "catalogId": "muskatnuss",
       "name": "Muskatnuss",
       "mandatory": true,
       "amount": 1,
@@ -146,6 +158,7 @@
     },
     {
       "id": "basilikum",
+      "catalogId": "basilikum",
       "name": "Basilikum",
       "mandatory": false,
       "amount": 0.5,
@@ -195,6 +208,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

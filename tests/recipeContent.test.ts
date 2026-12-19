@@ -109,3 +109,27 @@ test('bread section exists and provides a compiler recipe', () => {
   const compilerBread = bread.find((recipe) => recipe.id === 'brot-backen');
   assert.ok(compilerBread?.compiler, 'bread recipes should include a Food Compiler');
 });
+
+test('recipe ingredient catalog references exist in the seed database', () => {
+  const catalog = JSON.parse(
+    readFileSync(join(process.cwd(), 'public', 'data', 'editor', 'ingredients.json'), 'utf8'),
+  ) as { id: string }[];
+  const catalogIds = new Set(catalog.map((item) => item.id));
+  const { recipes } = loadRecipes();
+  for (const recipe of recipes) {
+    for (const ingredient of recipe.ingredients) {
+      if (ingredient.catalogId) {
+        assert.ok(catalogIds.has(ingredient.catalogId), `${recipe.id}: ingredient ${ingredient.name} references unknown catalog id ${ingredient.catalogId}`);
+      }
+    }
+    for (const slot of recipe.compiler?.slots ?? []) {
+      for (const option of slot.options) {
+        for (const ingredient of option.ingredients ?? []) {
+          if (ingredient.catalogId) {
+            assert.ok(catalogIds.has(ingredient.catalogId), `${recipe.id}/${option.id}: ingredient ${ingredient.name} references unknown catalog id ${ingredient.catalogId}`);
+          }
+        }
+      }
+    }
+  }
+});

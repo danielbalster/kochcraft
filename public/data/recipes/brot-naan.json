@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 400,
@@ -29,6 +30,7 @@
     },
     {
       "id": "joghurt",
+      "catalogId": "joghurt",
       "name": "Naturjoghurt",
       "mandatory": true,
       "amount": 150,
@@ -46,6 +48,7 @@
     },
     {
       "id": "hefe",
+      "catalogId": "hefe",
       "name": "Frische Hefe",
       "mandatory": true,
       "amount": 7,
@@ -56,6 +59,7 @@
     },
     {
       "id": "zucker",
+      "catalogId": "zucker",
       "name": "Zucker",
       "mandatory": true,
       "amount": 1,
@@ -63,6 +67,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true,
       "amount": 8,
@@ -70,6 +75,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": false,
       "amount": 30,
@@ -80,6 +86,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": false,
       "amount": 1,
@@ -87,6 +94,7 @@
     },
     {
       "id": "koriander",
+      "catalogId": "korianderblatt",
       "name": "Koriander",
       "mandatory": false,
       "amount": 0.5,
@@ -128,6 +136,14 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
       "mandatory": false
     }
   ],

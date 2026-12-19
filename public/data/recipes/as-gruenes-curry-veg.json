@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "kokosmilch",
+      "catalogId": "kokosmilch",
       "name": "Kokosmilch",
       "mandatory": true,
       "amount": 400,
@@ -50,6 +51,7 @@
     },
     {
       "id": "zucchini",
+      "catalogId": "zucchini",
       "name": "Zucchini",
       "mandatory": true,
       "amount": 1,
@@ -57,6 +59,7 @@
     },
     {
       "id": "paprika",
+      "catalogId": "paprika",
       "name": "Paprika",
       "mandatory": true,
       "amount": 1,
@@ -64,6 +67,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -71,6 +75,7 @@
     },
     {
       "id": "sojasauce",
+      "catalogId": "sojasauce",
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 2,
@@ -105,6 +110,7 @@
     },
     {
       "id": "zucker",
+      "catalogId": "zucker",
       "name": "Zucker",
       "mandatory": false,
       "amount": 1,
@@ -142,6 +148,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
       "mandatory": false
     }
   ],

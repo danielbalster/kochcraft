@@ -21,6 +21,7 @@
   "ingredients": [
     {
       "id": "fisch",
+      "catalogId": "fisch",
       "name": "Geräuchertes Schellfischfilet",
       "mandatory": true,
       "amount": 400,
@@ -32,6 +33,7 @@
     },
     {
       "id": "reis",
+      "catalogId": "reis",
       "name": "Langkornreis",
       "mandatory": true,
       "amount": 250,
@@ -39,6 +41,7 @@
     },
     {
       "id": "eier",
+      "catalogId": "eier",
       "name": "Eier",
       "mandatory": true,
       "amount": 4,
@@ -46,6 +49,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 30,
@@ -56,6 +60,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -70,6 +75,7 @@
     },
     {
       "id": "petersilie",
+      "catalogId": "petersilie",
       "name": "Petersilie",
       "mandatory": true,
       "amount": 0.5,
@@ -84,16 +90,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "muskat",
+      "catalogId": "muskatnuss",
       "name": "Muskatnuss",
       "mandatory": false,
       "amount": 1,
@@ -131,6 +140,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

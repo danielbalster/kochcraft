@@ -33,6 +33,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -40,6 +41,7 @@
     },
     {
       "id": "karotten",
+      "catalogId": "moehre",
       "name": "Karotten",
       "mandatory": true,
       "amount": 2,
@@ -54,6 +56,7 @@
     },
     {
       "id": "essig",
+      "catalogId": "essig",
       "name": "Rotweinessig",
       "mandatory": true,
       "amount": 300,
@@ -81,6 +84,7 @@
     },
     {
       "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
       "name": "Lorbeerblätter",
       "mandatory": true,
       "amount": 2,
@@ -88,6 +92,7 @@
     },
     {
       "id": "nelken",
+      "catalogId": "nelken",
       "name": "Nelken",
       "mandatory": true,
       "amount": 3,
@@ -95,6 +100,7 @@
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfefferkörner",
       "mandatory": true,
       "amount": 10,
@@ -102,11 +108,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "sahne",
+      "catalogId": "sahne",
       "name": "Sahne",
       "mandatory": false,
       "amount": 100,
@@ -117,6 +125,7 @@
     },
     {
       "id": "zucker",
+      "catalogId": "zucker",
       "name": "Zucker",
       "mandatory": true,
       "amount": 1,
@@ -124,6 +133,7 @@
     },
     {
       "id": "petersilie",
+      "catalogId": "petersilie",
       "name": "Petersilie",
       "mandatory": false,
       "amount": 0.5,
@@ -157,6 +167,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
       "mandatory": false
     }
   ],

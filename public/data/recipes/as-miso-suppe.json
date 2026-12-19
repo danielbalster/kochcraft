@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe oder Dashi",
       "mandatory": true,
       "amount": 800,
@@ -49,6 +50,7 @@
     },
     {
       "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -56,6 +58,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "mandatory": false,
       "amount": 10,
@@ -103,6 +106,10 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],

@@ -33,6 +33,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 800,
@@ -40,6 +41,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -47,6 +49,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
@@ -54,6 +57,7 @@
     },
     {
       "id": "karotten",
+      "catalogId": "moehre",
       "name": "Karotten",
       "mandatory": true,
       "amount": 3,
@@ -61,6 +65,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 50,
@@ -71,6 +76,7 @@
     },
     {
       "id": "thymian",
+      "catalogId": "thymian",
       "name": "Thymian",
       "mandatory": true,
       "amount": 3,
@@ -78,6 +84,7 @@
     },
     {
       "id": "rosmarin",
+      "catalogId": "rosmarin-frisch",
       "name": "Rosmarin",
       "mandatory": true,
       "amount": 2,
@@ -99,11 +106,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -135,6 +144,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

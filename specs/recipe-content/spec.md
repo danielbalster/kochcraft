@@ -62,3 +62,9 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - The editor ingredient database covers the vegetarian foundation in detail: chili powders and flakes, yellow/red/white onions, shallots, spring onions and leek, garlic and its green, French and fermented variants, millet, bulgur, couscous, oat flakes, buckwheat and rice varieties, early, waxy, floury and sweet potatoes, feta from sheep, cow and goat milk, paprika grades (sweet, hot, yellow, smoked) with usage guidance, pepper varieties, coriander leaf and seed, cloves, lovage, fresh and dried rosemary, further herbs and spices, and diverse mushrooms.
 - The equipment catalog includes an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill alongside the existing kitchen appliances.
 - A vegetarian Kimchi recipe documents ingredients, equipment, preparation, timed brining and fermentation steps and has an illustration.
+
+### Existing recipe adaptation
+
+- Existing recipes link their ingredients to matching entries in the ingredient reference database via `catalogId`, including compiler option ingredients.
+- Existing recipes add matching kitchen accessories from the equipment catalog where suitable: bowl, garlic press, spice mill, mortar, nutmeg grater, potato ricer, citrus press, juicer, electric blender and stick blender.
+- Recipe validation tests verify that every referenced catalog id exists in the seed database.

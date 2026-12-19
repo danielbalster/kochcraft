@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "kichererbsen",
+      "catalogId": "kichererbse",
       "name": "Kichererbsen (Dose)",
       "mandatory": true,
       "amount": 1,
@@ -29,6 +30,7 @@
     },
     {
       "id": "joghurt",
+      "catalogId": "joghurt",
       "name": "Naturjoghurt",
       "mandatory": true,
       "amount": 150,
@@ -70,6 +72,7 @@
     },
     {
       "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -98,11 +101,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -119,6 +124,18 @@
     {
       "id": "sieb",
       "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
     }
   ],
   "phases": [

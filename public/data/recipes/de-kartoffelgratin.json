@@ -21,6 +21,7 @@
   "ingredients": [
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 1,
@@ -29,6 +30,7 @@
     },
     {
       "id": "sahne",
+      "catalogId": "sahne",
       "name": "Sahne",
       "mandatory": true,
       "amount": 300,
@@ -39,6 +41,7 @@
     },
     {
       "id": "milch",
+      "catalogId": "milch",
       "name": "Milch",
       "mandatory": true,
       "amount": 200,
@@ -49,6 +52,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 2,
@@ -56,6 +60,7 @@
     },
     {
       "id": "kaese",
+      "catalogId": "kaese",
       "name": "Reibekäse",
       "mandatory": true,
       "amount": 120,
@@ -66,6 +71,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": false,
       "amount": 1,
@@ -76,16 +82,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "muskat",
+      "catalogId": "muskatnuss",
       "name": "Muskatnuss",
       "mandatory": true,
       "amount": 1,
@@ -123,6 +132,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

@@ -32,6 +32,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 1,
@@ -46,6 +47,7 @@
     },
     {
       "id": "sojasauce",
+      "catalogId": "sojasauce",
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 3,
@@ -53,6 +55,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 15,
@@ -60,6 +63,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -74,6 +78,7 @@
     },
     {
       "id": "pilze",
+      "catalogId": "champignon",
       "name": "Shiitake oder Champignons",
       "mandatory": true,
       "amount": 200,
@@ -91,6 +96,7 @@
     },
     {
       "id": "karotte",
+      "catalogId": "moehre",
       "name": "Karotte",
       "mandatory": true,
       "amount": 1,
@@ -98,6 +104,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Eier",
       "mandatory": false,
       "amount": 2,
@@ -115,6 +122,7 @@
     },
     {
       "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -152,6 +160,14 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
       "mandatory": false
     }
   ],

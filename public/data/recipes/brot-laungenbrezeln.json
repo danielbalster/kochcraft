@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 500,
@@ -36,6 +37,7 @@
     },
     {
       "id": "hefe",
+      "catalogId": "hefe",
       "name": "Frische Hefe",
       "mandatory": true,
       "amount": 21,
@@ -46,6 +48,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true,
       "amount": 10,
@@ -53,6 +56,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Weiche Butter",
       "mandatory": true,
       "amount": 30,
@@ -70,6 +74,7 @@
     },
     {
       "id": "grobes-salz",
+      "catalogId": "salz",
       "name": "Grobes Salz",
       "mandatory": true,
       "amount": 2,
@@ -111,6 +116,10 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],

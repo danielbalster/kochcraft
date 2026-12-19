@@ -40,6 +40,7 @@
     },
     {
       "id": "kokosmilch",
+      "catalogId": "kokosmilch",
       "name": "Kokosmilch",
       "mandatory": true,
       "amount": 150,
@@ -57,6 +58,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 15,
@@ -64,6 +66,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
@@ -85,6 +88,7 @@
     },
     {
       "id": "sojasauce",
+      "catalogId": "sojasauce",
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 2,
@@ -132,6 +136,18 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
       "mandatory": false
     }
   ],

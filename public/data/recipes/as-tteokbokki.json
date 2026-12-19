@@ -29,6 +29,7 @@
     },
     {
       "id": "gochujang",
+      "catalogId": "gochujang",
       "name": "Gochujang",
       "mandatory": true,
       "amount": 3,
@@ -36,6 +37,7 @@
     },
     {
       "id": "gochugaru",
+      "catalogId": "gochugaru",
       "name": "Gochugaru",
       "mandatory": false,
       "amount": 1,
@@ -43,6 +45,7 @@
     },
     {
       "id": "sojasauce",
+      "catalogId": "sojasauce",
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 2,
@@ -50,6 +53,7 @@
     },
     {
       "id": "zucker",
+      "catalogId": "zucker",
       "name": "Zucker",
       "mandatory": true,
       "amount": 1,
@@ -57,6 +61,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 500,
@@ -64,6 +69,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -71,6 +77,7 @@
     },
     {
       "id": "pilze",
+      "catalogId": "champignon",
       "name": "Champignons",
       "mandatory": false,
       "amount": 150,
@@ -85,6 +92,7 @@
     },
     {
       "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -129,6 +137,10 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],

@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 120,
@@ -36,6 +37,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Eier",
       "mandatory": true,
       "amount": 2,
@@ -53,6 +55,7 @@
     },
     {
       "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -60,6 +63,7 @@
     },
     {
       "id": "karotte",
+      "catalogId": "moehre",
       "name": "Karotte",
       "mandatory": true,
       "amount": 1,
@@ -67,6 +71,7 @@
     },
     {
       "id": "sojasauce",
+      "catalogId": "sojasauce",
       "name": "Sojasauce",
       "mandatory": true,
       "amount": 2,
@@ -108,6 +113,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true,
       "amount": 1,
@@ -137,6 +143,10 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],

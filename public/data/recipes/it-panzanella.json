@@ -28,6 +28,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "tomate",
       "name": "Reife Tomaten",
       "mandatory": true,
       "amount": 4,
@@ -42,6 +43,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
       "name": "Rote Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -49,6 +51,7 @@
     },
     {
       "id": "basilikum",
+      "catalogId": "basilikum",
       "name": "Basilikum",
       "mandatory": true,
       "amount": 1,
@@ -56,6 +59,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 4,
@@ -63,6 +67,7 @@
     },
     {
       "id": "essig",
+      "catalogId": "essig",
       "name": "Rotweinessig",
       "mandatory": true,
       "amount": 2,
@@ -70,6 +75,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": false,
       "amount": 1,
@@ -77,11 +83,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -109,6 +117,18 @@
     },
     {
       "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

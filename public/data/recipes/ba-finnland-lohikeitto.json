@@ -33,6 +33,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 500,
@@ -40,6 +41,7 @@
     },
     {
       "id": "lauch",
+      "catalogId": "lauch",
       "name": "Lauchstangen",
       "mandatory": true,
       "amount": 2,
@@ -47,6 +49,7 @@
     },
     {
       "id": "karotte",
+      "catalogId": "moehre",
       "name": "Karotte",
       "mandatory": true,
       "amount": 1,
@@ -54,6 +57,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 30,
@@ -64,6 +68,7 @@
     },
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 2,
@@ -71,6 +76,7 @@
     },
     {
       "id": "milch",
+      "catalogId": "milch",
       "name": "Milch",
       "mandatory": true,
       "amount": 200,
@@ -81,6 +87,7 @@
     },
     {
       "id": "sahne",
+      "catalogId": "sahne",
       "name": "Sahne",
       "mandatory": false,
       "amount": 100,
@@ -91,6 +98,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 800,
@@ -98,6 +106,7 @@
     },
     {
       "id": "dill",
+      "catalogId": "dill",
       "name": "Dill",
       "mandatory": true,
       "amount": 0.5,
@@ -112,11 +121,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -152,6 +163,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

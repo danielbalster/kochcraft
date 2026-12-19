@@ -38,6 +38,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Ingredient database expanded with detailed vegetarian base ingredients: chili and paprika grades, onion and garlic varieties, grains, potato types, feta varieties, pepper types, herbs, spices and mushrooms.
 - Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl and fermentation glass.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
+- Existing recipes link ingredients to the ingredient reference database and include matching accessories such as bowl, garlic press, spice mill, mortar, nutmeg grater, potato ricer, citrus press, juicer, electric blender and stick blender.
 - Food Compiler configurator on recipe pages with slots, presets, guidance and compiled recipe summary.
 - German seed compiler recipes with images: Pizza, Pasta, Bowl, Salat, Curry, Belegte Brote & Schnittchen, Sushi and Hefebrot Grundrezept (Brot backen), extended with cuisine-specific options and presets.
 - Pizza includes explicit dough preparation steps for yeast, kneading, rising, shaping, topping and baking.

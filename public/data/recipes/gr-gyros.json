@@ -34,6 +34,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -41,6 +42,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
@@ -48,6 +50,7 @@
     },
     {
       "id": "oregano",
+      "catalogId": "oregano",
       "name": "Getrockneter Oregano",
       "mandatory": true,
       "amount": 2,
@@ -55,6 +58,7 @@
     },
     {
       "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
       "name": "Kreuzkümmel",
       "mandatory": true,
       "amount": 1,
@@ -62,6 +66,7 @@
     },
     {
       "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
       "name": "Paprikapulver",
       "mandatory": true,
       "amount": 1,
@@ -69,6 +74,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 3,
@@ -97,6 +103,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "tomate",
       "name": "Tomaten",
       "mandatory": false,
       "amount": 2,
@@ -104,11 +111,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -140,6 +149,26 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
       "mandatory": false
     }
   ],

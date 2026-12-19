@@ -39,3 +39,10 @@
 - The seed version in `public/data/editor/version.json` advances so existing editor databases merge the new entries automatically.
 - `public/data/equipment.json` adds generic entries for preparation and multifunction tools without brand names.
 - `public/data/recipes/as-kimchi.json` is listed in `index.json`, uses `public/media/recipes/as-kimchi.svg`, and carries the `Asiatische Küche` and `Vegetarisch` tags.
+
+## Recipe Adaptation to Reference Data
+
+- Existing recipe ingredient entries carry `catalogId` references to matching seed database entries, including name-specific mappings for paprika grades, pepper varieties, rice and potato types, feta varieties, tomatoes, herbs and spices.
+- Compiler option ingredients receive the same catalog references.
+- Equipment lists add optional accessories chosen from ingredient and step context: `schuessel` broadly, `knoblauchpresse` for garlic, `gewuerzmuehle` for pepper and whole spices, `moerser` for whole seeds and peppercorns, `muskatreibe` for nutmeg, `zitruspresse` for citrus, `entsafter` for juicing, `kartoffelpresse` for mashed potatoes and `blender`/`stabmixer` for puréed dishes.
+- `tests/recipeContent.test.ts` checks that all referenced catalog ids exist in the ingredient seed database.

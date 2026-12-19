@@ -23,6 +23,7 @@
   "ingredients": [
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 1,
@@ -30,6 +31,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -37,6 +39,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 40,
@@ -57,6 +60,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 1,
@@ -64,6 +68,7 @@
     },
     {
       "id": "thymian",
+      "catalogId": "thymian",
       "name": "Thymian",
       "mandatory": true,
       "amount": 2,
@@ -71,6 +76,7 @@
     },
     {
       "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
       "name": "Lorbeerblatt",
       "mandatory": true,
       "amount": 1,
@@ -88,6 +94,7 @@
     },
     {
       "id": "kaese",
+      "catalogId": "kaese",
       "name": "Geriebener Käse",
       "mandatory": false,
       "amount": 100,
@@ -98,11 +105,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -138,6 +147,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

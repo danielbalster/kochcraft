@@ -33,6 +33,7 @@
     },
     {
       "id": "butter",
+      "catalogId": "butter",
       "name": "Butter",
       "mandatory": true,
       "amount": 100,
@@ -43,6 +44,7 @@
     },
     {
       "id": "zucker",
+      "catalogId": "zucker",
       "name": "Zucker",
       "mandatory": true,
       "amount": 150,
@@ -60,6 +62,7 @@
     },
     {
       "id": "zimt",
+      "catalogId": "zimt",
       "name": "Zimt",
       "mandatory": false,
       "amount": 0.5,
@@ -111,6 +114,10 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
       "mandatory": false
     }
   ],

@@ -21,6 +21,7 @@
   "ingredients": [
     {
       "id": "fisch",
+      "catalogId": "fisch",
       "name": "Weißfischfilet",
       "mandatory": true,
       "amount": 500,
@@ -33,6 +34,7 @@
     },
     {
       "id": "kokosmilch",
+      "catalogId": "kokosmilch",
       "name": "Kokosmilch",
       "mandatory": true,
       "amount": 400,
@@ -50,6 +52,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -57,6 +60,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 3,
@@ -64,6 +68,7 @@
     },
     {
       "id": "ingwer",
+      "catalogId": "ingwer",
       "name": "Frischer Ingwer",
       "mandatory": true,
       "amount": 20,
@@ -71,6 +76,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "tomate",
       "name": "Tomaten",
       "mandatory": true,
       "amount": 2,
@@ -78,6 +84,7 @@
     },
     {
       "id": "curryblaetter",
+      "catalogId": "curryblaetter",
       "name": "Curryblätter",
       "mandatory": false,
       "amount": 8,
@@ -88,6 +95,7 @@
     },
     {
       "id": "senfsamen",
+      "catalogId": "senfkoerner",
       "name": "Senfsamen",
       "mandatory": true,
       "amount": 1,
@@ -95,6 +103,7 @@
     },
     {
       "id": "kurkuma",
+      "catalogId": "kurkuma",
       "name": "Kurkuma",
       "mandatory": true,
       "amount": 1,
@@ -102,6 +111,7 @@
     },
     {
       "id": "chili",
+      "catalogId": "chilischote",
       "name": "Chilischote",
       "mandatory": false,
       "amount": 2,
@@ -119,11 +129,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "koriander",
+      "catalogId": "korianderblatt",
       "name": "Koriander",
       "mandatory": false,
       "amount": 0.5,
@@ -161,6 +173,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "moerser",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

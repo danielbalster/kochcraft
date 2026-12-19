@@ -23,6 +23,7 @@
   "ingredients": [
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 400,
@@ -30,6 +31,7 @@
     },
     {
       "id": "zucchini",
+      "catalogId": "zucchini",
       "name": "Zucchini",
       "mandatory": true,
       "amount": 2,
@@ -44,6 +46,7 @@
     },
     {
       "id": "paprika",
+      "catalogId": "paprika",
       "name": "Paprika",
       "mandatory": true,
       "amount": 2,
@@ -51,6 +54,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "tomate",
       "name": "Tomaten",
       "mandatory": true,
       "amount": 3,
@@ -58,6 +62,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -65,6 +70,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -72,6 +78,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 5,
@@ -79,6 +86,7 @@
     },
     {
       "id": "oregano",
+      "catalogId": "oregano",
       "name": "Getrockneter Oregano",
       "mandatory": true,
       "amount": 2,
@@ -86,6 +94,7 @@
     },
     {
       "id": "thymian",
+      "catalogId": "thymian",
       "name": "Thymian",
       "mandatory": false,
       "amount": 1,
@@ -93,11 +102,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -133,6 +144,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

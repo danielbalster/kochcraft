@@ -32,6 +32,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "passierte-tomaten",
       "name": "Passierte Tomaten",
       "mandatory": true,
       "amount": 300,
@@ -39,6 +40,7 @@
     },
     {
       "id": "feta",
+      "catalogId": "feta-schaf",
       "name": "Feta",
       "mandatory": true,
       "amount": 150,
@@ -49,6 +51,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -56,6 +59,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -63,6 +67,7 @@
     },
     {
       "id": "paprika",
+      "catalogId": "paprika",
       "name": "Paprika",
       "mandatory": false,
       "amount": 1,
@@ -70,6 +75,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 2,
@@ -87,6 +93,7 @@
     },
     {
       "id": "oregano",
+      "catalogId": "oregano",
       "name": "Getrockneter Oregano",
       "mandatory": true,
       "amount": 1,
@@ -94,6 +101,7 @@
     },
     {
       "id": "chili",
+      "catalogId": "chiliflocken",
       "name": "Chiliflocken",
       "mandatory": false,
       "amount": 1,
@@ -101,6 +109,7 @@
     },
     {
       "id": "petersilie",
+      "catalogId": "petersilie",
       "name": "Petersilie",
       "mandatory": true,
       "amount": 0.5,
@@ -108,11 +117,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -140,6 +151,18 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

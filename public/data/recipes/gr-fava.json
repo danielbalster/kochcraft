@@ -39,6 +39,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -46,6 +47,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehe",
       "mandatory": true,
       "amount": 1,
@@ -53,6 +55,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 4,
@@ -60,6 +63,7 @@
     },
     {
       "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
       "name": "Lorbeerblatt",
       "mandatory": true,
       "amount": 1,
@@ -74,6 +78,7 @@
     },
     {
       "id": "dill",
+      "catalogId": "dill",
       "name": "Dill",
       "mandatory": false,
       "amount": 0.5,
@@ -88,11 +93,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -132,6 +139,26 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
+    },
+    {
+      "id": "blender",
       "mandatory": false
     }
   ],

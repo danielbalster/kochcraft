@@ -33,6 +33,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 600,
@@ -40,6 +41,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebeln",
       "mandatory": true,
       "amount": 2,
@@ -47,6 +49,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 4,
@@ -54,6 +57,7 @@
     },
     {
       "id": "tomate",
+      "catalogId": "tomate",
       "name": "Tomaten",
       "mandatory": true,
       "amount": 2,
@@ -61,6 +65,7 @@
     },
     {
       "id": "zucchini",
+      "catalogId": "zucchini",
       "name": "Zucchini",
       "mandatory": false,
       "amount": 1,
@@ -68,6 +73,7 @@
     },
     {
       "id": "paprika",
+      "catalogId": "paprika",
       "name": "Paprika",
       "mandatory": false,
       "amount": 1,
@@ -75,6 +81,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 5,
@@ -99,6 +106,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 200,
@@ -106,6 +114,7 @@
     },
     {
       "id": "oregano",
+      "catalogId": "oregano",
       "name": "Getrockneter Oregano",
       "mandatory": true,
       "amount": 2,
@@ -113,6 +122,7 @@
     },
     {
       "id": "thymian",
+      "catalogId": "thymian",
       "name": "Thymian",
       "mandatory": true,
       "amount": 2,
@@ -120,6 +130,7 @@
     },
     {
       "id": "rosmarin",
+      "catalogId": "rosmarin-frisch",
       "name": "Rosmarin",
       "mandatory": false,
       "amount": 1,
@@ -127,16 +138,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "feta",
+      "catalogId": "feta-schaf",
       "name": "Feta",
       "mandatory": false,
       "amount": 100,
@@ -177,6 +191,22 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

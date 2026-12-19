@@ -37,6 +37,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 300,
@@ -44,6 +45,7 @@
     },
     {
       "id": "karotten",
+      "catalogId": "moehre",
       "name": "Karotten",
       "mandatory": true,
       "amount": 2,
@@ -51,6 +53,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -58,6 +61,7 @@
     },
     {
       "id": "knoblauch",
+      "catalogId": "knoblauch",
       "name": "Knoblauchzehen",
       "mandatory": true,
       "amount": 2,
@@ -72,6 +76,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 1.5,
@@ -86,6 +91,7 @@
     },
     {
       "id": "essig",
+      "catalogId": "essig",
       "name": "Rotweinessig",
       "mandatory": true,
       "amount": 1,
@@ -93,6 +99,7 @@
     },
     {
       "id": "zucker",
+      "catalogId": "zucker",
       "name": "Zucker",
       "mandatory": true,
       "amount": 1,
@@ -100,6 +107,7 @@
     },
     {
       "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
       "name": "Lorbeerblatt",
       "mandatory": true,
       "amount": 1,
@@ -117,6 +125,7 @@
     },
     {
       "id": "dill",
+      "catalogId": "dill",
       "name": "Dill",
       "mandatory": true,
       "amount": 0.5,
@@ -124,11 +133,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -164,6 +175,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

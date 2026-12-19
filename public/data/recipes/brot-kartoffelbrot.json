@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Weizenmehl Type 550",
       "mandatory": true,
       "amount": 400,
@@ -29,6 +30,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Gekochte Kartoffeln",
       "mandatory": true,
       "amount": 300,
@@ -46,6 +48,7 @@
     },
     {
       "id": "hefe",
+      "catalogId": "hefe",
       "name": "Frische Hefe",
       "mandatory": true,
       "amount": 10,
@@ -56,6 +59,7 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true,
       "amount": 10,
@@ -63,6 +67,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": false,
       "amount": 1,
@@ -70,6 +75,7 @@
     },
     {
       "id": "rosmarin",
+      "catalogId": "rosmarin-frisch",
       "name": "Rosmarin",
       "mandatory": false,
       "amount": 2,
@@ -111,6 +117,14 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "kartoffelpresse",
       "mandatory": false
     }
   ],

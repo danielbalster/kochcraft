@@ -22,6 +22,7 @@
   "ingredients": [
     {
       "id": "zucchini",
+      "catalogId": "zucchini",
       "name": "Zucchini",
       "mandatory": true,
       "amount": 3,
@@ -29,6 +30,7 @@
     },
     {
       "id": "fruehlingszwiebel",
+      "catalogId": "fruehlingszwiebel",
       "name": "Frühlingszwiebeln",
       "mandatory": true,
       "amount": 3,
@@ -36,6 +38,7 @@
     },
     {
       "id": "dill",
+      "catalogId": "dill",
       "name": "Dill",
       "mandatory": true,
       "amount": 0.5,
@@ -50,6 +53,7 @@
     },
     {
       "id": "feta",
+      "catalogId": "feta-schaf",
       "name": "Feta",
       "mandatory": true,
       "amount": 100,
@@ -60,6 +64,7 @@
     },
     {
       "id": "ei",
+      "catalogId": "eier",
       "name": "Ei",
       "mandatory": true,
       "amount": 1,
@@ -70,6 +75,7 @@
     },
     {
       "id": "mehl",
+      "catalogId": "weizenmehl",
       "name": "Mehl",
       "mandatory": true,
       "amount": 4,
@@ -80,6 +86,7 @@
     },
     {
       "id": "backpulver",
+      "catalogId": "backpulver",
       "name": "Backpulver",
       "mandatory": true,
       "amount": 0.5,
@@ -87,6 +94,7 @@
     },
     {
       "id": "oel",
+      "catalogId": "olivenoel",
       "name": "Olivenöl",
       "mandatory": true,
       "amount": 4,
@@ -94,11 +102,13 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     }
@@ -130,6 +140,14 @@
     },
     {
       "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
       "mandatory": false
     }
   ],

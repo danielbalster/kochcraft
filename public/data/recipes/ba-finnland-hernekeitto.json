@@ -33,6 +33,7 @@
     },
     {
       "id": "kartoffeln",
+      "catalogId": "kartoffel",
       "name": "Kartoffeln",
       "mandatory": true,
       "amount": 300,
@@ -40,6 +41,7 @@
     },
     {
       "id": "karotten",
+      "catalogId": "moehre",
       "name": "Karotten",
       "mandatory": true,
       "amount": 2,
@@ -47,6 +49,7 @@
     },
     {
       "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
       "name": "Zwiebel",
       "mandatory": true,
       "amount": 1,
@@ -54,6 +57,7 @@
     },
     {
       "id": "bruehe",
+      "catalogId": "gemuesebruehe",
       "name": "Gemüsebrühe",
       "mandatory": true,
       "amount": 1.5,
@@ -68,6 +72,7 @@
     },
     {
       "id": "majoran",
+      "catalogId": "majoran",
       "name": "Getrockneter Majoran",
       "mandatory": true,
       "amount": 1,
@@ -75,6 +80,7 @@
     },
     {
       "id": "raeucherpaprika",
+      "catalogId": "paprikapulver-geraeuchert",
       "name": "Geräuchertes Paprikapulver",
       "mandatory": true,
       "amount": 1,
@@ -82,6 +88,7 @@
     },
     {
       "id": "senf",
+      "catalogId": "senf",
       "name": "Senf",
       "mandatory": false,
       "amount": 1,
@@ -89,16 +96,19 @@
     },
     {
       "id": "salz",
+      "catalogId": "salz",
       "name": "Salz",
       "mandatory": true
     },
     {
       "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
       "name": "Pfeffer",
       "mandatory": true
     },
     {
       "id": "petersilie",
+      "catalogId": "petersilie",
       "name": "Petersilie",
       "mandatory": false,
       "amount": 0.5,
@@ -140,6 +150,18 @@
     },
     {
       "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": false
+    },
+    {
+      "id": "blender",
       "mandatory": false
     }
   ],
