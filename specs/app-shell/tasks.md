@@ -14,4 +14,4 @@
 - [x] Add Pages deployment workflow for the main branch.
 - [x] Add release workflow that attaches a zipped PWA build to tagged releases.
 - [x] Write README with stack, commands, structure, workflow and deployment notes.
-- [ ] Review and approve the app shell feature with the user.
+- [x] Review and approve the app shell feature with the user.

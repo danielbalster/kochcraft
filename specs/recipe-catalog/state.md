@@ -1,7 +1,7 @@
 # State: Recipe Catalog
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 

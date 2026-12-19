@@ -11,7 +11,7 @@
 - [x] Extend the Food Compiler recipes with cuisine-specific options, presets and alternatives.
 - [x] Add recipe illustrations for all new recipes.
 - [x] Verify with tests, type check and production build.
-- [ ] Review and approve the recipe content with the user.
+- [x] Review and approve the recipe content with the user.
 - [x] Expand the editor ingredient database with detailed vegetarian base ingredients and usage guidance.
 - [x] Extend the equipment catalog with preparation and multifunction accessories.
 - [x] Add the vegetarian Kimchi recipe with ingredients, equipment, steps and illustration.

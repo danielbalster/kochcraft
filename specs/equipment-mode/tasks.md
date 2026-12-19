@@ -12,4 +12,4 @@
 - [x] Filter the equipment selection screen to recipe-relevant equipment via `recipeEquipmentIds`.
 - [x] Clean recipe equipment lists to keep only accessories and appliances that match the recipe content.
 - [x] Add a test that referenced recipe equipment is declared and covered by the recipe equipment set.
-- [ ] Review and approve the equipment mode feature with the user.
+- [x] Review and approve the equipment mode feature with the user.

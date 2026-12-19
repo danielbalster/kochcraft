@@ -6,4 +6,4 @@
 - [x] Build compact flow graph with axis, phase bars, concurrent pattern and legend.
 - [x] Add lead-time hint derived from long preparation tasks.
 - [x] Link time plan between ingredient check-in and equipment selection.
-- [ ] Review and approve the time management feature with the user.
+- [x] Review and approve the time management feature with the user.

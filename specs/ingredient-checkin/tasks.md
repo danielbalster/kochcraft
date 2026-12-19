@@ -8,4 +8,4 @@
 - [x] Add summary with available count, missing mandatory count and progress bar.
 - [x] Persist check-in and alternative selections per recipe.
 - [x] Add navigation to recipe detail and time plan.
-- [ ] Review and approve the ingredient check-in feature with the user.
+- [x] Review and approve the ingredient check-in feature with the user.

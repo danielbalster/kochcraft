@@ -14,4 +14,4 @@
 - [x] Add phase label, step counter and progress track.
 - [x] Add finished screen with remaining background timers, return action and confirmed restart.
 - [x] Add top-bar notification and restart actions.
-- [ ] Review and approve the cooking mode feature with the user.
+- [x] Review and approve the cooking mode feature with the user.

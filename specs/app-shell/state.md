@@ -1,7 +1,7 @@
 # State: App Shell
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 

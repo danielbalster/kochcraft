@@ -16,4 +16,4 @@
 - [x] Add seeded shuffle helper and home discovery carousel with previous/next and reshuffle controls.
 - [x] Add shuffled browsing with finite batch loading and load-more button.
 - [x] Add tests for deterministic recipe shuffling.
-- [ ] Review and approve the recipe catalog feature with the user.
+- [x] Review and approve the recipe catalog feature with the user.

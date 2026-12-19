@@ -9,25 +9,25 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature and the expanded German recipe collection are implemented and build successfully. All features await user review and approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases and machine interface, the Food Compiler, the Sub-Recipes feature and the expanded German recipe collection are implemented and build successfully. All specifications are approved.
 
 ## Feature Status
 
 | Feature | Status | Approval | Notes |
 | --- | --- | --- | --- |
-| [App Shell](specs/app-shell/state.md) | implemented | pending user approval | PWA, themes, routing, IndexedDB, hosting |
-| [Recipe Catalog](specs/recipe-catalog/state.md) | implemented | pending user approval | Search, category filters, daily suggestion, discovery carousel, shuffled pagination, detail |
-| [Recipe Content](specs/recipe-content/state.md) | implemented | pending user approval | Cuisine categories, bread section, alternatives, appliances, compiler content |
-| [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | pending user approval | Scaled checklist, mandatory/optional, alternatives |
-| [Time Management](specs/time-management/state.md) | implemented | pending user approval | Summary cards, lead time, buffer, compact flow graph |
-| [Equipment Mode](specs/equipment-mode/state.md) | implemented | pending user approval | Generic catalog, mandatory pre-selection, recipe-relevant equipment, appliance variants |
-| [Preparation Mode](specs/preparation-mode/state.md) | implemented | pending user approval | Relaxed advance-task checklist |
-| [Cooking Mode](specs/cooking-mode/state.md) | implemented | pending user approval | Step flow, timers, parallel timers, alerts, resume |
-| [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, auto ids, local reference databases, merge/branch, machine interface, validation, export, compiler authoring |
-| [Install QR](specs/install-qr/state.md) | implemented | pending user approval | QR install page, native prompt, platform guidance, printable poster |
-| [Food Compiler](specs/food-compiler/state.md) | implemented | pending user approval | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring |
-| [Development Workflow](specs/development-workflow/state.md) | implemented | pending user approval | Skill, specs, approval gate, handover |
-| [Sub-Recipes](specs/sub-recipes/state.md) | implemented | pending user approval | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
+| [App Shell](specs/app-shell/state.md) | implemented | approved | PWA, themes, routing, IndexedDB, hosting |
+| [Recipe Catalog](specs/recipe-catalog/state.md) | implemented | approved | Search, category filters, daily suggestion, discovery carousel, shuffled pagination, detail |
+| [Recipe Content](specs/recipe-content/state.md) | implemented | approved | Cuisine categories, bread section, alternatives, appliances, compiler content |
+| [Ingredient Check-in](specs/ingredient-checkin/state.md) | implemented | approved | Scaled checklist, mandatory/optional, alternatives |
+| [Time Management](specs/time-management/state.md) | implemented | approved | Summary cards, lead time, buffer, compact flow graph |
+| [Equipment Mode](specs/equipment-mode/state.md) | implemented | approved | Generic catalog, mandatory pre-selection, recipe-relevant equipment, appliance variants |
+| [Preparation Mode](specs/preparation-mode/state.md) | implemented | approved | Relaxed advance-task checklist |
+| [Cooking Mode](specs/cooking-mode/state.md) | implemented | approved | Step flow, timers, parallel timers, alerts, resume |
+| [Recipe Editor](specs/recipe-editor/state.md) | implemented | approved | Draft workspace, auto ids, local reference databases, merge/branch, machine interface, validation, export, compiler authoring |
+| [Install QR](specs/install-qr/state.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
+| [Food Compiler](specs/food-compiler/state.md) | implemented | approved | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring |
+| [Development Workflow](specs/development-workflow/state.md) | implemented | approved | Skill, specs, approval gate, handover |
+| [Sub-Recipes](specs/sub-recipes/state.md) | implemented | approved | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
 
 ## What Exists
 
@@ -68,18 +68,14 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Open Points Needing User Input
 
-- Review and approve the implemented Sub-Recipes feature and the refactored recipes and compiler options.
-- Review and approve the implemented features, including the expanded recipe content, the bread baking section, the install QR onboarding, the Recipe Editor with local databases and machine interface, the new home discovery behavior and the Food Compiler.
-- Review the Food Compiler recipes, presets and bread compiler configuration.
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
+- Collect feedback on recipes, categories, presets and compiler options for refinement.
 
 ## Next Steps
 
-1. User reviews the implemented features, including Sub-Recipes and the refactored recipe content, and confirms approval or requests changes.
-2. Refine individual recipes, categories or presets based on user feedback.
-3. Replace generated recipe illustrations with photographs when available.
-4. Review the editor databases, the JSON merge/branch behavior and the `window.kochcraft` machine interface.
-5. Continue using the spec-driven-development skill for new features, changes and session close.
+1. Refine individual recipes, categories or presets based on user feedback.
+2. Replace generated recipe illustrations with photographs when available.
+3. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 

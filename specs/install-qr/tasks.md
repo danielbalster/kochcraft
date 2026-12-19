@@ -12,4 +12,4 @@
 - [x] Add responsive and theme-aware install styles.
 - [x] Include QR and poster assets in the offline precache.
 - [x] Verify typecheck, production build and rendered install page.
-- [ ] Review and approve the install QR and onboarding feature with the user.
+- [x] Review and approve the install QR and onboarding feature with the user.

@@ -15,4 +15,4 @@
 - [x] Verify all recipes validate and run the consistency pass.
 - [x] Verify with type check, targeted tests and production build.
 - [x] Commit and push completed work.
-- [ ] Review and approve the sub-recipes feature with the user.
+- [x] Review and approve the sub-recipes feature with the user.

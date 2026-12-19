@@ -14,4 +14,4 @@
 - [x] Extend Recipe Editor with compiler authoring and compiler validation.
 - [x] Update recipe catalog technical design for the schema extension.
 - [x] Verify with type check, targeted tests and production build.
-- [ ] Review and approve the food compiler feature with the user.
+- [x] Review and approve the food compiler feature with the user.

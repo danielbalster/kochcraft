@@ -1,7 +1,7 @@
 # State: Equipment Mode
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 

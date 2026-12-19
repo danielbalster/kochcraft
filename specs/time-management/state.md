@@ -1,7 +1,7 @@
 # State: Time Management
 
 Status: implemented
-Approval: pending user approval
+Approval: approved
 
 ## Current State
 
