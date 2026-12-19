@@ -1,7 +1,7 @@
 # State: Recipe Content
 
 Status: implemented
-Approval: approved
+Approval: pending user approval
 
 ## Current State
 
@@ -26,6 +26,7 @@ Approval: approved
 - All new recipes have incrementally generated pixel-art preview images.
 - Extended repertoire adds Wurzelgemüse-Eintopf, Struwen, Kartoffelsalat Essig-Öl and Mayonnaise, Braunkohl mit Pinkel, Kartoffelomelett, Hirtensalat, Hünkar Beğendi, Ćevapčići (meat and vegetarian), Pulled Pork, Tortilla de patatas, Chili con/sin Carne, Süßkartoffelpommes, Dolma, Bamya, Süßkartoffel-Kichererbsen-Curry, Reisblatt-Frühlingsrollen, Glasnudel- und Algensalat, classic Shepherd's Pie, Bun Cha, Gemüsemuffins, Gemüse-Bratlinge, Garam Masala, Gemüsebrühe and a guide for roasting sesame and pine nuts.
 - Equipment catalog includes `Muffinform`; all regional categories retain their vegetarian and fish or meat balance.
+- The German classics add Waldorfsalat, Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with step timing, equipment, dietary flags and incrementally generated pixel-art preview images.
 
 ## Open Questions
 

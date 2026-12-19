@@ -112,3 +112,10 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - Base recipes add Garam Masala, Gemüsebrühe and a guide to roasting sesame and pine nuts.
 - The equipment catalog adds `Muffinform` with a hygiene note; every new recipe has an incrementally generated pixel-art preview.
 - Recipes already covered in the catalog (Frikadellen/Buletten/Köfte, Falafel, Sauerteig, Chicken Teriyaki, Ramen, Miso-Suppe, Pho, Tom Kha, Pad Thai, Sellerieschnitzel, Flammkuchen, Kartoffelpüree and the vegetarian Shepherd's Pie) stay unchanged.
+
+### Waldorfsalat and fruit pancakes
+
+- The German classics add Waldorfsalat with Staudensellerie, Äpfeln, Walnüssen, Mayonnaise and Sahne on Kopfsalatblättern.
+- The German classics add Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with fresh fruit, Pfannkuchenteig, Zimt and Puderzucker.
+- Recipes already covered in the catalog stay unchanged.
+- Every new recipe ships with a pixel-art preview image generated incrementally with the `pixel-previews` script.

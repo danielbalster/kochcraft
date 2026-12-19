@@ -94,3 +94,12 @@ Acceptance criteria:
 - Wurzelgemüse-Eintopf, Hirtensalat, Gemüsemuffins, Dolma, Hünkar Beğendi, Bamya, Süßkartoffel-Kichererbsen-Curry, Gemüse-Bratlinge, Ćevapčići (meat and vegetarian), Pulled Pork, Chili con/sin Carne, Struwen, Kartoffelsalat Essig-Öl/Mayonnaise, Braunkohl mit Pinkel, Kartoffelomelett, Tortilla de patatas, classic Shepherd's Pie, Bun Cha, Reisblatt-Frühlingsrollen, Süßkartoffelpommes, Glasnudel- und Algensalat and the base recipes Garam Masala, Gemüsebrühe and Sesam/Pinienkerne rösten are available.
 - Every new recipe has a generated pixel-art preview image.
 - Existing duplicates such as Frikadellen/Köfte, Falafel, Sauerteig, Ramen, Miso-Suppe, Pho, Tom Kha, Pad Thai, Sellerieschnitzel, Flammkuchen and Kartoffelpüree remain in the catalog.
+
+## US-11: Cook Waldorfsalat and fruit pancakes
+
+As a home cook, I want Waldorfsalat and Apfel-, Birnen- and Pflaumen-Pfannkuchen in the German classics so that I can prepare the classic celery and apple salad and sweet fruit pancakes.
+
+Acceptance criteria:
+- Waldorfsalat with Staudensellerie, Äpfeln, Walnüssen, Mayonnaise and Sahne is available.
+- Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen with fresh fruit, Zimt and Puderzucker are available.
+- Every new recipe has a generated pixel-art preview image.

@@ -1,0 +1,403 @@
+{
+  "id": "de-pflaumen-pfannkuchen",
+  "title": "Pflaumen-Pfannkuchen",
+  "description": "Goldbraune Pfannkuchen mit saftigen Pflaumenspalten, Zimt und einer feinen Zitronennote – süß, fruchtig und schnell aus der Pfanne.",
+  "images": [
+    "media/recipes/de-pflaumen-pfannkuchen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Süß",
+    "Dessert",
+    "Pfanne",
+    "Herbst"
+  ],
+  "totalMinutes": 37,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "vanillezucker",
+      "name": "Vanillezucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Päckchen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pflaumen",
+      "name": "Pflaumen",
+      "mandatory": true,
+      "amount": 450,
+      "unit": "g",
+      "note": "reif, entsteint gewogen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "puderzucker",
+      "name": "Puderzucker",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "note": "zum Bestreuen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "backen",
+      "name": "Ausbacken",
+      "startMinute": 15,
+      "durationMinutes": 18
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 33,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten bereitstellen",
+      "description": "Mehl, Backpulver, Zucker und Salz abwiegen, Milch und Eier bereitstellen und die Butter langsam schmelzen und etwas abkühlen lassen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "mehl",
+        "milch",
+        "eier",
+        "zucker",
+        "vanillezucker",
+        "backpulver",
+        "salz",
+        "butter",
+        "pflaumen",
+        "zitrone",
+        "zimt",
+        "puderzucker"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher",
+        "zitruspresse",
+        "schuessel",
+        "pfanne",
+        "herd",
+        "schoepfer",
+        "sieb"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pflaumen-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Pflaumen vorbereiten",
+      "instruction": "Zitrone auspressen. Pflaumen waschen, halbieren, entsteinen und in Spalten schneiden. Mit etwas Zitronensaft und der Hälfte des Zimts mischen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "pflaumen",
+          "form": "in Spalten"
+        },
+        {
+          "id": "zitrone",
+          "form": "Saft"
+        },
+        {
+          "id": "zimt",
+          "form": "Hälfte"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Teig anrühren."
+    },
+    {
+      "id": "teig-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Teig anrühren",
+      "instruction": "Mehl, Backpulver, Zucker, Vanillezucker und Salz in einer Schüssel mischen. Milch, Eier und die geschmolzene Butter zugeben und zu einem glatten, dickflüssigen Teig verrühren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "backpulver"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "vanillezucker"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "butter",
+          "form": "geschmolzen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Pfanne erhitzen."
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "backen",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne bei mittlerer Hitze erhitzen und mit etwas Butter dünn ausstreichen.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "zum Ausbacken"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Pfannkuchen ausbacken."
+    },
+    {
+      "id": "ausbacken",
+      "phaseId": "backen",
+      "title": "Pfannkuchen ausbacken",
+      "instruction": "Etwas Teig in die Pfanne geben und dünn auslaufen lassen. Pflaumenspalten auf der Teigfläche verteilen und mit dem restlichen Zimt bestreuen. Nach 2–3 Minuten wenden, wenn die Unterseite goldbraun ist, und die zweite Seite 1–2 Minuten fertig backen. Zwischen den Pfannkuchen etwas Butter in die Pfanne geben.",
+      "durationMinutes": 16,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "pflaumen",
+          "form": "Pflaumenspalten"
+        },
+        {
+          "id": "zimt",
+          "form": "restlicher Zimt"
+        },
+        {
+          "id": "butter",
+          "form": "zum Ausbacken"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Bestreuen und servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Bestreuen und servieren",
+      "instruction": "Pfannkuchen auf Teller legen, mit Puderzucker bestreuen und warm servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "puderzucker"
+        }
+      ],
+      "alertText": "Fertig! Pflaumen-Pfannkuchen servieren."
+    }
+  ]
+}

@@ -95,3 +95,11 @@ Status: Accepted
 Decision: Add the missing requested dishes and techniques as German, world, Arabic, Indian, Asian, British, Southeast Asian, everyday and base recipes. Add the `Muffinform` equipment entry for Gemüsemuffins and keep existing duplicates unchanged.
 
 Consequences: The catalog covers the requested recipes and variations while preserving the vegetarian and fish or meat balance in every regional category; every new recipe has an incrementally generated pixel-art preview.
+
+## D-013: Waldorfsalat and fruit pancakes as German classics
+
+Status: Accepted
+
+Decision: Add Waldorfsalat, Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen as German classic recipes with German descriptions, ingredient flags, equipment, timings, preparation and cooking steps, and incremental pixel-art previews generated with the `pixel-previews` script.
+
+Consequences: The German section covers the requested salad and fruit pancake repertoire while retaining its vegetarian and fish or meat balance.

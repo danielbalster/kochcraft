@@ -92,3 +92,9 @@
 - `public/data/equipment.json` adds `muffinform` with a hygiene note; `public/data/editor/version.json` advances the seed version.
 - Air fryer recipes (`as-reisblatt-fruehlingsrollen`, `wk-suesskartoffelpommes`) declare `airfryer` as mandatory equipment.
 - All new recipes use pixel-art previews generated incrementally with `npm run pixel-previews -- --only <ids>`.
+
+## Waldorfsalat and Fruit Pancakes
+
+- German additions: `de-waldorfsalat`, `de-apfel-pfannkuchen`, `de-birnen-pfannkuchen`, `de-pflaumen-pfannkuchen`.
+- The recipes reference existing seed ingredients such as `sellerie-stange`, `walnuss`, `kopfsalat`, `sahne`, `weizenmehl`, `milch`, `eier`, `butter`, `zucker`, `backpulver`, `zimt` and `honig` via `catalogId`; fresh fruit, lemon, mayonnaise, vanilla sugar and powdered sugar are recipe ingredients without a seed entry.
+- All four PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.

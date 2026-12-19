@@ -1,0 +1,346 @@
+{
+  "id": "de-waldorfsalat",
+  "title": "Waldorfsalat",
+  "description": "Knackiger Salat aus Staudensellerie und säuerlichen Äpfeln mit Walnüssen, Mayonnaise und einem Hauch Zitrone – klassisch auf Kopfsalatblättern angerichtet.",
+  "images": [
+    "media/recipes/de-waldorfsalat.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Salat",
+    "Beilage",
+    "Klassiker"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-stange",
+      "name": "Staudensellerie",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "note": "zwei bis drei Stangen, hellgrün und knackig",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "aepfel",
+      "name": "Äpfel",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "note": "säuerlich, z. B. Boskoop oder Braeburn",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "walnuesse",
+      "catalogId": "walnuss",
+      "name": "Walnusskerne",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salatblaetter",
+      "catalogId": "kopfsalat",
+      "name": "Kopfsalatblätter",
+      "mandatory": false,
+      "amount": 6,
+      "unit": "Blätter",
+      "note": "zum Anrichten",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Mayonnaise (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Hafercuisine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "mischen",
+      "name": "Dressing und Mischen",
+      "startMinute": 15,
+      "durationMinutes": 6
+    },
+    {
+      "id": "servieren",
+      "name": "Anrichten",
+      "startMinute": 21,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten bereitstellen",
+      "description": "Sellerie, Äpfel und Zitrone waschen, Walnüsse abwiegen und alle Zutaten griffbereit stellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "sellerie",
+        "aepfel",
+        "walnuesse",
+        "zitrone",
+        "mayonnaise",
+        "sahne",
+        "zucker",
+        "salz",
+        "pfeffer",
+        "salatblaetter"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "waage",
+        "zitruspresse",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "sellerie-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Sellerie vorbereiten",
+      "instruction": "Staudensellerie waschen, die Fäden an den Außenseiten abziehen und die Stangen in feine, etwa 3 mm dünne Scheiben oder Streifen schneiden.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "sellerie",
+          "form": "in feinen Streifen"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Äpfel vorbereiten."
+    },
+    {
+      "id": "aepfel-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Äpfel vorbereiten",
+      "instruction": "Zitrone halbieren und den Saft auspressen. Äpfel schälen, vierteln, das Kerngehäuse entfernen und in dünne Spalten schneiden. Die Apfelspalten sofort mit etwas Zitronensaft mischen, damit sie nicht braun werden.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "aepfel",
+          "form": "in dünnen Spalten"
+        },
+        {
+          "id": "zitrone",
+          "form": "Hälfte des Safts"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Dressing anrühren."
+    },
+    {
+      "id": "dressing",
+      "phaseId": "mischen",
+      "title": "Dressing anrühren",
+      "instruction": "Mayonnaise, Sahne, Zucker, Salz, Pfeffer und den restlichen Zitronensaft in einer Schüssel glatt rühren. Das Dressing soll cremig und leicht säuerlich sein.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mayonnaise"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "zitrone",
+          "form": "restlicher Saft"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Salat mischen."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "mischen",
+      "title": "Salat mischen",
+      "instruction": "Sellerie, Äpfel und die Hälfte der grob gehackten Walnusskerne zum Dressing geben und vorsichtig vermengen, sodass alles gleichmäßig überzogen ist. Kurz durchziehen lassen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "sellerie"
+        },
+        {
+          "id": "aepfel"
+        },
+        {
+          "id": "walnuesse",
+          "form": "grob gehackt"
+        }
+      ],
+      "alertText": "Alles erledigt. Weiter mit: Anrichten."
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "servieren",
+      "title": "Anrichten und servieren",
+      "instruction": "Kopfsalatblätter auf Teller legen, den Waldorfsalat darauf verteilen und mit den restlichen Walnusskernen bestreuen. Gekühlt servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salatblaetter"
+        },
+        {
+          "id": "walnuesse",
+          "form": "restliche Kerne"
+        }
+      ],
+      "alertText": "Fertig! Waldorfsalat servieren."
+    }
+  ]
+}

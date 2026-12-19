@@ -40,3 +40,6 @@
 - [x] Add German, world, Arabic, Indian, Asian, British, Southeast Asian, everyday and base recipes from the requested repertoire while keeping existing duplicates unchanged.
 - [x] Add Muffinform equipment with a hygiene note and generate pixel-art previews incrementally for every new recipe.
 - [x] Verify tests, type check and build after the extended recipe additions.
+- [x] Add Waldorfsalat, Apfel-Pfannkuchen, Birnen-Pfannkuchen and Pflaumen-Pfannkuchen as German classic recipes.
+- [x] Generate pixel-art previews incrementally for the new recipes with the pixel-previews script.
+- [x] Verify tests, type check and build after the Waldorfsalat and fruit pancake additions.
