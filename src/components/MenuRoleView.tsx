@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackLink } from './AppShell';
+import { MenuPhotoImage } from './MenuPhotoImage';
 import { StepTestChecklist } from './StepTestChecklist';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from './Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
@@ -23,10 +24,12 @@ import {
   getIngredient,
   ingredientAmountLabel,
 } from '../lib/recipes';
+import { getMenu } from '../lib/db';
 import { useMenuRoleSession } from '../lib/useMenuRoleSession';
 import { useWakeLock } from '../lib/useWakeLock';
 import type {
   EquipmentItem,
+  MenuPhotoRef,
   MenuPlan,
   MenuRoleSession,
   MenuTask,
@@ -180,6 +183,9 @@ export function MenuRoleView({
   const [notificationPermission, setNotificationPermission] = useState<NotificationPermission | 'unsupported'>(
     () => (notificationsSupported() ? Notification.permission : 'unsupported'),
   );
+  const [localPhotosByEntry, setLocalPhotosByEntry] = useState<Record<string, MenuPhotoRef[]>>({});
+  const [localMenuLoaded, setLocalMenuLoaded] = useState(false);
+  const [enlargedPhoto, setEnlargedPhoto] = useState<{ photo: MenuPhotoRef; title: string } | null>(null);
   const alertedRef = useRef<Set<string>>(new Set());
 
   const createDefault = (): MenuRoleSession => ({
@@ -188,6 +194,7 @@ export function MenuRoleView({
     roleId,
     completedTaskKeys: [],
     deliveredHandoffIds: [],
+    servedEntryIds: [],
     backgroundTimers: [],
   });
   const { session, loaded, update, reset } = useMenuRoleSession(sessionKey, createDefault);
@@ -195,9 +202,38 @@ export function MenuRoleView({
   const started = Boolean(session?.startedAt);
   const completedTaskKeys = session?.completedTaskKeys ?? [];
   const deliveredHandoffIds = session?.deliveredHandoffIds ?? [];
+  const servedEntryIds = session?.servedEntryIds ?? [];
   const backgroundTimers = session?.backgroundTimers ?? [];
   const currentTask = roleTaskList.find((task) => !completedTaskKeys.includes(task.key));
   const allDone = roleTaskList.length > 0 && completedTaskKeys.length >= roleTaskList.length && !currentTask;
+
+  useEffect(() => {
+    let active = true;
+    setLocalPhotosByEntry({});
+    setLocalMenuLoaded(false);
+    getMenu(plan.menuId)
+      .then((localMenu) => {
+        if (!active) return;
+        const map: Record<string, MenuPhotoRef[]> = {};
+        for (const course of localMenu?.courses ?? []) {
+          for (const entry of course.entries) {
+            if (entry.photos && entry.photos.length > 0) {
+              map[entry.id] = entry.photos;
+            }
+          }
+        }
+        setLocalPhotosByEntry(map);
+        setLocalMenuLoaded(true);
+      })
+      .catch(() => {
+        if (!active) return;
+        setLocalPhotosByEntry({});
+        setLocalMenuLoaded(true);
+      });
+    return () => {
+      active = false;
+    };
+  }, [plan.menuId]);
 
   const localOffset = (minutes: number) => minutes - roleStart;
   const localLabel = (minutes: number) => `+${formatMinutes(Math.max(0, Math.round(localOffset(minutes))))}`;
@@ -354,6 +390,19 @@ export function MenuRoleView({
     });
   };
 
+  const toggleServed = (entryId: string) => {
+    if (!started) return;
+    primeAudio();
+    update((current) => {
+      const list = current.servedEntryIds ?? [];
+      const done = list.includes(entryId);
+      return {
+        ...current,
+        servedEntryIds: done ? list.filter((id) => id !== entryId) : [...list, entryId],
+      };
+    });
+  };
+
   const addMinuteToStep = () => {
     primeAudio();
     update((current) => {
@@ -450,6 +499,15 @@ export function MenuRoleView({
       <div className="assistant-topbar">
         <BackLink to={backTo}>{backLabel}</BackLink>
         <div className="assistant-topbar-actions">
+          <button
+            type="button"
+            className="button button-small button-soft"
+            onClick={() =>
+              document.getElementById('service-phase')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+            }
+          >
+            Service!
+          </button>
           {notificationPermission === 'default' ? (
             <button type="button" className="button button-small button-ghost" onClick={enableNotifications}>
               <BellIcon width={16} height={16} />
@@ -526,6 +584,102 @@ export function MenuRoleView({
           </div>
         </section>
       ) : null}
+
+      <section id="service-phase" className="card menu-service-section" aria-labelledby="menu-service-heading">
+        <div className="section-head">
+          <div>
+            <span className="eyebrow">Anrichten &amp; Servieren</span>
+            <h2 id="menu-service-heading">Service!</h2>
+          </div>
+          <span className="section-count">{plan.entries.length} Gerichte</span>
+        </div>
+        <p className="fine-print">
+          Referenzfotos für das Anrichten und Dekorieren der Teller. Bestätige jedes Gericht lokal mit „Serviert“.
+        </p>
+        <div className="menu-service-list">
+          {plan.entries.map((entry) => {
+            const photoRefs = localPhotosByEntry[entry.id] ?? [];
+            const hasLocalPhotos = localMenuLoaded && photoRefs.length > 0;
+            const hasRemotePhotos = entry.photoCount > 0;
+            const served = servedEntryIds.includes(entry.id);
+            const labels = entry.customizations
+              .map((customization) => ({
+                id: customization.id,
+                label: menuCustomizationLabel(customization, entry.recipe),
+              }))
+              .filter((item) => item.label.length > 0);
+            return (
+              <article
+                className={`menu-service-dish${served ? ' menu-service-dish-served' : ''}`}
+                key={entry.id}
+              >
+                <div className="menu-service-dish-head">
+                  <div>
+                    <span className="eyebrow">
+                      {entry.courseTitle} · {entry.portions} Portionen
+                    </span>
+                    <h3>{entry.recipe.title}</h3>
+                  </div>
+                  <button
+                    type="button"
+                    className={`button button-small ${served ? 'button-soft' : 'button-primary'}`}
+                    onClick={() => toggleServed(entry.id)}
+                    disabled={!started}
+                    aria-pressed={served}
+                    aria-label={
+                      served
+                        ? `${entry.recipe.title} wieder als offen markieren`
+                        : `${entry.recipe.title} als serviert markieren`
+                    }
+                  >
+                    <CheckIcon width={16} height={16} />
+                    {served ? 'Serviert' : 'Serviert markieren'}
+                  </button>
+                </div>
+                {labels.length > 0 ? (
+                  <div className="menu-dish-labels">
+                    {labels.map((item) => (
+                      <span className="pill pill-soft menu-dish-label" key={item.id}>
+                        Teller-Label: {item.label}
+                      </span>
+                    ))}
+                  </div>
+                ) : null}
+                {!localMenuLoaded ? (
+                  <p className="fine-print">Referenzfotos werden geladen ...</p>
+                ) : hasLocalPhotos ? (
+                  <ul className="menu-service-photos">
+                    {photoRefs.map((photo, index) => (
+                      <li className="menu-service-photo" key={photo.id}>
+                        <button
+                          type="button"
+                          className="menu-service-photo-button"
+                          onClick={() => setEnlargedPhoto({ photo, title: entry.recipe.title })}
+                          aria-label={`Referenzfoto ${index + 1} für ${entry.recipe.title} vergrößern`}
+                        >
+                          <MenuPhotoImage
+                            photoId={photo.id}
+                            alt={`Referenzfoto ${index + 1} für ${entry.recipe.title}`}
+                          />
+                        </button>
+                        {photo.note?.trim() ? (
+                          <p className="menu-service-photo-note">{photo.note.trim()}</p>
+                        ) : null}
+                      </li>
+                    ))}
+                  </ul>
+                ) : hasRemotePhotos ? (
+                  <p className="info-box menu-service-photo-hint">
+                    Referenzfotos auf dem Gerät mit dem Menü verfügbar.
+                  </p>
+                ) : (
+                  <p className="fine-print">Keine Referenzfotos für dieses Gericht.</p>
+                )}
+              </article>
+            );
+          })}
+        </div>
+      </section>
 
       <RoleTimeline plan={plan} roleId={roleId} />
 
@@ -759,6 +913,31 @@ export function MenuRoleView({
       ))}
 
       {renderBackgroundTimers()}
+
+      {enlargedPhoto ? (
+        <div
+          className="qr-overlay menu-photo-overlay"
+          role="dialog"
+          aria-modal="true"
+          aria-label={`Referenzfoto für ${enlargedPhoto.title}`}
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setEnlargedPhoto(null);
+          }}
+        >
+          <div className="qr-overlay-card menu-photo-overlay-card">
+            <span className="eyebrow">{enlargedPhoto.title}</span>
+            <div className="menu-photo-overlay-image">
+              <MenuPhotoImage photoId={enlargedPhoto.photo.id} alt={`Referenzfoto für ${enlargedPhoto.title}`} />
+            </div>
+            {enlargedPhoto.photo.note?.trim() ? (
+              <p className="menu-service-photo-note">{enlargedPhoto.photo.note.trim()}</p>
+            ) : null}
+            <button type="button" className="button button-primary" onClick={() => setEnlargedPhoto(null)}>
+              Schließen
+            </button>
+          </div>
+        </div>
+      ) : null}
     </div>
   );
 }

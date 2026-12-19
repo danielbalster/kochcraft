@@ -418,6 +418,21 @@ export interface MenuEntry {
   compilerSelection?: Record<string, string[]>;
   includedSubRecipes?: string[];
   customizations?: MenuCustomization[];
+  photos?: MenuPhotoRef[];
+  photoCount?: number;
+}
+
+export interface MenuPhotoRef {
+  id: string;
+  note?: string;
+}
+
+export interface MenuPhotoRecord {
+  id: string;
+  menuId: string;
+  blob: Blob;
+  mimeType: string;
+  createdAt: number;
 }
 
 export interface MenuCourse {
@@ -508,6 +523,7 @@ export interface MenuPlanEntry {
   compilerSelection: Record<string, string[]>;
   includedSubRecipes: string[];
   customizations: MenuCustomization[];
+  photoCount: number;
   recipe: Recipe;
   ready: boolean;
 }
@@ -533,6 +549,7 @@ export interface MenuScenarioEntry {
   compilerSelection: Record<string, string[]>;
   includedSubRecipes: string[];
   customizations?: MenuCustomization[];
+  photoCount?: number;
 }
 
 export interface MenuScenarioCourse {
@@ -558,6 +575,7 @@ export interface MenuRoleSession {
   startedAt?: number;
   completedTaskKeys: string[];
   deliveredHandoffIds: string[];
+  servedEntryIds?: string[];
   stepTimer?: {
     taskKey: string;
     endsAt: number;

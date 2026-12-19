@@ -162,6 +162,7 @@ export function menuScenarioFromMenu(menu: Menu): MenuScenario {
         compilerSelection: entry.compilerSelection ?? {},
         includedSubRecipes: entry.includedSubRecipes ?? [],
         customizations: cloneMenuCustomizations(entry.customizations) ?? [],
+        photoCount: entry.photos?.length ? entry.photos.length : undefined,
       })),
     })),
     taskComments: { ...(menu.taskComments ?? {}) },
@@ -188,6 +189,7 @@ export function menuFromScenario(scenario: MenuScenario): Menu {
         compilerSelection: entry.compilerSelection,
         includedSubRecipes: entry.includedSubRecipes,
         customizations: cloneMenuCustomizations(entry.customizations) ?? [],
+        photoCount: entry.photoCount && entry.photoCount > 0 ? entry.photoCount : undefined,
       })),
     })),
   };
@@ -339,6 +341,7 @@ function buildEntryBundle(
       compilerSelection: { ...(entry.compilerSelection ?? {}) },
       includedSubRecipes: [...(entry.includedSubRecipes ?? [])],
       customizations: cloneMenuCustomizations(entry.customizations) ?? [],
+      photoCount: entry.photos?.length ?? entry.photoCount ?? 0,
       recipe: resolved,
       ready,
     },

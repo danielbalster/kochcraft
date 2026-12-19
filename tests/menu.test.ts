@@ -25,7 +25,13 @@ import {
   encodeMenuPayload,
   extractMenuCode,
 } from '../src/lib/menuPayload.ts';
-import type { Menu, Recipe } from '../src/lib/types.ts';
+import { getMenuPhoto, listMenuPhotos, putMenuPhoto } from '../src/lib/db.ts';
+import {
+  cloneMenuPhotos,
+  collectMenuPhotoIds,
+  removeUnreferencedMenuPhotos,
+} from '../src/lib/menuPhotos.ts';
+import type { Menu, MenuPhotoRecord, Recipe } from '../src/lib/types.ts';
 
 function recipeA(): Recipe {
   return {
@@ -538,4 +544,102 @@ test('applyMenuRolePlan reproduces payload assignments and reschedules', () => {
   assert.ok(moved);
   assert.equal(moved.roleId, 'chef');
   assert.ok(swapped.roles[0].taskKeys.includes(taskKey));
+});
+
+test('menu photo counts propagate through plan, scenario and payload with v2 compatibility', () => {
+  const menu = sampleMenu(0);
+  menu.courses[0].entries[0] = {
+    ...menu.courses[0].entries[0],
+    photos: [
+      { id: 'photo-a', note: 'Sauce am Rand' },
+      { id: 'photo-b' },
+    ],
+  };
+  const plan = buildMenuPlan({ menu, recipesById: recipesById() });
+  assert.equal(plan.entries[0].photoCount, 2);
+  assert.equal(plan.entries[1].photoCount, 0);
+
+  const code = encodeMenuPayload(createMenuPayload(plan, 'chef'));
+  const decoded = decodeMenuPayload(code);
+  assert.equal(decoded.ok, true);
+  if (!decoded.ok) return;
+  assert.equal(decoded.payload.version, 3);
+  assert.equal(decoded.payload.scenario.courses[0].entries[0].photoCount, 2);
+  assert.equal(decoded.payload.scenario.courses[1].entries[0].photoCount, undefined);
+
+  const rebuilt = buildMenuPlan({
+    menu: menuFromScenario(decoded.payload.scenario),
+    recipesById: recipesById(),
+  });
+  assert.equal(rebuilt.entries[0].photoCount, 2);
+  assert.equal(rebuilt.entries[1].photoCount, 0);
+
+  const compactV2 = {
+    v: 2,
+    m: 'menu-old',
+    n: 'Altes Menü',
+    a: 0,
+    role: 'chef',
+    courses: [['c1', 'Hauptgang', [['e1', 'menu-main', 2, {}, [], []]]]],
+    roles: [['chef', 'Chef', 1, []]],
+  };
+  const codeV2 = Buffer.from(JSON.stringify(compactV2)).toString('base64url');
+  const decodedV2 = decodeMenuPayload(codeV2);
+  assert.equal(decodedV2.ok, true);
+  if (!decodedV2.ok) return;
+  assert.equal(decodedV2.payload.scenario.courses[0].entries[0].photoCount, undefined);
+
+  const invalidPhotoCount = {
+    v: 3,
+    m: 'menu-new',
+    n: 'Neues Menü',
+    a: 0,
+    role: 'chef',
+    courses: [['c1', 'Hauptgang', [['e1', 'menu-main', 2, {}, [], [], -1]]]],
+    roles: [['chef', 'Chef', 1, []]],
+  };
+  const rejected = decodeMenuPayload(Buffer.from(JSON.stringify(invalidPhotoCount)).toString('base64url'));
+  assert.equal(rejected.ok, false);
+});
+
+test('menu photo helpers collect references, clone records and clean up orphans', async () => {
+  const record: MenuPhotoRecord = {
+    id: 'photo-helper-src',
+    menuId: 'menu-helper-src',
+    blob: new Blob(['photo-bytes'], { type: 'image/jpeg' }),
+    mimeType: 'image/jpeg',
+    createdAt: 1,
+  };
+  await putMenuPhoto(record);
+  const sourceMenu: Menu = {
+    ...sampleMenu(0),
+    id: 'menu-helper-src',
+  };
+  sourceMenu.courses[0].entries[0] = {
+    ...sourceMenu.courses[0].entries[0],
+    photos: [{ id: 'photo-helper-src', note: 'Kräuter oben' }],
+  };
+  assert.deepEqual([...collectMenuPhotoIds(sourceMenu)], ['photo-helper-src']);
+
+  const cloned = await cloneMenuPhotos('menu-helper-src', 'menu-helper-dst', sourceMenu.courses[0].entries[0].photos);
+  assert.equal(cloned.length, 1);
+  assert.notEqual(cloned[0].id, 'photo-helper-src');
+  assert.equal(cloned[0].note, 'Kräuter oben');
+  const clonedRecord = await getMenuPhoto(cloned[0].id);
+  assert.ok(clonedRecord);
+  assert.equal(clonedRecord.menuId, 'menu-helper-dst');
+  assert.equal(clonedRecord.mimeType, 'image/jpeg');
+  assert.ok((await getMenuPhoto('photo-helper-src'))?.menuId === 'menu-helper-src');
+
+  const withoutPhoto: Menu = {
+    ...sourceMenu,
+    courses: sourceMenu.courses.map((course) => ({
+      ...course,
+      entries: course.entries.map((entry) => ({ ...entry, photos: [] })),
+    })),
+  };
+  await removeUnreferencedMenuPhotos('menu-helper-src', withoutPhoto);
+  assert.equal(await getMenuPhoto('photo-helper-src'), undefined);
+  assert.deepEqual(await listMenuPhotos('menu-helper-src'), []);
+  assert.ok(await getMenuPhoto(cloned[0].id));
 });

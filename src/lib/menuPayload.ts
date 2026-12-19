@@ -1,6 +1,7 @@
 import type { MenuCustomization, MenuPlan, MenuRole } from './types';
 
-export const MENU_PAYLOAD_VERSION = 2;
+export const MENU_PAYLOAD_VERSION = 3;
+const SUPPORTED_MENU_PAYLOAD_VERSIONS = new Set([2, 3]);
 
 export interface MenuPayloadRole {
   id: string;
@@ -16,6 +17,7 @@ export interface MenuPayloadEntry {
   compilerSelection: Record<string, string[]>;
   includedSubRecipes: string[];
   customizations: MenuCustomization[];
+  photoCount?: number;
 }
 
 export interface MenuPayloadCourse {
@@ -53,6 +55,7 @@ type CompactEntry = [
   Record<string, string[]>,
   string[],
   CompactCustomization[],
+  number?,
 ];
 
 interface CompactMenuPayload {
@@ -105,20 +108,24 @@ function compactPayload(payload: MenuPayload): CompactMenuPayload {
     courses: payload.scenario.courses.map((course) => [
       course.id,
       course.title,
-      course.entries.map((entry) => [
-        entry.id,
-        entry.recipeId,
-        entry.portions,
-        entry.compilerSelection,
-        entry.includedSubRecipes,
-        (entry.customizations ?? []).map((customization) => [
-          customization.id,
-          customization.person,
-          customization.omitIngredientIds ?? [],
-          customization.extras ?? '',
-          customization.note ?? '',
-        ]),
-      ]),
+      course.entries.map((entry) => {
+        const compact: CompactEntry = [
+          entry.id,
+          entry.recipeId,
+          entry.portions,
+          entry.compilerSelection,
+          entry.includedSubRecipes,
+          (entry.customizations ?? []).map((customization) => [
+            customization.id,
+            customization.person,
+            customization.omitIngredientIds ?? [],
+            customization.extras ?? '',
+            customization.note ?? '',
+          ]),
+        ];
+        if (entry.photoCount && entry.photoCount > 0) compact.push(entry.photoCount);
+        return compact;
+      }),
     ]),
     roles: payload.roles.map((role) => [
       role.id,
@@ -164,7 +171,7 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
     return { ok: false, error: 'Der QR-Code enthält keine gültigen Menü-Daten.' };
   }
   const data = raw as Partial<CompactMenuPayload>;
-  if (data.v !== MENU_PAYLOAD_VERSION) {
+  if (data.v === undefined || !SUPPORTED_MENU_PAYLOAD_VERSIONS.has(data.v)) {
     return {
       ok: false,
       error: 'Dieser QR-Code stammt aus einer anderen Version und wird nicht unterstützt.',
@@ -221,6 +228,13 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
         }
         compilerSelection[slotId] = optionIds;
       }
+      let photoCount = 0;
+      if (entry[6] !== undefined) {
+        if (typeof entry[6] !== 'number' || !Number.isFinite(entry[6]) || entry[6] < 0) {
+          return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+        }
+        photoCount = Math.round(entry[6]);
+      }
       const customizations: MenuCustomization[] = [];
       if (entry[5] !== undefined) {
         if (!Array.isArray(entry[5])) {
@@ -254,6 +268,7 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
         compilerSelection,
         includedSubRecipes: [...(entry[4] as string[])],
         customizations,
+        ...(photoCount > 0 ? { photoCount } : {}),
       });
     }
     courses.push({ id: course[0], title: course[1], entries });
@@ -347,6 +362,7 @@ export function createMenuPayload(plan: MenuPlan, roleId: string): MenuPayload {
               ? [...customization.omitIngredientIds]
               : undefined,
           })),
+          ...(entry.photoCount > 0 ? { photoCount: entry.photoCount } : {}),
         };
         if (existing) {
           existing.entries.push(payloadEntry);

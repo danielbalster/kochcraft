@@ -11,21 +11,24 @@ import {
   newMenuEntryId,
   newMenuId,
 } from '../lib/menus';
+import { deleteMenuPhotosForMenu } from '../lib/db';
+import { cloneMenuPhotos } from '../lib/menuPhotos';
 import { formatMinutes } from '../lib/recipes';
-import type { Menu } from '../lib/types';
+import type { Menu, MenuCourse, MenuEntry } from '../lib/types';
 import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
 import { useMenus } from '../lib/useMenus';
 import { useProcessings } from '../lib/useProcessings';
 
-function duplicateMenu(source: Menu): Menu {
-  return {
-    ...source,
-    id: newMenuId(),
-    name: `${source.name} (Kopie)`,
-    courses: source.courses.map((course) => ({
-      ...course,
-      id: newMenuCourseId(),
-      entries: course.entries.map((entry) => ({
+async function duplicateMenu(source: Menu): Promise<Menu> {
+  const id = newMenuId();
+  const courses: MenuCourse[] = [];
+  for (const course of source.courses) {
+    const entries: MenuEntry[] = [];
+    for (const entry of course.entries) {
+      const photos = entry.photos?.length
+        ? await cloneMenuPhotos(source.id, id, entry.photos)
+        : undefined;
+      entries.push({
         ...entry,
         id: newMenuEntryId(),
         compilerSelection: entry.compilerSelection
@@ -42,8 +45,17 @@ function duplicateMenu(source: Menu): Menu {
                 : undefined,
             }))
           : undefined,
-      })),
-    })),
+        photos: photos && photos.length > 0 ? photos : undefined,
+        photoCount: undefined,
+      });
+    }
+    courses.push({ ...course, id: newMenuCourseId(), entries });
+  }
+  return {
+    ...source,
+    id,
+    name: `${source.name} (Kopie)`,
+    courses,
     taskAssignments: {},
     taskComments: source.taskComments ? { ...source.taskComments } : undefined,
     roleComments: source.roleComments ? { ...source.roleComments } : undefined,
@@ -100,6 +112,7 @@ export function MenusPage() {
   const deleteMenu = (menu: Menu) => {
     if (!window.confirm(`Menü „${menu.name}“ wirklich löschen?`)) return;
     removeMenu(menu.id);
+    void deleteMenuPhotosForMenu(menu.id);
   };
 
   return (
@@ -212,7 +225,7 @@ export function MenusPage() {
                   <button
                     type="button"
                     className="button button-small button-ghost"
-                    onClick={() => putMenu(duplicateMenu(menu))}
+                    onClick={() => void duplicateMenu(menu).then(putMenu)}
                   >
                     Duplizieren
                   </button>

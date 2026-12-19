@@ -1,5 +1,5 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { AssistantSession, Menu, MenuRoleSession, RecipeState } from './types';
+import type { AssistantSession, Menu, MenuPhotoRecord, MenuRoleSession, RecipeState } from './types';
 
 interface KochcraftDB extends DBSchema {
   settings: {
@@ -30,10 +30,14 @@ interface KochcraftDB extends DBSchema {
     key: string;
     value: MenuRoleSession;
   };
+  menuPhotos: {
+    key: string;
+    value: MenuPhotoRecord;
+  };
 }
 
 const DB_NAME = 'kochcraft';
-const DB_VERSION = 4;
+const DB_VERSION = 5;
 
 let dbPromise: Promise<IDBPDatabase<KochcraftDB>> | null = null;
 
@@ -45,6 +49,7 @@ const memory: {
   assistantSessions: Map<string, AssistantSession>;
   menus: Map<string, Menu>;
   menuRoleSessions: Map<string, MenuRoleSession>;
+  menuPhotos: Map<string, MenuPhotoRecord>;
 } = {
   settings: new Map(),
   recipeState: new Map(),
@@ -53,6 +58,7 @@ const memory: {
   assistantSessions: new Map(),
   menus: new Map(),
   menuRoleSessions: new Map(),
+  menuPhotos: new Map(),
 };
 
 function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
@@ -79,6 +85,9 @@ function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
         }
         if (!database.objectStoreNames.contains('menuRoleSessions')) {
           database.createObjectStore('menuRoleSessions');
+        }
+        if (!database.objectStoreNames.contains('menuPhotos')) {
+          database.createObjectStore('menuPhotos');
         }
       },
     });
@@ -325,4 +334,72 @@ export async function deleteMenuRoleSession(key: string): Promise<void> {
   } catch {
     memory.menuRoleSessions.delete(key);
   }
+}
+
+export async function getMenuPhoto(id: string): Promise<MenuPhotoRecord | undefined> {
+  if (!hasIdb()) {
+    return memory.menuPhotos.get(id);
+  }
+  try {
+    const database = await openDatabase();
+    return await database.get('menuPhotos', id);
+  } catch {
+    return memory.menuPhotos.get(id);
+  }
+}
+
+export async function putMenuPhoto(record: MenuPhotoRecord): Promise<void> {
+  memory.menuPhotos.set(record.id, record);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('menuPhotos', record, record.id);
+  } catch {
+    memory.menuPhotos.set(record.id, record);
+  }
+}
+
+export async function listMenuPhotos(menuId: string): Promise<MenuPhotoRecord[]> {
+  if (!hasIdb()) {
+    return Array.from(memory.menuPhotos.values()).filter((record) => record.menuId === menuId);
+  }
+  try {
+    const database = await openDatabase();
+    const records = await database.getAll('menuPhotos');
+    return records.filter((record) => record.menuId === menuId);
+  } catch {
+    return Array.from(memory.menuPhotos.values()).filter((record) => record.menuId === menuId);
+  }
+}
+
+export async function deleteMenuPhoto(id: string): Promise<void> {
+  memory.menuPhotos.delete(id);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.delete('menuPhotos', id);
+  } catch {
+    memory.menuPhotos.delete(id);
+  }
+}
+
+export async function deleteMenuPhotosForMenu(menuId: string): Promise<void> {
+  const ids = Array.from(memory.menuPhotos.values())
+    .filter((record) => record.menuId === menuId)
+    .map((record) => record.id);
+  if (hasIdb()) {
+    try {
+      const database = await openDatabase();
+      const records = await database.getAll('menuPhotos');
+      const idsInDb = records.filter((record) => record.menuId === menuId).map((record) => record.id);
+      for (const id of new Set([...ids, ...idsInDb])) {
+        memory.menuPhotos.delete(id);
+        await database.delete('menuPhotos', id);
+      }
+      return;
+    } catch {
+      // fall through to memory cleanup
+    }
+  }
+  for (const id of ids) memory.menuPhotos.delete(id);
 }

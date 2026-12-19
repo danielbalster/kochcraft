@@ -3,7 +3,14 @@ import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CatalogRecipePicker } from '../components/CatalogRecipePicker';
 import { MenuPlanTimeline } from '../components/MenuPlanTimeline';
+import { MenuPhotoImage } from '../components/MenuPhotoImage';
 import { ChefIcon, ClockIcon, MinusIcon, PlusIcon, QrCodeIcon, TimerIcon, UsersIcon } from '../components/Icons';
+import { deleteMenuPhoto } from '../lib/db';
+import {
+  addMenuPhoto,
+  menuPhotoErrorMessage,
+  removeUnreferencedMenuPhotos,
+} from '../lib/menuPhotos';
 import { filterRecipesByDiet } from '../lib/dietary';
 import {
   compileRecipe,
@@ -29,13 +36,22 @@ import {
 import { createMenuPayload, encodeMenuPayload } from '../lib/menuPayload';
 import { formatMinutes } from '../lib/recipes';
 import { subRecipeIngredients } from '../lib/subRecipes';
-import type { CompilerSlot, Menu, MenuCourse, MenuCustomization, MenuEntry, Recipe } from '../lib/types';
+import type {
+  CompilerSlot,
+  Menu,
+  MenuCourse,
+  MenuCustomization,
+  MenuEntry,
+  MenuPhotoRef,
+  Recipe,
+} from '../lib/types';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
 import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
 import { useMenus } from '../lib/useMenus';
 import { useProcessings } from '../lib/useProcessings';
 
 interface EntryConfigProps {
+  menuId: string;
   source: Recipe;
   entry: MenuEntry;
   recipesById: Map<string, Recipe>;
@@ -47,7 +63,7 @@ function setSlotSelection(slot: CompilerSlot, optionIds: string[], onChange: (ne
   onChange({ ...entry, compilerSelection: { ...selection, [slot.id]: optionIds } });
 }
 
-function EntryConfig({ source, entry, recipesById, onChange }: EntryConfigProps) {
+function EntryConfig({ menuId, source, entry, recipesById, onChange }: EntryConfigProps) {
   const selection = hasCompiler(source) ? resolveCompilerSelection(source, entry.compilerSelection) : {};
   const ready = !hasCompiler(source) || isCompilerSelectionReady(source, selection);
   const compiledBase = hasCompiler(source)
@@ -59,6 +75,9 @@ function EntryConfig({ source, entry, recipesById, onChange }: EntryConfigProps)
   const included = entry.includedSubRecipes ?? [];
   const labelRecipe = resolveMenuRecipe(source, recipesById, entry);
   const customizations = entry.customizations ?? [];
+  const photos = entry.photos ?? [];
+  const [photoBusy, setPhotoBusy] = useState(false);
+  const [photoError, setPhotoError] = useState<string | null>(null);
 
   const toggleSubRecipe = (ingredientId: string) => {
     const next = included.includes(ingredientId)
@@ -90,6 +109,37 @@ function EntryConfig({ source, entry, recipesById, onChange }: EntryConfigProps)
       ...entry,
       customizations: customizations.filter((customization) => customization.id !== id),
     });
+  };
+
+  const addPhotos = async (fileList: FileList | null) => {
+    if (!fileList || fileList.length === 0) return;
+    setPhotoBusy(true);
+    setPhotoError(null);
+    try {
+      const added: MenuPhotoRef[] = [];
+      for (const file of Array.from(fileList)) {
+        added.push(await addMenuPhoto(menuId, file));
+      }
+      if (added.length > 0) {
+        onChange({ ...entry, photos: [...photos, ...added] });
+      }
+    } catch (error) {
+      setPhotoError(menuPhotoErrorMessage(error));
+    } finally {
+      setPhotoBusy(false);
+    }
+  };
+
+  const updatePhotoNote = (photoId: string, note: string) => {
+    onChange({
+      ...entry,
+      photos: photos.map((photo) => (photo.id === photoId ? { ...photo, note } : photo)),
+    });
+  };
+
+  const removePhoto = async (photoId: string) => {
+    await deleteMenuPhoto(photoId);
+    onChange({ ...entry, photos: photos.filter((photo) => photo.id !== photoId) });
   };
 
   return (
@@ -261,6 +311,75 @@ function EntryConfig({ source, entry, recipesById, onChange }: EntryConfigProps)
           </button>
         </div>
       </div>
+
+      <div className="menu-entry-config-group menu-reference-photos">
+        <strong>Referenzfotos fürs Anrichten</strong>
+        <p className="fine-print">
+          Fotos als Orientierung für das Anrichten und Dekorieren der Teller. Sie erscheinen in der Service!-Phase
+          der Rollen-Ansicht.
+        </p>
+        <div className="menu-photo-actions">
+          <label className="button button-small button-soft menu-photo-file-button">
+            Foto aufnehmen
+            <input
+              type="file"
+              accept="image/*"
+              capture="environment"
+              onChange={(event) => {
+                void addPhotos(event.target.files);
+                event.target.value = '';
+              }}
+            />
+          </label>
+          <label className="button button-small button-soft menu-photo-file-button">
+            Fotos wählen
+            <input
+              type="file"
+              accept="image/*"
+              multiple
+              onChange={(event) => {
+                void addPhotos(event.target.files);
+                event.target.value = '';
+              }}
+            />
+          </label>
+        </div>
+        {photoBusy ? <p className="fine-print">Fotos werden verarbeitet ...</p> : null}
+        {photoError ? (
+          <p className="info-box" role="alert">
+            {photoError}
+          </p>
+        ) : null}
+        {photos.length === 0 ? (
+          <p className="fine-print">Noch keine Referenzfotos für dieses Gericht.</p>
+        ) : (
+          <div className="menu-photo-grid">
+            {photos.map((photo, index) => (
+              <div className="menu-photo-card" key={photo.id}>
+                <div className="menu-photo-preview">
+                  <MenuPhotoImage photoId={photo.id} alt={`Referenzfoto ${index + 1} für ${source.title}`} />
+                </div>
+                <label className="field">
+                  <span>Notiz zum Anrichten</span>
+                  <input
+                    className="input"
+                    value={photo.note ?? ''}
+                    placeholder="z. B. Sauce am Rand, Kräuter oben"
+                    onChange={(event) => updatePhotoNote(photo.id, event.target.value)}
+                  />
+                </label>
+                <button
+                  type="button"
+                  className="button button-small button-ghost"
+                  onClick={() => void removePhoto(photo.id)}
+                >
+                  Foto entfernen
+                </button>
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
     </div>
   );
 }
@@ -379,10 +498,12 @@ export function MenuPage() {
       );
       if (!confirmed) return;
     }
-    mutateMenu((current) => ({
-      ...current,
-      courses: current.courses.filter((entry) => entry.id !== course.id),
-    }));
+    const next: Menu = {
+      ...menu,
+      courses: menu.courses.filter((entry) => entry.id !== course.id),
+    };
+    putMenu(next);
+    void removeUnreferencedMenuPhotos(menu.id, next);
   };
 
   const addRecipeToCourse = (courseId: string, recipeId: string) => {
@@ -440,10 +561,16 @@ export function MenuPage() {
   };
 
   const removeEntry = (courseId: string, entryId: string) => {
-    updateCourse(courseId, (course) => ({
-      ...course,
-      entries: course.entries.filter((entry) => entry.id !== entryId),
-    }));
+    const next: Menu = {
+      ...menu,
+      courses: menu.courses.map((course) =>
+        course.id === courseId
+          ? { ...course, entries: course.entries.filter((entry) => entry.id !== entryId) }
+          : course,
+      ),
+    };
+    putMenu(next);
+    void removeUnreferencedMenuPhotos(menu.id, next);
   };
 
   const changeAssistantCount = (delta: number) => {
@@ -796,17 +923,23 @@ export function MenuPage() {
                             </button>
                           </div>
                         </div>
-                        {entryLabels.length > 0 ? (
+                        {entryLabels.length > 0 || (entry.photos && entry.photos.length > 0) ? (
                           <div className="menu-dish-labels">
                             {entryLabels.map((item) => (
                               <span className="pill pill-soft menu-dish-label" key={item.id}>
                                 Teller-Label: {item.label}
                               </span>
                             ))}
+                            {entry.photos && entry.photos.length > 0 ? (
+                              <span className="pill pill-soft">
+                                Referenzfotos: {entry.photos.length}
+                              </span>
+                            ) : null}
                           </div>
                         ) : null}
                         {expanded && source ? (
                           <EntryConfig
+                            menuId={menu.id}
                             source={source}
                             entry={entry}
                             recipesById={recipesById}
