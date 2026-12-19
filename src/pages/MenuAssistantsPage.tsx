@@ -1,0 +1,297 @@
+import { useMemo, useState } from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { BackLink } from '../components/AppShell';
+import { ChefIcon, ClockIcon, MinusIcon, PlusIcon, QrCodeIcon, UsersIcon } from '../components/Icons';
+import {
+  MAX_MENU_ASSISTANTS,
+  buildMenuPlan,
+  clampMenuAssistantCount,
+  menuOffsetLabel,
+  menuRoleTasks,
+  menuRoleTotalMinutes,
+} from '../lib/menus';
+import {
+  buildMenuLink,
+  createMenuPayload,
+  encodeMenuPayload,
+} from '../lib/menuPayload';
+import { qrSvgDataUri } from '../lib/qr';
+import { formatMinutes } from '../lib/recipes';
+import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
+import { useMenus } from '../lib/useMenus';
+import { useProcessings } from '../lib/useProcessings';
+
+interface QrEntry {
+  roleId: string;
+  name: string;
+  code: string;
+  link: string;
+  image?: string;
+  error?: string;
+}
+
+export function MenuAssistantsPage() {
+  const { id } = useParams();
+  const { menus, loading, putMenu } = useMenus();
+  const { recipes, loading: recipesLoading } = useRecipes();
+  const catalogData = useEquipmentCatalog();
+  const processings = useProcessings();
+  const [fullscreenRole, setFullscreenRole] = useState<string | null>(null);
+
+  const menu = menus?.find((item) => item.id === id);
+  const recipesById = useMemo(
+    () => new Map((recipes ?? []).map((recipe) => [recipe.id, recipe])),
+    [recipes],
+  );
+
+  const plan = useMemo(() => {
+    if (!menu || !recipes) return null;
+    return buildMenuPlan({
+      menu,
+      recipesById,
+      catalog: catalogData?.equipment ?? [],
+      processings,
+    });
+  }, [menu, recipes, recipesById, catalogData, processings]);
+
+  const qrEntries = useMemo<QrEntry[]>(() => {
+    if (!plan) return [];
+    const baseUrl = `${window.location.origin}${import.meta.env.BASE_URL}`;
+    return plan.roles.map((role) => {
+      try {
+        const payload = createMenuPayload(plan, role.id);
+        const code = encodeMenuPayload(payload);
+        const link = buildMenuLink(code, baseUrl);
+        return {
+          roleId: role.id,
+          name: role.name,
+          code,
+          link,
+          image: qrSvgDataUri(link, { pixelSize: 280, label: `QR-Code für ${role.name}` }),
+        };
+      } catch {
+        return {
+          roleId: role.id,
+          name: role.name,
+          code: '',
+          link: '',
+          error: 'Der QR-Code für diese Rolle ist zu groß. Reduziere Rezepte, Optionen oder die Assistentenzahl.',
+        };
+      }
+    });
+  }, [plan]);
+
+  if (loading || recipesLoading || !catalogData) {
+    return (
+      <div className="page">
+        <p className="status-note">Menü-Assistenzplanung wird geladen ...</p>
+      </div>
+    );
+  }
+
+  if (!menu) {
+    return (
+      <div className="page">
+        <BackLink to="/menue">Zu den Menüs</BackLink>
+        <h1>Menü nicht gefunden</h1>
+        <p>Dieses Menü ist lokal nicht vorhanden.</p>
+      </div>
+    );
+  }
+
+  if (!plan) {
+    return (
+      <div className="page">
+        <p className="status-note">Menü-Assistenzplanung wird vorbereitet ...</p>
+      </div>
+    );
+  }
+
+  const assistantCount = clampMenuAssistantCount(menu.assistantCount);
+
+  const changeCount = (delta: number) => {
+    const next = clampMenuAssistantCount(assistantCount + delta);
+    const validRoleIds = new Set([
+      'chef',
+      ...Array.from({ length: next }, (_, index) => `assist-${index + 1}`),
+    ]);
+    putMenu({
+      ...menu,
+      assistantCount: next,
+      taskAssignments: Object.fromEntries(
+        Object.entries(menu.taskAssignments).filter(([, roleId]) => validRoleIds.has(roleId)),
+      ),
+    });
+  };
+
+  const activeEntry = fullscreenRole ? qrEntries.find((entry) => entry.roleId === fullscreenRole) : undefined;
+
+  return (
+    <div className="page page-assistants page-menu-assistants">
+      <BackLink to={`/menue/${menu.id}`}>Zurück zum Menü</BackLink>
+
+      <header className="page-heading">
+        <span className="eyebrow">Menü-Assistenz</span>
+        <h1>Menü im Team kochen</h1>
+        <p>
+          Teile „{menu.name}“ über alle Gänge in Küchenrollen auf. Jede Rolle bekommt einen eigenen QR-Code mit
+          ihren Aufgaben, Zutaten und ihrem Zeitplan – ohne Abgleich zwischen den Geräten.
+        </p>
+      </header>
+
+      <section className="card assistant-setup-card" aria-labelledby="menu-assistant-count-heading">
+        <div className="assistant-setup-row">
+          <div>
+            <h2 id="menu-assistant-count-heading">Anzahl Assistenten</h2>
+            <p className="fine-print">
+              Du kochst als Chef mit. Zusätzliche Personen übernehmen Vorbereitung und parallele Aufgaben über das
+              ganze Menü.
+            </p>
+          </div>
+          <div className="stepper">
+            <button
+              type="button"
+              className="stepper-button"
+              onClick={() => changeCount(-1)}
+              aria-label="Weniger Assistenten"
+              disabled={assistantCount <= 0}
+            >
+              <MinusIcon width={18} height={18} />
+            </button>
+            <span className="stepper-value" aria-live="polite">
+              {assistantCount}
+            </span>
+            <button
+              type="button"
+              className="stepper-button"
+              onClick={() => changeCount(1)}
+              aria-label="Mehr Assistenten"
+              disabled={assistantCount >= MAX_MENU_ASSISTANTS}
+            >
+              <PlusIcon width={18} height={18} />
+            </button>
+          </div>
+        </div>
+
+        <div className="tag-row">
+          <span className="pill pill-mandatory">{plan.roles[0]?.name ?? 'Chef'} (Du)</span>
+          {plan.roles.slice(1).map((role) => (
+            <span className="pill pill-soft" key={role.id}>
+              {role.name}
+            </span>
+          ))}
+          <span className="pill pill-soft">{plan.entries.length} Rezepte</span>
+          <span className="pill pill-soft">{plan.handoffs.length} Übergaben</span>
+        </div>
+
+        <div className="info-box">
+          <strong>So läuft es ab:</strong> Jeder scannt den QR-Code seiner Rolle mit dem Handy oder in der App unter
+          „Menü-Assistenz“. Jedes Gerät startet mit einem eigenen START-Knopf. Abhängigkeiten werden mit
+          „Geliefert“ lokal bestätigt, weil alle in derselben Küche stehen.
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="menu-assistant-roles-heading">
+        <div className="section-head">
+          <h2 id="menu-assistant-roles-heading">Rollen und QR-Codes</h2>
+          <span className="section-count">{plan.roles.length} Rollen</span>
+        </div>
+        <div className="assistant-role-grid">
+          {plan.roles.map((role) => {
+            const entry = qrEntries.find((item) => item.roleId === role.id);
+            const tasks = menuRoleTasks(plan, role.id);
+            return (
+              <article className="card assistant-role-card" key={role.id}>
+                <div className="assistant-role-card-head">
+                  <span className="assistant-role-icon" aria-hidden="true">
+                    {role.kind === 'chef' ? <ChefIcon width={20} height={20} /> : <UsersIcon width={20} height={20} />}
+                  </span>
+                  <div>
+                    <span className="eyebrow">{role.kind === 'chef' ? 'Chef' : 'Assistenz'}</span>
+                    <h3>{role.name}</h3>
+                  </div>
+                </div>
+                <div className="meta-row">
+                  <span>
+                    <ClockIcon width={15} height={15} />
+                    {formatMinutes(menuRoleTotalMinutes(plan, role.id))}
+                  </span>
+                  <span>{tasks.length} Aufgaben</span>
+                </div>
+                <ul className="assistant-role-task-list">
+                  {tasks.slice(0, 5).map((task) => (
+                    <li key={task.key}>
+                      <span>{task.title}</span>
+                      <span className="fine-print">{menuOffsetLabel(task.startOffsetMinutes)}</span>
+                    </li>
+                  ))}
+                  {tasks.length > 5 ? <li className="fine-print">und {tasks.length - 5} weitere ...</li> : null}
+                  {tasks.length === 0 ? <li className="fine-print">Keine Aufgaben zugeordnet.</li> : null}
+                </ul>
+                {entry?.error ? (
+                  <p className="info-box" role="alert">
+                    {entry.error}
+                  </p>
+                ) : entry?.image ? (
+                  <div className="assistant-qr-frame">
+                    <img src={entry.image} alt={`QR-Code für ${role.name}`} width={240} height={240} />
+                  </div>
+                ) : null}
+                <div className="button-row">
+                  {entry?.code ? (
+                    <>
+                      <button
+                        type="button"
+                        className="button button-small button-primary"
+                        onClick={() => setFullscreenRole(role.id)}
+                      >
+                        <QrCodeIcon width={16} height={16} />
+                        Groß anzeigen
+                      </button>
+                      <Link
+                        to={`/menue/assistenz?d=${encodeURIComponent(entry.code)}`}
+                        className="button button-small button-ghost"
+                      >
+                        Hier öffnen
+                      </Link>
+                    </>
+                  ) : null}
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </section>
+
+      {activeEntry ? (
+        <div
+          className="qr-overlay"
+          role="dialog"
+          aria-modal="true"
+          aria-label={`QR-Code für ${activeEntry.name}`}
+          onClick={(event) => {
+            if (event.target === event.currentTarget) setFullscreenRole(null);
+          }}
+        >
+          <div className="qr-overlay-card">
+            <span className="eyebrow">Menü-Rolle</span>
+            <h2>{activeEntry.name}</h2>
+            {activeEntry.image ? (
+              <div className="assistant-qr-frame assistant-qr-frame-large">
+                <img src={activeEntry.image} alt={`QR-Code für ${activeEntry.name}`} />
+              </div>
+            ) : (
+              <p className="info-box">{activeEntry.error}</p>
+            )}
+            <p className="fine-print">
+              Mit der Handy-Kamera scannen oder in Kochcraft unter „Menü-Assistenz“ den Scanner öffnen.
+            </p>
+            <button type="button" className="button button-primary" onClick={() => setFullscreenRole(null)}>
+              Schließen
+            </button>
+          </div>
+        </div>
+      ) : null}
+    </div>
+  );
+}

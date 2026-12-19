@@ -393,19 +393,26 @@ export function splitPreparationTask(
   });
 }
 
-export function taskActivity(task: AssistantTask): AssistantTaskActivity {
+export type TaskTimingLike = {
+  title: string;
+  instruction: string;
+  durationMinutes?: number;
+  backgroundTimer?: { label: string; minutes: number; alertText?: string };
+};
+
+export function taskActivity(task: TaskTimingLike): AssistantTaskActivity {
   if (task.backgroundTimer) return 'waiting';
   const text = normalizeText(`${task.title} ${task.instruction}`);
   return PURE_WAIT_RE.test(text) || PROCESS_WAIT_RE.test(text) ? 'waiting' : 'busy';
 }
 
-export function taskSpanMinutes(task: AssistantTask): number {
+export function taskSpanMinutes(task: TaskTimingLike): number {
   const duration = task.durationMinutes ?? 0;
   const timer = task.backgroundTimer?.minutes ?? 0;
   return Math.max(duration, timer, 0);
 }
 
-export function taskActiveMinutes(task: AssistantTask): number {
+export function taskActiveMinutes(task: TaskTimingLike): number {
   const span = taskSpanMinutes(task);
   if (span <= 0) return 0;
   if (taskActivity(task) === 'busy') return span;
@@ -415,7 +422,7 @@ export function taskActiveMinutes(task: AssistantTask): number {
   return Math.min(2, span);
 }
 
-export function taskWaitMinutes(task: AssistantTask): number {
+export function taskWaitMinutes(task: TaskTimingLike): number {
   return Math.max(0, taskSpanMinutes(task) - taskActiveMinutes(task));
 }
 

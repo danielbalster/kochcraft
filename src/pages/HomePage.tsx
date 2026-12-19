@@ -315,6 +315,20 @@ export function HomePage() {
         </section>
       ) : null}
 
+      <section className="card home-menu-callout" aria-labelledby="home-menu-heading">
+        <div>
+          <span className="eyebrow">Menüplanung</span>
+          <h2 id="home-menu-heading">Mehrgängige Menüs planen</h2>
+          <p>
+            Stelle Vorspeise, Hauptgang und Dessert zu einem Menü zusammen und plane alle Aufgaben rückwärts ab der
+            Servierzeit – allein oder im Team mit QR-Rollen.
+          </p>
+        </div>
+        <Link to="/menue" className="button button-primary">
+          Menüs öffnen
+        </Link>
+      </section>
+
       <section className="install-callout" aria-labelledby="install-callout-heading">
         <div className="install-callout-main">
           <Link to="/installieren" className="install-callout-qr" aria-label="QR-Code und Installation öffnen">

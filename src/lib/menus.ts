@@ -1,0 +1,950 @@
+import {
+  MAX_ASSISTANTS,
+  buildAssistantPlan,
+  taskActiveMinutes,
+  taskActivity,
+  taskSpanMinutes,
+  taskWaitMinutes,
+} from './assistants.ts';
+import { compileRecipe, hasCompiler, isCompilerSelectionReady, resolveCompilerSelection } from './foodCompiler.ts';
+import { effectiveLeadTimeMinutes } from './prepRequirements.ts';
+import { formatMinutes, getSelectedEquipment, normalizeText } from './recipes.ts';
+import { resolveSubRecipes } from './subRecipes.ts';
+import type {
+  EquipmentItem,
+  Menu,
+  MenuCourse,
+  MenuEntry,
+  MenuHandoff,
+  MenuLaneWait,
+  MenuPlan,
+  MenuPlanEntry,
+  MenuRole,
+  MenuScenario,
+  MenuTask,
+  ProcessingItem,
+  Recipe,
+} from './types';
+
+export const MENU_PLAN_VERSION = 1;
+export const MAX_MENU_ASSISTANTS = MAX_ASSISTANTS;
+export const MIN_MENU_ASSISTANTS = 0;
+
+export const STANDARD_MENU_COURSES = [
+  'Vorspeise',
+  'Salat',
+  'Suppe',
+  'Hauptgang',
+  'Beilage',
+  'Dessert',
+];
+
+type TaskCategory = 'prep' | 'parallel' | 'oven' | 'sauce' | 'stove' | 'general';
+
+const CATEGORY_NAMES: Partial<Record<TaskCategory, string>> = {
+  prep: 'Vorbereitung',
+  parallel: 'Beilage',
+  oven: 'Ofen',
+  sauce: 'Sauce',
+};
+
+const POOL_CATEGORIES: TaskCategory[] = ['prep', 'parallel', 'oven', 'sauce'];
+
+const OVEN_EQUIPMENT = new Set(['backofen', 'ofen', 'airfryer', 'dampfgarer', 'mikrowelle', 'grill', 'pizzaofen']);
+const STOVE_EQUIPMENT = new Set(['herd', 'topf', 'pfanne', 'plancha', 'fritteuse', 'grillpfanne', 'bratpfanne', 'kochfeld']);
+
+function randomSuffix(): string {
+  return Math.random().toString(36).slice(2, 7);
+}
+
+export function newMenuId(): string {
+  return `menu-${Date.now().toString(36)}-${randomSuffix()}`;
+}
+
+export function newMenuCourseId(): string {
+  return `course-${Date.now().toString(36)}-${randomSuffix()}`;
+}
+
+export function newMenuEntryId(): string {
+  return `entry-${Date.now().toString(36)}-${randomSuffix()}`;
+}
+
+export function clampMenuAssistantCount(value: number): number {
+  if (!Number.isFinite(value)) return MIN_MENU_ASSISTANTS;
+  return Math.max(MIN_MENU_ASSISTANTS, Math.min(MAX_MENU_ASSISTANTS, Math.round(value)));
+}
+
+export function createEmptyMenu(id: string, name = 'Neues Menü'): Menu {
+  return {
+    id,
+    name,
+    courses: [],
+    assistantCount: 0,
+    taskAssignments: {},
+  };
+}
+
+export function countMenuRecipes(menu: Menu): number {
+  return menu.courses.reduce((sum, course) => sum + course.entries.length, 0);
+}
+
+export function resolveMenuRecipe(
+  source: Recipe,
+  recipesById: Map<string, Recipe>,
+  entry: Pick<MenuEntry, 'compilerSelection' | 'includedSubRecipes'>,
+): Recipe {
+  let resolved = source;
+  if (hasCompiler(source)) {
+    const selection = resolveCompilerSelection(source, entry.compilerSelection);
+    if (isCompilerSelectionReady(source, selection)) {
+      resolved = compileRecipe(source, selection);
+    }
+  }
+  return resolveSubRecipes(resolved, entry.includedSubRecipes, recipesById);
+}
+
+export function menuScenarioFromMenu(menu: Menu): MenuScenario {
+  return {
+    menuId: menu.id,
+    menuName: menu.name,
+    serveAt: menu.serveAt,
+    assistantCount: clampMenuAssistantCount(menu.assistantCount),
+    courses: menu.courses.map((course) => ({
+      id: course.id,
+      title: course.title,
+      entries: course.entries.map((entry) => ({
+        id: entry.id,
+        recipeId: entry.recipeId,
+        portions: entry.portions,
+        compilerSelection: entry.compilerSelection ?? {},
+        includedSubRecipes: entry.includedSubRecipes ?? [],
+      })),
+    })),
+  };
+}
+
+export function menuFromScenario(scenario: MenuScenario): Menu {
+  return {
+    id: scenario.menuId ?? 'qr-menu',
+    name: scenario.menuName,
+    serveAt: scenario.serveAt,
+    assistantCount: clampMenuAssistantCount(scenario.assistantCount),
+    taskAssignments: {},
+    courses: scenario.courses.map((course) => ({
+      id: course.id,
+      title: course.title,
+      entries: course.entries.map((entry) => ({
+        id: entry.id,
+        recipeId: entry.recipeId,
+        portions: entry.portions,
+        compilerSelection: entry.compilerSelection,
+        includedSubRecipes: entry.includedSubRecipes,
+      })),
+    })),
+  };
+}
+
+export function menuOffsetLabel(minutes: number): string {
+  const rounded = Math.round(minutes);
+  if (rounded === 0) return 'Servieren';
+  return `−${formatMinutes(Math.abs(rounded))}`;
+}
+
+export interface BuildMenuPlanInput {
+  menu: Menu;
+  recipesById: Map<string, Recipe>;
+  catalog?: EquipmentItem[];
+  processings?: ProcessingItem[];
+}
+
+interface EntryTaskBundle {
+  entry: MenuPlanEntry;
+  tasks: MenuTask[];
+  finalStepKey?: string;
+  finalStepKeys: Set<string>;
+  phaseNames: Map<string, string>;
+}
+
+function classifyMenuTask(
+  task: MenuTask,
+  phaseName: string,
+  isFinal: boolean,
+): TaskCategory {
+  if (isFinal) return 'general';
+  if (task.kind === 'preparation') return 'prep';
+  if (task.concurrent || task.backgroundTimer) return 'parallel';
+  const text = normalizeText(`${task.title} ${task.instruction}`);
+  if (task.phaseId && normalizeText(phaseName).includes('vorbereit')) return 'prep';
+  if (/(sauce|sosse|dressing|marinade|dip|gewurz)/.test(text)) return 'sauce';
+  if (task.equipmentIds.some((id) => OVEN_EQUIPMENT.has(id))) return 'oven';
+  if (task.equipmentIds.some((id) => STOVE_EQUIPMENT.has(id))) return 'stove';
+  if (
+    task.equipmentIds.length > 0 &&
+    task.equipmentIds.some((id) => ['messer', 'schneidebrett', 'schussel', 'reibe', 'sieb'].includes(id))
+  ) {
+    return 'prep';
+  }
+  return 'general';
+}
+
+function buildEntryBundle(
+  course: MenuCourse,
+  entry: MenuEntry,
+  source: Recipe,
+  recipesById: Map<string, Recipe>,
+  catalog: EquipmentItem[],
+  processings: ProcessingItem[],
+): EntryTaskBundle {
+  const resolved = resolveMenuRecipe(source, recipesById, entry);
+  const selectedEquipment = getSelectedEquipment(resolved);
+  const scenario = {
+    recipeId: resolved.id,
+    portions: entry.portions,
+    equipmentIds: selectedEquipment,
+    compilerSelection: entry.compilerSelection ?? {},
+    includedSubRecipes: [],
+    ingredientChecks: {},
+    assistantCount: 1,
+  };
+  const basePlan = buildAssistantPlan({
+    recipe: resolved,
+    catalog,
+    processings,
+    scenario,
+  });
+  const phaseNames = new Map(resolved.phases.map((phase) => [phase.id, phase.name]));
+  const finalPhaseId = resolved.phases.length > 1 ? resolved.phases[resolved.phases.length - 1].id : undefined;
+  const lastStepId = resolved.steps.length > 0 ? `step:${resolved.steps[resolved.steps.length - 1].id}` : undefined;
+  const finalStepKey = lastStepId ? `${entry.id}:${lastStepId}` : undefined;
+  const finalStepKeys = new Set<string>();
+  const tasks: MenuTask[] = basePlan.tasks.map((task) => {
+    const key = `${entry.id}:${task.id}`;
+    const phaseName = task.phaseId ? phaseNames.get(task.phaseId) ?? '' : '';
+    const isFinal =
+      task.kind === 'step' &&
+      ((finalPhaseId !== undefined && task.phaseId === finalPhaseId) ||
+        task.id === lastStepId) &&
+      !/vorbereit/i.test(phaseName);
+    if (isFinal) finalStepKeys.add(key);
+    return {
+      key,
+      entryId: entry.id,
+      recipeId: resolved.id,
+      courseId: course.id,
+      kind: task.kind,
+      sourceId: task.sourceId,
+      roleId: '',
+      title: task.title,
+      instruction: task.instruction,
+      phaseId: task.phaseId,
+      parentTaskKey: task.parentTaskId ? `${entry.id}:${task.parentTaskId}` : undefined,
+      durationMinutes: task.durationMinutes,
+      startOffsetMinutes: 0,
+      ingredientIds: [...task.ingredientIds],
+      ingredientForms: task.ingredientForms ? { ...task.ingredientForms } : undefined,
+      processingIds: task.processingIds ? [...task.processingIds] : undefined,
+      equipmentIds: [...task.equipmentIds],
+      equipmentState: task.equipmentState,
+      backgroundTimer: task.backgroundTimer ? { ...task.backgroundTimer } : undefined,
+      alertText: task.alertText,
+      nextHint: task.nextHint,
+      concurrent: task.concurrent,
+    };
+  });
+  const ready = !hasCompiler(source) || isCompilerSelectionReady(source, resolveCompilerSelection(source, entry.compilerSelection));
+  return {
+    entry: {
+      id: entry.id,
+      recipeId: entry.recipeId,
+      courseId: course.id,
+      courseTitle: course.title,
+      portions: entry.portions,
+      compilerSelection: { ...(entry.compilerSelection ?? {}) },
+      includedSubRecipes: [...(entry.includedSubRecipes ?? [])],
+      recipe: resolved,
+      ready,
+    },
+    tasks,
+    finalStepKey,
+    finalStepKeys,
+    phaseNames,
+  };
+}
+
+interface DependencyMaps {
+  predecessors: Map<string, Set<string>>;
+  successors: Map<string, Set<string>>;
+}
+
+function buildMenuDependencies(tasks: MenuTask[], entries: MenuPlanEntry[]): DependencyMaps {
+  const predecessors = new Map<string, Set<string>>();
+  const successors = new Map<string, Set<string>>();
+  for (const task of tasks) {
+    predecessors.set(task.key, new Set());
+    successors.set(task.key, new Set());
+  }
+  const addDep = (successorKey: string, predecessorKey: string) => {
+    if (successorKey === predecessorKey) return;
+    if (!predecessors.has(successorKey) || !predecessors.has(predecessorKey)) return;
+    predecessors.get(successorKey)!.add(predecessorKey);
+    successors.get(predecessorKey)!.add(successorKey);
+  };
+
+  for (const entry of entries) {
+    const entryTasks = tasks.filter((task) => task.entryId === entry.id);
+    const producersByIngredient = new Map<string, MenuTask[]>();
+    for (const task of entryTasks) {
+      if (task.kind !== 'preparation') continue;
+      for (const ingredientId of task.ingredientIds) {
+        const list = producersByIngredient.get(ingredientId) ?? [];
+        list.push(task);
+        producersByIngredient.set(ingredientId, list);
+      }
+    }
+    const stepTasks = entryTasks.filter((task) => task.kind === 'step');
+    const stepBySource = new Map(stepTasks.map((task) => [task.sourceId, task]));
+
+    for (const task of stepTasks) {
+      for (const ingredientId of task.ingredientIds) {
+        for (const producer of producersByIngredient.get(ingredientId) ?? []) {
+          addDep(task.key, producer.key);
+        }
+      }
+    }
+
+    const recipeSteps = entry.recipe.steps;
+    let previousStepKey: string | undefined;
+    const firstStepKey = recipeSteps.length > 0 ? stepBySource.get(recipeSteps[0].id)?.key : undefined;
+    for (const step of recipeSteps) {
+      const task = stepBySource.get(step.id);
+      if (!task) continue;
+      if (step.concurrent) continue;
+      if (previousStepKey) addDep(task.key, previousStepKey);
+      previousStepKey = task.key;
+    }
+
+    const lastStepKey = recipeSteps.length > 0 ? stepBySource.get(recipeSteps[recipeSteps.length - 1].id)?.key : undefined;
+    for (const task of entryTasks) {
+      if (task.kind === 'preparation' && firstStepKey) {
+        addDep(firstStepKey, task.key);
+      }
+    }
+    for (const task of entryTasks) {
+      if (task.key === lastStepKey) continue;
+      if ((successors.get(task.key)?.size ?? 0) === 0 && lastStepKey) {
+        addDep(lastStepKey, task.key);
+      }
+    }
+  }
+  return { predecessors, successors };
+}
+
+function taskOrderKeys(tasks: MenuTask[]): Map<string, number> {
+  return new Map(tasks.map((task, index) => [task.key, index]));
+}
+
+function taskEndOffset(task: MenuTask): number {
+  return task.startOffsetMinutes + taskSpanMinutes(task);
+}
+
+function totalTaskDuration(tasks: MenuTask[]): number {
+  return tasks.reduce((sum, task) => sum + (task.durationMinutes ?? 0), 0);
+}
+
+function uniqueName(base: string, used: Set<string>): string {
+  if (!used.has(base)) return base;
+  let suffix = 2;
+  while (used.has(`${base} ${suffix}`)) suffix += 1;
+  return `${base} ${suffix}`;
+}
+
+function uniqueLaneName(base: string, lanes: LaneDraft[]): string {
+  const names = new Set(lanes.map((lane) => lane.name));
+  const clean = base.replace(/ \d+$/, '');
+  let suffix = 2;
+  let candidate = `${clean} ${suffix}`;
+  while (names.has(candidate)) {
+    suffix += 1;
+    candidate = `${clean} ${suffix}`;
+  }
+  return candidate;
+}
+
+interface LaneDraft {
+  name: string;
+  category: TaskCategory;
+  tasks: MenuTask[];
+}
+
+function mergeLanes(lanes: LaneDraft[], order: Map<string, number>): void {
+  if (lanes.length <= 1) return;
+  const ranked = lanes
+    .map((lane, index) => ({ lane, index, duration: totalTaskDuration(lane.tasks) }))
+    .sort((a, b) => a.duration - b.duration || a.index - b.index);
+  const first = ranked[0];
+  const second = ranked[1];
+  const keep = first.duration > second.duration ? first : second;
+  const merged: LaneDraft = {
+    name: keep.lane.name,
+    category: keep.lane.category,
+    tasks: [...first.lane.tasks, ...second.lane.tasks].sort(
+      (a, b) =>
+        (order.get(a.key) ?? 0) - (order.get(b.key) ?? 0) || a.key.localeCompare(b.key),
+    ),
+  };
+  const removeIndexes = new Set([first.index, second.index]);
+  const next = lanes.filter((_, index) => !removeIndexes.has(index));
+  next.splice(Math.min(first.index, second.index), 0, merged);
+  lanes.splice(0, lanes.length, ...next);
+}
+
+function splitTasksBalanced(tasks: MenuTask[], order: Map<string, number>): [MenuTask[], MenuTask[]] {
+  const sorted = [...tasks].sort(
+    (a, b) => (order.get(a.key) ?? 0) - (order.get(b.key) ?? 0) || a.key.localeCompare(b.key),
+  );
+  const left: MenuTask[] = [];
+  const right: MenuTask[] = [];
+  let leftLoad = 0;
+  let rightLoad = 0;
+  for (const task of sorted) {
+    if (leftLoad <= rightLoad) {
+      left.push(task);
+      leftLoad += task.durationMinutes ?? 1;
+    } else {
+      right.push(task);
+      rightLoad += task.durationMinutes ?? 1;
+    }
+  }
+  return [left, right];
+}
+
+function assignMenuRoles(
+  menu: Menu,
+  tasks: MenuTask[],
+  bundles: EntryTaskBundle[],
+): MenuRole[] {
+  const assistantCount = clampMenuAssistantCount(menu.assistantCount);
+  const order = taskOrderKeys(tasks);
+  const finalKeys = new Set<string>();
+  for (const bundle of bundles) {
+    for (const key of bundle.finalStepKeys) finalKeys.add(key);
+  }
+  const taskBundle = new Map<string, EntryTaskBundle>();
+  for (const bundle of bundles) {
+    for (const task of bundle.tasks) taskBundle.set(task.key, bundle);
+  }
+
+  const chefTasks: MenuTask[] = [];
+  const buckets = new Map<TaskCategory, MenuTask[]>();
+  for (const category of POOL_CATEGORIES) buckets.set(category, []);
+  for (const task of tasks) {
+    const bundle = taskBundle.get(task.key);
+    const phaseName = task.phaseId ? bundle?.phaseNames.get(task.phaseId) ?? '' : '';
+    const category = classifyMenuTask(task, phaseName, finalKeys.has(task.key));
+    if (!finalKeys.has(task.key) && POOL_CATEGORIES.includes(category)) {
+      buckets.get(category)!.push(task);
+    } else {
+      chefTasks.push(task);
+    }
+  }
+
+  if (assistantCount === 0) {
+    for (const task of tasks) task.roleId = 'chef';
+    const chefRole: MenuRole = { id: 'chef', name: 'Chef', kind: 'chef', taskKeys: [] };
+    return [chefRole];
+  }
+
+  const lanes: LaneDraft[] = [];
+  for (const category of POOL_CATEGORIES) {
+    const laneTasks = buckets.get(category) ?? [];
+    if (laneTasks.length === 0) continue;
+    lanes.push({ name: CATEGORY_NAMES[category] ?? 'Assistenz', category, tasks: laneTasks });
+  }
+  while (lanes.length > assistantCount) mergeLanes(lanes, order);
+
+  const movableChefTasks = () => chefTasks.filter((task) => !finalKeys.has(task.key));
+  while (lanes.length < assistantCount) {
+    const splittable = lanes
+      .map((lane, index) => ({ lane, index, duration: totalTaskDuration(lane.tasks) }))
+      .filter((entry) => entry.lane.tasks.length > 1)
+      .sort(
+        (a, b) =>
+          b.duration - a.duration ||
+          b.lane.tasks.length - a.lane.tasks.length ||
+          a.index - b.index,
+      )[0];
+    if (splittable) {
+      const [left, right] = splitTasksBalanced(splittable.lane.tasks, order);
+      const newName = uniqueLaneName(splittable.lane.name, lanes);
+      splittable.lane.tasks = left;
+      lanes.push({ name: newName, category: splittable.lane.category, tasks: right });
+      continue;
+    }
+    const movable = movableChefTasks().sort(
+      (a, b) => (b.durationMinutes ?? 0) - (a.durationMinutes ?? 0) || a.key.localeCompare(b.key),
+    );
+    const moved = movable[0];
+    const newName = uniqueName(`Assistenz ${lanes.length + 1}`, new Set(lanes.map((lane) => lane.name)));
+    if (moved) {
+      chefTasks.splice(chefTasks.indexOf(moved), 1);
+      lanes.push({ name: newName, category: 'general', tasks: [moved] });
+    } else {
+      lanes.push({ name: newName, category: 'general', tasks: [] });
+    }
+  }
+
+  const chefRole: MenuRole = { id: 'chef', name: 'Chef', kind: 'chef', taskKeys: [] };
+  const roles: MenuRole[] = [chefRole];
+  const usedNames = new Set<string>(['Chef']);
+  for (let index = 0; index < lanes.length; index += 1) {
+    const name = uniqueName(lanes[index].name, usedNames);
+    usedNames.add(name);
+    roles.push({ id: `assist-${index + 1}`, name, kind: 'assistant', taskKeys: [] });
+  }
+  for (const task of chefTasks) task.roleId = 'chef';
+  lanes.forEach((lane, index) => {
+    const roleId = `assist-${index + 1}`;
+    for (const task of lane.tasks) task.roleId = roleId;
+  });
+
+  const roleIds = new Set(roles.map((role) => role.id));
+  for (const task of tasks) {
+    const target = menu.taskAssignments[task.key];
+    if (target && roleIds.has(target)) task.roleId = target;
+  }
+  return roles;
+}
+
+interface Interval {
+  start: number;
+  end: number;
+}
+
+function placeMenuTask(
+  task: MenuTask,
+  latestEnd: number,
+  laneBusy: Map<string, Interval[]>,
+  equipmentUse: Map<string, Interval[]>,
+): void {
+  const span = taskSpanMinutes(task);
+  const active = taskActiveMinutes(task);
+  const laneIntervals = laneBusy.get(task.roleId) ?? [];
+  let start = latestEnd - span;
+  let guard = 0;
+  while (guard < 1000) {
+    guard += 1;
+    let shiftTo: number | null = null;
+    const activeEnd = start + active;
+    if (active > 0) {
+      for (const interval of laneIntervals) {
+        if (start < interval.end && activeEnd > interval.start) {
+          const candidate = interval.start - active;
+          shiftTo = shiftTo === null ? candidate : Math.min(shiftTo, candidate);
+        }
+      }
+    }
+    for (const equipmentId of task.equipmentIds) {
+      const intervals = equipmentUse.get(equipmentId) ?? [];
+      for (const interval of intervals) {
+        if (start < interval.end && start + span > interval.start) {
+          const candidate = interval.start - span;
+          shiftTo = shiftTo === null ? candidate : Math.min(shiftTo, candidate);
+        }
+      }
+    }
+    if (shiftTo === null || shiftTo >= start) break;
+    start = shiftTo;
+  }
+  task.startOffsetMinutes = start;
+  if (active > 0) {
+    const list = laneBusy.get(task.roleId) ?? [];
+    list.push({ start, end: start + active });
+    laneBusy.set(task.roleId, list);
+  }
+  for (const equipmentId of task.equipmentIds) {
+    const list = equipmentUse.get(equipmentId) ?? [];
+    list.push({ start, end: start + span });
+    equipmentUse.set(equipmentId, list);
+  }
+}
+
+function scheduleMenuTasks(
+  tasks: MenuTask[],
+  roles: MenuRole[],
+  deps: DependencyMaps,
+): void {
+  const roleIds = new Set(roles.map((role) => role.id));
+  const chefId = roles.find((role) => role.kind === 'chef')?.id ?? roles[0]?.id ?? 'chef';
+  const order = taskOrderKeys(tasks);
+  const byKey = new Map(tasks.map((task) => [task.key, task]));
+  const remaining = new Set(tasks.map((task) => task.key));
+  const scheduled = new Map<string, MenuTask>();
+  const laneBusy = new Map<string, Interval[]>();
+  const equipmentUse = new Map<string, Interval[]>();
+  const limit = tasks.length * tasks.length + tasks.length + 10;
+
+  for (let step = 0; remaining.size > 0 && step < limit; step += 1) {
+    let candidate: { task: MenuTask; end: number; index: number } | null = null;
+    for (const key of remaining) {
+      const task = byKey.get(key);
+      if (!task) continue;
+      let allSuccessorsDone = true;
+      let latestEnd = 0;
+      let successorCount = 0;
+      for (const successorKey of deps.successors.get(key) ?? []) {
+        const successor = scheduled.get(successorKey);
+        if (!successor) {
+          allSuccessorsDone = false;
+          break;
+        }
+        successorCount += 1;
+        latestEnd = successorCount === 1
+          ? successor.startOffsetMinutes
+          : Math.min(latestEnd, successor.startOffsetMinutes);
+      }
+      if (!allSuccessorsDone) continue;
+      const index = order.get(key) ?? 0;
+      if (
+        !candidate ||
+        index > candidate.index ||
+        (index === candidate.index && key < candidate.task.key)
+      ) {
+        candidate = { task, end: latestEnd, index };
+      }
+    }
+    if (!candidate) {
+      const fallback = tasks.find((task) => remaining.has(task.key));
+      if (!fallback) break;
+      fallback.roleId = roleIds.has(fallback.roleId) ? fallback.roleId : chefId;
+      placeMenuTask(fallback, 0, laneBusy, equipmentUse);
+      scheduled.set(fallback.key, fallback);
+      remaining.delete(fallback.key);
+      continue;
+    }
+    const { task, end } = candidate;
+    task.roleId = roleIds.has(task.roleId) ? task.roleId : chefId;
+    placeMenuTask(task, end, laneBusy, equipmentUse);
+    scheduled.set(task.key, task);
+    remaining.delete(task.key);
+  }
+}
+
+function deriveMenuHandoffs(
+  tasks: MenuTask[],
+  roles: MenuRole[],
+  entries: MenuPlanEntry[],
+): MenuHandoff[] {
+  const roleLookup = new Map(roles.map((role) => [role.id, role]));
+  const order = taskOrderKeys(tasks);
+  const handoffs: MenuHandoff[] = [];
+
+  for (const entry of entries) {
+    const entryTasks = tasks.filter((task) => task.entryId === entry.id);
+    const ingredientNames = new Map(entry.recipe.ingredients.map((ingredient) => [ingredient.id, ingredient.name]));
+    const producers = new Map<string, MenuTask[]>();
+    for (const task of entryTasks) {
+      if (task.kind !== 'preparation') continue;
+      for (const ingredientId of task.ingredientIds) {
+        const list = producers.get(ingredientId) ?? [];
+        list.push(task);
+        producers.set(ingredientId, list);
+      }
+    }
+    const map = new Map<string, { fromTask: MenuTask; toTask: MenuTask; ingredientIds: string[] }>();
+    const stepTasks = entryTasks
+      .filter((task) => task.kind === 'step')
+      .sort(
+        (a, b) =>
+          a.startOffsetMinutes - b.startOffsetMinutes ||
+          (order.get(a.key) ?? 0) - (order.get(b.key) ?? 0),
+      );
+    for (const step of stepTasks) {
+      for (const ingredientId of step.ingredientIds) {
+        for (const producer of producers.get(ingredientId) ?? []) {
+          if (producer.roleId === step.roleId) continue;
+          const key = `${producer.key}->${step.key}`;
+          const existing = map.get(key);
+          if (existing) {
+            if (!existing.ingredientIds.includes(ingredientId)) existing.ingredientIds.push(ingredientId);
+          } else {
+            map.set(key, { fromTask: producer, toTask: step, ingredientIds: [ingredientId] });
+          }
+        }
+      }
+    }
+    for (const [key, item] of map) {
+      const fromRole = roleLookup.get(item.fromTask.roleId);
+      const names = item.ingredientIds
+        .map((id) => ingredientNames.get(id) ?? id)
+        .filter((name, index, list) => list.indexOf(name) === index);
+      const nameLabel = names.length > 2 ? `${names.slice(0, 2).join(', ')} u. a.` : names.join(', ');
+      handoffs.push({
+        id: `menu-handoff:${key}`,
+        fromRoleId: item.fromTask.roleId,
+        toRoleId: item.toTask.roleId,
+        fromTaskKey: item.fromTask.key,
+        toTaskKey: item.toTask.key,
+        entryId: entry.id,
+        label: `${nameLabel} von ${fromRole?.name ?? 'Assistenz'}`,
+        deadlineOffsetMinutes: Math.max(taskEndOffset(item.fromTask), item.toTask.startOffsetMinutes),
+        ingredientIds: [...item.ingredientIds],
+      });
+    }
+  }
+  return handoffs.sort(
+    (a, b) => a.deadlineOffsetMinutes - b.deadlineOffsetMinutes || a.id.localeCompare(b.id),
+  );
+}
+
+function sortRoleTaskKeys(roles: MenuRole[], tasks: MenuTask[], order: Map<string, number>): void {
+  const byKey = new Map(tasks.map((task) => [task.key, task]));
+  for (const role of roles) {
+    const keys = new Set(role.taskKeys);
+    role.taskKeys = tasks
+      .filter((task) => keys.has(task.key) || task.roleId === role.id)
+      .sort(
+        (a, b) =>
+          a.startOffsetMinutes - b.startOffsetMinutes ||
+          (order.get(a.key) ?? 0) - (order.get(b.key) ?? 0),
+      )
+      .map((task) => task.key);
+    for (const key of role.taskKeys) {
+      const task = byKey.get(key);
+      if (task && !keys.has(key)) task.roleId = role.id;
+    }
+  }
+}
+
+function computeStartBeforeServe(
+  tasks: MenuTask[],
+  entries: MenuPlanEntry[],
+  catalog: EquipmentItem[],
+): number {
+  let startBefore = 0;
+  for (const task of tasks) startBefore = Math.max(startBefore, -task.startOffsetMinutes);
+  for (const entry of entries) {
+    const entryTasks = tasks.filter((task) => task.entryId === entry.id);
+    if (entryTasks.length === 0) continue;
+    const stepStarts = entryTasks
+      .filter((task) => task.kind === 'step')
+      .map((task) => task.startOffsetMinutes);
+    const activeStart =
+      stepStarts.length > 0 ? Math.min(...stepStarts) : Math.min(...entryTasks.map((task) => task.startOffsetMinutes));
+    const lead = effectiveLeadTimeMinutes(entry.recipe, catalog, getSelectedEquipment(entry.recipe));
+    startBefore = Math.max(startBefore, -activeStart + lead);
+  }
+  return Math.max(0, Math.round(startBefore));
+}
+
+export function buildMenuPlan(input: BuildMenuPlanInput): MenuPlan {
+  const { menu, recipesById, catalog = [], processings = [] } = input;
+  const bundles: EntryTaskBundle[] = [];
+  for (const course of menu.courses) {
+    for (const entry of course.entries) {
+      const source = recipesById.get(entry.recipeId);
+      if (!source) continue;
+      bundles.push(buildEntryBundle(course, entry, source, recipesById, catalog, processings));
+    }
+  }
+  const entries = bundles.map((bundle) => bundle.entry);
+  const tasks = bundles.flatMap((bundle) => bundle.tasks);
+  const roles = assignMenuRoles(menu, tasks, bundles);
+  const deps = buildMenuDependencies(tasks, entries);
+  const order = taskOrderKeys(tasks);
+  const roleLookup = new Map(roles.map((role) => [role.id, role]));
+  for (const task of tasks) {
+    if (!roleLookup.has(task.roleId)) task.roleId = 'chef';
+  }
+  scheduleMenuTasks(tasks, roles, deps);
+  const handoffs = deriveMenuHandoffs(tasks, roles, entries);
+  sortRoleTaskKeys(roles, tasks, order);
+  const startBeforeServeMinutes = computeStartBeforeServe(tasks, entries, catalog);
+
+  return {
+    version: MENU_PLAN_VERSION,
+    menuId: menu.id,
+    menuName: menu.name,
+    serveAt: menu.serveAt,
+    assistantCount: clampMenuAssistantCount(menu.assistantCount),
+    entries,
+    roles,
+    tasks,
+    handoffs,
+    startBeforeServeMinutes,
+  };
+}
+
+export function applyMenuRolePlan(
+  plan: MenuPlan,
+  roles: Array<Pick<MenuRole, 'id' | 'name' | 'kind' | 'taskKeys'>>,
+): MenuPlan {
+  const tasks = plan.tasks.map((task) => ({ ...task }));
+  const known = new Set(tasks.map((task) => task.key));
+  const assigned = new Set<string>();
+  const nextRoles: MenuRole[] = roles.map((role) => ({
+    id: role.id,
+    name: role.name,
+    kind: role.kind,
+    taskKeys: role.taskKeys.filter((key) => {
+      if (!known.has(key) || assigned.has(key)) return false;
+      assigned.add(key);
+      return true;
+    }),
+  }));
+  let chef = nextRoles.find((role) => role.id === 'chef' || role.kind === 'chef');
+  if (!chef) {
+    chef = { id: 'chef', name: 'Chef', kind: 'chef', taskKeys: [] };
+    nextRoles.unshift(chef);
+  }
+  for (const task of tasks) {
+    if (assigned.has(task.key)) continue;
+    chef.taskKeys.push(task.key);
+    assigned.add(task.key);
+  }
+  const roleForTask = new Map<string, string>();
+  for (const role of nextRoles) {
+    for (const key of role.taskKeys) roleForTask.set(key, role.id);
+  }
+  for (const task of tasks) {
+    task.roleId = roleForTask.get(task.key) ?? chef.id;
+  }
+  const deps = buildMenuDependencies(tasks, plan.entries);
+  scheduleMenuTasks(tasks, nextRoles, deps);
+  const order = taskOrderKeys(tasks);
+  const handoffs = deriveMenuHandoffs(tasks, nextRoles, plan.entries);
+  sortRoleTaskKeys(nextRoles, tasks, order);
+  return { ...plan, roles: nextRoles, tasks, handoffs };
+}
+
+export function menuRoleById(plan: MenuPlan, roleId: string): MenuRole | undefined {
+  return plan.roles.find((role) => role.id === roleId);
+}
+
+export function menuTaskByKey(plan: MenuPlan, key: string): MenuTask | undefined {
+  return plan.tasks.find((task) => task.key === key);
+}
+
+export function menuRoleTasks(plan: MenuPlan, roleId: string): MenuTask[] {
+  const role = menuRoleById(plan, roleId);
+  if (!role) return [];
+  const map = new Map(plan.tasks.map((task) => [task.key, task]));
+  return role.taskKeys
+    .map((key) => map.get(key))
+    .filter((task): task is MenuTask => Boolean(task));
+}
+
+export function menuRoleTotalMinutes(plan: MenuPlan, roleId: string): number {
+  return menuRoleTasks(plan, roleId).reduce((sum, task) => sum + (task.durationMinutes ?? 0), 0);
+}
+
+export function menuTaskEndOffset(task: MenuTask): number {
+  return taskEndOffset(task);
+}
+
+export function menuTaskSpanMinutes(task: MenuTask): number {
+  return taskSpanMinutes(task);
+}
+
+export function menuTaskActiveMinutes(task: MenuTask): number {
+  return taskActiveMinutes(task);
+}
+
+export function menuTaskWaitMinutes(task: MenuTask): number {
+  return taskWaitMinutes(task);
+}
+
+export function menuTaskActivity(task: MenuTask): 'busy' | 'waiting' {
+  return taskActivity(task);
+}
+
+export function menuHandoffsForTask(plan: MenuPlan, key: string): MenuHandoff[] {
+  return plan.handoffs.filter((handoff) => handoff.toTaskKey === key);
+}
+
+export function menuDeliveriesForTask(plan: MenuPlan, key: string): MenuHandoff[] {
+  return plan.handoffs.filter((handoff) => handoff.fromTaskKey === key);
+}
+
+export function menuRoleStartOffset(plan: MenuPlan, roleId: string): number {
+  const tasks = menuRoleTasks(plan, roleId);
+  if (tasks.length === 0) return 0;
+  return Math.min(...tasks.map((task) => task.startOffsetMinutes));
+}
+
+export function deriveMenuLaneWaits(plan: MenuPlan, roleId: string): MenuLaneWait[] {
+  const tasks = menuRoleTasks(plan, roleId);
+  if (tasks.length === 0) return [];
+  const waits: MenuLaneWait[] = [];
+
+  for (const task of tasks) {
+    const wait = menuTaskWaitMinutes(task);
+    if (wait <= 0) continue;
+    const start = task.startOffsetMinutes + menuTaskActiveMinutes(task);
+    const end = task.startOffsetMinutes + menuTaskSpanMinutes(task);
+    if (end <= start) continue;
+    waits.push({
+      id: `process:${task.key}`,
+      roleId,
+      startMinutes: start,
+      endMinutes: end,
+      reason: 'process',
+      taskKey: task.key,
+      label: task.backgroundTimer?.label ?? `${task.title}: Prozess läuft`,
+    });
+  }
+
+  const ordered = [...tasks].sort(
+    (a, b) => a.startOffsetMinutes - b.startOffsetMinutes || a.key.localeCompare(b.key),
+  );
+  for (const task of ordered) {
+    const incoming = menuHandoffsForTask(plan, task.key);
+    if (incoming.length === 0) continue;
+    const latestProducerEnd = incoming.reduce((max, handoff) => {
+      const producer = menuTaskByKey(plan, handoff.fromTaskKey);
+      const end = producer ? taskEndOffset(producer) : handoff.deadlineOffsetMinutes;
+      return Math.max(max, end);
+    }, -Infinity);
+    if (!Number.isFinite(latestProducerEnd)) continue;
+    const previousActiveEnd = ordered
+      .filter((other) => other.key !== task.key && taskEndOffset(other) <= task.startOffsetMinutes)
+      .reduce((max, other) => Math.max(max, other.startOffsetMinutes + menuTaskActiveMinutes(other)), -Infinity);
+    const waitStart = Math.max(latestProducerEnd, Number.isFinite(previousActiveEnd) ? previousActiveEnd : latestProducerEnd);
+    const waitEnd = task.startOffsetMinutes;
+    if (waitEnd > waitStart + 0.001) {
+      const latestHandoff = [...incoming].sort(
+        (a, b) => b.deadlineOffsetMinutes - a.deadlineOffsetMinutes || a.id.localeCompare(b.id),
+      )[0];
+      waits.push({
+        id: `handoff:${task.key}`,
+        roleId,
+        startMinutes: waitStart,
+        endMinutes: waitEnd,
+        reason: 'handoff',
+        taskKey: task.key,
+        handoffId: latestHandoff.id,
+        label: `Wartet auf ${latestHandoff.label}`,
+      });
+    }
+  }
+
+  const lastEnd = ordered.reduce((max, task) => Math.max(max, taskEndOffset(task)), -Infinity);
+  if (Number.isFinite(lastEnd) && lastEnd < -0.001) {
+    waits.push({
+      id: `holding:${roleId}`,
+      roleId,
+      startMinutes: lastEnd,
+      endMinutes: 0,
+      reason: 'holding',
+      label: 'Warten bis zum Servieren',
+    });
+  }
+
+  return waits.sort(
+    (a, b) =>
+      a.startMinutes - b.startMinutes ||
+      a.endMinutes - b.endMinutes ||
+      a.id.localeCompare(b.id),
+  );
+}
+
+

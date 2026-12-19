@@ -1,4 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
+import { AddToMenuPanel } from '../components/AddToMenuPanel';
 import { BackLink } from '../components/AppShell';
 import { CompilerPanel } from '../components/CompilerPanel';
 import { DietBadges } from '../components/DietBadges';
@@ -233,6 +234,13 @@ export function RecipePage() {
           </section>
         </div>
       </article>
+
+      <AddToMenuPanel
+        recipeId={recipe.id}
+        portions={portions}
+        compilerSelection={state.compilerSelection}
+        includedSubRecipes={state.includedSubRecipes}
+      />
 
       {isCompiler && source.compiler ? (
         <CompilerPanel

@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { REPOSITORY_URL } from '../lib/legal';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
-import { EditIcon, MoonIcon, QrCodeIcon, ScanIcon, SunIcon } from './Icons';
+import { ChefIcon, EditIcon, MoonIcon, QrCodeIcon, ScanIcon, SunIcon } from './Icons';
 
 export function AppShell({ children }: { children: ReactNode }) {
   const { theme, toggleTheme } = useTheme();
@@ -22,6 +22,14 @@ export function AppShell({ children }: { children: ReactNode }) {
             </span>
           </Link>
           <div className="header-actions">
+            <Link
+              to="/menue"
+              className="icon-button"
+              aria-label="Menüs planen"
+              title="Menüs"
+            >
+              <ChefIcon />
+            </Link>
             <Link
               to="/editor"
               className="icon-button"

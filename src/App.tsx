@@ -11,6 +11,10 @@ import { HomePage } from './pages/HomePage';
 import { ImprintPage } from './pages/ImprintPage';
 import { IngredientCheckinPage } from './pages/IngredientCheckinPage';
 import { InstallPage } from './pages/InstallPage';
+import { MenuAssistantsPage } from './pages/MenuAssistantsPage';
+import { MenuJoinPage } from './pages/MenuJoinPage';
+import { MenuPage } from './pages/MenuPage';
+import { MenusPage } from './pages/MenusPage';
 import { PreparationPage } from './pages/PreparationPage';
 import { PrivacyPage } from './pages/PrivacyPage';
 import { RecipePage } from './pages/RecipePage';
@@ -45,6 +49,10 @@ export default function App() {
           <Route path="/zutat/:id" element={<IngredientInfoPage />} />
           <Route path="/geraet/:id" element={<EquipmentInfoPage />} />
           <Route path="/assistenz" element={<AssistantJoinPage />} />
+          <Route path="/menue" element={<MenusPage />} />
+          <Route path="/menue/assistenz" element={<MenuJoinPage />} />
+          <Route path="/menue/:id" element={<MenuPage />} />
+          <Route path="/menue/:id/assistenz" element={<MenuAssistantsPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </AppShell>

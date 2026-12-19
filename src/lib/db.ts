@@ -1,5 +1,5 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { AssistantSession, RecipeState } from './types';
+import type { AssistantSession, Menu, MenuRoleSession, RecipeState } from './types';
 
 interface KochcraftDB extends DBSchema {
   settings: {
@@ -22,10 +22,18 @@ interface KochcraftDB extends DBSchema {
     key: string;
     value: AssistantSession;
   };
+  menus: {
+    key: string;
+    value: Menu;
+  };
+  menuRoleSessions: {
+    key: string;
+    value: MenuRoleSession;
+  };
 }
 
 const DB_NAME = 'kochcraft';
-const DB_VERSION = 3;
+const DB_VERSION = 4;
 
 let dbPromise: Promise<IDBPDatabase<KochcraftDB>> | null = null;
 
@@ -35,12 +43,16 @@ const memory: {
   recipeDrafts: Map<string, unknown>;
   editorDatabase: Map<string, unknown>;
   assistantSessions: Map<string, AssistantSession>;
+  menus: Map<string, Menu>;
+  menuRoleSessions: Map<string, MenuRoleSession>;
 } = {
   settings: new Map(),
   recipeState: new Map(),
   recipeDrafts: new Map(),
   editorDatabase: new Map(),
   assistantSessions: new Map(),
+  menus: new Map(),
+  menuRoleSessions: new Map(),
 };
 
 function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
@@ -61,6 +73,12 @@ function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
         }
         if (!database.objectStoreNames.contains('assistantSessions')) {
           database.createObjectStore('assistantSessions');
+        }
+        if (!database.objectStoreNames.contains('menus')) {
+          database.createObjectStore('menus');
+        }
+        if (!database.objectStoreNames.contains('menuRoleSessions')) {
+          database.createObjectStore('menuRoleSessions');
         }
       },
     });
@@ -223,5 +241,88 @@ export async function deleteAssistantSession(key: string): Promise<void> {
     await database.delete('assistantSessions', key);
   } catch {
     memory.assistantSessions.delete(key);
+  }
+}
+
+export async function listMenus(): Promise<Menu[]> {
+  if (!hasIdb()) {
+    return Array.from(memory.menus.values()).map((menu) => ({ ...menu }));
+  }
+  try {
+    const database = await openDatabase();
+    const values = await database.getAll('menus');
+    return values.map((menu) => ({ ...menu }));
+  } catch {
+    return Array.from(memory.menus.values()).map((menu) => ({ ...menu }));
+  }
+}
+
+export async function getMenu(id: string): Promise<Menu | undefined> {
+  if (!hasIdb()) {
+    const menu = memory.menus.get(id);
+    return menu ? { ...menu } : undefined;
+  }
+  try {
+    const database = await openDatabase();
+    return await database.get('menus', id);
+  } catch {
+    const menu = memory.menus.get(id);
+    return menu ? { ...menu } : undefined;
+  }
+}
+
+export async function putMenu(menu: Menu): Promise<void> {
+  memory.menus.set(menu.id, menu);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('menus', menu, menu.id);
+  } catch {
+    memory.menus.set(menu.id, menu);
+  }
+}
+
+export async function deleteMenu(id: string): Promise<void> {
+  memory.menus.delete(id);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.delete('menus', id);
+  } catch {
+    memory.menus.delete(id);
+  }
+}
+
+export async function getMenuRoleSession(key: string): Promise<MenuRoleSession | undefined> {
+  if (!hasIdb()) {
+    return memory.menuRoleSessions.get(key);
+  }
+  try {
+    const database = await openDatabase();
+    return await database.get('menuRoleSessions', key);
+  } catch {
+    return memory.menuRoleSessions.get(key);
+  }
+}
+
+export async function putMenuRoleSession(session: MenuRoleSession): Promise<void> {
+  memory.menuRoleSessions.set(session.key, session);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('menuRoleSessions', session, session.key);
+  } catch {
+    memory.menuRoleSessions.set(session.key, session);
+  }
+}
+
+export async function deleteMenuRoleSession(key: string): Promise<void> {
+  memory.menuRoleSessions.delete(key);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.delete('menuRoleSessions', key);
+  } catch {
+    memory.menuRoleSessions.delete(key);
   }
 }

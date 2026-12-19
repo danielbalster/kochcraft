@@ -1,0 +1,751 @@
+import { useMemo, useState } from 'react';
+import { Link, useParams } from 'react-router-dom';
+import { BackLink } from '../components/AppShell';
+import { CatalogRecipePicker } from '../components/CatalogRecipePicker';
+import { MenuPlanTimeline } from '../components/MenuPlanTimeline';
+import { ChefIcon, ClockIcon, MinusIcon, PlusIcon, QrCodeIcon, TimerIcon, UsersIcon } from '../components/Icons';
+import { filterRecipesByDiet } from '../lib/dietary';
+import {
+  compileRecipe,
+  defaultCompilerSelection,
+  hasCompiler,
+  isCompilerSelectionReady,
+  resolveCompilerSelection,
+} from '../lib/foodCompiler';
+import {
+  MAX_MENU_ASSISTANTS,
+  STANDARD_MENU_COURSES,
+  buildMenuPlan,
+  clampMenuAssistantCount,
+  menuOffsetLabel,
+  newMenuCourseId,
+  newMenuEntryId,
+} from '../lib/menus';
+import { createMenuPayload, encodeMenuPayload } from '../lib/menuPayload';
+import { formatMinutes } from '../lib/recipes';
+import { subRecipeIngredients } from '../lib/subRecipes';
+import type { CompilerSlot, Menu, MenuCourse, MenuEntry, Recipe } from '../lib/types';
+import { useDietaryFilters } from '../lib/useDietaryFilters';
+import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
+import { useMenus } from '../lib/useMenus';
+import { useProcessings } from '../lib/useProcessings';
+
+interface EntryConfigProps {
+  source: Recipe;
+  entry: MenuEntry;
+  recipesById: Map<string, Recipe>;
+  onChange: (next: MenuEntry) => void;
+}
+
+function setSlotSelection(slot: CompilerSlot, optionIds: string[], onChange: (next: MenuEntry) => void, source: Recipe, entry: MenuEntry) {
+  const selection = resolveCompilerSelection(source, entry.compilerSelection);
+  onChange({ ...entry, compilerSelection: { ...selection, [slot.id]: optionIds } });
+}
+
+function EntryConfig({ source, entry, recipesById, onChange }: EntryConfigProps) {
+  const selection = hasCompiler(source) ? resolveCompilerSelection(source, entry.compilerSelection) : {};
+  const ready = !hasCompiler(source) || isCompilerSelectionReady(source, selection);
+  const compiledBase = hasCompiler(source)
+    ? ready
+      ? compileRecipe(source, selection)
+      : undefined
+    : source;
+  const refs = compiledBase ? subRecipeIngredients(compiledBase) : [];
+  const included = entry.includedSubRecipes ?? [];
+
+  const toggleSubRecipe = (ingredientId: string) => {
+    const next = included.includes(ingredientId)
+      ? included.filter((item) => item !== ingredientId)
+      : [...included, ingredientId];
+    onChange({ ...entry, includedSubRecipes: next });
+  };
+
+  if (!hasCompiler(source) && refs.length === 0) {
+    return <p className="fine-print">Für dieses Rezept sind keine weiteren Einstellungen nötig.</p>;
+  }
+
+  return (
+    <div className="menu-entry-config">
+      {hasCompiler(source) && source.compiler ? (
+        <div className="menu-entry-config-group">
+          <strong>Food Compiler</strong>
+          {source.compiler.slots.map((slot) => (
+            <label className="field" key={slot.id}>
+              <span>
+                {slot.name}
+                {slot.required ? ' *' : ''}
+              </span>
+              {slot.selection === 'single' ? (
+                <select
+                  className="select"
+                  value={selection[slot.id]?.[0] ?? ''}
+                  onChange={(event) =>
+                    setSlotSelection(slot, event.target.value ? [event.target.value] : [], onChange, source, entry)
+                  }
+                >
+                  {!slot.required ? <option value="">Keine Auswahl</option> : null}
+                  {slot.options.map((option) => (
+                    <option key={option.id} value={option.id}>
+                      {option.name}
+                    </option>
+                  ))}
+                </select>
+              ) : (
+                <div className="menu-multi-options">
+                  {slot.options.map((option) => {
+                    const current = selection[slot.id] ?? [];
+                    return (
+                      <label className="check-row" key={option.id}>
+                        <input
+                          type="checkbox"
+                          checked={current.includes(option.id)}
+                          onChange={(event) => {
+                            const next = event.target.checked
+                              ? [...current, option.id]
+                              : current.filter((id) => id !== option.id);
+                            setSlotSelection(slot, next, onChange, source, entry);
+                          }}
+                        />
+                        <span>{option.name}</span>
+                      </label>
+                    );
+                  })}
+                </div>
+              )}
+            </label>
+          ))}
+          {!ready ? (
+            <p className="info-box" role="alert">
+              Die Compiler-Auswahl ist noch unvollständig. Der Zeitplan nutzt bis dahin das Grundrezept.
+            </p>
+          ) : null}
+        </div>
+      ) : null}
+
+      {refs.length > 0 ? (
+        <div className="menu-entry-config-group">
+          <strong>Basisrezepte</strong>
+          {refs.map((ingredient) => {
+            const target = ingredient.subRecipeId ? recipesById.get(ingredient.subRecipeId) : undefined;
+            return (
+              <label className="check-row" key={ingredient.id}>
+                <input
+                  type="checkbox"
+                  checked={included.includes(ingredient.id)}
+                  onChange={() => toggleSubRecipe(ingredient.id)}
+                />
+                <span>
+                  {ingredient.name} selbst zubereiten{target ? ` (${target.title})` : ''}
+                </span>
+              </label>
+            );
+          })}
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
+export function MenuPage() {
+  const { id } = useParams();
+  const { menus, loading: menusLoading, putMenu } = useMenus();
+  const { recipes, loading: recipesLoading } = useRecipes();
+  const catalogData = useEquipmentCatalog();
+  const processings = useProcessings();
+  const { activeFlags } = useDietaryFilters();
+  const [customCourseName, setCustomCourseName] = useState('');
+  const [pickerCourseId, setPickerCourseId] = useState<string | null>(null);
+  const [expandedEntryId, setExpandedEntryId] = useState<string | null>(null);
+
+  const menu = menus?.find((item) => item.id === id);
+  const recipesById = useMemo(
+    () => new Map((recipes ?? []).map((recipe) => [recipe.id, recipe])),
+    [recipes],
+  );
+  const pickerRecipes = useMemo(
+    () => (recipes ? filterRecipesByDiet(recipes, activeFlags) : []),
+    [recipes, activeFlags],
+  );
+  const plan = useMemo(() => {
+    if (!menu || !recipes) return null;
+    return buildMenuPlan({
+      menu,
+      recipesById,
+      catalog: catalogData?.equipment ?? [],
+      processings,
+    });
+  }, [menu, recipes, recipesById, catalogData, processings]);
+
+  const chefCode = useMemo(() => {
+    if (!plan) return '';
+    try {
+      return encodeMenuPayload(createMenuPayload(plan, 'chef'));
+    } catch {
+      return '';
+    }
+  }, [plan]);
+
+  if (menusLoading || recipesLoading || !catalogData) {
+    return (
+      <div className="page">
+        <p className="status-note">Menü wird geladen ...</p>
+      </div>
+    );
+  }
+
+  if (!menu) {
+    return (
+      <div className="page">
+        <BackLink to="/menue">Zu den Menüs</BackLink>
+        <h1>Menü nicht gefunden</h1>
+        <p>Dieses Menü ist lokal nicht vorhanden.</p>
+        <Link to="/menue" className="button button-primary">
+          Zu den Menüs
+        </Link>
+      </div>
+    );
+  }
+
+  const mutateMenu = (updater: (current: Menu) => Menu) => {
+    putMenu(updater(menu));
+  };
+
+  const updateCourse = (courseId: string, updater: (course: MenuCourse) => MenuCourse) => {
+    mutateMenu((current) => ({
+      ...current,
+      courses: current.courses.map((course) => (course.id === courseId ? updater(course) : course)),
+    }));
+  };
+
+  const addCourse = (title: string, custom: boolean) => {
+    const trimmed = title.trim();
+    if (!trimmed) return;
+    mutateMenu((current) => ({
+      ...current,
+      courses: [...current.courses, { id: newMenuCourseId(), title: trimmed, custom, entries: [] }],
+    }));
+  };
+
+  const moveCourse = (courseId: string, direction: -1 | 1) => {
+    mutateMenu((current) => {
+      const index = current.courses.findIndex((course) => course.id === courseId);
+      const target = index + direction;
+      if (index < 0 || target < 0 || target >= current.courses.length) return current;
+      const courses = [...current.courses];
+      [courses[index], courses[target]] = [courses[target], courses[index]];
+      return { ...current, courses };
+    });
+  };
+
+  const removeCourse = (course: MenuCourse) => {
+    if (course.entries.length > 0) {
+      const confirmed = window.confirm(
+        `Gang „${course.title}“ mit ${course.entries.length} Rezept(en) wirklich entfernen?`,
+      );
+      if (!confirmed) return;
+    }
+    mutateMenu((current) => ({
+      ...current,
+      courses: current.courses.filter((entry) => entry.id !== course.id),
+    }));
+  };
+
+  const addRecipeToCourse = (courseId: string, recipeId: string) => {
+    const source = recipesById.get(recipeId);
+    if (!source) return;
+    const entry: MenuEntry = {
+      id: newMenuEntryId(),
+      recipeId,
+      portions: source.servings,
+      compilerSelection: hasCompiler(source) ? defaultCompilerSelection(source) : undefined,
+      includedSubRecipes: [],
+    };
+    updateCourse(courseId, (course) => ({ ...course, entries: [...course.entries, entry] }));
+    setPickerCourseId(null);
+  };
+
+  const updateEntry = (courseId: string, entryId: string, next: MenuEntry) => {
+    updateCourse(courseId, (course) => ({
+      ...course,
+      entries: course.entries.map((entry) => (entry.id === entryId ? next : entry)),
+    }));
+  };
+
+  const moveEntry = (courseId: string, entryId: string, direction: -1 | 1) => {
+    updateCourse(courseId, (course) => {
+      const index = course.entries.findIndex((entry) => entry.id === entryId);
+      const target = index + direction;
+      if (index < 0 || target < 0 || target >= course.entries.length) return course;
+      const entries = [...course.entries];
+      [entries[index], entries[target]] = [entries[target], entries[index]];
+      return { ...course, entries };
+    });
+  };
+
+  const moveEntryToCourse = (fromCourseId: string, entryId: string, toCourseId: string) => {
+    if (fromCourseId === toCourseId) return;
+    mutateMenu((current) => {
+      const entry = current.courses
+        .find((course) => course.id === fromCourseId)
+        ?.entries.find((item) => item.id === entryId);
+      if (!entry) return current;
+      return {
+        ...current,
+        courses: current.courses.map((course) => {
+          if (course.id === fromCourseId) {
+            return { ...course, entries: course.entries.filter((item) => item.id !== entryId) };
+          }
+          if (course.id === toCourseId) {
+            return { ...course, entries: [...course.entries, entry] };
+          }
+          return course;
+        }),
+      };
+    });
+  };
+
+  const removeEntry = (courseId: string, entryId: string) => {
+    updateCourse(courseId, (course) => ({
+      ...course,
+      entries: course.entries.filter((entry) => entry.id !== entryId),
+    }));
+  };
+
+  const changeAssistantCount = (delta: number) => {
+    mutateMenu((current) => {
+      const next = clampMenuAssistantCount(current.assistantCount + delta);
+      const validRoleIds = new Set([
+        'chef',
+        ...Array.from({ length: next }, (_, index) => `assist-${index + 1}`),
+      ]);
+      const assignments = Object.fromEntries(
+        Object.entries(current.taskAssignments).filter(([, roleId]) => validRoleIds.has(roleId)),
+      );
+      return { ...current, assistantCount: next, taskAssignments: assignments };
+    });
+  };
+
+  const assignTask = (taskKey: string, roleId: string) => {
+    mutateMenu((current) => ({
+      ...current,
+      taskAssignments: { ...current.taskAssignments, [taskKey]: roleId },
+    }));
+  };
+
+  const resetAssignments = () => {
+    mutateMenu((current) => ({ ...current, taskAssignments: {} }));
+  };
+
+  const missingStandard = STANDARD_MENU_COURSES.filter(
+    (standard) => !menu.courses.some((course) => course.title === standard),
+  );
+  const hasAssignments = Object.keys(menu.taskAssignments).length > 0;
+
+  return (
+    <div className="page page-menu">
+      <BackLink to="/menue">Zu den Menüs</BackLink>
+
+      <header className="page-heading menu-page-heading">
+        <span className="eyebrow">Menü</span>
+        <input
+          className="input menu-name-input"
+          value={menu.name}
+          onChange={(event) => mutateMenu((current) => ({ ...current, name: event.target.value }))}
+          aria-label="Menüname"
+        />
+        <p>
+          Stelle Gänge und Rezepte zusammen. Der globale Zeitplan plant alle Aufgaben rückwärts ab dem
+          Servierzeitpunkt.
+        </p>
+      </header>
+
+      <section className="card menu-settings-card" aria-labelledby="menu-settings-heading">
+        <div className="assistant-setup-row">
+          <div>
+            <h2 id="menu-settings-heading">Servierzeitpunkt</h2>
+            <p className="fine-print">
+              Optional als Uhrzeit für die Anzeige. Die Zeitleiste rechnet immer relativ zum Servieren.
+            </p>
+          </div>
+          <div className="menu-serve-row">
+            <label className="field">
+              <span>Servieren um</span>
+              <input
+                className="input"
+                type="time"
+                value={menu.serveAt ?? ''}
+                onChange={(event) =>
+                  mutateMenu((current) => ({ ...current, serveAt: event.target.value || undefined }))
+                }
+              />
+            </label>
+            {menu.serveAt ? (
+              <button
+                type="button"
+                className="button button-small button-ghost"
+                onClick={() => mutateMenu((current) => ({ ...current, serveAt: undefined }))}
+              >
+                Uhrzeit entfernen
+              </button>
+            ) : null}
+          </div>
+        </div>
+      </section>
+
+      <section className="section" aria-labelledby="menu-courses-heading">
+        <div className="section-head">
+          <div>
+            <h2 id="menu-courses-heading">Gänge und Rezepte</h2>
+            <p className="section-note">
+              Füge Standardgänge oder eigene Gänge hinzu und wähle Rezepte aus dem Katalog.
+            </p>
+          </div>
+          <span className="section-count">{menu.courses.length} Gänge</span>
+        </div>
+
+        <div className="menu-course-add-row">
+          {missingStandard.map((standard) => (
+            <button
+              key={standard}
+              type="button"
+              className="chip-button"
+              onClick={() => addCourse(standard, false)}
+            >
+              <PlusIcon width={15} height={15} />
+              {standard}
+            </button>
+          ))}
+          <form
+            className="menu-custom-course-form"
+            onSubmit={(event) => {
+              event.preventDefault();
+              addCourse(customCourseName, true);
+              setCustomCourseName('');
+            }}
+          >
+            <input
+              className="input"
+              placeholder="Eigener Gang"
+              value={customCourseName}
+              onChange={(event) => setCustomCourseName(event.target.value)}
+              aria-label="Name für eigenen Gang"
+            />
+            <button type="submit" className="button button-small button-ghost" disabled={!customCourseName.trim()}>
+              Gang hinzufügen
+            </button>
+          </form>
+        </div>
+
+        {menu.courses.length === 0 ? (
+          <p className="empty-note">Noch keine Gänge. Füge einen Standardgang oder einen eigenen Gang hinzu.</p>
+        ) : null}
+
+        <div className="menu-course-list">
+          {menu.courses.map((course, courseIndex) => (
+            <article className="card menu-course" key={course.id}>
+              <div className="menu-course-head">
+                <input
+                  className="input menu-course-title"
+                  value={course.title}
+                  onChange={(event) =>
+                    updateCourse(course.id, (current) => ({ ...current, title: event.target.value }))
+                  }
+                  aria-label={`Gangname ${course.title}`}
+                />
+                <div className="menu-course-actions">
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => moveCourse(course.id, -1)}
+                    disabled={courseIndex === 0}
+                    aria-label="Gang nach oben"
+                  >
+                    ↑
+                  </button>
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => moveCourse(course.id, 1)}
+                    disabled={courseIndex === menu.courses.length - 1}
+                    aria-label="Gang nach unten"
+                  >
+                    ↓
+                  </button>
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => setPickerCourseId(pickerCourseId === course.id ? null : course.id)}
+                  >
+                    <PlusIcon width={16} height={16} />
+                    Rezept
+                  </button>
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => removeCourse(course)}
+                  >
+                    Gang entfernen
+                  </button>
+                </div>
+              </div>
+
+              {pickerCourseId === course.id ? (
+                <div className="menu-entry-picker">
+                  <CatalogRecipePicker
+                    recipes={pickerRecipes}
+                    onPick={(recipeId) => addRecipeToCourse(course.id, recipeId)}
+                  />
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => setPickerCourseId(null)}
+                  >
+                    Auswahl schließen
+                  </button>
+                </div>
+              ) : null}
+
+              {course.entries.length === 0 ? (
+                <p className="fine-print">Noch keine Rezepte in diesem Gang.</p>
+              ) : (
+                <ul className="menu-entry-list">
+                  {course.entries.map((entry, entryIndex) => {
+                    const source = recipesById.get(entry.recipeId);
+                    const expanded = expandedEntryId === entry.id;
+                    const otherCourses = menu.courses.filter((item) => item.id !== course.id);
+                    return (
+                      <li className="menu-entry" key={entry.id}>
+                        <div className="menu-entry-head">
+                          <div className="menu-entry-copy">
+                            <strong>{source ? source.title : `Unbekanntes Rezept (${entry.recipeId})`}</strong>
+                            <span className="fine-print">
+                              {source ? `${source.totalMinutes} Min. · ${source.servings} Basisportionen` : 'Rezept fehlt'}
+                            </span>
+                          </div>
+                          <div className="menu-entry-actions">
+                            <div className="stepper stepper-small">
+                              <button
+                                type="button"
+                                className="stepper-button"
+                                onClick={() =>
+                                  updateEntry(course.id, entry.id, {
+                                    ...entry,
+                                    portions: Math.max(1, entry.portions - 1),
+                                  })
+                                }
+                                disabled={entry.portions <= 1}
+                                aria-label="Portionen verringern"
+                              >
+                                <MinusIcon width={15} height={15} />
+                              </button>
+                              <span className="stepper-value" aria-label={`${entry.portions} Portionen`}>
+                                {entry.portions}
+                              </span>
+                              <button
+                                type="button"
+                                className="stepper-button"
+                                onClick={() =>
+                                  updateEntry(course.id, entry.id, {
+                                    ...entry,
+                                    portions: Math.min(24, entry.portions + 1),
+                                  })
+                                }
+                                disabled={entry.portions >= 24}
+                                aria-label="Portionen erhöhen"
+                              >
+                                <PlusIcon width={15} height={15} />
+                              </button>
+                            </div>
+                            <button
+                              type="button"
+                              className="button button-small button-ghost"
+                              onClick={() => moveEntry(course.id, entry.id, -1)}
+                              disabled={entryIndex === 0}
+                              aria-label="Rezept nach oben"
+                            >
+                              ↑
+                            </button>
+                            <button
+                              type="button"
+                              className="button button-small button-ghost"
+                              onClick={() => moveEntry(course.id, entry.id, 1)}
+                              disabled={entryIndex === course.entries.length - 1}
+                              aria-label="Rezept nach unten"
+                            >
+                              ↓
+                            </button>
+                            {source ? (
+                              <button
+                                type="button"
+                                className="button button-small button-ghost"
+                                onClick={() => setExpandedEntryId(expanded ? null : entry.id)}
+                              >
+                                {expanded ? 'Einstellungen schließen' : 'Einstellungen'}
+                              </button>
+                            ) : null}
+                            {otherCourses.length > 0 ? (
+                              <select
+                                className="select select-small"
+                                value=""
+                                onChange={(event) => {
+                                  if (event.target.value) moveEntryToCourse(course.id, entry.id, event.target.value);
+                                }}
+                                aria-label="In anderen Gang verschieben"
+                              >
+                                <option value="">Verschieben nach ...</option>
+                                {otherCourses.map((target) => (
+                                  <option key={target.id} value={target.id}>
+                                    {target.title}
+                                  </option>
+                                ))}
+                              </select>
+                            ) : null}
+                            <button
+                              type="button"
+                              className="button button-small button-ghost"
+                              onClick={() => removeEntry(course.id, entry.id)}
+                            >
+                              Entfernen
+                            </button>
+                          </div>
+                        </div>
+                        {expanded && source ? (
+                          <EntryConfig
+                            source={source}
+                            entry={entry}
+                            recipesById={recipesById}
+                            onChange={(next) => updateEntry(course.id, entry.id, next)}
+                          />
+                        ) : null}
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </article>
+          ))}
+        </div>
+      </section>
+
+      {plan ? (
+        <>
+          <section className="stat-grid menu-stat-grid" aria-label="Menü-Zeitübersicht">
+            <article className="stat-card stat-card-accent">
+              <span className="stat-label">
+                <TimerIcon width={16} height={16} /> Start vor dem Servieren
+              </span>
+              <strong>{formatMinutes(plan.startBeforeServeMinutes)}</strong>
+              <span className="stat-hint">früheste Aufgabe bis zum Servieren</span>
+            </article>
+            <article className="stat-card">
+              <span className="stat-label">
+                <ClockIcon width={16} height={16} /> Servieren
+              </span>
+              <strong>{menu.serveAt ? `${menu.serveAt} Uhr` : menuOffsetLabel(0)}</strong>
+              <span className="stat-hint">{menu.serveAt ? 'Uhrzeit aus dem Menü' : 'relativer Zeitpunkt'}</span>
+            </article>
+            <article className="stat-card">
+              <span className="stat-label">
+                <ChefIcon width={16} height={16} /> Rezepte
+              </span>
+              <strong>{plan.entries.length}</strong>
+              <span className="stat-hint">in {menu.courses.length} Gängen</span>
+            </article>
+            <article className="stat-card">
+              <span className="stat-label">
+                <UsersIcon width={16} height={16} /> Aufgaben
+              </span>
+              <strong>{plan.tasks.length}</strong>
+              <span className="stat-hint">{plan.handoffs.length} Übergaben</span>
+            </article>
+          </section>
+
+          <section className="card assistant-setup-card menu-assistants-card" aria-labelledby="menu-assistants-heading">
+            <div className="assistant-setup-row">
+              <div>
+                <h2 id="menu-assistants-heading">Allein oder im Team</h2>
+                <p className="fine-print">
+                  Mit Assistenten entstehen zusätzliche Rollen-Spuren über das ganze Menü. Jede Rolle bekommt einen
+                  eigenen QR-Code.
+                </p>
+              </div>
+              <div className="stepper">
+                <button
+                  type="button"
+                  className="stepper-button"
+                  onClick={() => changeAssistantCount(-1)}
+                  aria-label="Weniger Assistenten"
+                  disabled={clampMenuAssistantCount(menu.assistantCount) <= 0}
+                >
+                  <MinusIcon width={18} height={18} />
+                </button>
+                <span className="stepper-value" aria-live="polite">
+                  {clampMenuAssistantCount(menu.assistantCount)}
+                </span>
+                <button
+                  type="button"
+                  className="stepper-button"
+                  onClick={() => changeAssistantCount(1)}
+                  aria-label="Mehr Assistenten"
+                  disabled={clampMenuAssistantCount(menu.assistantCount) >= MAX_MENU_ASSISTANTS}
+                >
+                  <PlusIcon width={18} height={18} />
+                </button>
+              </div>
+            </div>
+            <div className="tag-row">
+              {plan.roles.map((role) => (
+                <span className="pill pill-soft" key={role.id}>
+                  {role.name}
+                </span>
+              ))}
+            </div>
+            <div className="button-row">
+              <Link to={`/menue/${menu.id}/assistenz`} className="button button-soft">
+                <QrCodeIcon width={18} height={18} />
+                Rollen &amp; QR-Codes
+              </Link>
+              {chefCode ? (
+                <Link
+                  to={`/menue/assistenz?d=${encodeURIComponent(chefCode)}`}
+                  className="button button-primary"
+                >
+                  <ChefIcon width={18} height={18} />
+                  {clampMenuAssistantCount(menu.assistantCount) === 0
+                    ? 'Allein kochen – als Chef starten'
+                    : 'Als Chef starten'}
+                </Link>
+              ) : (
+                <span className="fine-print" role="alert">
+                  Der Chef-Link ist zu groß für einen QR-Code. Reduziere Rezepte oder Optionen.
+                </span>
+              )}
+            </div>
+          </section>
+
+          <section className="section" aria-labelledby="menu-plan-heading">
+            <div className="section-head">
+              <div>
+                <h2 id="menu-plan-heading">Globaler Zeitplan</h2>
+                <p className="section-note">
+                  Alle Rezepte enden zum Servierzeitpunkt. Aufgaben lassen sich per Ziehen oder Auswahl einer Rolle
+                  zuweisen.
+                </p>
+              </div>
+              {hasAssignments ? (
+                <button type="button" className="button button-small button-ghost" onClick={resetAssignments}>
+                  Zuweisung zurücksetzen
+                </button>
+              ) : null}
+            </div>
+            {plan.tasks.length === 0 ? (
+              <p className="empty-note">Füge Rezepte in Gänge ein, um den globalen Zeitplan zu sehen.</p>
+            ) : (
+              <MenuPlanTimeline plan={plan} onAssign={assignTask} />
+            )}
+          </section>
+        </>
+      ) : null}
+    </div>
+  );
+}

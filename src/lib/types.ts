@@ -374,3 +374,146 @@ export interface AssistantSession {
   };
   backgroundTimers: RunningTimer[];
 }
+
+export interface MenuEntry {
+  id: string;
+  recipeId: string;
+  portions: number;
+  compilerSelection?: Record<string, string[]>;
+  includedSubRecipes?: string[];
+}
+
+export interface MenuCourse {
+  id: string;
+  title: string;
+  custom?: boolean;
+  entries: MenuEntry[];
+}
+
+export interface Menu {
+  id: string;
+  name: string;
+  serveAt?: string;
+  courses: MenuCourse[];
+  assistantCount: number;
+  taskAssignments: Record<string, string>;
+}
+
+export type MenuLaneWaitReason = 'handoff' | 'process' | 'holding';
+
+export interface MenuTask {
+  key: string;
+  entryId: string;
+  recipeId: string;
+  courseId: string;
+  kind: AssistantTaskKind;
+  sourceId: string;
+  roleId: string;
+  title: string;
+  instruction: string;
+  phaseId?: string;
+  parentTaskKey?: string;
+  durationMinutes?: number;
+  startOffsetMinutes: number;
+  ingredientIds: string[];
+  ingredientForms?: Record<string, string>;
+  processingIds?: string[];
+  equipmentIds: string[];
+  equipmentState?: string;
+  backgroundTimer?: BackgroundTimerDefinition;
+  alertText?: string;
+  nextHint?: string;
+  concurrent?: boolean;
+}
+
+export interface MenuHandoff {
+  id: string;
+  fromRoleId: string;
+  toRoleId: string;
+  fromTaskKey: string;
+  toTaskKey: string;
+  entryId: string;
+  label: string;
+  deadlineOffsetMinutes: number;
+  ingredientIds: string[];
+}
+
+export interface MenuLaneWait {
+  id: string;
+  roleId: string;
+  startMinutes: number;
+  endMinutes: number;
+  reason: MenuLaneWaitReason;
+  taskKey?: string;
+  handoffId?: string;
+  label: string;
+}
+
+export interface MenuRole {
+  id: string;
+  name: string;
+  kind: AssistantRoleKind;
+  taskKeys: string[];
+}
+
+export interface MenuPlanEntry {
+  id: string;
+  recipeId: string;
+  courseId: string;
+  courseTitle: string;
+  portions: number;
+  compilerSelection: Record<string, string[]>;
+  includedSubRecipes: string[];
+  recipe: Recipe;
+  ready: boolean;
+}
+
+export interface MenuPlan {
+  version: number;
+  menuId: string;
+  menuName: string;
+  serveAt?: string;
+  assistantCount: number;
+  entries: MenuPlanEntry[];
+  roles: MenuRole[];
+  tasks: MenuTask[];
+  handoffs: MenuHandoff[];
+  startBeforeServeMinutes: number;
+}
+
+export interface MenuScenarioEntry {
+  id: string;
+  recipeId: string;
+  portions: number;
+  compilerSelection: Record<string, string[]>;
+  includedSubRecipes: string[];
+}
+
+export interface MenuScenarioCourse {
+  id: string;
+  title: string;
+  entries: MenuScenarioEntry[];
+}
+
+export interface MenuScenario {
+  menuId?: string;
+  menuName: string;
+  serveAt?: string;
+  assistantCount: number;
+  courses: MenuScenarioCourse[];
+}
+
+export interface MenuRoleSession {
+  key: string;
+  scenarioHash: string;
+  roleId: string;
+  startedAt?: number;
+  completedTaskKeys: string[];
+  deliveredHandoffIds: string[];
+  stepTimer?: {
+    taskKey: string;
+    endsAt: number;
+    alerted: boolean;
+  };
+  backgroundTimers: RunningTimer[];
+}

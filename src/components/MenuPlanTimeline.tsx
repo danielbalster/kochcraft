@@ -1,0 +1,295 @@
+import { useState, type DragEvent } from 'react';
+import { flowAxisTicks } from './FlowGraph';
+import {
+  deriveMenuLaneWaits,
+  menuDeliveriesForTask,
+  menuHandoffsForTask,
+  menuOffsetLabel,
+  menuRoleById,
+  menuRoleTasks,
+  menuTaskActiveMinutes,
+  menuTaskActivity,
+  menuTaskEndOffset,
+  menuTaskSpanMinutes,
+  menuTaskWaitMinutes,
+} from '../lib/menus';
+import { formatMinutes } from '../lib/recipes';
+import type { MenuPlan, MenuTask } from '../lib/types';
+
+interface MenuPlanTimelineProps {
+  plan: MenuPlan;
+  onAssign: (taskKey: string, roleId: string) => void;
+}
+
+function taskTooltip(plan: MenuPlan, task: MenuTask): string {
+  const roleName = (id: string) => menuRoleById(plan, id)?.name ?? id;
+  const entry = plan.entries.find((item) => item.id === task.entryId);
+  const deliveries = menuDeliveriesForTask(plan, task.key).map(
+    (handoff) => `Liefern ${menuOffsetLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}`,
+  );
+  return [
+    `${entry ? `${entry.courseTitle}: ${entry.recipe.title}` : task.recipeId} – ${task.title}`,
+    `Start ${menuOffsetLabel(task.startOffsetMinutes)}`,
+    `Ende ${menuOffsetLabel(menuTaskEndOffset(task))}`,
+    menuTaskActivity(task) === 'waiting' ? 'Warten' : 'Arbeit',
+    ...deliveries,
+  ].join(' · ');
+}
+
+export function MenuPlanTimeline({ plan, onAssign }: MenuPlanTimelineProps) {
+  const [dragOverRole, setDragOverRole] = useState<string | null>(null);
+  const [draggingTask, setDraggingTask] = useState<string | null>(null);
+  const minOffset = plan.tasks.reduce(
+    (min, task) => Math.min(min, task.startOffsetMinutes),
+    Math.min(0, -plan.startBeforeServeMinutes),
+  );
+  const total = Math.max(-minOffset, plan.startBeforeServeMinutes, 1);
+  const ticks = flowAxisTicks(total);
+  const roleName = (id: string) => menuRoleById(plan, id)?.name ?? id;
+  const entryById = new Map(plan.entries.map((entry) => [entry.id, entry]));
+
+  const offsetPercent = (offset: number) =>
+    Math.max(0, Math.min(100, ((offset + total) / total) * 100));
+
+  const spanStyle = (start: number, end: number, minWidth = 2.2) => {
+    const left = offsetPercent(start);
+    const right = offsetPercent(end);
+    const width = Math.max(minWidth, Math.min(100 - left, right - left));
+    return { left: `${left}%`, width: `${width}%` };
+  };
+
+  const handleDragStart = (event: DragEvent<HTMLDivElement>, task: MenuTask) => {
+    event.dataTransfer.setData('text/plain', task.key);
+    event.dataTransfer.effectAllowed = 'move';
+    setDraggingTask(task.key);
+  };
+
+  const handleDrop = (event: DragEvent<HTMLDivElement>, roleId: string) => {
+    event.preventDefault();
+    const taskKey = event.dataTransfer.getData('text/plain') || draggingTask;
+    setDragOverRole(null);
+    setDraggingTask(null);
+    if (taskKey) onAssign(taskKey, roleId);
+  };
+
+  const assignedKeys = new Set(plan.roles.flatMap((role) => role.taskKeys));
+  const orderedTasks = [
+    ...plan.roles.flatMap((role) => menuRoleTasks(plan, role.id)),
+    ...plan.tasks.filter((task) => !assignedKeys.has(task.key)),
+  ];
+  const sortedTasks = [...orderedTasks].sort(
+    (a, b) =>
+      a.startOffsetMinutes - b.startOffsetMinutes ||
+      roleName(a.roleId).localeCompare(roleName(b.roleId)) ||
+      a.title.localeCompare(b.title),
+  );
+
+  const roleTone = (index: number) => (index % 5) + 1;
+
+  return (
+    <div className="plan-timeline menu-plan-timeline">
+      <div className="plan-timeline-rows">
+        <div className="plan-lane plan-lane-axis">
+          <div className="plan-lane-label" />
+          <div className="plan-axis">
+            <div className="plan-axis-line" />
+            {ticks.map((tick, index) => {
+              const left = total > 0 ? (tick.value / total) * 100 : 0;
+              const isFirst = index === 0;
+              const isLast = index === ticks.length - 1;
+              return (
+                <span
+                  key={tick.value}
+                  className={`plan-tick${isFirst ? ' plan-tick-first' : ''}${isLast ? ' plan-tick-last' : ''}`}
+                  style={{ left: `${left}%` }}
+                >
+                  {menuOffsetLabel(tick.value - total)}
+                </span>
+              );
+            })}
+          </div>
+        </div>
+
+        {plan.roles.map((role, roleIndex) => {
+          const tasks = menuRoleTasks(plan, role.id);
+          const tone = roleTone(roleIndex);
+          const waits = deriveMenuLaneWaits(plan, role.id).filter(
+            (wait) => wait.reason === 'handoff' || wait.reason === 'holding',
+          );
+          const deliveries = plan.handoffs.filter((handoff) => handoff.fromRoleId === role.id);
+          return (
+            <div className="plan-lane" key={role.id}>
+              <div className="plan-lane-label">
+                <span className={`flow-dot flow-tone-${tone}`} aria-hidden="true" />
+                <div>
+                  <strong>{role.name}</strong>
+                  <span className="fine-print">
+                    {role.kind === 'chef' ? 'Du' : `${tasks.length} Aufgaben`}
+                  </span>
+                </div>
+              </div>
+              <div
+                className={`plan-lane-track${dragOverRole === role.id ? ' plan-lane-track-drop' : ''}`}
+                role="group"
+                aria-label={`Zeitspur ${role.name}`}
+                onDragOver={(event) => {
+                  event.preventDefault();
+                  event.dataTransfer.dropEffect = 'move';
+                  if (dragOverRole !== role.id) setDragOverRole(role.id);
+                }}
+                onDragLeave={(event) => {
+                  if (!(event.relatedTarget instanceof Node) || !event.currentTarget.contains(event.relatedTarget)) {
+                    setDragOverRole((current) => (current === role.id ? null : current));
+                  }
+                }}
+                onDrop={(event) => handleDrop(event, role.id)}
+              >
+                {waits.map((wait) => (
+                  <span
+                    key={wait.id}
+                    className={`plan-lane-wait-${wait.reason === 'holding' ? 'holding' : 'handoff'}`}
+                    style={spanStyle(wait.startMinutes, wait.endMinutes, 1.5)}
+                    title={`${wait.label} · ${menuOffsetLabel(wait.startMinutes)} bis ${menuOffsetLabel(wait.endMinutes)}`}
+                  />
+                ))}
+                {tasks.map((task) => {
+                  const start = task.startOffsetMinutes;
+                  const end = menuTaskEndOffset(task);
+                  const span = Math.max(menuTaskSpanMinutes(task), 0);
+                  const active = menuTaskActiveMinutes(task);
+                  const wait = menuTaskWaitMinutes(task);
+                  const activity = menuTaskActivity(task);
+                  const activePercent = span > 0 ? (active / span) * 100 : 100;
+                  const waitPercent = span > 0 ? (wait / span) * 100 : 0;
+                  return (
+                    <div
+                      key={task.key}
+                      className={`plan-lane-task plan-lane-task-${activity}${draggingTask === task.key ? ' plan-lane-task-dragging' : ''}`}
+                      style={spanStyle(start, end, 3)}
+                      draggable
+                      onDragStart={(event) => handleDragStart(event, task)}
+                      onDragEnd={() => {
+                        setDraggingTask(null);
+                        setDragOverRole(null);
+                      }}
+                      title={taskTooltip(plan, task)}
+                    >
+                      <span
+                        className="plan-lane-task-active"
+                        style={{ width: `${activePercent}%` }}
+                      />
+                      {wait > 0 ? (
+                        <span
+                          className="plan-lane-task-wait"
+                          style={{ left: `${activePercent}%`, width: `${waitPercent}%` }}
+                        />
+                      ) : null}
+                      <span className="plan-lane-task-label">{task.title}</span>
+                    </div>
+                  );
+                })}
+                {deliveries.map((handoff) => (
+                  <span
+                    key={handoff.id}
+                    className="plan-lane-delivery"
+                    style={{ left: `${offsetPercent(handoff.deadlineOffsetMinutes)}%` }}
+                    title={`Liefern ${menuOffsetLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}: ${handoff.label}`}
+                  />
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      <ul className="plan-legend" aria-label="Legende">
+        <li>
+          <span className="plan-legend-swatch plan-legend-busy" />
+          Arbeit
+        </li>
+        <li>
+          <span className="plan-legend-swatch plan-legend-wait-process" />
+          Warten auf Prozess oder Gerät
+        </li>
+        <li>
+          <span className="plan-legend-swatch plan-legend-wait-handoff" />
+          Warten auf Lieferung oder Übergabe
+        </li>
+        <li>
+          <span className="plan-legend-swatch plan-legend-holding" />
+          Warten bis zum Servieren
+        </li>
+        <li>
+          <span className="plan-legend-swatch plan-legend-delivery" />
+          Liefertermin
+        </li>
+      </ul>
+
+      <details className="plan-assign" open>
+        <summary>Aufgaben zuweisen ({orderedTasks.length})</summary>
+        <p className="fine-print">
+          Ziehe eine Aufgabe in die Spur einer Rolle oder wähle die Rolle direkt. Alle Zeiten beziehen sich auf den
+          Servierzeitpunkt.
+        </p>
+        <ul className="plan-task-list">
+          {sortedTasks.map((task) => {
+            const entry = entryById.get(task.entryId);
+            const kindLabel = task.kind === 'preparation' ? 'Vorbereitung' : 'Kochen';
+            const activity = menuTaskActivity(task);
+            const waitMinutes = menuTaskWaitMinutes(task);
+            const deliveries = menuDeliveriesForTask(plan, task.key);
+            const waitings = menuHandoffsForTask(plan, task.key);
+            return (
+              <li className="plan-task-row" key={task.key}>
+                <div className="plan-task-main">
+                  <div className="plan-task-title-row">
+                    <strong>{task.title}</strong>
+                    <span className={`pill ${activity === 'waiting' ? 'pill-optional' : 'pill-soft'}`}>
+                      {activity === 'waiting'
+                        ? waitMinutes > 0
+                          ? `Warten ${formatMinutes(Math.round(waitMinutes))}`
+                          : 'Warten'
+                        : 'Arbeit'}
+                    </span>
+                    {task.parentTaskKey ? <span className="pill pill-soft">Teilaufgabe</span> : null}
+                  </div>
+                  <span className="fine-print">
+                    {entry ? `${entry.courseTitle} · ${entry.recipe.title} · ` : ''}
+                    {kindLabel} · Start {menuOffsetLabel(task.startOffsetMinutes)} · Ende{' '}
+                    {menuOffsetLabel(menuTaskEndOffset(task))}
+                  </span>
+                  {deliveries.map((handoff) => (
+                    <span className="plan-task-delivery" key={handoff.id}>
+                      Liefern {menuOffsetLabel(handoff.deadlineOffsetMinutes)} an{' '}
+                      {roleName(handoff.toRoleId)}: {handoff.label}
+                    </span>
+                  ))}
+                  {waitings.map((handoff) => (
+                    <span className="plan-task-waiting" key={handoff.id}>
+                      Wartet auf {roleName(handoff.fromRoleId)}: {handoff.label} · Lieferung{' '}
+                      {menuOffsetLabel(handoff.deadlineOffsetMinutes)}
+                    </span>
+                  ))}
+                </div>
+                <label className="plan-task-role">
+                  <span className="fine-print">Rolle</span>
+                  <select
+                    className="select"
+                    value={task.roleId}
+                    onChange={(event) => onAssign(task.key, event.target.value)}
+                  >
+                    {plan.roles.map((role) => (
+                      <option key={role.id} value={role.id}>
+                        {role.name}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              </li>
+            );
+          })}
+        </ul>
+      </details>
+    </div>
+  );
+}
