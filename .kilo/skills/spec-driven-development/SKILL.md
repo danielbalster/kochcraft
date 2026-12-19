@@ -1,1 +1,1 @@
-../../../.skills/spec-driven-development/SKILLS.md
+../../../.agents/skills/spec-driven-development/SKILL.md

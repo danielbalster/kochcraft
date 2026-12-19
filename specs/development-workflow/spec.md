@@ -33,8 +33,8 @@ Every feature lives in `specs/<feature>/` and contains:
 
 ### Skill
 
-- A skill named `spec-driven-development` exists at `.skills/spec-driven-development/SKILLS.md`.
-- The skill is exposed to the agent skill loader through `.kilo/skills/spec-driven-development/SKILL.md`.
+- A skill named `spec-driven-development` exists at `.agents/skills/spec-driven-development/SKILL.md` in the Agent Skills standard format.
+- The skill is exposed to the Kilo skill loader through a symlink at `.kilo/skills/spec-driven-development/SKILL.md`.
 - `AGENTS.md` points to the skill and requires its use for feature work and session handover.
 - The skill supports starting a questionnaire for a new feature, modifying an existing feature, checking feature status and closing a session.
 

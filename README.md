@@ -53,8 +53,8 @@ npm run preview
 
 ```text
 .github/workflows/     CI, Pages deployment and release workflows
-.kilo/skills/          Skill loader entries
-.skills/               Canonical development skills
+.agents/skills/        Canonical development skills (Agent Skills standard)
+.kilo/skills/          Kilo skill loader symlinks
 public/data/           Equipment catalog and recipe JSON
 public/media/          Recipe images and media
 public/icons/          PWA, maskable and Apple icons
@@ -84,7 +84,7 @@ The equipment catalog lives in `public/data/equipment.json`.
 
 ## Spec-Driven Development
 
-Every feature is documented in `specs/<feature>/` with `spec.md`, `decisions.md`, `state.md`, `techdesign.md`, `userstory.md` and `tasks.md`. The workflow is defined in the `spec-driven-development` skill at `.skills/spec-driven-development/SKILLS.md` and summarized in `AGENTS.md`.
+Every feature is documented in `specs/<feature>/` with `spec.md`, `decisions.md`, `state.md`, `techdesign.md`, `userstory.md` and `tasks.md`. The workflow is defined in the `spec-driven-development` skill at `.agents/skills/spec-driven-development/SKILL.md` and summarized in `AGENTS.md`.
 
 Features are marked final only after explicit user approval. Session state is kept current in `HANDOVER.md` and `specs/README.md` so a fresh session can resume quickly.
 

@@ -12,7 +12,7 @@ Kochcraft is a German progressive web app for guided cooking. It runs entirely i
 ## Non-Negotiable Rules
 
 - **Language:** Application text, recipe content and user-facing labels are German. Documentation, specs, skills, code identifiers, comments-in-code only when essential, and commit messages are English.
-- **Spec-driven development:** Use the `spec-driven-development` skill for every new feature, feature change, approval review, status check and session close. The canonical skill lives at `.skills/spec-driven-development/SKILLS.md` and is exposed at `.kilo/skills/spec-driven-development/SKILL.md`.
+- **Spec-driven development:** Use the `spec-driven-development` skill for every new feature, feature change, approval review, status check and session close. The canonical skill lives at `.agents/skills/spec-driven-development/SKILL.md` (Agent Skills standard) and is exposed at `.kilo/skills/spec-driven-development/SKILL.md` through a symlink.
 - **Feature documents:** Every feature keeps all six documents in `specs/<feature>/`: `spec.md`, `decisions.md`, `state.md`, `techdesign.md`, `userstory.md`, `tasks.md`.
 - **Approval gate:** Never mark a feature `approved`, `shipped` or final without explicit user approval. Completed implementation leaves the feature in `implemented` with `Approval: pending user approval`, and the agent asks the user for review.
 - **Session handover:** When the user asks to close the session, follow the skill's close-session protocol: update touched feature state and tasks, update `specs/README.md` and rewrite `HANDOVER.md`. Do not start new work during handover.
@@ -39,8 +39,8 @@ Kochcraft is a German progressive web app for guided cooking. It runs entirely i
 - `public/media/` — recipe images and media
 - `public/icons/` — PWA, maskable and Apple icons
 - `specs/` — feature specifications and handover index
-- `.skills/` — canonical skills
-- `.kilo/skills/` — skill loader entries
+- `.agents/skills/` — canonical skills in the cross-client Agent Skills format
+- `.kilo/skills/` — Kilo skill loader symlinks
 - `.github/workflows/` — CI, Pages deployment and release automation
 - `HANDOVER.md` — fresh-session entry point
 

@@ -20,7 +20,7 @@
 - `src/pages/` — routed feature screens
 - `src/styles/global.css` — design tokens, layout and component styles
 - `specs/` — per-feature specification documents
-- `.skills/` — development skills
+- `.agents/skills/` — development skills
 
 ## Routing
 

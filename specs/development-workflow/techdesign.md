@@ -3,8 +3,8 @@
 ## Files
 
 - `AGENTS.md` — project rules, read order, commands, layout and skill pointer.
-- `.skills/spec-driven-development/SKILLS.md` — canonical workflow instructions.
-- `.kilo/skills/spec-driven-development/SKILL.md` — loader entry pointing to the canonical skill.
+- `.agents/skills/spec-driven-development/SKILL.md` — canonical workflow instructions in the Agent Skills format.
+- `.kilo/skills/spec-driven-development/SKILL.md` — symlink to the canonical skill.
 - `specs/README.md` — feature index with status and approval overview.
 - `specs/<feature>/` — feature document set.
 - `HANDOVER.md` — current project snapshot and resume instructions.

@@ -11,7 +11,7 @@ This directory contains the spec-driven documentation for every feature of Kochc
 
 ## Working With Specs
 
-Use the `spec-driven-development` skill at `.skills/spec-driven-development/SKILLS.md` to:
+Use the `spec-driven-development` skill at `.agents/skills/spec-driven-development/SKILL.md` to:
 
 - run a questionnaire for a new feature,
 - modify an existing feature and update all its documents,

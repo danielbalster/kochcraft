@@ -12,7 +12,7 @@ Consequences: Purpose, rationale, current state, implementation design, user val
 
 Status: Accepted
 
-Decision: Encode the workflow in the `spec-driven-development` skill at `.skills/spec-driven-development/SKILLS.md` and expose it through `.kilo/skills/spec-driven-development/SKILL.md`.
+Decision: Encode the workflow in the `spec-driven-development` skill at `.agents/skills/spec-driven-development/SKILL.md` and expose it through a symlink at `.kilo/skills/spec-driven-development/SKILL.md`.
 
 Consequences: The agent loads a single authoritative workflow for questionnaires, document maintenance, approval and handover.
 

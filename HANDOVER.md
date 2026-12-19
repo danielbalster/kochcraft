@@ -83,4 +83,4 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Resume in a Fresh Session
 
-Read `AGENTS.md` and this file, then open `specs/README.md`. For feature work or session closure, load the `spec-driven-development` skill at `.skills/spec-driven-development/SKILLS.md`.
+Read `AGENTS.md` and this file, then open `specs/README.md`. For feature work or session closure, load the `spec-driven-development` skill at `.agents/skills/spec-driven-development/SKILL.md`.

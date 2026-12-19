@@ -1,9 +1,9 @@
 ---
 name: spec-driven-development
 description: Run Kochcraft's spec-driven workflow — start a questionnaire for a new or existing feature, create and maintain specs/<feature>/{spec,decisions,state,techdesign,userstory,tasks}.md, enforce user approval before features are final, and handle session close handover.
-enabled: true
-version: 1.0.0
-author: dbalster
+metadata:
+  author: dbalster
+  version: "1.0.0"
 ---
 
 # Spec-Driven Development Skill
