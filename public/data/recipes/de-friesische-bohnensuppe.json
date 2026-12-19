@@ -1,0 +1,299 @@
+{
+  "id": "de-friesische-bohnensuppe",
+  "title": "Friesische Bohnensuppe",
+  "description": "Nordfriesische weiße Bohnensuppe mit Kartoffeln, Möhren, Lauch und Bohnenkraut in Gemüsebrühe, schnell mit Bohnen aus der Dose zubereitet.",
+  "images": [
+    "media/recipes/de-friesische-bohnensuppe.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Suppe",
+    "Friesisch",
+    "Norddeutsch"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "name": "Weiße Bohnen (Dose)",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Dosen",
+      "note": "je etwa 400 g, abgetropft",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lauch",
+      "catalogId": "lauch",
+      "name": "Lauch",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bohnenkraut",
+      "catalogId": "bohnenkraut",
+      "name": "Bohnenkraut",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 15,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 35,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln, Möhren und Zwiebel schälen und würfeln, Lauch in Ringe schneiden, Bohnen abgießen und abspülen.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "kartoffeln",
+        "moehren",
+        "lauch",
+        "zwiebel",
+        "bohnen"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "sieb"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse andünsten",
+      "instruction": "Butter im Topf erhitzen und Zwiebel, Möhren, Kartoffeln und Lauch 5 Minuten andünsten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "moehren"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "lauch"
+        }
+      ]
+    },
+    {
+      "id": "suppe-kochen",
+      "phaseId": "kochen",
+      "title": "Bohnensuppe köcheln lassen",
+      "instruction": "Mit Brühe aufgießen, Bohnenkraut und Lorbeer zugeben und 15–20 Minuten köcheln lassen, bis die Kartoffeln weich sind. Bohnen zugeben und 5 Minuten erwärmen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "milde Hitze",
+      "ingredients": [
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "bohnenkraut"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "bohnen"
+        }
+      ],
+      "alertText": "Bohnen sind heiß. Jetzt abschmecken."
+    },
+    {
+      "id": "abschmecken-servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Lorbeer entfernen, Suppe mit Salz und Pfeffer abschmecken und mit frischem Brot servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Friesische Bohnensuppe heiß servieren."
+    }
+  ]
+}

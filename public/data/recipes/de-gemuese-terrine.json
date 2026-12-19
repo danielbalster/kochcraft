@@ -1,0 +1,345 @@
+{
+  "id": "de-gemuese-terrine",
+  "title": "Gemüsetterrine",
+  "description": "Bunte vegetarische Terrine aus Aubergine, Zucchini, Paprika und Tomaten, mit Frischkäse und Kräutern geschichtet und kalt in Scheiben serviert.",
+  "images": [
+    "media/recipes/de-gemuese-terrine.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Vorspeise",
+    "Ofen"
+  ],
+  "totalMinutes": 120,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 10,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "catalogId": "aubergine",
+      "name": "Aubergine",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucchini",
+      "catalogId": "zucchini",
+      "name": "Zucchini",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "frischkaese",
+      "name": "Frischkäse",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "Veganer Frischkäse"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "basilikum",
+      "catalogId": "basilikum",
+      "name": "Basilikum",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Gemüse vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "backen",
+      "name": "Schichten und backen",
+      "startMinute": 30,
+      "durationMinutes": 55
+    },
+    {
+      "id": "kuehlen",
+      "name": "Kühlen",
+      "startMinute": 85,
+      "durationMinutes": 35
+    }
+  ],
+  "preparation": [
+    {
+      "id": "gemuese-schneiden",
+      "title": "Gemüse schneiden",
+      "description": "Aubergine, Zucchini und Paprika waschen und längs in dünne Scheiben schneiden, Tomaten in Scheiben schneiden, Basilikum hacken.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "aubergine",
+        "zucchini",
+        "paprika",
+        "tomate",
+        "basilikum"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-grillen",
+      "phaseId": "vorbereiten",
+      "title": "Gemüsescheiben anbraten",
+      "instruction": "Olivenöl in einer Pfanne erhitzen und Auberginen-, Zucchini- und Paprikascheiben portionsweise von beiden Seiten goldbraun anbraten. Mit Salz und Pfeffer würzen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere bis hohe Hitze",
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "aubergine",
+          "form": "angebraten"
+        },
+        {
+          "id": "zucchini",
+          "form": "angebraten"
+        },
+        {
+          "id": "paprika",
+          "form": "angebraten"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "creme-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Frischkäsecreme anrühren",
+      "instruction": "Frischkäse mit Eiern, Knoblauch, gehacktem Basilikum, Salz und Pfeffer glatt rühren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "frischkaese"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "basilikum"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "schichten",
+      "phaseId": "backen",
+      "title": "Gemüse und Creme schichten",
+      "instruction": "Eine Kastenform mit Backpapier auslegen und abwechselnd Gemüsescheiben, Tomaten und Frischkäsecreme einschichten. Mit einer Schicht Creme abschließen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "tomate",
+          "form": "geschichtet"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Terrine backen",
+      "instruction": "Im vorgeheizten Backofen bei 180 °C Ober-/Unterhitze etwa 40–45 Minuten backen, bis die Terrine fest ist. Abkühlen lassen.",
+      "durationMinutes": 45,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "180 °C Ober-/Unterhitze",
+      "alertText": "Gemüsetterrine ist fertig gebacken. Abkühlen lassen."
+    },
+    {
+      "id": "kuehlen-servieren",
+      "phaseId": "kuehlen",
+      "title": "Kühlen, stürzen und servieren",
+      "instruction": "Terrine mindestens 2 Stunden im Kühlschrank kühlen, stürzen, in Scheiben schneiden und mit Basilikum garniert servieren.",
+      "durationMinutes": 35,
+      "backgroundTimer": {
+        "label": "Gemüsetterrine kühlen",
+        "minutes": 120,
+        "alertText": "Die Gemüsetterrine ist schnittfest."
+      },
+      "equipmentIds": [
+        "backblech",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "basilikum",
+          "form": "als Garnitur"
+        }
+      ],
+      "alertText": "Fertig! Gemüsetterrine in Scheiben servieren."
+    }
+  ]
+}

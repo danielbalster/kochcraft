@@ -1,0 +1,250 @@
+{
+  "id": "de-westfaelischer-pumpernickel",
+  "title": "Westfälischer Pumpernickel",
+  "description": "Dunkles westfälisches Vollkornbrot aus Roggenmehl und Roggenschrot mit Zuckerrübensirup, das bei niedriger Temperatur lange im Ofen backt und saftig-aromatisch wird.",
+  "images": [
+    "media/recipes/de-westfaelischer-pumpernickel.png"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Brot backen",
+    "Vegetarisch",
+    "Brot",
+    "Roggenbrot",
+    "Westfälisch"
+  ],
+  "totalMinutes": 240,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 10,
+  "ingredients": [
+    {
+      "id": "roggenmehl",
+      "name": "Roggenmehl",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "note": "Type 1150",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "roggenschrot",
+      "name": "Roggenschrot",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "feineres Roggenmehl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "hefe",
+      "catalogId": "hefe",
+      "name": "Hefe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Würfel",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sirup",
+      "name": "Zuckerrübensirup",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Honig"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 450,
+      "unit": "ml",
+      "note": "lauwarm",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Teig vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 75
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 75,
+      "durationMinutes": 160
+    },
+    {
+      "id": "fertig",
+      "name": "Auskühlen",
+      "startMinute": 235,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten abwiegen",
+      "description": "Roggenmehl und Roggenschrot abwiegen, Wasser lauwarm temperieren, Sirup und Salz bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "roggenmehl",
+        "roggenschrot",
+        "sirup",
+        "salz",
+        "wasser"
+      ],
+      "equipmentIds": [
+        "waage",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "vorbereiten",
+      "title": "Teig kneten",
+      "instruction": "Hefe in lauwarmem Wasser auflösen. Mit Roggenmehl, Roggenschrot, Sirup und Salz zu einem klebrigen, schweren Teig verkneten, etwa 8–10 Minuten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "wasser"
+        },
+        {
+          "id": "hefe"
+        },
+        {
+          "id": "roggenmehl"
+        },
+        {
+          "id": "roggenschrot"
+        },
+        {
+          "id": "sirup"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "teig-gehen",
+      "phaseId": "vorbereiten",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt an einem warmen Ort etwa 1 Stunde gehen lassen, bis er sich sichtbar vergrößert hat.",
+      "durationMinutes": 60,
+      "backgroundTimer": {
+        "label": "Pumpernickel-Teig gehen lassen",
+        "minutes": 60,
+        "alertText": "Der Teig ist aufgegangen. Jetzt formen."
+      },
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "alertText": "Teig ist gegangen. Jetzt in die Form geben."
+    },
+    {
+      "id": "formen",
+      "phaseId": "vorbereiten",
+      "title": "In die Kastenform geben",
+      "instruction": "Teig in eine gefettete und bemehlte Kastenform geben, glatt drücken und abdecken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "backblech",
+        "messer"
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Lange bei niedriger Temperatur backen",
+      "instruction": "Im vorgeheizten Backofen bei 130 °C Ober-/Unterhitze etwa 2,5 Stunden backen. Nach 30 Minuten mit Alufolie abdecken, damit die Kruste nicht zu dunkel wird.",
+      "durationMinutes": 150,
+      "backgroundTimer": {
+        "label": "Pumpernickel backen",
+        "minutes": 150,
+        "alertText": "Backzeit fast um. Stäbchenprobe machen."
+      },
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "130 °C Ober-/Unterhitze",
+      "alertText": "Pumpernickel ist fertig gebacken."
+    },
+    {
+      "id": "auskuehlen",
+      "phaseId": "fertig",
+      "title": "Auskühlen und anschneiden",
+      "instruction": "Brot aus der Form nehmen und vollständig auf einem Gitter auskühlen lassen, erst danach in dünne Scheiben schneiden.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "backblech"
+      ],
+      "alertText": "Fertig! Pumpernickel in dünnen Scheiben servieren."
+    }
+  ]
+}

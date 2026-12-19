@@ -220,6 +220,18 @@
       "name": "Muffinform",
       "category": "Backen",
       "hygiene": "Nach dem Backen Reste entfernen, Formen mit heißem Wasser und Spülmittel reinigen und vollständig trocknen lassen; beschichtete Formen nicht mit scharfen Gegenständen abkratzen."
+    },
+    {
+      "id": "campingkocher",
+      "name": "Campingkocher",
+      "category": "Kochen",
+      "hygiene": "Nur auf ebenem, sicherem Untergrund und im Freien oder gut belüftet aufstellen. Nach dem Gebrauch abkühlen lassen, Brenner und Topfauflagen von Speiseresten befreien und trocken lagern."
+    },
+    {
+      "id": "campinggeschirr",
+      "name": "Campinggeschirr (Topf und Pfanne)",
+      "category": "Kochen",
+      "hygiene": "Nach jeder Mahlzeit mit heißem Wasser und Spülmittel reinigen, gründlich abtrocknen und getrennt von rohem Fleisch oder Fisch benutzte Teile sofort säubern."
     }
   ],
   "hygieneRules": [

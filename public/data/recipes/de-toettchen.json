@@ -1,0 +1,310 @@
+{
+  "id": "de-toettchen",
+  "title": "Töttchen",
+  "description": "Westfälisches Töttchen: fein geschnittenes Rindfleisch in kräftiger Rahmsauce mit Champignons, Zwiebeln und Gewürzgurken, langsam geschmort und mit Brot serviert.",
+  "images": [
+    "media/recipes/de-toettchen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Westfälisch"
+  ],
+  "totalMinutes": 90,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rindfleisch",
+      "name": "Rindfleisch (aus der Keule)",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Seitan (vegan)",
+        "Austernpilze (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "champignons",
+      "catalogId": "champignon",
+      "name": "Champignons",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kapern",
+      "name": "Kapern",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Brühe",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 15,
+      "durationMinutes": 55
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 70,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-schneiden",
+      "title": "Zutaten schneiden",
+      "description": "Rindfleisch in sehr feine Würfel oder Streifen schneiden, Zwiebeln und Champignons würfeln, Gurken fein schneiden.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "rindfleisch",
+        "zwiebel",
+        "champignons",
+        "gurke"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fleisch-anbraten",
+      "phaseId": "schmoren",
+      "title": "Fleisch kräftig anbraten",
+      "instruction": "Butter im Topf erhitzen und das fein geschnittene Rindfleisch portionsweise scharf anbraten, bis es Farbe genommen hat. Herausnehmen und beiseitestellen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "rindfleisch",
+          "form": "fein geschnitten, angebraten"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-anbraten",
+      "phaseId": "schmoren",
+      "title": "Zwiebeln und Champignons anbraten",
+      "instruction": "Zwiebeln und Champignons im selben Topf 5 Minuten anbraten, mit Mehl bestäuben und kurz anschwitzen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "champignons"
+        },
+        {
+          "id": "mehl"
+        }
+      ]
+    },
+    {
+      "id": "toettchen-schmoren",
+      "phaseId": "schmoren",
+      "title": "Töttchen langsam schmoren",
+      "instruction": "Fleisch zurück in den Topf geben, mit Brühe aufgießen und 35–40 Minuten bei kleiner Hitze schmoren. Sahne einrühren und weitere 10 Minuten sanft köcheln lassen.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "kleine Hitze",
+      "ingredients": [
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "sahne"
+        }
+      ],
+      "alertText": "Töttchen ist weich geschmort. Jetzt abschmecken."
+    },
+    {
+      "id": "abschmecken-servieren",
+      "phaseId": "fertig",
+      "title": "Abgurken und servieren",
+      "instruction": "Gurken und nach Belieben Kapern unterrühren, mit Salz und Pfeffer kräftig abschmecken und mit Brot oder Salzkartoffeln servieren.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "gurke"
+        },
+        {
+          "id": "kapern"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Töttchen heiß servieren."
+    }
+  ]
+}

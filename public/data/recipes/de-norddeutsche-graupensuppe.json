@@ -1,0 +1,307 @@
+{
+  "id": "de-norddeutsche-graupensuppe",
+  "title": "Norddeutsche Graupensuppe",
+  "description": "Herzhafte norddeutsche Graupensuppe mit Perlgraupen, Kartoffeln, Möhren, Lauch und Sellerie in kräftiger Gemüsebrühe, langsam aus der Tasse gelöffelt.",
+  "images": [
+    "media/recipes/de-norddeutsche-graupensuppe.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Suppe",
+    "Norddeutsch"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "graupen",
+      "name": "Perlgraupen",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Knollensellerie",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lauch",
+      "catalogId": "lauch",
+      "name": "Lauch",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1.2,
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Majoran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 15,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 50,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "gemuese-vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "description": "Kartoffeln, Möhren und Sellerie schälen und würfeln, Lauch in Ringe schneiden, Zwiebel würfeln.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "kartoffeln",
+        "moehren",
+        "sellerie",
+        "lauch",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse andünsten",
+      "instruction": "Butter im Topf erhitzen und Zwiebel, Möhren, Sellerie und Lauch 5 Minuten glasig andünsten.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "moehren"
+        },
+        {
+          "id": "sellerie"
+        },
+        {
+          "id": "lauch"
+        }
+      ]
+    },
+    {
+      "id": "graupensuppe-kochen",
+      "phaseId": "kochen",
+      "title": "Graupen und Kartoffeln mitkochen",
+      "instruction": "Graupen, Kartoffeln, Brühe, Lorbeer und Majoran zugeben, aufkochen und 30–35 Minuten bei milder Hitze köcheln lassen, bis Graupen und Kartoffeln weich sind.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "milde Hitze",
+      "ingredients": [
+        {
+          "id": "graupen"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "majoran"
+        }
+      ],
+      "alertText": "Graupen sind weich. Jetzt abschmecken."
+    },
+    {
+      "id": "abschmecken-servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Lorbeer entfernen, Suppe mit Salz und Pfeffer abschmecken und heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Graupensuppe heiß servieren."
+    }
+  ]
+}

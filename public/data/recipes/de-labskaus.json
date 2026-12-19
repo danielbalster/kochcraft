@@ -1,0 +1,347 @@
+{
+  "id": "de-labskaus",
+  "title": "Labskaus",
+  "description": "Norddeutscher Seemannsklassiker aus gepökeltem Rindfleisch, Kartoffeln und roter Bete, mit Zwiebeln und Gurken abgeschmeckt, serviert mit Spiegelei, Rollmops und Gewürzgurke.",
+  "images": [
+    "media/recipes/de-labskaus.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Norddeutsch"
+  ],
+  "totalMinutes": 60,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rindfleisch",
+      "name": "Gepökeltes Rindfleisch",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Austernpilze und Rote Bete (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rote-bete",
+      "catalogId": "rote-bete",
+      "name": "Rote Bete",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "note": "gekocht",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rollmops",
+      "name": "Rollmops",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "Senfgurken (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "alternatives": [
+        "4 EL Kichererbsenmehl-Ei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten und garen",
+      "startMinute": 0,
+      "durationMinutes": 30
+    },
+    {
+      "id": "mischen",
+      "name": "Mischen und abschmecken",
+      "startMinute": 30,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Spiegeleier und Anrichten",
+      "startMinute": 50,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und würfeln, Zwiebeln und Gurken fein schneiden, Rote Bete würfeln.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "zwiebel",
+        "gurke",
+        "rote-bete"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-fleisch-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln und Rindfleisch kochen",
+      "instruction": "Kartoffeln in Salzwasser etwa 20 Minuten weich kochen. Gepökeltes Rindfleisch separat in Wasser etwa 20 Minuten garen und danach fein würfeln.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "weich gekocht"
+        },
+        {
+          "id": "rindfleisch",
+          "form": "gegart, gewürfelt"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "zwiebeln-anbraten",
+      "phaseId": "mischen",
+      "title": "Zwiebeln andünsten",
+      "instruction": "Butter in einer Pfanne erhitzen und die Zwiebeln glasig dünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel",
+          "form": "glasig"
+        }
+      ]
+    },
+    {
+      "id": "labskaus-mischen",
+      "phaseId": "mischen",
+      "title": "Alles zu Labskaus verarbeiten",
+      "instruction": "Kartoffeln mit der Kartoffelpresse drücken und mit Fleisch, Rote Bete, Zwiebeln und einem Teil der Gurken vermengen. Mit Salz und Pfeffer abschmecken, bei Bedarf etwas Kochwasser zugeben, bis ein cremiger Brei entsteht.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "kartoffelpresse",
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gepresst"
+        },
+        {
+          "id": "rindfleisch"
+        },
+        {
+          "id": "rote-bete",
+          "form": "untergehoben"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "gurke",
+          "form": "fein geschnitten"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Labskaus ist cremig. Jetzt die Spiegeleier braten."
+    },
+    {
+      "id": "spiegeleier-braten",
+      "phaseId": "fertig",
+      "title": "Spiegeleier braten",
+      "instruction": "Etwas Butter in einer Pfanne erhitzen und die Eier als Spiegeleier braten, bis das Eiweiß gestockt ist und das Eigelb weich bleibt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "als Spiegelei"
+        },
+        {
+          "id": "butter"
+        }
+      ]
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Labskaus auf Teller geben, je ein Spiegelei darauflegen und mit restlichen Gurken und nach Belieben Rollmops servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "eier"
+        },
+        {
+          "id": "gurke"
+        },
+        {
+          "id": "rollmops",
+          "form": "optional"
+        }
+      ],
+      "alertText": "Fertig! Labskaus heiß servieren."
+    }
+  ]
+}

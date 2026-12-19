@@ -1,0 +1,222 @@
+{
+  "id": "blitzschnell-camping-fladenbrot",
+  "title": "Camping-Fladenbrot",
+  "description": "Schnelles Fladenbrot aus Mehl, Wasser, Salz und Olivenöl, in der Campingpfanne goldbraun gebacken und mit Kräutern oder Käse variantenreich belegt.",
+  "images": [
+    "media/recipes/blitzschnell-camping-fladenbrot.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Blitzschnell",
+    "Vegetarisch",
+    "Beilage",
+    "Camping"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 3,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "note": "lauwarm",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oregano",
+      "catalogId": "oregano",
+      "name": "Oregano",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Käse",
+      "mandatory": false,
+      "amount": 80,
+      "unit": "g",
+      "note": "optional, gerieben",
+      "alternatives": [
+        "Veganer Reibekäse"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "campingkocher",
+      "mandatory": true
+    },
+    {
+      "id": "campinggeschirr",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Teig kneten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "backen",
+      "name": "In der Pfanne backen",
+      "startMinute": 10,
+      "durationMinutes": 13
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 23,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Mehl, Wasser, Salz und Olivenöl abmessen und griffbereit hinstellen.",
+      "durationMinutes": 2,
+      "ingredientIds": [
+        "mehl",
+        "wasser",
+        "salz",
+        "olivenoel"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-kneten",
+      "phaseId": "vorbereiten",
+      "title": "Fladenbrotteig kneten",
+      "instruction": "Mehl, Wasser, Salz und 1 EL Olivenöl in einer Schüssel zu einem glatten, geschmeidigen Teig verkneten. Bei Bedarf etwas Mehl oder Wasser nachgeben.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "wasser"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ]
+    },
+    {
+      "id": "fladen-ausrollen",
+      "phaseId": "vorbereiten",
+      "title": "Teig ausrollen",
+      "instruction": "Teig in zwei Portionen teilen und mit den Händen oder einer Flasche zu dünnen Fladen ausdrücken.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ]
+    },
+    {
+      "id": "fladen-backen",
+      "phaseId": "backen",
+      "title": "Fladenbrot in der Pfanne backen",
+      "instruction": "Restliches Olivenöl in der Campingpfanne erhitzen und die Fladen bei mittlerer Hitze von jeder Seite etwa 3–4 Minuten goldbraun backen. Nach Wunsch mit Oregano bestreuen und mit Käse belegen, bis er schmilzt.",
+      "durationMinutes": 11,
+      "equipmentIds": [
+        "campingkocher",
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "oregano",
+          "form": "optional"
+        },
+        {
+          "id": "kaese",
+          "form": "optional"
+        }
+      ],
+      "alertText": "Fladenbrot ist goldbraun. Jetzt warm servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Warm servieren",
+      "instruction": "Fladenbrot in Stücke schneiden und warm als Beilage oder mit Dips servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "campinggeschirr"
+      ],
+      "alertText": "Fertig! Camping-Fladenbrot warm servieren."
+    }
+  ]
+}

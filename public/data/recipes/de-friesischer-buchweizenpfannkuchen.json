@@ -1,0 +1,261 @@
+{
+  "id": "de-friesischer-buchweizenpfannkuchen",
+  "title": "Friesischer Buchweizenpfannkuchen",
+  "description": "Herzhafter nordfriesischer Pfannkuchen aus Buchweizen- und Weizenmehl, goldbraun in Butter gebacken und wahlweise mit Zucker oder Kräuterquark serviert.",
+  "images": [
+    "media/recipes/de-friesischer-buchweizenpfannkuchen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Friesisch"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "buchweizenmehl",
+      "name": "Buchweizenmehl",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)",
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "note": "für die süße Variante",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kraeuterquark",
+      "name": "Kräuterquark",
+      "mandatory": false,
+      "amount": 250,
+      "unit": "g",
+      "note": "für die herzhafte Variante",
+      "alternatives": [
+        "Veganer Kräuterquark"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Teig ruhen lassen",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "backen",
+      "name": "Pfannkuchen backen",
+      "startMinute": 20,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 35,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Mehle abwiegen, Kräuterquark glatt rühren und bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "buchweizenmehl",
+        "mehl",
+        "kraeuterquark"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Pfannkuchenteig anrühren",
+      "instruction": "Buchweizenmehl, Weizenmehl, Milch, Eier und Salz in einer Schüssel zu einem glatten Teig verrühren. 15 Minuten quellen lassen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "buchweizenmehl"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Teig ist gequollen. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pfannkuchen-backen",
+      "phaseId": "backen",
+      "title": "Buchweizenpfannkuchen goldbraun backen",
+      "instruction": "Butter in einer Pfanne erhitzen und portionsweise dünne Pfannkuchen bei mittlerer Hitze von jeder Seite etwa 2–3 Minuten goldbraun backen. Warm halten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Pfannkuchen sind goldbraun. Warm halten."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Süß oder herzhaft servieren",
+      "instruction": "Pfannkuchen nach Wunsch mit Zucker bestreuen oder mit Kräuterquark servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "zucker",
+          "form": "optional"
+        },
+        {
+          "id": "kraeuterquark",
+          "form": "optional"
+        }
+      ],
+      "alertText": "Fertig! Friesische Buchweizenpfannkuchen warm servieren."
+    }
+  ]
+}

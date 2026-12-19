@@ -125,3 +125,15 @@ Acceptance criteria:
 - Tamagoyaki (Tamago) is available in the Asian cuisine as a side dish.
 - Boiled eggs specify cooking times for soft and hard yolks and provide a timer.
 - Every new recipe has a generated pixel-art preview image.
+
+## US-14: Cook regional German, North Sea and camping dishes
+
+As a home cook, I want regional German classics, Sülzen, Terrinen, North Sea fish dishes and quick camping meals so that I can cook a wider repertoire from one catalog.
+
+Acceptance criteria:
+- Schweinesülze and Gemüsesülze as well as Leberterrine and Gemüsetterrine are available.
+- Westphalian Töttchen, Pfefferpotthast, Pickert and Pumpernickel are available.
+- Bavarian, North German, Frisian, Thuringian and Saxon dishes are available, including Obatzter, Weißwurst, Dampfnudeln, Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen, Thüringer Klöße, Thüringer Rostbratwurst, Sächsische Quarkkeulchen and Dresdner Stollen.
+- Sylter Krabbensalat and Norderneyer Fischsuppe represent North Sea island cuisine.
+- Camping recipes for noodles, beans chilli, flatbread and fish foil packets use the dedicated camping equipment.
+- Every new recipe has a generated pixel-art preview image.

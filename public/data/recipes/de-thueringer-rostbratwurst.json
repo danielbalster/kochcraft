@@ -1,0 +1,218 @@
+{
+  "id": "de-thueringer-rostbratwurst",
+  "title": "Thüringer Rostbratwurst",
+  "description": "Thüringer Rostbratwurst aus grobem Schweinefleisch mit Majoran und Kümmel, in der Pfanne oder auf dem Grill knusprig gebraten und mit Senf und Brot serviert.",
+  "images": [
+    "media/recipes/de-thueringer-rostbratwurst.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Thüringer"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bratwurst",
+      "name": "Thüringer Rostbratwurst",
+      "mandatory": true,
+      "amount": 8,
+      "unit": "Stk.",
+      "alternatives": [
+        "Vegetarische Bratwurst (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "oel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Stk.",
+      "note": "optional als Röstzwiebeln",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": false
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": false
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 8,
+      "durationMinutes": 17
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 25,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Bratwürste aus der Kühlung nehmen und trocken tupfen, Zwiebeln nach Wunsch in Ringe schneiden.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "bratwurst",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "vorbereiten",
+      "title": "Pfanne erhitzen",
+      "instruction": "Eine Pfanne bei mittlerer Hitze erhitzen und mit etwas Öl ausstreichen. Bratwürste hineinlegen und langsam erhitzen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel"
+        }
+      ]
+    },
+    {
+      "id": "bratwurst-braten",
+      "phaseId": "braten",
+      "title": "Rostbratwurst knusprig braten",
+      "instruction": "Bratwürste bei mittlerer Hitze von allen Seiten etwa 15–17 Minuten goldbraun und durchgegart braten, dabei mehrfach wenden. Nach Wunsch Zwiebelringe in einer Ecke der Pfanne mitrösten.",
+      "durationMinutes": 17,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "bratwurst",
+          "form": "goldbraun gebraten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "optional geröstet"
+        }
+      ],
+      "alertText": "Bratwürste sind durchgegart. Jetzt mit Senf servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Senf und Brot servieren",
+      "instruction": "Bratwürste aus der Pfanne nehmen, nach Bedarf mit Salz und Pfeffer würzen und mit Senf, Brot oder Kartoffelsalat servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "senf",
+          "form": "als Beilage"
+        },
+        {
+          "id": "salz",
+          "form": "nach Bedarf"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Bedarf"
+        }
+      ],
+      "alertText": "Fertig! Thüringer Rostbratwurst heiß servieren."
+    }
+  ]
+}

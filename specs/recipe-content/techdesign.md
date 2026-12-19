@@ -115,3 +115,16 @@
 - Recipes reference existing seed ingredients (`eier`, `butter`, `milch`, `schnittlauch`, `salz`, `pfeffer-schwarz`, `sojasauce`, `zucker`, `olivenoel` where matching) and non-seed ingredients such as Mirin and neutral oil without a catalog id where needed.
 - Boiled egg recipes use the `topf`, `herd` and `schoepfer` equipment with an in-step background timer for the cooking time.
 - All six PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+
+## Regional German, North Sea and Camping Repertoire
+
+- Sülzen: `de-schweine-suelze` (Fleisch), `de-gemuese-suelze` (Vegetarisch).
+- Terrinen: `de-leber-terrine` (Fleisch), `de-gemuese-terrine` (Vegetarisch).
+- Westfälisch: `de-toettchen`, `de-westfaelischer-pfefferpotthast`, `de-westfaelischer-pickert`, `de-westfaelischer-pumpernickel` (Brot backen).
+- Bayerisch: `de-obatzter`, `de-weisswurst`, `de-bayrische-dampfnudeln`.
+- Norddeutsch und friesisch: `de-labskaus`, `de-birnen-bohnen-und-speck`, `de-norddeutsche-graupensuppe`, `de-friesische-bohnensuppe`, `de-friesischer-buchweizenpfannkuchen`.
+- Thüringer und sächsisch: `de-thueringer-kloesse`, `de-thueringer-rostbratwurst`, `de-saechsische-quarkkeulchen`, `de-dresdner-stollen`.
+- Nordsee: `de-sylter-krabbensalat`, `de-norderneyer-fischsuppe`.
+- Camping under `Blitzschnell`: `blitzschnell-camping-nudeln-mit-tomatensauce`, `blitzschnell-camping-bohnen-chili`, `blitzschnell-camping-fladenbrot`, `blitzschnell-camping-fisch-im-folienpaket`.
+- `public/data/equipment.json` adds `campingkocher` and `campinggeschirr` with hygiene notes; `public/data/editor/version.json` advances the seed version so editor databases merge the entries.
+- Meat and fish ingredients carry replacement alternatives; all new PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.

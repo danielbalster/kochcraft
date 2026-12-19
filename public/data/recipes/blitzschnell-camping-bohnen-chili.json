@@ -1,0 +1,290 @@
+{
+  "id": "blitzschnell-camping-bohnen-chili",
+  "title": "Camping-Bohnen-Chili",
+  "description": "Schnelles vegetarisches Chili vom Campingkocher aus Kidneybohnen, Mais und Tomaten mit Paprika und Kreuzkümmel – in einem Topf zubereitet.",
+  "images": [
+    "media/recipes/blitzschnell-camping-bohnen-chili.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Blitzschnell",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Camping"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 3,
+  "ingredients": [
+    {
+      "id": "kidneybohnen",
+      "name": "Kidneybohnen (Dose)",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Dose",
+      "note": "etwa 400 g, abgetropft",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mais",
+      "name": "Mais (Dose)",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-weiss",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilipulver",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "campingkocher",
+      "mandatory": true
+    },
+    {
+      "id": "campinggeschirr",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen auf dem Campingkocher",
+      "startMinute": 8,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 23,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebel und Knoblauch schälen und fein schneiden, Bohnen und Mais abgießen.",
+      "durationMinutes": 6,
+      "ingredientIds": [
+        "zwiebel",
+        "knoblauch",
+        "kidneybohnen",
+        "mais"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zwiebel-anbraten",
+      "phaseId": "kochen",
+      "title": "Zwiebel und Knoblauch anbraten",
+      "instruction": "Olivenöl im Campingtopf erhitzen und Zwiebel sowie Knoblauch 3 Minuten glasig anbraten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "campingkocher",
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ]
+    },
+    {
+      "id": "chili-kochen",
+      "phaseId": "kochen",
+      "title": "Bohnen-Chili köcheln lassen",
+      "instruction": "Bohnen, Mais, passierte Tomaten, Paprikapulver, Kreuzkümmel, Chilipulver, Salz und Pfeffer zugeben. Alles 10–12 Minuten unter gelegentlichem Rühren köcheln lassen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "campingkocher",
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "kidneybohnen"
+        },
+        {
+          "id": "mais"
+        },
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "paprikapulver"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "chilipulver",
+          "form": "optional"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Chili ist heiß und sämig. Jetzt abschmecken."
+    },
+    {
+      "id": "abschmecken-servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Chili noch einmal mit Salz und Chilipulver abschmecken und direkt aus dem Topf servieren, nach Wunsch mit Brot oder Reis.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Bedarf"
+        },
+        {
+          "id": "chilipulver",
+          "form": "nach Bedarf"
+        }
+      ],
+      "alertText": "Fertig! Camping-Bohnen-Chili heiß servieren."
+    }
+  ]
+}

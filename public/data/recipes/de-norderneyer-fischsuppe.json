@@ -1,0 +1,371 @@
+{
+  "id": "de-norderneyer-fischsuppe",
+  "title": "Norderneyer Fischsuppe",
+  "description": "Kräftige Fischsuppe von Norderney mit Weißfisch, Garnelen, Kartoffeln, Möhren und Sellerie in heller Brühe, mit Sahne, Dill und Zitrone verfeinert.",
+  "images": [
+    "media/recipes/de-norderneyer-fischsuppe.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fisch",
+    "Suppe",
+    "Nordsee",
+    "Norderney"
+  ],
+  "totalMinutes": 50,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fisch",
+      "catalogId": "fisch",
+      "name": "Weißfischfilet",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Herzhafte Gemüse-Pilz-Suppe (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garnelen",
+      "name": "Garnelen",
+      "mandatory": false,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Austernpilze (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Knollensellerie",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lauch",
+      "catalogId": "lauch",
+      "name": "Lauch",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "note": "Saft",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Suppe kochen",
+      "startMinute": 15,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 45,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln, Möhren und Sellerie schälen und würfeln, Lauch in Ringe schneiden, Zwiebel würfeln, Fischfilet in große Würfel schneiden, Dill hacken.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "kartoffeln",
+        "moehren",
+        "sellerie",
+        "lauch",
+        "zwiebel",
+        "fisch",
+        "dill"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse andünsten",
+      "instruction": "Butter im Topf erhitzen und Zwiebel, Möhren, Sellerie und Lauch 5 Minuten glasig andünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "moehren"
+        },
+        {
+          "id": "sellerie"
+        },
+        {
+          "id": "lauch"
+        }
+      ]
+    },
+    {
+      "id": "suppe-kochen",
+      "phaseId": "kochen",
+      "title": "Brühe mit Kartoffeln köcheln lassen",
+      "instruction": "Brühe angießen und Kartoffeln zugeben. 15 Minuten köcheln lassen, bis die Kartoffeln fast weich sind.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "milde Hitze",
+      "ingredients": [
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "kartoffeln"
+        }
+      ]
+    },
+    {
+      "id": "fisch-garen",
+      "phaseId": "kochen",
+      "title": "Fisch und Garnelen schonend garen",
+      "instruction": "Fischwürfel und Garnelen in die leicht köchelnde Suppe geben und 5–7 Minuten ziehen lassen, bis der Fisch gar ist. Sahne einrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "leicht köchelnd",
+      "ingredients": [
+        {
+          "id": "fisch",
+          "form": "gegart"
+        },
+        {
+          "id": "garnelen",
+          "form": "gegart"
+        },
+        {
+          "id": "sahne"
+        }
+      ],
+      "alertText": "Fisch ist gar. Jetzt mit Dill und Zitrone abschmecken."
+    },
+    {
+      "id": "abschmecken-servieren",
+      "phaseId": "fertig",
+      "title": "Mit Dill und Zitrone abschmecken",
+      "instruction": "Zitrone auspressen, Dill unterrühren und die Suppe mit Salz, Pfeffer und Zitronensaft abschmecken. Heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Saft"
+        },
+        {
+          "id": "dill"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Norderneyer Fischsuppe heiß servieren."
+    }
+  ]
+}

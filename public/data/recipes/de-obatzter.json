@@ -1,0 +1,288 @@
+{
+  "id": "de-obatzter",
+  "title": "Obatzter",
+  "description": "Bayerischer Brotzeit-Klassiker aus weichem Camembert, Butter, Frischkäse, Zwiebeln und Paprikapulver, mit Schnittlauch bestreut und mit Brezn oder Brot serviert.",
+  "images": [
+    "media/recipes/de-obatzter.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Vorspeise",
+    "Bayerisch"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "camembert",
+      "name": "Camembert",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "note": "weich, gut gereift",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "frischkaese",
+      "name": "Frischkäse",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Veganer Frischkäse"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "note": "weich",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-weiss",
+      "name": "Weiße Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kuemmel",
+      "catalogId": "kuemmel",
+      "name": "Kümmel",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "note": "gemahlen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "catalogId": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bier",
+      "name": "Bier",
+      "mandatory": false,
+      "amount": 3,
+      "unit": "EL",
+      "note": "optional",
+      "alternatives": [
+        "Apfelschorle"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "mischen",
+      "name": "Mischen und abschmecken",
+      "startMinute": 8,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 18,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Camembert aus der Kühlung nehmen, Zwiebel schälen und fein würfeln, Schnittlauch in Röllchen schneiden.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "camembert",
+        "zwiebel",
+        "schnittlauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kaese-zerdruecken",
+      "phaseId": "vorbereiten",
+      "title": "Camembert zerdrücken",
+      "instruction": "Camembert in Stücke schneiden und in einer Schüssel mit einer Gabel gründlich zerdrücken, bis keine großen Stücke mehr vorhanden sind.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "camembert",
+          "form": "zerdrückt"
+        }
+      ]
+    },
+    {
+      "id": "cremig-ruehren",
+      "phaseId": "mischen",
+      "title": "Mit Butter und Frischkäse cremig rühren",
+      "instruction": "Weiche Butter und Frischkäse zum Camembert geben und alles zu einer glatten Creme verrühren. Nach Belieben 3 EL Bier einrühren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "frischkaese"
+        },
+        {
+          "id": "bier",
+          "form": "optional"
+        }
+      ]
+    },
+    {
+      "id": "wuerzen",
+      "phaseId": "mischen",
+      "title": "Mit Zwiebeln und Gewürzen abschmecken",
+      "instruction": "Zwiebelwürfel, Paprikapulver, Kümmel, Salz und Pfeffer unterrühren und kräftig abschmecken.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "kuemmel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "garnieren-servieren",
+      "phaseId": "fertig",
+      "title": "Garnieren und servieren",
+      "instruction": "Obatzter in eine Schale füllen, mit Schnittlauch bestreuen und mit Brezeln oder dunklem Brot servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "schnittlauch",
+          "form": "als Garnitur"
+        }
+      ],
+      "alertText": "Fertig! Obatzter kühl servieren."
+    }
+  ]
+}

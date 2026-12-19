@@ -1,0 +1,311 @@
+{
+  "id": "de-westfaelischer-pickert",
+  "title": "Westfälischer Pickert",
+  "description": "Westfälischer Kartoffel-Hefe-Kuchen aus geriebenen Kartoffeln mit Rosinen und Zucker, in der Pfanne goldbraun gebacken und mit Apfelmus serviert.",
+  "images": [
+    "media/recipes/de-westfaelischer-pickert.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Süß",
+    "Westfälisch"
+  ],
+  "totalMinutes": 50,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "hefe",
+      "catalogId": "hefe",
+      "name": "Hefe",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Würfel",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rosinen",
+      "name": "Rosinen",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)",
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "apfelmus",
+      "subRecipeId": "basis-apfelmus",
+      "name": "Apfelmus",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Rezept",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Teig vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "backen",
+      "name": "In der Pfanne backen",
+      "startMinute": 25,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 45,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und bereitlegen, Rosinen in warmem Wasser einweichen, Apfelmus bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "rosinen"
+      ],
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "hefe-aktivieren",
+      "phaseId": "vorbereiten",
+      "title": "Hefe in lauwarmer Milch auflösen",
+      "instruction": "Milch leicht erwärmen, Hefe und 1 TL Zucker einrühren und 10 Minuten quellen lassen, bis sich Schaum bildet.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "milch"
+        },
+        {
+          "id": "hefe"
+        },
+        {
+          "id": "zucker"
+        }
+      ]
+    },
+    {
+      "id": "teig-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffelteig anrühren",
+      "instruction": "Kartoffeln fein reiben oder durch die Kartoffelpresse drücken. Mit Mehl, Eiern, restlichem Zucker, Salz, abgetropften Rosinen und der Hefemilch zu einem zähen Teig verrühren. 10 Minuten gehen lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "kartoffelpresse"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "fein gerieben"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "rosinen"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Teig ist aufgegangen. Jetzt die Pfanne erhitzen."
+    },
+    {
+      "id": "pickert-backen",
+      "phaseId": "backen",
+      "title": "Pickert goldbraun backen",
+      "instruction": "Butter in einer Pfanne erhitzen und portionsweise kleine runde Pickert mit einem Löffel hineinsetzen. Bei mittlerer Hitze von beiden Seiten goldbraun backen, insgesamt etwa 4–5 Minuten pro Seite.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Pickert sind goldbraun. Warm halten oder sofort servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Apfelmus servieren",
+      "instruction": "Pickert auf Teller verteilen, nach Bedarf mit Zucker bestreuen und mit Apfelmus servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "apfelmus",
+          "form": "als Beilage"
+        },
+        {
+          "id": "zucker",
+          "form": "nach Bedarf"
+        }
+      ],
+      "alertText": "Fertig! Westfälischen Pickert warm servieren."
+    }
+  ]
+}

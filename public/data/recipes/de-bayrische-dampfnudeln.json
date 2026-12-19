@@ -1,0 +1,299 @@
+{
+  "id": "de-bayrische-dampfnudeln",
+  "title": "Bayerische Dampfnudeln",
+  "description": "Luftige Hefeteig-Nocken, die in der Pfanne auf Milch-Butter-Sud gedämpft werden, bis sie unten goldbraun sind, serviert mit Vanillesauce.",
+  "images": [
+    "media/recipes/de-bayrische-dampfnudeln.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Süß",
+    "Bayerisch"
+  ],
+  "totalMinutes": 90,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "note": "Type 405",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "hefe",
+      "catalogId": "hefe",
+      "name": "Hefe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Würfel",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 350,
+      "unit": "ml",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 70,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "vanillezucker",
+      "name": "Vanillezucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Päckchen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "vanillesauce",
+      "name": "Vanillesauce",
+      "mandatory": false,
+      "amount": 400,
+      "unit": "ml",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Teig vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 55
+    },
+    {
+      "id": "daempfen",
+      "name": "Dämpfen in der Pfanne",
+      "startMinute": 55,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 80,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten abwiegen",
+      "description": "Mehl abwiegen, Milch leicht erwärmen, Butter schmelzen und abkühlen lassen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "milch",
+        "butter"
+      ],
+      "equipmentIds": [
+        "waage",
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "hefeteig-kneten",
+      "phaseId": "vorbereiten",
+      "title": "Hefeteig kneten",
+      "instruction": "Hefe in lauwarmer Milch mit 1 TL Zucker auflösen. Mit Mehl, Eiern, 40 g Zucker, Salz und 40 g weicher Butter zu einem glatten Teig kneten, etwa 8 Minuten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hefe"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "teig-gehen",
+      "phaseId": "vorbereiten",
+      "title": "Teig gehen lassen",
+      "instruction": "Teig abgedeckt an einem warmen Ort 40 Minuten gehen lassen, bis er sich etwa verdoppelt hat.",
+      "durationMinutes": 40,
+      "backgroundTimer": {
+        "label": "Dampfnudel-Teig gehen lassen",
+        "minutes": 40,
+        "alertText": "Der Teig ist aufgegangen. Jetzt Nocken formen."
+      },
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "alertText": "Teig ist gegangen. Jetzt Nocken formen."
+    },
+    {
+      "id": "nocken-formen",
+      "phaseId": "daempfen",
+      "title": "Nocken formen",
+      "instruction": "Teig auf leicht bemehlter Fläche in 8 gleich große Stücke teilen und zu runden Nocken formen. Mit einem Tuch abdecken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ]
+    },
+    {
+      "id": "daempfen",
+      "phaseId": "daempfen",
+      "title": "In Milch-Butter-Sud dämpfen",
+      "instruction": "Restliche Butter in einer großen Pfanne schmelzen, restlichen Zucker und die restliche Milch zugeben. Die Nocken mit Abstand nebeneinandersetzen, Pfanne fest verschließen und bei milder Hitze 20–25 Minuten dämpfen, bis sie goldbraun sind. Deckel erst am Ende öffnen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "milde Hitze, geschlossen",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "milch"
+        }
+      ],
+      "alertText": "Dampfnudeln sind goldbraun. Sofort servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Vanillesauce servieren",
+      "instruction": "Dampfnudeln vorsichtig aus der Pfanne heben, mit Vanillezucker bestreuen und mit warmer Vanillesauce servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "vanillezucker"
+        },
+        {
+          "id": "vanillesauce",
+          "form": "optional"
+        }
+      ],
+      "alertText": "Fertig! Bayerische Dampfnudeln heiß servieren."
+    }
+  ]
+}

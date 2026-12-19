@@ -1,0 +1,314 @@
+{
+  "id": "de-saechsische-quarkkeulchen",
+  "title": "Sächsische Quarkkeulchen",
+  "description": "Sächsische Quarkkeulchen aus gekochten Kartoffeln und Quark mit Rosinen, in Butter goldbraun gebacken und mit Apfelmus oder Puderzucker serviert.",
+  "images": [
+    "media/recipes/de-saechsische-quarkkeulchen.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Süß",
+    "Sächsisch"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "note": "vom Vortag, gekocht",
+      "prepRequirement": {
+        "label": "Vortags-Kartoffeln",
+        "description": "Kartoffeln am Vortag kochen und über Nacht kalt stellen, damit sie besser binden.",
+        "durationMinutes": 30
+      },
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "quark",
+      "name": "Quark",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "note": "20 % Fett",
+      "alternatives": [
+        "Veganer Quark"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "1 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rosinen",
+      "name": "Rosinen",
+      "mandatory": false,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "note": "Abrieb",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "apfelmus",
+      "name": "Apfelmus",
+      "mandatory": false,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Teig vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "backen",
+      "name": "In der Pfanne backen",
+      "startMinute": 20,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 45,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und bereitlegen, Zitrone abreiben, Rosinen bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "zitrone",
+        "rosinen"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "quarkteig-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Quarkteig mischen",
+      "instruction": "Gekochte Kartoffeln durch die Kartoffelpresse drücken. Mit Quark, Mehl, Ei, Zucker, Zitronenabrieb, Salz und Rosinen zu einem glatten, formbaren Teig verkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "kartoffelpresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gepresst"
+        },
+        {
+          "id": "quark"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "zitrone",
+          "form": "abgerieben"
+        },
+        {
+          "id": "rosinen"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "keulchen-formen",
+      "phaseId": "vorbereiten",
+      "title": "Keulchen formen",
+      "instruction": "Mit bemehlten Händen kleine längliche Keulchen formen, etwa 6 cm lang und 2 cm dick.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ]
+    },
+    {
+      "id": "keulchen-backen",
+      "phaseId": "backen",
+      "title": "Quarkkeulchen goldbraun backen",
+      "instruction": "Butter in einer Pfanne erhitzen und die Keulchen bei mittlerer Hitze von beiden Seiten etwa 4–5 Minuten goldbraun backen. Zwischendurch etwas Butter nachgeben.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        }
+      ],
+      "alertText": "Quarkkeulchen sind goldbraun. Jetzt warm servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Apfelmus servieren",
+      "instruction": "Quarkkeulchen auf Teller geben, mit etwas Zucker bestreuen und mit Apfelmus servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "apfelmus",
+          "form": "als Beilage"
+        },
+        {
+          "id": "zucker",
+          "form": "nach Bedarf"
+        }
+      ],
+      "alertText": "Fertig! Sächsische Quarkkeulchen warm servieren."
+    }
+  ]
+}

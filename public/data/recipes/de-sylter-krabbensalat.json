@@ -1,0 +1,228 @@
+{
+  "id": "de-sylter-krabbensalat",
+  "title": "Sylter Krabbensalat",
+  "description": "Frischer Krabbensalat von Sylt mit Nordseekrabben, Mayonnaise, Sahne, Zitrone und Dill, auf kräftigem Brot oder mit Toast serviert.",
+  "images": [
+    "media/recipes/de-sylter-krabbensalat.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fisch",
+    "Vorspeise",
+    "Nordsee",
+    "Sylt"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "krabben",
+      "name": "Nordseekrabben (geschält)",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Herzhaftes Pilz-Topping (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mayonnaise",
+      "name": "Mayonnaise",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "alternatives": [
+        "Vegane Mayonnaise"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "note": "Saft",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "mischen",
+      "name": "Mischen und abschmecken",
+      "startMinute": 10,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Dill waschen und fein hacken, Zitrone auspressen, Krabben abtropfen lassen und auf Küchenpapier trocken tupfen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "dill",
+        "zitrone",
+        "krabben"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "zitruspresse"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "dressing-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Dressing anrühren",
+      "instruction": "Mayonnaise mit Sahne, Zitronensaft, Salz und Pfeffer in einer Schüssel glatt rühren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "mayonnaise"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "zitrone",
+          "form": "Saft"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "krabbensalat-mischen",
+      "phaseId": "mischen",
+      "title": "Krabben unterheben",
+      "instruction": "Krabben und gehackten Dill vorsichtig unter das Dressing heben und den Salat mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "krabben"
+        },
+        {
+          "id": "dill",
+          "form": "fein gehackt"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "mischen",
+      "title": "Kühl stellen und servieren",
+      "instruction": "Salat kurz kalt stellen und auf dunklem Brot, Toast oder mit einem grünen Salat garniert servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "dill",
+          "form": "als Garnitur"
+        }
+      ],
+      "alertText": "Fertig! Sylter Krabbensalat kühl servieren."
+    }
+  ]
+}

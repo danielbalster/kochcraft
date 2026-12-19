@@ -1,0 +1,359 @@
+{
+  "id": "de-gemuese-suelze",
+  "title": "Gemüsesülze",
+  "description": "Vegetarische Sülze auf Gemüsebrühe-Basis mit Agar-Agar, gewürfeltem Wurzelgemüse, Erbsen und Gewürzgurke – bunt, frisch und kalt serviert.",
+  "images": [
+    "media/recipes/de-gemuese-suelze.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Vorspeise",
+    "Kalt"
+  ],
+  "totalMinutes": 240,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 10,
+  "ingredients": [
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "agar",
+      "name": "Agar-Agar",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "note": "oder 6 Blatt Gelatine-Ersatz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Knollensellerie",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "erbsen",
+      "catalogId": "erbsen-tiefkuehl",
+      "name": "Erbsen",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mais",
+      "catalogId": "mais",
+      "name": "Mais",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Brühe ansetzen",
+      "startMinute": 15,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kuehlen",
+      "name": "Füllen und kühlen",
+      "startMinute": 30,
+      "durationMinutes": 210
+    }
+  ],
+  "preparation": [
+    {
+      "id": "gemuese-vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "description": "Möhren und Sellerie schälen und in kleine Würfel schneiden, Gurken in Scheiben schneiden.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "moehre",
+        "sellerie",
+        "gurke"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "gemuese-blanchieren",
+      "phaseId": "kochen",
+      "title": "Gemüse bissfest garen",
+      "instruction": "Möhren- und Selleriewürfel in kochendem Salzwasser 4 Minuten blanchieren, Erbsen 1 Minute mitgaren und alles abgießen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "moehre",
+          "form": "gewürfelt, blanchiert"
+        },
+        {
+          "id": "sellerie",
+          "form": "gewürfelt, blanchiert"
+        },
+        {
+          "id": "erbsen",
+          "form": "gegart"
+        }
+      ]
+    },
+    {
+      "id": "bruehe-anrühren",
+      "phaseId": "kochen",
+      "title": "Brühe würzen und binden",
+      "instruction": "Gemüsebrühe mit Essig, Zucker, Senf, Salz, Pfeffer und Lorbeer aufkochen. Agar-Agar unter Rühren 2 Minuten mitkochen lassen, bis er sich vollständig gelöst hat.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "mittel",
+      "ingredients": [
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "agar",
+          "form": "gelöst"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "senf"
+        },
+        {
+          "id": "lorbeer"
+        }
+      ]
+    },
+    {
+      "id": "fuellen",
+      "phaseId": "kuehlen",
+      "title": "Gemüse in die Form schichten",
+      "instruction": "Möhren, Sellerie, Erbsen, Mais und Gurken in eine flache Form oder Schüssel geben und die heiße Brühe vorsichtig darübergießen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "backblech",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "moehre"
+        },
+        {
+          "id": "sellerie"
+        },
+        {
+          "id": "erbsen"
+        },
+        {
+          "id": "mais"
+        },
+        {
+          "id": "gurke"
+        }
+      ]
+    },
+    {
+      "id": "kuehlen",
+      "phaseId": "kuehlen",
+      "title": "Sülze fest werden lassen",
+      "instruction": "Abdecken und mindestens 3 Stunden in den Kühlschrank stellen, bis die Sülze schnittfest ist.",
+      "durationMinutes": 180,
+      "backgroundTimer": {
+        "label": "Gemüsesülze kühlen",
+        "minutes": 180,
+        "alertText": "Die Gemüsesülze ist schnittfest."
+      },
+      "equipmentIds": [
+        "backblech"
+      ],
+      "alertText": "Sülze ist fest. Jetzt stürzen und schneiden."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "kuehlen",
+      "title": "Stürzen, schneiden und servieren",
+      "instruction": "Sülze vorsichtig stürzen, in Stücke schneiden und mit Senf, frischem Brot und einem grünen Salat servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "senf",
+          "form": "als Beilage"
+        }
+      ],
+      "alertText": "Fertig! Gemüsesülze kalt servieren."
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "blitzschnell-camping-fisch-im-folienpaket",
+  "title": "Camping-Fisch im Folienpaket",
+  "description": "Schnelles Campinggericht vom Kocher: Fischfilet mit Kartoffelscheiben, Zitrone und Dill in Folie gegart, sodass alles saftig bleibt und wenig Geschirr anfällt.",
+  "images": [
+    "media/recipes/blitzschnell-camping-fisch-im-folienpaket.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Blitzschnell",
+    "Fisch",
+    "Hauptgericht",
+    "Camping"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 3,
+  "ingredients": [
+    {
+      "id": "fisch",
+      "catalogId": "fisch",
+      "name": "Weißfischfilet",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Tofu mit Kräutern (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "note": "dünn geschnitten",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "note": "in Scheiben",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Olivenöl",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": true,
+      "amount": 0.25,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "campingkocher",
+      "mandatory": true
+    },
+    {
+      "id": "campinggeschirr",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Im Folienpaket garen",
+      "startMinute": 10,
+      "durationMinutes": 18
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 28,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und in dünne Scheiben schneiden, Fischfilet trocken tupfen, Zitrone in Scheiben schneiden, Dill hacken.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "fisch",
+        "zitrone",
+        "dill"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "folienpakete-praeparieren",
+      "phaseId": "vorbereiten",
+      "title": "Folienpakete vorbereiten",
+      "instruction": "Zwei Stücke Alufolie auslegen und die Kartoffelscheiben darauf verteilen. Fischfilets darauflegen, mit Salz und Pfeffer würzen, Butter in Flocken, Zitronenscheiben und Dill daraufgeben. Folie fest verschließen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "fisch"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "dill"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "nextHint": "Pakete auf den Campingkocher beziehungsweise in die Campingpfanne legen."
+    },
+    {
+      "id": "folienpaket-garen",
+      "phaseId": "garen",
+      "title": "Folienpaket auf dem Campingkocher garen",
+      "instruction": "Folienpakete in eine Campingpfanne mit Deckel legen und bei mittlerer Hitze etwa 15–18 Minuten garen, bis die Kartoffeln weich und der Fisch gar ist. Bei Bedarf einmal wenden.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "campingkocher",
+        "campinggeschirr"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "backgroundTimer": {
+        "label": "Fisch im Folienpaket garen",
+        "minutes": 15,
+        "alertText": "Folienpakete öffnen und prüfen, ob Kartoffeln und Fisch gar sind."
+      },
+      "alertText": "Fisch und Kartoffeln sind gar. Folie vorsichtig öffnen."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Vorsichtig öffnen und servieren",
+      "instruction": "Heißen Dampf entweichen lassen, Folie vorsichtig öffnen, mit Zitrone beträufeln und direkt aus dem Paket servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "zum Beträufeln"
+        }
+      ],
+      "alertText": "Fertig! Camping-Fisch im Folienpaket heiß servieren."
+    }
+  ]
+}

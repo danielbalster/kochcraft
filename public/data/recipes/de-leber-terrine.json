@@ -1,0 +1,394 @@
+{
+  "id": "de-leber-terrine",
+  "title": "Leberterrine",
+  "description": "Herzhafte Terrine aus fein pürierter Leber, Schweinebauch und Madeira, im Wasserbad gebacken und kalt in Scheiben serviert. Dazu passen Toast und Gewürzgurken.",
+  "images": [
+    "media/recipes/de-leber-terrine.png"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Vorspeise",
+    "Festlich"
+  ],
+  "totalMinutes": 180,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 10,
+  "ingredients": [
+    {
+      "id": "leber",
+      "name": "Hähnchenleber",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Pilz-Leber-Ersatz auf Gemüsebasis (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "schweinebauch",
+      "name": "Schweinebauch",
+      "mandatory": true,
+      "amount": 300,
+      "unit": "g",
+      "note": "ohne Schwarte, gewürfelt",
+      "alternatives": [
+        "Pilze und Linsen (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "madeira",
+      "name": "Madeira oder Portwein",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "ml",
+      "alternatives": [
+        "Apfelsaft mit 1 TL Essig"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "note": "zum Servieren",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "blender",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "backen",
+      "name": "Im Wasserbad backen",
+      "startMinute": 20,
+      "durationMinutes": 75
+    },
+    {
+      "id": "kuehlen",
+      "name": "Kühlen",
+      "startMinute": 95,
+      "durationMinutes": 85
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebeln und Knoblauch schälen und würfeln, Leber und Schweinebauch in Stücke schneiden, Form buttern.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "zwiebel",
+        "knoblauch",
+        "leber",
+        "schweinebauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Zwiebeln und Fleisch anbraten",
+      "instruction": "Butter in einer Pfanne erhitzen. Zwiebeln und Knoblauch glasig dünsten, Schweinebauch 3 Minuten anbraten und die Leber kurz 1 Minute mitbraten. Mit Madeira ablöschen und abkühlen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "schweinebauch"
+        },
+        {
+          "id": "leber"
+        },
+        {
+          "id": "madeira"
+        }
+      ]
+    },
+    {
+      "id": "masse-puerieren",
+      "phaseId": "vorbereiten",
+      "title": "Terrinenmasse pürieren",
+      "instruction": "Abgekühlte Masse mit Eiern, Sahne, Thymian, Muskat, Salz und Pfeffer in den Blender geben und fein pürieren, bis eine glatte Masse entsteht.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "blender",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "eier"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "thymian"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "fuellen-backen",
+      "phaseId": "backen",
+      "title": "In die Form füllen und im Wasserbad backen",
+      "instruction": "Masse in die gebutterte Form streichen, mit Lorbeer belegen und abdecken. Die Form in ein heißes Wasserbad stellen und im vorgeheizten Backofen bei 160 °C etwa 70–75 Minuten garen, bis die Terrine fest ist.",
+      "durationMinutes": 75,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "160 °C Ober-/Unterhitze, Wasserbad",
+      "ingredients": [
+        {
+          "id": "lorbeer"
+        }
+      ],
+      "alertText": "Terrine ist gegart. Aus dem Wasserbad nehmen und abkühlen lassen."
+    },
+    {
+      "id": "kuehlen",
+      "phaseId": "kuehlen",
+      "title": "Beschweren und kühlen",
+      "instruction": "Terrine abkühlen lassen, wenn möglich leicht beschweren und mindestens 4 Stunden, besser über Nacht, im Kühlschrank fest werden lassen.",
+      "durationMinutes": 240,
+      "backgroundTimer": {
+        "label": "Terrine kühlen",
+        "minutes": 240,
+        "alertText": "Die Leberterrine ist schnittfest."
+      },
+      "equipmentIds": [
+        "backblech"
+      ],
+      "alertText": "Terrine ist kalt und fest. Jetzt in Scheiben schneiden."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "kuehlen",
+      "title": "In Scheiben schneiden und servieren",
+      "instruction": "Terrine vorsichtig stürzen, mit einem in heißes Wasser getauchten Messer in Scheiben schneiden und mit Toast, Gewürzgurken und Senf servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "senf",
+          "form": "als Beilage"
+        }
+      ],
+      "alertText": "Fertig! Leberterrine kalt servieren."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "id": "blitzschnell-camping-nudeln-mit-tomatensauce",
+  "title": "Camping-Nudeln mit Tomatensauce",
+  "description": "Schnelles Campinggericht vom Gaskocher: Nudeln in einem Topf, dazu eine würzige Tomatensauce mit Knoblauch, Oregano und optional Parmesan.",
+  "images": [
+    "media/recipes/blitzschnell-camping-nudeln-mit-tomatensauce.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Blitzschnell",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Camping"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 3,
+  "ingredients": [
+    {
+      "id": "nudeln",
+      "catalogId": "pasta",
+      "name": "Nudeln",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oregano",
+      "catalogId": "oregano",
+      "name": "Oregano",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "parmesan",
+      "catalogId": "parmesan",
+      "name": "Parmesan",
+      "mandatory": false,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Veganer Reibekäse"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "campingkocher",
+      "mandatory": true
+    },
+    {
+      "id": "campinggeschirr",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen auf dem Campingkocher",
+      "startMinute": 5,
+      "durationMinutes": 18
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 23,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Knoblauch schälen und fein hacken, Nudeln, Sauce und Gewürze griffbereit aufstellen.",
+      "durationMinutes": 4,
+      "ingredientIds": [
+        "knoblauch",
+        "nudeln",
+        "passierte-tomaten"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "nudelwasser-erhitzen",
+      "phaseId": "vorbereiten",
+      "title": "Wasser auf dem Campingkocher erhitzen",
+      "instruction": "Campingtopf mit etwa 1 Liter Wasser auf den Campingkocher stellen, salzen und zum Kochen bringen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "campingkocher",
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "nudeln-kochen",
+      "phaseId": "kochen",
+      "title": "Nudeln kochen",
+      "instruction": "Nudeln ins kochende Wasser geben und nach Packungsangabe bissfest kochen. Danach abgießen und im Topf warm halten.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "campingkocher",
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "nudeln"
+        }
+      ],
+      "alertText": "Nudeln sind bissfest. Jetzt die Tomatensauce anrühren."
+    },
+    {
+      "id": "sauce-erwärmen",
+      "phaseId": "kochen",
+      "title": "Tomatensauce erwärmen",
+      "instruction": "Olivenöl in der Campingpfanne erhitzen, Knoblauch kurz anschwitzen und die passierten Tomaten zugeben. Mit Oregano, Salz und Pfeffer würzen und 5–6 Minuten köcheln lassen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "campingkocher",
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "passierte-tomaten"
+        },
+        {
+          "id": "oregano"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Sauce ist heiß. Jetzt mit den Nudeln mischen."
+    },
+    {
+      "id": "mischen-servieren",
+      "phaseId": "fertig",
+      "title": "Mischen und servieren",
+      "instruction": "Nudeln mit der Tomatensauce mischen, nach Belieben mit Parmesan bestreuen und direkt aus dem Campinggeschirr servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "campinggeschirr"
+      ],
+      "ingredients": [
+        {
+          "id": "parmesan",
+          "form": "optional"
+        }
+      ],
+      "alertText": "Fertig! Camping-Nudeln heiß servieren."
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "id": "de-schweine-suelze",
+  "title": "Schweinesülze",
+  "description": "Herzhafte Hausmachersülze aus Schweinefleisch und Schweinsfuß in kräftiger Essigbrühe, mit Gewürzgurke, Zwiebel und Sellerie fein gewürfelt und kalt gestellt.",
+  "images": [
+    "media/recipes/de-schweine-suelze.png"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Vorspeise",
+    "Westfälisch"
+  ],
+  "totalMinutes": 300,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 10,
+  "ingredients": [
+    {
+      "id": "schweinefleisch",
+      "name": "Schweinefleisch (Schulter oder Kopf)",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Pilze und Gemüse (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "schweinsfuss",
+      "name": "Schweinsfuß",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "note": "für die Gelatine",
+      "alternatives": [
+        "Gelatine nach Packungsangabe"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-stange",
+      "name": "Staudensellerie",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stangen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weinessig",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "name": "Gewürzgurken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblätter",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Pimentkörner",
+      "mandatory": true,
+      "amount": 6,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "catalogId": "senf",
+      "name": "Senf",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 15,
+      "durationMinutes": 120
+    },
+    {
+      "id": "kuehlen",
+      "name": "Füllen und kühlen",
+      "startMinute": 135,
+      "durationMinutes": 165
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebeln, Möhren und Sellerie schälen beziehungsweise waschen und grob zuschneiden, Gurken und Kräuter bereitlegen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "zwiebel",
+        "moehre",
+        "sellerie",
+        "gurke"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fleisch-kochen",
+      "phaseId": "kochen",
+      "title": "Fleisch und Schweinsfuß auskochen",
+      "instruction": "Schweinefleisch und Schweinsfuß in einem großen Topf mit Wasser bedecken, aufkochen und etwa 2 Stunden bei milder Hitze weich kochen. Zwischendurch Schaum abschöpfen.",
+      "durationMinutes": 120,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "milde Hitze",
+      "ingredients": [
+        {
+          "id": "schweinefleisch",
+          "form": "weich gekocht"
+        },
+        {
+          "id": "schweinsfuss",
+          "form": "ausgekocht"
+        }
+      ],
+      "alertText": "Fleisch ist weich. Jetzt Brühe abseihen und Fleisch zupfen."
+    },
+    {
+      "id": "bruehe-wuerzen",
+      "phaseId": "kochen",
+      "title": "Brühe abseihen und würzen",
+      "instruction": "Brühe durch ein Sieb in einen Topf gießen und etwa 600 ml abmessen. Mit Essig, Lorbeer, Piment, Salz und Pfeffer aufkochen. Zwiebeln, Möhren und Sellerie 10 Minuten mitziehen lassen, dann abseihen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "essig",
+          "form": "eingerührt"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "piment"
+        },
+        {
+          "id": "zwiebel",
+          "form": "mitgekocht"
+        },
+        {
+          "id": "moehre",
+          "form": "mitgekocht"
+        },
+        {
+          "id": "sellerie",
+          "form": "mitgekocht"
+        }
+      ]
+    },
+    {
+      "id": "einlegen",
+      "phaseId": "kuehlen",
+      "title": "Fleisch, Gemüse und Gurken in die Form geben",
+      "instruction": "Fleisch in kleine Würfel schneiden, Möhren und Sellerie in feine Würfel, Gurken in Scheiben. Alles in eine flache Form oder Schüssel schichten und die heiße, abgeschmeckte Brühe darübergießen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backblech",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "schweinefleisch",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "gurke",
+          "form": "in Scheiben"
+        },
+        {
+          "id": "moehre",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "sellerie",
+          "form": "gewürfelt"
+        }
+      ],
+      "nextHint": "Form abdecken und in den Kühlschrank stellen."
+    },
+    {
+      "id": "kuehlen",
+      "phaseId": "kuehlen",
+      "title": "Sülze fest werden lassen",
+      "instruction": "Die Form abdecken und mindestens 4 Stunden, besser über Nacht, in den Kühlschrank stellen, bis die Sülze schnittfest ist.",
+      "durationMinutes": 240,
+      "backgroundTimer": {
+        "label": "Sülze kühlen",
+        "minutes": 240,
+        "alertText": "Die Sülze ist schnittfest und kann serviert werden."
+      },
+      "equipmentIds": [
+        "backblech"
+      ],
+      "alertText": "Sülze ist fest. In Stücke schneiden und mit Senf servieren."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "kuehlen",
+      "title": "Sülze schneiden und servieren",
+      "instruction": "Sülze aus der Form stürzen, in Scheiben oder Würfel schneiden und mit Senf, Gewürzgurken und dunklem Brot servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "senf",
+          "form": "als Beilage"
+        }
+      ],
+      "alertText": "Fertig! Schweinesülze kalt servieren."
+    }
+  ]
+}

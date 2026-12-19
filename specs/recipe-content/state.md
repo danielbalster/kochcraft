@@ -5,6 +5,7 @@ Approval: pending user approval
 
 ## Current State
 
+- The German classics add Sülzen (Schweine-, Gemüsesülze), Terrinen (Leber-, Gemüsetterrine), Westphalian dishes (Töttchen, Pfefferpotthast, Pickert), Bavarian dishes (Obatzter, Weißwurst, Dampfnudeln), North German and Frisian dishes (Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen), Thuringian dishes (Thüringer Klöße, Rostbratwurst), Saxon dishes (Quarkkeulchen, Dresdner Stollen) and North Sea dishes (Sylter Krabbensalat, Norderneyer Fischsuppe); Pumpernickel joins the bread section and quick camping dishes join `Blitzschnell`. The equipment catalog adds `Campingkocher` and `Campinggeschirr`, and the seed version advances.
 - The German classics add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei, and the Asian cuisine adds Tamagoyaki (Tamago), each with incrementally generated pixel-art preview images.
 - The German classics add Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen and Sanddorn-Hähnchen mit Kartoffelstampf.
 - The Baltic and Nordic cuisine adds Inlagd sill, Senapssill, Poronkäristys, Bidos, Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål and Risgrøt.

@@ -1,0 +1,315 @@
+{
+  "id": "de-westfaelischer-pfefferpotthast",
+  "title": "Westfälischer Pfefferpotthast",
+  "description": "Kräftiger Sauerbraten-Eintopf aus Rindfleisch mit viel Zwiebeln, Pfeffer, Nelken und Essig, langsam geschmort und mit Salzkartoffeln serviert.",
+  "images": [
+    "media/recipes/de-westfaelischer-pfefferpotthast.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Westfälisch"
+  ],
+  "totalMinutes": 85,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "rindfleisch",
+      "name": "Rindfleisch (Bug oder Brust)",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Seitan (vegan)",
+        "Austernpilze (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Schmalz",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Essig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "name": "Rinder- oder Gemüsebrühe",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml",
+      "alternatives": [
+        "Gemüsebrühe (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "note": "festkochend",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblätter",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "nelken",
+      "catalogId": "nelken",
+      "name": "Nelken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Pimentkörner",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Schwarzer Pfeffer",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "note": "grob gestoßen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "gewuerzmuehle",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 15,
+      "durationMinutes": 55
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 70,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Rindfleisch in 3 cm große Würfel schneiden, Zwiebeln würfeln, Gewürze bereitlegen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "rindfleisch",
+        "zwiebel"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "fleisch-und-zwiebeln",
+      "phaseId": "vorbereiten",
+      "title": "Fleisch und Zwiebeln anbraten",
+      "instruction": "Butter im Topf erhitzen, Fleisch darin kräftig anbraten und die Zwiebeln 5 Minuten mitbraten, bis sie weich sind.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "hohe Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "rindfleisch"
+        },
+        {
+          "id": "zwiebel"
+        }
+      ]
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Pfefferpotthast schmoren",
+      "instruction": "Mit Essig und Brühe ablöschen, Lorbeer, Nelken, Piment und gestoßenen Pfeffer zugeben und zugedeckt bei kleiner Hitze 45–50 Minuten schmoren, bis das Fleisch weich ist.",
+      "durationMinutes": 50,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "gewuerzmuehle"
+      ],
+      "equipmentState": "kleine Hitze",
+      "ingredients": [
+        {
+          "id": "essig"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "nelken"
+        },
+        {
+          "id": "piment"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fleisch ist weich geschmort. Jetzt Kartoffeln kochen."
+    },
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "fertig",
+      "title": "Salzkartoffeln kochen",
+      "instruction": "Kartoffeln schälen, halbieren und in Salzwasser etwa 20 Minuten gar kochen. Abgießen und warm halten.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "abschmecken-servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Potthast mit Salz abschmecken, nach Wunsch etwas Flüssigkeit einkochen lassen und mit den Salzkartoffeln servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf"
+      ],
+      "alertText": "Fertig! Pfefferpotthast heiß servieren."
+    }
+  ]
+}

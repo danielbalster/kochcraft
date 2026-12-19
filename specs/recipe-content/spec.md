@@ -56,6 +56,14 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - The Asian cuisine provides Tamagoyaki (Tamago) as a Japanese rolled omelette side dish.
 - Each egg recipe includes German step instructions, timing, equipment, dietary flags and an incrementally generated pixel-art preview.
 
+### Regional German, North Sea and camping dishes
+
+- Sülzen and Terrinen are available as meat and vegetarian versions.
+- Westphalian, Bavarian, North German, Frisian, Thuringian and Saxon regional dishes are represented in the German classics, with Pumpernickel in the bread section.
+- North Sea dishes from Sylt and Norderney cover a Krabbensalat and a Fischsuppe.
+- Quick camping dishes are available under `Blitzschnell` with dedicated camping stove and camping cookware equipment.
+- Every new recipe includes step instructions, timing, equipment, dietary flags and an incrementally generated pixel-art preview.
+
 ## Success Criteria
 
 - Every requested cuisine category shows at least 20 recipes in the catalog filter; `Weltklassiker` shows 10 recipes.

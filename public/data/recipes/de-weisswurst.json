@@ -1,0 +1,226 @@
+{
+  "id": "de-weisswurst",
+  "title": "Weißwurst",
+  "description": "Münchner Weißwurst aus Kalb und Schweinefleisch, schonend in heißem Wasser mit Zwiebel und Petersilie gegart und mit süßem Senf, Brezn und Weißbier serviert.",
+  "images": [
+    "media/recipes/de-weisswurst.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Bayerisch"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "weisswurst",
+      "name": "Weißwurst",
+      "mandatory": true,
+      "amount": 8,
+      "unit": "Stk.",
+      "alternatives": [
+        "Vegetarische Weißwurst auf Seitanbasis (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senf",
+      "name": "Süßer Senf",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Wasser vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Schonend garen",
+      "startMinute": 10,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 30,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebel halbieren, Petersilie waschen, Weißwürste bis zum Garen kühl lagern.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "zwiebel",
+        "petersilie",
+        "weisswurst"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "wasser-erhitzen",
+      "phaseId": "vorbereiten",
+      "title": "Wasser mit Aromaten erhitzen",
+      "instruction": "Einen großen Topf mit Wasser füllen und mit halbierter Zwiebel, Petersilie, Lorbeer und Salz auf etwa 80 °C erhitzen. Das Wasser darf nicht kochen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "80 °C, nicht kochend",
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "lorbeer"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Wasser ist heiß genug. Jetzt die Würste einlegen."
+    },
+    {
+      "id": "wuerste-ziehen-lassen",
+      "phaseId": "garen",
+      "title": "Weißwürste ziehen lassen",
+      "instruction": "Weißwürste vorsichtig ins heiße Wasser legen und 15–20 Minuten bei etwa 80 °C ziehen lassen, ohne dass das Wasser kocht, damit die Haut nicht platzt.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "80 °C, nicht kochend",
+      "ingredients": [
+        {
+          "id": "weisswurst",
+          "form": "gezogen"
+        }
+      ],
+      "backgroundTimer": {
+        "label": "Weißwürste ziehen lassen",
+        "minutes": 18,
+        "alertText": "Weißwürste sind gar. Vorsichtig herausheben."
+      },
+      "alertText": "Weißwürste sind fertig. Vorsichtig herausheben."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Senf und Brezn servieren",
+      "instruction": "Weißwürste mit dem Schaumlöffel aus dem Wasser heben, abtropfen lassen und mit süßem Senf und Brezn servieren. Traditionell wird die Haut vor dem Essen abgezogen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "senf",
+          "form": "als Beilage"
+        }
+      ],
+      "alertText": "Fertig! Weißwürste heiß servieren."
+    }
+  ]
+}

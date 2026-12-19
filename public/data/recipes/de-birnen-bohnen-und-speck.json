@@ -1,0 +1,293 @@
+{
+  "id": "de-birnen-bohnen-und-speck",
+  "title": "Birnen, Bohnen und Speck",
+  "description": "Norddeutsches Eintopfgericht aus grünen Bohnen, Kochbirnen, Kartoffeln und Speck, mit Bohnenkraut gewürzt und langsam zusammen geschmort.",
+  "images": [
+    "media/recipes/de-birnen-bohnen-und-speck.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fleisch",
+    "Hauptgericht",
+    "Norddeutsch"
+  ],
+  "totalMinutes": 75,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "catalogId": "bohnen-gruen",
+      "name": "Grüne Bohnen",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "birnen",
+      "name": "Kochbirnen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "note": "reif, aber noch fest",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "speck",
+      "name": "Durchwachsener Speck",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Geräucherter Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bohnenkraut",
+      "catalogId": "bohnenkraut",
+      "name": "Bohnenkraut",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "kochen",
+      "name": "Schmoren",
+      "startMinute": 20,
+      "durationMinutes": 45
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 65,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Bohnen waschen und putzen, Kartoffeln und Birnen schälen, Zwiebeln würfeln, Speck in Streifen schneiden.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "bohnen",
+        "kartoffeln",
+        "birnen",
+        "zwiebel",
+        "speck"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "speck-auslassen",
+      "phaseId": "vorbereiten",
+      "title": "Speck auslassen",
+      "instruction": "Speckstreifen in einem großen Topf ohne Fett knusprig auslassen, dann die Zwiebeln 3 Minuten mitdünsten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "speck",
+          "form": "ausgelassen"
+        },
+        {
+          "id": "zwiebel"
+        }
+      ]
+    },
+    {
+      "id": "eintopf-schmoren",
+      "phaseId": "kochen",
+      "title": "Alles zusammen schmoren",
+      "instruction": "Kartoffeln, Bohnen, Birnen und Brühe in den Topf geben, mit Bohnenkraut, Salz und Pfeffer würzen und zugedeckt 35–40 Minuten bei milder Hitze schmoren, bis die Bohnen weich und die Birnen gar sind.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "milde Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gegart"
+        },
+        {
+          "id": "bohnen",
+          "form": "bissfest"
+        },
+        {
+          "id": "birnen",
+          "form": "weich"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "bohnenkraut"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Eintopf ist gar. Jetzt mit Butter verfeinern."
+    },
+    {
+      "id": "abschmecken-servieren",
+      "phaseId": "fertig",
+      "title": "Mit Butter verfeinern und servieren",
+      "instruction": "Butter unter den Eintopf rühren, noch einmal abschmecken und heiß in tiefen Tellern servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "salz",
+          "form": "nach Bedarf"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Bedarf"
+        }
+      ],
+      "alertText": "Fertig! Birnen, Bohnen und Speck heiß servieren."
+    }
+  ]
+}

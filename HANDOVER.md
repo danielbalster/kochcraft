@@ -42,7 +42,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Ingredient database expanded with detailed vegetarian base ingredients: chili and paprika grades, onion and garlic varieties, grains, potato types, feta varieties, pepper types, lentil, salad and vegetable varieties, herbs, spices and mushrooms, plus Paneer, Cashewkerne, Mett, Matjes, Heringsfilet, Red Snapper, Schwarzbrot, Weizentortilla, Rote Bete, Mango, Sprossen, karamellisierte Zwiebeln, Sanddorn, Preiselbeeren and Rentierfleisch; every seed ingredient is used in at least one recipe or compiler option.
 - Added Sanddorn recipes (Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen, Sanddorn-Hähnchen mit Kartoffelstampf), Swedish sill recipes (Inlagd sill, Senapssill), Rentier recipes (Poronkäristys, Bidos) with vegetarian Nordic companions (Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål, Risgrøt), and typical Balkan recipes (Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica, Sarma), each with an incrementally generated pixel-art preview.
 - Added basic egg recipes: Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei in the German classics plus Tamagoyaki (Tamago) in the Asian cuisine, each with an incrementally generated pixel-art preview.
-- Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl, fermentation glass, microwave and microwave-safe lidded dish.
+- Added regional German, North Sea and camping recipes: Schweine- and Gemüsesülze, Leber- and Gemüsetterrine, Töttchen, Pfefferpotthast, Pickert, Pumpernickel, Obatzter, Weißwurst, Dampfnudeln, Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen, Thüringer Klöße, Thüringer Rostbratwurst, Sächsische Quarkkeulchen, Dresdner Stollen, Sylter Krabbensalat, Norderneyer Fischsuppe and four camping dishes under `Blitzschnell`, with camping stove and cookware added to the equipment catalog and incrementally generated pixel-art previews for every recipe.
+- Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl, fermentation glass, microwave, microwave-safe lidded dish, camping stove and camping cookware.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
 - Existing recipes link ingredients to the ingredient reference database and list only accessories and appliances that match their content.
 - Food Compiler configurator on recipe pages with slots, presets, guidance and compiled recipe summary.
@@ -77,7 +78,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 ## Open Points Needing User Input
 
 - Confirm whether generated SVG recipe illustrations should be replaced with photographs.
-- Review and approve the Sanddorn, sill, Balkan, Rentier and basic egg recipe additions.
+- Review and approve the Sanddorn, sill, Balkan, Rentier, basic egg, regional German, North Sea and camping recipe additions.
 - Collect feedback on recipes, categories, presets and compiler options for refinement.
 - Review dietary classifications on request (for example animal-rennet cheeses, wine-derived vinegars, Worcestersauce and processed alternatives).
 

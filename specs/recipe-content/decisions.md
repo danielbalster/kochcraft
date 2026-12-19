@@ -119,3 +119,11 @@ Status: Accepted
 Decision: Add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei as German classics and Tamagoyaki (Tamago) as an Asian side dish, each with German instructions, dietary flags, equipment, phases, preparation, timed steps and an incrementally generated pixel-art preview. Keep existing Omelette aux fines herbes, Kartoffelomelett, Shakshuka and Tortilla de patatas unchanged.
 
 Consequences: The catalog covers the basic egg repertoire from fried and scrambled eggs to rolled tamago and boiled egg degrees without duplicating existing dishes; the German and Asian categories retain their vegetarian and fish or meat balance.
+
+## D-016: Regional German classics, Sülzen, Terrinen and camping dishes
+
+Status: Accepted
+
+Decision: Add Sülzen (Schweinesülze, Gemüsesülze), Terrinen (Leberterrine, Gemüsetterrine), Westphalian dishes (Töttchen, Pfefferpotthast, Pickert, Pumpernickel), Bavarian dishes (Obatzter, Weißwurst, Dampfnudeln), North German and Frisian dishes (Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen), Thuringian dishes (Thüringer Klöße, Thüringer Rostbratwurst), Saxon dishes (Sächsische Quarkkeulchen, Dresdner Stollen) and North Sea dishes (Sylter Krabbensalat, Norderneyer Fischsuppe) as German classics or bread content, plus quick camping dishes under `Blitzschnell`. Add `Campingkocher` and `Campinggeschirr` to the equipment catalog and advance the editor seed version.
+
+Consequences: The catalog covers the requested regional German and North Sea repertoire with a preserved vegetarian balance in the German category, while camping recipes remain separated in the quick category; every new recipe carries an incrementally generated pixel-art preview.

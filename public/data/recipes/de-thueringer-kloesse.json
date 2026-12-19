@@ -1,0 +1,255 @@
+{
+  "id": "de-thueringer-kloesse",
+  "title": "Thüringer Klöße",
+  "description": "Fluffige Thüringer Kartoffelklöße aus rohen und gekochten Kartoffeln mit Kartoffelstärke, geformt mit Semmelwürfeln und in Salzwasser gegart.",
+  "images": [
+    "media/recipes/de-thueringer-kloesse.png"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Beilage",
+    "Thüringer"
+  ],
+  "totalMinutes": 80,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "kg",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "staerke",
+      "name": "Kartoffelstärke",
+      "mandatory": true,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "brotwuerfel",
+      "name": "Semmelwürfel",
+      "mandatory": false,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Kartoffeln vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 40
+    },
+    {
+      "id": "formen",
+      "name": "Teig mischen und formen",
+      "startMinute": 40,
+      "durationMinutes": 20
+    },
+    {
+      "id": "garen",
+      "name": "Klöße garen",
+      "startMinute": 60,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [
+    {
+      "id": "kartoffeln-vorbereiten",
+      "title": "Kartoffeln vorbereiten",
+      "description": "Kartoffeln gründlich waschen, schälen und in kleine Stücke schneiden. Semmelwürfel in Butter goldbraun rösten.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "kartoffeln",
+        "brotwuerfel",
+        "butter"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "vorbereiten",
+      "title": "Hälfte der Kartoffeln kochen",
+      "instruction": "Die Hälfte der Kartoffeln in Salzwasser etwa 20 Minuten weich kochen, abgießen und ausdampfen lassen. Die übrigen Kartoffeln roh reiben und in einem Tuch gut ausdrücken.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "halb gekocht, halb roh gerieben"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "klossteig-mischen",
+      "phaseId": "formen",
+      "title": "Kloßteig mischen",
+      "instruction": "Gekochte Kartoffeln durch die Kartoffelpresse drücken und mit den ausgedrückten rohen Kartoffeln, Kartoffelstärke, Salz und Muskat zu einem glatten Teig verkneten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "kartoffelpresse",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gepresst und gerieben"
+        },
+        {
+          "id": "staerke"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "muskat"
+        }
+      ]
+    },
+    {
+      "id": "kloesse-formen",
+      "phaseId": "formen",
+      "title": "Klöße formen",
+      "instruction": "Mit feuchten Händen 8 runde Klöße formen, in jeden ein paar geröstete Semmelwürfel einlegen und wieder verschließen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "brotwuerfel",
+          "form": "als Füllung"
+        }
+      ],
+      "nextHint": "Klöße formen und bereitstellen."
+    },
+    {
+      "id": "kloesse-garen",
+      "phaseId": "garen",
+      "title": "Klöße in Salzwasser ziehen lassen",
+      "instruction": "Klöße in reichlich leicht kochendes Salzwasser geben. Sobald sie an die Oberfläche steigen, weitere 10–15 Minuten bei milder Hitze ziehen lassen, nicht sprudelnd kochen.",
+      "durationMinutes": 20,
+      "backgroundTimer": {
+        "label": "Thüringer Klöße garen",
+        "minutes": 18,
+        "alertText": "Klöße sind gar. Vorsichtig herausheben."
+      },
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "leicht kochend",
+      "alertText": "Klöße sind fertig. Mit dem Schaumlöffel herausheben."
+    }
+  ]
+}
