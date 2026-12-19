@@ -79,6 +79,10 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - The equipment catalog includes an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill alongside the existing kitchen appliances.
 - A vegetarian Kimchi recipe documents ingredients, equipment, preparation, timed brining and fermentation steps and has an illustration.
 
+### Common step tests
+
+- Cooking and preparation steps carry common doneness tests where their instructions call for them: core temperature (`Kerntemperatur`) on meat, poultry and fish steps, volume (`Volumenprobe`) on yeast dough proofing, toothpick (`Stäbchenprobe`) on baked goods, visual doneness (`Optische Prüfung`) on browning steps, consistency (`Konsistenz prüfen`) on batters and sauces, and stiff peaks (`Steifprobe`) on whipped egg whites or cream.
+
 ### Existing recipe adaptation
 
 - Existing recipes link their ingredients to matching entries in the ingredient reference database via `catalogId`, including compiler option ingredients.

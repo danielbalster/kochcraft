@@ -404,7 +404,15 @@
           "id": "pfeffer"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Lasagne schichten."
+      "alertText": "Alles erledigt. Weiter mit: Lasagne schichten.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Sauce ist sämig und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "schichten",
@@ -449,7 +457,15 @@
         "backblech"
       ],
       "equipmentState": "180 °C Ober-/Unterhitze",
-      "alertText": "Alles erledigt. Weiter mit: Ruhen lassen und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Ruhen lassen und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "ruhen",

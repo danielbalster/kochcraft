@@ -1,5 +1,5 @@
 import { findSubRecipeCycle } from './subRecipes.ts';
-import type { Ingredient, PreparationTask, Recipe } from './types';
+import type { Ingredient, PreparationTask, Recipe, StepTest } from './types';
 
 export type ValidationSection =
   | 'basics'
@@ -52,6 +52,27 @@ function findDuplicates(values: string[]): string[] {
   return Array.from(duplicates);
 }
 
+function validateStepTests(
+  tests: StepTest[] | undefined,
+  add: (section: ValidationSection, message: string) => void,
+  context: ValidationSection,
+  label: string,
+): void {
+  if (!tests || tests.length === 0) return;
+  for (const duplicate of findDuplicates(tests.map((test) => test.id))) {
+    add(context, `Prüfungs-ID "${duplicate}" wird in ${label} mehrfach verwendet.`);
+  }
+  for (const test of tests) {
+    if (!isNonEmpty(test.id)) add(context, `Prüfung in ${label} hat keine ID.`);
+    if (!isNonEmpty(test.label)) {
+      add(context, `Prüfung "${test.id || 'ohne ID'}" in ${label} braucht eine Bezeichnung.`);
+    }
+    if (test.targetValue !== undefined && (!Number.isFinite(test.targetValue) || test.targetValue < 0)) {
+      add(context, `Zielwert von Prüfung "${test.label || test.id}" in ${label} darf nicht negativ sein.`);
+    }
+  }
+}
+
 function validatePreparationSubtasks(
   task: PreparationTask,
   add: (section: ValidationSection, message: string) => void,
@@ -71,6 +92,12 @@ function validatePreparationSubtasks(
     if (!isNonNegative(subtask.durationMinutes)) {
       add(context, `Dauer von Teilaufgabe "${subtask.title || subtask.id}" in ${label} darf nicht negativ sein.`);
     }
+    validateStepTests(
+      subtask.tests,
+      add,
+      context,
+      `Teilaufgabe "${subtask.title || subtask.id}" in ${label}`,
+    );
     if (processingIds) {
       for (const processingId of subtask.processings ?? []) {
         if (!processingIds.has(processingId)) {
@@ -186,6 +213,7 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
     if (!isNonNegative(task.durationMinutes)) {
       add('preparation', `Dauer von "${task.title || task.id}" darf nicht negativ sein.`);
     }
+    validateStepTests(task.tests, add, 'preparation', `Aufgabe "${task.title || task.id}"`);
     validatePreparationSubtasks(
       task,
       add,
@@ -219,9 +247,16 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
         add('steps', `Hintergrund-Timer von "${step.title || step.id}" muss länger als 0 Minuten sein.`);
       }
     }
-    if (step.variants && catalogIds) {
-      for (const key of Object.keys(step.variants)) {
-        if (!catalogIds.has(key)) {
+    validateStepTests(step.tests, add, 'steps', `Schritt "${step.title || step.id}"`);
+    if (step.variants) {
+      for (const [key, variant] of Object.entries(step.variants)) {
+        validateStepTests(
+          variant.tests,
+          add,
+          'steps',
+          `Variante "${key}" in Schritt "${step.title || step.id}"`,
+        );
+        if (catalogIds && !catalogIds.has(key)) {
           add('steps', `Variante "${key}" in Schritt "${step.title || step.id}" ist kein Kataloggerät.`);
         }
       }
@@ -380,9 +415,21 @@ function validateCompiler(
         if (step.afterStepId && !baseStepIds.has(step.afterStepId) && !ownStepIds.has(step.afterStepId)) {
           add('compiler', `Schritt "${step.title || step.id}" in Option "${option.name || option.id}" verweist auf einen unbekannten Anker-Schritt.`);
         }
-        if (step.variants && catalogIds) {
-          for (const key of Object.keys(step.variants)) {
-            if (!catalogIds.has(key)) {
+        validateStepTests(
+          step.tests,
+          add,
+          'compiler',
+          `Schritt "${step.title || step.id}" in Option "${option.name || option.id}"`,
+        );
+        if (step.variants) {
+          for (const [key, variant] of Object.entries(step.variants)) {
+            validateStepTests(
+              variant.tests,
+              add,
+              'compiler',
+              `Variante "${key}" in Schritt "${step.title || step.id}" der Option "${option.name || option.id}"`,
+            );
+            if (catalogIds && !catalogIds.has(key)) {
               add('compiler', `Variante "${key}" in Option "${option.name || option.id}" ist kein Kataloggerät.`);
             }
           }
@@ -399,6 +446,12 @@ function validateCompiler(
           if (!isNonNegative(task.durationMinutes)) {
             add('compiler', `Dauer einer Vorbereitungsaufgabe in Option "${option.name || option.id}" darf nicht negativ sein.`);
           }
+          validateStepTests(
+            task.tests,
+            add,
+            'compiler',
+            `Vorbereitungsaufgabe "${task.title || task.id}" in Option "${option.name || option.id}"`,
+          );
           validatePreparationSubtasks(
             task,
             add,

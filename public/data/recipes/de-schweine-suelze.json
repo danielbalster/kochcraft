@@ -259,7 +259,17 @@
           "form": "ausgekocht"
         }
       ],
-      "alertText": "Fleisch ist weich. Jetzt Brühe abseihen und Fleisch zupfen."
+      "alertText": "Fleisch ist weich. Jetzt Brühe abseihen und Fleisch zupfen.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "bruehe-wuerzen",

@@ -203,7 +203,17 @@
       "equipmentIds": [
         "schuessel"
       ],
-      "alertText": "Teig ist gegangen. Jetzt in die Form geben."
+      "alertText": "Teig ist gegangen. Jetzt in die Form geben.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "formen",
@@ -232,7 +242,15 @@
         "backblech"
       ],
       "equipmentState": "130 °C Ober-/Unterhitze",
-      "alertText": "Pumpernickel ist fertig gebacken."
+      "alertText": "Pumpernickel ist fertig gebacken.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Es hat sich eine goldbraune Kruste gebildet."
+        }
+      ]
     },
     {
       "id": "auskuehlen",

@@ -383,7 +383,15 @@
           "form": "Möhre"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Nudeln und Sauce schwenken."
+      "alertText": "Alles erledigt. Weiter mit: Nudeln und Sauce schwenken.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "nudeln-schwenken",

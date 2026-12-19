@@ -405,7 +405,15 @@
           "form": "Kurkuma"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Reis und Gemüse schichten."
+      "alertText": "Alles erledigt. Weiter mit: Reis und Gemüse schichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "reis-schichten",

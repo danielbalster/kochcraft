@@ -364,7 +364,15 @@
           "equipmentState": "Heißluftfritteuse: 180 °C"
         }
       },
-      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "fertigstellen",

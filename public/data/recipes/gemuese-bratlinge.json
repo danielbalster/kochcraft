@@ -300,7 +300,15 @@
           "form": "Bratfett"
         }
       ],
-      "alertText": "Gemüse-Bratlinge sind goldbraun und knusprig."
+      "alertText": "Gemüse-Bratlinge sind goldbraun und knusprig.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "servieren",

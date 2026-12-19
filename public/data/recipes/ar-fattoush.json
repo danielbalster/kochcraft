@@ -251,7 +251,15 @@
           "form": "Fladenbrot"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Salat und Gemüse vorbereiten."
+      "alertText": "Alles erledigt. Weiter mit: Salat und Gemüse vorbereiten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "salat-vorbereiten",

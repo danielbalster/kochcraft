@@ -323,7 +323,15 @@
           "form": "dünn aufgestrichen"
         }
       ],
-      "alertText": "Frühlingsrollen sind goldbraun und knusprig."
+      "alertText": "Frühlingsrollen sind goldbraun und knusprig.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "servieren",

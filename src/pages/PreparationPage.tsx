@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { StepTestChecklist } from '../components/StepTestChecklist';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import { primeAudio } from '../lib/audio';
 import { requestNotificationPermission } from '../lib/notifications';
@@ -120,6 +121,7 @@ export function PreparationPage() {
                   {task.durationMinutes ? <span className="pill pill-soft">{formatMinutes(task.durationMinutes)}</span> : null}
                 </div>
                 {task.description ? <p>{task.description}</p> : null}
+                <StepTestChecklist tests={task.tests} />
                 {ingredients.length > 0 || equipment.length > 0 ? (
                   <div className="prep-tags">
                     {ingredients.map((ingredient) => (

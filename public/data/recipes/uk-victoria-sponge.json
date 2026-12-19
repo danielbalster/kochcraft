@@ -307,7 +307,15 @@
           "equipmentState": "Küchenmaschine mit Kochfunktion: Rührwerk langsam"
         }
       },
-      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
+      "alertText": "Alles ist angerichtet. Jetzt den Backofen starten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "backen",
@@ -320,7 +328,15 @@
         "backblech"
       ],
       "equipmentState": "180 °C Ober-/Unterhitze",
-      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-steifprobe",
+          "kind": "peaks",
+          "label": "Steifprobe",
+          "description": "Die Sahne schlägt steife Spitzen."
+        }
+      ]
     },
     {
       "id": "fertigstellen",

@@ -336,7 +336,17 @@
           "form": "gar gezogen"
         }
       ],
-      "alertText": "Fisch ist gar und die Muscheln sind geöffnet."
+      "alertText": "Fisch ist gar und die Muscheln sind geöffnet.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "abschmecken",

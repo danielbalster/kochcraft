@@ -184,8 +184,17 @@ function resolveNode(
             .map((use) => ({ ...use, id: `${idPrefix}${use.id}` }))
         : undefined,
       equipmentIds: step.equipmentIds ? [...step.equipmentIds] : undefined,
+      tests: step.tests ? step.tests.map((test) => ({ ...test })) : undefined,
       variants: step.variants
-        ? Object.fromEntries(Object.entries(step.variants).map(([key, variant]) => [key, { ...variant }]))
+        ? Object.fromEntries(
+            Object.entries(step.variants).map(([key, variant]) => [
+              key,
+              {
+                ...variant,
+                tests: variant.tests ? variant.tests.map((test) => ({ ...test })) : undefined,
+              },
+            ]),
+          )
         : undefined,
       backgroundTimer: step.backgroundTimer ? { ...step.backgroundTimer } : undefined,
     });
@@ -204,6 +213,13 @@ function resolveNode(
             .map((id) => `${idPrefix}${id}`)
         : undefined,
       equipmentIds: task.equipmentIds ? [...task.equipmentIds] : undefined,
+      tests: task.tests ? task.tests.map((test) => ({ ...test })) : undefined,
+      subtasks: task.subtasks
+        ? task.subtasks.map((subtask) => ({
+            ...subtask,
+            tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
+          }))
+        : undefined,
     });
   }
 

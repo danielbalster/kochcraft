@@ -249,7 +249,17 @@
           "form": "Fischfilet (Weißfisch)"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Spinat unterheben und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Spinat unterheben und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "spinat-unterheben",

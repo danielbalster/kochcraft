@@ -367,7 +367,17 @@
         "herd"
       ],
       "equipmentState": "Mittlere Hitze",
-      "alertText": "Die Teiglinge sind gar. Jetzt anrichten."
+      "alertText": "Die Teiglinge sind gar. Jetzt anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "servieren",

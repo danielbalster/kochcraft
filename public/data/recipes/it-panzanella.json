@@ -192,7 +192,15 @@
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
         }
       },
-      "alertText": "Das Topping ist gar. Jetzt den Salat vorbereiten."
+      "alertText": "Das Topping ist gar. Jetzt den Salat vorbereiten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "vorbereiten",

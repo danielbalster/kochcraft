@@ -357,7 +357,15 @@
           "id": "tofu"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Aromen und Gewürze anrösten."
+      "alertText": "Alles erledigt. Weiter mit: Aromen und Gewürze anrösten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "aromen",

@@ -349,7 +349,17 @@
         "backblech"
       ],
       "equipmentState": "160 °C Ober-/Unterhitze",
-      "alertText": "Braten ist weich geschmort. Jetzt die Sauce zubereiten."
+      "alertText": "Braten ist weich geschmort. Jetzt die Sauce zubereiten.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "sauce-zubereiten",

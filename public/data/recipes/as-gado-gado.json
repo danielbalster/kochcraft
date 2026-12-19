@@ -283,7 +283,15 @@
           "equipmentState": "Heißluftfritteuse: 190 °C"
         }
       },
-      "alertText": "Das Topping ist gar. Jetzt den Salat vorbereiten."
+      "alertText": "Das Topping ist gar. Jetzt den Salat vorbereiten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "vorbereiten",

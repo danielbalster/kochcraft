@@ -327,7 +327,17 @@
       "equipmentIds": [
         "schuessel"
       ],
-      "alertText": "Teig ist gegangen. Jetzt den Stollen formen."
+      "alertText": "Teig ist gegangen. Jetzt den Stollen formen.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "stollen-formen-backen",
@@ -340,7 +350,15 @@
         "backofen"
       ],
       "equipmentState": "180 °C Ober-/Unterhitze",
-      "alertText": "Stollen ist fertig gebacken. Jetzt heiß buttern."
+      "alertText": "Stollen ist fertig gebacken. Jetzt heiß buttern.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "buttern-bestreuen",

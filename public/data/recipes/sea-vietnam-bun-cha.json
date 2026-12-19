@@ -438,7 +438,23 @@
           "form": "gebraten"
         }
       ],
-      "alertText": "Fleisch ist kräftig gebräunt und durchgegart."
+      "alertText": "Fleisch ist kräftig gebräunt und durchgegart.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "anrichten",

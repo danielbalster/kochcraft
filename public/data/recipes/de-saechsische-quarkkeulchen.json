@@ -287,7 +287,15 @@
           "id": "butter"
         }
       ],
-      "alertText": "Quarkkeulchen sind goldbraun. Jetzt warm servieren."
+      "alertText": "Quarkkeulchen sind goldbraun. Jetzt warm servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

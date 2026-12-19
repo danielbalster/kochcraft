@@ -239,7 +239,17 @@
       "equipmentIds": [
         "schuessel"
       ],
-      "alertText": "Teig ist gegangen. Jetzt Nocken formen."
+      "alertText": "Teig ist gegangen. Jetzt Nocken formen.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "nocken-formen",
@@ -273,7 +283,15 @@
           "id": "milch"
         }
       ],
-      "alertText": "Dampfnudeln sind goldbraun. Sofort servieren."
+      "alertText": "Dampfnudeln sind goldbraun. Sofort servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

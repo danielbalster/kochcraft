@@ -179,7 +179,15 @@
         "herd"
       ],
       "equipmentState": "mittlere Hitze",
-      "alertText": "Eiweiß ist gestockt – Spiegeleier sind fertig."
+      "alertText": "Eiweiß ist gestockt – Spiegeleier sind fertig.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "servieren",

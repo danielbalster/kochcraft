@@ -303,7 +303,17 @@
           "form": "weich gekocht"
         }
       ],
-      "alertText": "Fleisch ist weich. Kartoffeln ergänzen und abschmecken."
+      "alertText": "Fleisch ist weich. Kartoffeln ergänzen und abschmecken.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "kartoffeln-garen",

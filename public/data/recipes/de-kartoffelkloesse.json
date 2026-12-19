@@ -216,6 +216,14 @@
           "id": "mehl",
           "form": "untergearbeitet"
         }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Teig ist glatt und nicht zu flüssig."
+        }
       ]
     },
     {

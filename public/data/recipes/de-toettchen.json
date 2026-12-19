@@ -279,7 +279,17 @@
           "id": "sahne"
         }
       ],
-      "alertText": "Töttchen ist weich geschmort. Jetzt abschmecken."
+      "alertText": "Töttchen ist weich geschmort. Jetzt abschmecken.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "abschmecken-servieren",

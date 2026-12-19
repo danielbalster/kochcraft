@@ -342,7 +342,15 @@
           "equipmentState": "Heißluftfritteuse: 190 °C"
         }
       },
-      "alertText": "Die Schnitzel sind gar. Jetzt abschmecken und anrichten."
+      "alertText": "Die Schnitzel sind gar. Jetzt abschmecken und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

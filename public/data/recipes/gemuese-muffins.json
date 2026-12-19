@@ -371,7 +371,21 @@
         "muffinform"
       ],
       "equipmentState": "180 °C Ober-/Unterhitze",
-      "alertText": "Gemüsemuffins sind golden. Kurz abkühlen lassen."
+      "alertText": "Gemüsemuffins sind golden. Kurz abkühlen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-staebchenprobe",
+          "kind": "toothpick",
+          "label": "Stäbchenprobe",
+          "description": "Ofen öffnen, ein dünnes Holzstäbchen in den Teig stecken und wieder herausziehen – es muss sauber ohne Teigreste herauskommen."
+        },
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "abkuehlen",

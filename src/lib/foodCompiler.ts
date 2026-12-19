@@ -186,9 +186,16 @@ function insertOptionStep(
     ...plainStep,
     ingredients: plainStep.ingredients ? plainStep.ingredients.map((use) => ({ ...use })) : undefined,
     equipmentIds: plainStep.equipmentIds ? [...plainStep.equipmentIds] : undefined,
+    tests: plainStep.tests ? plainStep.tests.map((test) => ({ ...test })) : undefined,
     variants: plainStep.variants
       ? Object.fromEntries(
-          Object.entries(plainStep.variants).map(([key, variant]) => [key, { ...variant }]),
+          Object.entries(plainStep.variants).map(([key, variant]) => [
+            key,
+            {
+              ...variant,
+              tests: variant.tests ? variant.tests.map((test) => ({ ...test })) : undefined,
+            },
+          ]),
         )
       : undefined,
   };
@@ -250,14 +257,30 @@ export function compileRecipe(recipe: Recipe, selection?: CompilerSelection): Re
       ...task,
       ingredientIds: task.ingredientIds ? [...task.ingredientIds] : undefined,
       equipmentIds: task.equipmentIds ? [...task.equipmentIds] : undefined,
+      tests: task.tests ? task.tests.map((test) => ({ ...test })) : undefined,
+      subtasks: task.subtasks
+        ? task.subtasks.map((subtask) => ({
+            ...subtask,
+            tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
+          }))
+        : undefined,
     })),
     phases: recipe.phases.map((phase) => ({ ...phase })),
     steps: recipe.steps.map((step) => ({
       ...step,
       ingredients: step.ingredients ? step.ingredients.map((use) => ({ ...use })) : undefined,
       equipmentIds: step.equipmentIds ? [...step.equipmentIds] : undefined,
+      tests: step.tests ? step.tests.map((test) => ({ ...test })) : undefined,
       variants: step.variants
-        ? Object.fromEntries(Object.entries(step.variants).map(([key, variant]) => [key, { ...variant }]))
+        ? Object.fromEntries(
+            Object.entries(step.variants).map(([key, variant]) => [
+              key,
+              {
+                ...variant,
+                tests: variant.tests ? variant.tests.map((test) => ({ ...test })) : undefined,
+              },
+            ]),
+          )
         : undefined,
       backgroundTimer: step.backgroundTimer ? { ...step.backgroundTimer } : undefined,
     })),

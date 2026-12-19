@@ -26,6 +26,8 @@ Out of scope: voice control, remote appliance control, and multi-recipe cooking 
 - The screen shows the step title and resolved instruction.
 - Variant-capable steps show the active appliance variant label when a matching appliance is selected.
 - Optional next-hint text guides the user on what comes next.
+- Steps with tests show a `Prüfungen` checklist with labels, target badges and descriptions; each test can be confirmed and the primary confirmation action stays disabled until all tests are confirmed.
+- Confirmed test ids persist with cooking progress and reset when advancing or restarting.
 - Equipment names and equipment state settings are shown as chips and detail cards.
 - Ingredients for the step show German names, scaled amounts for the chosen portions and the required prep form.
 - The next step title appears below the confirmation action.
@@ -81,6 +83,7 @@ Out of scope: voice control, remote appliance control, and multi-recipe cooking 
 - Adding a minute extends a running step or background timer without stopping the clock.
 - Expired timers show a prominent visual state, play a tone, vibrate where available and send a system notification when permitted.
 - Step confirmations advance the flow and start the next step timer.
+- Steps with tests require every test to be confirmed before confirmation is possible; confirmed tests reset for the next step.
 - With kitchen machine, air fryer, steamer, sous-vide unit or plancha selected, the adapted steps are displayed and timed accordingly.
 - Reloading or reopening the page resumes the current step and remaining timer times.
 - The cooking screen stays readable and operable on a mobile phone in both themes.

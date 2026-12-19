@@ -477,7 +477,15 @@
           "id": "limette"
         }
       ],
-      "alertText": "Fertig! Guten Appetit."
+      "alertText": "Fertig! Guten Appetit.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     }
   ]
 }

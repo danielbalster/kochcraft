@@ -244,7 +244,17 @@
           "form": "Tamarindenpaste"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "abschmecken",
@@ -262,7 +272,15 @@
           "form": "Zucker"
         }
       ],
-      "alertText": "Fertig! Guten Appetit."
+      "alertText": "Fertig! Guten Appetit.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Sauce ist sämig und nicht zu flüssig."
+        }
+      ]
     }
   ]
 }

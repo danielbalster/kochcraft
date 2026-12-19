@@ -218,7 +218,15 @@
           "equipmentState": "Heißluftfritteuse: 170 °C"
         }
       },
-      "alertText": "Auflauf ist goldbraun. Aus dem Ofen nehmen und kurz ruhen lassen."
+      "alertText": "Auflauf ist goldbraun. Aus dem Ofen nehmen und kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "ruhen-servieren",

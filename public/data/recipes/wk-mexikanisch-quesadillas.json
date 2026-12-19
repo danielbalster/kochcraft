@@ -405,7 +405,15 @@
         "schoepfer"
       ],
       "equipmentState": "Mittlere Hitze, ohne Fett",
-      "alertText": "Alles erledigt. Weiter mit: Schneiden und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Schneiden und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

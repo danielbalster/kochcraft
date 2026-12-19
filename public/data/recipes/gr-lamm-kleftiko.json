@@ -439,7 +439,17 @@
         "backblech"
       ],
       "equipmentState": "180 °C Ober-/Unterhitze",
-      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "fertigstellen",

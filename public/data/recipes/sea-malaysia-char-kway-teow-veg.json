@@ -363,7 +363,15 @@
           "form": "Chilischote"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Nudeln und Kohl pfannenrühren."
+      "alertText": "Alles erledigt. Weiter mit: Nudeln und Kohl pfannenrühren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "nudeln-braten",

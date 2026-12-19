@@ -230,7 +230,15 @@
           "form": "goldbraun"
         }
       ],
-      "alertText": "Kartoffeln sind goldbraun. Jetzt die Zwiebeln dazugeben."
+      "alertText": "Kartoffeln sind goldbraun. Jetzt die Zwiebeln dazugeben.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "zwiebeln-braten",

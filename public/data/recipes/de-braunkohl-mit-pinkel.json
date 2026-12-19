@@ -282,6 +282,14 @@
           "id": "zwiebel",
           "form": "glasig"
         }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        }
       ]
     },
     {
@@ -324,6 +332,16 @@
         {
           "id": "pinkel",
           "form": "erhitzt"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
         }
       ]
     },

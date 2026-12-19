@@ -99,7 +99,15 @@
           "form": "goldbraun geröstet"
         }
       ],
-      "alertText": "Sesam ist goldbraun. Sofort aus der Pfanne nehmen."
+      "alertText": "Sesam ist goldbraun. Sofort aus der Pfanne nehmen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "pinienkerne-roesten",
@@ -117,7 +125,15 @@
           "form": "goldbraun geröstet"
         }
       ],
-      "alertText": "Pinienkerne sind goldbraun. Sofort aus der Pfanne nehmen."
+      "alertText": "Pinienkerne sind goldbraun. Sofort aus der Pfanne nehmen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "abkuehlen",

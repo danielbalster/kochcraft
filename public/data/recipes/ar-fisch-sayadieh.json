@@ -316,7 +316,15 @@
           "form": "Olivenöl"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Reis anrösten und garen."
+      "alertText": "Alles erledigt. Weiter mit: Reis anrösten und garen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "reis-anroesten",
@@ -393,7 +401,23 @@
           "form": "Pfeffer"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Sayadieh anrichten."
+      "alertText": "Alles erledigt. Weiter mit: Sayadieh anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "anrichten",

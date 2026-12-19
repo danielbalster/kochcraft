@@ -334,7 +334,15 @@
           "form": "geschmolzen"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Pfanne erhitzen."
+      "alertText": "Alles erledigt. Weiter mit: Pfanne erhitzen.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Teig ist dickflüssig und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "pfanne-erhitzen",
@@ -381,7 +389,15 @@
           "form": "zum Ausbacken"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Bestreuen und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Bestreuen und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

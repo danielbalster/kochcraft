@@ -236,6 +236,16 @@
       ],
       "equipmentIds": [
         "messer"
+      ],
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
       ]
     }
   ],
@@ -268,7 +278,17 @@
           "form": "Zucker"
         }
       ],
-      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "pfanne-erhitzen",
@@ -326,7 +346,15 @@
           "form": "Zimt"
         }
       ],
-      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

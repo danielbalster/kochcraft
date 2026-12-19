@@ -266,7 +266,17 @@
           "id": "salz"
         }
       ],
-      "alertText": "Teig ist aufgegangen. Jetzt die Pfanne erhitzen."
+      "alertText": "Teig ist aufgegangen. Jetzt die Pfanne erhitzen.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "pickert-backen",
@@ -284,7 +294,15 @@
           "id": "butter"
         }
       ],
-      "alertText": "Pickert sind goldbraun. Warm halten oder sofort servieren."
+      "alertText": "Pickert sind goldbraun. Warm halten oder sofort servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

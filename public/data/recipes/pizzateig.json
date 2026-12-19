@@ -222,7 +222,17 @@
         }
       ],
       "nextHint": "Ofen auf 250 °C vorheizen und das Backblech mit erhitzen.",
-      "alertText": "Der Teig ist aufgegangen. Jetzt ausrollen und belegen."
+      "alertText": "Der Teig ist aufgegangen. Jetzt ausrollen und belegen.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "teig-ausrollen",
@@ -245,7 +255,15 @@
           "form": "dünn auf den Rand"
         }
       ],
-      "alertText": "Der Teig ist ausgerollt. Jetzt Sauce und Käse verteilen."
+      "alertText": "Der Teig ist ausgerollt. Jetzt Sauce und Käse verteilen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        }
+      ]
     }
   ]
 }

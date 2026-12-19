@@ -385,7 +385,17 @@
           "form": "Lammhackfleisch"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Mit Petersilie servieren."
+      "alertText": "Alles erledigt. Weiter mit: Mit Petersilie servieren.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "servieren",

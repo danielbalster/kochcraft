@@ -129,7 +129,21 @@
           "equipmentState": "Heißluftfritteuse: 190 °C"
         }
       },
-      "alertText": "Das Brot ist fertig gebacken. Aus dem Ofen nehmen und auskühlen lassen."
+      "alertText": "Das Brot ist fertig gebacken. Aus dem Ofen nehmen und auskühlen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-staebchenprobe",
+          "kind": "toothpick",
+          "label": "Stäbchenprobe",
+          "description": "Ofen öffnen, ein dünnes Holzstäbchen in den Teig stecken und wieder herausziehen – es muss sauber ohne Teigreste herauskommen."
+        },
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Kruste ist goldbraun."
+        }
+      ]
     },
     {
       "id": "auskuehlen",

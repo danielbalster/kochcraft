@@ -324,6 +324,7 @@ function buildEntryBundle(
       alertText: task.alertText,
       nextHint: task.nextHint,
       concurrent: task.concurrent,
+      tests: task.tests ? task.tests.map((test) => ({ ...test })) : undefined,
     };
   });
   const ready = !hasCompiler(source) || isCompilerSelectionReady(source, resolveCompilerSelection(source, entry.compilerSelection));

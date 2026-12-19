@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { StepTestChecklist } from '../components/StepTestChecklist';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from '../components/Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
@@ -28,6 +29,7 @@ function createInitialCooking(steps: ResolvedStep[]): CookingProgress {
     stepTimerAlerted: false,
     backgroundTimers: [],
     finished: steps.length === 0,
+    checkedTestIds: [],
   };
 }
 
@@ -38,6 +40,7 @@ function advanceCooking(cooking: CookingProgress, steps: ResolvedStep[], nextInd
       stepIndex: steps.length,
       stepTimerEndsAt: undefined,
       stepTimerAlerted: false,
+      checkedTestIds: [],
       finished: true,
     };
   }
@@ -48,6 +51,7 @@ function advanceCooking(cooking: CookingProgress, steps: ResolvedStep[], nextInd
     stepIndex: nextIndex,
     stepTimerEndsAt: timed ? Date.now() + (next.durationMinutes ?? 0) * 60000 : undefined,
     stepTimerAlerted: false,
+    checkedTestIds: [],
     finished: false,
   };
 }
@@ -155,9 +159,25 @@ export function CookingPage() {
     }
   }, [now, cooking, update]);
 
+  const currentTests = currentStep?.tests ?? [];
+  const checkedTestIds = cooking?.checkedTestIds ?? [];
+  const testsDone = currentTests.every((test) => checkedTestIds.includes(test.id));
+
+  const toggleTest = (testId: string) => {
+    if (!cooking) return;
+    update((current) => {
+      if (!current.cooking || current.cooking.finished) return current;
+      const checked = current.cooking.checkedTestIds ?? [];
+      const next = checked.includes(testId)
+        ? checked.filter((id) => id !== testId)
+        : [...checked, testId];
+      return { ...current, cooking: { ...current.cooking, checkedTestIds: next } };
+    });
+  };
+
   const confirmCurrentStep = () => {
     primeAudio();
-    if (!cooking || !currentStep) return;
+    if (!cooking || !currentStep || !testsDone) return;
     const bgDefinition = currentStep.backgroundTimer;
     update((current) => {
       if (!current.cooking || current.cooking.finished) return current;
@@ -424,6 +444,13 @@ export function CookingPage() {
           </p>
         ) : null}
 
+        <StepTestChecklist
+          tests={currentTests}
+          checkedIds={checkedTestIds}
+          onToggle={toggleTest}
+          interactive
+        />
+
         {stepEquipment.length > 0 || currentStep.equipmentState ? (
           <div className="cooking-detail-grid">
             {stepEquipment.length > 0 ? (
@@ -497,10 +524,20 @@ export function CookingPage() {
         ) : null}
 
         <div className="cooking-confirm">
-          <button type="button" className="button button-primary button-large" onClick={confirmCurrentStep}>
+          <button
+            type="button"
+            className="button button-primary button-large"
+            onClick={confirmCurrentStep}
+            disabled={currentTests.length > 0 && !testsDone}
+          >
             <CheckIcon width={20} height={20} />
             {confirmLabel}
           </button>
+          {currentTests.length > 0 && !testsDone ? (
+            <span className="step-test-locked-note">
+              Bitte zuerst alle Prüfungen bestätigen.
+            </span>
+          ) : null}
           {nextStep ? <span className="cooking-next">Danach: {nextStep.title}</span> : null}
         </div>
       </section>

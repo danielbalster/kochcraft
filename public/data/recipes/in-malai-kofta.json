@@ -425,7 +425,15 @@
           "form": "Passierte Tomaten"
         }
       ],
-      "alertText": "Die Hauptzutat ist angebraten. Jetzt die Flüssigkeit zugeben."
+      "alertText": "Die Hauptzutat ist angebraten. Jetzt die Flüssigkeit zugeben.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "augeissen",

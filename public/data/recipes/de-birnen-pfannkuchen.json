@@ -353,7 +353,15 @@
           "form": "geschmolzen"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Birnen karamellisieren."
+      "alertText": "Alles erledigt. Weiter mit: Birnen karamellisieren.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Teig ist dickflüssig und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "birnen-karamellisieren",
@@ -402,7 +410,15 @@
           "form": "zum Ausbacken"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Belegen und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Belegen und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

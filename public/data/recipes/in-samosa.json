@@ -451,7 +451,15 @@
           "equipmentState": "Plancha-Grillplatte: mittlere Hitze"
         }
       },
-      "alertText": "Die Teiglinge sind gar. Jetzt anrichten."
+      "alertText": "Die Teiglinge sind gar. Jetzt anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "servieren",

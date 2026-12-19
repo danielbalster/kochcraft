@@ -361,7 +361,15 @@
           "equipmentState": "Heißluftfritteuse: 180 °C"
         }
       },
-      "alertText": "Fertig! Ofengemüse aus dem Ofen nehmen und servieren."
+      "alertText": "Fertig! Ofengemüse aus dem Ofen nehmen und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     }
   ]
 }

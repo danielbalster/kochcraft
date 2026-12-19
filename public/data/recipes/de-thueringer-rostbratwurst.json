@@ -187,7 +187,23 @@
           "form": "optional geröstet"
         }
       ],
-      "alertText": "Bratwürste sind durchgegart. Jetzt mit Senf servieren."
+      "alertText": "Bratwürste sind durchgegart. Jetzt mit Senf servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "servieren",

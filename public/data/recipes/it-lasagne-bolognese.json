@@ -407,7 +407,23 @@
           "equipmentState": "Heißluftfritteuse: 170 °C"
         }
       },
-      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "fertigstellen",

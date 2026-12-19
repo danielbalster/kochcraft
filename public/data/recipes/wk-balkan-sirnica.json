@@ -285,7 +285,15 @@
           "id": "filoteig"
         }
       ],
-      "alertText": "Die Sirnica ist goldbraun. Jetzt kurz abkühlen lassen."
+      "alertText": "Die Sirnica ist goldbraun. Jetzt kurz abkühlen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "schneiden",

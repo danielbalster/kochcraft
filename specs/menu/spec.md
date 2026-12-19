@@ -70,7 +70,7 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 ### Solo execution
 
 - The menu offers a start action that opens the shared role view as `Chef` on the same device.
-- The Chef role view lists all menu tasks grouped by course and recipe with title, instruction, scaled ingredients for the entry's portions, required equipment and duration.
+- The Chef role view lists all menu tasks grouped by course and recipe with title, instruction, tests carried from the source step or task, scaled ingredients for the entry's portions, required equipment and duration.
 - The role view shows the global timeline with the planned serving marker and upcoming deadlines; timelines and deadlines are relative to the device's local START time.
 - Tasks can be checked off; timed steps and background timers run with absolute end timestamps, one-minute extension, visual expired state, acoustic and vibration alerts, system notification when permitted and wake lock while active.
 - The solo session persists in IndexedDB and resumes on reload with the same start time, check-offs and timers.

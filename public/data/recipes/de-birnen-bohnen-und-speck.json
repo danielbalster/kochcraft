@@ -224,6 +224,14 @@
         {
           "id": "zwiebel"
         }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        }
       ]
     },
     {
@@ -263,7 +271,17 @@
           "id": "pfeffer"
         }
       ],
-      "alertText": "Eintopf ist gar. Jetzt mit Butter verfeinern."
+      "alertText": "Eintopf ist gar. Jetzt mit Butter verfeinern.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "abschmecken-servieren",

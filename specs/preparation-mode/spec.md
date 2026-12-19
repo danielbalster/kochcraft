@@ -26,7 +26,7 @@ Out of scope: live timers, step sequencing and audio alerts (covered by Cooking 
 
 ### Checklist
 
-- Each task appears as a card with a checkbox, German title, description, duration hint when provided, ingredient tags and equipment tags.
+- Each task appears as a card with a checkbox, German title, description, duration hint when provided, an informational `Prüfungen` checklist when tests are defined, ingredient tags and equipment tags.
 - Checking a task marks the card as done and updates the progress summary.
 - The summary shows completed tasks out of the total and the selected portion count.
 - A progress bar reflects completed tasks.

@@ -269,7 +269,15 @@
         "backblech"
       ],
       "equipmentState": "160 °C Ober-/Unterhitze",
-      "alertText": "Käsekuchen ist fertig, wenn der Rand fest und die Mitte noch leicht wackelig ist."
+      "alertText": "Käsekuchen ist fertig, wenn der Rand fest und die Mitte noch leicht wackelig ist.",
+      "tests": [
+        {
+          "id": "pruefung-staebchenprobe",
+          "kind": "toothpick",
+          "label": "Stäbchenprobe",
+          "description": "Ofen öffnen, ein dünnes Holzstäbchen in den Teig stecken und wieder herausziehen – es muss sauber ohne Teigreste herauskommen."
+        }
+      ]
     },
     {
       "id": "abkuehlen",

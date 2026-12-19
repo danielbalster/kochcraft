@@ -115,6 +115,24 @@ export interface EditorDatabase {
   units: StoredUnitItem[];
 }
 
+export type StepTestKind =
+  | 'consistency'
+  | 'temperature'
+  | 'toothpick'
+  | 'visual'
+  | 'volume'
+  | 'peaks'
+  | 'custom';
+
+export interface StepTest {
+  id: string;
+  kind: StepTestKind;
+  label: string;
+  description?: string;
+  targetValue?: number;
+  unit?: string;
+}
+
 export interface PreparationSubtask {
   id: string;
   title: string;
@@ -123,6 +141,7 @@ export interface PreparationSubtask {
   processings?: string[];
   ingredientIds?: string[];
   equipmentIds?: string[];
+  tests?: StepTest[];
 }
 
 export interface PreparationTask {
@@ -133,6 +152,7 @@ export interface PreparationTask {
   ingredientIds?: string[];
   equipmentIds?: string[];
   subtasks?: PreparationSubtask[];
+  tests?: StepTest[];
 }
 
 export interface StepIngredient {
@@ -150,6 +170,7 @@ export interface StepVariant {
   instruction: string;
   durationMinutes?: number;
   equipmentState?: string;
+  tests?: StepTest[];
 }
 
 export interface CookingStep {
@@ -166,6 +187,7 @@ export interface CookingStep {
   variants?: Record<string, StepVariant>;
   alertText?: string;
   nextHint?: string;
+  tests?: StepTest[];
 }
 
 export interface Phase {
@@ -273,6 +295,7 @@ export interface CookingProgress {
   stepTimerAlerted?: boolean;
   backgroundTimers: RunningTimer[];
   finished: boolean;
+  checkedTestIds?: string[];
 }
 
 export interface RecipeState {
@@ -312,6 +335,7 @@ export interface AssistantTask {
   alertText?: string;
   nextHint?: string;
   concurrent?: boolean;
+  tests?: StepTest[];
 }
 
 export interface AssistantLaneWait {
@@ -437,6 +461,7 @@ export interface MenuTask {
   nextHint?: string;
   concurrent?: boolean;
   comment?: string;
+  tests?: StepTest[];
 }
 
 export interface MenuHandoff {

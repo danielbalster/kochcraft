@@ -154,7 +154,15 @@
         "fritteuse"
       ],
       "equipmentState": "180 °C",
-      "alertText": "Pommes sind goldbraun und knusprig. Sofort salzen."
+      "alertText": "Pommes sind goldbraun und knusprig. Sofort salzen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "salzen",

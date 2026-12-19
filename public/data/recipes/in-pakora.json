@@ -321,7 +321,15 @@
           "form": "Chilipulver"
         }
       ],
-      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Teig ist dickflüssig und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "pfanne-erhitzen",
@@ -402,7 +410,15 @@
           "equipmentState": "Heißluftfritteuse: 190 °C"
         }
       },
-      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "servieren",

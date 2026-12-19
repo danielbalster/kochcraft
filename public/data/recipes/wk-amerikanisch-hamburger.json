@@ -371,7 +371,17 @@
           "form": "Cheddar (Scheiben)"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Brötchen toasten."
+      "alertText": "Alles erledigt. Weiter mit: Brötchen toasten.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "broetchen-toasten",
@@ -394,7 +404,15 @@
           "form": "Butter"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Hamburger bauen."
+      "alertText": "Alles erledigt. Weiter mit: Hamburger bauen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "burger-bauen",

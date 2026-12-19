@@ -283,7 +283,17 @@
         "backblech"
       ],
       "equipmentState": "150 °C Ober-/Unterhitze, abgedeckt",
-      "alertText": "Fleisch ist weich. Jetzt zerpflücken und Sauce zubereiten."
+      "alertText": "Fleisch ist weich. Jetzt zerpflücken und Sauce zubereiten.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "zerpfluecken",

@@ -263,7 +263,15 @@
           "form": "Olivenöl"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Linsen vorkochen."
+      "alertText": "Alles erledigt. Weiter mit: Linsen vorkochen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "linsen-garen",

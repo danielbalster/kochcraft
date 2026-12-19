@@ -297,7 +297,15 @@
           "form": "Olivenöl"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Linsen, Reis und Nudeln garen."
+      "alertText": "Alles erledigt. Weiter mit: Linsen, Reis und Nudeln garen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Oberfläche und Rand sind goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "linsen-reis-kochen",
@@ -405,7 +413,15 @@
           "form": "Koriander"
         }
       ],
-      "alertText": "Fertig! Guten Appetit."
+      "alertText": "Fertig! Guten Appetit.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        }
+      ]
     }
   ]
 }

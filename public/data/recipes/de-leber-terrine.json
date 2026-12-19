@@ -354,7 +354,17 @@
           "id": "lorbeer"
         }
       ],
-      "alertText": "Terrine ist gegart. Aus dem Wasserbad nehmen und abkühlen lassen."
+      "alertText": "Terrine ist gegart. Aus dem Wasserbad nehmen und abkühlen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+          "targetValue": 75,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "kuehlen",

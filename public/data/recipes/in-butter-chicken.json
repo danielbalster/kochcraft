@@ -457,7 +457,17 @@
           "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
         }
       },
-      "alertText": "Alles ist gar. Jetzt abschmecken."
+      "alertText": "Alles ist gar. Jetzt abschmecken.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+          "targetValue": 75,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "servieren",

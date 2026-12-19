@@ -293,7 +293,15 @@
           "id": "salz"
         }
       ],
-      "alertText": "Der Teig ist fertig. Jetzt das Sanddornkompott kochen."
+      "alertText": "Der Teig ist fertig. Jetzt das Sanddornkompott kochen.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Teig ist glatt und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "kompott-kochen",
@@ -338,7 +346,15 @@
           "id": "mehl"
         }
       ],
-      "alertText": "Die Pfannkuchen sind goldbraun. Jetzt anrichten."
+      "alertText": "Die Pfannkuchen sind goldbraun. Jetzt anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

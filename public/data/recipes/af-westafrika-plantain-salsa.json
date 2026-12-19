@@ -357,7 +357,15 @@
           "form": "Öl"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Anrichten."
+      "alertText": "Alles erledigt. Weiter mit: Anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "anrichten",

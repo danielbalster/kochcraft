@@ -394,7 +394,17 @@
           "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
         }
       },
-      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken."
+      "alertText": "Alles ist weich gegart. Jetzt die Suppe abschmecken.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "servieren",

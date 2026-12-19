@@ -119,7 +119,15 @@
           "form": "Schwarzer Pfeffer"
         }
       ],
-      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
+      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        }
+      ]
     }
   ]
 }

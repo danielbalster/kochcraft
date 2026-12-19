@@ -1,9 +1,13 @@
 import type {
+  CookingStep,
   IngredientPrepRequirement,
   PreparationSubtask,
   PreparationTask,
   Recipe,
   SeasonTag,
+  StepTest,
+  StepTestKind,
+  StepVariant,
 } from './types';
 
 export interface DraftImage {
@@ -153,6 +157,68 @@ function normalizeIdList(value: unknown): string[] | undefined {
   return list.length ? list : undefined;
 }
 
+const STEP_TEST_KINDS: StepTestKind[] = [
+  'consistency',
+  'temperature',
+  'toothpick',
+  'visual',
+  'volume',
+  'peaks',
+  'custom',
+];
+
+function normalizeStepTest(value: unknown): StepTest | null {
+  if (!value || typeof value !== 'object') return null;
+  const record = value as Record<string, unknown>;
+  const label = typeof record.label === 'string' ? record.label.trim() : '';
+  if (!label) return null;
+  const kind = STEP_TEST_KINDS.includes(record.kind as StepTestKind)
+    ? (record.kind as StepTestKind)
+    : 'custom';
+  const targetValue =
+    typeof record.targetValue === 'number' && Number.isFinite(record.targetValue)
+      ? record.targetValue
+      : undefined;
+  return {
+    id: typeof record.id === 'string' && record.id.trim() ? record.id.trim() : makeId('pruefung'),
+    kind,
+    label,
+    description:
+      typeof record.description === 'string' && record.description.trim()
+        ? record.description
+        : undefined,
+    targetValue,
+    unit: typeof record.unit === 'string' && record.unit.trim() ? record.unit.trim() : undefined,
+  };
+}
+
+export function normalizeStepTests(value: unknown): StepTest[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const tests = value
+    .map(normalizeStepTest)
+    .filter((test): test is StepTest => test !== null);
+  return tests.length ? tests : undefined;
+}
+
+function normalizeStepVariant(variant: StepVariant): StepVariant {
+  return {
+    ...variant,
+    tests: normalizeStepTests(variant.tests),
+  };
+}
+
+function normalizeCookingStep<T extends CookingStep>(step: T): T {
+  return {
+    ...step,
+    tests: normalizeStepTests(step.tests),
+    variants: step.variants
+      ? Object.fromEntries(
+          Object.entries(step.variants).map(([key, variant]) => [key, normalizeStepVariant(variant)]),
+        )
+      : undefined,
+  };
+}
+
 function normalizePreparationSubtask(value: unknown): PreparationSubtask | null {
   if (!value || typeof value !== 'object') return null;
   const record = value as Record<string, unknown>;
@@ -173,6 +239,7 @@ function normalizePreparationSubtask(value: unknown): PreparationSubtask | null 
     processings: normalizeIdList(record.processings),
     ingredientIds: normalizeIdList(record.ingredientIds),
     equipmentIds: normalizeIdList(record.equipmentIds),
+    tests: normalizeStepTests(record.tests),
   };
 }
 
@@ -185,10 +252,26 @@ function normalizePreparationTask(task: PreparationTask): PreparationTask {
   return {
     ...task,
     subtasks: subtasks.length ? subtasks : undefined,
+    tests: normalizeStepTests(task.tests),
   };
 }
 
 export function normalizeImportedRecipe(recipe: Recipe): Recipe {
+  const compiler = recipe.compiler
+    ? {
+        ...recipe.compiler,
+        slots: recipe.compiler.slots.map((slot) => ({
+          ...slot,
+          options: slot.options.map((option) => ({
+            ...option,
+            preparation: option.preparation
+              ? option.preparation.map(normalizePreparationTask)
+              : undefined,
+            steps: option.steps ? option.steps.map(normalizeCookingStep) : undefined,
+          })),
+        })),
+      }
+    : undefined;
   return {
     ...recipe,
     images: Array.isArray(recipe.images) ? recipe.images : [],
@@ -211,7 +294,8 @@ export function normalizeImportedRecipe(recipe: Recipe): Recipe {
     })),
     phases: recipe.phases ?? [],
     preparation: (recipe.preparation ?? []).map(normalizePreparationTask),
-    steps: recipe.steps ?? [],
+    steps: (recipe.steps ?? []).map(normalizeCookingStep),
+    compiler,
   };
 }
 

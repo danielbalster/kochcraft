@@ -413,7 +413,15 @@
           "form": "Petersilie"
         }
       ],
-      "alertText": "Fertig! Heiß servieren."
+      "alertText": "Fertig! Heiß servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     }
   ]
 }

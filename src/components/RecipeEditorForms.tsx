@@ -1,6 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { DIET_FLAG_ORDER, dietFlagLabels, recipeDietFlags } from '../lib/dietary';
 import { makeId } from '../lib/recipeEditor';
+import {
+  COMMON_STEP_TESTS,
+  STEP_TEST_KIND_LABELS,
+  STEP_TEST_KIND_ORDER,
+  createStepTestFromTemplate,
+} from '../lib/stepTests';
 import type {
   BackgroundTimerDefinition,
   CompilerOptionStep,
@@ -11,6 +17,8 @@ import type {
   PreparationTask,
   Recipe,
   RecipeEquipment,
+  StepTest,
+  StepTestKind,
   StepVariant,
   StoredIngredient,
   StoredProcessingItem,
@@ -747,6 +755,13 @@ export function PreparationListEditor({
                   onChange={(e) => update(index, { description: e.target.value })}
                 />
               </label>
+              <details className="editor-details">
+                <summary>Prüfungen ({task.tests?.length ?? 0})</summary>
+                <TestListEditor
+                  tests={task.tests ?? []}
+                  onChange={(tests) => update(index, { tests })}
+                />
+              </details>
               <div className="field field-wide">
                 <span>Zutaten</span>
                 <IdCheckboxPicker
@@ -843,6 +858,13 @@ export function PreparationListEditor({
                           }
                         />
                       </label>
+                      <details className="editor-details">
+                        <summary>Prüfungen ({subtask.tests?.length ?? 0})</summary>
+                        <TestListEditor
+                          tests={subtask.tests ?? []}
+                          onChange={(tests) => updateSubtask(index, subtaskIndex, { tests })}
+                        />
+                      </details>
                       <div className="field field-wide">
                         <span>Zutaten</span>
                         <IdCheckboxPicker
@@ -882,6 +904,123 @@ export function PreparationListEditor({
           </div>
         ))}
       </div>
+    </div>
+  );
+}
+
+export function TestListEditor({
+  tests,
+  onChange,
+  hint,
+}: {
+  tests: StepTest[];
+  onChange: (next: StepTest[] | undefined) => void;
+  hint?: string;
+}) {
+  const update = (index: number, patch: Partial<StepTest>) =>
+    onChange(tests.map((test, itemIndex) => (itemIndex === index ? { ...test, ...patch } : test)));
+  const remove = (index: number) => {
+    const next = tests.filter((_, itemIndex) => itemIndex !== index);
+    onChange(next.length ? next : undefined);
+  };
+  const addFromTemplate = (templateId: string) => {
+    const template = COMMON_STEP_TESTS.find((entry) => entry.id === templateId);
+    if (!template) return;
+    onChange([...tests, createStepTestFromTemplate(template, makeId('pruefung'))]);
+  };
+  return (
+    <div className="editor-tests">
+      {hint ? <p className="fine-print">{hint}</p> : null}
+      {tests.length === 0 && !hint ? <p className="fine-print">Noch keine Prüfungen.</p> : null}
+      <div className="editor-list">
+        {tests.map((test, index) => (
+          <div className="editor-row-card" key={test.id || index}>
+            <div className="form-grid form-grid-compact">
+              <label className="field">
+                <span>Art</span>
+                <select
+                  className="select"
+                  value={test.kind}
+                  onChange={(event) => update(index, { kind: event.target.value as StepTestKind })}
+                >
+                  {STEP_TEST_KIND_ORDER.map((kind) => (
+                    <option key={kind} value={kind}>
+                      {STEP_TEST_KIND_LABELS[kind]}
+                    </option>
+                  ))}
+                </select>
+              </label>
+              <label className="field field-wide">
+                <span>Bezeichnung</span>
+                <input
+                  className="input"
+                  value={test.label}
+                  onChange={(event) => update(index, { label: event.target.value })}
+                />
+              </label>
+              <label className="field">
+                <span>Zielwert (optional)</span>
+                <input
+                  className="input"
+                  type="number"
+                  step="any"
+                  value={test.targetValue ?? ''}
+                  onChange={(event) =>
+                    update(index, {
+                      targetValue: event.target.value === '' ? undefined : Number(event.target.value),
+                    })
+                  }
+                />
+              </label>
+              <label className="field">
+                <span>Einheit (optional)</span>
+                <input
+                  className="input"
+                  placeholder="z. B. °C"
+                  value={test.unit ?? ''}
+                  onChange={(event) => update(index, { unit: event.target.value || undefined })}
+                />
+              </label>
+              <label className="field field-wide">
+                <span>Beschreibung</span>
+                <textarea
+                  className="textarea"
+                  rows={2}
+                  value={test.description ?? ''}
+                  onChange={(event) => update(index, { description: event.target.value || undefined })}
+                />
+              </label>
+              <button
+                type="button"
+                className="button button-small button-ghost editor-remove"
+                onClick={() => remove(index)}
+              >
+                Entfernen
+              </button>
+            </div>
+          </div>
+        ))}
+      </div>
+      <label className="field field-wide">
+        <span>Prüfung hinzufügen</span>
+        <select
+          className="select"
+          value=""
+          onChange={(event) => {
+            addFromTemplate(event.target.value);
+          }}
+        >
+          <option value="">– Vorlage wählen –</option>
+          {COMMON_STEP_TESTS.map((template) => (
+            <option key={template.id} value={template.id}>
+              {template.label}
+              {template.targetValue !== undefined
+                ? ` (${template.targetValue}${template.unit ? ` ${template.unit}` : ''})`
+                : ''}
+            </option>
+          ))}
+        </select>
+      </label>
     </div>
   );
 }
@@ -1082,6 +1221,14 @@ export function StepListEditor({
               </div>
 
               <details className="editor-details">
+                <summary>Prüfungen ({step.tests?.length ?? 0})</summary>
+                <TestListEditor
+                  tests={step.tests ?? []}
+                  onChange={(tests) => update(index, { tests })}
+                />
+              </details>
+
+              <details className="editor-details">
                 <summary>Zutaten im Schritt ({uses.length})</summary>
                 <div className="editor-list">
                   {uses.map((use, useIndex) => (
@@ -1216,6 +1363,14 @@ export function StepListEditor({
                               onChange={(e) => setVariant(key, { ...variant, instruction: e.target.value })}
                             />
                           </label>
+                          <details className="editor-details">
+                            <summary>Prüfungen ({variant.tests?.length ?? 0})</summary>
+                            <TestListEditor
+                              tests={variant.tests ?? []}
+                              onChange={(tests) => setVariant(key, { ...variant, tests })}
+                              hint="Ohne eigene Prüfungen gelten die Prüfungen des Schritts."
+                            />
+                          </details>
                           <button
                             type="button"
                             className="button button-small button-ghost editor-remove"

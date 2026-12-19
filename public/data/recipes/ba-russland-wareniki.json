@@ -294,7 +294,15 @@
           "form": "Champignons"
         }
       ],
-      "alertText": "Die Füllung ist fertig. Jetzt die Teiglinge formen."
+      "alertText": "Die Füllung ist fertig. Jetzt die Teiglinge formen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "formen",
@@ -374,7 +382,15 @@
           "form": "Dill"
         }
       ],
-      "alertText": "Fertig! Heiß servieren."
+      "alertText": "Fertig! Heiß servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     }
   ]
 }

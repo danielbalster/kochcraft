@@ -346,7 +346,15 @@
           "form": "Öl zum Braten"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Abtropfen und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Abtropfen und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "abtropfen",

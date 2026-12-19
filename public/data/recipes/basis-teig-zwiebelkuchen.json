@@ -124,6 +124,16 @@
       ],
       "equipmentIds": [
         "schuessel"
+      ],
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
       ]
     }
   ]

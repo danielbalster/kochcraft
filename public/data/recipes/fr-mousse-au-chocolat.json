@@ -225,7 +225,15 @@
           "equipmentState": "Küchenmaschine mit Kochfunktion: mittlere Stufe"
         }
       },
-      "alertText": "Die Creme ist fertig. Jetzt schichten und anrichten."
+      "alertText": "Die Creme ist fertig. Jetzt schichten und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-steifprobe",
+          "kind": "peaks",
+          "label": "Steifprobe",
+          "description": "Eischnee und Sahne schlagen steife Spitzen."
+        }
+      ]
     },
     {
       "id": "schichten",

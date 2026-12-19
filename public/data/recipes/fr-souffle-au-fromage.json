@@ -270,7 +270,15 @@
           "form": "Eischnee"
         }
       ],
-      "nextHint": "Masse sofort in die Form geben und backen."
+      "nextHint": "Masse sofort in die Form geben und backen.",
+      "tests": [
+        {
+          "id": "pruefung-steifprobe",
+          "kind": "peaks",
+          "label": "Steifprobe",
+          "description": "Eischnee schlägt beim Herausheben steife Spitzen."
+        }
+      ]
     },
     {
       "id": "backen",

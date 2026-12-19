@@ -365,7 +365,17 @@
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
         }
       },
-      "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben."
+      "alertText": "Alles ist gar. Jetzt Sauce und Beilage zugeben.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+          "targetValue": 75,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "verbinden",

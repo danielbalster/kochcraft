@@ -430,7 +430,17 @@
           "form": "Okra"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Abschmecken und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "abschmecken",

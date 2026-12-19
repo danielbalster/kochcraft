@@ -302,7 +302,15 @@
           "form": "Knoblauchzehe"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Cremig anrühren und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Cremig anrühren und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "cremig-mischen",

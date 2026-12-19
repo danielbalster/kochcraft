@@ -317,7 +317,15 @@
           "id": "broetchen"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Patties smashen und braten."
+      "alertText": "Alles erledigt. Weiter mit: Patties smashen und braten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "smash",
@@ -348,7 +356,17 @@
           "id": "kaese"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Burger schichten und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Burger schichten und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "schichten",

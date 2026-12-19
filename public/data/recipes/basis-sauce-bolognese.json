@@ -228,7 +228,17 @@
           "form": "Pfeffer"
         }
       ],
-      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen."
+      "alertText": "Die Sauce ist fertig. Jetzt die Pasta abgießen.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     }
   ]
 }

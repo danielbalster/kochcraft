@@ -530,7 +530,15 @@
           "id": "butter"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Protein in Sauce garen."
+      "alertText": "Alles erledigt. Weiter mit: Protein in Sauce garen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "fertigstellen",

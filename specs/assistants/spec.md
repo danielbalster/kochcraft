@@ -65,7 +65,7 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
 
 ### Tasks, ingredients and timeline
 
-- Assigned preparation tasks and cooking steps, including preparation subtasks, appear in planned order with title, German instruction, duration, ingredient amounts scaled to the selected portions with prep form, and required equipment.
+- Assigned preparation tasks and cooking steps, including preparation subtasks, appear in planned order with title, German instruction, tests carried from the source step or task, duration, ingredient amounts scaled to the selected portions with prep form, and required equipment.
 - The role view includes a timeline showing the role's tasks across the recipe phases, when each task should be finished and when a delivery is due to another role.
 - Task start offsets and handoff deadlines follow the shared scheduler, including delegated subtasks assigned in the recipe time plan.
 - Every task has a check-off control; checked tasks are saved and visibly marked.

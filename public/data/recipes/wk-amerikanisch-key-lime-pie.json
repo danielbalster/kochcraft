@@ -315,7 +315,15 @@
           "form": "Limette"
         }
       ],
-      "alertText": "Fertig! Guten Appetit."
+      "alertText": "Fertig! Guten Appetit.",
+      "tests": [
+        {
+          "id": "pruefung-steifprobe",
+          "kind": "peaks",
+          "label": "Steifprobe",
+          "description": "Die Sahne schlägt steife Spitzen."
+        }
+      ]
     }
   ]
 }

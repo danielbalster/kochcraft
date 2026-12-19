@@ -391,7 +391,15 @@
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
         }
       },
-      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und knusprig."
+        }
+      ]
     },
     {
       "id": "servieren",

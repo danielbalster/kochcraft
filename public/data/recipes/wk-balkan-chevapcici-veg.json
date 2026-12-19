@@ -278,7 +278,15 @@
           "equipmentState": "Plancha: mittlere bis hohe Hitze"
         }
       },
-      "alertText": "Vegetarische Ćevapčići sind goldbraun."
+      "alertText": "Vegetarische Ćevapčići sind goldbraun.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

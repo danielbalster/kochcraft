@@ -205,7 +205,15 @@
           "form": "fast gestockt"
         }
       ],
-      "alertText": "Omelett ist fast gestockt. Jetzt zusammenklappen."
+      "alertText": "Omelett ist fast gestockt. Jetzt zusammenklappen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "omelett-falten",

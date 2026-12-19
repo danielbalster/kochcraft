@@ -377,6 +377,14 @@
           "id": "zitrone",
           "form": "Saft, optional"
         }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Konsistenz ist sämig und nicht zu flüssig."
+        }
       ]
     },
     {

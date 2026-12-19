@@ -265,6 +265,14 @@
           "id": "zwiebel",
           "form": "goldbraun"
         }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
       ]
     },
     {
@@ -304,7 +312,17 @@
           "form": "geschmort"
         }
       ],
-      "alertText": "Fleisch ist weich. Jetzt die Kartoffeln ergänzen."
+      "alertText": "Fleisch ist weich. Jetzt die Kartoffeln ergänzen.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "kartoffeln-garen",

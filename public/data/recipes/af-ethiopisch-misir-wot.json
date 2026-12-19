@@ -281,7 +281,15 @@
           "form": "Rote Zwiebeln"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Aromen und Berbere anrösten."
+      "alertText": "Alles erledigt. Weiter mit: Aromen und Berbere anrösten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "berbere-anroesten",

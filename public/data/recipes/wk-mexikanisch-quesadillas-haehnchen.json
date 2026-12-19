@@ -377,7 +377,17 @@
           "id": "pfeffer"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Quesadillas belegen."
+      "alertText": "Alles erledigt. Weiter mit: Quesadillas belegen.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+          "targetValue": 75,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "belegen",
@@ -419,7 +429,15 @@
         "schoepfer"
       ],
       "equipmentState": "Mittlere Hitze, ohne Fett",
-      "alertText": "Alles erledigt. Weiter mit: Schneiden und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Schneiden und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

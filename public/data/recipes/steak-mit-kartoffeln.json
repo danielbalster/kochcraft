@@ -379,7 +379,17 @@
           "form": "gewendet"
         }
       ],
-      "alertText": "Hitze aus, Pfanne beiseite. Das Steak ruht jetzt."
+      "alertText": "Hitze aus, Pfanne beiseite. Das Steak ruht jetzt.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "steak-ruhen",

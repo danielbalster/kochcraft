@@ -216,7 +216,15 @@
           "id": "salz"
         }
       ],
-      "alertText": "Teig ist gequollen. Jetzt die Pfanne erhitzen."
+      "alertText": "Teig ist gequollen. Jetzt die Pfanne erhitzen.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Teig ist glatt und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "pfannkuchen-backen",
@@ -234,7 +242,15 @@
           "id": "butter"
         }
       ],
-      "alertText": "Pfannkuchen sind goldbraun. Warm halten."
+      "alertText": "Pfannkuchen sind goldbraun. Warm halten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

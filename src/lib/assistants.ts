@@ -14,6 +14,7 @@ import type {
   PreparationTask,
   ProcessingItem,
   Recipe,
+  StepTest,
 } from './types';
 
 export const MIN_ASSISTANTS = 1;
@@ -51,6 +52,7 @@ export interface PreparationSubtask {
   processings?: string[];
   ingredientIds: string[];
   equipmentIds: string[];
+  tests?: StepTest[];
 }
 
 const COOKING_VERBS = [
@@ -351,6 +353,9 @@ export function splitPreparationTask(
         processings: subtask.processings ? [...subtask.processings] : undefined,
         ingredientIds: subtask.ingredientIds ?? task.ingredientIds ?? [],
         equipmentIds: subtask.equipmentIds ?? task.equipmentIds ?? [],
+        tests:
+          subtask.tests ??
+          (task.subtasks!.length === 1 && task.tests ? task.tests.map((test) => ({ ...test })) : undefined),
       };
     });
   }
@@ -362,6 +367,7 @@ export function splitPreparationTask(
       durationMinutes: task.durationMinutes,
       ingredientIds: [...(task.ingredientIds ?? [])],
       equipmentIds: [...(task.equipmentIds ?? [])],
+      tests: task.tests ? task.tests.map((test) => ({ ...test })) : undefined,
     },
   ];
   if (!duration || duration < 4 || duration > 90) return single;
@@ -575,6 +581,7 @@ function buildTasks(
         ingredientIds: subtask.ingredientIds,
         processingIds: subtask.processings,
         equipmentIds: subtask.equipmentIds,
+        tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
       });
       continue;
     }
@@ -594,6 +601,7 @@ function buildTasks(
         ingredientIds: subtask.ingredientIds,
         processingIds: subtask.processings,
         equipmentIds: subtask.equipmentIds,
+        tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
       });
     });
   }
@@ -638,6 +646,7 @@ function buildTasks(
       alertText: step.alertText,
       nextHint: step.nextHint,
       concurrent: step.concurrent,
+      tests: resolved.tests ? resolved.tests.map((test) => ({ ...test })) : undefined,
     });
   }
 

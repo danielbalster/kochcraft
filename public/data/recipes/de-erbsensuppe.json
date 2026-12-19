@@ -416,7 +416,15 @@
           "equipmentState": "Küchenmaschine mit Kochfunktion: hohe Stufe"
         }
       },
-      "alertText": "Die Suppe ist cremig. Jetzt abschmecken und anrichten."
+      "alertText": "Die Suppe ist cremig. Jetzt abschmecken und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Konsistenz ist gewünscht und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "servieren",

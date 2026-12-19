@@ -169,7 +169,17 @@
           "form": "Lauwarmes Wasser"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Teig formen."
+      "alertText": "Alles erledigt. Weiter mit: Teig formen.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "teig-formen",

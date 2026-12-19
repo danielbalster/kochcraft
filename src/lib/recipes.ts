@@ -334,6 +334,7 @@ export function resolveStep(step: CookingStep, equipmentIds: string[]): Resolved
         instruction: variant.instruction,
         durationMinutes: variant.durationMinutes ?? step.durationMinutes,
         equipmentState: variant.equipmentState ?? step.equipmentState,
+        tests: variant.tests ?? step.tests,
         variantEquipmentId: variantKey,
       };
     }

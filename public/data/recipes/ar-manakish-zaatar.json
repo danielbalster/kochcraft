@@ -141,6 +141,16 @@
       ],
       "equipmentIds": [
         "schuessel"
+      ],
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
       ]
     }
   ],
@@ -166,7 +176,15 @@
           "form": "Sesamsamen"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Warm servieren."
+      "alertText": "Alles erledigt. Weiter mit: Warm servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "warm-servieren",

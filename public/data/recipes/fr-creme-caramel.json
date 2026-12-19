@@ -194,7 +194,15 @@
           "form": "Karamell"
         }
       ],
-      "alertText": "Karamell ist fertig. Vorsichtig weiterarbeiten, er ist sehr heiß."
+      "alertText": "Karamell ist fertig. Vorsichtig weiterarbeiten, er ist sehr heiß.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "eimasse-ruehren",

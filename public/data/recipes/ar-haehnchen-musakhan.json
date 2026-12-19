@@ -310,7 +310,23 @@
           "form": "Hähnchenschenkel"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Zwiebeln mit Sumach schmoren."
+      "alertText": "Alles erledigt. Weiter mit: Zwiebeln mit Sumach schmoren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+          "targetValue": 75,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "zwiebeln-schmoren",
@@ -343,7 +359,15 @@
           "form": "Salz"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Fladenbrot belegen und backen."
+      "alertText": "Alles erledigt. Weiter mit: Fladenbrot belegen und backen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "musakhan-backen",

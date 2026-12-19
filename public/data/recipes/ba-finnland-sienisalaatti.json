@@ -261,7 +261,15 @@
           "id": "pfeffer"
         }
       ],
-      "alertText": "Die Pilze sind gebraten und abgekühlt. Jetzt die Sauce anrühren."
+      "alertText": "Die Pilze sind gebraten und abgekühlt. Jetzt die Sauce anrühren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "dressing-anruehren",

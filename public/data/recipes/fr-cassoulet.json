@@ -375,7 +375,17 @@
           "form": "zart geschmort"
         }
       ],
-      "alertText": "Cassoulet ist kräftig geschmort. Jetzt im Ofen vollenden."
+      "alertText": "Cassoulet ist kräftig geschmort. Jetzt im Ofen vollenden.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+          "targetValue": 75,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "im-ofen-vollenden",
@@ -388,7 +398,15 @@
         "backblech"
       ],
       "equipmentState": "180 °C Ober-/Unterhitze",
-      "alertText": "Cassoulet ist goldbraun. Kurz ruhen lassen."
+      "alertText": "Cassoulet ist goldbraun. Kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

@@ -362,7 +362,15 @@
         "backblech"
       ],
       "equipmentState": "190 °C Ober-/Unterhitze",
-      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Sauce ist sämig und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "fertigstellen",

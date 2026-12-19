@@ -274,7 +274,17 @@
       "equipmentIds": [
         "schuessel"
       ],
-      "alertText": "Der Teig ist aufgegangen. Jetzt das Fett erhitzen."
+      "alertText": "Der Teig ist aufgegangen. Jetzt das Fett erhitzen.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "struwen-ausbacken",
@@ -295,7 +305,15 @@
           "form": "Ausbackfett"
         }
       ],
-      "alertText": "Struwen sind goldbraun. Auf Küchenpapier abtropfen lassen."
+      "alertText": "Struwen sind goldbraun. Auf Küchenpapier abtropfen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "bestreuen",

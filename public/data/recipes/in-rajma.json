@@ -358,7 +358,15 @@
           "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
         }
       },
-      "alertText": "Die Gewürze sind geröstet. Jetzt die Hauptzutat zugeben."
+      "alertText": "Die Gewürze sind geröstet. Jetzt die Hauptzutat zugeben.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "anbraten",
@@ -419,7 +427,15 @@
           "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam"
         }
       },
-      "alertText": "Alles ist gar. Jetzt abschmecken."
+      "alertText": "Alles ist gar. Jetzt abschmecken.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Sauce ist sämig und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "servieren",

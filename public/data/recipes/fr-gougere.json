@@ -241,7 +241,15 @@
         "backblech"
       ],
       "equipmentState": "200 °C Ober-/Unterhitze",
-      "alertText": "Gougères sind goldbraun. Kurz abkühlen lassen."
+      "alertText": "Gougères sind goldbraun. Kurz abkühlen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

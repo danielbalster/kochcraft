@@ -227,7 +227,17 @@
           "form": "Hähnchenbrustfilet"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Joghurt-Knoblauch-Sauce anrühren."
+      "alertText": "Alles erledigt. Weiter mit: Joghurt-Knoblauch-Sauce anrühren.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+          "targetValue": 75,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "sauce-anruehren",

@@ -344,7 +344,15 @@
           "form": "Öl"
         }
       ],
-      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben."
+      "alertText": "Die Aromen duften. Jetzt die Hauptzutat zugeben.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "braten",

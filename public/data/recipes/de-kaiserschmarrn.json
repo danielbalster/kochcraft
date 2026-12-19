@@ -278,7 +278,21 @@
           "form": "Zitrone"
         }
       ],
-      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
+      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen.",
+      "tests": [
+        {
+          "id": "pruefung-steifprobe",
+          "kind": "peaks",
+          "label": "Steifprobe",
+          "description": "Eischnee schlägt beim Herausheben steife Spitzen."
+        },
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Teig ist glatt und nicht zu flüssig."
+        }
+      ]
     },
     {
       "id": "pfanne-erhitzen",
@@ -347,7 +361,15 @@
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
         }
       },
-      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten."
+      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "servieren",

@@ -302,7 +302,15 @@
           "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam"
         }
       },
-      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen."
+      "alertText": "Alles ist angedünstet. Jetzt die Flüssigkeit angießen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "aufgiessen",
@@ -378,7 +386,15 @@
           "form": "Geriebener Käse"
         }
       ],
-      "alertText": "Fertig! Suppe heiß servieren."
+      "alertText": "Fertig! Suppe heiß servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     }
   ]
 }

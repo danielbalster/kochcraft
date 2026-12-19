@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackLink } from './AppShell';
+import { StepTestChecklist } from './StepTestChecklist';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from './Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
@@ -614,6 +615,7 @@ export function MenuRoleView({
                       </span>
                       <h3>{task.title}</h3>
                       <p>{task.instruction}</p>
+                      <StepTestChecklist tests={task.tests} />
                       {task.comment ? (
                         <div className="assistant-task-comment">
                           <strong>Notiz:</strong> {task.comment}

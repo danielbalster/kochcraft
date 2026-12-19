@@ -292,7 +292,15 @@
           "id": "majoran"
         }
       ],
-      "alertText": "Die Zwiebeln sind goldbraun. Jetzt alles in die Form geben."
+      "alertText": "Die Zwiebeln sind goldbraun. Jetzt alles in die Form geben.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "schichten",

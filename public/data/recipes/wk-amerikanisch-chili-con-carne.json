@@ -333,7 +333,17 @@
           "form": "Sauce"
         }
       ],
-      "alertText": "Chili ist kräftig geschmort. Mit Salz und Pfeffer abschmecken."
+      "alertText": "Chili ist kräftig geschmort. Mit Salz und Pfeffer abschmecken.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 70 °C erreicht.",
+          "targetValue": 70,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "abschmecken",

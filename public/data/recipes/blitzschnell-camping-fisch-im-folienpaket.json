@@ -219,7 +219,17 @@
         "minutes": 15,
         "alertText": "Folienpakete öffnen und prüfen, ob Kartoffeln und Fisch gar sind."
       },
-      "alertText": "Fisch und Kartoffeln sind gar. Folie vorsichtig öffnen."
+      "alertText": "Fisch und Kartoffeln sind gar. Folie vorsichtig öffnen.",
+      "tests": [
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
     },
     {
       "id": "servieren",

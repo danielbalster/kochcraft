@@ -237,7 +237,17 @@
           "form": "Eier"
         }
       ],
-      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen."
+      "alertText": "Alles ist vorbereitet. Jetzt die Form füllen.",
+      "tests": [
+        {
+          "id": "pruefung-volumenprobe",
+          "kind": "volume",
+          "label": "Volumenprobe",
+          "description": "Der Teig hat sich im Volumen verdoppelt.",
+          "targetValue": 2,
+          "unit": "×"
+        }
+      ]
     },
     {
       "id": "zusammenstellen",
@@ -286,7 +296,15 @@
         "backblech"
       ],
       "equipmentState": "200 °C Ober-/Unterhitze",
-      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen."
+      "alertText": "Fertig gebacken. Aus dem Ofen nehmen und kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun."
+        }
+      ]
     },
     {
       "id": "fertigstellen",
