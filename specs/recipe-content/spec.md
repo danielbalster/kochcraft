@@ -50,6 +50,12 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - Existing compiler recipes gain options and presets that match the expanded content, including cuisine-specific sauces, toppings, fillings and sides.
 - Compiler options inherit replacement alternatives for fish and meat ingredients.
 
+### Egg basics
+
+- The German classics provide Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei as standalone basic recipes.
+- The Asian cuisine provides Tamagoyaki (Tamago) as a Japanese rolled omelette side dish.
+- Each egg recipe includes German step instructions, timing, equipment, dietary flags and an incrementally generated pixel-art preview.
+
 ## Success Criteria
 
 - Every requested cuisine category shows at least 20 recipes in the catalog filter; `Weltklassiker` shows 10 recipes.

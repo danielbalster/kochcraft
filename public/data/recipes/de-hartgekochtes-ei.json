@@ -1,0 +1,186 @@
+{
+  "id": "de-hartgekochtes-ei",
+  "title": "Hartgekochtes Ei",
+  "description": "Hartgekochtes Ei mit schnittfestem Eigelb: Eier kommen in kochendes Wasser und garen etwa 9–10 Minuten.",
+  "images": [
+    "media/recipes/de-hartgekochtes-ei.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Frühstück",
+    "Eier",
+    "Schnell"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 2,
+  "ingredients": [
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "note": "Größe M, Zimmertemperatur",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise",
+      "note": "zum Servieren",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise",
+      "note": "zum Servieren",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Wasser aufsetzen",
+      "startMinute": 0,
+      "durationMinutes": 3
+    },
+    {
+      "id": "kochen",
+      "name": "Eier kochen",
+      "startMinute": 3,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 13,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "eier-bereitstellen",
+      "title": "Eier bereitstellen",
+      "description": "Eier rechtzeitig aus dem Kühlschrank nehmen und einen Topf mit ausreichend Wasser füllen.",
+      "durationMinutes": 1,
+      "ingredientIds": [
+        "eier"
+      ],
+      "equipmentIds": [
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "wasser-aufkochen",
+      "phaseId": "vorbereiten",
+      "title": "Wasser zum Kochen bringen",
+      "instruction": "Einen Topf mit so viel Wasser füllen, dass die Eier später vollständig bedeckt sind, und bei starker Hitze zum sprudelnden Kochen bringen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "starke Hitze",
+      "alertText": "Wasser kocht. Jetzt die Eier hineingeben."
+    },
+    {
+      "id": "eier-einlegen",
+      "phaseId": "kochen",
+      "title": "Eier ins kochende Wasser geben",
+      "instruction": "Eier vorsichtig mit einem Kochlöffel oder Schaumlöffel ins sprudelnd kochende Wasser gleiten lassen, damit sie nicht zerbrechen.",
+      "durationMinutes": 1,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "sprudelnd kochend",
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "im kochenden Wasser"
+        }
+      ],
+      "nextHint": "Die Kochzeit beginnt jetzt."
+    },
+    {
+      "id": "hart-kochen",
+      "phaseId": "kochen",
+      "title": "Hart kochen",
+      "instruction": "Bei mittlerer Hitze 9–10 Minuten kochen: 9 Minuten für ein wachsweiches, 10 Minuten für ein vollständig hartes Eigelb.",
+      "durationMinutes": 10,
+      "backgroundTimer": {
+        "label": "Hartgekochtes Ei",
+        "minutes": 10,
+        "alertText": "Zeit um! Eier sofort kalt abschrecken."
+      },
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "leicht köchelnd",
+      "alertText": "Eier sind hart gekocht. Sofort abschrecken."
+    },
+    {
+      "id": "abschrecken-servieren",
+      "phaseId": "fertig",
+      "title": "Abschrecken, pellen und servieren",
+      "instruction": "Eier unter kaltem Wasser abschrecken, bis sie handwarm sind. Schale vorsichtig aufschlagen und vollständig abpellen. Nach Belieben mit Salz und Pfeffer würzen und servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "topf",
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Belieben"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Belieben"
+        }
+      ],
+      "alertText": "Fertig! Hartgekochte Eier sind servierbereit."
+    }
+  ]
+}

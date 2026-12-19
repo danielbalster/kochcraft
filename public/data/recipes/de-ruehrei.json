@@ -1,0 +1,270 @@
+{
+  "id": "de-ruehrei",
+  "title": "Rührei",
+  "description": "Cremiges Rührei aus der Pfanne: langsam bei mittlerer Hitze gerührt, mit Butter verfeinert und mit frischem Schnittlauch bestreut.",
+  "images": [
+    "media/recipes/de-ruehrei.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Eier",
+    "Schnell"
+  ],
+  "totalMinutes": 12,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 2,
+  "ingredients": [
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 5,
+      "unit": "Stk.",
+      "note": "Größe M",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)",
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "note": "optional für extra Cremigkeit",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "catalogId": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "note": "frisch gemahlen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 4
+    },
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 4,
+      "durationMinutes": 5
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 9,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Schnittlauch bereitlegen, Eier und Butter aus dem Kühlschrank nehmen.",
+      "durationMinutes": 1,
+      "ingredientIds": [
+        "eier",
+        "butter",
+        "schnittlauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "schnittlauch-hacken",
+      "phaseId": "vorbereiten",
+      "title": "Schnittlauch schneiden",
+      "instruction": "Schnittlauch waschen, trocken schütteln und in feine Röllchen schneiden.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schnittlauch",
+          "form": "in feine Röllchen geschnitten"
+        }
+      ]
+    },
+    {
+      "id": "eier-verquirlen",
+      "phaseId": "vorbereiten",
+      "title": "Eier verquirlen",
+      "instruction": "Eier in einer Schüssel mit Salz und Pfeffer verquirlen. Nach Belieben 2 EL Milch unterrühren, für ein besonders cremiges Ergebnis.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "verquirlt"
+        },
+        {
+          "id": "milch",
+          "form": "optional"
+        },
+        {
+          "id": "salz",
+          "form": "etwas"
+        },
+        {
+          "id": "pfeffer",
+          "form": "etwas"
+        }
+      ]
+    },
+    {
+      "id": "butter-schmelzen",
+      "phaseId": "garen",
+      "title": "Butter schmelzen",
+      "instruction": "Butter in einer beschichteten Pfanne bei mittlerer Hitze schmelzen, bis sie schäumt, aber nicht bräunt.",
+      "durationMinutes": 1,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "geschmolzen"
+        }
+      ]
+    },
+    {
+      "id": "eimasse-eingiessen",
+      "phaseId": "garen",
+      "title": "Eimasse eingießen und stocken lassen",
+      "instruction": "Eimasse in die Pfanne geben und 30 Sekunden warten. Dann bei mittlerer bis niedriger Hitze mit einem Pfannenwender langsam vom Rand zur Mitte schieben, bis die Eier cremig stocken und noch leicht glänzen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere bis niedrige Hitze",
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "cremig gestockt"
+        }
+      ],
+      "alertText": "Rührei ist cremig gestockt. Jetzt sofort vom Herd nehmen."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Rührei sofort auf Teller geben, mit Schnittlauch bestreuen, nach Bedarf nachsalzen und heiß servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "schnittlauch",
+          "form": "als Garnitur"
+        },
+        {
+          "id": "salz",
+          "form": "nach Bedarf"
+        }
+      ],
+      "alertText": "Fertig! Rührei heiß servieren."
+    }
+  ]
+}

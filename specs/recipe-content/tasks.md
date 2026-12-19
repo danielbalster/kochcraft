@@ -48,3 +48,6 @@
 - [x] Add typical Balkan recipes to the world classics and add Sanddorn, Preiselbeeren and Rentierfleisch to the ingredient database.
 - [x] Generate pixel-art previews incrementally for the new recipes with the pixel-previews script and advance the editor seed version.
 - [x] Verify tests, type check and build after the Sill, Sanddorn, Balkan and Rentier additions.
+- [x] Add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei as German classics and Tamagoyaki (Tamago) as an Asian side dish.
+- [x] Generate pixel-art previews incrementally for the new egg recipes with the pixel-previews script.
+- [x] Verify tests, type check and build after the egg recipe additions.

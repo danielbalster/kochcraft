@@ -1,0 +1,186 @@
+{
+  "id": "de-weichgekochtes-ei",
+  "title": "Weichgekochtes Ei",
+  "description": "Weichgekochtes Ei mit flüssigem Eigelb: Eier kommen in kochendes Wasser und garen etwa 5–6 Minuten.",
+  "images": [
+    "media/recipes/de-weichgekochtes-ei.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Frühstück",
+    "Eier",
+    "Schnell"
+  ],
+  "totalMinutes": 12,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 2,
+  "ingredients": [
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "note": "Größe M, Zimmertemperatur",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise",
+      "note": "zum Servieren",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise",
+      "note": "zum Servieren",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Wasser aufsetzen",
+      "startMinute": 0,
+      "durationMinutes": 3
+    },
+    {
+      "id": "kochen",
+      "name": "Eier kochen",
+      "startMinute": 3,
+      "durationMinutes": 7
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 10,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "eier-bereitstellen",
+      "title": "Eier bereitstellen",
+      "description": "Eier rechtzeitig aus dem Kühlschrank nehmen und einen Topf mit ausreichend Wasser füllen.",
+      "durationMinutes": 1,
+      "ingredientIds": [
+        "eier"
+      ],
+      "equipmentIds": [
+        "topf"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "wasser-aufkochen",
+      "phaseId": "vorbereiten",
+      "title": "Wasser zum Kochen bringen",
+      "instruction": "Einen Topf mit so viel Wasser füllen, dass die Eier später vollständig bedeckt sind, und bei starker Hitze zum sprudelnden Kochen bringen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "starke Hitze",
+      "alertText": "Wasser kocht. Jetzt die Eier hineingeben."
+    },
+    {
+      "id": "eier-einlegen",
+      "phaseId": "kochen",
+      "title": "Eier ins kochende Wasser geben",
+      "instruction": "Eier vorsichtig mit einem Kochlöffel oder Schaumlöffel ins sprudelnd kochende Wasser gleiten lassen, damit sie nicht zerbrechen.",
+      "durationMinutes": 1,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schoepfer"
+      ],
+      "equipmentState": "sprudelnd kochend",
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "im kochenden Wasser"
+        }
+      ],
+      "nextHint": "Die Kochzeit beginnt jetzt."
+    },
+    {
+      "id": "weich-kochen",
+      "phaseId": "kochen",
+      "title": "Weich kochen",
+      "instruction": "Bei mittlerer Hitze genau 5–6 Minuten kochen: 5 Minuten für ein sehr weiches, flüssiges Eigelb, 6 Minuten für ein cremig-weiches.",
+      "durationMinutes": 6,
+      "backgroundTimer": {
+        "label": "Weichgekochtes Ei",
+        "minutes": 6,
+        "alertText": "Zeit um! Eier sofort kalt abschrecken."
+      },
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "leicht köchelnd",
+      "alertText": "Eier sind weich gekocht. Sofort abschrecken."
+    },
+    {
+      "id": "abschrecken-servieren",
+      "phaseId": "fertig",
+      "title": "Abschrecken, öffnen und servieren",
+      "instruction": "Eier kurz unter kaltem Wasser abschrecken, vorsichtig aufschlagen und in Eierbecher geben. Nach Belieben mit Salz und Pfeffer würzen und sofort servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "topf",
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Belieben"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Belieben"
+        }
+      ],
+      "alertText": "Fertig! Weichgekochtes Ei heiß servieren."
+    }
+  ]
+}

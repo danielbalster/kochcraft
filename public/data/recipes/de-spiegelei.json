@@ -1,0 +1,202 @@
+{
+  "id": "de-spiegelei",
+  "title": "Spiegelei",
+  "description": "Klassisches Spiegelei aus der Pfanne: Eiweiß gestockt und am Rand leicht knusprig, Eigelb weich und flüssig – in wenigen Minuten fertig.",
+  "images": [
+    "media/recipes/de-spiegelei.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Eier",
+    "Schnell"
+  ],
+  "totalMinutes": 10,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 2,
+  "ingredients": [
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "note": "Größe M, frisch",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter oder Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Öl (vegan)",
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise",
+      "note": "frisch gemahlen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 2
+    },
+    {
+      "id": "braten",
+      "name": "Braten",
+      "startMinute": 2,
+      "durationMinutes": 5
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 7,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Eier aus dem Kühlschrank nehmen, Pfanne und Pfannenwender bereitlegen.",
+      "durationMinutes": 1,
+      "ingredientIds": [
+        "eier",
+        "butter",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "pfanne"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "vorbereiten",
+      "title": "Pfanne erhitzen",
+      "instruction": "Butter oder Öl in einer beschichteten Pfanne bei mittlerer Hitze schmelzen und gleichmäßig verteilen.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "geschmolzen"
+        }
+      ],
+      "nextHint": "Die Pfanne ist heiß. Jetzt die Eier einlassen."
+    },
+    {
+      "id": "eier-einlassen",
+      "phaseId": "braten",
+      "title": "Eier einlassen",
+      "instruction": "Eier vorsichtig nacheinander aufschlagen, ohne die Dotter zu verletzen, und in die Pfanne gleiten lassen. Eiweiß mit Salz und nach Belieben mit Pfeffer würzen.",
+      "durationMinutes": 1,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "aufgeschlagen in der Pfanne"
+        },
+        {
+          "id": "salz",
+          "form": "etwas"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Belieben"
+        }
+      ]
+    },
+    {
+      "id": "spiegeleier-braten",
+      "phaseId": "braten",
+      "title": "Spiegeleier braten",
+      "instruction": "Bei mittlerer Hitze 3–4 Minuten braten, bis das Eiweiß vollständig gestockt und der Rand leicht knusprig ist. Das Eigelb bleibt weich und flüssig.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "alertText": "Eiweiß ist gestockt – Spiegeleier sind fertig."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Spiegeleier vorsichtig mit einem Pfannenwender auf Teller heben, nach Bedarf nachsalzen und sofort servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Bedarf"
+        }
+      ],
+      "alertText": "Fertig! Spiegeleier heiß servieren."
+    }
+  ]
+}

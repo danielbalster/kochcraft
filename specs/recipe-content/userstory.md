@@ -115,3 +115,13 @@ Acceptance criteria:
 - Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma are available as Balkan recipes.
 - Sanddorn, Preiselbeeren and Rentierfleisch are available in the ingredient database.
 - Every new recipe has a generated pixel-art preview image.
+
+## US-13: Cook basic egg dishes and Tamagoyaki
+
+As a home cook, I want basic egg recipes for fried, scrambled, omelette, boiled and Japanese rolled eggs so that I can prepare everyday egg dishes with clear timing and instructions.
+
+Acceptance criteria:
+- Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei are available in the German classics.
+- Tamagoyaki (Tamago) is available in the Asian cuisine as a side dish.
+- Boiled eggs specify cooking times for soft and hard yolks and provide a timer.
+- Every new recipe has a generated pixel-art preview image.

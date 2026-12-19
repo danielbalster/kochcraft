@@ -5,6 +5,7 @@ Approval: pending user approval
 
 ## Current State
 
+- The German classics add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei, and the Asian cuisine adds Tamagoyaki (Tamago), each with incrementally generated pixel-art preview images.
 - The German classics add Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen and Sanddorn-Hähnchen mit Kartoffelstampf.
 - The Baltic and Nordic cuisine adds Inlagd sill, Senapssill, Poronkäristys, Bidos, Pressgurka, Dillpotatis, Rödbetssallad, Sienisalaatti, Rødkål and Risgrøt.
 - The world classics add Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma with the `Balkan` tag.

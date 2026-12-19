@@ -111,3 +111,11 @@ Status: Accepted
 Decision: Add Sanddorn dishes to the German classics, sill (Inlagd sill, Senapssill) and Rentier dishes (Poronkäristys, Bidos) with vegetarian Nordic companions to the Baltic and Nordic cuisine, and typical Balkan dishes to the world classics. Add Sanddorn, Preiselbeeren and Rentierfleisch to the ingredient seed database and advance the editor seed version.
 
 Consequences: The catalog covers the requested themes while preserving the vegetarian and fish or meat balance in every regional category; every new recipe has an incrementally generated pixel-art preview.
+
+## D-015: Egg basics as German classics and Asian side dish
+
+Status: Accepted
+
+Decision: Add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei as German classics and Tamagoyaki (Tamago) as an Asian side dish, each with German instructions, dietary flags, equipment, phases, preparation, timed steps and an incrementally generated pixel-art preview. Keep existing Omelette aux fines herbes, Kartoffelomelett, Shakshuka and Tortilla de patatas unchanged.
+
+Consequences: The catalog covers the basic egg repertoire from fried and scrambled eggs to rolled tamago and boiled egg degrees without duplicating existing dishes; the German and Asian categories retain their vegetarian and fish or meat balance.

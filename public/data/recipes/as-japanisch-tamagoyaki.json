@@ -1,0 +1,275 @@
+{
+  "id": "as-japanisch-tamagoyaki",
+  "title": "Tamagoyaki (Tamago)",
+  "description": "Japanisches Rollomelett aus dünnen Eierschichten: leicht süß mit Sojasauce und Mirin, in der Pfanne zu einer kompakten Rolle geschichtet und in Stücke geschnitten.",
+  "images": [
+    "media/recipes/as-japanisch-tamagoyaki.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Beilage",
+    "Eier"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 3,
+  "ingredients": [
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "note": "Größe M",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sojasauce",
+      "catalogId": "sojasauce",
+      "name": "Sojasauce",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mirin",
+      "name": "Mirin",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Apfelsaft mit 1 Prise Salz",
+        "1 EL Reisessig mit 1 TL Zucker"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Neutrales Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 4
+    },
+    {
+      "id": "braten",
+      "name": "Schichten und rollen",
+      "startMinute": 4,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 14,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Eier, Sojasauce, Mirin und Zucker abmessen und Schüssel, Sieb sowie Pfanne bereitlegen.",
+      "durationMinutes": 1,
+      "ingredientIds": [
+        "eier",
+        "sojasauce",
+        "mirin",
+        "zucker"
+      ],
+      "equipmentIds": [
+        "schuessel",
+        "sieb",
+        "pfanne"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "eimasse-mischen",
+      "phaseId": "vorbereiten",
+      "title": "Eimasse glatt rühren",
+      "instruction": "Eier in einer Schüssel mit Sojasauce, Mirin, Zucker und einer Prise Salz verquirlen, bis der Zucker gelöst ist. Die Masse durch ein feines Sieb streichen, damit das Tamagoyaki eine besonders glatte Oberfläche bekommt.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "verquirlt"
+        },
+        {
+          "id": "sojasauce",
+          "form": "eingerührt"
+        },
+        {
+          "id": "mirin",
+          "form": "eingerührt"
+        },
+        {
+          "id": "zucker",
+          "form": "gelöst"
+        },
+        {
+          "id": "salz",
+          "form": "optional"
+        }
+      ]
+    },
+    {
+      "id": "erste-schicht",
+      "phaseId": "braten",
+      "title": "Erste Eierschicht gießen",
+      "instruction": "Öl in einer beschichteten Pfanne bei mittlerer Hitze erhitzen und überschüssiges Öl mit Küchenpapier aufnehmen. Eine dünne Schicht Eimasse eingießen und durch Schwenken gleichmäßig verteilen.",
+      "durationMinutes": 1,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "dünn eingefettet"
+        },
+        {
+          "id": "eier",
+          "form": "erste dünne Schicht"
+        }
+      ]
+    },
+    {
+      "id": "erste-schicht-rollen",
+      "phaseId": "braten",
+      "title": "Erste Schicht stocken lassen und aufrollen",
+      "instruction": "Eimasse an der Oberfläche fast stocken lassen, dann mit einem Pfannenwender von der oberen Kante her zur Mitte aufrollen. Die Eierrolle an den Pfannenrand schieben.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "alertText": "Erste Rolle fertig. Jetzt die nächste Schicht gießen."
+    },
+    {
+      "id": "weitere-schichten",
+      "phaseId": "braten",
+      "title": "Weitere Schichten gießen und rollen",
+      "instruction": "Pfanne erneut dünn einfetten, etwas Eimasse in den freien Bereich gießen und die gerollte Schicht leicht anheben, damit die Masse darunterlaufen kann. Stocken lassen, wieder aufrollen und mit der restlichen Eimasse wiederholen, bis eine kompakte Rolle entsteht.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "in weiteren Schichten"
+        },
+        {
+          "id": "oel",
+          "form": "zum Einfetten"
+        }
+      ],
+      "alertText": "Tamagoyaki ist fertig gerollt. Jetzt von der Pfanne nehmen."
+    },
+    {
+      "id": "formen-schneiden",
+      "phaseId": "fertig",
+      "title": "Formen, schneiden und servieren",
+      "instruction": "Tamagoyaki auf ein Schneidebrett legen, kurz mit der Hand oder einer Rolle leicht andrücken, in etwa 2 cm breite Stücke schneiden und warm oder kalt servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "in Stücke geschnitten"
+        }
+      ],
+      "alertText": "Fertig! Tamagoyaki in Stücke geschnitten servieren."
+    }
+  ]
+}

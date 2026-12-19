@@ -107,3 +107,11 @@
 - `public/data/editor/ingredients.json` adds `sanddorn`, `preiselbeeren` and `rentier` with full German knowledge fields and dietary flags; `public/data/editor/version.json` advances the seed version so editor databases merge the entries.
 - Fish and meat ingredients carry replacement alternatives; ingredient catalog references point to the seed database where matching entries exist.
 - All new PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.
+
+## Egg Basics
+
+- German additions: `de-spiegelei`, `de-ruehrei`, `de-omelett`, `de-weichgekochtes-ei`, `de-hartgekochtes-ei`.
+- Asian addition: `as-japanisch-tamagoyaki`.
+- Recipes reference existing seed ingredients (`eier`, `butter`, `milch`, `schnittlauch`, `salz`, `pfeffer-schwarz`, `sojasauce`, `zucker`, `olivenoel` where matching) and non-seed ingredients such as Mirin and neutral oil without a catalog id where needed.
+- Boiled egg recipes use the `topf`, `herd` and `schoepfer` equipment with an in-step background timer for the cooking time.
+- All six PNG previews are generated incrementally with `npm run pixel-previews -- --only <ids>` into `public/media/recipes/`.

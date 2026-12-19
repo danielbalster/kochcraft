@@ -1,0 +1,245 @@
+{
+  "id": "de-omelett",
+  "title": "Omelett",
+  "description": "Grundrezept für ein klassisches Omelett: goldbraun außen, noch leicht cremig innen und gefaltet auf den Teller.",
+  "images": [
+    "media/recipes/de-omelett.png"
+  ],
+  "servings": 2,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Eier",
+    "Schnell"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 3,
+  "ingredients": [
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "note": "Größe M",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Öl (vegan)",
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "note": "optional",
+      "alternatives": [
+        "Hafermilch (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 4
+    },
+    {
+      "id": "braten",
+      "name": "Omelett stocken lassen",
+      "startMinute": 4,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Fertig",
+      "startMinute": 12,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Eier, Butter und Gewürze zusammenstellen und eine Schüssel bereitlegen.",
+      "durationMinutes": 1,
+      "ingredientIds": [
+        "eier",
+        "butter",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "eier-verquirlen",
+      "phaseId": "vorbereiten",
+      "title": "Eier verquirlen",
+      "instruction": "Eier in einer Schüssel mit Salz und Pfeffer mit einer Gabel verquirlen. Optional 2 EL Milch unterrühren. Nicht zu schaumig schlagen, damit das Omelett zart bleibt.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "verquirlt"
+        },
+        {
+          "id": "milch",
+          "form": "optional"
+        },
+        {
+          "id": "salz",
+          "form": "etwas"
+        },
+        {
+          "id": "pfeffer",
+          "form": "etwas"
+        }
+      ]
+    },
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "braten",
+      "title": "Pfanne erhitzen",
+      "instruction": "Butter in einer beschichteten Pfanne bei mittlerer Hitze schmelzen und die Pfanne gleichmäßig ausschwenken.",
+      "durationMinutes": 1,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "geschmolzen"
+        }
+      ]
+    },
+    {
+      "id": "omelett-stocken",
+      "phaseId": "braten",
+      "title": "Omelett stocken lassen",
+      "instruction": "Eimasse in die Pfanne geben, 30 Sekunden mit einem Pfannenwender rühren und dann 3–4 Minuten ruhen lassen, bis die Oberfläche fast fest ist und der Rand goldbraun wird.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "eier",
+          "form": "fast gestockt"
+        }
+      ],
+      "alertText": "Omelett ist fast gestockt. Jetzt zusammenklappen."
+    },
+    {
+      "id": "omelett-falten",
+      "phaseId": "braten",
+      "title": "Omelett falten",
+      "instruction": "Omelett vorsichtig halbieren und mit dem Pfannenwender zusammenklappen. Kurz 1 Minute weiterbraten, damit es innen ganz stockt.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "mittlere Hitze",
+      "alertText": "Omelett ist fertig gefaltet."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Omelett auf einen Teller gleiten lassen, nach Bedarf mit Salz und Pfeffer abschmecken und sofort servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Bedarf"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Bedarf"
+        }
+      ],
+      "alertText": "Fertig! Omelett heiß servieren."
+    }
+  ]
+}

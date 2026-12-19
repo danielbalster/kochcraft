@@ -436,6 +436,12 @@
     "wk-balkan-punjena-paprika.json",
     "wk-balkan-djuvec.json",
     "wk-balkan-pljeskavica.json",
-    "wk-balkan-sarma.json"
+    "wk-balkan-sarma.json",
+    "de-spiegelei.json",
+    "de-ruehrei.json",
+    "de-omelett.json",
+    "de-weichgekochtes-ei.json",
+    "de-hartgekochtes-ei.json",
+    "as-japanisch-tamagoyaki.json"
   ]
 }
