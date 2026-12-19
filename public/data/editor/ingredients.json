@@ -12,7 +12,10 @@
     "nutrition": "Reich an Kohlenhydraten und pflanzlichem Eiweiß.",
     "allergies": "Glutenhaltiges Getreide.",
     "background": "Seit der Jungsteinzeit ein Grundnahrungsmittel in Mitteleuropa.",
-    "tags": ["Backen", "Grundzutat"]
+    "tags": [
+      "Backen",
+      "Grundzutat"
+    ]
   },
   {
     "id": "zucker",
@@ -27,7 +30,10 @@
     "nutrition": "Reine Kohlenhydrate ohne Mikronährstoffe.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Wurde in Europa nach dem Mittelalter zum gezielten Süßen verbreitet.",
-    "tags": ["Backen", "Süßen"]
+    "tags": [
+      "Backen",
+      "Süßen"
+    ]
   },
   {
     "id": "salz",
@@ -42,7 +48,10 @@
     "nutrition": "Liefert Natrium und wird für den Elektrolythaushalt benötigt.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Wurde seit der Antike für Haltbarmachung und Geschmack geschätzt.",
-    "tags": ["Grundzutat", "Würzen"]
+    "tags": [
+      "Grundzutat",
+      "Würzen"
+    ]
   },
   {
     "id": "pfeffer",
@@ -57,7 +66,10 @@
     "nutrition": "Pfefferin regt die Verdauung an; als Gewürz mengenmäßig gering.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Galt im Mittelalter als wertvolles Handelsgewürz.",
-    "tags": ["Gewürz", "Grundzutat"]
+    "tags": [
+      "Gewürz",
+      "Grundzutat"
+    ]
   },
   {
     "id": "olivenoel",
@@ -72,7 +84,10 @@
     "nutrition": "Reich an einfach ungesättigten Fettsäuren.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Seit Jahrtausenden Grundlage der mediterranen Ernährung.",
-    "tags": ["Fett", "Mediterran"]
+    "tags": [
+      "Fett",
+      "Mediterran"
+    ]
   },
   {
     "id": "butter",
@@ -87,7 +102,10 @@
     "nutrition": "Enthält Milchfett und fettlösliche Vitamine.",
     "allergies": "Milch und Milchprodukte (Laktose).",
     "background": "Wird durch Schlagen von Rahm bereits seit der Antike hergestellt.",
-    "tags": ["Milchprodukt", "Backen"]
+    "tags": [
+      "Milchprodukt",
+      "Backen"
+    ]
   },
   {
     "id": "eier",
@@ -102,7 +120,10 @@
     "nutrition": "Eiweißreich mit Vitamin B12, Vitamin D und Eisen.",
     "allergies": "Hühnerei.",
     "background": "In der europäischen Küche seit der Römerzeit ein wichtiges Bindemittel.",
-    "tags": ["Tierisch", "Backen"]
+    "tags": [
+      "Tierisch",
+      "Backen"
+    ]
   },
   {
     "id": "milch",
@@ -117,7 +138,10 @@
     "nutrition": "Liefert Kalzium, Eiweiß und Vitamin B2.",
     "allergies": "Milch und Milchprodukte (Laktose).",
     "background": "Seit der Jungsteinzeit durch Viehhaltung verbreitet.",
-    "tags": ["Milchprodukt", "Grundzutat"]
+    "tags": [
+      "Milchprodukt",
+      "Grundzutat"
+    ]
   },
   {
     "id": "sahne",
@@ -132,7 +156,10 @@
     "nutrition": "Reich an Fett und fettlöslichen Vitaminen.",
     "allergies": "Milch und Milchprodukte (Laktose).",
     "background": "In der europäischen Küche Grundlage vieler Saucen und Desserts.",
-    "tags": ["Milchprodukt", "Saucen"]
+    "tags": [
+      "Milchprodukt",
+      "Saucen"
+    ]
   },
   {
     "id": "kartoffel",
@@ -147,7 +174,10 @@
     "nutrition": "Kohlenhydratreich, liefert Kalium und Vitamin C.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Kam im 18. Jahrhundert als Grundnahrungsmittel nach Mitteleuropa.",
-    "tags": ["Grundzutat", "Sättigungsbeilage"]
+    "tags": [
+      "Grundzutat",
+      "Sättigungsbeilage"
+    ]
   },
   {
     "id": "zwiebel",
@@ -162,7 +192,10 @@
     "nutrition": "Enthält Schwefelverbindungen und Vitamin C.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Seit der Antike in Europa als Würz- und Lagergemüse geschätzt.",
-    "tags": ["Grundzutat", "Gemüse"]
+    "tags": [
+      "Grundzutat",
+      "Gemüse"
+    ]
   },
   {
     "id": "knoblauch",
@@ -177,7 +210,10 @@
     "nutrition": "Enthält Allicin und wirkt aromatisch.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Ursprünglich in Zentralasien beheimatet, heute weltweit verbreitet.",
-    "tags": ["Gewürz", "Gemüse"]
+    "tags": [
+      "Gewürz",
+      "Gemüse"
+    ]
   },
   {
     "id": "tomate",
@@ -192,7 +228,10 @@
     "nutrition": "Reich an Vitamin C und Lycopin.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Kam über Südamerika erst in der Neuzeit nach Europa.",
-    "tags": ["Gemüse", "Sommer"]
+    "tags": [
+      "Gemüse",
+      "Sommer"
+    ]
   },
   {
     "id": "passierte-tomaten",
@@ -207,7 +246,10 @@
     "nutrition": "Lycopin- und kalorienarm.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Konservierte Tomaten machten Tomatensaucen ganzjährig verfügbar.",
-    "tags": ["Vorrat", "Saucen"]
+    "tags": [
+      "Vorrat",
+      "Saucen"
+    ]
   },
   {
     "id": "moehre",
@@ -222,7 +264,10 @@
     "nutrition": "Reich an Beta-Carotin.",
     "allergies": "Keine bekannten Allergene.",
     "background": "In Europa seit dem Mittelalter angebaut, ursprünglich orange und violett.",
-    "tags": ["Gemüse", "Grundzutat"]
+    "tags": [
+      "Gemüse",
+      "Grundzutat"
+    ]
   },
   {
     "id": "paprika",
@@ -237,7 +282,10 @@
     "nutrition": "Sehr reich an Vitamin C.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Stammt aus Mittel- und Südamerika und wurde nach 1500 in Europa bekannt.",
-    "tags": ["Gemüse", "Sommer"]
+    "tags": [
+      "Gemüse",
+      "Sommer"
+    ]
   },
   {
     "id": "champignon",
@@ -252,7 +300,10 @@
     "nutrition": "Enthält Vitamin D und B-Vitamine.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Wurde im 17. Jahrhundert in Frankreich gezielt kultiviert.",
-    "tags": ["Pilze", "Gemüse"]
+    "tags": [
+      "Pilze",
+      "Gemüse"
+    ]
   },
   {
     "id": "zucchini",
@@ -267,7 +318,10 @@
     "nutrition": "Kalorienarm und wasserreich.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Eine Züchtung des Gartenkürbisses, die in Italien im 19. Jahrhundert populär wurde.",
-    "tags": ["Gemüse", "Sommer"]
+    "tags": [
+      "Gemüse",
+      "Sommer"
+    ]
   },
   {
     "id": "kichererbse",
@@ -282,7 +336,10 @@
     "nutrition": "Reich an pflanzlichem Eiweiß und Ballaststoffen.",
     "allergies": "Hülsenfrüchte.",
     "background": "Gehörte zu den frühesten Kulturpflanzen im Vorderen Orient.",
-    "tags": ["Hülsenfrucht", "Vegetarisch"]
+    "tags": [
+      "Hülsenfrucht",
+      "Vegetarisch"
+    ]
   },
   {
     "id": "linse",
@@ -297,7 +354,10 @@
     "nutrition": "Eiweißreich und ballaststoffhaltig.",
     "allergies": "Hülsenfrüchte.",
     "background": "Seit der Jungsteinzeit in Europa und Asien kultiviert.",
-    "tags": ["Hülsenfrucht", "Vorrat"]
+    "tags": [
+      "Hülsenfrucht",
+      "Vorrat"
+    ]
   },
   {
     "id": "reis",
@@ -312,7 +372,10 @@
     "nutrition": "Kohlenhydratreich, in Vollkornform ballaststoffhaltig.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Ist in weiten Teilen Asiens seit Jahrtausenden ein Hauptnahrungsmittel.",
-    "tags": ["Grundzutat", "Beilage"]
+    "tags": [
+      "Grundzutat",
+      "Beilage"
+    ]
   },
   {
     "id": "pasta",
@@ -327,7 +390,10 @@
     "nutrition": "Kohlenhydratreich; Vollkornpasta liefert mehr Ballaststoffe.",
     "allergies": "Glutenhaltiges Getreide, je nach Sorte auch Ei.",
     "background": "In Italien seit dem Mittelalter belegt, weltweit in vielen Formen verbreitet.",
-    "tags": ["Grundzutat", "Italienisch"]
+    "tags": [
+      "Grundzutat",
+      "Italienisch"
+    ]
   },
   {
     "id": "kaese",
@@ -342,7 +408,10 @@
     "nutrition": "Reich an Eiweiß, Kalzium und Fett.",
     "allergies": "Milch und Milchprodukte (Laktose).",
     "background": "Käse gehört zu den ältesten haltbar gemachten Lebensmitteln.",
-    "tags": ["Milchprodukt", "Vorrat"]
+    "tags": [
+      "Milchprodukt",
+      "Vorrat"
+    ]
   },
   {
     "id": "parmesan",
@@ -357,7 +426,10 @@
     "nutrition": "Eiweiß- und kalziumreich.",
     "allergies": "Milch und Milchprodukte (Laktose).",
     "background": "Wird in der Po-Ebene Italiens traditionell seit dem Mittelalter hergestellt.",
-    "tags": ["Milchprodukt", "Italienisch"]
+    "tags": [
+      "Milchprodukt",
+      "Italienisch"
+    ]
   },
   {
     "id": "joghurt",
@@ -372,7 +444,10 @@
     "nutrition": "Eiweißreich und probiotisch.",
     "allergies": "Milch und Milchprodukte (Laktose).",
     "background": "Fermentierte Milch ist in vielen Kulturen seit Jahrtausenden bekannt.",
-    "tags": ["Milchprodukt", "Saucen"]
+    "tags": [
+      "Milchprodukt",
+      "Saucen"
+    ]
   },
   {
     "id": "honig",
@@ -387,7 +462,10 @@
     "nutrition": "Zuckerhaltig mit Spuren von Mineralstoffen.",
     "allergies": "Je nach Herkunft Spuren von Pollen.",
     "background": "Honiggewinnung ist eine der ältesten Nutzungsformen von Bienen.",
-    "tags": ["Süßen", "Vorrat"]
+    "tags": [
+      "Süßen",
+      "Vorrat"
+    ]
   },
   {
     "id": "senf",
@@ -402,7 +480,10 @@
     "nutrition": "Scharf durch Senfölglykoside, kalorienarm.",
     "allergies": "Senf.",
     "background": "Als Gewürz- und Konservierungsmittel in Europa seit der Antike bekannt.",
-    "tags": ["Würzen", "Vorrat"]
+    "tags": [
+      "Würzen",
+      "Vorrat"
+    ]
   },
   {
     "id": "essig",
@@ -417,7 +498,10 @@
     "nutrition": "Kaum Kalorien; beeinflusst den pH-Wert.",
     "allergies": "Keine bekannten Allergene, je nach Sorte Spuren.",
     "background": "Entsteht durch Sauerstoffgärung aus Alkohol und wurde früh zum Haltbarmachen genutzt.",
-    "tags": ["Würzen", "Vorrat"]
+    "tags": [
+      "Würzen",
+      "Vorrat"
+    ]
   },
   {
     "id": "sojasauce",
@@ -432,7 +516,10 @@
     "nutrition": "Reich an Natrium und Umami-Aminosäuren.",
     "allergies": "Weizen und Soja (je nach Herstellung).",
     "background": "Fermentierte Sojasaucen sind seit der Antike in China und Japan belegt.",
-    "tags": ["Asiatisch", "Würzen"]
+    "tags": [
+      "Asiatisch",
+      "Würzen"
+    ]
   },
   {
     "id": "hefe",
@@ -447,7 +534,10 @@
     "nutrition": "Eiweiß- und vitaminreich; als Backtriebmittel gering dosiert.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Gezielte Hefeführung verbreitete sich im 19. Jahrhundert in der Bäckerei.",
-    "tags": ["Backen", "Grundzutat"]
+    "tags": [
+      "Backen",
+      "Grundzutat"
+    ]
   },
   {
     "id": "backpulver",
@@ -462,7 +552,10 @@
     "nutrition": "Kaum Kalorien; Natrium- und Phosphatverbindungen.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Setzte sich im 19. Jahrhundert als chemisches Backtriebmittel durch.",
-    "tags": ["Backen", "Vorrat"]
+    "tags": [
+      "Backen",
+      "Vorrat"
+    ]
   },
   {
     "id": "butterkekse",
@@ -477,7 +570,10 @@
     "nutrition": "Kohlenhydrat- und fettreich.",
     "allergies": "Glutenhaltiges Getreide, Milch, je nach Sorte Ei.",
     "background": "Buttergebäck ist in der europäischen Teekultur seit dem 19. Jahrhundert verbreitet.",
-    "tags": ["Backen", "Vorrat"]
+    "tags": [
+      "Backen",
+      "Vorrat"
+    ]
   },
   {
     "id": "gemuesebruehe",
@@ -492,7 +588,10 @@
     "nutrition": "Liefert Salz und Würze, wenig Kalorien.",
     "allergies": "Je nach Sorte Sellerie, Hefe oder Gluten.",
     "background": "Brühwürfel verbreiteten sich im 19. Jahrhundert als haltbare Küchenwürze.",
-    "tags": ["Vorrat", "Würzen"]
+    "tags": [
+      "Vorrat",
+      "Würzen"
+    ]
   },
   {
     "id": "erbsen-tiefkuehl",
@@ -507,7 +606,10 @@
     "nutrition": "Reich an pflanzlichem Eiweiß und Ballaststoffen.",
     "allergies": "Keine bekannten Allergene.",
     "background": "Tiefkühlgemüse wurde im 20. Jahrhundert zu einem festen Bestandteil der Haushaltsküche.",
-    "tags": ["Vorrat", "Gemüse"]
+    "tags": [
+      "Vorrat",
+      "Gemüse"
+    ]
   },
   {
     "id": "kokosmilch",
@@ -522,7 +624,10 @@
     "nutrition": "Fettreich durch Kokosöl.",
     "allergies": "Kokosnuss (selten).",
     "background": "Ist in Süd- und Südostasien seit Jahrhunderten eine wichtige Kochzutat.",
-    "tags": ["Asiatisch", "Vorrat"]
+    "tags": [
+      "Asiatisch",
+      "Vorrat"
+    ]
   },
   {
     "id": "fisch",
@@ -537,6 +642,1632 @@
     "nutrition": "Eiweißreich mit Omega-3-Fettsäuren.",
     "allergies": "Fisch.",
     "background": "Fischfang und Konservierung prägten viele Küstenregionen Europas.",
-    "tags": ["Tierisch", "Fisch"]
+    "tags": [
+      "Tierisch",
+      "Fisch"
+    ]
+  },
+  {
+    "id": "chilipulver",
+    "name": "Chilipulver",
+    "category": "Chili & Paprika",
+    "defaultUnit": "Prise",
+    "preparation": "Fein dosieren und erst gegen Ende oder beim Abschmecken zugeben. In Fett lösen sich die Schärfestoffe besonders gut, aber nicht zu heiß anbraten.",
+    "storage": "Kühl, dunkel und dicht verschlossen lagern, damit Aroma und Farbe erhalten bleiben.",
+    "stock": "Grundvorrat für alle Schärfegrade von mild bis sehr scharf.",
+    "freshness": "Gemahlen behält es das Aroma einige Monate; ganz oder als Flocken deutlich länger.",
+    "cooling": "Trocken lagern, nicht in den Kühlschrank stellen.",
+    "nutrition": "Enthält Capsaicin, das den Stoffwechsel anregt; als Gewürz nur in kleinen Mengen verwendet.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Sammelbegriff für gemahlene Chilisorten wie Ancho, Chipotle oder Cayennemischungen; die Sortenangabe auf der Packung bestimmt Schärfe und Aroma.",
+    "tags": [
+      "Gewürz",
+      "Scharf",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "chiliflocken",
+    "name": "Chiliflocken",
+    "category": "Chili & Paprika",
+    "defaultUnit": "Prise",
+    "preparation": "Zum Schärfen von Öl, Pizza, Pasta und Pfannengerichten über die Speise streuen oder kurz mitbraten. Kerne enthalten viel Schärfe und können herausgelesen werden.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Vorrat für schnelle Schärfe und sichtbare Würzung.",
+    "freshness": "Getrocknete Flocken sind lange haltbar, verlieren aber mit der Zeit an Aroma.",
+    "cooling": "Nicht kühlen, vor Feuchtigkeit schützen.",
+    "nutrition": "Capsaicin und geringe Mengen an Vitaminen und Mineralstoffen.",
+    "allergies": "Keine bekannten Allergene; in Mischungen auf Spuren von Senf oder Sesam achten.",
+    "background": "Getrocknete und grob zerstoßene Chilis mit Kernen, oft aus Sorten wie Jalapeño oder Cayenne.",
+    "tags": [
+      "Gewürz",
+      "Scharf",
+      "Topping"
+    ]
+  },
+  {
+    "id": "cayennepfeffer",
+    "name": "Cayennepfeffer",
+    "category": "Chili & Paprika",
+    "defaultUnit": "Prise",
+    "preparation": "Sehr fein gemahlen und brennend scharf. Sparsam in Saucen, Eintöpfen, Bohnengerichten und Marinaden einrühren, am besten zuletzt abschmecken.",
+    "storage": "Kühl, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für präzise, schnell lösliche Schärfe.",
+    "freshness": "Gemahlen ein bis zwei Jahre haltbar, das Aroma lässt jedoch nach.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Capsaicin regt die Durchblutung und Speichelproduktion an; mengenmäßig gering.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Wird aus getrockneten Cayenne-Chilis hergestellt und gilt als klassischer Maßstab für Schärfe in Rezepten.",
+    "tags": [
+      "Gewürz",
+      "Scharf"
+    ]
+  },
+  {
+    "id": "gochugaru",
+    "name": "Gochugaru (koreanisches Chilipulver)",
+    "category": "Chili & Paprika",
+    "defaultUnit": "g",
+    "preparation": "Fruchtig-scharf und grob gemahlen. Für Kimchi und Gochujang unverzichtbar; in Saucen und Suppen zusammen mit Knoblauch und Sesamöl verwenden.",
+    "storage": "Dicht verschlossen, kühl und dunkel lagern; geöffnet zügig verbrauchen.",
+    "stock": "Grundvorrat der koreanischen Küche für Kimchi und Marinaden.",
+    "freshness": "Gemahlen etwa sechs bis zwölf Monate aromatisch; Tiefkühllagerung verlängert die Farbe.",
+    "cooling": "Trocken lagern oder portionsweise einfrieren.",
+    "nutrition": "Reich an Vitamin C und Carotinoiden, enthält Capsaicin.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Koreanische Chilischoten werden getrocknet und grob gemahlen; die Farbe reicht von leuchtend rot bis dunkelrot und bestimmt die Schärfe der Sorte.",
+    "tags": [
+      "Gewürz",
+      "Scharf",
+      "Koreanisch",
+      "Kimchi"
+    ]
+  },
+  {
+    "id": "gochujang",
+    "name": "Gochujang",
+    "category": "Chili & Paprika",
+    "defaultUnit": "EL",
+    "preparation": "Als fertige Paste mit Sesamöl, Sojasauce und etwas Wasser glatt rühren; zum Marinieren, Würzen von Suppen und für Dip-Saucen verwenden.",
+    "storage": "Im Kühlschrank dicht verschlossen lagern; mit sauberem Löffel entnehmen.",
+    "stock": "Koreanische Grundpaste für Saucen, Suppen und Pfannengerichte.",
+    "freshness": "Im Kühlschrank mehrere Monate bis über ein Jahr haltbar.",
+    "cooling": "Nach dem Öffnen unbedingt kühlen.",
+    "nutrition": "Enthält Kohlenhydrate aus Reis und Eiweiß aus Soja; durch Fermentation entstehen Umami-Stoffe.",
+    "allergies": "Soja und je nach Hersteller Weizen; Chilischärfe und hoher Salzgehalt beachten.",
+    "background": "Fermentierte Paste aus Reis, Sojabohnen, Mehl, Gochugaru und Salz; süßlich-scharf mit tiefem Umami.",
+    "tags": [
+      "Würzmittel",
+      "Scharf",
+      "Koreanisch",
+      "Fermentiert"
+    ]
+  },
+  {
+    "id": "paprikapulver-edelsuess",
+    "name": "Paprikapulver edelsüß",
+    "category": "Chili & Paprika",
+    "defaultUnit": "TL",
+    "preparation": "Mild und fruchtig-süßlich; eignet sich für Gulasch, Paprikasoßen, Ofengemüse, Kartoffelgerichte und zum Abrunden von Fleischgerichten. Erst zum Ende der Bratzeit zugeben, damit es nicht verbrennt.",
+    "storage": "Kühl, dunkel und luftdicht lagern; nicht über längere Zeit warm stehen lassen.",
+    "stock": "Grundgewürz für milde Paprikaaromen und leuchtende Saucefarbe.",
+    "freshness": "Rasches Aromaverlust bei Licht und Wärme; gemahlen etwa sechs bis zwölf Monate kräftig.",
+    "cooling": "Trocken und dunkel lagern; geöffnete Packungen zügig verbrauchen.",
+    "nutrition": "Enthält Carotinoide wie Beta-Carotin und Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Ungarische Paprikaschoten werden getrocknet und gemahlen. Edelsüß stammt von reifen roten Schoten und bringt Süße sowie Farbe, aber keine Schärfe.",
+    "tags": [
+      "Gewürz",
+      "Mild",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "paprikapulver-rosenscharf",
+    "name": "Paprikapulver rosenscharf",
+    "category": "Chili & Paprika",
+    "defaultUnit": "TL",
+    "preparation": "Kräftig im Paprikaaroma und deutlich schärfer als edelsüß, aber nicht brennend wie Chili. Für Gulasch, Paprikahähnchen, Würzbutter, Marinaden und deftige Eintöpfe. Mit edelsüß mischen, um Aroma und Schärfe auszubalancieren; nicht zu heiß anbraten.",
+    "storage": "Kühl, dunkel und dicht verschlossen lagern.",
+    "stock": "Standardgewürz für kräftige Paprikagerichte.",
+    "freshness": "Gemahlen einige Monate aromatisch; ganzer Vorrat höchstens ein Jahr.",
+    "cooling": "Trocken und dunkel lagern.",
+    "nutrition": "Carotinoide und Capsaicin; mengenmäßig gering.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Rosenscharf wird aus schärferen Paprikasorten gemahlen. Die Bezeichnung beschreibt die kräftige, leicht pfeffrige Schärfe im Gegensatz zu edelsüß und gelb.",
+    "tags": [
+      "Gewürz",
+      "Scharf",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "paprikapulver-gelb",
+    "name": "Paprikapulver gelb",
+    "category": "Chili & Paprika",
+    "defaultUnit": "TL",
+    "preparation": "Helles, mildes Paprikapulver mit feiner Süße und gelber Farbe. Für helle Suppen, Kartoffelgerichte, Fisch, Geflügel und Saucen, bei denen edelsüß zu rötlich wirken würde. Sanft in Fett anschwitzen, nicht bräunen.",
+    "storage": "Dunkel, kühl und luftdicht lagern, da die Farbe lichtempfindlich ist.",
+    "stock": "Spezialgewürz für milde helle Paprikagerichte.",
+    "freshness": "Gemahlen sechs bis zwölf Monate haltbar; Farbe und Aroma bauen ab.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Carotinoide und wenig Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Wird aus hellen, gelben Paprikasorten gemahlen und ist milder als rosenscharf; in Ungarn und der orientalischen Küche verbreitet.",
+    "tags": [
+      "Gewürz",
+      "Mild"
+    ]
+  },
+  {
+    "id": "paprikapulver-geraeuchert",
+    "name": "Paprikapulver geräuchert",
+    "category": "Chili & Paprika",
+    "defaultUnit": "TL",
+    "preparation": "Rauchig-würzig mit leichter Süße. Passt zu Ofengemüse, Bohnen, Kartoffelgerichten, Marinaden und gegrilltem Gemüse. Sparsam dosieren, damit der Rauch nicht alles überlagert.",
+    "storage": "Kühl, dunkel und dicht verschlossen lagern.",
+    "stock": "Vorrat für rauchige Noten ohne offenes Feuer.",
+    "freshness": "Gemahlen etwa ein Jahr aromatisch.",
+    "cooling": "Trocken und dunkel lagern.",
+    "nutrition": "Enthält Carotinoide; Raucharomen entstehen durch Holztrocknung.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Auch Pimentón de la Vera genannt; die Paprikaschoten werden über Holzfeuer getrocknet und erhalten dadurch ihr rauchiges Aroma.",
+    "tags": [
+      "Gewürz",
+      "Rauchig"
+    ]
+  },
+  {
+    "id": "zwiebel-gelb",
+    "name": "Gelbe Zwiebel",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Von Hand oder in der Küchenmaschine fein würfeln; für Braten, Schmoren und als Basis von Saucen langsam glasig dünsten.",
+    "storage": "Kühl, trocken und dunkel mit Luftzufang lagern, nicht neben Kartoffeln.",
+    "stock": "Grundgemüse für die meisten herzhaften Gerichte.",
+    "freshness": "Bei richtiger Lagerung mehrere Wochen haltbar.",
+    "cooling": "Nicht in den Kühlschrank geben, dort werden sie matschig.",
+    "nutrition": "Enthält Fructooligosaccharide, Vitamin C und Schwefelverbindungen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Gelbe Zwiebeln sind Allrounder mit kräftigem Aroma und halten sich länger als rote oder weiße Sorten.",
+    "tags": [
+      "Gemüse",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "zwiebel-rot",
+    "name": "Rote Zwiebel",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Für Salate, Salsas und rohe Verwendung in feine Ringe schneiden; zum Schmoren kräftiger und etwas süßer als gelbe Zwiebeln.",
+    "storage": "Kühl, trocken und dunkel lagern, nicht neben Kartoffeln.",
+    "stock": "Gemüse für Salate, Garnituren und kräftige Gerichte.",
+    "freshness": "Mehrere Wochen haltbar, empfindlicher als gelbe Zwiebeln.",
+    "cooling": "Nicht kühlen, vor Feuchtigkeit schützen.",
+    "nutrition": "Enthält Anthocyane, Vitamin C und Schwefelverbindungen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Der rote Farbstoff steckt in den äußeren Schichten und ist beim Garen oxidationsempfindlich; daher oft roh oder kurz geschmort verwendet.",
+    "tags": [
+      "Gemüse",
+      "Salat"
+    ]
+  },
+  {
+    "id": "zwiebel-weiss",
+    "name": "Weiße Zwiebel",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Mild und saftig; gut für rohe Verwendung, Salsas, feine Saucen und Gerichte, bei denen dunkle Zwiebelstücke stören.",
+    "storage": "Kühl, trocken und dunkel lagern.",
+    "stock": "Milde Zwiebelsorte für rohe und helle Zubereitungen.",
+    "freshness": "Kürzer haltbar als gelbe Zwiebeln.",
+    "cooling": "Nicht kühlen.",
+    "nutrition": "Vitamin C und Schwefelverbindungen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Weiße Zwiebeln sind besonders mild und saftig; in der südamerikanischen und mediterranen Küche beliebt.",
+    "tags": [
+      "Gemüse",
+      "Mild"
+    ]
+  },
+  {
+    "id": "schalotte",
+    "name": "Schalotte",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Fein hacken und langsam in Butter oder Öl glasig dünsten; oder längs halbieren und in Scheiben anbraten. Mild und fein würzig.",
+    "storage": "Kühl, trocken und dunkel lagern; Schalotten trocknen schneller aus als Zwiebeln.",
+    "stock": "Verfeinerung für Saucen, Dressings und elegante Gerichte.",
+    "freshness": "Mehrere Wochen haltbar.",
+    "cooling": "Nicht kühlen, luftig lagern.",
+    "nutrition": "Vitamin C und Schwefelverbindungen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Schalotten sind eine eigene Zwiebelart mit feinerem, weniger tränendem Aroma und eignen sich gut für rohe Dressings.",
+    "tags": [
+      "Gemüse",
+      "Für Feines"
+    ]
+  },
+  {
+    "id": "fruehlingszwiebel",
+    "name": "Frühlingszwiebeln",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Weiße und zarte grüne Teile getrennt schneiden: die weißen Teile zuerst braten, die grünen ringförmig als Topping oder zuletzt unterheben.",
+    "storage": "Im Kühlschrank in Tuch verpackt lagern.",
+    "stock": "Frische Würze und knackige Garnitur für asiatische Gerichte, Salate und Suppen.",
+    "freshness": "Im Kühlschrank etwa eine Woche haltbar.",
+    "cooling": "Kühl lagern; nicht mit Wasser bedeckt aufbewahren.",
+    "nutrition": "Enthält Vitamin K, Vitamin C und Schwefelverbindungen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Auch Lauchzwiebel genannt; grüne Teile sind milder, die weiße Basis kräftiger und werden wie Gemüse gegart.",
+    "tags": [
+      "Gemüse",
+      "Garnitur"
+    ]
+  },
+  {
+    "id": "lauch",
+    "name": "Lauch (Porree)",
+    "category": "Gemüse",
+    "defaultUnit": "Stange",
+    "preparation": "Gründlich in den Blattachseln waschen, dunkle Blattspitzen abschneiden und in Ringe oder Streifen schneiden. Erst in Fett anschwitzen, dann dünsten oder in Suppen und Eintöpfen garen.",
+    "storage": "Kühl, dunkel und locker gelagert im Gemüsefach.",
+    "stock": "Aromatisches Gemüse für Suppen, Eintöpfe, Quiches und Ofengerichte.",
+    "freshness": "Im Kühlschrank etwa ein bis zwei Wochen haltbar.",
+    "cooling": "Kühl lagern, aber nicht einfrieren, wenn er später bissfest gegart werden soll.",
+    "nutrition": "Enthält Vitamin K, Vitamin C, Folsäure und Ballaststoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Lauch wächst in Schichten, zwischen denen Sand sitzt; daher vor dem Schneiden längs aufschlitzen und wässern.",
+    "tags": [
+      "Gemüse",
+      "Lauchgemüse"
+    ]
+  },
+  {
+    "id": "knoblauch-gruen",
+    "name": "Grüner Knoblauch",
+    "category": "Gemüse",
+    "defaultUnit": "Stange",
+    "preparation": "Junge Stängel und Blätter grob schneiden und roh als Garnitur oder kurz in der Pfanne anschwitzen. Milder und saftiger als Knoblauchzehen.",
+    "storage": "Im Kühlschrank in ein feuchtes Tuch gewickelt lagern.",
+    "stock": "Frisches Frühlings-Schmuckgewächs für Pfannengerichte und Toppings.",
+    "freshness": "Ein bis zwei Wochen im Kühlschrank haltbar.",
+    "cooling": "Kühl lagern; welkt schnell bei Wärme.",
+    "nutrition": "Enthält Schwefelverbindungen, Vitamin C und Ballaststoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Stammt von jungem Knoblauch oder verwandten Allium-Arten und schmeckt zwischen Knoblauch und Frühlingszwiebel.",
+    "tags": [
+      "Gemüse",
+      "Knoblauch"
+    ]
+  },
+  {
+    "id": "knoblauch-franzoesisch",
+    "name": "Französischer Knoblauch",
+    "category": "Gemüse",
+    "defaultUnit": "Bund",
+    "preparation": "In feinere Streifen schneiden und roh auf Brote, in Salate oder zuletzt in warme Gerichte geben. Sanfter Knoblauchgeschmack ohne scharfe Schärfe.",
+    "storage": "Im Kühlschrank in Tuch verpackt lagern.",
+    "stock": "Feine knoblauchige Note für rohe und kurz gegarte Gerichte.",
+    "freshness": "Im Kühlschrank etwa eine Woche haltbar.",
+    "cooling": "Kühl lagern, nicht lange bei Zimmertemperatur.",
+    "nutrition": "Enthält Schwefelverbindungen und Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Auch Knoblauchschnittlauch genannt; hat breitere, milde Blätter als gewöhnlicher Schnittlauch und stammt aus der Familie der Allium-Arten.",
+    "tags": [
+      "Gemüse",
+      "Knoblauch",
+      "Kräuter"
+    ]
+  },
+  {
+    "id": "knoblauch-fermentiert",
+    "name": "Fermentierter Knoblauch (schwarzer Knoblauch)",
+    "category": "Gemüse",
+    "defaultUnit": "Zehe",
+    "preparation": "Die weiche, klebrige Zehe aus der Schale drücken und als Paste zerdrücken. Roh auf Brote, zu Käse, in Dressings oder zum Verfeinern von Saucen; nur sparsam erhitzen.",
+    "storage": "Kühl, dunkel und luftdicht lagern.",
+    "stock": "Spezialität mit balsamisch-süßem, umami-reichem Aroma.",
+    "freshness": "Im Kühlschrank mehrere Monate haltbar.",
+    "cooling": "Kühl lagern; vor Feuchtigkeit schützen.",
+    "nutrition": "Konzentriertere Polyphenole und Zucker als frischer Knoblauch; milder, weniger schweflig.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Entsteht durch wochenlange Fermentation von Knoblauch bei kontrollierter Wärme und Feuchtigkeit, wobei die Zehen schwarz und weich werden.",
+    "tags": [
+      "Fermentiert",
+      "Knoblauch",
+      "Umami"
+    ]
+  },
+  {
+    "id": "hirse",
+    "name": "Hirse",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Vor dem Kochen waschen und abtropfen lassen. Mit der doppelten bis dreifachen Menge Wasser oder Brühe aufkochen und zugedeckt etwa 15 Minuten quellen lassen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Glutenfreies Getreide für Breie, Beilagen, Bratlinge und Suppen.",
+    "freshness": "Ganzer Vorrat viele Monate haltbar; gemahlen schneller ranzig werdend.",
+    "cooling": "Trocken und kühl lagern, nicht in den Kühlschrank.",
+    "nutrition": "Gute Quelle für Kohlenhydrate, Eisen, Magnesium und B-Vitamine.",
+    "allergies": "Keine bekannten Allergene; glutenfrei.",
+    "background": "Hirse zählte in Mitteleuropa jahrhundertelang zu den Hauptgetreiden, bevor sie von Kartoffeln und Weizen verdrängt wurde.",
+    "tags": [
+      "Getreide",
+      "Glutenfrei",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "bulgur",
+    "name": "Bulgur",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Vorgekochter Weizenschrot; mit heißer Flüssigkeit übergießen und quellen lassen oder kurz aufkochen. Für Salate wie Tabbouleh abkühlen lassen.",
+    "storage": "Trocken und luftdicht lagern.",
+    "stock": "Vorrat für schnelle Beilagen, Salate und gefüllte Gerichte.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Kohlenhydrate, Ballaststoffe und pflanzliches Eiweiß.",
+    "allergies": "Glutenhaltiges Getreide.",
+    "background": "Im Nahen Osten wird Weizen für Bulgur vorgekocht, getrocknet und grob gebrochen; dadurch gart er schneller als Rohschrot.",
+    "tags": [
+      "Getreide",
+      "Schnell"
+    ]
+  },
+  {
+    "id": "couscous",
+    "name": "Couscous",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Mit derselben Menge kochender Flüssigkeit oder Brühe übergießen, zugedeckt fünf bis zehn Minuten quellen lassen und mit einer Gabel auflockern. Nicht kochen.",
+    "storage": "Trocken und luftdicht lagern.",
+    "stock": "Schnelle Beilage für Salate, Bowls und Schmorgerichte.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Kohlenhydrate und etwas pflanzliches Eiweiß.",
+    "allergies": "Glutenhaltiges Getreide.",
+    "background": "Traditionell aus Hartweizengrieß hergestellt; die feinen Grießkügelchen werden gedämpft und getrocknet und quellen nur mit heißer Flüssigkeit.",
+    "tags": [
+      "Getreide",
+      "Schnell"
+    ]
+  },
+  {
+    "id": "haferflocken",
+    "name": "Haferflocken",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Für Porridge mit Wasser oder Milch aufkochen und quellen lassen; kernige Flocken eignen sich für Müsli, Bratlinge und als Bindemittel in vegetarischen Patties.",
+    "storage": "Trocken und luftdicht lagern, vor Feuchtigkeit schützen.",
+    "stock": "Grundvorrat für Frühstück, Müsli, Bratlinge und Backwaren.",
+    "freshness": "Trocken mehrere Monate haltbar; geöffnete Packungen zügig verbrauchen.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Ballaststoffe, Beta-Glucan, pflanzliches Eiweiß und Magnesium.",
+    "allergies": "Enthält Gluten (Avenin) und ist für Zöliakie-Betroffene nur mit spezieller Kennzeichnung geeignet.",
+    "background": "Hafer wurde in Nordeuropa als robustes Getreide angebaut; die Flocken entstehen durch Dämpfen und Walzen der entspelzten Körner.",
+    "tags": [
+      "Getreide",
+      "Frühstück",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "buchweizen",
+    "name": "Buchweizen",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Als ganzes Korn waschen und wie Reis garen oder als Mehl für Pfannkuchen, Blini und Galettes verwenden. Trocken trocken anrösten für nussiges Aroma.",
+    "storage": "Trocken, kühl und luftdicht lagern.",
+    "stock": "Glutenfreies Pseudogetreide für Beilagen, Pfannkuchen und Mehlmischungen.",
+    "freshness": "Ganzer Vorrat lange haltbar; Mehl schneller oxidiert.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Glutenfrei, reich an Ballaststoffen, Magnesium und Rutin.",
+    "allergies": "Keine bekannten Allergene; glutenfrei.",
+    "background": "Trotz des Namens ist Buchweizen kein Getreide, sondern ein Knöterichgewächs; er stammt aus Asien und wurde in Russland und der Bretagne früh kultiviert.",
+    "tags": [
+      "Pseudogetreide",
+      "Glutenfrei"
+    ]
+  },
+  {
+    "id": "reis-jasmin",
+    "name": "Jasminreis",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Zweimal waschen, bis das Wasser klarer wird, dann mit etwa anderthalb Teilen Wasser aufkochen und zugedeckt bei niedriger Hitze quellen lassen. Immer wieder leicht auflockern, nicht umrühren.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Duftreis für thailändische, vietnamesische und chinesische Gerichte.",
+    "freshness": "Ganzer Vorrat viele Monate haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Kohlenhydrate, wenig Eiweiß, kaum Fett.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Jasminreis ist ein langkörniger Duftreis mit leicht blumigem Aroma, der beim Kochen etwas klebriger bleibt als Basmati.",
+    "tags": [
+      "Reis",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "reis-wild",
+    "name": "Wildreis",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Vor dem Kochen spülen und etwa 40 bis 50 Minuten in viel Wasser garen, bis die Körner aufplatzen. Oft im Verhältnis 1:3 mit Langkornreis mischen.",
+    "storage": "Trocken und luftdicht lagern.",
+    "stock": "Nussige Beilage und Deko für Reismischungen.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Eiweißreicher und ballaststoffreicher als weißer Reis, nussiges Aroma.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Wildreis ist botanisch ein Wassergras und kein Verwandter des Reises; seine dunklen Körner haben eine feste, nussige Hülle.",
+    "tags": [
+      "Reis",
+      "Nussig"
+    ]
+  },
+  {
+    "id": "reis-basmati",
+    "name": "Basmatireis",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Waschen und 30 Minuten einweichen, dann mit etwa der eineinhalbfachen Menge Wasser aufkochen und zugedeckt bei kleiner Hitze 12 bis 15 Minuten quellen lassen. Ergibt lockere, duftende Körner.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Langkörniger Duftreis für indische, persische und orientale Gerichte.",
+    "freshness": "Ganzer Vorrat viele Monate haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Kohlenhydrate und geringe Mengen Eiweiß.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Basmati reift traditionell vor der Ernte und zeichnet sich durch ein popcornartiges Aroma und feste, getrennte Körner aus.",
+    "tags": [
+      "Reis",
+      "Indisch"
+    ]
+  },
+  {
+    "id": "reis-rundkorn",
+    "name": "Rundkornreis",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Waschen und je nach Gericht wie Risotto, Sushi, Milchreis oder Schalenreis garen. Durch mehr Amylopektin klebt er stärker als Langkornreis.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Klebriger Reis für Cremigkeit und Bindung.",
+    "freshness": "Ganzer Vorrat viele Monate haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Kohlenhydrate, geringe Mengen Eiweiß.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Kurzkörnige Reissorten stammen aus dem Mittelmeerraum und Asien und geben Risotto und Sushi ihre typische Konsistenz.",
+    "tags": [
+      "Reis",
+      "Risotto"
+    ]
+  },
+  {
+    "id": "reismehl",
+    "name": "Reismehl",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Als Bindemittel für Kimchi-Paste, Verdickung von Saucen oder glutenfreie Teige verwenden. Mit kaltem Wasser glatt rühren, bevor es erhitzt wird.",
+    "storage": "Trocken und luftdicht lagern.",
+    "stock": "Glutenfreier Vorrat zum Binden und Backen.",
+    "freshness": "Trocken etwa sechs bis zwölf Monate haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Kohlenhydratreich, nahezu fettfrei.",
+    "allergies": "Keine bekannten Allergene; glutenfrei.",
+    "background": "In der koreanischen Küche wird Reismehl mit Wasser zu Kleister gekocht, um Kimchi-Paste zu binden.",
+    "tags": [
+      "Glutenfrei",
+      "Binden",
+      "Koreanisch",
+      "Kimchi"
+    ]
+  },
+  {
+    "id": "kartoffel-frueh",
+    "name": "Frühkartoffeln",
+    "category": "Kartoffeln",
+    "defaultUnit": "g",
+    "preparation": "Gründlich bürsten, dünne Schale muss nicht geschält werden. Als Salzkartoffel, Bratkartoffel oder Folienkartoffel verwenden; bei kleiner Größe ganz garen.",
+    "storage": "Kühl, dunkel und luftig lagern, nicht im Kühlschrank und nicht neben Zwiebeln.",
+    "stock": "Zarte Sommerkartoffeln mit dünner Schale.",
+    "freshness": "Kurz haltbar; innerhalb weniger Tage verarbeiten.",
+    "cooling": "Nicht kühlen, bei Zimmertemperatur lagern.",
+    "nutrition": "Kohlenhydrate, Vitamin C und Kalium.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Frühkartoffeln werden vor der vollen Reife geerntet und haben einen höheren Wassergehalt, wodurch sie schneller garen und weicher bleiben.",
+    "tags": [
+      "Kartoffel",
+      "Sommer"
+    ]
+  },
+  {
+    "id": "kartoffel-festkochend",
+    "name": "Festkochende Kartoffeln",
+    "category": "Kartoffeln",
+    "defaultUnit": "g",
+    "preparation": "Zum Kochen, Braten, für Kartoffelsalat und Gratins verwenden. Schälen oder bürsten, in gleich große Stücke schneiden und in Salzwasser garen.",
+    "storage": "Kühl, dunkel und luftig lagern.",
+    "stock": "Standardkartoffel für Salate und Pfannengerichte.",
+    "freshness": "Mehrere Wochen haltbar.",
+    "cooling": "Nicht kühlen; Kälte wandelt Stärke in Zucker um.",
+    "nutrition": "Kohlenhydrate, Vitamin C, Kalium und Ballaststoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Festkochende Sorten enthalten weniger Stärke und mehr Wasser; sie behalten beim Garen ihre Form und eignen sich für Kartoffelsalat und Bratkartoffeln.",
+    "tags": [
+      "Kartoffel",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "kartoffel-halbfestkochend",
+    "name": "Halbfestkochende Kartoffeln",
+    "category": "Kartoffeln",
+    "defaultUnit": "g",
+    "preparation": "Universalkartoffel für Salzkartoffeln, österreichische Erdäpfelsalate, Bratkartoffeln und Suppen. Gleichmäßig schneiden, damit sie nicht zerfallen.",
+    "storage": "Kühl, dunkel und luftig lagern.",
+    "stock": "Allrounder für Kochen und Braten.",
+    "freshness": "Mehrere Wochen haltbar.",
+    "cooling": "Nicht kühlen.",
+    "nutrition": "Kohlenhydrate, Vitamin C und Kalium.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Halbfestkochende Sorten liegen zwischen fest und mehlig und verbinden Formstabilität mit etwas Cremigkeit.",
+    "tags": [
+      "Kartoffel",
+      "Allrounder"
+    ]
+  },
+  {
+    "id": "kartoffel-mehligkochend",
+    "name": "Mehligkochende Kartoffeln",
+    "category": "Kartoffeln",
+    "defaultUnit": "g",
+    "preparation": "Für Kartoffelpüree, Kartoffelklöße, Gnocchi, Suppen und Kartoffelpresse verwenden. Nach dem Kochen sofort verarbeiten und heiß durch die Presse drücken, damit sie nicht klebrig werden.",
+    "storage": "Kühl, dunkel und luftig lagern.",
+    "stock": "Stärkehaltige Kartoffel für Püree und Teige.",
+    "freshness": "Mehrere Wochen haltbar.",
+    "cooling": "Nicht kühlen.",
+    "nutrition": "Hoher Stärkeanteil, Kohlenhydrate, Vitamin C und Kalium.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Mehligkochende Sorten platzen beim Kochen leicht auf und zerfallen; dadurch nehmen sie Flüssigkeit und Fett gut auf und ergeben lockeres Püree.",
+    "tags": [
+      "Kartoffel",
+      "Püree"
+    ]
+  },
+  {
+    "id": "suesskartoffel",
+    "name": "Süßkartoffeln",
+    "category": "Kartoffeln",
+    "defaultUnit": "g",
+    "preparation": "Waschen und je nach Rezept schälen oder mit Schale garen: als Ofengemüse, Püree, gebratene Spalten, Suppe oder in Currys. Roh ist sie härter und schneidbar.",
+    "storage": "Kühl, dunkel und luftig lagern; nicht im Kühlschrank.",
+    "stock": "Süßliche, nahrhafte Knolle für Ofengerichte und Currys.",
+    "freshness": "Mehrere Wochen haltbar.",
+    "cooling": "Nicht kühlen, sonst entstehen Kälteschäden.",
+    "nutrition": "Beta-Carotin, Ballaststoffe, komplexe Kohlenhydrate.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Botanisch gehört die Süßkartoffel zu den Windengewächsen und ist nicht mit der Kartoffel verwandt; die orangefarbenen Sorten liefern viel Beta-Carotin.",
+    "tags": [
+      "Kartoffel",
+      "Ofengemüse"
+    ]
+  },
+  {
+    "id": "feta-schaf",
+    "name": "Feta (Schafsmilch)",
+    "category": "Milchprodukte",
+    "defaultUnit": "g",
+    "preparation": "Aus der Lake nehmen, abtropfen lassen und je nach Gericht zerbröseln, würfeln oder in Scheiben schneiden. Im Salat roh verwenden oder über Ofengerichte geben.",
+    "storage": "Im Kühlschrank in der Lake oder dicht verpackt lagern; nach dem Öffnen zügig verbrauchen.",
+    "stock": "Würziger Käse für Salate, Aufläufe und Mezze.",
+    "freshness": "Im Vakuum mehrere Monate, geöffnet ein bis zwei Wochen haltbar.",
+    "cooling": "Im Kühlschrank lagern; Lake schützt vor Austrocknung.",
+    "nutrition": "Eiweiß, Calcium, Fett und verhältnismäßig viel Salz.",
+    "allergies": "Milch (Schafsmilch); enthält Lactose.",
+    "background": "Originaler griechischer Feta besteht mindestens zu 70 Prozent aus Schafsmilch und zu höchstens 30 Prozent aus Ziegenmilch; der Name ist in der EU geschützt.",
+    "tags": [
+      "Käse",
+      "Griechisch",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "feta-kuh",
+    "name": "Feta (Kuhmilch)",
+    "category": "Milchprodukte",
+    "defaultUnit": "g",
+    "preparation": "Zerbröseln oder würfeln und in Salaten, Ofengerichten, Pasteten und als Topping verwenden. Schmilzt beim Erhitzen etwas cremiger als Schafsfeta.",
+    "storage": "Im Kühlschrank dicht verpackt oder in Lake lagern.",
+    "stock": "Milder Feta für Alltagsküche und Ofengerichte.",
+    "freshness": "Im Vakuum mehrere Wochen haltbar; geöffnet schnell verbrauchen.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Eiweiß, Calcium, Fett; Salzgehalt je nach Lake unterschiedlich.",
+    "allergies": "Milch (Kuhmilch); enthält Lactose.",
+    "background": "In Deutschland wird Feta aus Kuhmilch hergestellt und darf nicht als originaler griechischer Feta bezeichnet werden; er ist milder und cremiger.",
+    "tags": [
+      "Käse",
+      "Mild",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "feta-ziege",
+    "name": "Feta (Ziegenmilch)",
+    "category": "Milchprodukte",
+    "defaultUnit": "g",
+    "preparation": "Zerbröseln und in warmen Ofengerichten, Salaten und zu Kräutern servieren. Durch das kräftige Aroma sparsamer dosieren.",
+    "storage": "Im Kühlschrank in Lake oder dicht verpackt lagern.",
+    "stock": "Würziger Ziegenkäse für mediterrane Gerichte.",
+    "freshness": "Im Vakuum mehrere Wochen haltbar; geöffnet rasch verbrauchen.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Eiweiß, Calcium, Fett; Ziegenmilchfett ist fein emulgiert.",
+    "allergies": "Milch (Ziegenmilch); enthält Lactose.",
+    "background": "Ziegenfeta hat ein kräftigeres, leicht säuerliches Aroma und wird aus pasteurisierter Ziegenmilch in Lake gereift.",
+    "tags": [
+      "Käse",
+      "Ziegenkäse",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "pfeffer-schwarz",
+    "name": "Schwarzer Pfeffer",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Körner in der Gewürzmühle erst unmittelbar vor dem Gebrauch mahlen; grob zerstoßen für Krusten und Marinaden, fein gemahlen für Saucen.",
+    "storage": "Ganze Körner dunkel und luftdicht lagern; gemahlen zügig verbrauchen.",
+    "stock": "Allrounder für fast alle herzhaften Gerichte.",
+    "freshness": "Körner ein bis zwei Jahre aromatisch; gemahlen verliert er schnell an Duft.",
+    "cooling": "Trocken und dunkel lagern.",
+    "nutrition": "Piperin regt die Verdauung an; als Gewürz mengenmäßig gering.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Schwarzer Pfeffer entsteht aus unreifen, getrockneten Früchten des Pfefferstrauchs; er hat die kräftigste Schärfe der Pfefferarten.",
+    "tags": [
+      "Gewürz",
+      "Grundzutat"
+    ]
+  },
+  {
+    "id": "pfeffer-weiss",
+    "name": "Weißer Pfeffer",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Fein gemahlen für helle Saucen, Kartoffelgerichte, Fisch und Suppen, in denen dunkle Pfefferstückchen stören. Kürzer und schärfer, aber weniger blumig als schwarzer Pfeffer.",
+    "storage": "Dunkel und luftdicht lagern.",
+    "stock": "Gewürz für helle Saucen und feine Gerichte.",
+    "freshness": "Körner lange haltbar, gemahlen wenige Monate aromatisch.",
+    "cooling": "Trocken und dunkel lagern.",
+    "nutrition": "Piperin; geringe Mengen an Mineralstoffen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Für weißen Pfeffer werden reife Pfefferbeeren von der Schale befreit und getrocknet; das Ergebnis ist hell und besonders scharf im Abgang.",
+    "tags": [
+      "Gewürz",
+      "Fein"
+    ]
+  },
+  {
+    "id": "pfeffer-gruen",
+    "name": "Grüner Pfeffer",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Eingelegte grüne Pfefferbeeren abtropfen und als ganze Beeren zu Saucen, Fisch und Geflügel geben; getrocknete Beeren vor dem Mahlen kurz in Flüssigkeit einweichen.",
+    "storage": "Eingelegt im Glas im Kühlschrank; getrocknet dunkel und luftdicht lagern.",
+    "stock": "Fruchtige Pfeffernote für Saucen und feine Gerichte.",
+    "freshness": "Eingelegt nach dem Öffnen einige Wochen; getrocknet viele Monate.",
+    "cooling": "Eingelegt im Kühlschrank lagern.",
+    "nutrition": "Piperin und ätherische Öle; mild bis mittel scharf.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Grüner Pfeffer wird unreif geerntet und entweder in Lake eingelegt oder gefriergetrocknet; er schmeckt frischer und harziger als schwarzer Pfeffer.",
+    "tags": [
+      "Gewürz",
+      "Fruchtig"
+    ]
+  },
+  {
+    "id": "pfeffer-rosa",
+    "name": "Rosa Pfefferbeeren",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Beeren grob zerstoßen oder in der Mühle mahlen; für Salate, Dressings, Fisch und Kanninchen. Nicht mit schwarzem Pfeffer verwechseln und nur mild dosieren.",
+    "storage": "Trocken und luftdicht lagern, vor Licht schützen.",
+    "stock": "Fruchtig-harzige Garnitur für feine Gerichte.",
+    "freshness": "Getrocknet viele Monate, aromatisch.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Enthält ätherische Öle, kaum Piperin; milde Schärfe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Rosa Pfefferbeeren stammen vom peruanischen Pfefferbaum und sind botanisch keine Verwandten des echten Pfeffers.",
+    "tags": [
+      "Gewürz",
+      "Scharf"
+    ]
+  },
+  {
+    "id": "pfeffer-szechuan",
+    "name": "Szechuanpfeffer",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Beeren in der Pfanne trocken rösten, bis sie duften, dann mahlen. Für Marinaden, Öl, Currys und chinesische Gerichte; sparsam verwenden.",
+    "storage": "Dunkel und luftdicht lagern, schnell verbrauchen.",
+    "stock": "Aromatischer Vorrat für chinesische und asiatische Küche.",
+    "freshness": "Ganze Beeren etwa sechs bis zwölf Monate aromatisch.",
+    "cooling": "Trocken und dunkel lagern.",
+    "nutrition": "Enthält Hydroxy-Alpha-Sanshool, das ein leichtes Kribbeln auslöst; nicht scharf im Capsaicin-Sinn.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Botanisch kein Pfeffer, sondern die Beere eines Zitrusgewächses; das Aroma erinnert an Zitrone, Sandelholz und Betelnuss.",
+    "tags": [
+      "Gewürz",
+      "Asiatisch",
+      "Scharf"
+    ]
+  },
+  {
+    "id": "korianderblatt",
+    "name": "Korianderblatt",
+    "category": "Kräuter",
+    "defaultUnit": "Bund",
+    "preparation": "Frisches Koriandergrün waschen, trocken schütteln und Stiele sowie Blätter fein schneiden. Getrocknetes Korianderblatt ist milder und wird in Gerichten mitgekocht.",
+    "storage": "Frisch im Kühlschrank in feuchtem Tuch; getrocknet dunkel und luftdicht lagern.",
+    "stock": "Beliebtes Kraut für asiatische, indische und mexikanische Gerichte.",
+    "freshness": "Frisch ein bis zwei Wochen; getrocknet viele Monate.",
+    "cooling": "Frisch im Kühlschrank lagern; nicht waschen, bis es verwendet wird.",
+    "nutrition": "Enthält Vitamin K, Vitamin A und ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Korianderblatt und Koriandersamen stammen von derselben Pflanze, schmecken aber völlig verschieden: das Blatt frisch-zitrisch, der Samen warm-nussig mit Zitrusnote.",
+    "tags": [
+      "Kräuter",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "koriandersamen",
+    "name": "Koriandersamen",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Ganze Samen kurz trocken anrösten, bis sie duften, dann im Mörser oder der Gewürzmühle mahlen. Für Currys, Marinaden, Brotgewürze und Gemüsegerichte.",
+    "storage": "Ganze Samen dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für Currys, Pickles und Gewürzmischungen.",
+    "freshness": "Ganze Samen ein bis zwei Jahre haltbar; gemahlen kürzer.",
+    "cooling": "Trocken und dunkel lagern.",
+    "nutrition": "Ätherische Öle und geringe Mengen Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Koriandersamen werden getrocknet und reifen nach; ihr Aroma erinnert an Zitrus mit einer warmen, leicht süßlichen Note.",
+    "tags": [
+      "Gewürz",
+      "Curry",
+      "Mörser"
+    ]
+  },
+  {
+    "id": "nelken",
+    "name": "Nelken",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Nelken sehr sparsam in Schmorgerichten, Glühwein, Gewürzmischungen und eingelegtem Gemüse mitziehen lassen; vor dem Servieren entfernen. Gemahlen nur eine Messerspitze verwenden.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Kräftiges Gewürz für Schmorgerichte und süße Gebäck.",
+    "freshness": "Ganze Nelken über ein Jahr haltbar; gemahlen schnell aromatisch abnehmend.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Reich an Eugenol, wirkt antibakteriell und betäubt leichte Zahnschmerzen in der traditionellen Verwendung.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Nelken sind die getrockneten Blütenknospen des Gewürznelkenbaums; zu viel davon überdeckt leicht feinere Aromen.",
+    "tags": [
+      "Gewürz",
+      "Winter",
+      "Schmoren"
+    ]
+  },
+  {
+    "id": "liebstoeckel",
+    "name": "Liebstöckel (Maggikraut)",
+    "category": "Kräuter",
+    "defaultUnit": "Zweig",
+    "preparation": "Frische Blätter waschen, in Streifen schneiden und am Ende in Suppen, Eintöpfe und Kartoffelgerichte geben. Getrocknetes Liebstöckel sparsam verwenden, da es kräftiger ist.",
+    "storage": "Frisch im Kühlschrank in Tuch; getrocknet dunkel und luftdicht lagern.",
+    "stock": "Kräftiges Küchenkraut mit sellerieartigem Aroma.",
+    "freshness": "Frisch etwa eine Woche; getrocknet ein Jahr.",
+    "cooling": "Frisch kühl lagern.",
+    "nutrition": "Enthält ätherische Öle, Vitamin C und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Der Name Maggikraut stammt vom würzigen, an Würzsaucen erinnernden Aroma; in der klassischen Küche würzt es Rinderbrühe und Kartoffelsuppen.",
+    "tags": [
+      "Kräuter",
+      "Suppe"
+    ]
+  },
+  {
+    "id": "rosmarin-frisch",
+    "name": "Rosmarin (frisch)",
+    "category": "Kräuter",
+    "defaultUnit": "Zweig",
+    "preparation": "Nadeln von den harten Stielen zupfen und fein hacken oder ganze Zweige zum Aromatisieren von Braten, Kartoffeln, Focaccia und Öl verwenden. Vor dem Servieren entfernen.",
+    "storage": "Im Kühlschrank in feuchtem Tuch oder locker verpackt lagern.",
+    "stock": "Frisches Kraut für mediterrane und Ofengerichte.",
+    "freshness": "Im Kühlschrank etwa ein bis zwei Wochen haltbar.",
+    "cooling": "Kühl lagern; nicht lange in Wasser legen.",
+    "nutrition": "Enthält Rosmarinsäure, ätherische Öle und Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Rosmarin wächst im Mittelmeerraum und ist winterhart; frische Zweige sind aromatischer als getrocknete Nadeln und zum Aromatisieren von Öl besonders geeignet.",
+    "tags": [
+      "Kräuter",
+      "Mediterran"
+    ]
+  },
+  {
+    "id": "rosmarin-gerebelt",
+    "name": "Rosmarin (gerebelt)",
+    "category": "Kräuter",
+    "defaultUnit": "TL",
+    "preparation": "Getrocknete Nadeln zwischen den Fingern zerrieben zu Kartoffelgerichten, Focaccia, Lamm und Ölen geben. Da das Aroma intensiver ist als beim frischen Zweig, sparsam dosieren und in Flüssigkeit mitziehen lassen.",
+    "storage": "Dunkel, trocken und luftdicht lagern.",
+    "stock": "Getrockneter Vorrat für Wintergerichte und Würzmischungen.",
+    "freshness": "Gerebelt etwa ein Jahr aromatisch.",
+    "cooling": "Trocken und dunkel lagern.",
+    "nutrition": "Ätherische Öle; mengenmäßig gering.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Gerebelter Rosmarin ist von den Stielen gelöst und getrocknet; er hält länger als frische Zweige, braucht aber etwas Zeit, um sein Aroma abzugeben.",
+    "tags": [
+      "Kräuter",
+      "Vorrat"
+    ]
+  },
+  {
+    "id": "oregano",
+    "name": "Oregano",
+    "category": "Kräuter",
+    "defaultUnit": "TL",
+    "preparation": "Getrocknet zwischen den Fingern zerrieben in Tomatensaucen, Pizza, Ofengemüse und mediterrane Marinaden geben. Frisch am Ende über den Teller streuen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz der mediterranen Küche.",
+    "freshness": "Getrocknet ein Jahr aromatisch; mit frischem Blatt deutlich kürzer.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Enthält ätherische Öle, Vitamin K und Antioxidantien.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Oregano ist ein Lippenblütler aus dem Mittelmeerraum; getrocknet ist sein Aroma intensiver als frisch, weshalb er meist in warme Gerichte kommt.",
+    "tags": [
+      "Kräuter",
+      "Mediterran",
+      "Italienisch"
+    ]
+  },
+  {
+    "id": "thymian",
+    "name": "Thymian",
+    "category": "Kräuter",
+    "defaultUnit": "TL",
+    "preparation": "Frische Blättchen abstreifen und mitbraten; getrocknete Zweige in Suppen, Schmorgerichten und Kräuterbutter mitziehen lassen. Passt zu Pilzen, Kartoffeln und Gemüse.",
+    "storage": "Frisch im Kühlschrank; getrocknet dunkel und luftdicht.",
+    "stock": "Kräuter für mediterrane und winterliche Gerichte.",
+    "freshness": "Frisch etwa eine Woche; getrocknet ein Jahr.",
+    "cooling": "Frisch kühl lagern.",
+    "nutrition": "Ätherische Öle, Eisen und Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Thymian ist ein robustes Mittelmeerkraut mit holzigem Stängel; Zitronenthymian bringt zusätzlich eine frische Zitrusnote.",
+    "tags": [
+      "Kräuter",
+      "Mediterran"
+    ]
+  },
+  {
+    "id": "basilikum",
+    "name": "Basilikum",
+    "category": "Kräuter",
+    "defaultUnit": "Bund",
+    "preparation": "Frische Blätter vorsichtig waschen, trocken tupfen und in Streifen schneiden oder ganze Blätter übergeben. Nicht mitkochen, sondern erst am Ende zugeben.",
+    "storage": "Im Kühlschrank in einem Glas Wasser oder feuchtem Tuch lagern; getrocknet nur als Wintervorrat.",
+    "stock": "Frisches Kraut für Pesto, Tomaten und italienische Gerichte.",
+    "freshness": "Frisch nur wenige Tage haltbar; getrocknet ein Jahr.",
+    "cooling": "Kühl lagern, nicht einfrieren, wenn frische Blätter erhalten bleiben sollen.",
+    "nutrition": "Enthält ätherische Öle, Vitamin K und Antioxidantien.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Basilikum ist ein Lippenblütler aus Südostasien; die Sorten reichen von Genoveser Basilikum für Pesto bis zu thailändischem Basilikum mit Anisnote.",
+    "tags": [
+      "Kräuter",
+      "Italienisch"
+    ]
+  },
+  {
+    "id": "petersilie",
+    "name": "Petersilie",
+    "category": "Kräuter",
+    "defaultUnit": "Bund",
+    "preparation": "Glatte Petersilie fein hacken und für Saucen, Suppen, Salate und als Garnitur verwenden; krause Petersilie ist dekorativer. Stiele mitverwenden, sie tragen viel Aroma.",
+    "storage": "Im Kühlschrank in feuchtem Tuch; getrocknet nur als Vorrat.",
+    "stock": "Alltagskraut für fast jede Küche.",
+    "freshness": "Frisch etwa eine Woche haltbar.",
+    "cooling": "Kühl lagern.",
+    "nutrition": "Reich an Vitamin C, Vitamin K und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Petersilie stammt aus dem Mittelmeerraum; glatte Sorten sind aromatischer, krause Sorten winterhärter und beliebt als Garnitur.",
+    "tags": [
+      "Kräuter",
+      "Alltag"
+    ]
+  },
+  {
+    "id": "dill",
+    "name": "Dill",
+    "category": "Kräuter",
+    "defaultUnit": "Bund",
+    "preparation": "Zartes Grün fein schneiden und am Ende an Gurken, Kartoffeln, Fisch, Quark und Dips geben. Dillspitzen auch zum Einlegen von Gurken verwenden.",
+    "storage": "Im Kühlschrank in feuchtem Tuch lagern.",
+    "stock": "Frisches Kraut für Gurken, Kartoffeln und nordische Küche.",
+    "freshness": "Frisch etwa eine Woche haltbar.",
+    "cooling": "Kühl lagern; getrocknet verliert er viel Aroma.",
+    "nutrition": "Enthält Vitamin C, Vitamin A und ätherische Öle.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Dill wächst schnell und wird in Skandinavien, Russland und der deutschen Küche gern zu Gurken und Kartoffeln verwendet.",
+    "tags": [
+      "Kräuter",
+      "Nordisch"
+    ]
+  },
+  {
+    "id": "schnittlauch",
+    "name": "Schnittlauch",
+    "category": "Kräuter",
+    "defaultUnit": "Bund",
+    "preparation": "Mit der Schere in feine Röllchen schneiden und roh auf Suppen, Kartoffeln, Eier, Quark und Salate geben. Nicht lange mitkochen.",
+    "storage": "Im Kühlschrank in feuchtem Tuch oder in Wasser stehend lagern.",
+    "stock": "Frisches Röllchenkraut für feine Abrundung.",
+    "freshness": "Frisch etwa eine Woche haltbar.",
+    "cooling": "Kühl lagern.",
+    "nutrition": "Enthält Vitamin C, Vitamin K und Schwefelverbindungen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Schnittlauch ist verwandt mit Zwiebel und Knoblauch und wächst als mehrjähriges Kraut; die Blüten sind ebenfalls essbar.",
+    "tags": [
+      "Kräuter",
+      "Alltag"
+    ]
+  },
+  {
+    "id": "majoran",
+    "name": "Majoran",
+    "category": "Kräuter",
+    "defaultUnit": "TL",
+    "preparation": "Getrocknet zwischen den Fingern zerrieben zu Kartoffelsuppe, Kraut, Wurst- und Gemüsegerichten. Frisch am Ende zugeben; sparsam dosieren, da das Aroma kräftig ist.",
+    "storage": "Getrocknet dunkel und luftdicht lagern; frisch im Kühlschrank.",
+    "stock": "Kräuter für deftige deutsche und mediterrane Gerichte.",
+    "freshness": "Getrocknet ein Jahr; frisch wenige Tage.",
+    "cooling": "Trocken lagern; frisch kühlen.",
+    "nutrition": "Ätherische Öle, Eisen und Vitamin A.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Majoran ist ein wärmeliebendes Lippenblütlerkraut; getrocknet schmeckt er intensiver und ergänzt Kartoffelsuppe und Sauerkraut.",
+    "tags": [
+      "Kräuter",
+      "Deutsch"
+    ]
+  },
+  {
+    "id": "salbei",
+    "name": "Salbei",
+    "category": "Kräuter",
+    "defaultUnit": "Zweig",
+    "preparation": "Frische Blätter kurz in Butter oder Öl auslassen und zu Pasta, Gnocchi, Kürbis und Bohnen geben; getrocknete Blätter sparsam verwenden, da das Aroma herb und intensiv ist.",
+    "storage": "Frisch im Kühlschrank; getrocknet dunkel und luftdicht.",
+    "stock": "Herbes Kraut für italienische und herbstliche Gerichte.",
+    "freshness": "Frisch etwa eine Woche; getrocknet ein Jahr.",
+    "cooling": "Frisch kühl lagern.",
+    "nutrition": "Enthält ätherische Öle, Gerbstoffe und Antioxidantien.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Salbei wächst im Mittelmeerraum und wird auch als Heilkraut genutzt; die Blätter sind samtig und sehr aromatisch.",
+    "tags": [
+      "Kräuter",
+      "Mediterran"
+    ]
+  },
+  {
+    "id": "estragon",
+    "name": "Estragon",
+    "category": "Kräuter",
+    "defaultUnit": "Zweig",
+    "preparation": "Frische Blätter fein schneiden und zu Saucen, Geflügel, Fisch, Eiern und Kräuteressig geben; getrocknet nur in kleinen Mengen, da das Aroma an Intensität verliert.",
+    "storage": "Frisch im Kühlschrank in feuchtem Tuch; getrocknet dunkel lagern.",
+    "stock": "Feines Kraut für französische Saucen und Kräuteressig.",
+    "freshness": "Frisch wenige Tage; getrocknet ein Jahr.",
+    "cooling": "Frisch kühl lagern.",
+    "nutrition": "Ätherische Öle, Vitamin C und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Estragon gehört zur Gruppe der Artemisia-Arten; französischer Estragon ist feiner und aromatischer als russischer Estragon.",
+    "tags": [
+      "Kräuter",
+      "Französisch"
+    ]
+  },
+  {
+    "id": "bohnenkraut",
+    "name": "Bohnenkraut",
+    "category": "Kräuter",
+    "defaultUnit": "Zweig",
+    "preparation": "Zweige mit Bohnen, Erbsen und Linsengerichten garen; getrocknet zwischen den Fingern zerrieben oder frisch fein geschnitten. Passt auch zu Kartoffeln und Schmorgerichten.",
+    "storage": "Frisch im Kühlschrank; getrocknet dunkel und luftdicht.",
+    "stock": "Klassisches Kraut für Hülsenfrüchte.",
+    "freshness": "Frisch etwa eine Woche; getrocknet ein Jahr.",
+    "cooling": "Frisch kühl lagern.",
+    "nutrition": "Enthält ätherische Öle und Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Bohnenkraut ist ein wärmeliebendes Lippenblütlerkraut mit pfeffrigem Aroma; sein Name verrät die traditionelle Verwendung zu Bohnen.",
+    "tags": [
+      "Kräuter",
+      "Hülsenfrüchte"
+    ]
+  },
+  {
+    "id": "baerlauch",
+    "name": "Bärlauch",
+    "category": "Kräuter",
+    "defaultUnit": "Blatt",
+    "preparation": "Frische Blätter gründlich waschen, trocken tupfen und roh in Pesto, Salate, Suppen und Butter verwenden; nur kurz erhitzen, damit das Aroma bleibt.",
+    "storage": "Frisch im Kühlschrank in feuchtem Tuch; oder zu Pesto verarbeiten und einfrieren.",
+    "stock": "Frühlingskraut mit kräftigem Knoblaucharoma.",
+    "freshness": "Frisch nur wenige Tage haltbar; Pesto im Kühlschrank etwa eine Woche.",
+    "cooling": "Kühl lagern; nicht mit anderen grünen Blättern verwechseln.",
+    "nutrition": "Ätherische Schwefelverbindungen, Vitamin C und Eisen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Bärlauch treibt im Frühling in schattigen Wäldern aus; die Blätter duften beim Reiben stark nach Knoblauch und blühen weiß.",
+    "tags": [
+      "Kräuter",
+      "Frühling"
+    ]
+  },
+  {
+    "id": "lorbeerblatt",
+    "name": "Lorbeerblatt",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Blatt",
+    "preparation": "Ganze Blätter in Suppen, Eintöpfe, Schmorgerichte und Reiswasser geben und vor dem Servieren entfernen. Getrocknet intensiver als frisch; sparsam verwenden.",
+    "storage": "Trocken und dunkel lagern.",
+    "stock": "Grundgewürz für Brühen und Schmorgerichte.",
+    "freshness": "Getrocknet ein bis zwei Jahre haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Ätherische Öle; mengenmäßig gering.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Lorbeerblätter stammen vom Lorbeerbaum im Mittelmeerraum; sie geben Gerichten eine warme, leicht herbe Note und werden meist entfernt, da sie hart bleiben.",
+    "tags": [
+      "Gewürz",
+      "Schmoren"
+    ]
+  },
+  {
+    "id": "kuemmel",
+    "name": "Kümmel",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Ganze Samen trocken anrösten und im Mörser zerstoßen oder gemahlen zu Kraut, Kartoffeln, Sauerteigbrot und Käse geben. Sparsam dosieren.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Grundgewürz für Brot, Kraut und Kartoffeln.",
+    "freshness": "Ganze Samen ein bis zwei Jahre haltbar; gemahlen kürzer.",
+    "cooling": "Trocken lagern.",
+    "nutrition": "Enthält Cuminaldehyd, das die Verdauung anregt; Eisen und Calcium.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Kümmel gehört zur Familie der Doldenblütler und ist in der mittel- und osteuropäischen Küche ein Klassiker zu Kohl und Brot.",
+    "tags": [
+      "Gewürz",
+      "Deutsch"
+    ]
+  },
+  {
+    "id": "fenchelsamen",
+    "name": "Fenchelsamen",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Ganze Samen anrösten und zerstoßen; zu Gewürzmischungen, Currys, Sauerkraut, Brot und gebratenem Gemüse geben. Für Tee kurz aufgießen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Gewürz mit süßlich-anisigem Aroma.",
+    "freshness": "Ganze Samen ein bis zwei Jahre haltbar.",
+    "cooling": "Trocken lagern.",
+    "nutrition": "Ätherische Öle, Ballaststoffe und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene; Doldenblütler.",
+    "background": "Fenchelsamen schmecken nach Anis und werden in Indien, im Mittelmeerraum und in Deutschland für Brot, Pickles und Chakalaka genutzt.",
+    "tags": [
+      "Gewürz",
+      "Anis"
+    ]
+  },
+  {
+    "id": "kreuzkuemmel",
+    "name": "Kreuzkümmel (Cumin)",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Ganze Samen kurz trocken rösten und mahlen oder gemahlen in Öl anschwitzen. Unverzichtbar für Currys, Chilis, Hummus und orientale Gerichte.",
+    "storage": "Dunkel, trocken und luftdicht lagern.",
+    "stock": "Grundgewürz der indischen, mexikanischen und arabischen Küche.",
+    "freshness": "Ganze Samen ein bis zwei Jahre haltbar; gemahlen etwa sechs Monate aromatisch.",
+    "cooling": "Trocken lagern.",
+    "nutrition": "Enthält ätherische Öle wie Cuminaldehyd, Eisen und Calcium.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Kreuzkümmel ist ein Doldenblütler und nicht mit Kümmel verwandt; sein Aroma ist erdig-warm und bildet die Basis vieler Gewürzmischungen.",
+    "tags": [
+      "Gewürz",
+      "Curry",
+      "Orient"
+    ]
+  },
+  {
+    "id": "muskatnuss",
+    "name": "Muskatnuss",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Nuss auf der Muskatreibe frisch reiben; für Kartoffelgerichte, Bechamel, Spinat, Pastinaken und Gebäck. Sparsam dosieren, frisch gerieben ist sie sehr intensiv.",
+    "storage": "Ganze Nüsse trocken und dunkel lagern; gemahlen schnell an Aroma verlieren.",
+    "stock": "Gewürz für milde Saucen, Kartoffeln und Süßes.",
+    "freshness": "Ganze Nuss über ein Jahr haltbar; gemahlen wenige Monate.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Ätherische Öle; in hohen Dosen unverträglich, als Gewürz unbedenklich.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Muskatnuss ist der Samen des Muskatbaums aus den Molukken; frisch gerieben hat sie ein feines, blumiges Aroma.",
+    "tags": [
+      "Gewürz",
+      "Süß",
+      "Muskatreibe"
+    ]
+  },
+  {
+    "id": "zimt",
+    "name": "Zimt",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Zimtstangen in Schmorgerichten, Glühwein, Reisgerichten und Tees mitziehen lassen; gemahlenen Zimt in Gebäck, Breie und Obstgerichte geben. Cassia-Zimt ist kräftiger, Ceylon-Zimt feiner.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Gewürz für Süßes, Backwaren und orientale Gerichte.",
+    "freshness": "Stangen viele Monate haltbar; gemahlen einige Monate aromatisch.",
+    "cooling": "Trocken lagern.",
+    "nutrition": "Enthält Zimtaldehyd; Cassia zusätzlich Cumarin, daher nicht in großen Mengen verzehren.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Ceylon-Zimt aus Sri Lanka ist mild und aromatisch, Cassia aus Südchina kräftiger und leicht herb; das unterscheidet auch die Verwendung in Küche und Backstube.",
+    "tags": [
+      "Gewürz",
+      "Backen",
+      "Süß"
+    ]
+  },
+  {
+    "id": "kardamom",
+    "name": "Kardamom",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Grüne Kapseln aufbrechen und die Samen frisch mahlen; für Currys, Chai, Gebäck, Reis und Kaffee. Schwarzer Kardamom ist rauchig und passt zu Schmorgerichten.",
+    "storage": "Ganze Kapseln trocken und dunkel lagern; gemahlen schnell aromatisch abnehmend.",
+    "stock": "Gewürz für indische, nordische und süße Küche.",
+    "freshness": "Ganze Kapseln ein bis zwei Jahre haltbar.",
+    "cooling": "Trocken lagern.",
+    "nutrition": "Ätherische Öle mit Eukalyptus- und Zitrusnoten.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Kardamom werden als Grüner Kardamom (frisch, blumig) und Schwarzer Kardamom (rauchig) unterschieden; beide sind eng mit Ingwer verwandt.",
+    "tags": [
+      "Gewürz",
+      "Indisch",
+      "Süß"
+    ]
+  },
+  {
+    "id": "kurkuma",
+    "name": "Kurkuma",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Gemahlen in Currys, Linsen, Reis und Saucen mitbraten, damit sich das Aroma entfaltet. Frische Kurkumawurzel wie Ingwer schälen und reiben; sie färbt stark.",
+    "storage": "Gemahlen dunkel und luftdicht lagern; frische Wurzel im Kühlschrank.",
+    "stock": "Gewürz für Currys, Farbe und entzündungshemmende Wirkung.",
+    "freshness": "Gemahlen etwa ein Jahr haltbar; Frischwurzel ein bis zwei Wochen.",
+    "cooling": "Frisch kühlen; gemahlen trocken lagern.",
+    "nutrition": "Enthält Curcumin; als Gewürz geringe Mengen, fettlöslich.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Kurkuma wächst in Südasien und gibt Currys ihre gelbe Farbe; sein Aroma ist erdig, leicht bitter und wird durch schwarzen Pfeffer unterstützt.",
+    "tags": [
+      "Gewürz",
+      "Curry",
+      "Indisch"
+    ]
+  },
+  {
+    "id": "ingwer",
+    "name": "Ingwer",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "g",
+    "preparation": "Frische Knolle schälen und reiben oder in feine Scheiben schneiden. Für Tee, Currys, Wok-Gerichte, Marinaden und Süßes; getrocknet als Pulver würziger und weniger frisch.",
+    "storage": "Frisch im Kühlschrank oder bei Zimmertemperatur lagern; getrocknet trocken und dunkel.",
+    "stock": "Rhizom für asiatische, indische und süße Küche.",
+    "freshness": "Frisch zwei bis drei Wochen haltbar; getrocknet viele Monate.",
+    "cooling": "Frisch kühl lagern; nicht nass werden lassen.",
+    "nutrition": "Enthält Gingerol, das wärmend wirkt und die Verdauung unterstützt.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Ingwer ist botanisch ein Rhizom und mit Kurkuma und Kardamom verwandt; junger Ingwer ist milder und saftiger als die ausgereifte Knolle.",
+    "tags": [
+      "Gewürz",
+      "Asiatisch",
+      "Indisch"
+    ]
+  },
+  {
+    "id": "senfkoerner",
+    "name": "Senfkörner",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "TL",
+    "preparation": "Gelbe, braune oder schwarze Senfkörner in Essig oder Sud einlegen oder trocken mahlen; für Pickles, Dressings, Gewürzbutter und Senf.",
+    "storage": "Trocken und luftdicht lagern.",
+    "stock": "Vorrat für Senf, Einlegegut und scharfe Dressings.",
+    "freshness": "Mehrere Jahre haltbar; gemahlen etwa ein Jahr aromatisch.",
+    "cooling": "Trocken lagern; eingelegt im Kühlschrank.",
+    "nutrition": "Enthält Senfölglycoside, die erst durch Zerkleinern und Wasser scharf werden.",
+    "allergies": "Senf (Senfkörner und daraus hergestellte Senfe).",
+    "background": "Weiße Senfkörner sind mild, braune und schwarze scharf; Größe und Farbe bestimmen die Schärfe von Senf und Pickles.",
+    "tags": [
+      "Gewürz",
+      "Einlegen"
+    ]
+  },
+  {
+    "id": "wacholderbeeren",
+    "name": "Wacholderbeeren",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Getrocknete Beeren zerstoßen und zu Sauerkraut, Schmorgerichten, Wild, Marinaden und Brotgewürzen geben. Sparsam dosieren, da sie stark harzig schmecken.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Gewürz für deftige Schmor- und Kohlspeisen.",
+    "freshness": "Getrocknet viele Monate haltbar.",
+    "cooling": "Trocken lagern.",
+    "nutrition": "Ätherische Öle; wirken verdauungsfördernd.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Wacholderbeeren sind keine Beeren, sondern fleischige Zapfen des Wacholderstrauchs; sie werden vor dem Reifen blau-schwarz geerntet und getrocknet.",
+    "tags": [
+      "Gewürz",
+      "Deutsch",
+      "Wild"
+    ]
+  },
+  {
+    "id": "piment",
+    "name": "Piment (Nelkenpfeffer)",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Beeren in Schmorgerichten und Gewürzmischungen mitziehen lassen; gemahlen in Marinaden, Gebäck und deftigen Eintöpfen. Aroma erinnert an Zimt, Nelke und Muskat.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Allroundgewürz für Schmorgerichte und Gewürzmischungen.",
+    "freshness": "Ganze Beeren etwa ein Jahr haltbar; gemahlen kürzer.",
+    "cooling": "Trocken lagern.",
+    "nutrition": "Enthält Eugenol und ätherische Öle; sparsam verwenden.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Piment wird auch Allspice genannt, weil das Aroma an mehrere Gewürze erinnert; die Beeren stammen vom Pimentbaum in Mittelamerika.",
+    "tags": [
+      "Gewürz",
+      "Winter"
+    ]
+  },
+  {
+    "id": "sternanis",
+    "name": "Sternanis",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Ganze Sterne in Brühen, Schmorgerichten, Reis und Glühwein mitziehen lassen und entfernen; gemahlen sparsam in Gebäck und Gewürzmischungen einsetzen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Gewürz mit Anisnote für Schmorgerichte und Süßes.",
+    "freshness": "Ganze Sterne ein bis zwei Jahre haltbar.",
+    "cooling": "Trocken lagern.",
+    "nutrition": "Ätherische Öle mit Anethol; in großen Mengen ungeeignet, als Gewürz harmlos.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Sternanis ist die getrocknete Frucht eines Magnoliengewächses aus Asien; nicht mit dem giftigen japanischen Sternanis verwechseln.",
+    "tags": [
+      "Gewürz",
+      "Asiatisch",
+      "Winter"
+    ]
+  },
+  {
+    "id": "safran",
+    "name": "Safran",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Prise",
+    "preparation": "Einige Fäden in warmer Flüssigkeit zehn Minuten einweichen und mit der Flüssigkeit als Farbe und Aroma zugeben. Für Risotto, Paella und helle Saucen sparsam verwenden.",
+    "storage": "Dunkel, trocken und luftdicht lagern, vor Feuchtigkeit schützen.",
+    "stock": "Spezialgewürz für Farbe und feines Aroma.",
+    "freshness": "Bei guter Lagerung zwei bis drei Jahre haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Enthält Crocin und Safranal; als Gewürz geringe Mengen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Safran wird aus den Fäden der Krokusblüte von Hand geerntet und gilt deshalb als teuerstes Gewürz der Welt; er färbt Speisen goldgelb.",
+    "tags": [
+      "Gewürz",
+      "Fein"
+    ]
+  },
+  {
+    "id": "vanilleschote",
+    "name": "Vanilleschote",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "Stk.",
+    "preparation": "Schote längs aufschlitzen, das Mark auskratzen und mit der Schote in Milch, Sahne oder Zucker ziehen lassen. Getrocknete Schote nach dem Auskochen noch zum Aromatisieren von Zucker nutzen.",
+    "storage": "Dunkel und luftdicht lagern, nicht im Kühlschrank.",
+    "stock": "Gewürz für Süßspeisen, Gebäck und Desserts.",
+    "freshness": "Bei richtiger Lagerung Jahre haltbar.",
+    "cooling": "Trocken und dunkel lagern.",
+    "nutrition": "Enthält Vanillin und ätherische Öle; mengenmäßig gering.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Vanilleschoten sind die fermentierten und getrockneten Kapselfrüchte einer Orchidee; hochwertige Schoten sind biegsam und duften intensiv.",
+    "tags": [
+      "Gewürz",
+      "Süß",
+      "Backen"
+    ]
+  },
+  {
+    "id": "curryblaetter",
+    "name": "Curryblätter",
+    "category": "Kräuter",
+    "defaultUnit": "Zweig",
+    "preparation": "Frische Blätter in heißem Öl kurz anbraten, bis sie duften, dann zu Currys, Dal und Reisgerichten zugeben; getrocknete Blätter mitkochen und vor dem Servieren entfernen.",
+    "storage": "Frisch im Kühlschrank; getrocknet dunkel und luftdicht lagern.",
+    "stock": "Indisches Gewürz für Currys und Dal.",
+    "freshness": "Frisch etwa eine Woche; getrocknet ein Jahr.",
+    "cooling": "Frisch kühl lagern.",
+    "nutrition": "Ätherische Öle, Vitamin A und Antioxidantien.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Curryblätter stammen vom Currybaum, einem Mittelmeerlaubbaum; sie werden vor allem in der südindischen Küche in heißem Fett aromatisiert.",
+    "tags": [
+      "Kräuter",
+      "Indisch"
+    ]
+  },
+  {
+    "id": "champignon-braun",
+    "name": "Braune Champignons",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "Mit feuchtem Tuch putzen, Stielenden abschneiden und in Scheiben oder Würfel schneiden. In heißen Fett portionsweise anbraten, damit sie Wasser verlieren, ohne zu kochen.",
+    "storage": "Im Kühlschrank in einer Papiertüte lagern, nicht in Plastik einschließen.",
+    "stock": "Alltagspilz mit kräftigerem Aroma als weiße Champignons.",
+    "freshness": "Im Kühlschrank ein bis drei Tage haltbar.",
+    "cooling": "Kühl, aber nicht feucht lagern.",
+    "nutrition": "Enthält Eiweiß, Vitamin D, B-Vitamine und Kalium.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Braune Champignons sind reifere Champignons mit dunklerem Hut und kräftigerem Geschmack; sie eignen sich gut für Saucen und Braten.",
+    "tags": [
+      "Pilz",
+      "Alltag"
+    ]
+  },
+  {
+    "id": "shiitake",
+    "name": "Shiitake",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "Frische Pilze mit Tuch putzen und in Scheiben schneiden; getrocknete Shiitake 20 bis 30 Minuten in warmem Wasser einweichen und die Einweichflüssigkeit als Brühe weiterverwenden.",
+    "storage": "Frisch im Kühlschrank in Papiertüte; getrocknet dunkel und luftdicht.",
+    "stock": "Asiatischer Pilz mit kräftigem Umami-Aroma.",
+    "freshness": "Frisch etwa eine Woche; getrocknet ein Jahr.",
+    "cooling": "Frisch kühl lagern.",
+    "nutrition": "Enthält Lentinan, Vitamin D und viel Umami aus Glutaminsäure.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Shiitake wächst auf Laubholz und ist in Japan und China seit Jahrhunderten beliebt; getrocknet entwickelt er ein besonders intensives Aroma.",
+    "tags": [
+      "Pilz",
+      "Asiatisch",
+      "Umami"
+    ]
+  },
+  {
+    "id": "austernseitling",
+    "name": "Austernseitling",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "In Streifen zupfen oder schneiden und in heißem Fett kräftig anbraten, bis die Ränder knusprig werden. Junge, feste Pilze sind besonders aromatisch.",
+    "storage": "Im Kühlschrank in Papiertüte lagern.",
+    "stock": "Zarter, schnell garender Pilz für Pfanne und Ofen.",
+    "freshness": "Im Kühlschrank etwa drei bis fünf Tage haltbar.",
+    "cooling": "Kühl und trocken lagern.",
+    "nutrition": "Eiweiß, B-Vitamine und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Der Austernseitling wächst in überlappenden Fruchtkörpern an Laubholz; sein Name bezieht sich auf die austernartige Hutform.",
+    "tags": [
+      "Pilz",
+      "Ofengemüse"
+    ]
+  },
+  {
+    "id": "kraeuterseitling",
+    "name": "Kräuterseitling",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "Stiele und Hüte in Scheiben schneiden und wie Champignons braten oder grillen; junge Pilze sind bissfest und nussig.",
+    "storage": "Im Kühlschrank in Papiertüte lagern.",
+    "stock": "Fester Pilz für Braten, Grillen und Pasta.",
+    "freshness": "Im Kühlschrank etwa eine Woche haltbar.",
+    "cooling": "Kühl lagern.",
+    "nutrition": "Eiweiß, B-Vitamine und Ballaststoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Der Kräuterseitling ist ein gezüchteter Verwandter des Austernseitlings mit festerem Fleisch und leicht würzigem Aroma.",
+    "tags": [
+      "Pilz",
+      "Braten"
+    ]
+  },
+  {
+    "id": "pfifferling",
+    "name": "Pfifferlinge",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "Vorsichtig putzen, feste Stielenden abschneiden und nicht waschen, sondern mit Tuch säubern. Ganze Pilze in Butter/Öl scharf anbraten, erst danach salzen und pfeffern.",
+    "storage": "Im Kühlschrank in Papiertüte lagern; schnell verarbeiten.",
+    "stock": "Waldpilz mit pfeffrigem Aroma.",
+    "freshness": "Frisch nur zwei bis drei Tage haltbar.",
+    "cooling": "Kühl und trocken lagern.",
+    "nutrition": "Enthält Eiweiß, Vitamin D und Mineralsalze.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Pfifferlinge wachsen in Symbiose mit Bäumen und haben lamellenartige Leisten statt echter Lamellen; sie sollten nie roh gegessen werden.",
+    "tags": [
+      "Pilz",
+      "Waldpilz"
+    ]
+  },
+  {
+    "id": "steinpilz",
+    "name": "Steinpilz (frisch)",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "Mit feuchtem Tuch putzen, Schwamm bei Bedarf entfernen und in dicke Scheiben schneiden. In heißem Öl oder Butter von beiden Seiten kräftig anbraten, erst danach salzen.",
+    "storage": "Im Kühlschrank in Papiertüte, maximal ein bis zwei Tage lagern.",
+    "stock": "Edelpilz mit nussigem Aroma für Pfanne und Pasta.",
+    "freshness": "Frisch sehr kurz haltbar; am besten am Tag des Kaufs verarbeiten.",
+    "cooling": "Kühl lagern; nicht in Plastik.",
+    "nutrition": "Eiweiß, Vitamin D und Umami-Stoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Der Steinpilz ist ein beliebter Speisepilz der Laub- und Nadelwälder; sein dicker Stiel und der weiße Schwamm an der Hutunterseite prägen ihn.",
+    "tags": [
+      "Pilz",
+      "Waldpilz",
+      "Edel"
+    ]
+  },
+  {
+    "id": "steinpilz-getrocknet",
+    "name": "Steinpilze (getrocknet)",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "In warmem Wasser 20 bis 30 Minuten einweichen, gut ausdrücken, fein hacken und in Gerichte geben. Die Einweichflüssigkeit durch ein Sieb gießen und als Brühe verwenden.",
+    "storage": "Dunkel, trocken und luftdicht lagern.",
+    "stock": "Intensiver Vorrat für Saucen, Risotto und Brühen.",
+    "freshness": "Getrocknet ein bis zwei Jahre aromatisch.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Konzentriertes Umami und Mineralstoffe; durch den Wasserentzug hohe Nährstoffdichte.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Getrocknete Steinpilze sind in der italienischen und mitteleuropäischen Küche ein Klassiker für Risotto und Pilzsaucen; das Trocknen intensiviert das Aroma.",
+    "tags": [
+      "Pilz",
+      "Vorrat",
+      "Umami"
+    ]
+  },
+  {
+    "id": "morchel",
+    "name": "Morchel",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "Getrocknete Morcheln 30 Minuten in warmem Wasser einweichen, mehrfach spülen und 10 bis 15 Minuten mitgaren; frische Morcheln gründlich waschen und kurz garen. Nie roh verzehren.",
+    "storage": "Frisch im Kühlschrank in Papiertüte oder getrocknet dunkel und luftdicht.",
+    "stock": "Aromatischer Frühlingspilz für Saucen und Risotto.",
+    "freshness": "Frisch wenige Tage; getrocknet ein Jahr.",
+    "cooling": "Frisch kühl lagern; getrocknet trocken lagern.",
+    "nutrition": "Eiweiß, Vitamin D und Mineralstoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Morcheln haben eine wabenartige Kappe und wachsen im Frühling; ihr hohler Stiel und das nussige Aroma machen sie zu einer Delikatesse.",
+    "tags": [
+      "Pilz",
+      "Frühling",
+      "Edel"
+    ]
+  },
+  {
+    "id": "enoki",
+    "name": "Enoki-Pilze",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "Untere feste Stängelbasis abschneiden, Büschel auseinanderzupfen und kurz in Suppen, Ramen, Pfannengerichten oder gedünstet zubereiten. Nicht roh verzehren.",
+    "storage": "Im Kühlschrank in der Tüte lassen und zügig verbrauchen.",
+    "stock": "Zarter asiatischer Pilz für Suppen und Hotpot.",
+    "freshness": "Im Kühlschrank etwa eine Woche haltbar.",
+    "cooling": "Kühl lagern.",
+    "nutrition": "Niedrige Kaloriendichte, Ballaststoffe und B-Vitamine.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Enoki-Pilze wachsen in dichten, langstieligen Büscheln und werden in der asiatischen Küche vor allem für Konsistenz und milden Umami genutzt.",
+    "tags": [
+      "Pilz",
+      "Asiatisch"
+    ]
+  },
+  {
+    "id": "mu-err-pilze",
+    "name": "Mu-Err-Pilze (getrocknet)",
+    "category": "Pilze",
+    "defaultUnit": "g",
+    "preparation": "In warmem Wasser 20 bis 30 Minuten einweichen, harte Stielansätze entfernen, in Streifen oder Bissen schneiden und in Suppen, Pfannengerichten und Eintöpfen garen.",
+    "storage": "Trocken, dunkel und luftdicht lagern.",
+    "stock": "Getrockneter Vorrat für asiatische Suppen und Pfannengerichte.",
+    "freshness": "Getrocknet ein bis zwei Jahre haltbar.",
+    "cooling": "Trocken lagern, nicht kühlen.",
+    "nutrition": "Reich an Ballaststoffen und Eisen; kaum Eigengeschmack, dienen vor allem der Konsistenz.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Mu-Err-Pilze werden auch Judasohr genannt und wachsen an Holunder- und Laubholz; getrocknet sind sie hart und werden durch Einweichen elastisch.",
+    "tags": [
+      "Pilz",
+      "Asiatisch",
+      "Vorrat"
+    ]
+  },
+  {
+    "id": "portobello",
+    "name": "Portobello",
+    "category": "Pilze",
+    "defaultUnit": "Stk.",
+    "preparation": "Stiel entfernen, Lamellen mit einem Löffel auskratzen und Hut mit Öl bestreichen. Im Ofen oder auf der Plancha grillen; auch zum Braten und Füllen geeignet.",
+    "storage": "Im Kühlschrank in Papiertüte lagern.",
+    "stock": "Großer Pilz mit fleischigem Biss für Grill und Ofen.",
+    "freshness": "Im Kühlschrank etwa drei Tage haltbar.",
+    "cooling": "Kühl und trocken lagern.",
+    "nutrition": "Eiweiß, Vitamin D und Ballaststoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Portobello sind ausgewachsene braune Champignons mit großem Hut; sie werden häufig als vegetarische Alternative zu Fleisch verwendet.",
+    "tags": [
+      "Pilz",
+      "Grill",
+      "Vegetarisch"
+    ]
+  },
+  {
+    "id": "chinakohl",
+    "name": "Chinakohl",
+    "category": "Gemüse",
+    "defaultUnit": "Kopf",
+    "preparation": "Vierteln oder halbieren, Blätter locker trennen und gründlich waschen. Für Kimchi in Salzlake einlegen; für Pfannengerichte, Suppen und Salate in Streifen schneiden.",
+    "storage": "Im Kühlschrank in Folie oder Tuch verpackt lagern.",
+    "stock": "Blattgemüse für Kimchi, Eintöpfe und Pfannengerichte.",
+    "freshness": "Im Kühlschrank ein bis zwei Wochen haltbar.",
+    "cooling": "Kühl lagern; nicht zu lange bei Zimmertemperatur.",
+    "nutrition": "Enthält Vitamin C, Folsäure, Calcium und Ballaststoffe.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Chinakohl stammt aus China und ist eine Kohlart mit lockeren, saftigen Blättern; er dient als Basis für Kimchi und viele asiatische Eintöpfe.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Kimchi"
+    ]
+  },
+  {
+    "id": "daikon",
+    "name": "Daikon (Rettich)",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Schälen oder gründlich bürsten und in feine Streifen, Scheiben oder Würfel schneiden. Für Kimchi kurz einsalzen oder mit der Paste vermengen; für Salate roh verwenden.",
+    "storage": "Im Kühlschrank im Gemüsefach lagern.",
+    "stock": "Milder asiatischer Rettich für Kimchi und Salate.",
+    "freshness": "Im Kühlschrank zwei bis drei Wochen haltbar.",
+    "cooling": "Kühl lagern.",
+    "nutrition": "Enthält Vitamin C, Kalium und Senfölglycoside, die scharf wirken können.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Daikon ist ein weißer, mild-würziger Winterrettich aus Ostasien; in Korea wird er auch als Tafelrettich für Kimchi und Beilagen verwendet.",
+    "tags": [
+      "Gemüse",
+      "Rettich",
+      "Kimchi"
+    ]
+  },
+  {
+    "id": "kimchi",
+    "name": "Kimchi",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Fertig fermentiertes Kimchi mit sauberem Löffel entnehmen und in Streifen schneiden; für Pancakes, Suppen, Reis und Bowls verwenden. Zum Kochen mit etwas von der Lake ablöschen.",
+    "storage": "Im Kühlschrank dicht verschlossen lagern; die Lake sollte das Gemüse bedecken.",
+    "stock": "Fermentierte Gemüsebeilage und Würzgrundlage der koreanischen Küche.",
+    "freshness": "Im Kühlschrank mehrere Wochen haltbar und mit der Zeit saurer.",
+    "cooling": "Immer kühl lagern, nach dem Öffnen zügig verbrauchen.",
+    "nutrition": "Enthält probiotische Milchsäurebakterien, Vitamin C, Ballaststoffe und Aromastoffe.",
+    "allergies": "Enthält je nach Rezept Soja, Weizen oder Fischsauce; Zutatenliste beachten.",
+    "background": "Kimchi entsteht durch Fermentation von Kohl mit Chili, Knoblauch, Ingwer und Salz; die vegetarische Variante verwendet Sojasauce oder Gemüsebrühe statt Fischsauce.",
+    "tags": [
+      "Koreanisch",
+      "Fermentiert",
+      "Beilage"
+    ]
   }
 ]

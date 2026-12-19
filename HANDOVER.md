@@ -34,7 +34,9 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Installable, offline-capable German PWA built with Vite, React and TypeScript.
 - Bright and dark theme with persisted preference.
 - Home screen with search, category filters with counts and descriptions, season-based daily suggestion, randomized discovery carousel and shuffled, finite-paginated recipe browsing.
-- Expanded German recipe collection: Deutsche Klassiker, Italienische Evergreens, Französische Klassiker, Asiatische Küche, Indische Küche, Britische Küche, Griechische Küche, Baltische & Nordische Küche, each with at least 20 recipes in a 3/4 vegetarian and 1/4 fish or meat balance, plus a Brot backen section with twelve bread recipes.
+- Expanded German recipe collection: Deutsche Klassiker, Italienische Evergreens, Französische Klassiker, Asiatische Küche, Indische Küche, Britische Küche, Griechische Küche, Baltische & Nordische Küche, each with at least 20 recipes in a 3/4 vegetarian and 1/4 fish or meat balance, plus a Brot backen section with twelve bread recipes and a vegetarian Kimchi recipe.
+- Ingredient database expanded with detailed vegetarian base ingredients: chili and paprika grades, onion and garlic varieties, grains, potato types, feta varieties, pepper types, herbs, spices and mushrooms.
+- Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl and fermentation glass.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
 - Food Compiler configurator on recipe pages with slots, presets, guidance and compiled recipe summary.
 - German seed compiler recipes with images: Pizza, Pasta, Bowl, Salat, Curry, Belegte Brote & Schnittchen, Sushi and Hefebrot Grundrezept (Brot backen), extended with cuisine-specific options and presets.

@@ -43,3 +43,13 @@ As a home cook, I want clear pizza dough steps so that I can make the dough from
 Acceptance criteria:
 - The Pizza recipe explains dissolving the yeast, kneading, resting, shaping, topping and baking.
 - Optional kitchen-machine and air-fryer variants are available.
+
+## US-6: Cook vegetarian dishes from a detailed base pantry
+
+As a vegetarian home cook, I want a detailed ingredient and equipment reference so that I can choose the right chili, paprika, onion, grain, potato, feta, herb, spice or mushroom and the matching kitchen tool.
+
+Acceptance criteria:
+- The ingredient database lists the requested chili, onion, grain, potato, feta, paprika, pepper, herb, spice and mushroom varieties with German descriptions and usage notes.
+- Paprika powder entries explain when to use edelsüß, rosenscharf, gelb and smoked.
+- The equipment catalog lists the requested preparation appliances.
+- The vegetarian Kimchi recipe provides ingredients, equipment, steps and an illustration.

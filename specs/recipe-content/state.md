@@ -13,6 +13,8 @@ Approval: pending user approval
 - Existing Food Compiler recipes are extended with cuisine-specific options and presets; the bread compiler is added.
 - Recipe illustrations are generated as SVG placeholders under `public/media/recipes/`.
 - Tests validate all recipes, category counts and diet mix, alternatives, brand neutrality, pizza dough steps and the bread compiler.
+- The ingredient database covers vegetarian base ingredients in detail (chili, paprika grades, onions and alliums, grains, potato types, feta varieties, peppers, herbs, spices and mushrooms) with German usage guidance; equipment adds electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill.
+- A vegetarian Kimchi recipe with ingredients, equipment, step timing and illustration is included.
 
 ## Open Questions
 

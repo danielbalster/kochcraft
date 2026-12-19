@@ -56,3 +56,9 @@ Out of scope: photographs, external recipe feeds, user-generated recipes, and ne
 - All recipes and compiler recipes validate against the equipment catalog and reference existing images.
 - Ticking kitchen machine, air fryer, steamer, sous-vide or plancha in the equipment screen unlocks matching step variants where provided.
 - No brand names appear in the equipment catalog or recipe content.
+
+### Vegetarian base ingredients and kitchen accessories
+
+- The editor ingredient database covers the vegetarian foundation in detail: chili powders and flakes, yellow/red/white onions, shallots, spring onions and leek, garlic and its green, French and fermented variants, millet, bulgur, couscous, oat flakes, buckwheat and rice varieties, early, waxy, floury and sweet potatoes, feta from sheep, cow and goat milk, paprika grades (sweet, hot, yellow, smoked) with usage guidance, pepper varieties, coriander leaf and seed, cloves, lovage, fresh and dried rosemary, further herbs and spices, and diverse mushrooms.
+- The equipment catalog includes an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill alongside the existing kitchen appliances.
+- A vegetarian Kimchi recipe documents ingredients, equipment, preparation, timed brining and fermentation steps and has an illustration.

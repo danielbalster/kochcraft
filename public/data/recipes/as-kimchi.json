@@ -1,0 +1,424 @@
+{
+  "id": "as-kimchi",
+  "title": "Kimchi (vegetarisch)",
+  "description": "Fermentierte koreanische Kohlbeilage mit Gochugaru, Knoblauch, Ingwer und Frühlingszwiebeln. Die vegetarische Variante kommt ohne Fischsauce aus und ist nach ein bis zwei Tagen Reifezeit küchenfertig.",
+  "images": [
+    "media/recipes/as-kimchi.svg"
+  ],
+  "servings": 8,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Asiatische Küche",
+    "Vegetarisch",
+    "Beilage",
+    "Koreanisch",
+    "Fermentieren"
+  ],
+  "totalMinutes": 150,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "chinakohl",
+      "name": "Chinakohl",
+      "amount": 1000,
+      "unit": "g",
+      "mandatory": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "amount": 50,
+      "unit": "g",
+      "mandatory": true,
+      "note": "grob, zum Einlegen"
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "amount": 2,
+      "unit": "l",
+      "mandatory": true,
+      "note": "zum Wässern"
+    },
+    {
+      "id": "reismehl",
+      "name": "Reismehl",
+      "amount": 30,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Klebreismehl"
+      ]
+    },
+    {
+      "id": "gochugaru",
+      "name": "Gochugaru (koreanisches Chilipulver)",
+      "amount": 80,
+      "unit": "g",
+      "mandatory": true,
+      "alternatives": [
+        "Chiliflocken mit 1 TL Paprikapulver edelsüß"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauch",
+      "amount": 6,
+      "unit": "Zehe",
+      "mandatory": true
+    },
+    {
+      "id": "ingwer",
+      "name": "Ingwer",
+      "amount": 30,
+      "unit": "g",
+      "mandatory": true
+    },
+    {
+      "id": "apfel",
+      "name": "Apfel",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "note": "säuerlich, z. B. Boskop",
+      "alternatives": [
+        "Birne"
+      ]
+    },
+    {
+      "id": "fruehlingszwiebel",
+      "name": "Frühlingszwiebeln",
+      "amount": 4,
+      "unit": "Stk.",
+      "mandatory": true
+    },
+    {
+      "id": "daikon",
+      "name": "Daikon (Rettich)",
+      "amount": 200,
+      "unit": "g",
+      "mandatory": true
+    },
+    {
+      "id": "sojasauce",
+      "name": "Sojasauce",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "alternatives": [
+        "Fischsauce (traditionell)"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": false
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "fermentationsglas",
+      "mandatory": true
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten & Salzen",
+      "startMinute": 0,
+      "durationMinutes": 110
+    },
+    {
+      "id": "paste",
+      "name": "Paste rühren",
+      "startMinute": 110,
+      "durationMinutes": 15
+    },
+    {
+      "id": "mischen",
+      "name": "Würzen & Mischen",
+      "startMinute": 125,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Fermentieren",
+      "startMinute": 140,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "chinakohl",
+        "salz",
+        "wasser",
+        "reismehl",
+        "gochugaru",
+        "knoblauch",
+        "ingwer",
+        "apfel",
+        "fruehlingszwiebel",
+        "daikon",
+        "sojasauce",
+        "zucker"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ]
+    },
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schüssel, Sieb, Topf und Fermentationsgläser griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "topf",
+        "herd",
+        "fermentationsglas"
+      ]
+    },
+    {
+      "id": "glaeser-sterilisieren",
+      "title": "Gläser sterilisieren",
+      "description": "Fermentationsgläser und Deckel gründlich mit heißem Wasser ausspülen oder kurz auskochen und vollständig abtrocknen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "fermentationsglas",
+        "topf",
+        "herd"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kohl-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Kohl und Gemüse vorbereiten",
+      "instruction": "Chinakohl längs vierteln, Blätter vorsichtig auseinanderlösen und gründlich waschen. Daikon schälen und in feine Streifen schneiden, Frühlingszwiebeln in Ringe schneiden, Apfel und Ingwer schälen und fein reiben, Knoblauch pressen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "chinakohl",
+          "form": "geviertelt, Blätter gelöst"
+        },
+        {
+          "id": "daikon",
+          "form": "in feinen Streifen"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "in Ringen"
+        },
+        {
+          "id": "apfel",
+          "form": "geschält, fein gerieben"
+        },
+        {
+          "id": "ingwer",
+          "form": "geschält, fein gerieben"
+        },
+        {
+          "id": "knoblauch",
+          "form": "gepresst"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Kohl einsalzen."
+    },
+    {
+      "id": "kohl-einsalzen",
+      "phaseId": "vorbereiten",
+      "title": "Kohl salzen",
+      "instruction": "Chinakohl schichtweise in einer großen Schüssel mit Salz bestreuen, leicht massieren und 90 Minuten ziehen lassen. Nach etwa der Hälfte der Zeit einmal wenden. Der Kohl soll weich werden und Flüssigkeit abgeben.",
+      "durationMinutes": 90,
+      "backgroundTimer": {
+        "label": "Kohl salzen",
+        "minutes": 90,
+        "alertText": "Der Kohl ist weich. Jetzt gründlich spülen und abtropfen."
+      },
+      "equipmentIds": [
+        "schuessel",
+        "waage"
+      ],
+      "ingredients": [
+        {
+          "id": "chinakohl",
+          "form": "mit Salz eingelegt"
+        },
+        {
+          "id": "salz",
+          "form": "50 g grobes Salz"
+        }
+      ],
+      "nextHint": "Während der Kohl zieht, die Gläser sterilisieren und das Gemüse schneiden.",
+      "alertText": "Der Kohl ist weich. Jetzt gründlich spülen und abtropfen."
+    },
+    {
+      "id": "kohl-spuelen",
+      "phaseId": "vorbereiten",
+      "title": "Kohl spülen und abtropfen",
+      "instruction": "Den gesalzenen Kohl dreimal in kaltem Wasser gründlich spülen, um überschüssiges Salz zu entfernen, dann in einem Sieb gut abtropfen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "sieb",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "chinakohl",
+          "form": "gespült, abgetropft"
+        },
+        {
+          "id": "wasser",
+          "form": "zum Spülen"
+        }
+      ],
+      "alertText": "Der Kohl ist abgetropft. Jetzt die Paste vorbereiten."
+    },
+    {
+      "id": "paste-ruehren",
+      "phaseId": "paste",
+      "title": "Kimchi-Paste kochen",
+      "instruction": "Reismehl mit 200 ml Wasser glatt rühren, unter ständigem Rühren aufkochen und 2 bis 3 Minuten zu einem zähen Kleister kochen. Vom Herd nehmen und abkühlen lassen. Abgekühlt mit Gochugaru, Knoblauch, Ingwer, Apfel, Sojasauce und Zucker zu einer Paste verrühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schuessel"
+      ],
+      "equipmentState": "Mittlere Hitze, ständig rühren",
+      "ingredients": [
+        {
+          "id": "reismehl",
+          "form": "mit 200 ml Wasser angerührt"
+        },
+        {
+          "id": "gochugaru",
+          "form": "80 g"
+        },
+        {
+          "id": "knoblauch",
+          "form": "gepresst"
+        },
+        {
+          "id": "ingwer",
+          "form": "fein gerieben"
+        },
+        {
+          "id": "apfel",
+          "form": "fein gerieben"
+        },
+        {
+          "id": "sojasauce",
+          "form": "2 EL"
+        },
+        {
+          "id": "zucker",
+          "form": "1 EL, optional"
+        }
+      ],
+      "alertText": "Die Paste ist angerührt. Jetzt das Kimchi würzen."
+    },
+    {
+      "id": "kimchi-mischen",
+      "phaseId": "mischen",
+      "title": "Kimchi würzen und mischen",
+      "instruction": "Handschuhe anziehen und die Paste gründlich in den Kohl einmassieren, sodass alle Blätter gleichmäßig bedeckt sind. Daikon und Frühlingszwiebeln unterheben und mit Salz abschmecken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "chinakohl",
+          "form": "mit Paste vermengt"
+        },
+        {
+          "id": "daikon",
+          "form": "in Streifen"
+        },
+        {
+          "id": "fruehlingszwiebel",
+          "form": "in Ringen"
+        },
+        {
+          "id": "salz",
+          "form": "zum Abschmecken"
+        }
+      ],
+      "alertText": "Das Kimchi ist gewürzt. Jetzt abfüllen und fermentieren."
+    },
+    {
+      "id": "fermentieren",
+      "phaseId": "fertig",
+      "title": "Abfüllen und fermentieren",
+      "instruction": "Kimchi fest in saubere Fermentationsgläser schichten, sodass die Lake das Gemüse bedeckt, und locker verschließen. Bei Zimmertemperatur ein bis zwei Tage fermentieren, täglich leicht aufdrücken und das entstehende Gas entweichen lassen. Danach in den Kühlschrank stellen und nach Bedarf verwenden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "fermentationsglas"
+      ],
+      "ingredients": [
+        {
+          "id": "gochugaru",
+          "form": "als Teil der Paste"
+        },
+        {
+          "id": "chinakohl",
+          "form": "fermentiert"
+        }
+      ],
+      "alertText": "Fertig! Das Kimchi reift jetzt im Glas und hält im Kühlschrank mehrere Wochen."
+    }
+  ]
+}

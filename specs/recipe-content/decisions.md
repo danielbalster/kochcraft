@@ -47,3 +47,11 @@ Status: Accepted
 Decision: The Pizza recipe explains yeast activation, kneading, rising, shaping, topping and baking in ordered steps with optional kitchen-machine and air-fryer variants.
 
 Consequences: The base recipe is complete for users and teaches the technique the compiler relies on.
+
+## D-007: Vegetarian-focused reference ingredients, accessories and Kimchi
+
+Status: Accepted
+
+Decision: Expand the editor ingredient database with detailed vegetarian base ingredients covering chili varieties, onion and allium types, grains, potato types, feta varieties, paprika grades, pepper types, herbs, spices and mushroom varieties, including usage notes. Extend the equipment catalog with preparation and multifunction appliances such as electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer and spice mill. Add a vegetarian Kimchi recipe with ingredients, equipment, timing and media.
+
+Consequences: Vegetarian recipes build on a rich, searchable reference database; Kimchi is available as a standalone fermented side dish and reuses the expanded equipment catalog.
