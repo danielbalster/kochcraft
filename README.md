@@ -4,6 +4,8 @@ Deep Cuisine is a German progressive web app for relaxed, guided cooking. It hel
 
 The app runs entirely in the browser, works offline after the first visit, stores progress locally and is published as a static site on GitHub Pages.
 
+Live app: https://danielbalster.github.io/deepcuisine/
+
 ## Features
 
 - Seasonal daily recipe suggestion and full-text search across titles, tags and ingredients

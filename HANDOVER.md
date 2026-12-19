@@ -27,6 +27,7 @@ The application foundation and the complete cooking flow for recipes are impleme
 
 ## What Exists
 
+- Live deployment at https://danielbalster.github.io/deepcuisine/ through GitHub Pages Actions.
 - Installable, offline-capable German PWA built with Vite, React and TypeScript.
 - Bright and dark theme with persisted preference.
 - Home screen with search and season-based daily suggestion.
