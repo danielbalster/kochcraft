@@ -1,10 +1,30 @@
 import { useEffect } from 'react';
+import { checkForAppUpdate, useAppUpdate } from '../lib/appUpdate';
 import { useAllergenSettings } from '../lib/useAllergenSettings';
 import { useEditorDatabase } from '../lib/useEditorDatabase';
 import { DietaryFilterBar } from './DietaryFilterBar';
+import { UpdateIcon } from './Icons';
+
+function updateStatusMessage(status: ReturnType<typeof useAppUpdate>['status']): string | null {
+  switch (status) {
+    case 'checking':
+      return 'Suche nach einer neuen Version …';
+    case 'up-to-date':
+      return 'Du hast bereits die neueste Version.';
+    case 'updating':
+      return 'Neue Version gefunden. Die App wird aktualisiert und neu geladen …';
+    case 'unsupported':
+      return 'In dieser Umgebung ist keine Aktualisierung über den Server möglich.';
+    case 'error':
+      return 'Update-Prüfung fehlgeschlagen. Bitte prüfe deine Internetverbindung und versuche es erneut.';
+    default:
+      return null;
+  }
+}
 
 export function SettingsDialog({ open, onClose }: { open: boolean; onClose: () => void }) {
   const { database } = useEditorDatabase();
+  const appUpdate = useAppUpdate();
   const { enabled, excludedIds, toggleEnabled, setAllergenVisible, showAll } = useAllergenSettings();
 
   useEffect(() => {
@@ -19,6 +39,8 @@ export function SettingsDialog({ open, onClose }: { open: boolean; onClose: () =
   if (!open) return null;
   const allergens = database?.allergens ?? [];
   const visibleCount = allergens.filter((entry) => !excludedIds.includes(entry.id)).length;
+  const updateBusy = appUpdate.status === 'checking' || appUpdate.status === 'updating';
+  const updateMessage = updateStatusMessage(appUpdate.status);
 
   return (
     <div
@@ -94,6 +116,38 @@ export function SettingsDialog({ open, onClose }: { open: boolean; onClose: () =
               <p className="fine-print">Allergen-Datenbank wird geladen ...</p>
             )
           ) : null}
+        </section>
+
+        <section className="settings-section" aria-label="App aktualisieren">
+          <span className="settings-section-title">App aktualisieren</span>
+          <p className="fine-print">
+            Lädt die neueste Version von Kochcraft vom Server. Deine lokalen Einstellungen, Fortschritte und Rezepte
+            bleiben erhalten.
+          </p>
+          <div className="settings-update-row">
+            <button
+              type="button"
+              className="button button-small button-ghost"
+              onClick={() => void checkForAppUpdate()}
+              disabled={updateBusy}
+            >
+              <UpdateIcon width={17} height={17} />
+              {appUpdate.status === 'checking'
+                ? 'Suche nach Update …'
+                : appUpdate.status === 'updating'
+                  ? 'Wird aktualisiert …'
+                  : 'Nach Update suchen'}
+            </button>
+            {updateMessage ? (
+              <p
+                className={`fine-print settings-update-status${appUpdate.status === 'error' ? ' settings-update-status-error' : ''}`}
+                role={appUpdate.status === 'error' ? 'alert' : 'status'}
+                aria-live="polite"
+              >
+                {updateMessage}
+              </p>
+            ) : null}
+          </div>
         </section>
       </div>
     </div>

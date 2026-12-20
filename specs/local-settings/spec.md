@@ -2,20 +2,21 @@
 
 ## Purpose
 
-Local settings give the user one place in the application shell for device-local preferences and data-display options without leaving the current screen.
+Local settings give the user one place in the application shell for device-local preferences, data-display options and an immediate app update check without leaving the current screen.
 
 ## Goals
 
 - Provide a header entry point directly next to the recipe editor button.
 - Open settings as an overlay dialog without navigating away.
 - Host the moved dietary filter controls and the allergen display controls.
+- Offer a manual check that loads the latest app version from the original server.
 - Persist every setting locally and keep it offline-capable.
 
 ## Scope
 
-In scope: header settings button, modal overlay, settings sections for the dietary filter and allergen display, keyboard and backdrop closing, persistence and responsive styling.
+In scope: header settings button, modal overlay, settings sections for the dietary filter, allergen display and app update, keyboard and backdrop closing, persistence and responsive styling.
 
-Out of scope: accounts, cross-device sync, server-side settings, theme control changes and settings unrelated to dietary filters or allergens.
+Out of scope: accounts, cross-device sync, server-side settings, theme control changes and settings unrelated to dietary filters, allergens or app updates.
 
 ## Functional Requirements
 
@@ -30,10 +31,21 @@ Out of scope: accounts, cross-device sync, server-side settings, theme control c
 
 - The overlay contains the complete `Ernährungsfilter` controls, moved off the home and ingredient check-in pages.
 - The overlay contains the `Allergene` switch and, while enabled, a selectable list of allergens.
+- The overlay contains an `App aktualisieren` section with a `Nach Update suchen` button.
 - Every setting persists in IndexedDB settings with a localStorage startup cache.
+
+### App update
+
+- Pressing `Nach Update suchen` checks the service worker registration for a new version from the origin server.
+- The section shows German status feedback while checking, when the app is already current, while a new version is installed and when the check fails.
+- When a new version is found, the app waits for the new service worker to activate and reloads into the latest version.
+- Local user data in IndexedDB, including settings, progress, drafts, menus and database edits, stays intact.
+- Automatic service worker updates stay active; the button provides an immediate on-demand check.
+- In environments without a service worker registration, the section reports that an update check is unavailable without breaking the rest of the settings overlay.
 
 ## Success Criteria
 
 - Users can open and close the settings overlay from any screen using the header button, Escape or the backdrop.
 - The dietary filter and allergen controls are only reached through the settings overlay.
+- Users can trigger an immediate update check from the settings overlay and reload into the latest published version with clear feedback.
 - Settings survive reload, offline use and navigation between pages.

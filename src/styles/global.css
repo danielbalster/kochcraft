@@ -5527,6 +5527,22 @@ ol {
   cursor: not-allowed;
 }
 
+.settings-update-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.settings-update-status {
+  flex: 1 1 220px;
+  margin: 0;
+}
+
+.settings-update-status-error {
+  color: var(--danger);
+}
+
 .settings-allergen-actions {
   display: flex;
   justify-content: flex-end;

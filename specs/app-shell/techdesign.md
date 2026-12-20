@@ -56,7 +56,7 @@ IndexedDB database `kochcraft` contains three object stores:
 
 ## PWA Configuration
 
-`vite-plugin-pwa` generates the manifest and Workbox service worker. Recipe JSON, equipment data and media are included in the precache patterns. The manifest declares standalone display, German language, theme colours and standard, maskable and Apple icons. The service worker is registered in `src/main.tsx` through `virtual:pwa-register`. Install prompt listeners are registered from `src/lib/install.ts`, also imported at startup from `src/main.tsx`.
+`vite-plugin-pwa` generates the manifest and Workbox service worker. Recipe JSON, equipment data and media are included in the precache patterns. The manifest declares standalone display, German language, theme colours and standard, maskable and Apple icons. The service worker is registered at startup from `src/main.tsx` through `startAppUpdate()` in `src/lib/appUpdate.ts`, which wraps `virtual:pwa-register` and keeps the registration available for the manual update check in local settings. Install prompt listeners are registered from `src/lib/install.ts`, also imported at startup from `src/main.tsx`.
 
 ## Asset Resolution
 

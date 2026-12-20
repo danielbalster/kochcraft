@@ -178,6 +178,15 @@ export function DownloadIcon(props: IconProps) {
   );
 }
 
+export function UpdateIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4" />
+      <path d="M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4" />
+    </svg>
+  );
+}
+
 export function WarningIcon(props: IconProps) {
   return (
     <svg {...base} strokeWidth={2.6} {...props}>

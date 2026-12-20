@@ -30,7 +30,7 @@ Status: Accepted
 
 Decision: Generate the web app manifest and Workbox service worker with `vite-plugin-pwa` in auto-update mode, and register the service worker from the entry module.
 
-Consequences: The app shell, data and media are precached and updated automatically with each deployment.
+Consequences: The app shell, data and media are precached and updated automatically with each deployment. The registration is wrapped by `startAppUpdate` in `src/lib/appUpdate.ts`, which preserves automatic reloads and exposes an immediate update check from local settings.
 
 ## D-005: Plain CSS with design tokens
 

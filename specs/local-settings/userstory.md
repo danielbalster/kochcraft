@@ -18,3 +18,12 @@ Acceptance criteria:
 - The `Ernährungsfilter` toggle and criteria chips are inside the settings overlay.
 - The `Allergene` toggle and allergen selection list are inside the settings overlay.
 - Changes apply immediately across the app and persist after reload and offline.
+
+## US-3: Load the latest app version from the server
+
+As a user, I want a clear update button in the settings overlay so that I can pull the latest published version without guessing how to refresh an installed app.
+
+Acceptance criteria:
+- The settings overlay contains an `App aktualisieren` section with a `Nach Update suchen` button.
+- The button checks the server for a new version and shows German feedback for checking, up-to-date, updating, unavailable and failed states.
+- When a new version is available, the app reloads into it and keeps local settings, progress and data intact.

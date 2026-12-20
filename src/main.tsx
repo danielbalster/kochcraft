@@ -1,13 +1,13 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { registerSW } from 'virtual:pwa-register';
+import { startAppUpdate } from './lib/appUpdate';
 import './lib/install';
 import { ensureEditorDatabase } from './lib/editorDatabase';
 import { installMachineInterface } from './lib/machineInterface';
 import App from './App';
 import './styles/global.css';
 
-registerSW({ immediate: true });
+startAppUpdate();
 installMachineInterface();
 void ensureEditorDatabase();
 

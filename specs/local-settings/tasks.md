@@ -6,5 +6,8 @@
 - [x] Add the allergen display switch and per-allergen selection to the overlay.
 - [x] Style the overlay and mobile layout.
 - [x] Add the settings icon and update shell wiring.
+- [x] Add app update helper using the existing service worker registration with manual check, activation wait and single reload.
+- [x] Add the `App aktualisieren` section with the `Nach Update suchen` button and German status feedback to the settings overlay.
+- [x] Style the update section and button states.
 - [x] Run type check, tests and production build.
 - [ ] User review and approval.
