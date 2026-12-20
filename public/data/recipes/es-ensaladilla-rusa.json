@@ -1,0 +1,271 @@
+{
+  "id": "es-ensaladilla-rusa",
+  "title": "Ensaladilla rusa (vegetarisch)",
+  "description": "Cremiger spanischer Kartoffel-Gemüse-Salat mit Mayonnaise, Erbsen und Ei – in der vegetarischen Variante ohne Thunfisch.",
+  "images": [
+    "media/recipes/es-ensaladilla-rusa.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Kartoffel",
+    "Salat",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "es-patatas-alioli",
+    "es-tortilla-tapas",
+    "es-aceitunas-alinadas",
+    "es-pan-con-tomate"
+  ],
+  "totalMinutes": 46,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "amount": 500,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehren",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "erbsen",
+      "catalogId": "erbsen-tiefkuehl",
+      "name": "Erbsen (TK)",
+      "amount": 100,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "mayo",
+      "catalogId": "mayonnaise",
+      "name": "Mayonnaise",
+      "amount": 150,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs",
+        "mustard"
+      ]
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "garen",
+      "name": "Garen",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "schneiden",
+      "name": "Schneiden & Mischen",
+      "startMinute": 18,
+      "durationMinutes": 8
+    },
+    {
+      "id": "kuehlen",
+      "name": "Durchziehen",
+      "startMinute": 26,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-garen",
+      "phaseId": "garen",
+      "title": "Kartoffeln, Möhren und Erbsen garen",
+      "instruction": "Kartoffeln und Möhren schälen und in kleine Würfel schneiden. In Salzwasser 10 Minuten garen, Erbsen in den letzten 3 Minuten zugeben. Abgießen und abkühlen lassen. Eier in 8 Minuten hart kochen und abschrecken.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schaeler",
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "moehren"
+        },
+        {
+          "id": "erbsen"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "ensaladilla-mischen",
+      "phaseId": "schneiden",
+      "title": "Mit Mayonnaise vermengen",
+      "instruction": "Gegarte Kartoffeln, Möhren und Erbsen würfeln. Eier pellen und fein würfeln, etwas davon zum Garnieren zurückbehalten. Alles mit Mayonnaise, Salz, Pfeffer und etwas Zitronensaft vorsichtig vermengen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "moehren"
+        },
+        {
+          "id": "erbsen"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "mayo"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "zitrone"
+        }
+      ]
+    },
+    {
+      "id": "ensaladilla-kuehlen",
+      "phaseId": "kuehlen",
+      "title": "Kalt durchziehen lassen",
+      "instruction": "Ensaladilla abgedeckt mindestens 20 Minuten im Kühlschrank durchziehen lassen. Mit den restlichen Eierwürfeln garniert in kleinen Schälchen servieren.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "eier"
+        }
+      ],
+      "alertText": "Fertig! Ensaladilla rusa kühl servieren."
+    }
+  ]
+}

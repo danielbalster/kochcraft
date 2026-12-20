@@ -6876,5 +6876,553 @@
     "kosher": false,
     "imagePrompt": "Thin lean slices of raw reindeer meat arranged on a pale wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
     "image": "media/ingredients/rentier.webp"
+  },
+  {
+    "id": "oliven",
+    "name": "Oliven (grün und schwarz)",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Abgießen und nach Wunsch entkernen; für Marinaden ganz lassen.",
+    "storage": "Abgegossen kühl lagern und innerhalb weniger Tage verbrauchen.",
+    "stock": "Haltbarer Vorrat für Tapas, Salate und Antipasti.",
+    "freshness": "Im Glas oder locker eingelegt mehrere Monate haltbar.",
+    "cooling": "Nach dem Öffnen im Kühlschrank aufbewahren.",
+    "nutrition": "Reich an ungesättigten Fettsäuren und Ballaststoffen.",
+    "allergies": "Kann Spuren von Sulphiten enthalten.",
+    "background": "Gehört seit der Antike zur mediterranen Küche Spaniens.",
+    "tags": [
+      "Mediterran",
+      "Spanisch",
+      "Vorrat"
+    ],
+    "similarIds": [
+      "olivenoel"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A small white ceramic bowl filled with mixed green and black Spanish olives glistening with olive oil, a few rosemary sprigs beside the bowl. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/oliven.webp"
+  },
+  {
+    "id": "baguette",
+    "name": "Baguette",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "Stk.",
+    "preparation": "In Scheiben schneiden und rösten; altbacken ideal für Suppen und Migas.",
+    "storage": "Bei Zimmertemperatur in einer Papiertüte lagern.",
+    "stock": "Frischbrot für Tapas und Beilagen.",
+    "freshness": "Am Backtag am besten, danach kurz aufbacken.",
+    "cooling": "Nicht im Kühlschrank lagern, sonst wird die Kruste weich.",
+    "nutrition": "Kohlenhydratreich und fettarm.",
+    "allergies": "Glutenhaltiges Getreide.",
+    "background": "Die französische Brotstange ist auch in Spanien zu Tapas beliebt.",
+    "tags": [
+      "Brot",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "weizenmehl",
+      "schwarzbrot",
+      "tortilla"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "gluten"
+    ],
+    "imagePrompt": "A crusty golden French baguette cut into a few diagonal slices resting on a small wooden board, crisp flour-dusted crust. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the bread fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/baguette.webp"
+  },
+  {
+    "id": "jerez-essig",
+    "name": "Sherry-Essig (Jerez)",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "ml",
+    "preparation": "Zum Abschmecken von Salsas, Marinaden und Aliños verwenden.",
+    "storage": "Kühl und dunkel lagern.",
+    "stock": "Essig aus Sherry für die andalusische Küche.",
+    "freshness": "Sehr lange haltbar.",
+    "cooling": "Nicht erforderlich.",
+    "nutrition": "Kaum Kalorien, gibt Gerichten feine Säure.",
+    "allergies": "Kann Sulphite enthalten.",
+    "background": "Wird in der Region Jerez aus Sherry hergestellt.",
+    "tags": [
+      "Spanisch",
+      "Essig"
+    ],
+    "similarIds": [
+      "essig"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "sulphites"
+    ],
+    "imagePrompt": "A small clear glass bottle of amber sherry vinegar with a plain cork stopper, a tiny white dish of dark vinegar beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the vinegar bottle fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/jerez-essig.webp"
+  },
+  {
+    "id": "sherry",
+    "name": "Sherry (Jerez)",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "ml",
+    "preparation": "Zum Ablöschen und Verfeinern in kleinen Mengen verwenden.",
+    "storage": "Kühl und dunkel lagern.",
+    "stock": "Spanischer Likörwein für Saucen und Tapas.",
+    "freshness": "Geöffnet einige Wochen haltbar.",
+    "cooling": "Nach dem Öffnen kühl lagern.",
+    "nutrition": "Enthält Alkohol und Restzucker.",
+    "allergies": "Kann Sulphite enthalten.",
+    "background": "Geschützter Wein aus dem andalusischen Jerez.",
+    "tags": [
+      "Spanisch",
+      "Wein"
+    ],
+    "similarIds": [
+      "essig",
+      "zucker"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": false,
+    "kosher": false,
+    "allergenIds": [
+      "sulphites"
+    ],
+    "imagePrompt": "A small clear glass of pale golden sherry wine with a plain glass carafe behind it, warm amber reflections. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the glass fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sherry.webp"
+  },
+  {
+    "id": "serrano-schinken",
+    "name": "Jamón Serrano (luftgetrockneter Schinken)",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "In hauchdünne Scheiben schneiden oder fein würfeln.",
+    "storage": "Kühl und luftdicht lagern.",
+    "stock": "Luftgetrockneter Schinken für Tapas und Füllungen.",
+    "freshness": "Gekühlt mehrere Wochen haltbar.",
+    "cooling": "Im Kühlschrank aufbewahren und vor dem Servieren temperieren.",
+    "nutrition": "Reich an Eiweiß und Fett.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Luftgetrockneter spanischer Schinken aus der Bergregion.",
+    "tags": [
+      "Fleisch",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "speck",
+      "chorizo",
+      "datteln"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Several thin folded slices of cured Spanish serrano ham with deep red lean meat and creamy white fat marbling arranged on a small white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ham fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/serrano-schinken.webp"
+  },
+  {
+    "id": "speck",
+    "name": "Durchwachsener Speck",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "In Scheiben oder Würfel schneiden.",
+    "storage": "Gekühlt lagern.",
+    "stock": "Geräucherter Speck für Tapas und Eintöpfe.",
+    "freshness": "Gekühlt einige Wochen haltbar.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Reich an Fett und Eiweiß.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Wird in Spanien als Speckmantel und Würze geschätzt.",
+    "tags": [
+      "Fleisch",
+      "Vorrat"
+    ],
+    "similarIds": [
+      "serrano-schinken",
+      "chorizo"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "A small stack of thin rashers of streaky smoked bacon with alternating pink meat and white fat layers on a plain white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the bacon fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/speck.webp"
+  },
+  {
+    "id": "chorizo",
+    "name": "Spanische Chorizo",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "In Scheiben schneiden oder aus der Hülle bröseln.",
+    "storage": "Gekühlt lagern.",
+    "stock": "Würzige Rohwurst mit Paprika.",
+    "freshness": "Gekühlt mehrere Wochen haltbar.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Reich an Fett, Eiweiß und Gewürzen.",
+    "allergies": "Kann Sulphite enthalten.",
+    "background": "Paprikawurst aus Spanien, mild bis scharf gewürzt.",
+    "tags": [
+      "Fleisch",
+      "Spanisch",
+      "Wurst"
+    ],
+    "similarIds": [
+      "serrano-schinken",
+      "speck"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "A whole cured Spanish chorizo sausage with deep red paprika color cut into several thick rounds, showing orange-red fat flecks, on a small white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the sausage fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/chorizo.webp"
+  },
+  {
+    "id": "gambas",
+    "name": "Gambas (Garnelen)",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Schälen, den Darm entfernen und trocken tupfen.",
+    "storage": "Gekühlt oder tiefgekühlt lagern.",
+    "stock": "Meeresfrüchte für schnelle Tapas.",
+    "freshness": "Frisch am Tag des Einkaufs verarbeiten.",
+    "cooling": "Im Kühlschrank lagern und schnell verarbeiten.",
+    "nutrition": "Eiweißreich und fettarm.",
+    "allergies": "Krebstiere.",
+    "background": "In Andalusien und an der Mittelmeerküste als Tapa beliebt.",
+    "tags": [
+      "Fisch",
+      "Meeresfrüchte",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "calamares",
+      "pulpo",
+      "fisch"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "allergenIds": [
+      "crustaceans"
+    ],
+    "imagePrompt": "A small white plate piled with raw peeled pink-orange prawns, glossy and fresh, a lemon wedge beside them. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the prawns fill most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/gambas.webp"
+  },
+  {
+    "id": "pulpo",
+    "name": "Pulpo (Oktopus)",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Gekocht in Scheiben schneiden; roh gründlich waschen.",
+    "storage": "Gekühlt oder tiefgekühlt lagern.",
+    "stock": "Tintenfisch für galicische Tapas.",
+    "freshness": "Frisch bald verarbeiten; gegart gut gekühlt haltbar.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Eiweißreich und fettarm.",
+    "allergies": "Weichtiere.",
+    "background": "Fester Bestandteil der galicischen Küche.",
+    "tags": [
+      "Fisch",
+      "Meeresfrüchte",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "calamares",
+      "gambas"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "allergenIds": [
+      "molluscs"
+    ],
+    "imagePrompt": "A cooked octopus tentacle piece with purple-red skin and white suction cups, sliced into rounds on a small white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the octopus fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pulpo.webp"
+  },
+  {
+    "id": "calamares",
+    "name": "Calamares (Tintenfisch)",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Putzen, in Ringe schneiden und trocken tupfen.",
+    "storage": "Gekühlt verarbeiten.",
+    "stock": "Meeresfrüchte für frittierte Tapas.",
+    "freshness": "Frisch innerhalb eines Tages verarbeiten.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Eiweißreich und fettarm.",
+    "allergies": "Weichtiere.",
+    "background": "Frittierte Tintenfischringe sind eine klassische Tapa.",
+    "tags": [
+      "Fisch",
+      "Meeresfrüchte",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "pulpo",
+      "gambas"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "allergenIds": [
+      "molluscs"
+    ],
+    "imagePrompt": "Fresh raw white squid tubes cut into neat rings on a small white plate, clean and glossy. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the squid rings fill most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/calamares.webp"
+  },
+  {
+    "id": "boquerones",
+    "name": "Boquerones (frische Sardellen)",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Köpfen, ausnehmen und gründlich waschen.",
+    "storage": "Frisch verarbeiten oder eingelegt kühlen.",
+    "stock": "Kleine Fische für Marinaden und Frittieren.",
+    "freshness": "Sehr frisch verarbeiten.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Eiweißreich und reich an Omega-3-Fettsäuren.",
+    "allergies": "Fisch.",
+    "background": "In Andalusien in Essig eingelegt oder frittiert beliebt.",
+    "tags": [
+      "Fisch",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "fisch",
+      "gambas"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "fish"
+    ],
+    "imagePrompt": "A small white dish of fresh silver anchovies neatly laid side by side, glistening skin and bright eyes. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the anchovies fill most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/boquerones.webp"
+  },
+  {
+    "id": "manchego",
+    "name": "Manchego-Käse",
+    "category": "Milchprodukte",
+    "defaultUnit": "g",
+    "preparation": "In Scheiben oder Stücke schneiden.",
+    "storage": "Kühl lagern.",
+    "stock": "Spanischer Hartkäse aus Schafsmilch.",
+    "freshness": "Gekühlt mehrere Wochen haltbar.",
+    "cooling": "Im Kühlschrank lagern und vor dem Servieren temperieren.",
+    "nutrition": "Reich an Eiweiß, Fett und Calcium.",
+    "allergies": "Milch.",
+    "background": "Geschützter Käse aus La Mancha.",
+    "tags": [
+      "Käse",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "kaese",
+      "parmesan",
+      "feta-schaf"
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "milk"
+    ],
+    "imagePrompt": "A wedge of pale ivory Manchego cheese with its distinctive crosshatched brown rind and a few thin slices fanned beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the cheese fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/manchego.webp"
+  },
+  {
+    "id": "membrillo",
+    "name": "Membrillo (Quittenpaste)",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "In Scheiben schneiden und zu Käse reichen.",
+    "storage": "Kühl lagern.",
+    "stock": "Süße Quittenpaste für Käseplatten.",
+    "freshness": "Gekühlt mehrere Monate haltbar.",
+    "cooling": "Nach dem Öffnen im Kühlschrank lagern.",
+    "nutrition": "Reich an Zucker und Pektin.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Traditionelle spanische Quittenpaste.",
+    "tags": [
+      "Spanisch",
+      "Süß",
+      "Vorrat"
+    ],
+    "similarIds": [
+      "honig",
+      "datteln"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A block of smooth ruby-red quince paste (membrillo) with a few translucent slices cut from the edge, arranged on a small white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the paste fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/membrillo.webp"
+  },
+  {
+    "id": "pimientos-padron",
+    "name": "Pimientos de Padrón",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Waschen und gründlich trocken tupfen.",
+    "storage": "Kühl lagern und zügig verbrauchen.",
+    "stock": "Kleine grüne Paprika für die Pfanne.",
+    "freshness": "Frisch einige Tage haltbar.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Reich an Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Aus der galicischen Gemeinde Padrón; gelegentlich scharf.",
+    "tags": [
+      "Gemüse",
+      "Spanisch",
+      "Paprika"
+    ],
+    "similarIds": [
+      "paprika",
+      "pimientos-piquillo"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A small pile of small wrinkled green Padrón peppers with slender stems on a plain white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the peppers fill most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pimientos-padron.webp"
+  },
+  {
+    "id": "pimientos-piquillo",
+    "name": "Pimientos del Piquillo (Konserve)",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Abgießen und abtropfen lassen.",
+    "storage": "Nach dem Öffnen kühl lagern.",
+    "stock": "Geröstete rote Paprika aus der Dose.",
+    "freshness": "Im Glas mehrere Monate haltbar.",
+    "cooling": "Angebrochen im Kühlschrank lagern.",
+    "nutrition": "Reich an Vitamin C und Ballaststoffen.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Geschützte Paprikasorte aus Navarra.",
+    "tags": [
+      "Spanisch",
+      "Vorrat",
+      "Paprika"
+    ],
+    "similarIds": [
+      "paprika",
+      "pimientos-padron"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A small white bowl of roasted red piquillo peppers, glossy and deep red, with one pepper cut open showing soft flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the peppers fill most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pimientos-piquillo.webp"
+  },
+  {
+    "id": "artischocke",
+    "name": "Artischockenherzen",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Abgießen, abtropfen lassen und halbieren.",
+    "storage": "Nach dem Öffnen kühl lagern.",
+    "stock": "Zartes Gemüse für Tapas und Salate.",
+    "freshness": "Frisch mehrere Tage, im Glas lange haltbar.",
+    "cooling": "Angebrochen im Kühlschrank lagern.",
+    "nutrition": "Ballaststoffreich und vitaminreich.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "In Spanien und Italien als Tapas-Gemüse geschätzt.",
+    "tags": [
+      "Gemüse",
+      "Spanisch",
+      "Vorrat"
+    ],
+    "similarIds": [
+      "aubergine",
+      "zucchini"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A small white bowl of pale green artichoke hearts in olive oil, one halved to show the tender layers. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the artichoke hearts fill most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/artischocke.webp"
+  },
+  {
+    "id": "mandeln",
+    "name": "Mandeln (blanchiert)",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Kurz rösten für mehr Aroma; für Suppen einweichen.",
+    "storage": "Trocken und luftig lagern.",
+    "stock": "Nüsse für Snacks, Suppen und Saucen.",
+    "freshness": "Bei trockener Lagerung mehrere Monate haltbar.",
+    "cooling": "Nicht erforderlich.",
+    "nutrition": "Reich an ungesättigten Fettsäuren, Vitamin E und Eiweiß.",
+    "allergies": "Schalenfrüchte (Mandeln).",
+    "background": "In Andalusien für Ajo blanco und Mandeltapas typisch.",
+    "tags": [
+      "Vorrat",
+      "Nüsse",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "walnuss",
+      "cashewkerne",
+      "erdnuesse"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "nuts"
+    ],
+    "imagePrompt": "A small white ceramic bowl filled with blanched whole almonds, a few scattered on the surface beside the bowl. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the almonds fill most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/mandeln.webp"
+  },
+  {
+    "id": "mayonnaise",
+    "name": "Mayonnaise",
+    "category": "Gewürze & Würzmittel",
+    "defaultUnit": "g",
+    "preparation": "Vor dem Mischen glatt rühren.",
+    "storage": "Kühl lagern.",
+    "stock": "Eigelb-Öl-Sauce für Salate und Dips.",
+    "freshness": "Gekühlt einige Wochen haltbar.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Reich an Fett.",
+    "allergies": "Eier, Senf.",
+    "background": "Grundsauce der europäischen Küche.",
+    "tags": [
+      "Sauce",
+      "Grundzutat"
+    ],
+    "similarIds": [
+      "senf",
+      "joghurt"
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "eggs",
+      "mustard"
+    ],
+    "imagePrompt": "A small white ceramic bowl filled with smooth pale yellow mayonnaise swirled on the surface, a plain spoon resting beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the mayonnaise fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/mayonnaise.webp"
   }
 ]

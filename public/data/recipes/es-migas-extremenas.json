@@ -1,0 +1,239 @@
+{
+  "id": "es-migas-extremenas",
+  "title": "Migas extremeñas (vegetarisch)",
+  "description": "Geröstete Brotwürfel mit Knoblauch, geräuchertem Paprikapulver und grünen Paprika – die vegetarische Variante der klassischen Migas.",
+  "images": [
+    "media/recipes/es-migas-extremenas.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Brot",
+    "Pfanne"
+  ],
+  "relatedRecipeIds": [
+    "es-pan-con-tomate",
+    "es-pisto-manchego",
+    "es-pimientos-de-padron",
+    "es-aceitunas-alinadas"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "baguette",
+      "catalogId": "baguette",
+      "name": "Altbackenes Baguette",
+      "amount": 300,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 60,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-rauch",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "padron",
+      "catalogId": "pimientos-padron",
+      "name": "Grüne Paprika",
+      "amount": 80,
+      "unit": "g",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "roesten",
+      "name": "Brot rösten",
+      "startMinute": 8,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Abschmecken & Servieren",
+      "startMinute": 23,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "brot-reissen",
+      "phaseId": "vorbereiten",
+      "title": "Brot in Würfel reißen",
+      "instruction": "Altbackenes Baguette in kleine, unregelmäßige Würfel reißen. Knoblauch in dünne Scheiben schneiden, Paprika optional in Ringe schneiden.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "padron"
+        }
+      ]
+    },
+    {
+      "id": "migas-roesten",
+      "phaseId": "roesten",
+      "title": "Brotwürfel knusprig rösten",
+      "instruction": "Olivenöl in einer Pfanne erhitzen. Knoblauch und Paprika 2 Minuten anschwitzen. Brotwürfel zugeben und unter regelmäßigem Wenden 10–12 Minuten rösten, bis sie durch und durch goldbraun und knusprig sind. Geräuchertes Paprikapulver unterrühren und salzen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "padron"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "paprika-rauch"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Brotwürfel sind gleichmäßig goldbraun und knusprig."
+        }
+      ]
+    },
+    {
+      "id": "migas-servieren",
+      "phaseId": "fertig",
+      "title": "Mit Petersilie servieren",
+      "instruction": "Migas mit gehackter Petersilie bestreuen und sofort in einer Schüssel servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Migas extremeñas heiß servieren."
+    }
+  ]
+}

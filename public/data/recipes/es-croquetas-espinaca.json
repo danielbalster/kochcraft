@@ -1,0 +1,370 @@
+{
+  "id": "es-croquetas-espinaca",
+  "title": "Croquetas de espinaca",
+  "description": "Cremige Spinat-Croquetas auf Béchamelbasis, paniert und goldbraun frittiert – beliebte vegetarische Tapa.",
+  "images": [
+    "media/recipes/es-croquetas-espinaca.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Spinat",
+    "Frittiert"
+  ],
+  "relatedRecipeIds": [
+    "es-croquetas-jamon",
+    "es-tortilla-tapas",
+    "es-champinones-al-ajillo",
+    "es-patatas-bravas"
+  ],
+  "totalMinutes": 105,
+  "leadTimeMinutes": 120,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "spinat",
+      "catalogId": "spinat",
+      "name": "Blattspinat",
+      "amount": 300,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "amount": 50,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "amount": 80,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "amount": 400,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "paniermehl",
+      "name": "Semmelbrösel",
+      "amount": 150,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl zum Frittieren",
+      "amount": 600,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schneebesen",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "bechamel",
+      "name": "Béchamel kochen",
+      "startMinute": 10,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kuehlen",
+      "name": "Teig kühlen",
+      "startMinute": 22,
+      "durationMinutes": 60
+    },
+    {
+      "id": "panieren",
+      "name": "Formen & Panieren",
+      "startMinute": 82,
+      "durationMinutes": 15
+    },
+    {
+      "id": "frittieren",
+      "name": "Frittieren",
+      "startMinute": 97,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "durchziehen",
+      "title": "Masse durchziehen lassen",
+      "description": "Die Spinat-Béchamel abgedeckt mindestens 2 Stunden im Kühlschrank fest werden lassen.",
+      "durationMinutes": 120,
+      "ingredientIds": [
+        "spinat"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "spinat-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Spinat blanchieren und hacken",
+      "instruction": "Spinat kurz in kochendem Wasser blanchieren, kalt abschrecken, gut ausdrücken und fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "spinat"
+        }
+      ]
+    },
+    {
+      "id": "bechamel-kochen",
+      "phaseId": "bechamel",
+      "title": "Spinat-Béchamel kochen",
+      "instruction": "Butter in einem Topf schmelzen, Mehl einrühren und 1 Minute anschwitzen. Milch unter ständigem Rühren mit dem Schneebesen zugießen und 3–4 Minuten zu einer dicken Béchamel kochen. Spinat, Muskat, Salz und Pfeffer einrühren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "schneebesen"
+      ],
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "spinat"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Masse ist dick und löst sich als Kloß vom Löffel."
+        }
+      ]
+    },
+    {
+      "id": "teig-kuehlen",
+      "phaseId": "kuehlen",
+      "title": "Teig abkühlen lassen",
+      "instruction": "Masse in eine Schüssel geben, abdecken und mindestens 60 Minuten kalt stellen, bis sie fest genug zum Formen ist.",
+      "durationMinutes": 60,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "spinat"
+        },
+        {
+          "id": "butter"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "milch"
+        }
+      ]
+    },
+    {
+      "id": "croquetas-panieren",
+      "phaseId": "panieren",
+      "title": "Croquetas formen und panieren",
+      "instruction": "Mit feuchten Händen walnussgroße Croquetas formen. Eier verquirlen, Semmelbrösel bereitlegen. Croquetas zuerst in Ei, dann in Semmelbrösel wenden und leicht andrücken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "eier"
+        },
+        {
+          "id": "paniermehl"
+        }
+      ]
+    },
+    {
+      "id": "croquetas-frittieren",
+      "phaseId": "frittieren",
+      "title": "Croquetas goldbraun frittieren",
+      "instruction": "Öl in der Fritteuse auf 180 °C erhitzen. Croquetas portionsweise 2–3 Minuten frittieren, bis sie goldbraun und knusprig sind. Auf dem Sieb abtropfen lassen und salzen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "fritteuse",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "oel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Croquetas sind gleichmäßig goldbraun."
+        }
+      ],
+      "alertText": "Fertig! Croquetas de espinaca heiß servieren."
+    }
+  ]
+}

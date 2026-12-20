@@ -1,0 +1,228 @@
+{
+  "id": "es-patatas-alioli",
+  "title": "Patatas alioli",
+  "description": "Weich gekochte Kartoffelwürfel in cremigem Knoblauch-Aioli mit Zitrone und Olivenöl – kühl oder lauwarm serviert.",
+  "images": [
+    "media/recipes/es-patatas-alioli.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Kartoffel",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "es-patatas-bravas",
+    "es-patatas-fritas",
+    "es-ensaladilla-rusa",
+    "es-tortilla-tapas"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "amount": 700,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eigelb",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 200,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "kochen",
+      "name": "Kartoffeln kochen",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "aioli",
+      "name": "Aioli rühren",
+      "startMinute": 20,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Mischen & Servieren",
+      "startMinute": 28,
+      "durationMinutes": 12
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kartoffeln-kochen",
+      "phaseId": "kochen",
+      "title": "Kartoffeln weich kochen",
+      "instruction": "Kartoffeln schälen, in etwa 2 cm große Würfel schneiden und in Salzwasser 12–15 Minuten weich kochen. Abgießen und ausdampfen lassen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "aioli-ruehren",
+      "phaseId": "aioli",
+      "title": "Knoblauch-Aioli rühren",
+      "instruction": "Knoblauch fein hacken. Mit Eigelb, einem Spritzer Zitronensaft und Salz im Becher des Stabmixers glatt pürieren. Olivenöl in dünnem Strahl unter ständigem Mixen einlaufen lassen, bis die Aioli cremig andickt. Mit Salz und Zitronensaft abschmecken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "stabmixer",
+        "schuessel",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Aioli ist cremig, glänzend und dickt am Löffel an."
+        }
+      ]
+    },
+    {
+      "id": "mischen",
+      "phaseId": "fertig",
+      "title": "Kartoffeln mit Aioli mischen",
+      "instruction": "Kartoffelwürfel lauwarm mit der Aioli vermengen und mindestens 10 Minuten durchziehen lassen. Mit Salz abschmecken und in Schälchen servieren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Patatas alioli servieren."
+    }
+  ]
+}

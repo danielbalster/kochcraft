@@ -1,0 +1,401 @@
+{
+  "id": "es-albondigas",
+  "title": "Albóndigas en salsa de tomate",
+  "description": "Saftige Fleischbällchen in würziger Tomatensauce mit Paprika und Knoblauch – geschmort in der Tonschale und mit Brot serviert.",
+  "images": [
+    "media/recipes/es-albondigas.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fleisch",
+    "Tapa",
+    "Hackfleisch",
+    "Schmoren"
+  ],
+  "relatedRecipeIds": [
+    "es-chorizo-vino",
+    "es-tortilla-tapas",
+    "es-patatas-bravas",
+    "es-pan-con-tomate"
+  ],
+  "totalMinutes": 51,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "hackfleisch",
+      "name": "Hackfleisch (Rind und Schwein)",
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzliches Hack (vegan)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Ei",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "baguette",
+      "catalogId": "baguette",
+      "name": "Altbackenes Baguette",
+      "amount": 50,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "amount": 3,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "amount": 400,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-rauch",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "cazuela",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "braten",
+      "name": "Bällchen anbraten",
+      "startMinute": 15,
+      "durationMinutes": 8
+    },
+    {
+      "id": "schmoren",
+      "name": "In Tomatensauce schmoren",
+      "startMinute": 23,
+      "durationMinutes": 26
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 49,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "ballmasse-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Fleischmasse vorbereiten",
+      "instruction": "Baguette in Milch einweichen und ausdrücken. Hackfleisch mit Ei, eingeweichtem Brot, fein gehacktem Knoblauch, Petersilie, Salz und Pfeffer in einer Schüssel gut verkneten. Mit feuchten Händen etwa 12 kleine Bällchen formen und optional in Mehl wenden.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "mehl"
+        }
+      ]
+    },
+    {
+      "id": "bällchen-anbraten",
+      "phaseId": "braten",
+      "title": "Bällchen rundum anbraten",
+      "instruction": "Olivenöl in der Cazuela erhitzen. Albóndigas portionsweise rundum 4–5 Minuten anbraten, bis sie Farbe angenommen haben, und herausnehmen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "cazuela",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Bällchen sind rundum kräftig angebraten."
+        }
+      ]
+    },
+    {
+      "id": "sauce-anbraten",
+      "phaseId": "schmoren",
+      "title": "Zwiebel und Paprika anbraten",
+      "instruction": "Zwiebel fein würfeln und in derselben Cazuela 3 Minuten glasig dünsten. Geräuchertes Paprikapulver einrühren und kurz rösten, dann passierte Tomaten zugeben und aufkochen lassen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "cazuela",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "paprika-rauch"
+        },
+        {
+          "id": "tomaten"
+        }
+      ]
+    },
+    {
+      "id": "albondigas-schmoren",
+      "phaseId": "schmoren",
+      "title": "Albóndigas in der Sauce schmoren",
+      "instruction": "Bällchen zurück in die Sauce geben, nach Wunsch Lorbeerblatt zugeben und zugedeckt bei kleiner Hitze 20 Minuten sanft schmoren. Bei Bedarf etwas Wasser angießen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "cazuela",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "hackfleisch"
+        },
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "lorbeer"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-temperature",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Bällchen sind durchgegart (mindestens 72 °C)."
+        }
+      ]
+    },
+    {
+      "id": "albondigas-servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Sauce mit Salz und Pfeffer abschmecken, Petersilie darüberstreuen und die Albóndigas heiß aus der Cazuela mit Baguette servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Albóndigas heiß servieren."
+    }
+  ]
+}

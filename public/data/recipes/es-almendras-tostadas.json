@@ -1,0 +1,142 @@
+{
+  "id": "es-almendras-tostadas",
+  "title": "Almendras tostadas",
+  "description": "Geröstete Mandeln mit Meersalz und einem Hauch Olivenöl – der knusprige Snack für den Aperitif.",
+  "images": [
+    "media/recipes/es-almendras-tostadas.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Mandeln",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-aceitunas-alinadas",
+    "es-ajo-blanco",
+    "es-queso-membrillo",
+    "es-pan-con-tomate"
+  ],
+  "totalMinutes": 12,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mandeln",
+      "catalogId": "mandeln",
+      "name": "Mandeln (blanchiert)",
+      "amount": 250,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "nuts"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Meersalz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "roesten",
+      "name": "Rösten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Salzen & Servieren",
+      "startMinute": 8,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "mandeln-roesten",
+      "phaseId": "roesten",
+      "title": "Mandeln goldbraun rösten",
+      "instruction": "Olivenöl in einer Pfanne bei mittlerer Hitze erhitzen. Mandeln 5–7 Minuten unter ständigem Wenden rösten, bis sie goldbraun duften.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "mandeln"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Mandeln sind gleichmäßig goldbraun und duften nussig."
+        }
+      ]
+    },
+    {
+      "id": "mandeln-salzen",
+      "phaseId": "fertig",
+      "title": "Salzen und abkühlen lassen",
+      "instruction": "Mandeln mit Meersalz bestreuen, auf eine Schüssel geben und kurz abkühlen lassen. Warm oder lauwarm servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Almendras tostadas servieren."
+    }
+  ]
+}

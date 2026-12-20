@@ -1,0 +1,218 @@
+{
+  "id": "es-chorizo-vino",
+  "title": "Chorizo al vino",
+  "description": "In Rotwein geschmorte Chorizo-Scheiben mit Knoblauch und Lorbeer – kräftig, würzig und in wenigen Minuten gemacht.",
+  "images": [
+    "media/recipes/es-chorizo-vino.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fleisch",
+    "Tapa",
+    "Wurst",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-albondigas",
+    "es-datiles-bacon",
+    "es-croquetas-jamon",
+    "es-patatas-bravas"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "chorizo",
+      "catalogId": "chorizo",
+      "name": "Spanische Chorizo",
+      "amount": 300,
+      "unit": "g",
+      "alternatives": [
+        "Geräucherter Tofu (vegan)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "rotwein",
+      "name": "Rotwein",
+      "amount": 200,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 6
+    },
+    {
+      "id": "schmoren",
+      "name": "In Rotwein schmoren",
+      "startMinute": 6,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 18,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "chorizo-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Chorizo in Scheiben schneiden",
+      "instruction": "Chorizo in etwa 1 cm dicke Scheiben schneiden. Knoblauch in dünne Scheiben schneiden, Petersilie hacken.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "chorizo"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "petersilie"
+        }
+      ]
+    },
+    {
+      "id": "chorizo-schmoren",
+      "phaseId": "schmoren",
+      "title": "Chorizo in Rotwein schmoren",
+      "instruction": "Olivenöl in einer Pfanne erhitzen. Knoblauch 1 Minute anschwitzen, Chorizoscheiben zugeben und 2 Minuten anbraten. Mit Rotwein ablöschen, Lorbeerblatt zugeben und 8–10 Minuten bei kleiner Hitze schmoren, bis der Wein leicht eingekocht ist.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "chorizo"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "rotwein"
+        },
+        {
+          "id": "lorbeer"
+        }
+      ]
+    },
+    {
+      "id": "chorizo-servieren",
+      "phaseId": "fertig",
+      "title": "Mit Petersilie bestreut servieren",
+      "instruction": "Chorizo mit der reduzierten Sauce in eine Schüssel geben, mit Petersilie bestreuen und heiß mit Baguette servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Chorizo al vino heiß servieren."
+    }
+  ]
+}

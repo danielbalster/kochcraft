@@ -15,3 +15,4 @@
 - [x] Update recipe catalog technical design for the schema extension.
 - [x] Verify with type check, targeted tests and production build.
 - [x] Review and approve the food compiler feature with the user.
+- [x] Add the Tapas-Platte Food Compiler with configurable tapas and extras slots, presets, guidance and step integration.

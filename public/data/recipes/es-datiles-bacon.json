@@ -1,0 +1,199 @@
+{
+  "id": "es-datiles-bacon",
+  "title": "Dátiles con bacon",
+  "description": "Im Ofen gebackene Datteln im knusprigen Speckmantel – süß, salzig und heiß als Tapa serviert.",
+  "images": [
+    "media/recipes/es-datiles-bacon.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fleisch",
+    "Tapa",
+    "Datteln",
+    "Ofen"
+  ],
+  "relatedRecipeIds": [
+    "es-queso-membrillo",
+    "es-albondigas",
+    "es-chorizo-vino",
+    "es-almendras-tostadas"
+  ],
+  "totalMinutes": 29,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "datteln",
+      "catalogId": "datteln",
+      "name": "Datteln (entsteint)",
+      "amount": 200,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "speck",
+      "catalogId": "speck",
+      "name": "Durchwachsener Speck",
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Geräucherter Tofu (vegan)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "mandeln",
+      "catalogId": "mandeln",
+      "name": "Mandeln",
+      "amount": 30,
+      "unit": "g",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "nuts"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "backen",
+      "name": "Im Ofen backen",
+      "startMinute": 12,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 27,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "datteln-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Datteln und Speck vorbereiten",
+      "instruction": "Backofen auf 200 °C Ober-/Unterhitze vorheizen. Datteln längs leicht einschneiden und nach Wunsch mit je einer Mandel füllen. Speck in schmale Streifen schneiden und um jede Dattel wickeln.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "backofen"
+      ],
+      "ingredients": [
+        {
+          "id": "datteln"
+        },
+        {
+          "id": "speck"
+        },
+        {
+          "id": "mandeln"
+        }
+      ]
+    },
+    {
+      "id": "datteln-backen",
+      "phaseId": "backen",
+      "title": "Datteln knusprig backen",
+      "instruction": "Datteln auf das Backblech legen und 12–15 Minuten backen, bis der Speck knusprig und goldbraun ist. Einmal wenden.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "datteln"
+        },
+        {
+          "id": "speck"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Der Speckmantel ist knusprig und goldbraun."
+        }
+      ]
+    },
+    {
+      "id": "datteln-servieren",
+      "phaseId": "fertig",
+      "title": "Warm servieren",
+      "instruction": "Datteln kurz abtropfen lassen, optional mit einem Hauch Olivenöl beträufeln und sofort warm servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "alertText": "Fertig! Dátiles con bacon warm servieren."
+    }
+  ]
+}

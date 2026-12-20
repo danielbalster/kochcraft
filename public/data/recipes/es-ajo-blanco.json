@@ -1,0 +1,266 @@
+{
+  "id": "es-ajo-blanco",
+  "title": "Ajo blanco (Málaga)",
+  "description": "Kalte Mandel-Knoblauch-Suppe aus Andalusien – seidig, nussig und mit Sherry-Essig fein abgeschmeckt.",
+  "images": [
+    "media/recipes/es-ajo-blanco.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Mandeln",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "es-salmorejo",
+    "es-almendras-tostadas",
+    "wk-spanisch-gazpacho",
+    "es-aceitunas-alinadas"
+  ],
+  "totalMinutes": 38,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mandeln",
+      "catalogId": "mandeln",
+      "name": "Mandeln (blanchiert)",
+      "amount": 200,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "nuts"
+      ]
+    },
+    {
+      "id": "baguette",
+      "catalogId": "baguette",
+      "name": "Altbackenes Baguette",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Zehe",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 60,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "jerez-essig",
+      "name": "Sherry-Essig",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "wasser",
+      "name": "Kaltes Wasser",
+      "amount": 400,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "blender",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "puerieren",
+      "name": "Pürieren",
+      "startMinute": 10,
+      "durationMinutes": 6
+    },
+    {
+      "id": "kuehlen",
+      "name": "Kühlen",
+      "startMinute": 16,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 36,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "einweichen",
+      "phaseId": "vorbereiten",
+      "title": "Mandeln und Brot einweichen",
+      "instruction": "Baguette in Stücke reißen und zusammen mit den Mandeln in Wasser etwa 10 Minuten einweichen. Knoblauch schälen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mandeln"
+        },
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "wasser"
+        }
+      ]
+    },
+    {
+      "id": "ajo-blanco-puerieren",
+      "phaseId": "puerieren",
+      "title": "Seidig pürieren",
+      "instruction": "Eingeweichte Mandeln und Brot mit Knoblauch, kaltem Wasser und Olivenöl im Blender 3–4 Minuten sehr fein pürieren. Mit Sherry-Essig und Salz abschmecken. Bei Bedarf etwas kaltes Wasser zugeben, bis die Suppe cremig-flüssig ist.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "blender"
+      ],
+      "ingredients": [
+        {
+          "id": "mandeln"
+        },
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "wasser"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Suppe ist seidig cremig und nicht grob."
+        }
+      ]
+    },
+    {
+      "id": "ajo-blanco-kuehlen",
+      "phaseId": "kuehlen",
+      "title": "Gut kühlen",
+      "instruction": "Ajo blanco abgedeckt mindestens 20 Minuten im Kühlschrank durchkühlen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "mandeln"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Kalt servieren",
+      "instruction": "In gekühlte Gläser oder Schälchen füllen, mit einem Faden Olivenöl beträufeln und sofort servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "alertText": "Fertig! Ajo blanco eiskalt servieren."
+    }
+  ]
+}

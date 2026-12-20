@@ -1,0 +1,196 @@
+{
+  "id": "es-esparragos-plancha",
+  "title": "Espárragos trigueros a la plancha",
+  "description": "Grüne Spargelstangen von der heißen Plancha mit Olivenöl, Meersalz und etwas Zitrone.",
+  "images": [
+    "media/recipes/es-esparragos-plancha.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "spring"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Gemüse",
+    "Plancha",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-pimientos-de-padron",
+    "es-escalivada",
+    "es-champinones-al-ajillo",
+    "es-patatas-fritas"
+  ],
+  "totalMinutes": 16,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "spargel",
+      "name": "Grüner Spargel",
+      "amount": 500,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Meersalz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "plancha",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 6
+    },
+    {
+      "id": "grillen",
+      "name": "Auf der Plancha grillen",
+      "startMinute": 6,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Würzen & Servieren",
+      "startMinute": 14,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "spargel-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Spargel putzen",
+      "instruction": "Untere holzige Enden des grünen Spargels abschneiden. Bei dicken Stangen die untere Hälfte dünn schälen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "spargel"
+        }
+      ]
+    },
+    {
+      "id": "spargel-grillen",
+      "phaseId": "grillen",
+      "title": "Spargel auf der Plancha grillen",
+      "instruction": "Plancha-Grillplatte auf mittlerer bis hoher Hitze vorheizen. Spargel mit Olivenöl bestreichen und 5–7 Minuten unter gelegentlichem Wenden grillen, bis er bissfest ist und deutliche Grillstreifen hat.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "plancha",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "spargel"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Der Spargel hat Grillstreifen und ist bissfest."
+        }
+      ]
+    },
+    {
+      "id": "spargel-servieren",
+      "phaseId": "fertig",
+      "title": "Würzen und warm servieren",
+      "instruction": "Spargel mit Meersalz und Pfeffer bestreuen, optional mit Zitronensaft beträufeln und warm servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "zitrone"
+        }
+      ],
+      "alertText": "Fertig! Espárragos a la plancha servieren."
+    }
+  ]
+}

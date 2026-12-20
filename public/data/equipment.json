@@ -1160,6 +1160,48 @@
       ],
       "imagePrompt": "A compact electric food chopper with a small bowl and rotating blade. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
       "image": "media/equipment/moulinette.webp"
+    },
+    {
+      "id": "cazuela",
+      "name": "Cazuela (spanische Tonschale)",
+      "category": "Kochen",
+      "description": "Flache spanische Tonschale für Tapas, Schmorgerichte und Saucen.",
+      "usage": "Zum Garen und Servieren von Tapas wie Gambas, Pilzen und Albóndigas; hält die Wärme gut.",
+      "hygiene": "Nach Kontakt mit rohem Fleisch oder Fisch heiß mit Spülmittel reinigen und vollständig trocknen lassen; vor dem ersten Gebrauch wässern.",
+      "similarIds": [
+        "topf",
+        "pfanne",
+        "schuessel"
+      ],
+      "processingIds": [
+        "gedünstet",
+        "geschmort",
+        "angebraten",
+        "erhitzen",
+        "abdecken"
+      ],
+      "imagePrompt": "A shallow reddish-brown Spanish terracotta cazuela dish with two small side handles, empty and clean. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/cazuela.webp"
+    },
+    {
+      "id": "tortillapfanne",
+      "name": "Tortillapfanne",
+      "category": "Kochen",
+      "description": "Kleine beschichtete Pfanne für Tortillas und Tapas-Pfännchen.",
+      "usage": "Zum Stocken von Tortilla de patatas und zum Braten kleiner Mengen.",
+      "hygiene": "Beschichtung nicht mit scharfen Gegenständen reinigen; nach rohem Ei heiß spülen und trocknen.",
+      "similarIds": [
+        "pfanne",
+        "plancha"
+      ],
+      "processingIds": [
+        "angebraten",
+        "erhitzen",
+        "wenden",
+        "teilen"
+      ],
+      "imagePrompt": "A small non-stick round frying pan with a short black handle, empty and clean. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/tortillapfanne.webp"
     }
   ],
   "hygieneRules": [

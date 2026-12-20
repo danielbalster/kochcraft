@@ -1,0 +1,200 @@
+{
+  "id": "es-pan-con-tomate",
+  "title": "Pan con tomate",
+  "description": "Geröstetes Baguette mit reifer Tomate, Knoblauch, Olivenöl und Meersalz – die einfachste und beliebteste Brot-Tapa Spaniens.",
+  "images": [
+    "media/recipes/es-pan-con-tomate.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Brot",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-migas-extremenas",
+    "es-salmorejo",
+    "es-aceitunas-alinadas",
+    "es-queso-membrillo"
+  ],
+  "totalMinutes": 17,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "baguette",
+      "catalogId": "baguette",
+      "name": "Baguette",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Reife Tomaten",
+      "amount": 3,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Zehe",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Meersalz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "roesten",
+      "name": "Brot rösten",
+      "startMinute": 5,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Belegen & Servieren",
+      "startMinute": 13,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "baguette-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Baguette aufschneiden",
+      "instruction": "Baguette in schräge Scheiben von etwa 2 cm Dicke schneiden. Tomaten halbieren und Knoblauch schälen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ]
+    },
+    {
+      "id": "broetchen-roesten",
+      "phaseId": "roesten",
+      "title": "Brotscheiben rösten",
+      "instruction": "Backofen auf 220 °C Oberhitze vorheizen. Brotscheiben auf dem Backblech 4–5 Minuten rösten, bis sie goldbraun und knusprig sind.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "baguette"
+        }
+      ]
+    },
+    {
+      "id": "belegen",
+      "phaseId": "fertig",
+      "title": "Mit Tomate und Knoblauch belegen",
+      "instruction": "Geröstete Scheiben optional mit einer Knoblauchzehe einreiben. Tomatenhälften mit der Schnittfläche über das Brot reiben, bis reichlich Fruchtfleisch daran haftet. Mit Olivenöl beträufeln, mit Meersalz bestreuen und sofort servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Pan con tomate sofort servieren."
+    }
+  ]
+}

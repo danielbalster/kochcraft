@@ -1,0 +1,205 @@
+{
+  "id": "es-berenjena-frita",
+  "title": "Berenjena frita con miel de caña",
+  "description": "Knusprig frittierte Auberginensticks, dünn mit Honig beträufelt – süß-salzige Tapa mit andalusischem Ursprung.",
+  "images": [
+    "media/recipes/es-berenjena-frita.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Aubergine",
+    "Frittiert"
+  ],
+  "relatedRecipeIds": [
+    "es-patatas-fritas",
+    "es-champinones-al-ajillo",
+    "es-escalivada",
+    "es-calamares-fritos"
+  ],
+  "totalMinutes": 26,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "catalogId": "aubergine",
+      "name": "Aubergine",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "amount": 100,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl zum Frittieren",
+      "amount": 500,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "honig",
+      "catalogId": "honig",
+      "name": "Honig (alternativ Melasse)",
+      "amount": 3,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "frittieren",
+      "name": "Frittieren",
+      "startMinute": 15,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Mit Honig beträufeln",
+      "startMinute": 23,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "aubergine-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Aubergine in Stifte schneiden",
+      "instruction": "Aubergine waschen, längs in etwa 1 cm dünne Stifte schneiden, salzen und 10 Minuten ruhen lassen. Anschließend trocken tupfen und in Mehl wenden.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "aubergine-frittieren",
+      "phaseId": "frittieren",
+      "title": "Auberginensticks goldbraun frittieren",
+      "instruction": "Öl in der Fritteuse auf 180 °C erhitzen. Auberginensticks portionsweise 2–3 Minuten frittieren, bis sie goldbraun und knusprig sind. Auf einem Sieb abtropfen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "fritteuse",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine"
+        },
+        {
+          "id": "oel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Auberginensticks sind goldbraun und knusprig."
+        }
+      ]
+    },
+    {
+      "id": "honig-servieren",
+      "phaseId": "fertig",
+      "title": "Mit Honig beträufeln und servieren",
+      "instruction": "Auberginensticks auf eine Schüssel geben, dünn mit Honig beträufeln und mit einer Prise Salz sofort servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "honig"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Berenjena frita servieren."
+    }
+  ]
+}

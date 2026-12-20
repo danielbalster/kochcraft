@@ -1,0 +1,231 @@
+{
+  "id": "es-aceitunas-alinadas",
+  "title": "Aceitunas aliñadas",
+  "description": "Marinierte spanische Oliven mit Knoblauch, Kräutern, Zitronenschale und Sherry-Essig – ein kühler Klassiker für jede Tapas-Platte.",
+  "images": [
+    "media/recipes/es-aceitunas-alinadas.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Oliven",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "es-almendras-tostadas",
+    "es-queso-membrillo",
+    "es-pan-con-tomate",
+    "es-pimientos-de-padron"
+  ],
+  "totalMinutes": 36,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "oliven",
+      "catalogId": "oliven",
+      "name": "Spanische Oliven (grün und schwarz)",
+      "amount": 300,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "rosmarin",
+      "catalogId": "rosmarin-frisch",
+      "name": "Rosmarin",
+      "amount": 1,
+      "unit": "Zweig",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "amount": 1,
+      "unit": "Zweig",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "jerez-essig",
+      "name": "Sherry-Essig",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 4,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chili",
+      "catalogId": "chiliflocken",
+      "name": "Chiliflocken",
+      "amount": 0.5,
+      "unit": "TL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "fermentationsglas",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 6
+    },
+    {
+      "id": "marinieren",
+      "name": "Marinieren",
+      "startMinute": 6,
+      "durationMinutes": 30
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "marinade-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Marinade anrühren",
+      "instruction": "Knoblauch in feine Scheiben schneiden, Petersilie hacken und die Schale der Zitrone dünn abreiben. Alles mit Rosmarin, Thymian, Sherry-Essig, Olivenöl und Chiliflocken in einer Schüssel verrühren.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "rosmarin"
+        },
+        {
+          "id": "thymian"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "chili"
+        }
+      ]
+    },
+    {
+      "id": "oliven-marinieren",
+      "phaseId": "marinieren",
+      "title": "Oliven marinieren",
+      "instruction": "Oliven abgießen und mit der Marinade vermengen. Abgedeckt mindestens 30 Minuten ziehen lassen, idealerweise bis zum Servieren.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "schuessel",
+        "fermentationsglas"
+      ],
+      "ingredients": [
+        {
+          "id": "oliven"
+        }
+      ],
+      "alertText": "Fertig! Aceitunas aliñadas kühl servieren."
+    }
+  ]
+}

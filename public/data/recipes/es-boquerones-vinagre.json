@@ -1,0 +1,230 @@
+{
+  "id": "es-boquerones-vinagre",
+  "title": "Boquerones en vinagre",
+  "description": "In Weißweinessig marinierte frische Sardellen mit Knoblauch, Petersilie und Olivenöl – eine erfrischende kalte Tapa.",
+  "images": [
+    "media/recipes/es-boquerones-vinagre.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fisch",
+    "Tapa",
+    "Kalt",
+    "Marinade"
+  ],
+  "relatedRecipeIds": [
+    "es-pulpo-gallega",
+    "es-calamares-fritos",
+    "es-gambas-ajillo",
+    "es-salmorejo"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 1440,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "boquerones",
+      "catalogId": "boquerones",
+      "name": "Boquerones (frische Sardellen)",
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilztopping (vegetarisch)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "fish"
+      ]
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Weißweinessig",
+      "amount": 250,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 120,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "fermentationsglas",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "einlegen",
+      "name": "Einlegen",
+      "startMinute": 20,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Anmachen & Servieren",
+      "startMinute": 30,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "durchziehen",
+      "title": "Im Kühlschrank marinieren",
+      "description": "Die Boquerones mit Essig zugedeckt mindestens 24 Stunden im Kühlschrank marinieren, bis sie weiß durchgezogen sind.",
+      "durationMinutes": 1440,
+      "ingredientIds": [
+        "boquerones"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "boquerones-putzen",
+      "phaseId": "vorbereiten",
+      "title": "Boquerones putzen",
+      "instruction": "Boquerones köpfen, ausnehmen, filetieren und unter kaltem Wasser gründlich waschen. Gut abtropfen lassen und trocken tupfen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "boquerones"
+        }
+      ]
+    },
+    {
+      "id": "boquerones-einlegen",
+      "phaseId": "einlegen",
+      "title": "In Essig einlegen",
+      "instruction": "Boquerones flach in eine Schüssel legen, mit Weißweinessig vollständig bedecken und abgedeckt mindestens 24 Stunden im Kühlschrank ziehen lassen, bis das Fleisch weiß und fest ist.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "boquerones"
+        },
+        {
+          "id": "essig"
+        }
+      ]
+    },
+    {
+      "id": "boquerones-anmachen",
+      "phaseId": "fertig",
+      "title": "Abtropfen und mit Knoblauchöl anmachen",
+      "instruction": "Eingelegte Boquerones gut abtropfen lassen. Knoblauch fein hacken und mit Petersilie, Olivenöl und Salz verrühren. Boquerones auf einer Schüssel anrichten, mit der Knoblauch-Petersilien-Marinade übergießen und kalt servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "boquerones"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Boquerones en vinagre kalt servieren."
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "es-champinones-al-ajillo",
+  "title": "Champiñones al ajillo",
+  "description": "Champignons in duftendem Knoblauch-Olivenöl mit einem Schuss Sherry und frischer Petersilie.",
+  "images": [
+    "media/recipes/es-champinones-al-ajillo.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Pilze"
+  ],
+  "relatedRecipeIds": [
+    "es-alcachofas-ajillo",
+    "es-gambas-ajillo",
+    "es-pimientos-de-padron",
+    "es-patatas-bravas"
+  ],
+  "totalMinutes": 20,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "champignons",
+      "catalogId": "champignon-braun",
+      "name": "Braune Champignons",
+      "amount": 400,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 4,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 4,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sherry",
+      "catalogId": "sherry",
+      "name": "Sherry",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chili",
+      "catalogId": "chiliflocken",
+      "name": "Chiliflocken",
+      "amount": 0.5,
+      "unit": "TL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "cazuela",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "braten",
+      "name": "In der Cazuela braten",
+      "startMinute": 8,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Petersilie & Servieren",
+      "startMinute": 18,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "pilze-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Pilze putzen und schneiden",
+      "instruction": "Champignons mit einem Tuch abreiben, putzen und in Scheiben schneiden. Knoblauch in dünne Scheiben schneiden, Petersilie hacken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "champignons"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "petersilie"
+        }
+      ]
+    },
+    {
+      "id": "pilze-braten",
+      "phaseId": "braten",
+      "title": "Pilze in Knoblauchöl braten",
+      "instruction": "Olivenöl in der Cazuela erhitzen. Knoblauch 1 Minute goldgelb anschwitzen, Pilze zugeben und bei hoher Hitze 5–6 Minuten braten, bis sie Farbe annehmen und Flüssigkeit verkocht ist. Mit Sherry und Chiliflocken ablöschen und 1 Minute einkochen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "cazuela",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "champignons"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "sherry"
+        },
+        {
+          "id": "chili"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Pilze sind goldbraun und die Flüssigkeit ist reduziert."
+        }
+      ]
+    },
+    {
+      "id": "petersilie-servieren",
+      "phaseId": "fertig",
+      "title": "Mit Petersilie bestreut servieren",
+      "instruction": "Mit Salz abschmecken, Petersilie unterrühren und die Pilze direkt aus der Cazuela servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Champiñones al ajillo heiß servieren."
+    }
+  ]
+}

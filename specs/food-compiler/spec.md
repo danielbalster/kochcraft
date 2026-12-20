@@ -21,7 +21,7 @@ In scope:
 - Configurator on the recipe detail page for compiler recipes.
 - Flow integration using the compiled recipe under the base recipe id.
 - Selection persistence and reset of derived flow state on selection change.
-- Seed compiler recipes: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote/Schnittchen, Sushi, Hefebrot (bread baking), Couscous-Salat and Auflauf.
+- Seed compiler recipes: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote/Schnittchen, Sushi, Hefebrot (bread baking), Couscous-Salat, Auflauf, Flammkuchen and Tapas.
 - Recipe Editor support for authoring compiler recipes.
 
 Out of scope:
@@ -76,7 +76,7 @@ Out of scope:
 
 ### Seed content
 
-- Seed compiler recipes ship in German: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote (Schnittchen), Sushi and Hefebrot Grundrezept (Brot backen).
+- Seed compiler recipes ship in German: Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote (Schnittchen), Sushi, Hefebrot Grundrezept (Brot backen), Couscous-Salat, Auflauf, Flammkuchen and Tapas.
 - Seeds include cuisine-specific options and presets from the expanded recipe content, and fish or meat options offer replacement alternatives.
 - Each seed includes a base technique recipe, typical slots and options, curated presets and guidance for mastering the base recipe.
 - Seed recipes are listed in the recipe index and use the existing media conventions.
@@ -95,4 +95,4 @@ Out of scope:
 - Changing the selection resets conflicting flow progress and keeps portions.
 - Normal recipes remain unaffected.
 - The Recipe Editor can author a compiler recipe that loads and compiles in the app.
-- All twelve seed compiler recipes are available in German in the catalog, including the bread compiler, the Auflauf compiler with noodle/potato bases, sauces, cheeses, vegetables and proteins, and the Flammkuchen compiler with typical savoury toppings.
+- All thirteen seed compiler recipes are available in German in the catalog, including the bread compiler, the Auflauf compiler with noodle/potato bases, sauces, cheeses, vegetables and proteins, the Flammkuchen compiler with typical savoury toppings and the Tapas compiler with two to five tapas plus extras, presets and guidance.

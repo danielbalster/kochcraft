@@ -1,0 +1,252 @@
+{
+  "id": "es-huevos-rotos",
+  "title": "Huevos rotos (vegetarisch)",
+  "description": "Knusprige Kartoffeln mit Spiegeleiern, die am Tisch über die Kartoffeln zerdrückt werden – die vegetarische Variante ohne Schinken.",
+  "images": [
+    "media/recipes/es-huevos-rotos.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Ei",
+    "Kartoffel"
+  ],
+  "relatedRecipeIds": [
+    "es-tortilla-tapas",
+    "es-patatas-fritas",
+    "es-patatas-bravas",
+    "es-albondigas"
+  ],
+  "totalMinutes": 29,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "amount": 600,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "amount": 4,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 4,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "tortillapfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "braten",
+      "name": "Kartoffeln braten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "spiegelei",
+      "name": "Spiegeleier braten",
+      "startMinute": 20,
+      "durationMinutes": 6
+    },
+    {
+      "id": "fertig",
+      "name": "Zerdrücken & Servieren",
+      "startMinute": 26,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kartoffeln-braten",
+      "phaseId": "braten",
+      "title": "Kartoffeln knusprig braten",
+      "instruction": "Kartoffeln schälen und in 2 cm große Würfel schneiden. In einer Pfanne mit Olivenöl bei mittlerer bis hoher Hitze 15–18 Minuten goldbraun und knusprig braten. Mit Salz und der Hälfte des geräucherten Paprikapulvers würzen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "paprika"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Kartoffelwürfel sind außen goldbraun und knusprig."
+        }
+      ]
+    },
+    {
+      "id": "spiegeleier-braten",
+      "phaseId": "spiegelei",
+      "title": "Spiegeleier braten",
+      "instruction": "Restliches Olivenöl in einer zweiten Pfanne erhitzen. Eier vorsichtig aufschlagen und bei mittlerer Hitze 3–4 Minuten braten, bis das Eiweiß gestockt und das Eigelb noch flüssig ist. Mit Salz und Pfeffer würzen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "tortillapfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "eier"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "huevos-rotos-servieren",
+      "phaseId": "fertig",
+      "title": "Kartoffeln und Eier anrichten",
+      "instruction": "Kartoffeln auf eine Schüssel geben, Spiegeleier darauflegen und am Tisch mit zwei Löffeln zerdrücken, sodass das Eigelb die Kartoffeln umhüllt. Mit restlichem Paprikapulver und Petersilie bestreuen und sofort servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Huevos rotos sofort servieren."
+    }
+  ]
+}

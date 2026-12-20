@@ -1,0 +1,345 @@
+{
+  "id": "es-patatas-bravas",
+  "title": "Patatas bravas",
+  "description": "Knusprige Kartoffelwürfel mit pikantem Paprika-Tomatensauce – der scharfe Klassiker unter den spanischen Tapas.",
+  "images": [
+    "media/recipes/es-patatas-bravas.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Kartoffel",
+    "Scharf"
+  ],
+  "relatedRecipeIds": [
+    "es-patatas-fritas",
+    "es-patatas-alioli",
+    "es-pimientos-de-padron",
+    "es-tortilla-tapas"
+  ],
+  "totalMinutes": 48,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "amount": 800,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl zum Braten",
+      "amount": 400,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "amount": 200,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-scharf",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver rosenscharf",
+      "amount": 2,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-rauch",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "jerez-essig",
+      "name": "Sherry-Essig",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chili",
+      "catalogId": "chiliflocken",
+      "name": "Chiliflocken",
+      "amount": 0.5,
+      "unit": "TL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "frittieren",
+      "name": "Kartoffeln frittieren",
+      "startMinute": 15,
+      "durationMinutes": 15
+    },
+    {
+      "id": "sauce",
+      "name": "Brava-Sauce kochen",
+      "startMinute": 30,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 45,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kartoffeln-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln schneiden",
+      "instruction": "Kartoffeln schälen und in etwa 2 cm große Würfel schneiden. Zwiebel und Knoblauch fein würfeln.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln-frittieren",
+      "phaseId": "frittieren",
+      "title": "Kartoffelwürfel goldbraun frittieren",
+      "instruction": "Öl in der Fritteuse auf 180 °C erhitzen. Kartoffelwürfel in Portionen 6–8 Minuten frittieren, bis sie goldbraun und knusprig sind. Auf Küchenpapier abtropfen lassen und salzen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "fritteuse"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "oel"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Kartoffelwürfel sind goldbraun und außen knusprig."
+        }
+      ]
+    },
+    {
+      "id": "sauce-kochen",
+      "phaseId": "sauce",
+      "title": "Brava-Sauce kochen",
+      "instruction": "Etwas Olivenöl in einem Topf erhitzen. Zwiebel und Knoblauch 3 Minuten weich dünsten. Beide Paprikapulver einrühren, kurz rösten, dann Tomaten, Sherry-Essig, Zucker und Chiliflocken zugeben. 10 Minuten sanft einköcheln lassen und mit Salz abschmecken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika-scharf"
+        },
+        {
+          "id": "paprika-rauch"
+        },
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "chili"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "oel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Sauce ist sämig und dickt leicht ein."
+        }
+      ]
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Patatas bravas anrichten",
+      "instruction": "Kartoffelwürfel in einer Schüssel mit der Brava-Sauce vermengen oder die Sauce darüber träufeln und sofort servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "tomaten"
+        }
+      ],
+      "alertText": "Fertig! Patatas bravas servieren."
+    }
+  ]
+}

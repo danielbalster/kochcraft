@@ -154,3 +154,10 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 - The world classics add typical Balkan recipes with the `Balkan` tag: Ajvar, Šopska-Salat, Prebranac, Sirnica, Punjena Paprika, Đuveč, Pljeskavica and Sarma.
 - The ingredient database adds Sanddorn, Preiselbeeren and Rentierfleisch with German descriptions, dietary flags and usage notes, and the editor seed version advances.
 - Every new recipe ships with a realistic editorial preview image generated incrementally with the `recipe-previews` script.
+
+### Spanish tapas
+
+- A `Spanische Tapas` category provides 30 Spanish tapas recipes with a roughly three quarters vegetarian share and a fish or meat share, including Albóndigas en salsa de tomate, Patatas fritas, Patatas bravas, Patatas alioli, Tortilla de patatas, Pan con tomate, Pimientos de Padrón, Aceitunas aliñadas, Almendras tostadas, Champiñones al ajillo, Berenjena frita, Croquetas de espinaca, Salmorejo, Ajo blanco, Ensaladilla rusa, Pisto manchego, Escalivada, Queso manchego con membrillo, Huevos rotos, Pimientos del piquillo confitados, Alcachofas al ajillo, Migas extremeñas, Espárragos a la plancha, Gambas al ajillo, Pulpo a la gallega, Boquerones en vinagre, Croquetas de jamón, Chorizo al vino, Calamares fritos and Dátiles con bacon.
+- The ingredient database adds Spanish ingredients such as Oliven, Baguette, Sherry-Essig, Sherry, Jamón Serrano, Durchwachsener Speck, Chorizo, Gambas, Pulpo, Calamares, Boquerones, Manchego, Membrillo, Pimientos de Padrón, Pimientos del Piquillo, Artischockenherzen, Mandeln and Mayonnaise with German descriptions, dietary flags, allergens, image prompts and reference images.
+- The equipment catalog adds `Cazuela` and `Tortillapfanne` with descriptions, hygiene notes, relations and reference images.
+- Every new recipe includes German instructions, timing, equipment, dietary flags, step tests where applicable and an incrementally generated preview image.

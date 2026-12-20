@@ -1,0 +1,244 @@
+{
+  "id": "es-gambas-ajillo",
+  "title": "Gambas al ajillo",
+  "description": "Garnelen in sprudelndem Knoblauch-Olivenöl mit Chili und einem Schuss Sherry – in wenigen Minuten direkt in der Tonschale serviert.",
+  "images": [
+    "media/recipes/es-gambas-ajillo.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fisch",
+    "Tapa",
+    "Garnelen",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-pulpo-gallega",
+    "es-calamares-fritos",
+    "es-champinones-al-ajillo",
+    "es-alcachofas-ajillo"
+  ],
+  "totalMinutes": 14,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "gambas",
+      "catalogId": "gambas",
+      "name": "Gambas (Garnelen)",
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilztopping (vegetarisch)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "crustaceans"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 5,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 80,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chili",
+      "catalogId": "chiliflocken",
+      "name": "Chiliflocken",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sherry",
+      "catalogId": "sherry",
+      "name": "Sherry",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "cazuela",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 7
+    },
+    {
+      "id": "braten",
+      "name": "In Knoblauchöl braten",
+      "startMinute": 7,
+      "durationMinutes": 5
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 12,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gambas-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gambas vorbereiten",
+      "instruction": "Gambas schälen, den Darm entfernen und trocken tupfen. Knoblauch in dünne Scheiben schneiden, Petersilie hacken.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "gambas"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "petersilie"
+        }
+      ]
+    },
+    {
+      "id": "gambas-braten",
+      "phaseId": "braten",
+      "title": "Gambas in Knoblauchöl garen",
+      "instruction": "Olivenöl in der Cazuela bei mittlerer Hitze erhitzen. Knoblauch und Chiliflocken 1 Minute anschwitzen. Gambas zugeben und 2–3 Minuten braten, bis sie rosa und gerade gar sind. Mit Sherry ablöschen und salzen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "cazuela",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "gambas"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "chili"
+        },
+        {
+          "id": "sherry"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Gambas sind rosa-gar und nicht mehr glasig."
+        }
+      ]
+    },
+    {
+      "id": "gambas-servieren",
+      "phaseId": "fertig",
+      "title": "Mit Petersilie servieren",
+      "instruction": "Petersilie unterstreuen und die Gambas sofort direkt aus der Cazuela mit Baguette servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Gambas al ajillo sofort servieren."
+    }
+  ]
+}

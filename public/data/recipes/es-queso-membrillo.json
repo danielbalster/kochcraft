@@ -1,0 +1,160 @@
+{
+  "id": "es-queso-membrillo",
+  "title": "Queso manchego con membrillo",
+  "description": "Reifer Manchego-Käse mit süßer Quittenpaste, Walnüssen und einem Hauch Olivenöl – die klassische Käse-Tapa.",
+  "images": [
+    "media/recipes/es-queso-membrillo.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Käse",
+    "Schnell",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "es-almendras-tostadas",
+    "es-aceitunas-alinadas",
+    "es-pan-con-tomate",
+    "es-datiles-bacon"
+  ],
+  "totalMinutes": 10,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "manchego",
+      "catalogId": "manchego",
+      "name": "Manchego-Käse",
+      "amount": 200,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "membrillo",
+      "catalogId": "membrillo",
+      "name": "Membrillo (Quittenpaste)",
+      "amount": 150,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "walnuesse",
+      "catalogId": "walnuss",
+      "name": "Walnüsse",
+      "amount": 40,
+      "unit": "g",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "nuts"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Schneiden",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 5,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kaese-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Käse und Membrillo schneiden",
+      "instruction": "Manchego in etwa 1 cm dicke Scheiben schneiden. Membrillo in etwa 0,5 cm dünne Scheiben schneiden.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "manchego"
+        },
+        {
+          "id": "membrillo"
+        }
+      ]
+    },
+    {
+      "id": "anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Käse- und Membrillo-Scheiben abwechselnd auf einer Schüssel anrichten, optional mit Walnüssen bestreuen und mit einem Hauch Olivenöl beträufeln.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "manchego"
+        },
+        {
+          "id": "membrillo"
+        },
+        {
+          "id": "walnuesse"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "alertText": "Fertig! Queso manchego con membrillo servieren."
+    }
+  ]
+}

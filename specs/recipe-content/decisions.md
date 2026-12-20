@@ -159,3 +159,11 @@ Status: Accepted
 Decision: Turn `de-flammkuchen` into a Food Compiler with a multi-select `belag` slot for Zwiebeln, Lauch, Speck, Räucherlachs and Kartoffeln, plus presets for Speck & Zwiebeln, Lauch & Speck, Räucherlachs, Lauch & Kartoffeln and Zwiebeln. Keep the base dough and crème fraîche preparation uncluttered and list topping combinations as presets.
 
 Consequences: Flammkuchen behaves like Pizza with configurable typical toppings while the vegetarian Zwiebeln variant remains the default selection; `tests/foodCompiler.test.ts` expects twelve seed compilers.
+
+## D-021: Spanish tapas as a dedicated category
+
+Status: Accepted
+
+Decision: Add Spanish tapas as a dedicated `Spanische Tapas` catalog category with 30 recipes, a new `tapas` Food Compiler, 18 Spanish ingredient catalog entries and two dedicated tools (`Cazuela`, `Tortillapfanne`), keeping the category at roughly three quarters vegetarian with animal recipes tagged `Fleisch` or `Fisch`.
+
+Consequences: Tapas are browsable as their own cuisine category with its own compiler; `tests/recipeContent.test.ts` checks the category, compiler and new equipment, and `tests/foodCompiler.test.ts` expects thirteen seed compilers.

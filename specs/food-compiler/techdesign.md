@@ -139,6 +139,7 @@ Compiler recipes are regular JSON files in `public/data/recipes/` listed in `ind
 - `belegte-brote` — bread, spread, toppings (Belegte Brote/Schnittchen).
 - `sushi` — rice, filling, format, seasoning; technique focus on rice and rolling/slicing.
 - `brot-backen` — flour, leavening, additions, shape; technique focus on kneading, rising, shaping and baking with appliance variants.
+- `tapas` — multi-select tapas slot (two to five tapas), optional extras slot and presets for classic, vegetarian, fish, fiesta, quick and vegan platters; the base recipe handles timing and plating.
 
 Each seed includes cuisine-specific options and presets from the expanded recipe content, and fish or meat options carry replacement alternatives.
 

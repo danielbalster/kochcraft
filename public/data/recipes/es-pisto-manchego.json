@@ -1,0 +1,325 @@
+{
+  "id": "es-pisto-manchego",
+  "title": "Pisto manchego",
+  "description": "Herzhaftes Schmorgericht aus Zucchini, Paprika, Aubergine und Tomaten – warm als Tapa mit Brot serviert.",
+  "images": [
+    "media/recipes/es-pisto-manchego.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Gemüse",
+    "Schmoren"
+  ],
+  "relatedRecipeIds": [
+    "es-escalivada",
+    "es-pimientos-de-padron",
+    "es-pan-con-tomate",
+    "es-champinones-al-ajillo"
+  ],
+  "totalMinutes": 43,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zucchini",
+      "catalogId": "zucchini",
+      "name": "Zucchini",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-rot",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-gruen",
+      "catalogId": "paprika",
+      "name": "Grüne Paprika",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "aubergine",
+      "catalogId": "aubergine",
+      "name": "Aubergine",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Reife Tomaten",
+      "amount": 4,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 4,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 15,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Abschmecken & Servieren",
+      "startMinute": 40,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-wuerfeln",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse würfeln",
+      "instruction": "Zucchini, Paprika und Aubergine in etwa 1,5 cm große Würfel schneiden. Tomaten grob würfeln, Zwiebel und Knoblauch fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zucchini"
+        },
+        {
+          "id": "paprika-rot"
+        },
+        {
+          "id": "paprika-gruen"
+        },
+        {
+          "id": "aubergine"
+        },
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ]
+    },
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "schmoren",
+      "title": "Zwiebel und Knoblauch andünsten",
+      "instruction": "Olivenöl in einer Pfanne erhitzen. Zwiebel und Knoblauch 3 Minuten glasig dünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ]
+    },
+    {
+      "id": "pisto-schmoren",
+      "phaseId": "schmoren",
+      "title": "Pisto sanft schmoren",
+      "instruction": "Aubergine und Paprika zugeben und 5 Minuten anbraten. Zucchini und Tomaten einrühren, mit Zucker, Salz und Pfeffer würzen und bei mittlerer Hitze 15–20 Minuten schmoren, bis das Gemüse weich ist und die Sauce sämig wird.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine"
+        },
+        {
+          "id": "paprika-rot"
+        },
+        {
+          "id": "paprika-gruen"
+        },
+        {
+          "id": "zucchini"
+        },
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Das Gemüse ist weich und die Sauce leicht sämig."
+        }
+      ]
+    },
+    {
+      "id": "pisto-servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und warm servieren",
+      "instruction": "Pisto mit Salz und Pfeffer abschmecken, in eine Schüssel geben und warm mit Brot servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Fertig! Pisto manchego warm servieren."
+    }
+  ]
+}

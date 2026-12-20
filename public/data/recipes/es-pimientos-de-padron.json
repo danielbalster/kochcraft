@@ -1,0 +1,165 @@
+{
+  "id": "es-pimientos-de-padron",
+  "title": "Pimientos de Padrón",
+  "description": "Kleine grüne Paprika aus der heißen Pfanne mit Olivenöl und Meersalz – meist mild, gelegentlich überraschend scharf.",
+  "images": [
+    "media/recipes/es-pimientos-de-padron.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Paprika",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-champinones-al-ajillo",
+    "es-patatas-bravas",
+    "es-escalivada",
+    "es-aceitunas-alinadas"
+  ],
+  "totalMinutes": 11,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "padron",
+      "catalogId": "pimientos-padron",
+      "name": "Pimientos de Padrón",
+      "amount": 400,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Meersalz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 3
+    },
+    {
+      "id": "braten",
+      "name": "In der Pfanne braten",
+      "startMinute": 3,
+      "durationMinutes": 6
+    },
+    {
+      "id": "fertig",
+      "name": "Salzen & Servieren",
+      "startMinute": 9,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "paprika-waschen",
+      "phaseId": "vorbereiten",
+      "title": "Paprika waschen und trocknen",
+      "instruction": "Pimientos de Padrón waschen und mit einem Tuch sehr gründlich trocken tupfen, damit sie in der Pfanne nicht spritzen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "padron"
+        }
+      ]
+    },
+    {
+      "id": "paprika-braten",
+      "phaseId": "braten",
+      "title": "Paprika in heißem Öl blasig braten",
+      "instruction": "Olivenöl in einer Pfanne bei mittlerer bis hoher Hitze erhitzen. Paprika 4–6 Minuten unter gelegentlichem Wenden braten, bis die Haut Blasen wirft und die Schoten weich sind.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "padron"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Paprika sind weich und haben braune Blasen an der Haut."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Mit Meersalz bestreuen und servieren",
+      "instruction": "Paprika auf eine Schüssel geben, mit reichlich Meersalz bestreuen und sofort heiß servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Pimientos de Padrón heiß servieren."
+    }
+  ]
+}

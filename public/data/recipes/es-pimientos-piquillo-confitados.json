@@ -1,0 +1,197 @@
+{
+  "id": "es-pimientos-piquillo-confitados",
+  "title": "Pimientos del piquillo confitados",
+  "description": "Geröstete Pimientos del Piquillo in sanftem Knoblauch-Olivenöl – mild, süßlich und wunderbar zu Brot.",
+  "images": [
+    "media/recipes/es-pimientos-piquillo-confitados.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Paprika"
+  ],
+  "relatedRecipeIds": [
+    "es-pimientos-de-padron",
+    "es-escalivada",
+    "es-pisto-manchego",
+    "es-pan-con-tomate"
+  ],
+  "totalMinutes": 19,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "piquillo",
+      "catalogId": "pimientos-piquillo",
+      "name": "Pimientos del Piquillo",
+      "amount": 300,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 60,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "cazuela",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "confitieren",
+      "name": "Sanft confitieren",
+      "startMinute": 5,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 17,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "piquillos-abtropfen",
+      "phaseId": "vorbereiten",
+      "title": "Piquillos abtropfen und Knoblauch schneiden",
+      "instruction": "Pimientos del Piquillo abgießen und gut abtropfen lassen. Knoblauch in dünne Scheiben schneiden.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "piquillo"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ]
+    },
+    {
+      "id": "piquillos-confitieren",
+      "phaseId": "confitieren",
+      "title": "Piquillos in Knoblauchöl confitieren",
+      "instruction": "Olivenöl in der Cazuela bei niedriger Hitze erwärmen. Knoblauch 2 Minuten sanft anschwitzen, ohne dass er bräunt. Piquillos zugeben und bei kleiner Hitze 10 Minuten confitieren. Optional mit Zucker und Salz abschmecken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "cazuela",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "piquillo"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "piquillos-servieren",
+      "phaseId": "fertig",
+      "title": "Lauwarm servieren",
+      "instruction": "Piquillos mit etwas Knoblauchöl in eine Schüssel geben und lauwarm mit Baguette servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "piquillo"
+        }
+      ],
+      "alertText": "Fertig! Pimientos del piquillo servieren."
+    }
+  ]
+}

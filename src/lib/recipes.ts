@@ -108,6 +108,12 @@ export const recipeCategories: RecipeCategory[] = [
     description: 'Mediterrane Klassiker von der Vorspeise bis zum Ofengericht.',
   },
   {
+    id: 'tapas',
+    label: 'Spanische Tapas',
+    tag: 'Spanische Tapas',
+    description: 'Kleine spanische Häppchen von Patatas bravas bis Gambas al ajillo.',
+  },
+  {
     id: 'baltic',
     label: 'Baltische & Nordische Küche',
     tag: 'Baltische & Nordische Küche',

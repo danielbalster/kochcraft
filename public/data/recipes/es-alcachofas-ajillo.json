@@ -1,0 +1,227 @@
+{
+  "id": "es-alcachofas-ajillo",
+  "title": "Alcachofas al ajillo",
+  "description": "Zarte Artischockenherzen in Knoblauch-Olivenöl mit Sherry und Petersilie – eine feine Gemüse-Tapa.",
+  "images": [
+    "media/recipes/es-alcachofas-ajillo.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Gemüse"
+  ],
+  "relatedRecipeIds": [
+    "es-champinones-al-ajillo",
+    "es-pimientos-piquillo-confitados",
+    "es-gambas-ajillo",
+    "es-escalivada"
+  ],
+  "totalMinutes": 17,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "artischocken",
+      "catalogId": "artischocke",
+      "name": "Artischockenherzen",
+      "amount": 300,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 4,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 5,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sherry",
+      "catalogId": "sherry",
+      "name": "Sherry",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 6
+    },
+    {
+      "id": "braten",
+      "name": "In der Pfanne braten",
+      "startMinute": 6,
+      "durationMinutes": 9
+    },
+    {
+      "id": "fertig",
+      "name": "Abschmecken & Servieren",
+      "startMinute": 15,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "artischocken-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Artischocken halbieren",
+      "instruction": "Artischockenherzen abgießen, abtropfen lassen und größere halbieren. Knoblauch in Scheiben schneiden, Petersilie hacken.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "artischocken"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "petersilie"
+        }
+      ]
+    },
+    {
+      "id": "artischocken-braten",
+      "phaseId": "braten",
+      "title": "Artischocken in Knoblauchöl braten",
+      "instruction": "Olivenöl in einer Pfanne erhitzen. Knoblauch 1 Minute anschwitzen, Artischocken zugeben und 5–6 Minuten goldbraun braten. Mit Sherry ablöschen und 1 Minute einkochen lassen.",
+      "durationMinutes": 9,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "artischocken"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "sherry"
+        }
+      ]
+    },
+    {
+      "id": "artischocken-servieren",
+      "phaseId": "fertig",
+      "title": "Mit Petersilie bestreut servieren",
+      "instruction": "Mit Salz und Pfeffer abschmecken, Petersilie unterrühren und warm servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Alcachofas al ajillo warm servieren."
+    }
+  ]
+}

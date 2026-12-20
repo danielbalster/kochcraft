@@ -1,0 +1,2137 @@
+{
+  "id": "tapas",
+  "title": "Tapas-Platte",
+  "description": "Tapas nach Baukasten: Wähle zwei bis fünf kleine Gerichte von Patatas bravas über Tortilla und Albóndigas bis Gambas al ajillo, ergänze Brot, Oliven oder Käse und richte alles als gesellige spanische Platte an.",
+  "images": [
+    "media/recipes/tapas.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Food Compiler",
+    "Tapas",
+    "Gesellig"
+  ],
+  "relatedRecipeIds": [
+    "es-patatas-bravas",
+    "es-tortilla-tapas",
+    "es-albondigas",
+    "es-gambas-ajillo"
+  ],
+  "totalMinutes": 80,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "zubereiten",
+      "name": "Tapas zubereiten",
+      "startMinute": 20,
+      "durationMinutes": 1
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten & Servieren",
+      "startMinute": 21,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "platte-planen",
+      "phaseId": "vorbereiten",
+      "title": "Tapas auswählen und vorbereiten",
+      "instruction": "Die gewählten Tapas auf die Arbeitsfläche verteilen und Zutaten bereitlegen. Kalte Tapas zuerst vorbereiten, warme Tapas so timen, dass sie heiß auf den Tisch kommen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "platte-anrichten",
+      "phaseId": "anrichten",
+      "title": "Tapas-Platte anrichten und servieren",
+      "instruction": "Alle Tapas in kleinen Schälchen auf einer großen Platte anordnen, mit Baguette und Extras ergänzen und sofort servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "compiler": {
+    "guidance": [
+      {
+        "id": "tapas-auswahl",
+        "title": "Der Reiz der Vielfalt",
+        "text": "Wähle zwei bis fünf Tapas mit unterschiedlichen Temperaturen und Texturen: etwas Knuspriges, etwas Cremiges und etwas Frisches. So wird die Platte abwechslungsreich.",
+        "slotId": "tapas"
+      },
+      {
+        "id": "tapas-timing",
+        "title": "Kaltes zuerst, Warmes zuletzt",
+        "text": "Richte kalte Tapas wie Oliven, Käse oder Pan con tomate früh an und halte sie kühl. Warme Tapas wie Gambas, Pilze und Croquetas kommen direkt aus Pfanne oder Fritteuse auf den Tisch."
+      },
+      {
+        "id": "tapas-brot",
+        "title": "Brot und Olivenöl gehören dazu",
+        "text": "Ein gutes Baguette und kräftiges Olivenöl binden die Tapas zusammen und machen aus kleinen Häppchen eine sättigende Platte.",
+        "slotId": "extras"
+      },
+      {
+        "id": "tapas-wuerzen",
+        "title": "Zum Schluss salzen",
+        "text": "Frittierte und gegrillte Tapas erst nach dem Garen mit Meersalz bestreuen. So bleiben sie knusprig und der Geschmack kommt klar zur Geltung."
+      }
+    ],
+    "presets": [
+      {
+        "id": "tapas-klassiker",
+        "name": "Tapas-Klassiker",
+        "description": "Patatas bravas, Tortilla, Albóndigas und Pan con tomate – die beliebteste Auswahl.",
+        "selection": {
+          "tapas": [
+            "patatas-bravas",
+            "tortilla-tapas",
+            "albondigas",
+            "pan-con-tomate"
+          ],
+          "extras": [
+            "baguette"
+          ]
+        }
+      },
+      {
+        "id": "tapas-vegetarisch",
+        "name": "Tapas vegetarisch",
+        "description": "Bunte Gemüse-Tapas mit Käse, Pilzen und Pimientos de Padrón.",
+        "selection": {
+          "tapas": [
+            "patatas-bravas",
+            "tortilla-tapas",
+            "pimientos-padron",
+            "champinones-ajillo",
+            "queso-membrillo"
+          ],
+          "extras": [
+            "oliven"
+          ]
+        }
+      },
+      {
+        "id": "tapas-fisch",
+        "name": "Tapas mit Meeresfrüchten",
+        "description": "Gambas al ajillo, Patatas bravas und Pimientos de Padrón mit Brot.",
+        "selection": {
+          "tapas": [
+            "gambas-ajillo",
+            "patatas-bravas",
+            "pimientos-padron",
+            "pan-con-tomate"
+          ],
+          "extras": [
+            "baguette"
+          ]
+        }
+      },
+      {
+        "id": "tapas-fiesta",
+        "name": "Tapas-Fiesta",
+        "description": "Fünf herzhafte Tapas für die große Runde, mit Oliven und Mandeln.",
+        "selection": {
+          "tapas": [
+            "patatas-bravas",
+            "tortilla-tapas",
+            "albondigas",
+            "croquetas-jamon",
+            "datiles-bacon"
+          ],
+          "extras": [
+            "oliven",
+            "mandeln"
+          ]
+        }
+      },
+      {
+        "id": "tapas-schnell",
+        "name": "Tapas schnell",
+        "description": "Unkomplizierte Platte mit Pan con tomate, Käse, Oliven, Mandeln.",
+        "selection": {
+          "tapas": [
+            "pan-con-tomate",
+            "queso-membrillo",
+            "aceitunas"
+          ],
+          "extras": [
+            "mandeln",
+            "oliven"
+          ]
+        }
+      },
+      {
+        "id": "tapas-vegan",
+        "name": "Tapas vegan",
+        "description": "Pflanzliche Auswahl mit Bravas, Padrón, Pilzen, Escalivada und Oliven.",
+        "selection": {
+          "tapas": [
+            "patatas-bravas",
+            "pimientos-padron",
+            "aceitunas",
+            "champinones-ajillo",
+            "escalivada"
+          ],
+          "extras": [
+            "baguette",
+            "oliven"
+          ]
+        }
+      }
+    ],
+    "slots": [
+      {
+        "id": "tapas",
+        "name": "Tapas",
+        "description": "Wähle zwei bis fünf Tapas für deine Platte.",
+        "selection": "multi",
+        "minSelections": 2,
+        "maxSelections": 5,
+        "required": true,
+        "defaultOptionIds": [
+          "patatas-bravas",
+          "tortilla-tapas",
+          "pan-con-tomate",
+          "aceitunas"
+        ],
+        "options": [
+          {
+            "id": "patatas-bravas",
+            "name": "Patatas bravas",
+            "description": "Knusprige Kartoffelwürfel mit Paprika-Tomatensauce.",
+            "ingredients": [
+              {
+                "id": "bravas-kartoffeln",
+                "catalogId": "kartoffel-festkochend",
+                "name": "Festkochende Kartoffeln",
+                "amount": 600,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "bravas-oel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl zum Frittieren",
+                "amount": 300,
+                "unit": "ml",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "bravas-tomaten",
+                "catalogId": "passierte-tomaten",
+                "name": "Passierte Tomaten",
+                "amount": 150,
+                "unit": "ml",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "bravas-knoblauch",
+                "catalogId": "knoblauch",
+                "name": "Knoblauchzehen",
+                "amount": 2,
+                "unit": "Zehen",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "bravas-paprika",
+                "catalogId": "paprikapulver-geraeuchert",
+                "name": "Paprikapulver geräuchert",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "bravas-scharf",
+                "catalogId": "paprikapulver-rosenscharf",
+                "name": "Paprikapulver rosenscharf",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "bravas-salz",
+                "catalogId": "salz",
+                "name": "Salz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "schaeler",
+                "mandatory": true
+              },
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "fritteuse",
+                "mandatory": true
+              },
+              {
+                "id": "topf",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-bravas-1",
+                "phaseId": "zubereiten",
+                "title": "Patatas bravas frittieren",
+                "instruction": "Kartoffeln schälen, in 2 cm Würfel schneiden und in 180 °C heißem Öl 6–8 Minuten goldbraun frittieren. Abtropfen lassen und salzen.",
+                "durationMinutes": 15,
+                "equipmentIds": [
+                  "schaeler",
+                  "messer",
+                  "schneidebrett",
+                  "fritteuse"
+                ],
+                "ingredients": [
+                  {
+                    "id": "bravas-kartoffeln"
+                  },
+                  {
+                    "id": "bravas-oel"
+                  },
+                  {
+                    "id": "bravas-salz"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-visual",
+                    "kind": "visual",
+                    "label": "Optische Prüfung",
+                    "description": "Die Kartoffelwürfel sind goldbraun und knusprig."
+                  }
+                ]
+              },
+              {
+                "id": "opt-bravas-2",
+                "phaseId": "zubereiten",
+                "title": "Brava-Sauce kochen",
+                "instruction": "Knoblauch hacken und in etwas Olivenöl anschwitzen. Paprikapulver und Tomaten zugeben, 8 Minuten einköcheln lassen und salzen. Über die Kartoffeln geben.",
+                "durationMinutes": 10,
+                "equipmentIds": [
+                  "topf",
+                  "herd",
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "bravas-knoblauch"
+                  },
+                  {
+                    "id": "bravas-tomaten"
+                  },
+                  {
+                    "id": "bravas-paprika"
+                  },
+                  {
+                    "id": "bravas-scharf"
+                  },
+                  {
+                    "id": "bravas-salz"
+                  },
+                  {
+                    "id": "bravas-oel"
+                  }
+                ]
+              }
+            ],
+            "tip": "Die Sauce erst kurz vor dem Servieren über die heißen Kartoffeln geben."
+          },
+          {
+            "id": "tortilla-tapas",
+            "name": "Tortilla de patatas",
+            "description": "Saftige Kartoffeltortilla in mundgerechten Stücken.",
+            "ingredients": [
+              {
+                "id": "tortilla-kartoffeln",
+                "catalogId": "kartoffel-festkochend",
+                "name": "Festkochende Kartoffeln",
+                "amount": 500,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "tortilla-eier",
+                "catalogId": "eier",
+                "name": "Eier",
+                "amount": 5,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "eggs"
+                ]
+              },
+              {
+                "id": "tortilla-zwiebel",
+                "catalogId": "zwiebel-gelb",
+                "name": "Zwiebel",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "tortilla-olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "amount": 120,
+                "unit": "ml",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "tortilla-salz",
+                "catalogId": "salz",
+                "name": "Salz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "schaeler",
+                "mandatory": true
+              },
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "tortillapfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-tortilla-1",
+                "phaseId": "zubereiten",
+                "title": "Kartoffeln konfieren und Eier mischen",
+                "instruction": "Kartoffeln und Zwiebel in Scheiben schneiden und in Olivenöl 20 Minuten weich garen. Abtropfen lassen, mit verquirlten Eiern mischen und salzen.",
+                "durationMinutes": 25,
+                "equipmentIds": [
+                  "schaeler",
+                  "messer",
+                  "schneidebrett",
+                  "tortillapfanne",
+                  "herd",
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "tortilla-kartoffeln"
+                  },
+                  {
+                    "id": "tortilla-eier"
+                  },
+                  {
+                    "id": "tortilla-zwiebel"
+                  },
+                  {
+                    "id": "tortilla-olivenoel"
+                  },
+                  {
+                    "id": "tortilla-salz"
+                  }
+                ]
+              },
+              {
+                "id": "opt-tortilla-2",
+                "phaseId": "zubereiten",
+                "title": "Tortilla stocken lassen",
+                "instruction": "Masse in der Tortillapfanne bei mittlerer Hitze 6 Minuten stocken lassen, wenden und die andere Seite 4 Minuten fertig braten. In Stücke schneiden.",
+                "durationMinutes": 10,
+                "equipmentIds": [
+                  "tortillapfanne",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "tortilla-eier"
+                  },
+                  {
+                    "id": "tortilla-kartoffeln"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-visual",
+                    "kind": "visual",
+                    "label": "Optische Prüfung",
+                    "description": "Die Tortilla ist außen goldbraun und innen noch saftig."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "albondigas",
+            "name": "Albóndigas en salsa",
+            "description": "Kleine Fleischbällchen in Tomatensauce.",
+            "ingredients": [
+              {
+                "id": "albondigas-hack",
+                "name": "Hackfleisch (Rind und Schwein)",
+                "amount": 400,
+                "unit": "g",
+                "alternatives": [
+                  "Pflanzliches Hack (vegan)"
+                ],
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              },
+              {
+                "id": "albondigas-ei",
+                "catalogId": "eier",
+                "name": "Ei",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "eggs"
+                ]
+              },
+              {
+                "id": "albondigas-tomaten",
+                "catalogId": "passierte-tomaten",
+                "name": "Passierte Tomaten",
+                "amount": 300,
+                "unit": "ml",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "albondigas-zwiebel",
+                "catalogId": "zwiebel-gelb",
+                "name": "Zwiebel",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "albondigas-knoblauch",
+                "catalogId": "knoblauch",
+                "name": "Knoblauchzehen",
+                "amount": 2,
+                "unit": "Zehen",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "albondigas-paprika",
+                "catalogId": "paprikapulver-geraeuchert",
+                "name": "Paprikapulver geräuchert",
+                "amount": 1,
+                "unit": "TL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "albondigas-olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "albondigas-salz",
+                "catalogId": "salz",
+                "name": "Salz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "albondigas-pfeffer",
+                "catalogId": "pfeffer-schwarz",
+                "name": "Pfeffer",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              },
+              {
+                "id": "cazuela",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-albondigas-1",
+                "phaseId": "zubereiten",
+                "title": "Albóndigas formen und anbraten",
+                "instruction": "Hackfleisch mit Ei, gehacktem Knoblauch, Salz und Pfeffer verkneten und kleine Bällchen formen. In der Cazuela rundum anbraten.",
+                "durationMinutes": 15,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "schuessel",
+                  "cazuela",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "albondigas-hack"
+                  },
+                  {
+                    "id": "albondigas-ei"
+                  },
+                  {
+                    "id": "albondigas-knoblauch"
+                  },
+                  {
+                    "id": "albondigas-salz"
+                  },
+                  {
+                    "id": "albondigas-pfeffer"
+                  },
+                  {
+                    "id": "albondigas-olivenoel"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-visual",
+                    "kind": "visual",
+                    "label": "Optische Prüfung",
+                    "description": "Die Bällchen sind rundum angebraten."
+                  }
+                ]
+              },
+              {
+                "id": "opt-albondigas-2",
+                "phaseId": "zubereiten",
+                "title": "In Tomatensauce schmoren",
+                "instruction": "Zwiebel und Knoblauch andünsten, Paprikapulver und Tomaten zugeben, Bällchen zurücklegen und 20 Minuten sanft schmoren. Abschmecken.",
+                "durationMinutes": 20,
+                "equipmentIds": [
+                  "cazuela",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "albondigas-hack"
+                  },
+                  {
+                    "id": "albondigas-tomaten"
+                  },
+                  {
+                    "id": "albondigas-zwiebel"
+                  },
+                  {
+                    "id": "albondigas-knoblauch"
+                  },
+                  {
+                    "id": "albondigas-paprika"
+                  },
+                  {
+                    "id": "albondigas-salz"
+                  },
+                  {
+                    "id": "albondigas-pfeffer"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-temperature",
+                    "kind": "temperature",
+                    "label": "Kerntemperatur",
+                    "description": "Die Bällchen sind durchgegart."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "gambas-ajillo",
+            "name": "Gambas al ajillo",
+            "description": "Garnelen in Knoblauch-Olivenöl mit Chili.",
+            "ingredients": [
+              {
+                "id": "gambas-opt-gambas",
+                "catalogId": "gambas",
+                "name": "Gambas (Garnelen)",
+                "amount": 300,
+                "unit": "g",
+                "alternatives": [
+                  "Tofu (vegan)",
+                  "Herzhaftes Pilztopping (vegetarisch)"
+                ],
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false,
+                "allergenIds": [
+                  "crustaceans"
+                ]
+              },
+              {
+                "id": "gambas-opt-knoblauch",
+                "catalogId": "knoblauch",
+                "name": "Knoblauchzehen",
+                "amount": 4,
+                "unit": "Zehen",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "gambas-opt-olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "amount": 60,
+                "unit": "ml",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "gambas-opt-chili",
+                "catalogId": "chiliflocken",
+                "name": "Chiliflocken",
+                "amount": 0.5,
+                "unit": "TL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "gambas-opt-sherry",
+                "catalogId": "sherry",
+                "name": "Sherry",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false,
+                "allergenIds": [
+                  "sulphites"
+                ]
+              },
+              {
+                "id": "gambas-opt-salz",
+                "catalogId": "salz",
+                "name": "Salz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "cazuela",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-gambas-1",
+                "phaseId": "zubereiten",
+                "title": "Gambas in Knoblauchöl garen",
+                "instruction": "Knoblauch in Scheiben schneiden und in der Cazuela mit Olivenöl und Chiliflocken anschwitzen. Gambas 2–3 Minuten braten, mit Sherry ablöschen und salzen.",
+                "durationMinutes": 8,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "cazuela",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "gambas-opt-gambas"
+                  },
+                  {
+                    "id": "gambas-opt-knoblauch"
+                  },
+                  {
+                    "id": "gambas-opt-olivenoel"
+                  },
+                  {
+                    "id": "gambas-opt-chili"
+                  },
+                  {
+                    "id": "gambas-opt-sherry"
+                  },
+                  {
+                    "id": "gambas-opt-salz"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-visual",
+                    "kind": "visual",
+                    "label": "Optische Prüfung",
+                    "description": "Die Gambas sind rosa-gar."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "pimientos-padron",
+            "name": "Pimientos de Padrón",
+            "description": "Grüne Paprika aus der heißen Pfanne mit Meersalz.",
+            "ingredients": [
+              {
+                "id": "padron-opt-paprika",
+                "catalogId": "pimientos-padron",
+                "name": "Pimientos de Padrón",
+                "amount": 300,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "padron-opt-olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "padron-opt-salz",
+                "catalogId": "salz",
+                "name": "Meersalz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-padron-1",
+                "phaseId": "zubereiten",
+                "title": "Pimientos de Padrón braten",
+                "instruction": "Paprika waschen, trocken tupfen und in heißem Olivenöl 4–6 Minuten braten, bis die Haut Blasen wirft. Mit Meersalz bestreuen.",
+                "durationMinutes": 8,
+                "equipmentIds": [
+                  "pfanne",
+                  "herd",
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "padron-opt-paprika"
+                  },
+                  {
+                    "id": "padron-opt-olivenoel"
+                  },
+                  {
+                    "id": "padron-opt-salz"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-visual",
+                    "kind": "visual",
+                    "label": "Optische Prüfung",
+                    "description": "Die Paprika sind weich und leicht blasig."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "croquetas-jamon",
+            "name": "Croquetas de jamón",
+            "description": "Cremige Schinken-Croquetas, paniert und frittiert.",
+            "ingredients": [
+              {
+                "id": "croquetas-opt-schinken",
+                "catalogId": "serrano-schinken",
+                "name": "Jamón Serrano",
+                "amount": 100,
+                "unit": "g",
+                "alternatives": [
+                  "Geräucherter Tofu (vegan)"
+                ],
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              },
+              {
+                "id": "croquetas-opt-butter",
+                "catalogId": "butter",
+                "name": "Butter",
+                "amount": 40,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
+              },
+              {
+                "id": "croquetas-opt-mehl",
+                "catalogId": "weizenmehl",
+                "name": "Weizenmehl",
+                "amount": 70,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
+              },
+              {
+                "id": "croquetas-opt-milch",
+                "catalogId": "milch",
+                "name": "Milch",
+                "amount": 350,
+                "unit": "ml",
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
+              },
+              {
+                "id": "croquetas-opt-ei",
+                "catalogId": "eier",
+                "name": "Ei",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "eggs"
+                ]
+              },
+              {
+                "id": "croquetas-opt-paniermehl",
+                "name": "Semmelbrösel",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
+              },
+              {
+                "id": "croquetas-opt-oel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl zum Frittieren",
+                "amount": 500,
+                "unit": "ml",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "croquetas-opt-salz",
+                "catalogId": "salz",
+                "name": "Salz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "croquetas-opt-pfeffer",
+                "catalogId": "pfeffer-schwarz",
+                "name": "Pfeffer",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "topf",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              },
+              {
+                "id": "schneebesen",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              },
+              {
+                "id": "fritteuse",
+                "mandatory": true
+              }
+            ],
+            "preparation": [
+              {
+                "id": "opt-croquetas-kuehlen",
+                "title": "Croquetas-Masse kühlen",
+                "description": "Die Béchamel abgedeckt mindestens 2 Stunden kalt stellen, damit sie sich formen lässt.",
+                "durationMinutes": 120,
+                "ingredientIds": [
+                  "croquetas-opt-milch"
+                ],
+                "equipmentIds": [
+                  "schuessel"
+                ]
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-croquetas-1",
+                "phaseId": "zubereiten",
+                "title": "Schinken-Béchamel kochen",
+                "instruction": "Schinken fein würfeln. Butter schmelzen, Mehl anschwitzen, Milch einrühren und zu einer dicken Béchamel kochen. Schinken, Salz und Pfeffer einrühren und abkühlen lassen.",
+                "durationMinutes": 12,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "topf",
+                  "herd",
+                  "schneebesen"
+                ],
+                "ingredients": [
+                  {
+                    "id": "croquetas-opt-schinken"
+                  },
+                  {
+                    "id": "croquetas-opt-butter"
+                  },
+                  {
+                    "id": "croquetas-opt-mehl"
+                  },
+                  {
+                    "id": "croquetas-opt-milch"
+                  },
+                  {
+                    "id": "croquetas-opt-salz"
+                  },
+                  {
+                    "id": "croquetas-opt-pfeffer"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-consistency",
+                    "kind": "consistency",
+                    "label": "Konsistenz prüfen",
+                    "description": "Die Masse ist dick und formbar."
+                  }
+                ]
+              },
+              {
+                "id": "opt-croquetas-2",
+                "phaseId": "zubereiten",
+                "title": "Croquetas panieren und frittieren",
+                "instruction": "Croquetas formen, in verquirltem Ei und Semmelbrösel wenden und in 180 °C heißem Öl 2–3 Minuten goldbraun frittieren.",
+                "durationMinutes": 10,
+                "equipmentIds": [
+                  "messer",
+                  "schuessel",
+                  "fritteuse"
+                ],
+                "ingredients": [
+                  {
+                    "id": "croquetas-opt-ei"
+                  },
+                  {
+                    "id": "croquetas-opt-paniermehl"
+                  },
+                  {
+                    "id": "croquetas-opt-oel"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-visual",
+                    "kind": "visual",
+                    "label": "Optische Prüfung",
+                    "description": "Die Croquetas sind goldbraun."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "pan-con-tomate",
+            "name": "Pan con tomate",
+            "description": "Geröstetes Baguette mit Tomate, Knoblauch und Olivenöl.",
+            "ingredients": [
+              {
+                "id": "pan-opt-baguette",
+                "catalogId": "baguette",
+                "name": "Baguette",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
+              },
+              {
+                "id": "pan-opt-tomaten",
+                "catalogId": "tomate",
+                "name": "Reife Tomaten",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "pan-opt-knoblauch",
+                "catalogId": "knoblauch",
+                "name": "Knoblauchzehe",
+                "amount": 1,
+                "unit": "Zehe",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "pan-opt-olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "pan-opt-salz",
+                "catalogId": "salz",
+                "name": "Meersalz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "backofen",
+                "mandatory": true
+              },
+              {
+                "id": "backblech",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-pan-1",
+                "phaseId": "zubereiten",
+                "title": "Pan con tomate vorbereiten",
+                "instruction": "Baguette aufschneiden und 4–5 Minuten bei 220 °C rösten. Mit Knoblauch einreiben, mit Tomate abreiben, mit Olivenöl beträufeln und salzen.",
+                "durationMinutes": 8,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "backofen",
+                  "backblech"
+                ],
+                "ingredients": [
+                  {
+                    "id": "pan-opt-baguette"
+                  },
+                  {
+                    "id": "pan-opt-tomaten"
+                  },
+                  {
+                    "id": "pan-opt-knoblauch"
+                  },
+                  {
+                    "id": "pan-opt-olivenoel"
+                  },
+                  {
+                    "id": "pan-opt-salz"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "aceitunas",
+            "name": "Aceitunas aliñadas",
+            "description": "Marinierte Oliven mit Knoblauch, Kräutern und Sherry-Essig.",
+            "ingredients": [
+              {
+                "id": "aceitunas-opt-oliven",
+                "catalogId": "oliven",
+                "name": "Spanische Oliven",
+                "amount": 200,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "aceitunas-opt-knoblauch",
+                "catalogId": "knoblauch",
+                "name": "Knoblauchzehe",
+                "amount": 1,
+                "unit": "Zehe",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "aceitunas-opt-olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "aceitunas-opt-essig",
+                "catalogId": "jerez-essig",
+                "name": "Sherry-Essig",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "sulphites"
+                ]
+              },
+              {
+                "id": "aceitunas-opt-petersilie",
+                "catalogId": "petersilie",
+                "name": "Petersilie",
+                "amount": 0.5,
+                "unit": "Bund",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-aceitunas-1",
+                "phaseId": "vorbereiten",
+                "title": "Oliven marinieren",
+                "instruction": "Knoblauch und Petersilie hacken und mit Oliven, Olivenöl und Sherry-Essig in einer Schüssel vermengen. Mindestens 15 Minuten ziehen lassen.",
+                "durationMinutes": 5,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "aceitunas-opt-oliven"
+                  },
+                  {
+                    "id": "aceitunas-opt-knoblauch"
+                  },
+                  {
+                    "id": "aceitunas-opt-olivenoel"
+                  },
+                  {
+                    "id": "aceitunas-opt-essig"
+                  },
+                  {
+                    "id": "aceitunas-opt-petersilie"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "queso-membrillo",
+            "name": "Queso manchego con membrillo",
+            "description": "Manchego-Käse mit süßer Quittenpaste.",
+            "ingredients": [
+              {
+                "id": "queso-opt-manchego",
+                "catalogId": "manchego",
+                "name": "Manchego-Käse",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
+              },
+              {
+                "id": "queso-opt-membrillo",
+                "catalogId": "membrillo",
+                "name": "Membrillo (Quittenpaste)",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-queso-1",
+                "phaseId": "vorbereiten",
+                "title": "Käse und Membrillo anrichten",
+                "instruction": "Manchego und Membrillo in Scheiben schneiden und abwechselnd auf einer Schüssel anrichten.",
+                "durationMinutes": 5,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "queso-opt-manchego"
+                  },
+                  {
+                    "id": "queso-opt-membrillo"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "datiles-bacon",
+            "name": "Dátiles con bacon",
+            "description": "Datteln im knusprigen Speckmantel aus dem Ofen.",
+            "ingredients": [
+              {
+                "id": "datiles-opt-datteln",
+                "catalogId": "datteln",
+                "name": "Datteln (entsteint)",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "sulphites"
+                ]
+              },
+              {
+                "id": "datiles-opt-speck",
+                "catalogId": "speck",
+                "name": "Durchwachsener Speck",
+                "amount": 120,
+                "unit": "g",
+                "alternatives": [
+                  "Geräucherter Tofu (vegan)"
+                ],
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "backofen",
+                "mandatory": true
+              },
+              {
+                "id": "backblech",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-datiles-1",
+                "phaseId": "zubereiten",
+                "title": "Datteln im Speckmantel backen",
+                "instruction": "Datteln mit Speckstreifen umwickeln, auf das Backblech setzen und bei 200 °C 12–15 Minuten knusprig backen.",
+                "durationMinutes": 12,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "backofen",
+                  "backblech",
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "datiles-opt-datteln"
+                  },
+                  {
+                    "id": "datiles-opt-speck"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-visual",
+                    "kind": "visual",
+                    "label": "Optische Prüfung",
+                    "description": "Der Speck ist knusprig und goldbraun."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "champinones-ajillo",
+            "name": "Champiñones al ajillo",
+            "description": "Champignons in Knoblauch-Olivenöl mit Sherry.",
+            "ingredients": [
+              {
+                "id": "champis-opt-pilze",
+                "catalogId": "champignon-braun",
+                "name": "Braune Champignons",
+                "amount": 300,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "champis-opt-knoblauch",
+                "catalogId": "knoblauch",
+                "name": "Knoblauchzehen",
+                "amount": 3,
+                "unit": "Zehen",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "champis-opt-olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "amount": 3,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "champis-opt-sherry",
+                "catalogId": "sherry",
+                "name": "Sherry",
+                "amount": 2,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false,
+                "allergenIds": [
+                  "sulphites"
+                ]
+              },
+              {
+                "id": "champis-opt-petersilie",
+                "catalogId": "petersilie",
+                "name": "Petersilie",
+                "amount": 0.5,
+                "unit": "Bund",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "champis-opt-salz",
+                "catalogId": "salz",
+                "name": "Salz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "cazuela",
+                "mandatory": true
+              },
+              {
+                "id": "herd",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-champis-1",
+                "phaseId": "zubereiten",
+                "title": "Champiñones al ajillo braten",
+                "instruction": "Champignons in Scheiben schneiden. Knoblauch in Olivenöl anschwitzen, Pilze 5–6 Minuten braten, mit Sherry ablöschen, salzen und mit Petersilie bestreuen.",
+                "durationMinutes": 10,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "cazuela",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "champis-opt-pilze"
+                  },
+                  {
+                    "id": "champis-opt-knoblauch"
+                  },
+                  {
+                    "id": "champis-opt-olivenoel"
+                  },
+                  {
+                    "id": "champis-opt-sherry"
+                  },
+                  {
+                    "id": "champis-opt-petersilie"
+                  },
+                  {
+                    "id": "champis-opt-salz"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "escalivada",
+            "name": "Escalivada",
+            "description": "Geröstetes Gemüse mit Olivenöl und Sherry-Essig.",
+            "ingredients": [
+              {
+                "id": "escalivada-opt-aubergine",
+                "catalogId": "aubergine",
+                "name": "Aubergine",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "escalivada-opt-paprika",
+                "catalogId": "paprika",
+                "name": "Rote Paprika",
+                "amount": 2,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "escalivada-opt-zwiebel",
+                "catalogId": "zwiebel-rot",
+                "name": "Rote Zwiebel",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "escalivada-opt-olivenoel",
+                "catalogId": "olivenoel",
+                "name": "Olivenöl",
+                "amount": 3,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "escalivada-opt-essig",
+                "catalogId": "jerez-essig",
+                "name": "Sherry-Essig",
+                "amount": 1,
+                "unit": "EL",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "sulphites"
+                ]
+              },
+              {
+                "id": "escalivada-opt-salz",
+                "catalogId": "salz",
+                "name": "Salz",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "equipment": [
+              {
+                "id": "messer",
+                "mandatory": true
+              },
+              {
+                "id": "schneidebrett",
+                "mandatory": true
+              },
+              {
+                "id": "backofen",
+                "mandatory": true
+              },
+              {
+                "id": "backblech",
+                "mandatory": true
+              },
+              {
+                "id": "schuessel",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "opt-escalivada-1",
+                "phaseId": "zubereiten",
+                "title": "Gemüse rösten und anmachen",
+                "instruction": "Aubergine, Paprika und Zwiebel bei 200 °C 35–40 Minuten rösten, häuten, in Streifen zupfen und mit Olivenöl, Sherry-Essig und Salz anmachen.",
+                "durationMinutes": 40,
+                "equipmentIds": [
+                  "messer",
+                  "schneidebrett",
+                  "backofen",
+                  "backblech",
+                  "schuessel"
+                ],
+                "ingredients": [
+                  {
+                    "id": "escalivada-opt-aubergine"
+                  },
+                  {
+                    "id": "escalivada-opt-paprika"
+                  },
+                  {
+                    "id": "escalivada-opt-zwiebel"
+                  },
+                  {
+                    "id": "escalivada-opt-olivenoel"
+                  },
+                  {
+                    "id": "escalivada-opt-essig"
+                  },
+                  {
+                    "id": "escalivada-opt-salz"
+                  }
+                ],
+                "tests": [
+                  {
+                    "id": "pruefung-visual",
+                    "kind": "visual",
+                    "label": "Optische Prüfung",
+                    "description": "Das Gemüse ist weich und die Haut leicht geröstet."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "extras",
+        "name": "Extras zur Platte",
+        "description": "Kleine Begleiter, die jede Tapas-Platte abrunden.",
+        "selection": "multi",
+        "maxSelections": 2,
+        "defaultOptionIds": [
+          "baguette"
+        ],
+        "options": [
+          {
+            "id": "baguette",
+            "name": "Baguette",
+            "description": "Frisches Baguette zum Auftunken.",
+            "ingredients": [
+              {
+                "id": "extras-opt-baguette",
+                "catalogId": "baguette",
+                "name": "Baguette",
+                "amount": 1,
+                "unit": "Stk.",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mandeln",
+            "name": "Mandeln",
+            "description": "Geröstete Mandeln für den Snack zwischendurch.",
+            "ingredients": [
+              {
+                "id": "extras-opt-mandeln",
+                "catalogId": "mandeln",
+                "name": "Mandeln (blanchiert)",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "nuts"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "oliven",
+            "name": "Oliven",
+            "description": "Spanische Oliven für die Platte.",
+            "ingredients": [
+              {
+                "id": "extras-opt-oliven",
+                "catalogId": "oliven",
+                "name": "Spanische Oliven",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "manchego",
+            "name": "Manchego",
+            "description": "Manchego-Käse in Scheiben.",
+            "ingredients": [
+              {
+                "id": "extras-opt-manchego",
+                "catalogId": "manchego",
+                "name": "Manchego-Käse",
+                "amount": 100,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "jamon",
+            "name": "Jamón Serrano",
+            "description": "Luftgetrockneter Schinken in dünnen Scheiben.",
+            "ingredients": [
+              {
+                "id": "extras-opt-jamon",
+                "catalogId": "serrano-schinken",
+                "name": "Jamón Serrano",
+                "amount": 80,
+                "unit": "g",
+                "alternatives": [
+                  "Geräucherter Tofu (vegan)"
+                ],
+                "mandatory": true,
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ]
+          },
+          {
+            "id": "piquillo",
+            "name": "Pimientos del Piquillo",
+            "description": "Geröstete rote Paprika aus der Konserve.",
+            "ingredients": [
+              {
+                "id": "extras-opt-piquillo",
+                "catalogId": "pimientos-piquillo",
+                "name": "Pimientos del Piquillo",
+                "amount": 150,
+                "unit": "g",
+                "mandatory": true,
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

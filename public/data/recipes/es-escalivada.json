@@ -1,0 +1,243 @@
+{
+  "id": "es-escalivada",
+  "title": "Escalivada",
+  "description": "Im Ofen geröstete Aubergine, Paprika und Zwiebel, in Streifen gezupft und mit Olivenöl und Sherry-Essig angemacht.",
+  "images": [
+    "media/recipes/es-escalivada.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Gemüse",
+    "Ofen"
+  ],
+  "relatedRecipeIds": [
+    "es-pisto-manchego",
+    "es-pimientos-piquillo-confitados",
+    "es-champinones-al-ajillo",
+    "es-pan-con-tomate"
+  ],
+  "totalMinutes": 64,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "aubergine",
+      "catalogId": "aubergine",
+      "name": "Aubergine",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-rot",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 4,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "jerez-essig",
+      "name": "Sherry-Essig",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Zehe",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "roesten",
+      "name": "Im Ofen rösten",
+      "startMinute": 0,
+      "durationMinutes": 40
+    },
+    {
+      "id": "vorbereiten",
+      "name": "Zupfen & Anmachen",
+      "startMinute": 40,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Durchziehen",
+      "startMinute": 52,
+      "durationMinutes": 12
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-roesten",
+      "phaseId": "roesten",
+      "title": "Gemüse im Ofen rösten",
+      "instruction": "Backofen auf 200 °C Ober-/Unterhitze vorheizen. Auberginen, Paprika und Zwiebel ganz auf das Backblech legen und 35–40 Minuten rösten, bis die Haut Blasen wirft und das Gemüse weich ist.",
+      "durationMinutes": 40,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine"
+        },
+        {
+          "id": "paprika-rot"
+        },
+        {
+          "id": "zwiebel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Haut der Paprika und Auberginen ist dunkel und blasig, das Gemüse ist weich."
+        }
+      ]
+    },
+    {
+      "id": "gemuese-zupfen",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse häuten und zupfen",
+      "instruction": "Geröstetes Gemüse kurz abkühlen lassen, häuten und in breite Streifen zupfen. Zwiebel in Streifen schneiden. Knoblauch fein hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "aubergine"
+        },
+        {
+          "id": "paprika-rot"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ]
+    },
+    {
+      "id": "anmachen",
+      "phaseId": "fertig",
+      "title": "Mit Olivenöl und Essig anmachen",
+      "instruction": "Gemüse in einer Schüssel mit Olivenöl, Sherry-Essig, Knoblauch und Salz vorsichtig vermengen und 10 Minuten durchziehen lassen. Lauwarm oder kalt servieren.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ],
+      "alertText": "Fertig! Escalivada servieren."
+    }
+  ]
+}

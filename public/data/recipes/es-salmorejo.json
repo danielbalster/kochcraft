@@ -1,0 +1,272 @@
+{
+  "id": "es-salmorejo",
+  "title": "Salmorejo cordobés",
+  "description": "Cremige kalte Tomatensuppe aus Andalusien mit altbackenem Brot, Olivenöl und hartgekochtem Ei – als Tapa im Glas serviert.",
+  "images": [
+    "media/recipes/es-salmorejo.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Tomate",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "wk-spanisch-gazpacho",
+    "es-ajo-blanco",
+    "es-pan-con-tomate",
+    "es-pisto-manchego"
+  ],
+  "totalMinutes": 43,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "tomaten",
+      "catalogId": "tomate",
+      "name": "Reife Tomaten",
+      "amount": 1000,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "baguette",
+      "catalogId": "baguette",
+      "name": "Altbackenes Baguette",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Zehe",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 100,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "jerez-essig",
+      "name": "Sherry-Essig",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "blender",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "puerieren",
+      "name": "Pürieren",
+      "startMinute": 12,
+      "durationMinutes": 8
+    },
+    {
+      "id": "kuehlen",
+      "name": "Kühlen",
+      "startMinute": 20,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Garnieren & Servieren",
+      "startMinute": 40,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Tomaten, Brot und Ei vorbereiten",
+      "instruction": "Tomaten waschen und grob vierteln. Baguette in Stücke reißen und in etwas Wasser einweichen. Knoblauch schälen. Eier in 8 Minuten hart kochen, abschrecken, pellen und fein hacken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "eier"
+        }
+      ]
+    },
+    {
+      "id": "salmorejo-puerieren",
+      "phaseId": "puerieren",
+      "title": "Salmorejo fein pürieren",
+      "instruction": "Tomaten, eingeweichtes Brot und Knoblauch im Blender fein pürieren. Olivenöl langsam im laufenden Betrieb einlaufen lassen, mit Sherry-Essig und Salz abschmecken und weitere 2 Minuten cremig pürieren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "blender"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten"
+        },
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Salmorejo ist cremig und dickflüssig wie eine kalte Sauce."
+        }
+      ]
+    },
+    {
+      "id": "salmorejo-kuehlen",
+      "phaseId": "kuehlen",
+      "title": "Kalt stellen",
+      "instruction": "Salmorejo in einer Schüssel abgedeckt mindestens 20 Minuten im Kühlschrank kalt stellen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tomaten"
+        }
+      ]
+    },
+    {
+      "id": "garnieren-servieren",
+      "phaseId": "fertig",
+      "title": "Garnieren und kalt servieren",
+      "instruction": "Salmorejo in kleine Gläser oder Schalen füllen, mit gehacktem Ei bestreuen und eiskalt servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "eier"
+        }
+      ],
+      "alertText": "Fertig! Salmorejo kalt servieren."
+    }
+  ]
+}

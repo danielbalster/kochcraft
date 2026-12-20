@@ -1,0 +1,225 @@
+{
+  "id": "es-pulpo-gallega",
+  "title": "Pulpo a la gallega",
+  "description": "Zart gekochter Oktopus auf Kartoffelscheiben mit Olivenöl, geräuchertem Paprikapulver und Meersalz.",
+  "images": [
+    "media/recipes/es-pulpo-gallega.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fisch",
+    "Tapa",
+    "Meeresfrüchte",
+    "Kartoffel"
+  ],
+  "relatedRecipeIds": [
+    "es-gambas-ajillo",
+    "es-calamares-fritos",
+    "es-boquerones-vinagre",
+    "es-tortilla-tapas"
+  ],
+  "totalMinutes": 27,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "pulpo",
+      "catalogId": "pulpo",
+      "name": "Pulpo (Oktopus)",
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilztopping (vegetarisch)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "molluscs"
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "amount": 400,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 4,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-scharf",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver rosenscharf",
+      "amount": 0.5,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-rauch",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Meersalz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "garen",
+      "name": "Kartoffeln garen",
+      "startMinute": 0,
+      "durationMinutes": 18
+    },
+    {
+      "id": "pulpo",
+      "name": "Pulpo schneiden",
+      "startMinute": 18,
+      "durationMinutes": 5
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 23,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kartoffeln-garen",
+      "phaseId": "garen",
+      "title": "Kartoffeln garen",
+      "instruction": "Kartoffeln schälen und in etwa 1 cm dicke Scheiben schneiden. In Salzwasser 12–15 Minuten weich kochen, abgießen und abtropfen lassen.",
+      "durationMinutes": 18,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messer",
+        "schneidebrett",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "pulpo-vorbereiten",
+      "phaseId": "pulpo",
+      "title": "Pulpo in Scheiben schneiden",
+      "instruction": "Gekochten Pulpo in etwa 0,5 cm dünne Scheiben schneiden. Falls der Pulpo roh ist, vorher 40–50 Minuten in leicht siedendem Wasser weich kochen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "pulpo"
+        }
+      ]
+    },
+    {
+      "id": "pulpo-anrichten",
+      "phaseId": "fertig",
+      "title": "Kartoffeln und Pulpo anrichten",
+      "instruction": "Kartoffelscheiben auf einer Schüssel verteilen, Pulposcheiben darauflegen, mit beiden Paprikapulvern bestreuen, mit Olivenöl beträufeln und mit Meersalz würzen. Sofort servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "pulpo"
+        },
+        {
+          "id": "paprika-scharf"
+        },
+        {
+          "id": "paprika-rauch"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Pulpo a la gallega servieren."
+    }
+  ]
+}

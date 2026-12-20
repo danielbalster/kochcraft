@@ -1,0 +1,207 @@
+{
+  "id": "es-patatas-fritas",
+  "title": "Patatas fritas (Spanische Bratkartoffeln)",
+  "description": "Knusprig goldene Kartoffelstifte nach spanischer Art – zweimal frittiert, leicht gesalzen und mit Meersalz serviert.",
+  "images": [
+    "media/recipes/es-patatas-fritas.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Kartoffel",
+    "Frittieren"
+  ],
+  "relatedRecipeIds": [
+    "es-patatas-bravas",
+    "es-patatas-alioli",
+    "es-huevos-rotos",
+    "fr-pommes-frites"
+  ],
+  "totalMinutes": 34,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-festkochend",
+      "name": "Festkochende Kartoffeln",
+      "amount": 800,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl zum Frittieren",
+      "amount": 750,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Meersalz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "frittieren",
+      "name": "Frittieren",
+      "startMinute": 20,
+      "durationMinutes": 12
+    },
+    {
+      "id": "fertig",
+      "name": "Salzen & Servieren",
+      "startMinute": 32,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kartoffeln-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln in Stifte schneiden",
+      "instruction": "Kartoffeln schälen und in etwa 1 cm dicke Stifte schneiden. In einer Schüssel mit kaltem Wasser 10 Minuten wässern, damit überschüssige Stärke austritt.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schaeler",
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        }
+      ]
+    },
+    {
+      "id": "kartoffeln-trocknen",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffelstifte trocken tupfen",
+      "instruction": "Kartoffelstifte in einem Sieb gut abtropfen lassen und gründlich trocken tupfen, damit das Öl beim Frittieren nicht spritzt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        }
+      ]
+    },
+    {
+      "id": "blanchieren",
+      "phaseId": "frittieren",
+      "title": "Bei niedriger Temperatur vorfrittieren",
+      "instruction": "Öl in der Fritteuse auf 150 °C erhitzen. Kartoffelstifte 5 Minuten vorfrittieren, bis sie weich sind, aber noch hell bleiben, dann herausnehmen und kurz abtropfen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "fritteuse"
+      ],
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "kartoffeln"
+        }
+      ]
+    },
+    {
+      "id": "fertig-frittieren",
+      "phaseId": "frittieren",
+      "title": "Knusprig goldbraun frittieren",
+      "instruction": "Temperatur auf 190 °C erhöhen. Kartoffelstifte erneut 2–3 Minuten frittieren, bis sie goldbraun und knusprig sind. Auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "fritteuse"
+      ],
+      "ingredients": [
+        {
+          "id": "oel"
+        },
+        {
+          "id": "kartoffeln"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Kartoffelstifte sind goldbraun und außen knusprig."
+        }
+      ]
+    },
+    {
+      "id": "salzen-servieren",
+      "phaseId": "fertig",
+      "title": "Salzen und sofort servieren",
+      "instruction": "Patatas fritas mit Meersalz bestreuen und sofort heiß servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Heiße Patatas fritas servieren."
+    }
+  ]
+}

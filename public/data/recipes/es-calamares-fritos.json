@@ -1,0 +1,211 @@
+{
+  "id": "es-calamares-fritos",
+  "title": "Calamares fritos (a la andaluza)",
+  "description": "Knusprig in Mehl panierte Tintenfischringe mit Zitrone – die andalusische Klassiker-Tapa direkt aus der Fritteuse.",
+  "images": [
+    "media/recipes/es-calamares-fritos.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fisch",
+    "Tapa",
+    "Meeresfrüchte",
+    "Frittiert"
+  ],
+  "relatedRecipeIds": [
+    "es-gambas-ajillo",
+    "es-pulpo-gallega",
+    "es-boquerones-vinagre",
+    "es-patatas-fritas"
+  ],
+  "totalMinutes": 22,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "calamares",
+      "catalogId": "calamares",
+      "name": "Calamares (Tintenfisch)",
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilztopping (vegetarisch)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "molluscs"
+      ]
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "amount": 150,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl zum Frittieren",
+      "amount": 600,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "frittieren",
+      "name": "Frittieren",
+      "startMinute": 12,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Salzen & Servieren",
+      "startMinute": 20,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "calamares-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Calamares putzen und mehlieren",
+      "instruction": "Calamares putzen, in etwa 1 cm breite Ringe schneiden und gründlich trocken tupfen. In einer Schüssel mit Mehl und einer Prise Salz vermengen, bis alle Ringe dünn bemehlt sind.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "calamares"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "salz"
+        }
+      ]
+    },
+    {
+      "id": "calamares-frittieren",
+      "phaseId": "frittieren",
+      "title": "Calamares goldbraun frittieren",
+      "instruction": "Öl in der Fritteuse auf 190 °C erhitzen. Calamares portionsweise 1–2 Minuten frittieren, bis sie goldbraun und knusprig sind. Auf dem Sieb abtropfen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "fritteuse",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "calamares"
+        },
+        {
+          "id": "oel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Calamares sind goldbraun und knusprig."
+        }
+      ]
+    },
+    {
+      "id": "calamares-servieren",
+      "phaseId": "fertig",
+      "title": "Salzen und mit Zitrone servieren",
+      "instruction": "Calamares salzen, sofort auf einer Schüssel mit Zitronenspalten servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "zitrone"
+        }
+      ],
+      "alertText": "Fertig! Calamares fritos heiß servieren."
+    }
+  ]
+}
