@@ -9,6 +9,8 @@ import {
   menuCustomizationDetails,
   menuCustomizationLabel,
   menuFromScenario,
+  menuGuestWarnings,
+  normalizeMenuGuests,
   menuOffsetLabel,
   menuRoleStartOffset,
   menuRoleTasks,
@@ -411,55 +413,250 @@ test('custom assistant names override derived role names and travel in the paylo
 
 test('per-person recipe customizations label dishes and round-trip through the payload', () => {
   const menu = sampleMenu(0);
+  menu.guests = [
+    { id: 'guest-anna', name: 'Anna', dietFlags: ['vegetarian'], allergenIds: ['gluten'] },
+    { id: 'guest-ben', name: 'Ben' },
+    { id: 'guest-empty', name: 'Cara' },
+  ];
   menu.courses[0].entries[0].customizations = [
     {
       id: 'c1',
-      person: 'Anna',
+      guestId: 'guest-anna',
       omitIngredientIds: ['salat'],
       extras: 'Thunfisch',
       note: 'ohne Dressing',
     },
     {
       id: 'c2',
-      person: 'Ben',
+      guestId: 'guest-ben',
       extras: 'Salami',
       note: 'gut durchgebacken',
     },
-    { id: 'c3', person: '', note: '' },
+    { id: 'c3', guestId: 'guest-empty' },
   ];
   const plan = buildMenuPlan({ menu, recipesById: recipesById() });
   const entry = plan.entries.find((item) => item.id === 'entry-a');
   assert.ok(entry);
   assert.equal(entry.customizations.length, 3);
+  assert.equal(plan.guests.length, 3);
   assert.equal(
-    menuCustomizationLabel(entry.customizations[0], entry.recipe),
+    menuCustomizationLabel(entry.customizations[0], entry.recipe, plan.guests),
     'Anna: ohne Salat · mit Thunfisch · ohne Dressing',
   );
   assert.equal(
-    menuCustomizationLabel(entry.customizations[1], entry.recipe),
+    menuCustomizationLabel(entry.customizations[1], entry.recipe, plan.guests),
     'Ben: mit Salami · gut durchgebacken',
   );
-  assert.equal(menuCustomizationLabel(entry.customizations[2], entry.recipe), '');
-  assert.equal(menuCustomizationDetails(entry.customizations[0], entry.recipe), 'ohne Salat · mit Thunfisch · ohne Dressing');
+  assert.equal(menuCustomizationLabel(entry.customizations[2], entry.recipe, plan.guests), '');
 
   const payload = createMenuPayload(plan, 'chef');
   const decoded = decodeMenuPayload(encodeMenuPayload(payload));
   assert.equal(decoded.ok, true);
   if (!decoded.ok) return;
+  assert.equal(decoded.payload.version, 4);
+  assert.equal(decoded.payload.scenario.guests?.length, 3);
+  assert.deepEqual(decoded.payload.scenario.guests?.[0].dietFlags, ['vegetarian']);
+  assert.deepEqual(decoded.payload.scenario.guests?.[0].allergenIds, ['gluten']);
   const payloadEntry = decoded.payload.scenario.courses[0].entries[0];
   assert.equal(payloadEntry.customizations.length, 3);
+  assert.equal(payloadEntry.customizations[0].guestId, 'guest-anna');
   assert.deepEqual(payloadEntry.customizations[0].omitIngredientIds, ['salat']);
   assert.equal(payloadEntry.customizations[0].extras, 'Thunfisch');
   assert.equal(payloadEntry.customizations[0].note, 'ohne Dressing');
-  assert.equal(payloadEntry.customizations[1].person, 'Ben');
+  assert.equal(payloadEntry.customizations[1].guestId, 'guest-ben');
 
   const rebuiltMenu = menuFromScenario(decoded.payload.scenario);
   const rebuiltPlan = buildMenuPlan({ menu: rebuiltMenu, recipesById: recipesById() });
   const rebuiltEntry = rebuiltPlan.entries.find((item) => item.id === 'entry-a');
   assert.ok(rebuiltEntry);
   assert.equal(
-    menuCustomizationLabel(rebuiltEntry.customizations[0], rebuiltEntry.recipe),
+    menuCustomizationLabel(rebuiltEntry.customizations[0], rebuiltEntry.recipe, rebuiltPlan.guests),
     'Anna: ohne Salat · mit Thunfisch · ohne Dressing',
+  );
+});
+
+test('legacy free-text person names and payload v2/v3 migrate into guests', () => {
+  const menu = sampleMenu(0);
+  menu.courses[0].entries[0].customizations = [
+    { id: 'c1', person: 'Anna', omitIngredientIds: ['salat'] },
+    { id: 'c2', person: 'anna' },
+    { id: 'c3', person: 'Ben', extras: 'Salami' },
+  ];
+  const normalized = normalizeMenuGuests(menu);
+  assert.equal(normalized.guests?.length, 2);
+  const genderNames = normalized.guests?.map((guest) => guest.name) ?? [];
+  assert.ok(genderNames.includes('Anna'));
+  assert.ok(genderNames.includes('Ben'));
+  assert.ok(normalized.courses[0].entries[0].customizations?.every((item) => item.guestId && !item.person));
+  assert.equal(
+    normalized.courses[0].entries[0].customizations?.[0].guestId,
+    normalized.courses[0].entries[0].customizations?.[1].guestId,
+  );
+
+  const legacyV2 = {
+    v: 2,
+    m: 'menu-old',
+    n: 'Altes Menü',
+    a: 0,
+    role: 'chef',
+    courses: [['c1', 'Hauptgang', [['e1', 'menu-main', 2, {}, [], [['c1', 'Anna', ['kartoffeln'], 'Käse', 'ohne Salz']]]]]],
+    roles: [['chef', 'Chef', 1, []]],
+  };
+  const decoded = decodeMenuPayload(Buffer.from(JSON.stringify(legacyV2)).toString('base64url'));
+  assert.equal(decoded.ok, true);
+  if (!decoded.ok) return;
+  assert.equal(decoded.payload.scenario.guests?.length, 1);
+  assert.equal(decoded.payload.scenario.guests?.[0].name, 'Anna');
+  const customization = decoded.payload.scenario.courses[0].entries[0].customizations[0];
+  assert.equal(customization.guestId, decoded.payload.scenario.guests?.[0].id);
+  assert.deepEqual(customization.omitIngredientIds, ['kartoffeln']);
+  assert.equal(customization.extras, 'Käse');
+});
+
+test('guest preferences produce warnings and respect omitted ingredients', () => {
+  const salad = recipeA();
+  salad.ingredients = [
+    {
+      id: 'salat',
+      name: 'Salat',
+      amount: 100,
+      unit: 'g',
+      mandatory: true,
+      vegan: true,
+      vegetarian: true,
+      halal: true,
+      kosher: true,
+    },
+    {
+      id: 'dressing',
+      name: 'Dressing',
+      amount: 2,
+      unit: 'EL',
+      mandatory: true,
+      vegan: false,
+      vegetarian: true,
+      halal: true,
+      kosher: true,
+      allergenIds: ['gluten'],
+    },
+  ];
+  const plantRecipeMap = new Map<string, Recipe>([
+    ['menu-salad', salad],
+    ['menu-main', recipeB()],
+  ]);
+  const menu = sampleMenu(0);
+  menu.guests = [
+    { id: 'g1', name: 'Anna', dietFlags: ['vegan'], allergenIds: ['gluten'] },
+    { id: 'g2', name: 'Ben', dietFlags: ['vegetarian'], allergenIds: ['fish'] },
+  ];
+  const allergenList = [
+    { id: 'gluten', name: 'Gluten' },
+    { id: 'fish', name: 'Fisch' },
+  ];
+  const plan = buildMenuPlan({ menu, recipesById: plantRecipeMap, allergens: allergenList });
+  assert.deepEqual(plan.entries[0].guestWarnings, {
+    g1: ['Achtung: enthält Gluten', 'Achtung: nicht vegan'],
+  });
+  assert.deepEqual(plan.entries[1].guestWarnings, {
+    g1: ['Achtung: nicht vegan'],
+    g2: ['Achtung: nicht vegetarisch'],
+  });
+
+  menu.courses[0].entries[0].customizations = [
+    { id: 'c1', guestId: 'g1', omitIngredientIds: ['dressing'] },
+  ];
+  const withOmission = buildMenuPlan({ menu, recipesById: plantRecipeMap, allergens: allergenList });
+  assert.equal(withOmission.entries[0].guestWarnings, undefined);
+
+  const omittedWarnings = menuGuestWarnings(
+    menu.guests[0],
+    salad,
+    ['dressing'],
+    allergenList,
+  );
+  assert.deepEqual(omittedWarnings, []);
+  const dietWarnings = menuGuestWarnings(
+    { id: 'g2', name: 'Ben', dietFlags: ['vegetarian'] },
+    {
+      ingredients: [
+        { id: 'steak', name: 'Steak', mandatory: true, vegan: false, vegetarian: false, halal: false, kosher: false },
+      ],
+    },
+    [],
+    allergenList,
+  );
+  assert.deepEqual(dietWarnings, ['Achtung: nicht vegetarisch']);
+});
+
+test('personal compiler variation compiles a guest dish while the plan keeps the standard selection', () => {
+  const source: Recipe = {
+    ...recipeB(),
+    id: 'menu-pasta',
+    title: 'Pasta',
+    compiler: {
+      slots: [
+        {
+          id: 'nudel',
+          name: 'Nudel',
+          selection: 'single',
+          required: true,
+          options: [
+            { id: 'penne', name: 'Penne', ingredients: [{ id: 'penne', name: 'Penne', amount: 100, unit: 'g', mandatory: true }] },
+            { id: 'fusilli', name: 'Fusilli', ingredients: [{ id: 'fusilli', name: 'Fusilli', amount: 100, unit: 'g', mandatory: true }] },
+          ],
+        },
+      ],
+    },
+  };
+  const menu: Menu = {
+    id: 'menu-pasta-test',
+    name: 'Pastamenü',
+    guests: [{ id: 'g-anna', name: 'Anna' }],
+    assistantCount: 0,
+    taskAssignments: {},
+    courses: [
+      {
+        id: 'main',
+        title: 'Hauptgang',
+        entries: [
+          {
+            id: 'entry-pasta',
+            recipeId: 'menu-pasta',
+            portions: 2,
+            compilerSelection: { nudel: ['penne'] },
+            customizations: [
+              { id: 'c1', guestId: 'g-anna', compilerSelection: { nudel: ['fusilli'] }, extras: 'extra Käse' },
+            ],
+          },
+        ],
+      },
+    ],
+  };
+  const map = new Map<string, Recipe>([['menu-pasta', source]]);
+  const plan = buildMenuPlan({ menu, recipesById: map });
+  const entry = plan.entries[0];
+  assert.ok(entry);
+  assert.equal(entry.recipe.ingredients.some((ingredient) => ingredient.id === 'penne'), true);
+  const guestRecipe = entry.guestRecipes?.['g-anna'];
+  assert.ok(guestRecipe);
+  assert.equal(guestRecipe.ingredients.some((ingredient) => ingredient.id === 'fusilli'), true);
+  assert.equal(
+    menuCustomizationLabel(entry.customizations[0], guestRecipe, plan.guests, {
+      source: entry.sourceRecipe,
+      entrySelection: entry.compilerSelection,
+    }),
+    'Anna: Fusilli · mit extra Käse',
+  );
+  const payload = createMenuPayload(plan, 'chef');
+  const decoded = decodeMenuPayload(encodeMenuPayload(payload));
+  assert.equal(decoded.ok, true);
+  if (!decoded.ok) return;
+  const decodedCustomization = decoded.payload.scenario.courses[0].entries[0].customizations[0];
+  assert.deepEqual(decodedCustomization.compilerSelection, { nudel: ['fusilli'] });
+  const rebuilt = buildMenuPlan({ menu: menuFromScenario(decoded.payload.scenario), recipesById: map });
+  assert.equal(
+    rebuilt.entries[0].guestRecipes?.['g-anna']?.ingredients.some((ingredient) => ingredient.id === 'fusilli'),
+    true,
   );
 });
 
@@ -563,7 +760,7 @@ test('menu photo counts propagate through plan, scenario and payload with v2 com
   const decoded = decodeMenuPayload(code);
   assert.equal(decoded.ok, true);
   if (!decoded.ok) return;
-  assert.equal(decoded.payload.version, 3);
+  assert.equal(decoded.payload.version, 4);
   assert.equal(decoded.payload.scenario.courses[0].entries[0].photoCount, 2);
   assert.equal(decoded.payload.scenario.courses[1].entries[0].photoCount, undefined);
 

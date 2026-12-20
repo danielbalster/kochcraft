@@ -12,7 +12,7 @@ import {
   menuPhotoErrorMessage,
   removeUnreferencedMenuPhotos,
 } from '../lib/menuPhotos';
-import { filterRecipesByDiet } from '../lib/dietary';
+import { DIET_FLAG_ORDER, dietFlagLabels, filterRecipesByDiet } from '../lib/dietary';
 import {
   compileRecipe,
   defaultCompilerSelection,
@@ -28,25 +28,33 @@ import {
   formatServeOffset,
   menuCustomizationDetails,
   menuCustomizationLabel,
+  menuGuestName,
+  menuGuestWarnings,
   menuOffsetLabel,
   newMenuCourseId,
   newMenuCustomizationId,
   newMenuEntryId,
+  newMenuGuestId,
+  resolveMenuCustomizationRecipe,
   resolveMenuRecipe,
 } from '../lib/menus';
 import { createMenuPayload, encodeMenuPayload } from '../lib/menuPayload';
 import { formatMinutes } from '../lib/recipes';
 import { subRecipeIngredients } from '../lib/subRecipes';
 import type {
+  AllergenItem,
   CompilerSlot,
+  DietFlagKey,
   Menu,
   MenuCourse,
   MenuCustomization,
   MenuEntry,
+  MenuGuest,
   MenuPhotoRef,
   Recipe,
 } from '../lib/types';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
+import { useEditorDatabase } from '../lib/useEditorDatabase';
 import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
 import { useMenus } from '../lib/useMenus';
 import { useProcessings } from '../lib/useProcessings';
@@ -55,6 +63,8 @@ interface EntryConfigProps {
   menuId: string;
   source: Recipe;
   entry: MenuEntry;
+  guests: MenuGuest[];
+  allergens: AllergenItem[];
   recipesById: Map<string, Recipe>;
   onChange: (next: MenuEntry) => void;
 }
@@ -64,7 +74,26 @@ function setSlotSelection(slot: CompilerSlot, optionIds: string[], onChange: (ne
   onChange({ ...entry, compilerSelection: { ...selection, [slot.id]: optionIds } });
 }
 
-function EntryConfig({ menuId, source, entry, recipesById, onChange }: EntryConfigProps) {
+function customizeSelection(
+  slot: CompilerSlot,
+  optionIds: string[],
+  customizationId: string,
+  source: Recipe,
+  entry: MenuEntry,
+  customizations: MenuCustomization[],
+  onChange: (next: MenuEntry) => void,
+) {
+  onChange({
+    ...entry,
+    customizations: customizations.map((customization) => {
+      if (customization.id !== customizationId) return customization;
+      const current = resolveCompilerSelection(source, customization.compilerSelection ?? entry.compilerSelection);
+      return { ...customization, compilerSelection: { ...current, [slot.id]: optionIds } };
+    }),
+  });
+}
+
+function EntryConfig({ menuId, source, entry, guests, allergens, recipesById, onChange }: EntryConfigProps) {
   const selection = hasCompiler(source) ? resolveCompilerSelection(source, entry.compilerSelection) : {};
   const ready = !hasCompiler(source) || isCompilerSelectionReady(source, selection);
   const compiledBase = hasCompiler(source)
@@ -74,8 +103,10 @@ function EntryConfig({ menuId, source, entry, recipesById, onChange }: EntryConf
     : source;
   const refs = compiledBase ? subRecipeIngredients(compiledBase) : [];
   const included = entry.includedSubRecipes ?? [];
-  const labelRecipe = resolveMenuRecipe(source, recipesById, entry);
   const customizations = entry.customizations ?? [];
+  const availableGuests = guests.filter(
+    (guest) => !customizations.some((customization) => customization.guestId === guest.id),
+  );
   const photos = entry.photos ?? [];
   const [photoBusy, setPhotoBusy] = useState(false);
   const [photoError, setPhotoError] = useState<string | null>(null);
@@ -88,10 +119,11 @@ function EntryConfig({ menuId, source, entry, recipesById, onChange }: EntryConf
   };
 
   const addCustomization = () => {
+    const guest = availableGuests[0];
+    if (!guest) return;
     const next: MenuCustomization = {
       id: newMenuCustomizationId(),
-      person: '',
-      omitIngredientIds: [],
+      guestId: guest.id,
     };
     onChange({ ...entry, customizations: [...customizations, next] });
   };
@@ -143,56 +175,237 @@ function EntryConfig({ menuId, source, entry, recipesById, onChange }: EntryConf
     onChange({ ...entry, photos: photos.filter((photo) => photo.id !== photoId) });
   };
 
+  const renderSlotControls = (
+    slots: CompilerSlot[],
+    currentSelection: Record<string, string[]>,
+    onSlot: (slot: CompilerSlot, optionIds: string[]) => void,
+  ) =>
+    slots.map((slot) => (
+      <label className="field" key={slot.id}>
+        <span>
+          {slot.name}
+          {slot.required ? ' *' : ''}
+        </span>
+        {slot.selection === 'single' ? (
+          <select
+            className="select"
+            value={currentSelection[slot.id]?.[0] ?? ''}
+            onChange={(event) => onSlot(slot, event.target.value ? [event.target.value] : [])}
+          >
+            {!slot.required ? <option value="">Keine Auswahl</option> : null}
+            {slot.options.map((option) => (
+              <option key={option.id} value={option.id}>
+                {option.name}
+              </option>
+            ))}
+          </select>
+        ) : (
+          <div className="menu-multi-options">
+            {slot.options.map((option) => {
+              const current = currentSelection[slot.id] ?? [];
+              return (
+                <label className="check-row" key={option.id}>
+                  <input
+                    type="checkbox"
+                    checked={current.includes(option.id)}
+                    onChange={(event) => {
+                      const next = event.target.checked
+                        ? [...current, option.id]
+                        : current.filter((id) => id !== option.id);
+                      onSlot(slot, next);
+                    }}
+                  />
+                  <span>{option.name}</span>
+                </label>
+              );
+            })}
+          </div>
+        )}
+      </label>
+    ));
+
   return (
     <div className="menu-entry-config">
+      <div className="menu-entry-config-group menu-customizations">
+        <strong>Anpassungen pro Person</strong>
+        <p className="fine-print">
+          Für einzelne Gäste: eigene Compiler-Variation wählen, Zutaten weglassen, besondere Zutaten ergänzen und eine
+          Notiz hinterlegen. Das Gericht wird automatisch mit einem Teller-Label gekennzeichnet.
+        </p>
+        {guests.length === 0 ? (
+          <p className="fine-print">
+            Lege oben unter „Gäste &amp; Essgewohnheiten“ Personen an, um persönliche Anpassungen zu hinterlegen.
+          </p>
+        ) : null}
+        {customizations.length === 0 ? (
+          <p className="fine-print">Noch keine persönlichen Anpassungen für dieses Rezept.</p>
+        ) : null}
+        {customizations.map((customization) => {
+          const omit = customization.omitIngredientIds ?? [];
+          const guest = guests.find((item) => item.id === customization.guestId);
+          const guestOptions = guests.filter(
+            (item) =>
+              item.id === customization.guestId ||
+              !customizations.some((other) => other.id !== customization.id && other.guestId === item.id),
+          );
+          const guestRecipe = resolveMenuCustomizationRecipe(source, recipesById, entry, customization);
+          const personalSelection = customization.compilerSelection
+            ? resolveCompilerSelection(source, customization.compilerSelection)
+            : selection;
+          const preview = menuCustomizationDetails(customization, guestRecipe, {
+            source,
+            entrySelection: entry.compilerSelection,
+          });
+          const warnings = guest
+            ? menuGuestWarnings(guest, guestRecipe, omit, allergens)
+            : [];
+          return (
+            <div className="menu-customization-card" key={customization.id}>
+              <div className="menu-customization-head">
+                <label className="field">
+                  <span>Person / Gast</span>
+                  <select
+                    className="select"
+                    value={customization.guestId ?? ''}
+                    onChange={(event) => {
+                      const patch: Partial<MenuCustomization> = { guestId: event.target.value };
+                      updateCustomization(customization.id, patch);
+                    }}
+                  >
+                    <option value="">Gast wählen ...</option>
+                    {guestOptions.map((item) => (
+                      <option key={item.id} value={item.id}>
+                        {item.name}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <button
+                  type="button"
+                  className="button button-small button-ghost"
+                  onClick={() => removeCustomization(customization.id)}
+                >
+                  Entfernen
+                </button>
+              </div>
+              {hasCompiler(source) && source.compiler ? (
+                customization.compilerSelection ? (
+                  <div className="menu-entry-config-group menu-customization-variation">
+                    <div className="menu-customization-variation-head">
+                      <strong>Eigene Variation</strong>
+                      <button
+                        type="button"
+                        className="button button-small button-ghost"
+                        onClick={() => updateCustomization(customization.id, { compilerSelection: undefined })}
+                      >
+                        Standard-Variation verwenden
+                      </button>
+                    </div>
+                    {renderSlotControls(source.compiler.slots, personalSelection, (slot, optionIds) =>
+                      customizeSelection(
+                        slot,
+                        optionIds,
+                        customization.id,
+                        source,
+                        entry,
+                        customizations,
+                        onChange,
+                      ),
+                    )}
+                  </div>
+                ) : (
+                  <button
+                    type="button"
+                    className="button button-small button-soft"
+                    onClick={() =>
+                      updateCustomization(customization.id, {
+                        compilerSelection: Object.fromEntries(
+                          Object.entries(selection).map(([slotId, ids]) => [slotId, [...ids]]),
+                        ),
+                      })
+                    }
+                  >
+                    Eigene Variation festlegen
+                  </button>
+                )
+              ) : null}
+              <label className="field">
+                <span>Besondere Zutaten</span>
+                <input
+                  className="input"
+                  value={customization.extras ?? ''}
+                  placeholder="z. B. Thunfisch, extra Käse"
+                  onChange={(event) =>
+                    updateCustomization(customization.id, { extras: event.target.value })
+                  }
+                />
+              </label>
+              <label className="field">
+                <span>Notiz</span>
+                <textarea
+                  className="textarea textarea-small"
+                  rows={2}
+                  value={customization.note ?? ''}
+                  placeholder="z. B. gut durchgebacken, ohne Salz"
+                  onChange={(event) => updateCustomization(customization.id, { note: event.target.value })}
+                />
+              </label>
+              <details className="menu-omit-details">
+                <summary>Zutaten weglassen ({omit.length})</summary>
+                <div className="menu-omit-grid">
+                  {guestRecipe.ingredients.map((ingredient) => (
+                    <label className="check-row" key={ingredient.id}>
+                      <input
+                        type="checkbox"
+                        checked={omit.includes(ingredient.id)}
+                        onChange={(event) => {
+                          const next = event.target.checked
+                            ? [...omit, ingredient.id]
+                            : omit.filter((id) => id !== ingredient.id);
+                          updateCustomization(customization.id, { omitIngredientIds: next });
+                        }}
+                      />
+                      <IngredientRef ingredient={ingredient} />
+                    </label>
+                  ))}
+                </div>
+              </details>
+              {warnings.length > 0 ? (
+                <p className="info-box menu-conflict-warning" role="alert">
+                  {warnings.join(' · ')}
+                </p>
+              ) : null}
+              {preview || customization.guestId ? (
+                <p className="fine-print menu-customization-preview">
+                  Teller-Label:{' '}
+                  <strong>
+                    {menuGuestName(guests, customization)}
+                    {preview ? `: ${preview}` : ''}
+                  </strong>
+                </p>
+              ) : null}
+            </div>
+          );
+        })}
+        <div>
+          <button
+            type="button"
+            className="button button-small button-soft"
+            onClick={addCustomization}
+            disabled={availableGuests.length === 0}
+          >
+            <PlusIcon width={16} height={16} />
+            Person hinzufügen
+          </button>
+        </div>
+      </div>
+
       {hasCompiler(source) && source.compiler ? (
         <div className="menu-entry-config-group">
-          <strong>Food Compiler</strong>
-          {source.compiler.slots.map((slot) => (
-            <label className="field" key={slot.id}>
-              <span>
-                {slot.name}
-                {slot.required ? ' *' : ''}
-              </span>
-              {slot.selection === 'single' ? (
-                <select
-                  className="select"
-                  value={selection[slot.id]?.[0] ?? ''}
-                  onChange={(event) =>
-                    setSlotSelection(slot, event.target.value ? [event.target.value] : [], onChange, source, entry)
-                  }
-                >
-                  {!slot.required ? <option value="">Keine Auswahl</option> : null}
-                  {slot.options.map((option) => (
-                    <option key={option.id} value={option.id}>
-                      {option.name}
-                    </option>
-                  ))}
-                </select>
-              ) : (
-                <div className="menu-multi-options">
-                  {slot.options.map((option) => {
-                    const current = selection[slot.id] ?? [];
-                    return (
-                      <label className="check-row" key={option.id}>
-                        <input
-                          type="checkbox"
-                          checked={current.includes(option.id)}
-                          onChange={(event) => {
-                            const next = event.target.checked
-                              ? [...current, option.id]
-                              : current.filter((id) => id !== option.id);
-                            setSlotSelection(slot, next, onChange, source, entry);
-                          }}
-                        />
-                        <span>{option.name}</span>
-                      </label>
-                    );
-                  })}
-                </div>
-              )}
-            </label>
-          ))}
+          <strong>Food Compiler · Standard-Variation (für alle)</strong>
+          {renderSlotControls(source.compiler.slots, selection, (slot, optionIds) =>
+            setSlotSelection(slot, optionIds, onChange, source, entry),
+          )}
           {!ready ? (
             <p className="info-box" role="alert">
               Die Compiler-Auswahl ist noch unvollständig. Der Zeitplan nutzt bis dahin das Grundrezept.
@@ -221,97 +434,6 @@ function EntryConfig({ menuId, source, entry, recipesById, onChange }: EntryConf
           })}
         </div>
       ) : null}
-
-      <div className="menu-entry-config-group menu-customizations">
-        <strong>Anpassungen pro Person</strong>
-        <p className="fine-print">
-          Für einzelne Gäste: Zutaten weglassen, besondere Zutaten ergänzen und eine Notiz hinterlegen. Das Gericht
-          wird automatisch mit einem Teller-Label gekennzeichnet.
-        </p>
-        {customizations.length === 0 ? (
-          <p className="fine-print">Noch keine persönlichen Anpassungen für dieses Rezept.</p>
-        ) : null}
-        {customizations.map((customization, index) => {
-          const omit = customization.omitIngredientIds ?? [];
-          const preview = menuCustomizationDetails(customization, labelRecipe);
-          return (
-            <div className="menu-customization-card" key={customization.id}>
-              <div className="menu-customization-head">
-                <label className="field">
-                  <span>Person / Gast</span>
-                  <input
-                    className="input"
-                    value={customization.person}
-                    placeholder={`z. B. Gast ${index + 1}`}
-                    onChange={(event) =>
-                      updateCustomization(customization.id, { person: event.target.value })
-                    }
-                  />
-                </label>
-                <button
-                  type="button"
-                  className="button button-small button-ghost"
-                  onClick={() => removeCustomization(customization.id)}
-                >
-                  Entfernen
-                </button>
-              </div>
-              <label className="field">
-                <span>Besondere Zutaten</span>
-                <input
-                  className="input"
-                  value={customization.extras ?? ''}
-                  placeholder="z. B. Thunfisch, extra Käse"
-                  onChange={(event) =>
-                    updateCustomization(customization.id, { extras: event.target.value })
-                  }
-                />
-              </label>
-              <label className="field">
-                <span>Notiz</span>
-                <textarea
-                  className="textarea textarea-small"
-                  rows={2}
-                  value={customization.note ?? ''}
-                  placeholder="z. B. gut durchgebacken, ohne Salz"
-                  onChange={(event) => updateCustomization(customization.id, { note: event.target.value })}
-                />
-              </label>
-              <details className="menu-omit-details">
-                <summary>Zutaten weglassen ({omit.length})</summary>
-                <div className="menu-omit-grid">
-                  {labelRecipe.ingredients.map((ingredient) => (
-                    <label className="check-row" key={ingredient.id}>
-                      <input
-                        type="checkbox"
-                        checked={omit.includes(ingredient.id)}
-                        onChange={(event) => {
-                          const next = event.target.checked
-                            ? [...omit, ingredient.id]
-                            : omit.filter((id) => id !== ingredient.id);
-                          updateCustomization(customization.id, { omitIngredientIds: next });
-                        }}
-                      />
-                      <IngredientRef ingredient={ingredient} />
-                    </label>
-                  ))}
-                </div>
-              </details>
-              {preview ? (
-                <p className="fine-print menu-customization-preview">
-                  Teller-Label: <strong>{customization.person.trim() || 'Gast'}: {preview}</strong>
-                </p>
-              ) : null}
-            </div>
-          );
-        })}
-        <div>
-          <button type="button" className="button button-small button-soft" onClick={addCustomization}>
-            <PlusIcon width={16} height={16} />
-            Person hinzufügen
-          </button>
-        </div>
-      </div>
 
       <div className="menu-entry-config-group menu-reference-photos">
         <strong>Referenzfotos fürs Anrichten</strong>
@@ -392,6 +514,8 @@ export function MenuPage() {
   const catalogData = useEquipmentCatalog();
   const processings = useProcessings();
   const { activeFlags } = useDietaryFilters();
+  const editorDb = useEditorDatabase();
+  const allergens = useMemo(() => editorDb.database?.allergens ?? [], [editorDb.database]);
   const [customCourseName, setCustomCourseName] = useState('');
   const [pickerCourseId, setPickerCourseId] = useState<string | null>(null);
   const [expandedEntryId, setExpandedEntryId] = useState<string | null>(null);
@@ -412,21 +536,57 @@ export function MenuPage() {
       recipesById,
       catalog: catalogData?.equipment ?? [],
       processings,
+      allergens,
     });
-  }, [menu, recipes, recipesById, catalogData, processings]);
+  }, [menu, recipes, recipesById, catalogData, processings, allergens]);
+
+  const guestConflictSummary = useMemo(() => {
+    const summary = new Map<string, Array<{ courseTitle: string; recipeTitle: string; warnings: string[] }>>();
+    if (!menu) return summary;
+    for (const course of menu.courses) {
+      for (const entry of course.entries) {
+        const source = recipesById.get(entry.recipeId);
+        if (!source) continue;
+        for (const guest of menu.guests ?? []) {
+          const customization = entry.customizations?.find((item) => item.guestId === guest.id);
+          const recipe = customization
+            ? resolveMenuCustomizationRecipe(source, recipesById, entry, customization)
+            : resolveMenuRecipe(source, recipesById, entry);
+          const warnings = menuGuestWarnings(
+            guest,
+            recipe,
+            customization?.omitIngredientIds ?? [],
+            allergens,
+          );
+          if (warnings.length === 0) continue;
+          const list = summary.get(guest.id) ?? [];
+          list.push({ courseTitle: course.title, recipeTitle: source.title, warnings });
+          summary.set(guest.id, list);
+        }
+      }
+    }
+    return summary;
+  }, [menu, recipesById, allergens]);
 
   const plateLabels = useMemo(() => {
     if (!plan) return [];
     return plan.entries.flatMap((entry) =>
       entry.customizations
-        .map((customization) => ({
-          key: `${entry.id}:${customization.id}`,
-          person: customization.person.trim() || 'Gast',
-          courseTitle: entry.courseTitle,
-          recipeTitle: entry.recipe.title,
-          details: menuCustomizationDetails(customization, entry.recipe),
-          label: menuCustomizationLabel(customization, entry.recipe),
-        }))
+        .map((customization) => {
+          const recipe = customization.guestId
+            ? entry.guestRecipes?.[customization.guestId] ?? entry.recipe
+            : entry.recipe;
+          const options = { source: entry.sourceRecipe, entrySelection: entry.compilerSelection };
+          return {
+            key: `${entry.id}:${customization.id}`,
+            person: menuGuestName(plan.guests, customization),
+            courseTitle: entry.courseTitle,
+            recipeTitle: entry.recipe.title,
+            details: menuCustomizationDetails(customization, recipe, options),
+            label: menuCustomizationLabel(customization, recipe, plan.guests, options),
+            warnings: customization.guestId ? entry.guestWarnings?.[customization.guestId] ?? [] : [],
+          };
+        })
         .filter((item) => item.label.length > 0),
     );
   }, [plan]);
@@ -642,6 +802,66 @@ export function MenuPage() {
     }));
   };
 
+  const addGuest = () => {
+    mutateMenu((current) => ({
+      ...current,
+      guests: [...(current.guests ?? []), { id: newMenuGuestId(), name: '' }],
+    }));
+  };
+
+  const updateGuest = (guestId: string, patch: Partial<MenuGuest>) => {
+    mutateMenu((current) => ({
+      ...current,
+      guests: (current.guests ?? []).map((guest) =>
+        guest.id === guestId ? { ...guest, ...patch } : guest,
+      ),
+    }));
+  };
+
+  const toggleGuestDiet = (guest: MenuGuest, flag: DietFlagKey) => {
+    const currentFlags = guest.dietFlags ?? [];
+    const nextFlags = currentFlags.includes(flag)
+      ? currentFlags.filter((item) => item !== flag)
+      : [...currentFlags, flag];
+    updateGuest(guest.id, { dietFlags: nextFlags.length > 0 ? nextFlags : undefined });
+  };
+
+  const toggleGuestAllergen = (guest: MenuGuest, allergenId: string) => {
+    const currentIds = guest.allergenIds ?? [];
+    const nextIds = currentIds.includes(allergenId)
+      ? currentIds.filter((item) => item !== allergenId)
+      : [...currentIds, allergenId];
+    updateGuest(guest.id, { allergenIds: nextIds.length > 0 ? nextIds : undefined });
+  };
+
+  const removeGuest = (guest: MenuGuest) => {
+    const used = menu.courses.some((course) =>
+      course.entries.some((entry) =>
+        (entry.customizations ?? []).some((customization) => customization.guestId === guest.id),
+      ),
+    );
+    if (used) {
+      const confirmed = window.confirm(
+        `Gast „${guest.name.trim() || 'Gast'}“ ist in Anpassungen verwendet. Wirklich entfernen? Die persönlichen Anpassungen dieses Gastes werden mit entfernt.`,
+      );
+      if (!confirmed) return;
+    }
+    mutateMenu((current) => ({
+      ...current,
+      guests: (current.guests ?? []).filter((item) => item.id !== guest.id),
+      courses: current.courses.map((course) => ({
+        ...course,
+        entries: course.entries.map((entry) => ({
+          ...entry,
+          customizations: entry.customizations
+            ? entry.customizations.filter((customization) => customization.guestId !== guest.id)
+            : entry.customizations,
+        })),
+      })),
+    }));
+  };
+
+  const menuGuests = menu.guests ?? [];
   const missingStandard = STANDARD_MENU_COURSES.filter(
     (standard) => !menu.courses.some((course) => course.title === standard),
   );
@@ -664,6 +884,97 @@ export function MenuPage() {
           Servierzeitpunkt.
         </p>
       </header>
+
+      <section className="card menu-guests-card" aria-labelledby="menu-guests-heading">
+        <div className="section-head">
+          <div>
+            <h2 id="menu-guests-heading">Gäste &amp; Essgewohnheiten</h2>
+            <p className="fine-print">
+              Personen einmal pro Menü anlegen. Allergene und Ernährungsweisen gelten für alle Gänge und werden pro
+              Gericht auf Unverträglichkeiten geprüft.
+            </p>
+          </div>
+          <button type="button" className="button button-small button-soft" onClick={addGuest}>
+            <PlusIcon width={16} height={16} />
+            Gast hinzufügen
+          </button>
+        </div>
+        {menuGuests.length === 0 ? (
+          <p className="fine-print">Noch keine Gäste. Lege Personen an, um Anpassungen und Vorlieben zu pflegen.</p>
+        ) : (
+          <div className="menu-guest-list">
+            {menuGuests.map((guest) => {
+              const conflicts = guestConflictSummary.get(guest.id) ?? [];
+              return (
+                <div className="menu-guest-card" key={guest.id}>
+                  <div className="menu-customization-head">
+                    <label className="field">
+                      <span>Person / Gast</span>
+                      <input
+                        className="input"
+                        value={guest.name}
+                        placeholder="z. B. Anna"
+                        onChange={(event) => updateGuest(guest.id, { name: event.target.value })}
+                      />
+                    </label>
+                    <button
+                      type="button"
+                      className="button button-small button-ghost"
+                      onClick={() => removeGuest(guest)}
+                    >
+                      Entfernen
+                    </button>
+                  </div>
+                  <div className="menu-guest-preferences">
+                    <span className="fine-print">Ernährungsweisen</span>
+                    <div className="tag-row">
+                      {DIET_FLAG_ORDER.map((flag) => (
+                        <label className="check-row" key={flag}>
+                          <input
+                            type="checkbox"
+                            checked={(guest.dietFlags ?? []).includes(flag)}
+                            onChange={() => toggleGuestDiet(guest, flag)}
+                          />
+                          <span>{dietFlagLabels[flag]}</span>
+                        </label>
+                      ))}
+                    </div>
+                    <span className="fine-print">Allergene</span>
+                    {allergens.length === 0 ? (
+                      <span className="fine-print">Keine Allergene in der Datenbank vorhanden.</span>
+                    ) : (
+                      <div className="menu-guest-allergens">
+                        {allergens.map((allergen) => (
+                          <label className="check-row" key={allergen.id}>
+                            <input
+                              type="checkbox"
+                              checked={(guest.allergenIds ?? []).includes(allergen.id)}
+                              onChange={() => toggleGuestAllergen(guest, allergen.id)}
+                            />
+                            <span>{allergen.name}</span>
+                          </label>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                  {conflicts.length > 0 ? (
+                    <div className="info-box menu-conflict-warning" role="alert">
+                      <strong>Hinweise für {guest.name.trim() || 'Gast'}:</strong>
+                      <ul className="menu-dish-label-list">
+                        {conflicts.map((item, index) => (
+                          <li key={`${item.recipeTitle}-${index}`}>
+                            {item.courseTitle} · {item.recipeTitle}: {item.warnings.join(' · ')}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ) : null}
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </section>
 
       <section className="card menu-settings-card" aria-labelledby="menu-settings-heading">
         <div className="assistant-setup-row">
@@ -820,14 +1131,28 @@ export function MenuPage() {
                     const expanded = expandedEntryId === entry.id;
                     const otherCourses = menu.courses.filter((item) => item.id !== course.id);
                     const resolvedEntryRecipe = source ? resolveMenuRecipe(source, recipesById, entry) : undefined;
-                    const entryLabels = resolvedEntryRecipe
-                      ? (entry.customizations ?? [])
-                          .map((customization) => ({
-                            id: customization.id,
-                            label: menuCustomizationLabel(customization, resolvedEntryRecipe),
-                          }))
-                          .filter((item) => item.label.length > 0)
-                      : [];
+                    const entryGuests = menu.guests ?? [];
+                    const entryLabels =
+                      source && resolvedEntryRecipe
+                        ? (entry.customizations ?? [])
+                            .map((customization) => {
+                              const guestRecipe = resolveMenuCustomizationRecipe(source, recipesById, entry, customization);
+                              const options = { source, entrySelection: entry.compilerSelection };
+                              return {
+                                id: customization.id,
+                                label: menuCustomizationLabel(customization, guestRecipe, entryGuests, options),
+                                warnings: entryGuests.find((guest) => guest.id === customization.guestId)
+                                  ? menuGuestWarnings(
+                                      entryGuests.find((guest) => guest.id === customization.guestId)!,
+                                      guestRecipe,
+                                      customization.omitIngredientIds ?? [],
+                                      allergens,
+                                    )
+                                  : [],
+                              };
+                            })
+                            .filter((item) => item.label.length > 0)
+                        : [];
                     return (
                       <li className="menu-entry" key={entry.id}>
                         <div className="menu-entry-head">
@@ -929,6 +1254,7 @@ export function MenuPage() {
                             {entryLabels.map((item) => (
                               <span className="pill pill-soft menu-dish-label" key={item.id}>
                                 Teller-Label: {item.label}
+                                {item.warnings.length > 0 ? ` · ${item.warnings.join(' · ')}` : ''}
                               </span>
                             ))}
                             {entry.photos && entry.photos.length > 0 ? (
@@ -943,6 +1269,8 @@ export function MenuPage() {
                             menuId={menu.id}
                             source={source}
                             entry={entry}
+                            guests={entryGuests}
+                            allergens={allergens}
                             recipesById={recipesById}
                             onChange={(next) => updateEntry(course.id, entry.id, next)}
                           />
@@ -1133,6 +1461,9 @@ export function MenuPage() {
                     <strong>{item.person}</strong>
                     <span className="menu-plate-label-recipe">{item.recipeTitle}</span>
                     {item.details ? <span className="menu-plate-label-detail">{item.details}</span> : null}
+                    {item.warnings.length > 0 ? (
+                      <span className="menu-plate-label-warning">{item.warnings.join(' · ')}</span>
+                    ) : null}
                   </article>
                 ))}
               </div>

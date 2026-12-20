@@ -1,7 +1,10 @@
-import type { MenuCustomization, MenuPlan, MenuRole } from './types';
+import type { DietFlagKey, MenuCustomization, MenuGuest, MenuPlan, MenuRole } from './types';
+import { normalizeAllergenIds } from './allergens.ts';
+import { normalizeDietFlags } from './dietary.ts';
+import { cloneMenuCustomizations, cloneMenuGuests } from './menus.ts';
 
-export const MENU_PAYLOAD_VERSION = 3;
-const SUPPORTED_MENU_PAYLOAD_VERSIONS = new Set([2, 3]);
+export const MENU_PAYLOAD_VERSION = 4;
+const SUPPORTED_MENU_PAYLOAD_VERSIONS = new Set([2, 3, 4]);
 
 export interface MenuPayloadRole {
   id: string;
@@ -30,6 +33,7 @@ export interface MenuScenarioPayload {
   menuId?: string;
   menuName: string;
   serveAt?: string;
+  guests?: MenuGuest[];
   assistantCount: number;
   courses: MenuPayloadCourse[];
   taskComments?: Record<string, string>;
@@ -47,14 +51,16 @@ export type MenuDecodeResult =
   | { ok: true; payload: MenuPayload }
   | { ok: false; error: string };
 
-type CompactCustomization = [string, string, string[], string, string];
+type CompactGuest = [string, string, string[], string[]];
+type CompactCustomization = [string, string, Record<string, string[]>, string[], string, string];
+type LegacyCompactCustomization = [string, string, string[], string, string];
 type CompactEntry = [
   string,
   string,
   number,
   Record<string, string[]>,
   string[],
-  CompactCustomization[],
+  CompactCustomization[] | LegacyCompactCustomization[],
   number?,
 ];
 
@@ -63,6 +69,7 @@ interface CompactMenuPayload {
   m?: string;
   n: string;
   s?: string;
+  g?: CompactGuest[];
   a: number;
   role: string;
   courses: Array<[string, string, CompactEntry[]]>;
@@ -103,6 +110,12 @@ function compactPayload(payload: MenuPayload): CompactMenuPayload {
     m: payload.scenario.menuId,
     n: payload.scenario.menuName,
     s: payload.scenario.serveAt,
+    g: (payload.scenario.guests ?? []).map((guest) => [
+      guest.id,
+      guest.name,
+      guest.dietFlags ?? [],
+      guest.allergenIds ?? [],
+    ]),
     a: payload.scenario.assistantCount,
     role: payload.roleId,
     courses: payload.scenario.courses.map((course) => [
@@ -117,7 +130,10 @@ function compactPayload(payload: MenuPayload): CompactMenuPayload {
           entry.includedSubRecipes,
           (entry.customizations ?? []).map((customization) => [
             customization.id,
-            customization.person,
+            customization.guestId ?? '',
+            Object.fromEntries(
+              Object.entries(customization.compilerSelection ?? {}).map(([slotId, ids]) => [slotId, [...ids]]),
+            ),
             customization.omitIngredientIds ?? [],
             customization.extras ?? '',
             customization.note ?? '',
@@ -195,6 +211,43 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
   if (data.s !== undefined && typeof data.s !== 'string') {
     return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
   }
+  const version = data.v;
+
+  const guests: MenuGuest[] = [];
+  if (data.g !== undefined) {
+    if (!Array.isArray(data.g)) {
+      return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+    }
+    for (const rawGuest of data.g as unknown[]) {
+      if (
+        !Array.isArray(rawGuest) ||
+        typeof rawGuest[0] !== 'string' ||
+        !rawGuest[0] ||
+        typeof rawGuest[1] !== 'string' ||
+        !isStringArray(rawGuest[2]) ||
+        !isStringArray(rawGuest[3])
+      ) {
+        return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+      }
+      if (guests.some((guest) => guest.id === rawGuest[0])) continue;
+      const dietFlags = normalizeDietFlags(rawGuest[2]) as DietFlagKey[];
+      const allergenIds = normalizeAllergenIds(rawGuest[3]);
+      guests.push({
+        id: rawGuest[0],
+        name: rawGuest[1],
+        ...(dietFlags.length > 0 ? { dietFlags } : {}),
+        ...(allergenIds.length > 0 ? { allergenIds } : {}),
+      });
+    }
+  }
+  const ensureGuest = (person: string): MenuGuest => {
+    const name = person.trim() || 'Gast';
+    const existing = guests.find((guest) => guest.name.toLowerCase() === name.toLowerCase());
+    if (existing) return existing;
+    const guest: MenuGuest = { id: `guest-${guests.length + 1}`, name };
+    guests.push(guest);
+    return guest;
+  };
 
   const courses: MenuPayloadCourse[] = [];
   for (const course of data.courses as unknown[]) {
@@ -241,24 +294,60 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
           return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
         }
         for (const rawCustomization of entry[5] as unknown[]) {
-          if (
-            !Array.isArray(rawCustomization) ||
-            typeof rawCustomization[0] !== 'string' ||
-            typeof rawCustomization[1] !== 'string' ||
-            !isStringArray(rawCustomization[2]) ||
-            typeof rawCustomization[3] !== 'string' ||
-            typeof rawCustomization[4] !== 'string'
-          ) {
-            return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+          if (version >= 4) {
+            if (
+              !Array.isArray(rawCustomization) ||
+              typeof rawCustomization[0] !== 'string' ||
+              typeof rawCustomization[1] !== 'string' ||
+              !rawCustomization[2] ||
+              typeof rawCustomization[2] !== 'object' ||
+              !isStringArray(rawCustomization[3]) ||
+              typeof rawCustomization[4] !== 'string' ||
+              typeof rawCustomization[5] !== 'string'
+            ) {
+              return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+            }
+            const guestId = rawCustomization[1];
+            if (!guests.some((guest) => guest.id === guestId)) {
+              return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+            }
+            const personalSelection: Record<string, string[]> = {};
+            for (const [slotId, optionIds] of Object.entries(rawCustomization[2] as Record<string, unknown>)) {
+              if (!isStringArray(optionIds)) {
+                return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+              }
+              personalSelection[slotId] = [...optionIds];
+            }
+            const customization: MenuCustomization = {
+              id: rawCustomization[0],
+              guestId,
+              omitIngredientIds: [...rawCustomization[3]],
+            };
+            if (Object.keys(personalSelection).length > 0) customization.compilerSelection = personalSelection;
+            if (rawCustomization[4]) customization.extras = rawCustomization[4];
+            if (rawCustomization[5]) customization.note = rawCustomization[5];
+            customizations.push(customization);
+          } else {
+            if (
+              !Array.isArray(rawCustomization) ||
+              typeof rawCustomization[0] !== 'string' ||
+              typeof rawCustomization[1] !== 'string' ||
+              !isStringArray(rawCustomization[2]) ||
+              typeof rawCustomization[3] !== 'string' ||
+              typeof rawCustomization[4] !== 'string'
+            ) {
+              return { ok: false, error: 'Die Menü-Daten sind unvollständig.' };
+            }
+            const guest = ensureGuest(rawCustomization[1]);
+            const customization: MenuCustomization = {
+              id: rawCustomization[0],
+              guestId: guest.id,
+              omitIngredientIds: [...rawCustomization[2]],
+            };
+            if (rawCustomization[3]) customization.extras = rawCustomization[3];
+            if (rawCustomization[4]) customization.note = rawCustomization[4];
+            customizations.push(customization);
           }
-          const customization: MenuCustomization = {
-            id: rawCustomization[0],
-            person: rawCustomization[1],
-            omitIngredientIds: [...rawCustomization[2]],
-          };
-          if (rawCustomization[3]) customization.extras = rawCustomization[3];
-          if (rawCustomization[4]) customization.note = rawCustomization[4];
-          customizations.push(customization);
         }
       }
       entries.push({
@@ -312,6 +401,7 @@ export function decodeMenuPayload(code: string): MenuDecodeResult {
         menuId: data.m,
         menuName: data.n,
         serveAt: data.s,
+        guests,
         assistantCount: Math.max(0, Math.round(data.a)),
         courses,
         taskComments,
@@ -343,6 +433,7 @@ export function createMenuPayload(plan: MenuPlan, roleId: string): MenuPayload {
       menuId: plan.menuId,
       menuName: plan.menuName,
       serveAt: plan.serveAt,
+      guests: cloneMenuGuests(plan.guests) ?? [],
       assistantCount: plan.assistantCount,
       taskComments,
       roleComments,
@@ -356,12 +447,7 @@ export function createMenuPayload(plan: MenuPlan, roleId: string): MenuPayload {
             Object.entries(entry.compilerSelection ?? {}).map(([slotId, ids]) => [slotId, [...ids]]),
           ),
           includedSubRecipes: [...(entry.includedSubRecipes ?? [])],
-          customizations: (entry.customizations ?? []).map((customization) => ({
-            ...customization,
-            omitIngredientIds: customization.omitIngredientIds
-              ? [...customization.omitIngredientIds]
-              : undefined,
-          })),
+          customizations: cloneMenuCustomizations(entry.customizations) ?? [],
           ...(entry.photoCount > 0 ? { photoCount: entry.photoCount } : {}),
         };
         if (existing) {

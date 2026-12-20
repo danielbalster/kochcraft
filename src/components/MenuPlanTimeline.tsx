@@ -28,7 +28,20 @@ function taskTooltip(plan: MenuPlan, task: MenuTask): string {
   const timeLabel = (offset: number) => menuTimeLabel(offset, plan.serveAt);
   const entry = plan.entries.find((item) => item.id === task.entryId);
   const entryLabels = entry
-    ? entry.customizations.map((customization) => menuCustomizationLabel(customization, entry.recipe)).filter(Boolean)
+    ? entry.customizations
+        .map((customization) => {
+          const recipe = customization.guestId
+            ? entry.guestRecipes?.[customization.guestId] ?? entry.recipe
+            : entry.recipe;
+          const label = menuCustomizationLabel(customization, recipe, plan.guests, {
+            source: entry.sourceRecipe,
+            entrySelection: entry.compilerSelection,
+          });
+          if (!label) return '';
+          const warnings = customization.guestId ? entry.guestWarnings?.[customization.guestId] ?? [] : [];
+          return warnings.length > 0 ? `${label} (${warnings.join(' · ')})` : label;
+        })
+        .filter(Boolean)
     : [];
   const deliveries = menuDeliveriesForTask(plan, task.key).map(
     (handoff) => `Liefern ${timeLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}`,
@@ -284,7 +297,15 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
             const entry = entryById.get(task.entryId);
             const taskLabels = entry
               ? entry.customizations
-                  .map((customization) => menuCustomizationLabel(customization, entry.recipe))
+                  .map((customization) => {
+                    const recipe = customization.guestId
+                      ? entry.guestRecipes?.[customization.guestId] ?? entry.recipe
+                      : entry.recipe;
+                    return menuCustomizationLabel(customization, recipe, plan.guests, {
+                      source: entry.sourceRecipe,
+                      entrySelection: entry.compilerSelection,
+                    });
+                  })
                   .filter(Boolean)
               : [];
             const kindLabel = task.kind === 'preparation' ? 'Vorbereitung' : 'Kochen';

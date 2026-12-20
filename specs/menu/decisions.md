@@ -98,11 +98,11 @@ Consequences: Real names make delegation in the kitchen clearer while role ids r
 
 ## D-013: Per-person customizations attached to recipe entries
 
-Status: Accepted
+Status: Superseded by D-015
 
-Decision: Menus have no global guest list. Each menu recipe entry stores its own customization list with person name, ingredient ids of the resolved recipe to omit, free-text special ingredients and an optional note. Customizations are labels and kitchen instructions per person; they do not alter the recipe, tasks or schedule for the rest of the table.
+Decision: Superseded. Menus originally had no global guest list and each recipe entry stored free-text person names in its own customization list.
 
-Consequences: A guest asking for a dish without onions or with tuna instead of salami is handled directly on the affected recipe. Copying a menu clones its customizations, and the resolved recipe supplies ingredient names for labels and omission checkboxes.
+Consequences: Superseded by the menu-wide guest list in D-015; legacy person names migrate to guests on load.
 
 ## D-014: Dish labels everywhere and printable plate labels
 
@@ -111,3 +111,35 @@ Status: Accepted
 Decision: Any customization with content produces a German `Teller-Label`. Labels are shown on the menu entry card, in timeline tooltips and task list rows, on role cards, in the shared role view for the recipe group, and in a dedicated plate-label overview with a print action that prints only the labels. Customizations are included in the versioned QR payload (payload version 2).
 
 Consequences: Everyone can identify customized plates at serving time, and participant devices show the same labels as the master. The payload version bump rejects outdated menu QR codes with a German message so stale devices cannot miss customizations.
+
+## D-015: Menu-wide guest list with food preferences
+
+Status: Proposed
+
+Decision: Each menu stores one guest list (`guests`) with a stable id, name, optional dietary flags from the existing flag vocabulary (`vegan`, `vegetarian`, `halal`, `kosher`) and optional allergen ids from the allergen database. Entry customizations reference a guest by id instead of storing free-text person names. Guests are edited in a `Gäste & Essgewohnheiten` section at the top of the menu editor; removing a guest removes that guest's customizations after confirmation. Legacy menus and QR payloads with free-text person names migrate by creating a guest per distinct name.
+
+Consequences: A guest's preferences are entered once and apply to every menu entry, while recipe-specific customizations stay on the entry. Customization labels always resolve the current guest name. Copying a menu clones its guest list and guest references.
+
+## D-016: Per-person compiler variation with the entry selection as table standard
+
+Status: Proposed
+
+Decision: Each customization can store its own compiler slot selection for compiler recipes. The entry-level compiler selection remains the standard variation that builds the plan's compiled recipe, tasks, timing and equipment. A guest's own variation, when set, compiles a separate recipe for that guest's dish used for their omission list, dish label, conflict check and serving guidance. Without an own variation the guest inherits the entry selection. `Anpassungen pro Person` is rendered as the first section of the entry settings, above the standard compiler selection, base recipes and reference photos.
+
+Consequences: A pasta compiler can serve different pasta and sauce combinations per guest without duplicating menu entries or inflating the schedule. The schedule keeps one task set per entry; execution surfaces per-guest variations through labels and warnings.
+
+## D-017: Preference conflict checks against each guest's resolved dish
+
+Status: Proposed
+
+Decision: Each guest with allergens or dietary preferences is checked against every menu entry. The check resolves the guest's dish (personal variation or entry selection, included sub-recipes, omitted ingredients removed), computes allergen ids from ingredient allergen tags and dietary flags from combined ingredient flags using existing helpers, and reports German warnings for conflicting allergens and unmet dietary preferences. Warnings are informational and shown on customization cards, entry cards, the guest section, the plate-label overview, role cards and the shared role view.
+
+Consequences: Hosts see at a glance which dishes conflict with a guest's preferences even without a customization. Omitted ingredients and personal compiler variations are respected by the check.
+
+## D-018: QR payload version 4 carries guests, guest references and personal variations
+
+Status: Proposed
+
+Decision: The compact menu payload is bumped to version 4. It encodes the guest list (id, name, diet flags, allergen ids), customization tuples with guest id and optional personal compiler selection, and decodes versions 2 and 3 by migrating free-text person names into guests.
+
+Consequences: Participant devices show the same guest labels and warnings as the master. Outdated payloads remain readable and keep working through migration.

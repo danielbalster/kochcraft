@@ -15,7 +15,7 @@ Menus let users compose a multi-course meal from several recipes arranged by cou
 
 ## Scope
 
-In scope: menu list and editor routes at `/menue`, multiple named menus persisted in IndexedDB, standard and custom courses with ordering, catalog recipe picker with dietary filtering, per-entry portions, compiler selection and sub-recipe configuration, menu serving time, global backward scheduler across all entries including lead time, lane and equipment constraints, task check-offs and timers, solo Chef execution, team mode with assistant count, automatic balanced global role assignment, drag-and-drop and role-select overrides, reset, global timeline with busy and waiting visualization, per-role QR cards, menu QR payload codec, join route with scanner and manual fallback, shared menu role view with local START, timers, `Geliefert` handoffs and session persistence, navigation entry points and a recipe-page action to add a recipe to a menu.
+In scope: menu list and editor routes at `/menue`, multiple named menus persisted in IndexedDB, standard and custom courses with ordering, catalog recipe picker with dietary filtering, per-entry portions, compiler selection and sub-recipe configuration, a menu-wide guest list with per-person dietary preferences and allergens, per-person compiler variations and dish customizations, menu serving time, global backward scheduler across all entries including lead time, lane and equipment constraints, task check-offs and timers, solo Chef execution, team mode with assistant count, automatic balanced global role assignment, drag-and-drop and role-select overrides, reset, global timeline with busy and waiting visualization, per-role QR cards, menu QR payload codec, join route with scanner and manual fallback, shared menu role view with local START, timers, `Geliefert` handoffs and session persistence, navigation entry points and a recipe-page action to add a recipe to a menu.
 
 Out of scope: automatic menu suggestions or menu generation, aggregated shopping list or combined ingredient check-in across recipes, calendar integration, real-time inter-device sync or websockets, backend services or accounts, cross-device notifications or presence, push messages between phones, voice control, automatic appliance control, and collaborative editing of the same saved menu across devices.
 
@@ -39,15 +39,34 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - The scheduler and previews use each entry's compiled recipe; changes to an entry configuration update the menu plan and reset derived entry assignments only where tasks no longer exist.
 - Opening a recipe from a menu entry leads to the recipe page and its existing flow; the menu entry configuration stays in the menu and does not overwrite the recipe's saved state.
 
+### Guests and food preferences
+
+- Every menu has one menu-wide guest list (`Gäste`) with a name per guest. Guests are not user accounts and are independent of the assistant roles.
+- Each guest can carry optional food preferences: any combination of the existing dietary flags (`vegan`, `vegetarian`, `halal`, `kosher`) and any combination of allergens from the existing allergen database.
+- The guest list is edited in a `Gäste & Essgewohnheiten` section at the top of the menu editor; guests can be added, renamed and removed. Removing a guest removes that guest's customizations across all menu entries after German confirmation when the guest is customized anywhere.
+- Each guest row shows the guest's preferences and a per-guest conflict summary of menu dishes that conflict with the guest's allergens or dietary preferences.
+- Guests are saved with the menu, survive reloads, are cloned when a menu is duplicated and are embedded in the QR payload so participant devices show the same guests, labels and warnings.
+- Menus and QR payloads created with free-text person names migrate on load: each distinct person name becomes a guest with that name, and customizations are linked to the matching guest.
+
 ### Per-person recipe customizations
 
-- Individual guests can be accommodated per menu recipe entry without a global guest list: every entry stores its own list of personal customizations.
-- Each customization has a person name, optional ingredients of the resolved recipe to leave out (for example `Zwiebeln`), optional free-text special ingredients (for example `Thunfisch` or `Salami`), and an optional note.
-- Omission checkboxes list the ingredients of the entry's resolved compiled recipe, including included sub-recipes; customizations apply only to that person's dish and do not change ingredients, tasks or timing for the rest of the menu.
-- When a customization has content, the dish for that person is labelled with a `Teller-Label` built from the person name and the German summary: `ohne <Zutaten>`, `mit <besonderen Zutaten>` and/or the note (for example `Anna: ohne Zwiebeln · mit Thunfisch`).
+- Each menu recipe entry can store a customization for a guest from the menu guest list. A guest has at most one customization per entry; the same guest can be customized independently in different entries.
+- Each customization has an optional own compiler variation (per-slot selections for compiler recipes), optional ingredients of the guest's resolved recipe to leave out (for example `Zwiebeln`), optional free-text special ingredients (for example `Thunfisch` or `Salami`), and an optional note.
+- A compiler entry keeps its entry-level compiler selection as the standard variation for the table, which drives the compiled recipe, tasks, timing and equipment of the plan. Without an own variation a guest uses that standard variation; with an own variation the guest gets their own compiled recipe (for example different pasta and sauce choices) for their dish.
+- The entry settings show `Anpassungen pro Person` as the first section, above the `Food Compiler` standard variation, `Basisrezepte` and the reference photos.
+- Adding a person in an entry picks an existing guest from the menu guest list that is not yet customized for that entry; when the guest list is empty the editor points to the guest section.
+- Omission checkboxes and label details are derived from the guest's resolved compiled recipe, including included sub-recipes and the guest's own variation; customizations apply only to that guest's dish and do not change ingredients, tasks or timing for the rest of the menu.
+- When a customization has content, the dish for that guest is labelled with a `Teller-Label` built from the guest name and the German summary: personal variation option names, `ohne <Zutaten>`, `mit <besonderen Zutaten>` and/or the note (for example `Anna: Fusilli · Tomatensauce · ohne Zwiebeln · mit Thunfisch`).
 - Dish labels appear on the menu entry card, in timeline task tooltips and the task list, on role cards, in the shared role view for the affected recipe, and in a dedicated plate-label overview on the menu page.
-- The plate-label overview lists every customization clearly by course, recipe, person and details and offers a print action that prints only the labels.
+- The plate-label overview lists every customization clearly by course, recipe, guest, variation, details and warnings and offers a print action that prints only the labels.
 - Customizations are saved with the menu, survive reloads, are cloned when a menu is duplicated and are embedded in the QR payload so participant devices show the same dish labels.
+
+### Food preference conflict checks
+
+- Every guest with food preferences is checked against every menu recipe entry, whether or not the guest has a customization on that entry: the check uses the guest's own resolved dish when customized, otherwise the entry's standard resolved recipe, and ignores ingredients the guest leaves out.
+- Allergen conflicts are derived from the ingredient allergen tags of the resolved dish and the guest's selected allergens (for example `Achtung: enthält Gluten`); dietary conflicts are derived from the combined dietary flags of the resolved dish and the guest's dietary preferences (for example `Achtung: nicht vegetarisch`).
+- Conflicts are shown as German warnings on the customization card, on the menu entry card for affected guests, in the guest section's conflict summary, in the plate-label overview, on role cards and in the shared role view for the affected recipe.
+- Preferences and conflict warnings are informational and never block saving, scheduling or serving a dish.
 
 ### Global scheduler
 
@@ -82,7 +101,7 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - Assistants can be renamed with real names per menu in the menu editor and in the team QR setup; custom names are saved with the menu, shown in lanes, role selectors, handoff labels, role cards and role views, carried in the QR payload and dropped together with comments when the assistant count shrinks. Chef keeps the name `Chef`.
 - With assistants, the menu setup at `/menue/:id/assistenz` shows one preview per role with ordered tasks, durations, courses and ingredients.
 - The setup provides one QR code per role, including Chef, rendered large enough to scan or photograph.
-- Each QR link points to `#/menue/assistenz?d=<payload>` and embeds a versioned compact menu scenario: menu name, courses, recipe entries with portions, compiler selection, included sub-recipes, assistant count, role id and role task assignments. Recipe content, explicit subtasks and processings stay referenced by id and are rebuilt on the receiving device together with tasks, schedule and handoffs.
+- Each QR link points to `#/menue/assistenz?d=<payload>` and embeds a versioned compact menu scenario: menu name, courses, recipe entries with portions, compiler selection, included sub-recipes, guests with preferences, per-person customizations and compiler variations, assistant count, role id and role task assignments. Recipe content, explicit subtasks and processings stay referenced by id and are rebuilt on the receiving device together with tasks, schedule and handoffs.
 - Opening a QR link validates the payload and shows a German error message when the link is invalid, incomplete or references a missing recipe.
 - The join route without payload shows a German join screen with the in-app camera scanner and manual payload/link fallback, matching the Assistants join behavior.
 - Each participant sees the shared menu role view with the role's tasks across the menu, local START, relative timeline, serving marker, check-offs, timers, alerts, wake lock and local session resume.
@@ -120,5 +139,6 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - Renamed assistants appear with their custom names across lanes, handoffs, role cards, role views and participant devices.
 - Each role opens on a phone by scanning its QR code, shows the same menu scenario, and works through its tasks locally with timeline, timers and `Geliefert` confirmations.
 - Task comments and role comments are saved with the menu, visible in the timeline and role views, and carried by the QR payload to participant devices.
-- A guest can be accommodated per recipe with omitted ingredients, special ingredients and a note; the resulting dish is labelled everywhere and listed in a printable plate-label overview.
+- Guests are managed once per menu with dietary preferences and allergens; a guest can choose their own compiler variation per compiler recipe and add omitted ingredients, special ingredients and a note, with `Anpassungen pro Person` shown first in the entry settings.
+- The resulting dish is labelled everywhere with guest name and variation details, listed in a printable plate-label overview, and conflicting dishes for a guest's preferences or allergens are flagged with German warnings across editor, overview, role cards and role view.
 - All screens remain readable on narrow mobile screens in both themes and all texts are German.

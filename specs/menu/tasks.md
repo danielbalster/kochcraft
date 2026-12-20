@@ -55,3 +55,16 @@
 - [x] Clone customizations when duplicating menus.
 - [x] Add styles and targeted tests for customization labels and payload round-trip.
 - [x] Run type check, tests and production build; update state and request user review.
+
+## Menu-Wide Guests, Personal Variations and Preferences Addition
+
+- [x] Add `MenuGuest` types, `Menu.guests`, guest-referenced customizations with personal compiler selections and guest fields in plan/scenario types.
+- [x] Add guest cloning, normalization and legacy person-name migration helpers in `src/lib/menus.ts`.
+- [x] Add per-guest recipe resolution, variation detail/label helpers and allergen/dietary conflict helpers using existing allergen and dietary libraries.
+- [x] Add the `Gäste & Essgewohnheiten` section at the top of the menu editor and guest selection with preference conflict summaries.
+- [x] Move `Anpassungen pro Person` to the top of entry settings and add guest picker, personal compiler variation controls and conflict warnings.
+- [x] Show variation details and warnings on entry cards, timeline/task list, role cards, shared role view and the plate-label overview.
+- [x] Bump the QR payload to version 4 with guests, guest references and personal variations; migrate versions 2 and 3 on decode.
+- [x] Clone guests on menu duplication and clean up customizations when a guest is removed.
+- [x] Add styles and targeted tests for guests, personal variations, conflict warnings, migration and payload round-trip.
+- [x] Run type check, tests and production build; update state and request user review.

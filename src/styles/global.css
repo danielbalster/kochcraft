@@ -5030,8 +5030,66 @@ ol {
 }
 
 .menu-customizations {
-  padding-top: 0.5rem;
-  border-top: 1px dashed var(--border);
+  padding-top: 0;
+  border-top: 0;
+}
+
+.menu-guests-card {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.menu-guest-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.menu-guest-card {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-2);
+}
+
+.menu-guest-preferences {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.menu-guest-allergens {
+  display: grid;
+  gap: 0.3rem;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.menu-conflict-warning {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+  color: var(--text);
+  margin: 0;
+}
+
+.menu-customization-variation {
+  padding: 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface-2);
+}
+
+.menu-customization-variation-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.menu-plate-label-warning {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--danger);
 }
 
 .menu-customization-card {

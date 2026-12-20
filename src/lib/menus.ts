@@ -6,6 +6,8 @@ import {
   taskSpanMinutes,
   taskWaitMinutes,
 } from './assistants.ts';
+import { normalizeAllergenIds, orderAllergenIds, recipeAllergenIds } from './allergens.ts';
+import { DIET_FLAG_ORDER, dietFlagLabels, normalizeDietFlags, recipeDietFlags } from './dietary.ts';
 import { compileRecipe, hasCompiler, isCompilerSelectionReady, resolveCompilerSelection } from './foodCompiler.ts';
 import { effectiveLeadTimeMinutes } from './prepRequirements.ts';
 import {
@@ -17,11 +19,13 @@ import {
 } from './recipes.ts';
 import { resolveSubRecipes } from './subRecipes.ts';
 import type {
+  AllergenItem,
   EquipmentItem,
   Menu,
   MenuCourse,
   MenuCustomization,
   MenuEntry,
+  MenuGuest,
   MenuHandoff,
   MenuLaneWait,
   MenuPlan,
@@ -80,20 +84,161 @@ export function newMenuCustomizationId(): string {
   return `custom-${Date.now().toString(36)}-${randomSuffix()}`;
 }
 
+export function newMenuGuestId(): string {
+  return `guest-${Date.now().toString(36)}-${randomSuffix()}`;
+}
+
+function cloneCompilerSelection(
+  selection: Record<string, string[]> | undefined,
+): Record<string, string[]> | undefined {
+  if (!selection) return undefined;
+  return Object.fromEntries(Object.entries(selection).map(([slotId, ids]) => [slotId, [...ids]]));
+}
+
+function cloneGuest(guest: MenuGuest): MenuGuest {
+  return {
+    id: guest.id,
+    name: guest.name,
+    dietFlags: guest.dietFlags ? normalizeDietFlags(guest.dietFlags) : undefined,
+    allergenIds: guest.allergenIds ? normalizeAllergenIds(guest.allergenIds) : undefined,
+  };
+}
+
+export function cloneMenuGuests(guests: MenuGuest[] | undefined): MenuGuest[] | undefined {
+  if (!guests) return undefined;
+  return guests.map(cloneGuest);
+}
+
 export function cloneMenuCustomizations(
   customizations: MenuCustomization[] | undefined,
 ): MenuCustomization[] | undefined {
   if (!customizations) return undefined;
   return customizations.map((customization) => ({
     ...customization,
+    compilerSelection: cloneCompilerSelection(customization.compilerSelection),
     omitIngredientIds: customization.omitIngredientIds
       ? [...customization.omitIngredientIds]
       : undefined,
   }));
 }
 
-export function menuCustomizationDetails(customization: MenuCustomization, recipe: Recipe): string {
+function normalizeGuest(guest: unknown): MenuGuest | null {
+  if (!guest || typeof guest !== 'object') return null;
+  const raw = guest as Partial<MenuGuest>;
+  if (typeof raw.id !== 'string' || !raw.id.trim() || typeof raw.name !== 'string') return null;
+  const dietFlags = normalizeDietFlags(raw.dietFlags);
+  const allergenIds = normalizeAllergenIds(raw.allergenIds);
+  return {
+    id: raw.id,
+    name: raw.name,
+    ...(dietFlags.length > 0 ? { dietFlags } : {}),
+    ...(allergenIds.length > 0 ? { allergenIds } : {}),
+  };
+}
+
+export function normalizeMenuGuests(menu: Menu): Menu {
+  const guests: MenuGuest[] = [];
+  const seenGuestIds = new Set<string>();
+  for (const raw of menu.guests ?? []) {
+    const guest = normalizeGuest(raw);
+    if (!guest || seenGuestIds.has(guest.id)) continue;
+    seenGuestIds.add(guest.id);
+    guests.push(guest);
+  }
+  const guestByName = new Map(guests.map((guest) => [guest.name.trim(), guest]));
+  const ensureGuest = (person: string): MenuGuest => {
+    const name = person.trim() || 'Gast';
+    const existing = guestByName.get(name);
+    if (existing) return existing;
+    const match = guests.find((guest) => guest.name.toLowerCase() === name.toLowerCase());
+    if (match) return match;
+    const guest: MenuGuest = { id: newMenuGuestId(), name };
+    guestByName.set(name, guest);
+    guests.push(guest);
+    return guest;
+  };
+  let changed = false;
+  const courses = menu.courses.map((course) => ({
+    ...course,
+    entries: course.entries.map((entry) => {
+      if (!entry.customizations?.length) return entry;
+      const customizations = entry.customizations.map((customization) => {
+        const guestId =
+          customization.guestId && seenGuestIds.has(customization.guestId)
+            ? customization.guestId
+            : customization.guestId && guests.some((guest) => guest.id === customization.guestId)
+              ? customization.guestId
+              : ensureGuest(customization.person ?? '').id;
+        if (guestId !== customization.guestId || customization.person !== undefined) changed = true;
+        const { person: _person, ...rest } = customization;
+        return { ...rest, guestId };
+      });
+      return { ...entry, customizations };
+    }),
+  }));
+  const initialGuestCount = (menu.guests ?? []).length;
+  const guestsChanged = guests.length !== initialGuestCount || changed;
+  if (!guestsChanged) return menu;
+  return { ...menu, guests, courses };
+}
+
+export function menuGuestName(guests: MenuGuest[] | undefined, customization: MenuCustomization): string {
+  const guest = customization.guestId
+    ? guests?.find((item) => item.id === customization.guestId)
+    : undefined;
+  const fallback = customization.person?.trim();
+  return guest?.name.trim() || fallback || 'Gast';
+}
+
+export function resolveMenuCustomizationRecipe(
+  source: Recipe,
+  recipesById: Map<string, Recipe>,
+  entry: Pick<MenuEntry, 'compilerSelection' | 'includedSubRecipes'>,
+  customization: Pick<MenuCustomization, 'compilerSelection'>,
+): Recipe {
+  if (!customization.compilerSelection) {
+    return resolveMenuRecipe(source, recipesById, entry);
+  }
+  return resolveMenuRecipe(
+    source,
+    recipesById,
+    { includedSubRecipes: entry.includedSubRecipes, compilerSelection: customization.compilerSelection },
+  );
+}
+
+export function menuCustomizationVariationDetails(
+  customization: Pick<MenuCustomization, 'compilerSelection'>,
+  source: Recipe,
+  entrySelection?: Record<string, string[]>,
+): string {
+  if (!hasCompiler(source) || !source.compiler || !customization.compilerSelection) return '';
+  const selection = resolveCompilerSelection(source, customization.compilerSelection);
+  const base = entrySelection ? resolveCompilerSelection(source, entrySelection) : undefined;
+  const names: string[] = [];
+  for (const slot of source.compiler.slots) {
+    const ids = [...(selection[slot.id] ?? [])].sort();
+    if (base) {
+      const baseIds = [...(base[slot.id] ?? [])].sort();
+      if (ids.length === baseIds.length && ids.every((id, index) => id === baseIds[index])) continue;
+    }
+    for (const id of ids) {
+      const option = slot.options.find((item) => item.id === id);
+      if (option && !names.includes(option.name)) names.push(option.name);
+    }
+  }
+  return names.join(', ');
+}
+
+export function menuCustomizationDetails(
+  customization: MenuCustomization,
+  recipe: Recipe,
+  options?: { source?: Recipe; entrySelection?: Record<string, string[]> },
+): string {
   const parts: string[] = [];
+  if (options?.source) {
+    const variation = menuCustomizationVariationDetails(customization, options.source, options.entrySelection);
+    if (variation) parts.push(variation);
+  }
   const omitIds = customization.omitIngredientIds ?? [];
   if (omitIds.length > 0) {
     const names = omitIds
@@ -108,11 +253,80 @@ export function menuCustomizationDetails(customization: MenuCustomization, recip
   return parts.join(' · ');
 }
 
-export function menuCustomizationLabel(customization: MenuCustomization, recipe: Recipe): string {
-  const person = customization.person.trim() || 'Gast';
-  const details = menuCustomizationDetails(customization, recipe);
-  if (!customization.person.trim() && !details) return '';
+export function hasMenuCustomizationContent(customization: MenuCustomization): boolean {
+  return Boolean(
+    customization.compilerSelection ||
+      (customization.omitIngredientIds && customization.omitIngredientIds.length > 0) ||
+      customization.extras?.trim() ||
+      customization.note?.trim(),
+  );
+}
+
+export function menuCustomizationLabel(
+  customization: MenuCustomization,
+  recipe: Recipe,
+  guests?: MenuGuest[],
+  options?: { source?: Recipe; entrySelection?: Record<string, string[]> },
+): string {
+  const person = menuGuestName(guests, customization);
+  const details = menuCustomizationDetails(customization, recipe, options);
+  if (!hasMenuCustomizationContent(customization) && !details) return '';
   return details ? `${person}: ${details}` : `${person}`;
+}
+
+export function menuGuestWarnings(
+  guest: MenuGuest,
+  recipe: Recipe,
+  omittedIds: string[] = [],
+  allergens: AllergenItem[] = [],
+): string[] {
+  const omitted = new Set(omittedIds);
+  const ingredients = (recipe.ingredients ?? []).filter((ingredient) => !omitted.has(ingredient.id));
+  const dish: Pick<Recipe, 'ingredients'> = { ingredients };
+  const warnings: string[] = [];
+  const guestAllergens = orderAllergenIds(guest.allergenIds ?? [], allergens).filter((id) =>
+    recipeAllergenIds(dish).includes(id),
+  );
+  for (const allergenId of guestAllergens) {
+    const name = allergens.find((item) => item.id === allergenId)?.name ?? allergenId;
+    warnings.push(`Achtung: enthält ${name}`);
+  }
+  const flags = recipeDietFlags(dish);
+  for (const flag of DIET_FLAG_ORDER) {
+    if (!(guest.dietFlags ?? []).includes(flag)) continue;
+    if (!flags[flag]) warnings.push(`Achtung: nicht ${dietFlagLabels[flag].toLowerCase()}`);
+  }
+  return warnings;
+}
+
+export interface MenuGuestEntryCheck {
+  guest: MenuGuest;
+  warnings: string[];
+}
+
+export function menuGuestEntryChecks(
+  guests: MenuGuest[],
+  entry: MenuEntry,
+  source: Recipe,
+  recipesById: Map<string, Recipe>,
+  allergens: AllergenItem[] = [],
+): MenuGuestEntryCheck[] {
+  if (guests.length === 0) return [];
+  return guests
+    .map((guest) => {
+      const customization = entry.customizations?.find((item) => item.guestId === guest.id);
+      const recipe = customization
+        ? resolveMenuCustomizationRecipe(source, recipesById, entry, customization)
+        : resolveMenuRecipe(source, recipesById, entry);
+      const warnings = menuGuestWarnings(
+        guest,
+        recipe,
+        customization?.omitIngredientIds ?? [],
+        allergens,
+      );
+      return { guest, warnings };
+    })
+    .filter((check) => check.warnings.length > 0);
 }
 
 export function clampMenuAssistantCount(value: number): number {
@@ -153,12 +367,14 @@ export function resolveMenuRecipe(
 }
 
 export function menuScenarioFromMenu(menu: Menu): MenuScenario {
+  const normalized = normalizeMenuGuests(menu);
   return {
-    menuId: menu.id,
-    menuName: menu.name,
-    serveAt: menu.serveAt,
-    assistantCount: clampMenuAssistantCount(menu.assistantCount),
-    courses: menu.courses.map((course) => ({
+    menuId: normalized.id,
+    menuName: normalized.name,
+    serveAt: normalized.serveAt,
+    guests: cloneMenuGuests(normalized.guests) ?? [],
+    assistantCount: clampMenuAssistantCount(normalized.assistantCount),
+    courses: normalized.courses.map((course) => ({
       id: course.id,
       title: course.title,
       entries: course.entries.map((entry) => ({
@@ -171,16 +387,17 @@ export function menuScenarioFromMenu(menu: Menu): MenuScenario {
         photoCount: entry.photos?.length ? entry.photos.length : undefined,
       })),
     })),
-    taskComments: { ...(menu.taskComments ?? {}) },
-    roleComments: { ...(menu.roleComments ?? {}) },
+    taskComments: { ...(normalized.taskComments ?? {}) },
+    roleComments: { ...(normalized.roleComments ?? {}) },
   };
 }
 
 export function menuFromScenario(scenario: MenuScenario): Menu {
-  return {
+  return normalizeMenuGuests({
     id: scenario.menuId ?? 'qr-menu',
     name: scenario.menuName,
     serveAt: scenario.serveAt,
+    guests: cloneMenuGuests(scenario.guests) ?? [],
     assistantCount: clampMenuAssistantCount(scenario.assistantCount),
     taskAssignments: {},
     taskComments: { ...(scenario.taskComments ?? {}) },
@@ -198,7 +415,7 @@ export function menuFromScenario(scenario: MenuScenario): Menu {
         photoCount: entry.photoCount && entry.photoCount > 0 ? entry.photoCount : undefined,
       })),
     })),
-  };
+  });
 }
 
 export function menuOffsetLabel(minutes: number): string {
@@ -238,6 +455,7 @@ export interface BuildMenuPlanInput {
   recipesById: Map<string, Recipe>;
   catalog?: EquipmentItem[];
   processings?: ProcessingItem[];
+  allergens?: AllergenItem[];
 }
 
 interface EntryTaskBundle {
@@ -277,6 +495,8 @@ function buildEntryBundle(
   recipesById: Map<string, Recipe>,
   catalog: EquipmentItem[],
   processings: ProcessingItem[],
+  guests: MenuGuest[],
+  allergens: AllergenItem[],
 ): EntryTaskBundle {
   const resolved = resolveMenuRecipe(source, recipesById, entry);
   const selectedEquipment = getSelectedEquipment(resolved, undefined, catalog);
@@ -340,6 +560,18 @@ function buildEntryBundle(
     };
   });
   const ready = !hasCompiler(source) || isCompilerSelectionReady(source, resolveCompilerSelection(source, entry.compilerSelection));
+  const guestRecipes: Record<string, Recipe> = {};
+  for (const customization of entry.customizations ?? []) {
+    if (!customization.guestId) continue;
+    guestRecipes[customization.guestId] = resolveMenuCustomizationRecipe(source, recipesById, entry, customization);
+  }
+  const guestWarnings: Record<string, string[]> = {};
+  for (const guest of guests) {
+    const customization = entry.customizations?.find((item) => item.guestId === guest.id);
+    const dish = customization ? guestRecipes[guest.id] ?? resolved : resolved;
+    const warnings = menuGuestWarnings(guest, dish, customization?.omitIngredientIds ?? [], allergens);
+    if (warnings.length > 0) guestWarnings[guest.id] = warnings;
+  }
   return {
     entry: {
       id: entry.id,
@@ -353,6 +585,9 @@ function buildEntryBundle(
       photoCount: entry.photos?.length ?? entry.photoCount ?? 0,
       recipe: resolved,
       ready,
+      sourceRecipe: source,
+      ...(Object.keys(guestRecipes).length > 0 ? { guestRecipes } : {}),
+      ...(Object.keys(guestWarnings).length > 0 ? { guestWarnings } : {}),
     },
     tasks,
     finalStepKey,
@@ -834,13 +1069,16 @@ function computeStartBeforeServe(
 }
 
 export function buildMenuPlan(input: BuildMenuPlanInput): MenuPlan {
-  const { menu, recipesById, catalog = [], processings = [] } = input;
+  const { recipesById, catalog = [], processings = [], allergens = [] } = input;
+  const normalizedMenu = normalizeMenuGuests(input.menu);
+  const menu = normalizedMenu;
+  const guests = normalizedMenu.guests ?? [];
   const bundles: EntryTaskBundle[] = [];
   for (const course of menu.courses) {
     for (const entry of course.entries) {
       const source = recipesById.get(entry.recipeId);
       if (!source) continue;
-      bundles.push(buildEntryBundle(course, entry, source, recipesById, catalog, processings));
+      bundles.push(buildEntryBundle(course, entry, source, recipesById, catalog, processings, guests, allergens));
     }
   }
   const entries = bundles.map((bundle) => bundle.entry);
@@ -871,6 +1109,7 @@ export function buildMenuPlan(input: BuildMenuPlanInput): MenuPlan {
     menuId: menu.id,
     menuName: menu.name,
     serveAt: menu.serveAt,
+    guests: cloneMenuGuests(guests) ?? [],
     assistantCount: clampMenuAssistantCount(menu.assistantCount),
     entries,
     roles,

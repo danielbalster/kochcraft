@@ -40,6 +40,11 @@ async function duplicateMenu(source: Menu): Promise<Menu> {
         customizations: entry.customizations
           ? entry.customizations.map((customization) => ({
               ...customization,
+              compilerSelection: customization.compilerSelection
+                ? Object.fromEntries(
+                    Object.entries(customization.compilerSelection).map(([slotId, ids]) => [slotId, [...ids]]),
+                  )
+                : undefined,
               omitIngredientIds: customization.omitIngredientIds
                 ? [...customization.omitIngredientIds]
                 : undefined,
@@ -55,6 +60,13 @@ async function duplicateMenu(source: Menu): Promise<Menu> {
     ...source,
     id,
     name: `${source.name} (Kopie)`,
+    guests: source.guests
+      ? source.guests.map((guest) => ({
+          ...guest,
+          dietFlags: guest.dietFlags ? [...guest.dietFlags] : undefined,
+          allergenIds: guest.allergenIds ? [...guest.allergenIds] : undefined,
+        }))
+      : undefined,
     courses,
     taskAssignments: {},
     taskComments: source.taskComments ? { ...source.taskComments } : undefined,

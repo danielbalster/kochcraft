@@ -605,10 +605,21 @@ export function MenuRoleView({
             const hasRemotePhotos = entry.photoCount > 0;
             const served = servedEntryIds.includes(entry.id);
             const labels = entry.customizations
-              .map((customization) => ({
-                id: customization.id,
-                label: menuCustomizationLabel(customization, entry.recipe),
-              }))
+              .map((customization) => {
+                const recipe = customization.guestId
+                  ? entry.guestRecipes?.[customization.guestId] ?? entry.recipe
+                  : entry.recipe;
+                const label = menuCustomizationLabel(customization, recipe, plan.guests, {
+                  source: entry.sourceRecipe,
+                  entrySelection: entry.compilerSelection,
+                });
+                const warnings = customization.guestId ? entry.guestWarnings?.[customization.guestId] ?? [] : [];
+                return {
+                  id: customization.id,
+                  label,
+                  warnings,
+                };
+              })
               .filter((item) => item.label.length > 0);
             return (
               <article
@@ -643,6 +654,7 @@ export function MenuRoleView({
                     {labels.map((item) => (
                       <span className="pill pill-soft menu-dish-label" key={item.id}>
                         Teller-Label: {item.label}
+                        {item.warnings.length > 0 ? ` · ${item.warnings.join(' · ')}` : ''}
                       </span>
                     ))}
                   </div>
@@ -705,14 +717,28 @@ export function MenuRoleView({
               <strong>Angepasste Teller für dieses Rezept:</strong>
               <ul className="menu-dish-label-list">
                 {group.entry.customizations
-                  .map((customization) => ({
-                    id: customization.id,
-                    label: menuCustomizationLabel(customization, group.entry.recipe),
-                  }))
+                  .map((customization) => {
+                    const recipe = customization.guestId
+                      ? group.entry.guestRecipes?.[customization.guestId] ?? group.entry.recipe
+                      : group.entry.recipe;
+                    return {
+                      id: customization.id,
+                      label: menuCustomizationLabel(customization, recipe, plan.guests, {
+                        source: group.entry.sourceRecipe,
+                        entrySelection: group.entry.compilerSelection,
+                      }),
+                      warnings: customization.guestId
+                        ? group.entry.guestWarnings?.[customization.guestId] ?? []
+                        : [],
+                    };
+                  })
                   .filter((item) => item.label.length > 0)
                   .map((item) => (
                     <li key={item.id}>
-                      <span className="pill pill-soft menu-dish-label">Teller-Label: {item.label}</span>
+                      <span className="pill pill-soft menu-dish-label">
+                        Teller-Label: {item.label}
+                        {item.warnings.length > 0 ? ` · ${item.warnings.join(' · ')}` : ''}
+                      </span>
                     </li>
                   ))}
               </ul>

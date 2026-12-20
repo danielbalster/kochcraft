@@ -3,6 +3,15 @@
 Status: implemented
 Approval: pending user approval
 
+## Menu-Wide Guests, Personal Variations and Preferences Extension
+
+- Menus store a menu-wide guest list in a `Gäste & Essgewohnheiten` section at the top of the editor, with name, dietary flags (`vegan`, `vegetarian`, `halal`, `kosher`) and allergen tags from the editor database; guests can be added, renamed and removed with confirmation when used, and per-guest conflict summaries list conflicting menu dishes.
+- Customizations reference a guest from the list; `Anpassungen pro Person` is the first section in entry settings, above the standard compiler variation, base recipes and reference photos.
+- Each customization can carry its own compiler slot selection (personal variation) while the entry-level selection remains the standard variation for the plan; omission lists, labels and conflict checks use the guest's resolved recipe.
+- Guest preference conflicts (allergens and dietary flags) are computed against each guest's resolved dish minus omitted ingredients and shown on customization cards, entry cards, the guest section, the plate-label overview, role cards and the shared role view.
+- QR payload version 4 carries guests, guest references and personal compiler selections; versions 2 and 3 decode by migrating free-text person names into guests. Menus with legacy person names normalize to guests on load, and duplication clones guests and personal selections.
+- The base Menu feature below is implemented and pending user approval.
+
 ## Current State
 
 - Menus are managed at `/menue` with multiple named menus stored in the IndexedDB `menus` store; create, rename, duplicate, delete and summary cards with course/recipe counts, serving time and derived start-before-serving.
@@ -25,6 +34,6 @@ Approval: pending user approval
 
 ## Next Steps
 
-- Review the implementation and approve the feature.
+- Review the menu-wide guest list, personal compiler variations, preference conflict warnings, section reordering and QR payload version 4 and approve the feature.
 - Test menu planning, QR scanning and role sessions on real Android and iOS phones.
 - Refine equipment capacity assumptions and holding-wait presentation based on user feedback.

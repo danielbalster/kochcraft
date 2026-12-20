@@ -449,9 +449,18 @@ export interface AssistantSession {
   backgroundTimers: RunningTimer[];
 }
 
+export interface MenuGuest {
+  id: string;
+  name: string;
+  dietFlags?: DietFlagKey[];
+  allergenIds?: string[];
+}
+
 export interface MenuCustomization {
   id: string;
-  person: string;
+  guestId?: string;
+  person?: string;
+  compilerSelection?: Record<string, string[]>;
   omitIngredientIds?: string[];
   extras?: string;
   note?: string;
@@ -492,6 +501,7 @@ export interface Menu {
   id: string;
   name: string;
   serveAt?: string;
+  guests?: MenuGuest[];
   courses: MenuCourse[];
   assistantCount: number;
   taskAssignments: Record<string, string>;
@@ -572,6 +582,9 @@ export interface MenuPlanEntry {
   photoCount: number;
   recipe: Recipe;
   ready: boolean;
+  sourceRecipe?: Recipe;
+  guestRecipes?: Record<string, Recipe>;
+  guestWarnings?: Record<string, string[]>;
 }
 
 export interface MenuPlan {
@@ -579,6 +592,7 @@ export interface MenuPlan {
   menuId: string;
   menuName: string;
   serveAt?: string;
+  guests: MenuGuest[];
   assistantCount: number;
   entries: MenuPlanEntry[];
   roles: MenuRole[];
@@ -608,6 +622,7 @@ export interface MenuScenario {
   menuId?: string;
   menuName: string;
   serveAt?: string;
+  guests?: MenuGuest[];
   assistantCount: number;
   courses: MenuScenarioCourse[];
   taskComments?: Record<string, string>;

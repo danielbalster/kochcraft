@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
 import { deleteMenu, listMenus, putMenu as storeMenu } from './db';
+import { normalizeMenuGuests } from './menus';
 import type { Menu } from './types';
 
 function sortMenus(menus: Menu[]): Menu[] {
@@ -13,7 +14,7 @@ export function useMenus() {
     let active = true;
     listMenus()
       .then((loaded) => {
-        if (active) setMenus(sortMenus(loaded));
+        if (active) setMenus(sortMenus(loaded.map(normalizeMenuGuests)));
       })
       .catch(() => {
         if (active) setMenus([]);

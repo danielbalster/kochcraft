@@ -110,13 +110,33 @@ Acceptance criteria:
 - QR payloads carry the custom names so participant devices show the same names.
 - Removing assistants drops their custom names; clearing a name falls back to the derived role name.
 
-## US-12: Customize a recipe per person and label the dish
+## US-12: Manage guests with food preferences
 
-As a host, I want to customize a menu recipe for an individual guest – leaving out ingredients, adding special ingredients and noting requests – so that the right plate is clearly labelled and served.
+As a host, I want to maintain the guests of a menu once with their dietary preferences and allergens, so that I do not repeat the same information on every recipe.
 
 Acceptance criteria:
-- Every menu recipe entry has per-person customizations with person name, ingredients to leave out from the resolved recipe, free-text special ingredients and a note.
-- A customization such as `Anna: ohne Zwiebeln · mit Thunfisch` appears as a dish label on the entry card, in timeline tooltips and task list rows, on role cards and in the shared role view for that recipe.
-- A dedicated plate-label overview lists all customizations by course, recipe, person and details; `Teller-Labels drucken` prints only the labels.
-- Customizations are saved with the menu, cloned on duplication and carried through the QR payload so participant devices show the same labels.
-- Customizing one guest does not change the recipe, tasks or timing for the rest of the menu.
+- The top section `Gäste & Essgewohnheiten` of the menu editor lets me add, rename and remove guests.
+- Each guest can be tagged with `vegan`, `vegetarian`, `halal`, `kosher` and any allergens from the allergen database.
+- Removing a guest removes their customizations across entries after confirmation when they are customized somewhere.
+- Guests, preferences and customizations are saved with the menu, cloned on duplication and carried through the QR payload; legacy person names become guests on load.
+
+## US-13: Customize a recipe per guest and label the dish
+
+As a host, I want to customize a menu recipe for an individual guest – choosing their own compiler variation, leaving out ingredients, adding special ingredients and noting requests – so that the right plate is clearly labelled and served.
+
+Acceptance criteria:
+- `Anpassungen pro Person` is the first section in the entry settings, above the standard `Food Compiler` variation, `Basisrezepte` and reference photos.
+- Each customization selects a guest from the menu guest list and offers the same compiler slot choices as a personal variation for compiler recipes; without an own variation the guest uses the entry's standard selection.
+- A customization such as `Anna: Fusilli · Tomatensauce · ohne Zwiebeln · mit Thunfisch` appears as a dish label on the entry card, in timeline tooltips and task list rows, on role cards and in the shared role view for that recipe.
+- A dedicated plate-label overview lists all customizations by course, recipe, guest, variation, details and warnings; `Teller-Labels drucken` prints only the labels.
+- Customizing one guest does not change the recipe, tasks, timing or equipment of the plan for the rest of the menu.
+
+## US-14: Warn about food preference conflicts
+
+As a host, I want the menu to flag dishes that conflict with a guest's allergens or dietary preferences, so that I can adapt the dish for that guest before serving.
+
+Acceptance criteria:
+- Every guest with preferences is checked against every menu entry, using the guest's personalized dish when customized (personal variation and omitted ingredients applied) and the entry recipe otherwise.
+- Conflicting allergens and unmet dietary preferences produce German warnings such as `Achtung: enthält Gluten` or `Achtung: nicht vegetarisch`.
+- Warnings appear on the customization card, the entry card for affected guests, the guest section's conflict summary, the plate-label overview, role cards and the shared role view.
+- Warnings are informational and never block saving, scheduling or serving.

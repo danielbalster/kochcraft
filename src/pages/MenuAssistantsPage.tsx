@@ -22,6 +22,7 @@ import { formatMinutes, getIngredient } from '../lib/recipes';
 import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
 import { useMenus } from '../lib/useMenus';
 import { useProcessings } from '../lib/useProcessings';
+import { useEditorDatabase } from '../lib/useEditorDatabase';
 
 interface QrEntry {
   roleId: string;
@@ -38,6 +39,8 @@ export function MenuAssistantsPage() {
   const { recipes, loading: recipesLoading } = useRecipes();
   const catalogData = useEquipmentCatalog();
   const processings = useProcessings();
+  const editorDb = useEditorDatabase();
+  const allergens = useMemo(() => editorDb.database?.allergens ?? [], [editorDb.database]);
   const refs = useCatalogRefs();
   const [fullscreenRole, setFullscreenRole] = useState<string | null>(null);
 
@@ -54,8 +57,9 @@ export function MenuAssistantsPage() {
       recipesById,
       catalog: catalogData?.equipment ?? [],
       processings,
+      allergens,
     });
-  }, [menu, recipes, recipesById, catalogData, processings]);
+  }, [menu, recipes, recipesById, catalogData, processings, allergens]);
 
   const qrEntries = useMemo<QrEntry[]>(() => {
     if (!plan) return [];
@@ -228,10 +232,18 @@ export function MenuAssistantsPage() {
               .filter((planEntry) => entryIds.has(planEntry.id))
               .flatMap((planEntry) =>
                 planEntry.customizations
-                  .map((customization) => ({
-                    key: `${planEntry.id}:${customization.id}`,
-                    label: menuCustomizationLabel(customization, planEntry.recipe),
-                  }))
+                  .map((customization) => {
+                    const recipe = customization.guestId
+                      ? planEntry.guestRecipes?.[customization.guestId] ?? planEntry.recipe
+                      : planEntry.recipe;
+                    return {
+                      key: `${planEntry.id}:${customization.id}`,
+                      label: menuCustomizationLabel(customization, recipe, plan.guests, {
+                        source: planEntry.sourceRecipe,
+                        entrySelection: planEntry.compilerSelection,
+                      }),
+                    };
+                  })
                   .filter((item) => item.label.length > 0),
               );
             return (

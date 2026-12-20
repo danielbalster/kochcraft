@@ -16,6 +16,7 @@ import {
 import { payloadHash } from '../lib/assistantPayload';
 import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
 import { useProcessings } from '../lib/useProcessings';
+import { useEditorDatabase } from '../lib/useEditorDatabase';
 
 function JoinScreen({ onOpen }: { onOpen: (code: string) => void }) {
   const [manualInput, setManualInput] = useState('');
@@ -121,6 +122,8 @@ function JoinScreen({ onOpen }: { onOpen: (code: string) => void }) {
 function MenuRoleLoader({ code }: { code: string }) {
   const catalogData = useEquipmentCatalog();
   const processings = useProcessings();
+  const editorDb = useEditorDatabase();
+  const allergens = useMemo(() => editorDb.database?.allergens ?? [], [editorDb.database]);
   const { recipes, loading: recipesLoading } = useRecipes();
   const decoded = useMemo(() => decodeMenuPayload(code), [code]);
   const payload = decoded.ok ? decoded.payload : null;
@@ -152,9 +155,10 @@ function MenuRoleLoader({ code }: { code: string }) {
       recipesById,
       catalog: catalogData.equipment,
       processings,
+      allergens,
     });
     return applyMenuRolePlan(base, payload.roles);
-  }, [payload, recipes, catalogData, missingRecipes, recipesById, processings]);
+  }, [payload, recipes, catalogData, missingRecipes, recipesById, processings, allergens]);
 
   if (!decoded.ok) {
     return (
