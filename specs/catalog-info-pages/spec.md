@@ -53,6 +53,7 @@ Out of scope: editing catalog entries outside the Recipe Editor, recipe lists on
 - Ingredient and equipment info pages show the entry image beside the information card.
 - Catalog search result cards and the ingredient check-in and equipment selection rows show a thumbnail when an image is available.
 - Every structured reference to an ingredient or tool in recipe flow screens, preparation and cooking steps, menus, assistants, catalog relations, replacement labels, alternatives and editor database lists shows a compact inline reference icon next to the name; icons are smaller in pills and tags so rows do not grow.
+- Hovering an inline reference icon shows a larger floating image preview with the entry name as a tooltip, clamped to the viewport and positioned above or below the icon as space allows.
 - The seed version increments so existing browser databases receive the new prompts and image references.
 
 ### Seed content

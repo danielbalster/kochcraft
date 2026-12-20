@@ -446,7 +446,7 @@ export function CookingPage() {
           <h1 id="cooking-step-title">{currentStep.title}</h1>
           {variantName ? (
             <span className="pill pill-soft">
-              <RefIcon image={variantImage} />
+              <RefIcon image={variantImage} label={variantName} />
               Variante: {variantName}
             </span>
           ) : null}
@@ -494,7 +494,7 @@ export function CookingPage() {
               {stepIngredients.map((ingredient) => (
                 <li key={ingredient.id}>
                   <span className="step-ingredient-name">
-                    <RefIcon image={ingredient.image} />
+                    <RefIcon image={ingredient.image} label={ingredient.name} />
                     {ingredient.name}
                   </span>
                   <span className="step-ingredient-amount">{ingredient.amount}</span>

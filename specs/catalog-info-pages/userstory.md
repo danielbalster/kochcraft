@@ -39,4 +39,5 @@ Acceptance criteria:
 - Ingredient and tool info pages show the reference image.
 - Catalog search result cards and ingredient and equipment rows show thumbnails.
 - Ingredients and tools referenced in recipe flow, preparation, cooking, time plan, assistants, menus, relations, replacement labels and alternatives show a compact inline icon next to the name without making rows taller.
+- Hovering an inline icon shows a larger image preview tooltip with the entry name without shifting the layout.
 - Missing images can be generated with `npm run catalog-images` through the local ComfyUI instance.

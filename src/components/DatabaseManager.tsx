@@ -308,7 +308,10 @@ export function DatabaseManager({
                     >
                       <strong className="database-item-name">
                         {collection === 'ingredients' || collection === 'equipment' ? (
-                          <RefIcon image={(item as StoredIngredient | StoredEquipmentItem).image} />
+                          <RefIcon
+                            image={(item as StoredIngredient | StoredEquipmentItem).image}
+                            label={displayName(item)}
+                          />
                         ) : null}
                         {displayName(item) || 'Ohne Namen'}
                       </strong>

@@ -51,7 +51,7 @@ function RelationLinks({
         {items.map((item) => (
           <li key={item.id}>
             <Link to={catalogInfoPath(kind, item.id)} className="info-relation-link">
-              <RefIcon image={imageFor(item.id)} />
+              <RefIcon image={imageFor(item.id)} label={item.name} />
               <span>{item.name}</span>
               {item.category ? <span className="fine-print">{item.category}</span> : null}
             </Link>

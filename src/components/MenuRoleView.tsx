@@ -812,7 +812,7 @@ export function MenuRoleView({
                       {ingredients.map((ingredient) => (
                         <li key={ingredient.id}>
                           <span className="step-ingredient-name">
-                            <RefIcon image={ingredient.image} />
+                            <RefIcon image={ingredient.image} label={ingredient.name} />
                             {ingredient.name}
                           </span>
                           <span className="step-ingredient-amount">{ingredient.amount}</span>

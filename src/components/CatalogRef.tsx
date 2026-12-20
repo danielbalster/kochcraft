@@ -1,4 +1,13 @@
-import { createContext, useContext, useMemo, type ReactNode } from 'react';
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+  type ReactNode,
+} from 'react';
+import { createPortal } from 'react-dom';
 import { assetUrl, normalizeText } from '../lib/recipes';
 import { useEditorDatabase } from '../lib/useEditorDatabase';
 import type { Ingredient } from '../lib/types';
@@ -63,9 +72,73 @@ export function useCatalogRefs(): CatalogRefLookup {
   return useContext(CatalogRefContext);
 }
 
-export function RefIcon({ image }: { image?: string }) {
+interface TooltipPosition {
+  left: number;
+  top: number;
+  placement: 'top' | 'bottom';
+}
+
+const TOOLTIP_WIDTH = 210;
+const TOOLTIP_OFFSET = 8;
+const TOOLTIP_EDGE = 10;
+const TOOLTIP_TOP_THRESHOLD = 190;
+
+export function RefIcon({ image, label }: { image?: string; label?: string }) {
+  const iconRef = useRef<HTMLSpanElement>(null);
+  const [position, setPosition] = useState<TooltipPosition | null>(null);
+
+  useEffect(() => {
+    if (!position) return;
+    const hide = () => setPosition(null);
+    window.addEventListener('scroll', hide, true);
+    window.addEventListener('resize', hide);
+    return () => {
+      window.removeEventListener('scroll', hide, true);
+      window.removeEventListener('resize', hide);
+    };
+  }, [position]);
+
   if (!image) return null;
-  return <img className="ref-icon" src={assetUrl(image)} alt="" loading="lazy" aria-hidden="true" />;
+
+  const show = () => {
+    const rect = iconRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const half = TOOLTIP_WIDTH / 2;
+    const minLeft = half + TOOLTIP_EDGE;
+    const maxLeft = Math.max(minLeft, window.innerWidth - half - TOOLTIP_EDGE);
+    const left = Math.min(Math.max(rect.left + rect.width / 2, minLeft), maxLeft);
+    const placement = rect.top < TOOLTIP_TOP_THRESHOLD ? 'bottom' : 'top';
+    const top = placement === 'bottom' ? rect.bottom + TOOLTIP_OFFSET : rect.top - TOOLTIP_OFFSET;
+    setPosition({ left, top, placement });
+  };
+
+  const hide = () => setPosition(null);
+
+  return (
+    <>
+      <span
+        ref={iconRef}
+        className="ref-icon-wrap"
+        onMouseEnter={show}
+        onMouseLeave={hide}
+      >
+        <img className="ref-icon" src={assetUrl(image)} alt="" loading="lazy" aria-hidden="true" />
+      </span>
+      {position
+        ? createPortal(
+            <span
+              className={`ref-tooltip-popover ref-tooltip-${position.placement}`}
+              style={{ left: `${position.left}px`, top: `${position.top}px` }}
+              aria-hidden="true"
+            >
+              <img src={assetUrl(image)} alt="" />
+              {label ? <span className="ref-tooltip-label">{label}</span> : null}
+            </span>,
+            document.body,
+          )
+        : null}
+    </>
+  );
 }
 
 export function IngredientRef({
@@ -79,7 +152,7 @@ export function IngredientRef({
   const image = refs.ingredientImage(ingredient);
   return (
     <span className={`ref-inline${className ? ` ${className}` : ''}`}>
-      <RefIcon image={image} />
+      <RefIcon image={image} label={ingredient.name} />
       {ingredient.name}
     </span>
   );
@@ -98,7 +171,7 @@ export function EquipmentRef({
   const image = refs.equipmentImage(id);
   return (
     <span className={`ref-inline${className ? ` ${className}` : ''}`}>
-      <RefIcon image={image} />
+      <RefIcon image={image} label={name} />
       {name}
     </span>
   );
@@ -115,7 +188,7 @@ export function IngredientTag({
   const image = refs.ingredientImage(ingredient);
   return (
     <span className={`${className}${image ? ' tag-ref' : ''}`}>
-      <RefIcon image={image} />
+      <RefIcon image={image} label={ingredient.name} />
       {ingredient.name}
     </span>
   );
@@ -134,7 +207,7 @@ export function EquipmentTag({
   const image = refs.equipmentImage(id);
   return (
     <span className={`${className}${image ? ' tag-ref' : ''}`}>
-      <RefIcon image={image} />
+      <RefIcon image={image} label={name} />
       {name}
     </span>
   );

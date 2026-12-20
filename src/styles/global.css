@@ -377,8 +377,16 @@ ol {
   color: var(--text-muted);
 }
 
+.ref-icon-wrap {
+  position: relative;
+  display: inline-flex;
+  flex: 0 0 auto;
+  line-height: 0;
+  vertical-align: -2px;
+}
+
 .ref-icon {
-  display: inline-block;
+  display: block;
   width: 18px;
   height: 14px;
   flex: 0 0 auto;
@@ -386,7 +394,44 @@ ol {
   border-radius: 4px;
   background: var(--surface-2);
   object-fit: cover;
-  vertical-align: -2px;
+}
+
+.ref-tooltip-popover {
+  position: fixed;
+  z-index: 5000;
+  display: flex;
+  flex-direction: column;
+  width: 210px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+  pointer-events: none;
+  transform: translate(-50%, -100%);
+}
+
+.ref-tooltip-bottom {
+  transform: translate(-50%, 0);
+}
+
+.ref-tooltip-popover img {
+  display: block;
+  width: 200px;
+  height: 150px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  object-fit: cover;
+}
+
+.ref-tooltip-label {
+  display: block;
+  padding: 5px 4px 2px;
+  color: var(--text);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
 }
 
 .ref-inline {
@@ -411,12 +456,6 @@ ol {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-}
-
-.step-ingredient-name .ref-icon,
-.subrecipe-name .ref-icon,
-.database-item-name .ref-icon {
-  vertical-align: middle;
 }
 
 .step-ingredient-name,

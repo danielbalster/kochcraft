@@ -29,6 +29,7 @@
 - [x] Display catalog images on info pages, search result cards, ingredient check-in rows and equipment selection rows.
 - [x] Generate all ingredient and equipment WebP images with local ComfyUI.
 - [x] Add compact inline reference icons for ingredient and tool references across recipe flow, cooking, preparation, menu, assistants, catalog relations and editor database lists.
+- [x] Add a larger hover tooltip preview with name label for inline reference icons.
 - [x] Add tests for prompt presence and existing image files, bump the seed version and update docs.
 
 ## Verification and Documentation

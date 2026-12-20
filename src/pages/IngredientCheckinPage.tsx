@@ -222,7 +222,7 @@ export function IngredientCheckinPage() {
                         aria-pressed={activeAlternative === alternative}
                         onClick={() => chooseAlternative(ingredient, alternative)}
                       >
-                        <RefIcon image={alternativeImage} />
+                        <RefIcon image={alternativeImage} label={alternative} />
                         {alternative}
                       </button>
                     );

@@ -20,6 +20,7 @@
   - Loading, not-found and ready states.
 - `src/components/CatalogInfoCard.tsx` renders a search result link with a type pill (`Zutat` or `Gerät`), thumbnail, category and preview text.
 - `src/components/CatalogRef.tsx` provides a `CatalogRefProvider` around the routes that resolves ingredient and equipment images by id, `catalogId` or normalized name from the editor database. Shared `RefIcon`, `IngredientRef`, `EquipmentRef`, `IngredientTag` and `EquipmentTag` components render compact inline icons (18x14, 16x12 inside pills) next to referenced names in recipe flow, preparation, cooking, time plan, assistants, menu and catalog relation views.
+- `RefIcon` renders a portaled floating tooltip on hover with a 200x150 image and optional label, positioned from the icon rect, clamped to the viewport edges, flipped below when near the top and dismissed on scroll or resize.
 - `src/components/Icons.tsx` gains an info icon for per-item buttons.
 
 ## Screens and Interactions

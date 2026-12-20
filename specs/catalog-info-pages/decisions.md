@@ -49,3 +49,10 @@ Status: Accepted
 Decision: A shared `CatalogRefProvider` resolves catalog images from the browser-hosted editor database by id or normalized name. Structured references to ingredients and tools render small inline icons (18x14, 16x12 inside pills and task lists) next to their names instead of introducing larger cards or thumbnails.
 
 Consequences: Ingredients and tools stay visually recognizable across recipe steps, preparation, cooking, time plan, assistants, menus, relations and editor lists while preserving compact row heights and existing bright and dark theme styling.
+
+## D-008: Hover tooltip shows a larger image preview
+Status: Accepted
+
+Decision: Inline reference icons render a portaled floating tooltip on hover with a larger 200x150 image and the entry name. The tooltip is positioned in fixed coordinates from the icon rect, clamped horizontally to the viewport, flipped below near the top edge and dismissed on scroll, resize or mouse leave.
+
+Consequences: Tiny icons remain compact in the layout while desktop users can inspect a larger image and the entry name on demand without opening an info page.
