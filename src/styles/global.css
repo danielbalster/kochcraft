@@ -377,6 +377,60 @@ ol {
   color: var(--text-muted);
 }
 
+.ref-icon {
+  display: inline-block;
+  width: 18px;
+  height: 14px;
+  flex: 0 0 auto;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--surface-2);
+  object-fit: cover;
+  vertical-align: -2px;
+}
+
+.ref-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+}
+
+.tag-ref {
+  gap: 5px;
+  padding: 3px 10px 3px 6px;
+}
+
+.pill .ref-icon {
+  width: 16px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.chip-button-ref {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.step-ingredient-name .ref-icon,
+.subrecipe-name .ref-icon,
+.database-item-name .ref-icon {
+  vertical-align: middle;
+}
+
+.step-ingredient-name,
+.subrecipe-name,
+.database-item-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.subrecipe-name {
+  font-weight: 600;
+}
+
 .pill {
   display: inline-flex;
   align-items: center;
@@ -3499,6 +3553,19 @@ ol {
   border-left: 2px solid var(--border);
 }
 
+.assistant-role-task-title {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.assistant-role-task-title .ref-icon {
+  width: 16px;
+  height: 12px;
+  border-radius: 3px;
+}
+
 .assistant-qr-frame {
   display: grid;
   place-items: center;
@@ -4491,7 +4558,7 @@ ol {
 
 .info-relation-link {
   display: inline-flex;
-  align-items: baseline;
+  align-items: center;
   gap: 8px;
   padding: 7px 11px;
   border: 1px solid var(--border);
@@ -4509,6 +4576,11 @@ ol {
 .info-relation-link:hover {
   border-color: var(--primary);
   background: color-mix(in srgb, var(--primary) 10%, var(--surface));
+}
+
+.info-relation-link .ref-icon {
+  width: 20px;
+  height: 15px;
 }
 
 .related-recipes {

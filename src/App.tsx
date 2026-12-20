@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { AppShell } from './components/AppShell';
+import { CatalogRefProvider } from './components/CatalogRef';
 import { AssistantJoinPage } from './pages/AssistantJoinPage';
 import { AssistantsPage } from './pages/AssistantsPage';
 import { EquipmentInfoPage, IngredientInfoPage } from './pages/CatalogInfoPage';
@@ -33,28 +34,30 @@ export default function App() {
     <HashRouter>
       <ScrollToTop />
       <AppShell>
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/installieren" element={<InstallPage />} />
-          <Route path="/impressum" element={<ImprintPage />} />
-          <Route path="/datenschutz" element={<PrivacyPage />} />
-          <Route path="/editor" element={<EditorPage />} />
-          <Route path="/rezept/:id" element={<RecipePage />} />
-          <Route path="/rezept/:id/zutaten" element={<IngredientCheckinPage />} />
-          <Route path="/rezept/:id/zeit" element={<TimePlanPage />} />
-          <Route path="/rezept/:id/geraete" element={<EquipmentPage />} />
-          <Route path="/rezept/:id/vorbereitung" element={<PreparationPage />} />
-          <Route path="/rezept/:id/assistenz" element={<AssistantsPage />} />
-          <Route path="/rezept/:id/kochen" element={<CookingPage />} />
-          <Route path="/zutat/:id" element={<IngredientInfoPage />} />
-          <Route path="/geraet/:id" element={<EquipmentInfoPage />} />
-          <Route path="/assistenz" element={<AssistantJoinPage />} />
-          <Route path="/menue" element={<MenusPage />} />
-          <Route path="/menue/assistenz" element={<MenuJoinPage />} />
-          <Route path="/menue/:id" element={<MenuPage />} />
-          <Route path="/menue/:id/assistenz" element={<MenuAssistantsPage />} />
-          <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
+        <CatalogRefProvider>
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/installieren" element={<InstallPage />} />
+            <Route path="/impressum" element={<ImprintPage />} />
+            <Route path="/datenschutz" element={<PrivacyPage />} />
+            <Route path="/editor" element={<EditorPage />} />
+            <Route path="/rezept/:id" element={<RecipePage />} />
+            <Route path="/rezept/:id/zutaten" element={<IngredientCheckinPage />} />
+            <Route path="/rezept/:id/zeit" element={<TimePlanPage />} />
+            <Route path="/rezept/:id/geraete" element={<EquipmentPage />} />
+            <Route path="/rezept/:id/vorbereitung" element={<PreparationPage />} />
+            <Route path="/rezept/:id/assistenz" element={<AssistantsPage />} />
+            <Route path="/rezept/:id/kochen" element={<CookingPage />} />
+            <Route path="/zutat/:id" element={<IngredientInfoPage />} />
+            <Route path="/geraet/:id" element={<EquipmentInfoPage />} />
+            <Route path="/assistenz" element={<AssistantJoinPage />} />
+            <Route path="/menue" element={<MenusPage />} />
+            <Route path="/menue/assistenz" element={<MenuJoinPage />} />
+            <Route path="/menue/:id" element={<MenuPage />} />
+            <Route path="/menue/:id/assistenz" element={<MenuAssistantsPage />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </CatalogRefProvider>
       </AppShell>
     </HashRouter>
   );

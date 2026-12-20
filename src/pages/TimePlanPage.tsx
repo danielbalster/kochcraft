@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { AssistantPlanTimeline } from '../components/AssistantPlanTimeline';
 import { ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, UsersIcon } from '../components/Icons';
 import { FlowGraph } from '../components/FlowGraph';
@@ -20,6 +21,7 @@ import {
 } from '../lib/prepRequirements';
 import {
   formatMinutes,
+  getIngredient,
   getSelectedEquipment,
   resolveRecipePhases,
   resolveRecipeSteps,
@@ -34,6 +36,7 @@ export function TimePlanPage() {
   const { id } = useParams();
   const catalogData = useEquipmentCatalog();
   const processings = useProcessings();
+  const refs = useCatalogRefs();
   const { recipe, state, loaded, ready, missingSlots, update } = useFlowRecipe(id);
   const timelineCount = clampTimelineAssistantCount(
     state.assistantCount ?? MIN_TIMELINE_ASSISTANTS,
@@ -108,6 +111,14 @@ export function TimePlanPage() {
     const target = targetTitle ? ` vor „${targetTitle}“` : '';
     return `${task.title} (${formatMinutes(task.durationMinutes ?? 0)})${target}`;
   };
+  const leadTaskImages = (task: (typeof leadTasks)[number]) =>
+    [
+      ...(task.equipmentIds ?? []).map((equipmentId) => refs.equipmentImage(equipmentId)),
+      ...(task.ingredientIds ?? []).map((ingredientId) => {
+        const ingredient = getIngredient(recipe, ingredientId);
+        return ingredient ? refs.ingredientImage(ingredient) : undefined;
+      }),
+    ].filter((image): image is string => Boolean(image));
   const hasAssignments = Object.keys(state.assistantAssignments ?? {}).length > 0;
 
   const changeCount = (delta: number) => {
@@ -184,7 +195,15 @@ export function TimePlanPage() {
         <div className="info-box">
           <strong>{leadTimeMinutes > 0 ? 'Vorlauf:' : 'Rechtzeitig vorbereiten:'}</strong>{' '}
           {leadTasks.length > 0
-            ? leadTasks.map(leadTaskLabel).join(', ')
+            ? leadTasks.map((task, index) => (
+                <span key={task.id}>
+                  {index > 0 ? ', ' : ''}
+                  {leadTaskImages(task).map((image, imageIndex) => (
+                    <RefIcon key={imageIndex} image={image} />
+                  ))}
+                  {leadTaskLabel(task)}
+                </span>
+              ))
             : 'Vor dem Kochen vorbereiten und einplanen.'}
         </div>
       ) : null}

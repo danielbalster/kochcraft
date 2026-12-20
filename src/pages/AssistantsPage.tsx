@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { ChefIcon, ClockIcon, MinusIcon, PlusIcon, QrCodeIcon, UsersIcon } from '../components/Icons';
 import {
   MAX_ASSISTANTS,
@@ -17,7 +18,7 @@ import {
   encodeAssistantPayload,
 } from '../lib/assistantPayload';
 import { qrSvgDataUri } from '../lib/qr';
-import { formatMinutes, getSelectedEquipment } from '../lib/recipes';
+import { formatMinutes, getIngredient, getSelectedEquipment } from '../lib/recipes';
 import type { AssistantScenario } from '../lib/types';
 import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
@@ -36,6 +37,7 @@ export function AssistantsPage() {
   const { id } = useParams();
   const catalogData = useEquipmentCatalog();
   const processings = useProcessings();
+  const refs = useCatalogRefs();
   const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
   const [fullscreenRole, setFullscreenRole] = useState<string | null>(null);
 
@@ -230,12 +232,26 @@ export function AssistantsPage() {
                   <span>{tasks.length} Aufgaben</span>
                 </div>
                 <ul className="assistant-role-task-list">
-                  {tasks.slice(0, 5).map((task) => (
-                    <li key={task.id}>
-                      <span>{task.title}</span>
-                      <span className="fine-print">+{formatMinutes(task.startOffsetMinutes)}</span>
-                    </li>
-                  ))}
+                  {tasks.slice(0, 5).map((task) => {
+                    const taskImages = [
+                      ...task.equipmentIds.map((equipmentId) => refs.equipmentImage(equipmentId)),
+                      ...task.ingredientIds.map((ingredientId) => {
+                        const ingredient = getIngredient(recipe, ingredientId);
+                        return ingredient ? refs.ingredientImage(ingredient) : undefined;
+                      }),
+                    ].filter((image): image is string => Boolean(image));
+                    return (
+                      <li key={task.id}>
+                        <span className="assistant-role-task-title">
+                          {taskImages.slice(0, 3).map((image, index) => (
+                            <RefIcon key={index} image={image} />
+                          ))}
+                          {task.title}
+                        </span>
+                        <span className="fine-print">+{formatMinutes(task.startOffsetMinutes)}</span>
+                      </li>
+                    );
+                  })}
                   {tasks.length > 5 ? <li className="fine-print">und {tasks.length - 5} weitere ...</li> : null}
                   {tasks.length === 0 ? <li className="fine-print">Keine Aufgaben zugeordnet.</li> : null}
                 </ul>

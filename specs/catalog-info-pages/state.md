@@ -11,6 +11,7 @@ Approval: pending user approval
 - Equipment seed entries carry German descriptions and usage notes, and the seed version triggers the merge into existing browser databases.
 - Ingredient and equipment info pages render linked similar, replacement and replaced-by relations and equipment processing tags from the seeded catalog data.
 - Every ingredient and equipment entry has a representative cookbook-style image prompt and a 768x576 WebP reference image; info pages, search result cards, ingredient check-in rows and equipment selection rows display them. `npm run catalog-images` generates missing images through local ComfyUI Z-Image-Turbo int8, skips existing files and refreshes seed JSON references.
+- Ingredient and tool references throughout the recipe flow, preparation, cooking, time plan, assistants, menu, catalog relations, replacement labels, alternatives and editor database lists show compact inline reference icons without growing rows or cards.
 - The Recipe Editor database manager edits ingredient and equipment images through a shared reusable image picker field with preview, device file selection, replacement and removal.
 - Targeted catalog info tests, type check and production build pass.
 

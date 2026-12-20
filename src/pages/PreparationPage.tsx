@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { EquipmentTag, IngredientTag } from '../components/CatalogRef';
 import { StepTestChecklist } from '../components/StepTestChecklist';
 import { CheckIcon, ChevronRightIcon } from '../components/Icons';
 import { primeAudio } from '../lib/audio';
@@ -102,9 +103,10 @@ export function PreparationPage() {
           const ingredients = (task.ingredientIds ?? [])
             .map((ingredientId) => getIngredient(recipe, ingredientId))
             .filter((ingredient): ingredient is NonNullable<typeof ingredient> => Boolean(ingredient));
-          const equipment = (task.equipmentIds ?? []).map((equipmentId) =>
-            equipmentName(catalog ?? [], equipmentId),
-          );
+          const equipment = (task.equipmentIds ?? []).map((equipmentId) => ({
+            id: equipmentId,
+            name: equipmentName(catalog ?? [], equipmentId),
+          }));
           const targetStep = task.beforeStepId
             ? resolvedSteps.find((step) => step.id === task.beforeStepId)
             : undefined;
@@ -133,14 +135,15 @@ export function PreparationPage() {
                 {ingredients.length > 0 || equipment.length > 0 ? (
                   <div className="prep-tags">
                     {ingredients.map((ingredient) => (
-                      <span className="tag" key={ingredient.id}>
-                        {ingredient.name}
-                      </span>
+                      <IngredientTag key={ingredient.id} ingredient={ingredient} />
                     ))}
                     {equipment.map((item) => (
-                      <span className="tag tag-outline" key={item}>
-                        {item}
-                      </span>
+                      <EquipmentTag
+                        key={item.id}
+                        id={item.id}
+                        name={item.name}
+                        className="tag tag-outline"
+                      />
                     ))}
                   </div>
                 ) : null}

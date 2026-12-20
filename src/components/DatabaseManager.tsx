@@ -24,6 +24,7 @@ import type {
   StoredProcessingItem,
   StoredUnitItem,
 } from '../lib/types';
+import { RefIcon } from './CatalogRef';
 import { ImagePickerField } from './ImagePickerField';
 import { CommaListField, IdCheckboxPicker, UnitField } from './RecipeEditorForms';
 
@@ -305,7 +306,12 @@ export function DatabaseManager({
                       className={`database-item${item.id === selectedId ? ' database-item-active' : ''}`}
                       onClick={() => setSelectedId(item.id)}
                     >
-                      <strong>{displayName(item) || 'Ohne Namen'}</strong>
+                      <strong className="database-item-name">
+                        {collection === 'ingredients' || collection === 'equipment' ? (
+                          <RefIcon image={(item as StoredIngredient | StoredEquipmentItem).image} />
+                        ) : null}
+                        {displayName(item) || 'Ohne Namen'}
+                      </strong>
                       <span className="fine-print">
                         {'category' in item && item.category ? item.category : item.id}
                         {item.branchedFrom ? ' · Variante' : ''}

@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackLink } from './AppShell';
+import { EquipmentTag, RefIcon, useCatalogRefs } from './CatalogRef';
 import { MenuPhotoImage } from './MenuPhotoImage';
 import { StepTestChecklist } from './StepTestChecklist';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from './Icons';
@@ -176,6 +177,7 @@ export function MenuRoleView({
   backTo,
   backLabel,
 }: MenuRoleViewProps) {
+  const refs = useCatalogRefs();
   const role = menuRoleById(plan, roleId);
   const roleTaskList = useMemo(() => menuRoleTasks(plan, roleId), [plan, roleId]);
   const roleStart = menuRoleStartOffset(plan, roleId);
@@ -722,7 +724,10 @@ export function MenuRoleView({
               const isCurrent = started && task.key === currentTask?.key;
               const waitingHandoffs = menuHandoffsForTask(plan, task.key);
               const taskDeliveries = menuDeliveriesForTask(plan, task.key);
-              const equipmentNames = task.equipmentIds.map((equipmentId) => equipmentName(catalog, equipmentId));
+              const equipmentRefs = task.equipmentIds.map((equipmentId) => ({
+                id: equipmentId,
+                name: equipmentName(catalog, equipmentId),
+              }));
               const recipe = group.entry.recipe;
               const ingredients = task.ingredientIds
                 .map((ingredientId) => {
@@ -731,6 +736,7 @@ export function MenuRoleView({
                   return {
                     id: ingredientId,
                     name: ingredient.name,
+                    image: refs.ingredientImage(ingredient),
                     amount: ingredientAmountLabel(ingredient, recipe.servings, group.entry.portions),
                     form: task.ingredientForms?.[ingredientId],
                   };
@@ -788,14 +794,12 @@ export function MenuRoleView({
                     </div>
                   </div>
 
-                  {equipmentNames.length > 0 || task.equipmentState ? (
+                  {equipmentRefs.length > 0 || task.equipmentState ? (
                     <div className="assistant-task-detail">
-                      {equipmentNames.length > 0 ? (
+                      {equipmentRefs.length > 0 ? (
                         <div className="tag-row">
-                          {equipmentNames.map((name) => (
-                            <span className="tag" key={name}>
-                              {name}
-                            </span>
+                          {equipmentRefs.map((item) => (
+                            <EquipmentTag key={item.id} id={item.id} name={item.name} />
                           ))}
                         </div>
                       ) : null}
@@ -807,7 +811,10 @@ export function MenuRoleView({
                     <ul className="step-ingredient-list assistant-ingredient-list">
                       {ingredients.map((ingredient) => (
                         <li key={ingredient.id}>
-                          <span className="step-ingredient-name">{ingredient.name}</span>
+                          <span className="step-ingredient-name">
+                            <RefIcon image={ingredient.image} />
+                            {ingredient.name}
+                          </span>
                           <span className="step-ingredient-amount">{ingredient.amount}</span>
                           {ingredient.form ? <span className="step-ingredient-form">{ingredient.form}</span> : null}
                         </li>

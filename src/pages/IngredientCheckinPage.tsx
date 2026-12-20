@@ -4,6 +4,7 @@ import { CompilerNotice } from '../components/CompilerNotice';
 import { DietBadges } from '../components/DietBadges';
 import { AllergenTags } from '../components/AllergenSummary';
 import { SubRecipePanel } from '../components/SubRecipePanel';
+import { RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
 import { catalogInfoPath, resolveIngredientCatalogEntry } from '../lib/catalogInfo';
 import { ingredientMatchesDiet } from '../lib/dietary';
@@ -16,6 +17,7 @@ import { useFlowRecipe } from '../lib/useFlowRecipe';
 export function IngredientCheckinPage() {
   const { id } = useParams();
   const { database } = useEditorDatabase();
+  const refs = useCatalogRefs();
   const { activeFlags, hasActiveFilters } = useDietaryFilters();
   const {
     recipe,
@@ -208,17 +210,23 @@ export function IngredientCheckinPage() {
               {ingredient.alternatives && ingredient.alternatives.length > 0 ? (
                 <div className="alternative-row">
                   <span className="alternative-label">Alternative:</span>
-                  {ingredient.alternatives.map((alternative) => (
-                    <button
-                      type="button"
-                      key={alternative}
-                      className={`chip-button${activeAlternative === alternative ? ' chip-button-active' : ''}`}
-                      aria-pressed={activeAlternative === alternative}
-                      onClick={() => chooseAlternative(ingredient, alternative)}
-                    >
-                      {alternative}
-                    </button>
-                  ))}
+                  {ingredient.alternatives.map((alternative) => {
+                    const alternativeImage = refs.ingredientImage(alternative);
+                    return (
+                      <button
+                        type="button"
+                        key={alternative}
+                        className={`chip-button${alternativeImage ? ' chip-button-ref' : ''}${
+                          activeAlternative === alternative ? ' chip-button-active' : ''
+                        }`}
+                        aria-pressed={activeAlternative === alternative}
+                        onClick={() => chooseAlternative(ingredient, alternative)}
+                      >
+                        <RefIcon image={alternativeImage} />
+                        {alternative}
+                      </button>
+                    );
+                  })}
                 </div>
               ) : null}
             </li>

@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
+import { RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { AllergenTags } from '../components/AllergenSummary';
 import { DietBadges } from '../components/DietBadges';
 import { catalogInfoKindLabel, catalogInfoPath, type CatalogInfoKind } from '../lib/catalogInfo';
@@ -39,7 +40,10 @@ function RelationLinks({
   items: { id: string; name: string; category?: string }[];
   kind: CatalogInfoKind;
 }) {
+  const refs = useCatalogRefs();
   if (items.length === 0) return null;
+  const imageFor = (id: string) =>
+    kind === 'ingredient' ? refs.ingredientImage(id) : refs.equipmentImage(id);
   return (
     <div className="info-relation-group">
       <h2>{title}</h2>
@@ -47,6 +51,7 @@ function RelationLinks({
         {items.map((item) => (
           <li key={item.id}>
             <Link to={catalogInfoPath(kind, item.id)} className="info-relation-link">
+              <RefIcon image={imageFor(item.id)} />
               <span>{item.name}</span>
               {item.category ? <span className="fine-print">{item.category}</span> : null}
             </Link>

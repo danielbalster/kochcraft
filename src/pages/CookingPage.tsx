@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { EquipmentTag, RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { StepTestChecklist } from '../components/StepTestChecklist';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from '../components/Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
@@ -60,6 +61,7 @@ function advanceCooking(cooking: CookingProgress, steps: ResolvedStep[], nextInd
 export function CookingPage() {
   const { id } = useParams();
   const catalog = useEquipment();
+  const refs = useCatalogRefs();
   const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
   const [now, setNow] = useState(() => Date.now());
   const [notificationPermission, setNotificationPermission] = useState<NotificationPermission | 'unsupported'>(
@@ -377,14 +379,15 @@ export function CookingPage() {
   const stepNumber = cooking.stepIndex + 1;
   const stepCount = resolvedSteps.length;
   const nextStep = resolvedSteps[cooking.stepIndex + 1];
-  const variantName = currentStep.variantEquipmentId
-    ? equipmentName(catalog ?? [], currentStep.variantEquipmentId)
-    : currentStep.flowVariantEquipmentId
-      ? equipmentName(catalog ?? [], currentStep.flowVariantEquipmentId)
-      : null;
-  const stepEquipment = (currentStep.equipmentIds ?? []).map((equipmentId) =>
-    equipmentName(catalog ?? [], equipmentId),
-  );
+  const variantEquipmentId = currentStep.variantEquipmentId ?? currentStep.flowVariantEquipmentId;
+  const variantName = variantEquipmentId
+    ? equipmentName(catalog ?? [], variantEquipmentId)
+    : null;
+  const variantImage = variantEquipmentId ? refs.equipmentImage(variantEquipmentId) : undefined;
+  const stepEquipment = (currentStep.equipmentIds ?? []).map((equipmentId) => ({
+    id: equipmentId,
+    name: equipmentName(catalog ?? [], equipmentId),
+  }));
   const stepIngredients = (currentStep.ingredients ?? [])
     .map((use) => {
       const ingredient = getIngredient(recipe, use.id);
@@ -392,6 +395,7 @@ export function CookingPage() {
       return {
         id: use.id,
         name: ingredient.name,
+        image: refs.ingredientImage(ingredient),
         amount: ingredientAmountLabel(ingredient, recipe.servings, portions),
         form: use.form,
       };
@@ -440,7 +444,12 @@ export function CookingPage() {
       <section className="cooking-step" aria-labelledby="cooking-step-title">
         <div className="cooking-step-head">
           <h1 id="cooking-step-title">{currentStep.title}</h1>
-          {variantName ? <span className="pill pill-soft">Variante: {variantName}</span> : null}
+          {variantName ? (
+            <span className="pill pill-soft">
+              <RefIcon image={variantImage} />
+              Variante: {variantName}
+            </span>
+          ) : null}
         </div>
         <p className="cooking-instruction">{currentStep.instruction}</p>
         {currentStep.nextHint ? (
@@ -463,10 +472,8 @@ export function CookingPage() {
               <div className="cooking-detail-card">
                 <span className="detail-label">Geräte</span>
                 <div className="tag-row">
-                  {stepEquipment.map((name) => (
-                    <span className="tag" key={name}>
-                      {name}
-                    </span>
+                  {stepEquipment.map((item) => (
+                    <EquipmentTag key={item.id} id={item.id} name={item.name} />
                   ))}
                 </div>
               </div>
@@ -486,7 +493,10 @@ export function CookingPage() {
             <ul className="step-ingredient-list">
               {stepIngredients.map((ingredient) => (
                 <li key={ingredient.id}>
-                  <span className="step-ingredient-name">{ingredient.name}</span>
+                  <span className="step-ingredient-name">
+                    <RefIcon image={ingredient.image} />
+                    {ingredient.name}
+                  </span>
                   <span className="step-ingredient-amount">{ingredient.amount}</span>
                   {ingredient.form ? <span className="step-ingredient-form">{ingredient.form}</span> : null}
                 </li>

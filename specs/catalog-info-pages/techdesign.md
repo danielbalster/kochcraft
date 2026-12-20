@@ -19,6 +19,7 @@
   - Equipment variant with description, usage, notes, heat-up time and hygiene sections.
   - Loading, not-found and ready states.
 - `src/components/CatalogInfoCard.tsx` renders a search result link with a type pill (`Zutat` or `Gerät`), thumbnail, category and preview text.
+- `src/components/CatalogRef.tsx` provides a `CatalogRefProvider` around the routes that resolves ingredient and equipment images by id, `catalogId` or normalized name from the editor database. Shared `RefIcon`, `IngredientRef`, `EquipmentRef`, `IngredientTag` and `EquipmentTag` components render compact inline icons (18x14, 16x12 inside pills) next to referenced names in recipe flow, preparation, cooking, time plan, assistants, menu and catalog relation views.
 - `src/components/Icons.tsx` gains an info icon for per-item buttons.
 
 ## Screens and Interactions
@@ -36,4 +37,4 @@
 
 ## Styling
 
-- New classes in `src/styles/global.css` for info result cards with thumbnails, distinct ingredient/equipment pills, the responsive info image layout, catalog row thumbnails, definition grids and per-item info links; all colors derive from existing theme variables so bright and dark themes work.
+- New classes in `src/styles/global.css` for info result cards with thumbnails, distinct ingredient/equipment pills, the responsive info image layout, catalog row thumbnails, definition grids and per-item info links, plus compact `.ref-icon`, `.ref-inline` and `.tag-ref` inline reference styles; all colors derive from existing theme variables so bright and dark themes work.

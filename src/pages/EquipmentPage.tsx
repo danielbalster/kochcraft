@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { EquipmentRef } from '../components/CatalogRef';
 import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
 import { catalogInfoPath } from '../lib/catalogInfo';
 import {
@@ -54,9 +55,7 @@ export function EquipmentPage() {
       adaptiveIds.add(item.id);
     }
   }
-  const adaptiveNames = catalog
-    .filter((item) => adaptiveIds.has(item.id))
-    .map((item) => item.name);
+  const adaptiveItems = catalog.filter((item) => adaptiveIds.has(item.id));
   const categories: { name: string; items: typeof catalog }[] = [];
   for (const item of catalog) {
     if (!relevantIds.has(item.id)) continue;
@@ -110,7 +109,13 @@ export function EquipmentPage() {
       {variantsAvailable ? (
         <div className="info-box">
           <strong>Geräteabhängige Schritte:</strong> Mit{' '}
-          {adaptiveNames.join(', ')} werden Ablauf und Kochschritte angepasst.{' '}
+          {adaptiveItems.map((item, index) => (
+            <span key={item.id}>
+              {index > 0 ? ', ' : ''}
+              <EquipmentRef id={item.id} name={item.name} />
+            </span>
+          ))}{' '}
+          werden Ablauf und Kochschritte angepasst.{' '}
           {catalog.some((item) => adaptiveIds.has(item.id) && selected.includes(item.id))
             ? 'Eine passende Anpassung ist aktiv.'
             : 'Wähle ein passendes Gerät, um die Anpassung zu nutzen.'}
@@ -151,13 +156,20 @@ export function EquipmentPage() {
                         {mandatory && !supersededBy ? <span className="pill pill-mandatory">Pflicht</span> : null}
                         {supersededBy ? (
                           <span className="pill pill-soft">
-                            ersetzt durch {equipmentName(catalog, supersededBy)}
+                            ersetzt durch
+                            <EquipmentRef id={supersededBy} name={equipmentName(catalog, supersededBy)} />
                           </span>
                         ) : null}
                         {replaces.length > 0 ? (
                           <span className="pill pill-soft">
-                            ersetzt {replaces.slice(0, 3).map((replacedId) => equipmentName(catalog, replacedId)).join(', ')}
-                            {replaces.length > 3 ? ' u. a.' : ''}
+                            ersetzt
+                            {replaces.slice(0, 3).map((replacedId, index) => (
+                              <span className="ref-inline" key={replacedId}>
+                                {index > 0 ? ',' : null}
+                                <EquipmentRef id={replacedId} name={equipmentName(catalog, replacedId)} />
+                              </span>
+                            ))}
+                            {replaces.length > 3 ? ' u. a.' : null}
                           </span>
                         ) : null}
                         {!mandatory && enhances ? <span className="pill pill-soft">passt Schritte an</span> : null}

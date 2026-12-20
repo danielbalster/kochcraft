@@ -52,6 +52,7 @@ Out of scope: editing catalog entries outside the Recipe Editor, recipe lists on
 - `npm run catalog-images` generates all missing catalog images through the local ComfyUI instance using Z-Image-Turbo int8 with deterministic per-entry seeds, converts them to 768x576 WebP under `public/media/ingredients/` and `public/media/equipment/`, and writes the image references into the seed JSON. Existing images are skipped unless `--force` is passed; `--kind`, `--only`, `--filter`, `--limit`, `--dry-run`, `--no-json`, `--url`, `--seed`, `--steps` and `--timeout` are supported.
 - Ingredient and equipment info pages show the entry image beside the information card.
 - Catalog search result cards and the ingredient check-in and equipment selection rows show a thumbnail when an image is available.
+- Every structured reference to an ingredient or tool in recipe flow screens, preparation and cooking steps, menus, assistants, catalog relations, replacement labels, alternatives and editor database lists shows a compact inline reference icon next to the name; icons are smaller in pills and tags so rows do not grow.
 - The seed version increments so existing browser databases receive the new prompts and image references.
 
 ### Seed content

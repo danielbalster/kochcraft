@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { AddToMenuPanel } from '../components/AddToMenuPanel';
 import { RecipeAllergens } from '../components/AllergenSummary';
 import { BackLink } from '../components/AppShell';
+import { IngredientRef, RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { CompilerPanel } from '../components/CompilerPanel';
 import { DietBadges } from '../components/DietBadges';
 import { RecipeCard } from '../components/RecipeCard';
@@ -10,6 +11,7 @@ import { ChefIcon, ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, 
 import {
   assetUrl,
   formatMinutes,
+  getIngredient,
   getMandatoryEquipmentIds,
   getSelectedEquipment,
   recipeSeasonsLabel,
@@ -28,6 +30,7 @@ import { useFlowRecipe } from '../lib/useFlowRecipe';
 export function RecipePage() {
   const { id } = useParams();
   const catalogData = useEquipmentCatalog();
+  const refs = useCatalogRefs();
   const { recipes: allRecipes } = useRecipes();
   const { activeFlags, hasActiveFilters, clearFlags } = useDietaryFilters();
   const {
@@ -79,6 +82,14 @@ export function RecipePage() {
     const target = targetTitle ? ` vor „${targetTitle}“` : '';
     return `${task.title} (${formatMinutes(task.durationMinutes ?? 0)})${target}`;
   };
+  const leadTaskImages = (task: (typeof leadTasks)[number]) =>
+    [
+      ...(task.equipmentIds ?? []).map((equipmentId) => refs.equipmentImage(equipmentId)),
+      ...(task.ingredientIds ?? []).map((ingredientId) => {
+        const ingredient = getIngredient(recipe, ingredientId);
+        return ingredient ? refs.ingredientImage(ingredient) : undefined;
+      }),
+    ].filter((image): image is string => Boolean(image));
   const ingredientRequirements = recipe.ingredients.filter(
     (ingredient) => Boolean(ingredient.prepRequirement?.label?.trim()),
   );
@@ -198,22 +209,34 @@ export function RecipePage() {
           {leadTasks.length > 0 ? (
             <div className="info-box">
               <strong>{hasLeadTime ? 'Vorlauf einplanen:' : 'Rechtzeitig vorbereiten:'}</strong>{' '}
-              {leadTasks.map(leadTaskLabel).join(', ')}
+              {leadTasks.map((task, index) => (
+                <span key={task.id}>
+                  {index > 0 ? ', ' : ''}
+                  {leadTaskImages(task).map((image, imageIndex) => (
+                    <RefIcon key={imageIndex} image={image} />
+                  ))}
+                  {leadTaskLabel(task)}
+                </span>
+              ))}
             </div>
           ) : null}
 
           {ingredientRequirements.length > 0 ? (
             <div className="info-box">
               <strong>Zutaten vorbereiten:</strong>{' '}
-              {ingredientRequirements
-                .map((ingredient) => {
-                  const requirement = ingredient.prepRequirement!;
-                  const duration = requirement.durationMinutes
-                    ? ` (${formatMinutes(requirement.durationMinutes)})`
-                    : '';
-                  return `${ingredient.name}: ${requirement.label}${duration}`;
-                })
-                .join(', ')}
+              {ingredientRequirements.map((ingredient, index) => {
+                const requirement = ingredient.prepRequirement!;
+                const duration = requirement.durationMinutes
+                  ? ` (${formatMinutes(requirement.durationMinutes)})`
+                  : '';
+                return (
+                  <span key={ingredient.id}>
+                    {index > 0 ? ', ' : ''}
+                    <IngredientRef ingredient={ingredient} />: {requirement.label}
+                    {duration}
+                  </span>
+                );
+              })}
             </div>
           ) : null}
 

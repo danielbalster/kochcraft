@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CatalogRecipePicker } from '../components/CatalogRecipePicker';
+import { IngredientRef } from '../components/CatalogRef';
 import { MenuPlanTimeline } from '../components/MenuPlanTimeline';
 import { MenuPhotoImage } from '../components/MenuPhotoImage';
 import { ChefIcon, ClockIcon, MinusIcon, PlusIcon, QrCodeIcon, TimerIcon, UsersIcon } from '../components/Icons';
@@ -291,7 +292,7 @@ function EntryConfig({ menuId, source, entry, recipesById, onChange }: EntryConf
                           updateCustomization(customization.id, { omitIngredientIds: next });
                         }}
                       />
-                      <span>{ingredient.name}</span>
+                      <IngredientRef ingredient={ingredient} />
                     </label>
                   ))}
                 </div>

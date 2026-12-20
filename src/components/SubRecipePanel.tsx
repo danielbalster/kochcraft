@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { IngredientRef } from './CatalogRef';
 import { ingredientAmountLabel } from '../lib/recipes';
 import type { SubRecipeReference } from '../lib/subRecipes';
 
@@ -29,7 +30,7 @@ export function SubRecipePanel({
           <li key={ingredient.id} className={`subrecipe-item${included ? ' subrecipe-item-included' : ''}`}>
             <div className="subrecipe-copy">
               <div className="subrecipe-title-row">
-                <strong>{ingredient.name}</strong>
+                <IngredientRef ingredient={ingredient} className="subrecipe-name" />
                 {target ? (
                   <Link to={`/rezept/${target.id}`} className="subrecipe-link">
                     Basisrezept öffnen
