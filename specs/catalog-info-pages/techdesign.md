@@ -26,7 +26,7 @@
 - Home search computes info hits only when a query is active and the editor database is loaded. The recipe grid stays unchanged; a separate `Zutaten & Geräte` section below it lists matching info cards with its own page-size expansion. The result summary counts recipes and info pages.
 - Ingredient check-in resolves each ingredient row to a catalog entry by `catalogId` or exact normalized name, shows its thumbnail when available and an `Info` link to the info page.
 - Equipment selection shows a tool thumbnail when available and an `Info` link per tool row to `/geraet/:id`.
-- The Recipe Editor database manager exposes editable `Bild-Pfad` and `Bild-Prompt` fields for ingredients and equipment.
+- The Recipe Editor database manager edits ingredient and equipment images through the shared `ImagePickerField` with preview, file picker, replacement and removal, alongside the editable `Bild-Prompt` field.
 - Info pages offer a back link to the home screen.
 - Routes `/zutat/:id` and `/geraet/:id` are registered in `App.tsx`.
 

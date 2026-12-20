@@ -23,6 +23,7 @@ import type {
   StoredProcessingItem,
   StoredUnitItem,
 } from '../lib/types';
+import { ImagePickerField } from './ImagePickerField';
 import { CommaListField, IdCheckboxPicker, UnitField } from './RecipeEditorForms';
 
 const collections: EditorCollection[] = ['ingredients', 'equipment', 'processing', 'units'];
@@ -480,14 +481,13 @@ export function DatabaseManager({
                           onChange={(event) => patchSelected({ background: event.target.value || undefined })}
                         />
                       </label>
-                      <label className="field field-wide">
-                        <span>Bild-Pfad</span>
-                        <input
-                          className="input"
-                          value={(selected as StoredIngredient).image ?? ''}
-                          onChange={(event) => patchSelected({ image: event.target.value || undefined })}
-                        />
-                      </label>
+                      <ImagePickerField
+                        fieldWide
+                        label="Bild"
+                        alt={(selected as StoredIngredient).name}
+                        value={(selected as StoredIngredient).image}
+                        onChange={(image) => patchSelected({ image })}
+                      />
                       <label className="field field-wide">
                         <span>Bild-Prompt</span>
                         <textarea
@@ -592,14 +592,13 @@ export function DatabaseManager({
                           onChange={(event) => patchSelected({ hygiene: event.target.value || undefined })}
                         />
                       </label>
-                      <label className="field field-wide">
-                        <span>Bild-Pfad</span>
-                        <input
-                          className="input"
-                          value={(selected as StoredEquipmentItem).image ?? ''}
-                          onChange={(event) => patchSelected({ image: event.target.value || undefined })}
-                        />
-                      </label>
+                      <ImagePickerField
+                        fieldWide
+                        label="Bild"
+                        alt={(selected as StoredEquipmentItem).name}
+                        value={(selected as StoredEquipmentItem).image}
+                        onChange={(image) => patchSelected({ image })}
+                      />
                       <label className="field field-wide">
                         <span>Bild-Prompt</span>
                         <textarea

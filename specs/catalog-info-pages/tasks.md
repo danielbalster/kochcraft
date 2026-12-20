@@ -25,6 +25,7 @@
 - [x] Add a representative cookbook-style `imagePrompt` and `image` path to every ingredient and equipment seed entry.
 - [x] Add `scripts/generate-catalog-images.mjs` and the `catalog-images` npm command.
 - [x] Preserve image fields in the editor database types, import normalization and database manager.
+- [x] Edit ingredient and equipment images with a shared image picker field including preview.
 - [x] Display catalog images on info pages, search result cards, ingredient check-in rows and equipment selection rows.
 - [x] Generate all ingredient and equipment WebP images with local ComfyUI.
 - [x] Add tests for prompt presence and existing image files, bump the seed version and update docs.

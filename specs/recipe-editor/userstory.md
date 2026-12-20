@@ -83,6 +83,7 @@ As the recipe owner, I want browser-hosted ingredient, equipment, processing and
 Acceptance criteria:
 - I can switch to a databases view with tabs for ingredients, equipment, processing and units.
 - Ingredient entries include preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies and background fields.
+- Ingredient and equipment entries show an image preview and offer a common picker to choose, replace or remove the image.
 - I can add, edit, filter and remove entries; ids are generated automatically.
 - Selecting an ingredient from the database fills recipe ingredient name and default unit and shows its knowledge details.
 - Common units and processing steps are available via dropdowns, with custom entry alternatives.

@@ -24,4 +24,5 @@
 - [x] Implement machine interface at `window.kochcraft` with documentation.
 - [x] Add tests for merge/branch behavior and seeded recipe shuffling.
 - [x] Add editable preparation subtasks and processing action verbs to recipe forms, database manager, normalization and validation.
+- [x] Replace ingredient and equipment image path text fields with a shared reusable image picker field including preview.
 - [x] Review and approve the recipe editor feature with the user.

@@ -135,3 +135,11 @@ Status: Accepted
 Decision: Preparation tasks carry an optional list of explicit subtasks with generated ids, durations, processing references and ingredient/equipment references. `Processings` entries carry an optional action verb that extends the time plan's subtask-splitting vocabulary; authors can edit both in the editor.
 
 Consequences: User-authored recipes can define exact parallelizable subtasks and teach custom cooking actions without code changes, while imported and existing recipes without subtasks fall back to deterministic splitting using the built-in verbs and processing actions.
+
+## D-018: Shared image picker field for catalog entries
+
+Status: Accepted
+
+Decision: Edit ingredient and equipment images through a common reusable `ImagePickerField` that shows a preview, opens a device image picker, compresses chosen files into data URLs and supports replacement and removal. Existing catalog image paths remain valid and preview through `assetUrl()`.
+
+Consequences: Catalog entries use the same picker interaction as recipe media while keeping database export/import self-contained, and the image value stays a single string compatible with the machine interface and JSON exchange.

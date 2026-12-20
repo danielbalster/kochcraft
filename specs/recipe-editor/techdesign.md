@@ -53,6 +53,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 - Database export uses format `kochcraft-editor-database` with `schemaVersion`, `seedVersion`, `exportedAt` and the four collections. Import parses this document and merges it with branch-on-conflict.
 - Ingredient entries store `preparation`, `storage`, `stock`, `freshness`, `cooling`, `nutrition`, `allergies`, `background`, `category`, `defaultUnit`, `tags` and the boolean dietary flags `vegan`, `vegetarian`, `halal`, `kosher`.
 - Equipment entries store `description`, `usage`, `notes` and `hygiene`.
+- Ingredient and equipment image fields use the shared `src/components/ImagePickerField.tsx` control with preview, device file picker, replacement and removal. Existing static image paths and picked data URLs both resolve through `assetUrl()`; picked files are resized and compressed to a data URL stored in the entry `image` field so database export/import remains self-contained.
 - Processing entries store `name`, `category`, `action`, `description` and `note`; the collection is labeled `Processings`.
 - The database manager filters ingredient rows strictly by the active global dietary filter and edits dietary flags and equipment hygiene in the item forms.
 - Recipe ingredients store an optional `catalogId` referencing an ingredient database entry.

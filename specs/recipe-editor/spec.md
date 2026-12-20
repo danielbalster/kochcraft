@@ -54,6 +54,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - The editor maintains four local databases: ingredients, equipment/devices, processing steps and units.
 - Ingredient entries carry name, category, default unit, tags, preparation, storage, stock keeping, freshness, cooling/freezing, nutrition, allergies, historical/informal background, similar and replacement ingredient relations and vegan, vegetarian, halal and kosher flags.
 - Equipment entries carry name, category, description, usage, care notes, hygiene/cleaning notes, similar and replacement equipment relations and supported processing references.
+- Ingredient and equipment entries carry an image with a reusable picker field that shows a preview, lets authors choose or replace an image file from the device and remove it.
 - Processing entries carry name, category, action verb, description and notes; the collection is labeled `Processings`.
 - Units can be added, renamed and removed; recipes choose units from this list or a custom value.
 - Databases are stored in IndexedDB, survive reloads and work offline.
@@ -76,6 +77,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 ### Images
 
 - Images can be selected from the device, stored with the draft, previewed in the editor and removed.
+- Ingredient and equipment database entries use a common reusable image picker field with preview, file selection, replacement and removal.
 - Each image receives a stable file name for export.
 - Exported recipe JSON references exported images by relative path under the recipe media directory.
 

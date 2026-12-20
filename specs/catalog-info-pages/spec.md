@@ -58,6 +58,7 @@ Out of scope: editing catalog entries outside the Recipe Editor, recipe lists on
 
 - Equipment catalog entries carry German descriptions and usage notes alongside their hygiene notes.
 - Every ingredient and equipment entry carries an image prompt and generated reference image.
+- The Recipe Editor edits ingredient and equipment images through a common reusable image picker field with preview, device file selection, replacement and removal.
 - The seed version increments so existing browser databases merge the enriched equipment entries and catalog image fields.
 
 ## Success Criteria

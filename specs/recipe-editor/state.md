@@ -22,6 +22,7 @@ Approval: pending user approval
 - Ingredient forms and the database manager edit vegan, vegetarian, halal and kosher flags with unverified/yes/no; the database list filters ingredients by the active global dietary filter; equipment entries edit hygiene notes.
 - Recipe basics edit curated related recipes; ingredient and equipment database forms edit similar and replacement relations with searchable pickers; equipment entries edit supported processings; related recipe validation and machine interface support are in place.
 - Image upload, preview, removal, missing-image placeholders and stable export file names are implemented.
+- Ingredient and equipment database entries edit their image through the reusable `ImagePickerField` control with preview, device file picker, replacement and removal; picked images are stored as compressed data URLs.
 - German validation reports issues inline per section and summarizes them before export.
 - Recipe JSON export, individual image downloads and a copyable index entry are implemented.
 
