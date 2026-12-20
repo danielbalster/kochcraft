@@ -34,3 +34,10 @@ Status: Accepted
 Decision: The equipment seed catalog gains German `description` and `usage` fields for every entry, and the seed version is bumped so existing browser databases merge them.
 
 Consequences: Equipment info pages provide more than the hygiene note. Local edits remain protected by the existing conflict branching.
+
+## D-006: Cookbook-style catalog images generated from per-entry prompts
+Status: Accepted
+
+Decision: Every ingredient and equipment seed entry stores a representative English `imagePrompt` in cookbook glossary style and an `image` path under `public/media/ingredients/` or `public/media/equipment/`. A dedicated `generate-catalog-images.mjs` script (`npm run catalog-images`) renders missing images through the local ComfyUI Z-Image-Turbo int8 workflow at 768x576 with deterministic per-entry seeds, converts them to WebP and updates the seed JSON. Info pages, catalog search cards, ingredient check-in rows and equipment selection rows display the images.
+
+Consequences: Catalog entries are visually recognizable like a cookbook glossary without external image assets. The script supports incremental generation and `--force` regeneration, and the seed version bump carries prompts and image paths into existing browser databases. Local database edits preserve the new fields through normalization and export/import.

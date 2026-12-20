@@ -52,6 +52,8 @@ export interface EquipmentItem {
   notes?: string;
   hygiene?: string;
   heatUpMinutes?: number;
+  image?: string;
+  imagePrompt?: string;
   similarIds?: string[];
   replacesIds?: string[];
   autoReplacesIds?: string[];
@@ -77,6 +79,8 @@ export interface IngredientCatalogItem extends DietFlags {
   nutrition?: string;
   allergies?: string;
   background?: string;
+  image?: string;
+  imagePrompt?: string;
   tags?: string[];
   similarIds?: string[];
   replacesIds?: string[];

@@ -7,7 +7,7 @@ import { SubRecipePanel } from '../components/SubRecipePanel';
 import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
 import { catalogInfoPath, resolveIngredientCatalogEntry } from '../lib/catalogInfo';
 import { ingredientMatchesDiet } from '../lib/dietary';
-import { formatMinutes, ingredientAmountLabel } from '../lib/recipes';
+import { assetUrl, formatMinutes, ingredientAmountLabel } from '../lib/recipes';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
 import { useEditorDatabase } from '../lib/useEditorDatabase';
 import type { Ingredient, IngredientCheck } from '../lib/types';
@@ -166,6 +166,9 @@ export function IngredientCheckinPage() {
                 <span className="checkbox-box" aria-hidden="true">
                   <CheckIcon width={15} height={15} />
                 </span>
+                {catalogEntry?.image ? (
+                  <img className="catalog-thumb" src={assetUrl(catalogEntry.image)} alt="" loading="lazy" />
+                ) : null}
                 <span className="ingredient-copy">
                   <span className="ingredient-name-line">
                     <span className="ingredient-name">{displayName}</span>

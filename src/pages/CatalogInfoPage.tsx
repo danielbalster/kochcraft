@@ -3,7 +3,7 @@ import { BackLink } from '../components/AppShell';
 import { DietBadges } from '../components/DietBadges';
 import { catalogInfoKindLabel, catalogInfoPath, type CatalogInfoKind } from '../lib/catalogInfo';
 import { resolveCatalogRelations, resolveEquipmentProcessings } from '../lib/relations';
-import { formatMinutes } from '../lib/recipes';
+import { assetUrl, formatMinutes } from '../lib/recipes';
 import { useEditorDatabase } from '../lib/useEditorDatabase';
 import type { ProcessingItem } from '../lib/types';
 
@@ -175,8 +175,14 @@ export function CatalogInfoPage({ kind }: { kind: CatalogInfoKind }) {
         ) : null}
       </header>
 
-      <section className="card info-card" aria-label={`Informationen zu ${entry.name}`}>
-        <InfoGrid rows={rows} />
+      <div className={`info-layout${entry.image ? ' info-layout-with-media' : ''}`}>
+        {entry.image ? (
+          <figure className="info-media">
+            <img src={assetUrl(entry.image)} alt={entry.name} />
+          </figure>
+        ) : null}
+        <section className="card info-card" aria-label={`Informationen zu ${entry.name}`}>
+          <InfoGrid rows={rows} />
         {ingredientRelations ? (
           <div className="info-relations">
             <RelationLinks title="Ähnliche Zutaten" items={ingredientRelations.similar} kind="ingredient" />
@@ -200,7 +206,8 @@ export function CatalogInfoPage({ kind }: { kind: CatalogInfoKind }) {
             <ProcessingTags processings={equipmentProcessings} />
           </div>
         ) : null}
-      </section>
+        </section>
+      </div>
     </div>
   );
 }

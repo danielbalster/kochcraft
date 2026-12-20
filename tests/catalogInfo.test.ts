@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import {
@@ -82,4 +82,34 @@ test('catalog info paths, labels and ingredient resolution are consistent', () =
   );
   assert.equal(resolveIngredientCatalogEntry({ name: 'Eier' }, database)?.id, 'eier');
   assert.equal(resolveIngredientCatalogEntry({ name: 'Unbekannt' }, database), undefined);
+});
+
+test('every ingredient and equipment entry provides an image prompt and generated image', () => {
+  const ingredients = JSON.parse(
+    readFileSync(join(process.cwd(), 'public', 'data', 'editor', 'ingredients.json'), 'utf8'),
+  ) as IngredientCatalogItem[];
+  const equipment = (
+    JSON.parse(readFileSync(join(process.cwd(), 'public', 'data', 'equipment.json'), 'utf8')) as {
+      equipment: EquipmentItem[];
+    }
+  ).equipment;
+
+  for (const item of ingredients) {
+    assert.ok(item.imagePrompt && item.imagePrompt.trim().length > 40, `${item.id} needs an image prompt`);
+    assert.equal(item.image, `media/ingredients/${item.id}.webp`);
+    assert.ok(
+      existsSync(join(process.cwd(), 'public', 'media', 'ingredients', `${item.id}.webp`)),
+      `${item.id} image should exist`,
+    );
+  }
+  for (const item of equipment) {
+    assert.ok(item.imagePrompt && item.imagePrompt.trim().length > 40, `${item.id} needs an image prompt`);
+    assert.equal(item.image, `media/equipment/${item.id}.webp`);
+    assert.ok(
+      existsSync(join(process.cwd(), 'public', 'media', 'equipment', `${item.id}.webp`)),
+      `${item.id} image should exist`,
+    );
+  }
+  const prompts = [...ingredients, ...equipment].map((item) => item.imagePrompt);
+  assert.equal(new Set(prompts).size, prompts.length, 'image prompts should be unique per entry');
 });

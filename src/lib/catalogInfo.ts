@@ -16,6 +16,7 @@ export interface CatalogInfoHit {
   name: string;
   category?: string;
   preview?: string;
+  image?: string;
   tags: string[];
   path: string;
 }
@@ -63,6 +64,7 @@ export function searchCatalogInfo(
       name: item.name,
       category: item.category,
       preview: item.background ?? item.preparation ?? item.storage ?? item.stock,
+      image: item.image,
       tags: item.tags ?? [],
       path: catalogInfoPath('ingredient', item.id),
     }));
@@ -77,6 +79,7 @@ export function searchCatalogInfo(
       name: item.name,
       category: item.category,
       preview: item.description ?? item.usage ?? item.notes ?? item.hygiene,
+      image: item.image,
       tags: [],
       path: catalogInfoPath('equipment', item.id),
     }));

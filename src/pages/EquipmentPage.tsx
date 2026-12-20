@@ -4,6 +4,7 @@ import { CompilerNotice } from '../components/CompilerNotice';
 import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
 import { catalogInfoPath } from '../lib/catalogInfo';
 import {
+  assetUrl,
   equipmentAdaptsRecipe,
   equipmentName,
   getMandatoryEquipmentIds,
@@ -143,6 +144,9 @@ export function EquipmentPage() {
                         <span className="checkbox-box" aria-hidden="true">
                           <CheckIcon width={15} height={15} />
                         </span>
+                        {item.image ? (
+                          <img className="catalog-thumb" src={assetUrl(item.image)} alt="" loading="lazy" />
+                        ) : null}
                         <span className="equipment-name">{item.name}</span>
                         {mandatory && !supersededBy ? <span className="pill pill-mandatory">Pflicht</span> : null}
                         {supersededBy ? (

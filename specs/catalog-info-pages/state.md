@@ -10,6 +10,7 @@ Approval: pending user approval
 - Ingredient check-in rows link to the matching ingredient info page when a catalog entry is resolved; equipment selection rows link to the matching tool info page.
 - Equipment seed entries carry German descriptions and usage notes, and the seed version triggers the merge into existing browser databases.
 - Ingredient and equipment info pages render linked similar, replacement and replaced-by relations and equipment processing tags from the seeded catalog data.
+- Every ingredient and equipment entry has a representative cookbook-style image prompt and a 768x576 WebP reference image; info pages, search result cards, ingredient check-in rows and equipment selection rows display them. `npm run catalog-images` generates missing images through local ComfyUI Z-Image-Turbo int8, skips existing files and refreshes seed JSON references.
 - Targeted catalog info tests, type check and production build pass.
 
 ## Open Questions

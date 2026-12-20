@@ -10,12 +10,13 @@ Ingredient and equipment catalog entries carry background knowledge that is not 
 - Make info pages findable through home search with clear type labels and without polluting recipe-only results.
 - Link directly from each ingredient row on the ingredient check-in page and each tool row on the equipment selection page to its info page.
 - Show meaningful German descriptions for equipment in addition to hygiene notes.
+- Show a typical cookbook-style reference image for every ingredient and every tool/equipment entry.
 
 ## Scope
 
-In scope: ingredient info pages, equipment info pages, catalog search matching and result cards on the home screen, per-item info links in the ingredient and equipment sections of a recipe flow, seed equipment descriptions and usage notes, tests for catalog search.
+In scope: ingredient info pages, equipment info pages, catalog search matching and result cards on the home screen, per-item info links in the ingredient and equipment sections of a recipe flow, seed equipment descriptions and usage notes, catalog reference images with per-entry image prompts and a local ComfyUI generation script, tests for catalog search and catalog images.
 
-Out of scope: editing catalog entries outside the Recipe Editor, recipe lists on info pages, images for ingredients or equipment, and separate catalog browsing screens.
+Out of scope: editing catalog entries outside the Recipe Editor, recipe lists on info pages, and separate catalog browsing screens.
 
 ## Functional Requirements
 
@@ -45,15 +46,25 @@ Out of scope: editing catalog entries outside the Recipe Editor, recipe lists on
 - The equipment selection page shows an info button on each tool row that links to the equipment info page.
 - Back links on info pages return to the home screen.
 
+### Catalog images
+
+- Every ingredient and equipment seed entry carries a representative English `imagePrompt` written in cookbook reference style and an `image` path to its generated WebP file.
+- `npm run catalog-images` generates all missing catalog images through the local ComfyUI instance using Z-Image-Turbo int8 with deterministic per-entry seeds, converts them to 768x576 WebP under `public/media/ingredients/` and `public/media/equipment/`, and writes the image references into the seed JSON. Existing images are skipped unless `--force` is passed; `--kind`, `--only`, `--filter`, `--limit`, `--dry-run`, `--no-json`, `--url`, `--seed`, `--steps` and `--timeout` are supported.
+- Ingredient and equipment info pages show the entry image beside the information card.
+- Catalog search result cards and the ingredient check-in and equipment selection rows show a thumbnail when an image is available.
+- The seed version increments so existing browser databases receive the new prompts and image references.
+
 ### Seed content
 
 - Equipment catalog entries carry German descriptions and usage notes alongside their hygiene notes.
-- The seed version increments so existing browser databases merge the enriched equipment entries.
+- Every ingredient and equipment entry carries an image prompt and generated reference image.
+- The seed version increments so existing browser databases merge the enriched equipment entries and catalog image fields.
 
 ## Success Criteria
 
 - Searching for a recipe term such as a recipe title shows recipe cards without ingredient or tool info cards.
 - Searching for an ingredient or tool name such as `Eier` or `Pfanne` shows its info page as a clearly labeled `Zutat` or `Gerät` result.
-- Opening an info page shows the catalog knowledge for that entry.
+- Opening an info page shows the catalog knowledge and reference image for that entry.
+- Every ingredient and equipment entry has an image prompt and an existing WebP image, and the images appear on info pages, search cards and recipe flow rows.
 - Every ingredient row with a catalog link and every tool row in a recipe flow offers a direct info button.
 - Type check, tests and production build pass.

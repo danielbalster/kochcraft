@@ -364,6 +364,8 @@ function normalizeCollectionItem<T extends StoredItem>(
       nutrition: typeof record.nutrition === 'string' ? record.nutrition : undefined,
       allergies: typeof record.allergies === 'string' ? record.allergies : undefined,
       background: typeof record.background === 'string' ? record.background : undefined,
+      image: typeof record.image === 'string' ? record.image : undefined,
+      imagePrompt: typeof record.imagePrompt === 'string' ? record.imagePrompt : undefined,
       tags: tags && tags.length ? tags : undefined,
       similarIds: normalizeRelationIds(record.similarIds),
       replacesIds: normalizeRelationIds(record.replacesIds),
@@ -388,6 +390,8 @@ function normalizeCollectionItem<T extends StoredItem>(
         typeof record.heatUpMinutes === 'number' && Number.isFinite(record.heatUpMinutes)
           ? record.heatUpMinutes
           : undefined,
+      image: typeof record.image === 'string' ? record.image : undefined,
+      imagePrompt: typeof record.imagePrompt === 'string' ? record.imagePrompt : undefined,
       similarIds: normalizeRelationIds(record.similarIds),
       replacesIds: normalizeRelationIds(record.replacesIds),
       autoReplacesIds: normalizeRelationIds(record.autoReplacesIds),

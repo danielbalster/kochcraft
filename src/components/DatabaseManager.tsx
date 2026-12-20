@@ -480,6 +480,23 @@ export function DatabaseManager({
                           onChange={(event) => patchSelected({ background: event.target.value || undefined })}
                         />
                       </label>
+                      <label className="field field-wide">
+                        <span>Bild-Pfad</span>
+                        <input
+                          className="input"
+                          value={(selected as StoredIngredient).image ?? ''}
+                          onChange={(event) => patchSelected({ image: event.target.value || undefined })}
+                        />
+                      </label>
+                      <label className="field field-wide">
+                        <span>Bild-Prompt</span>
+                        <textarea
+                          className="textarea"
+                          rows={3}
+                          value={(selected as StoredIngredient).imagePrompt ?? ''}
+                          onChange={(event) => patchSelected({ imagePrompt: event.target.value || undefined })}
+                        />
+                      </label>
                       <div className="field field-wide">
                         <span>Ähnliche Zutaten</span>
                         <IdCheckboxPicker
@@ -573,6 +590,23 @@ export function DatabaseManager({
                           rows={2}
                           value={(selected as StoredEquipmentItem).hygiene ?? ''}
                           onChange={(event) => patchSelected({ hygiene: event.target.value || undefined })}
+                        />
+                      </label>
+                      <label className="field field-wide">
+                        <span>Bild-Pfad</span>
+                        <input
+                          className="input"
+                          value={(selected as StoredEquipmentItem).image ?? ''}
+                          onChange={(event) => patchSelected({ image: event.target.value || undefined })}
+                        />
+                      </label>
+                      <label className="field field-wide">
+                        <span>Bild-Prompt</span>
+                        <textarea
+                          className="textarea"
+                          rows={3}
+                          value={(selected as StoredEquipmentItem).imagePrompt ?? ''}
+                          onChange={(event) => patchSelected({ imagePrompt: event.target.value || undefined })}
                         />
                       </label>
                       <div className="field field-wide">

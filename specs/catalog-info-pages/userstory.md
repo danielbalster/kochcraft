@@ -30,3 +30,12 @@ Acceptance criteria:
 - Ingredient rows with a catalog link show an `Info` button to the ingredient page.
 - Every tool row on the equipment selection screen shows an `Info` button to the tool page.
 - Back navigation returns to the recipe flow or home as appropriate.
+
+## US-5: Recognize ingredients and tools visually
+As a cook, I want a typical cookbook-style reference image for every ingredient and tool, so that I can recognize entries quickly and the catalog feels like a cookbook glossary.
+
+Acceptance criteria:
+- Every ingredient and tool entry has a representative image prompt and a generated WebP image.
+- Ingredient and tool info pages show the reference image.
+- Catalog search result cards and ingredient and equipment rows show thumbnails.
+- Missing images can be generated with `npm run catalog-images` through the local ComfyUI instance.

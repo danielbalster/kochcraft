@@ -23,7 +23,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small mound of fine white wheat flour in a shallow white ceramic bowl with a few golden wheat ears beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/weizenmehl.webp"
   },
   {
     "id": "zucker",
@@ -49,7 +51,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small glass bowl filled with white granulated sugar with a few sugar crystals scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zucker.webp"
   },
   {
     "id": "salz",
@@ -75,7 +79,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small ceramic bowl of coarse white sea salt with a few large salt crystals scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/salz.webp"
   },
   {
     "id": "pfeffer",
@@ -108,7 +114,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small wooden bowl of freshly ground black pepper with a scattering of whole black peppercorns. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer.webp"
   },
   {
     "id": "olivenoel",
@@ -133,7 +141,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A clear glass bottle of golden-green extra virgin olive oil next to a small glass cruet and an olive branch. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/olivenoel.webp"
   },
   {
     "id": "butter",
@@ -158,7 +168,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A block of pale yellow fresh butter on a small white plate with a curled butter shaving beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/butter.webp"
   },
   {
     "id": "eier",
@@ -180,7 +192,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Three fresh eggs, one brown and two pale cream, resting in a small white ceramic bowl. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/eier.webp"
   },
   {
     "id": "milch",
@@ -207,7 +221,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A full glass of fresh white milk beside a small glass jug of milk. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/milch.webp"
   },
   {
     "id": "sahne",
@@ -234,7 +250,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small glass jug of thick white cream with a soft swirl on the surface. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sahne.webp"
   },
   {
     "id": "kartoffel",
@@ -263,7 +281,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A few unpeeled waxy potatoes with a little soil in a small wooden crate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kartoffel.webp"
   },
   {
     "id": "zwiebel",
@@ -292,7 +312,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two whole golden-brown onions with papery skin, one cut in half showing its layers. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zwiebel.webp"
   },
   {
     "id": "knoblauch",
@@ -319,7 +341,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole garlic bulb with two loose garlic cloves beside it on a small dish. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/knoblauch.webp"
   },
   {
     "id": "tomate",
@@ -344,7 +368,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Three ripe red tomatoes on the vine with fresh green sepals. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/tomate.webp"
   },
   {
     "id": "passierte-tomaten",
@@ -372,7 +398,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small white ceramic bowl of smooth red strained tomato purée with a wooden spoon. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/passierte-tomaten.webp"
   },
   {
     "id": "moehre",
@@ -401,7 +429,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A bunch of fresh orange carrots with their green tops, unpeeled. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/moehre.webp"
   },
   {
     "id": "paprika",
@@ -428,7 +458,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two glossy red bell peppers, one whole and one halved showing pale seeds and ribs. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/paprika.webp"
   },
   {
     "id": "champignon",
@@ -463,7 +495,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A handful of fresh white button mushrooms with firm rounded caps. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/champignon.webp"
   },
   {
     "id": "zucchini",
@@ -489,7 +523,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two fresh green zucchini, one whole and one cut lengthwise. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zucchini.webp"
   },
   {
     "id": "kichererbse",
@@ -517,7 +553,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried beige chickpeas with a few chickpeas scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kichererbse.webp"
   },
   {
     "id": "linse",
@@ -547,7 +585,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried brown lentils with a few lentils scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/linse.webp"
   },
   {
     "id": "reis",
@@ -575,7 +615,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of uncooked long-grain white rice with a few grains spilled beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/reis.webp"
   },
   {
     "id": "pasta",
@@ -602,7 +644,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A nest of dried durum wheat tagliatelle pasta with a few loose ribbons beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pasta.webp"
   },
   {
     "id": "kaese",
@@ -631,7 +675,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A wedge of semi-hard golden cheese with a slice cut off. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kaese.webp"
   },
   {
     "id": "parmesan",
@@ -660,7 +706,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": false,
-    "kosher": false
+    "kosher": false,
+    "imagePrompt": "A wedge of aged Parmigiano-style cheese with a small chunk broken off and visible crystalline texture. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/parmesan.webp"
   },
   {
     "id": "joghurt",
@@ -690,7 +738,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small white bowl of creamy natural yogurt with a soft spoon swirl. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/joghurt.webp"
   },
   {
     "id": "honig",
@@ -716,7 +766,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small glass jar of golden honey with a wooden honey dipper resting beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/honig.webp"
   },
   {
     "id": "senf",
@@ -741,7 +793,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small glass bowl of smooth golden mustard with a small wooden spoon. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/senf.webp"
   },
   {
     "id": "essig",
@@ -768,7 +822,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A clear glass bottle of pale vinegar beside a small glass cruet. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/essig.webp"
   },
   {
     "id": "sojasauce",
@@ -794,7 +850,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small dark ceramic dish of dark soy sauce with a few dried soybeans beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sojasauce.webp"
   },
   {
     "id": "hefe",
@@ -819,7 +877,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of crumbled fresh yeast beside a compact block of fresh yeast. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/hefe.webp"
   },
   {
     "id": "backpulver",
@@ -844,7 +904,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of fine white baking powder with a small measuring spoon. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/backpulver.webp"
   },
   {
     "id": "butterkekse",
@@ -872,7 +934,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small stack of golden round butter biscuits with one biscuit broken in half. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/butterkekse.webp"
   },
   {
     "id": "gemuesebruehe",
@@ -898,7 +962,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of golden vegetable broth with diced carrot, celery and parsley beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/gemuesebruehe.webp"
   },
   {
     "id": "erbsen-tiefkuehl",
@@ -926,7 +992,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of bright green frozen peas with fine frost crystals on the surface. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/erbsen-tiefkuehl.webp"
   },
   {
     "id": "kokosmilch",
@@ -958,7 +1026,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A halved fresh coconut beside a small bowl of thick white coconut milk. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kokosmilch.webp"
   },
   {
     "id": "fisch",
@@ -985,7 +1055,9 @@
     "vegan": false,
     "vegetarian": false,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh raw white fish fillet on a pale wooden board with a lemon slice and dill. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/fisch.webp"
   },
   {
     "id": "chilipulver",
@@ -1014,7 +1086,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of vibrant red chili powder with a few dried red chilies beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/chilipulver.webp"
   },
   {
     "id": "chiliflocken",
@@ -1046,7 +1120,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of crushed red chili flakes with visible seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/chiliflocken.webp"
   },
   {
     "id": "cayennepfeffer",
@@ -1074,7 +1150,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small pile of fine bright red cayenne pepper powder on a small white dish. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/cayennepfeffer.webp"
   },
   {
     "id": "gochugaru",
@@ -1104,7 +1182,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of coarse bright red Korean gochugaru chili flakes. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/gochugaru.webp"
   },
   {
     "id": "gochujang",
@@ -1132,7 +1212,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small white bowl of glossy deep red Korean chili paste with a spoon. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/gochujang.webp"
   },
   {
     "id": "paprikapulver-edelsuess",
@@ -1160,7 +1242,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of bright red sweet paprika powder with a whole red paprika pod beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/paprikapulver-edelsuess.webp"
   },
   {
     "id": "paprikapulver-rosenscharf",
@@ -1192,7 +1276,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of red-orange hot paprika powder with a dried red pepper beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/paprikapulver-rosenscharf.webp"
   },
   {
     "id": "paprikapulver-gelb",
@@ -1219,7 +1305,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of golden yellow paprika powder with a small yellow pepper beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/paprikapulver-gelb.webp"
   },
   {
     "id": "paprikapulver-geraeuchert",
@@ -1246,7 +1334,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of smoky deep red-brown smoked paprika powder. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/paprikapulver-geraeuchert.webp"
   },
   {
     "id": "zwiebel-gelb",
@@ -1275,7 +1365,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two golden-yellow onions with dry papery skin, one cut in half. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zwiebel-gelb.webp"
   },
   {
     "id": "zwiebel-rot",
@@ -1304,7 +1396,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two red onions with glossy purple skin, one cut in half showing purple rings. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zwiebel-rot.webp"
   },
   {
     "id": "zwiebel-weiss",
@@ -1333,7 +1427,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two white onions with pale papery skin, one halved. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zwiebel-weiss.webp"
   },
   {
     "id": "schalotte",
@@ -1362,7 +1458,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small cluster of elongated shallots with copper-brown skin, one peeled. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/schalotte.webp"
   },
   {
     "id": "fruehlingszwiebel",
@@ -1388,7 +1486,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh bunch of spring onions with white bases and green tops. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/fruehlingszwiebel.webp"
   },
   {
     "id": "lauch",
@@ -1414,7 +1514,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole fresh leek with a white stalk and dark green tops, trimmed. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/lauch.webp"
   },
   {
     "id": "knoblauch-gruen",
@@ -1443,7 +1545,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh green garlic shoots and young garlic bulbs. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/knoblauch-gruen.webp"
   },
   {
     "id": "knoblauch-franzoesisch",
@@ -1471,7 +1575,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of broad flat garlic chives with delicate white flower buds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/knoblauch-franzoesisch.webp"
   },
   {
     "id": "knoblauch-fermentiert",
@@ -1499,7 +1605,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two glossy black fermented garlic cloves on a small white dish. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/knoblauch-fermentiert.webp"
   },
   {
     "id": "hirse",
@@ -1528,7 +1636,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of golden millet grains with a few grains scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/hirse.webp"
   },
   {
     "id": "bulgur",
@@ -1556,7 +1666,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of golden-brown bulgur wheat grains. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/bulgur.webp"
   },
   {
     "id": "couscous",
@@ -1584,7 +1696,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of pale golden fine couscous grains. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/couscous.webp"
   },
   {
     "id": "haferflocken",
@@ -1613,7 +1727,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of rolled oat flakes with a wooden spoon. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/haferflocken.webp"
   },
   {
     "id": "buchweizen",
@@ -1641,7 +1757,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of triangular brown buckwheat groats. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/buchweizen.webp"
   },
   {
     "id": "reis-jasmin",
@@ -1669,7 +1787,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of uncooked long-grain white jasmine rice with a few grains spilled. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/reis-jasmin.webp"
   },
   {
     "id": "reis-wild",
@@ -1697,7 +1817,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dark long wild rice grains. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/reis-wild.webp"
   },
   {
     "id": "reis-basmati",
@@ -1725,7 +1847,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of long slender white basmati rice grains. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/reis-basmati.webp"
   },
   {
     "id": "reis-rundkorn",
@@ -1753,7 +1877,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of short-grain round white rice grains. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/reis-rundkorn.webp"
   },
   {
     "id": "reismehl",
@@ -1781,7 +1907,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of fine white rice flour with a small wooden scoop. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/reismehl.webp"
   },
   {
     "id": "kartoffel-frueh",
@@ -1810,7 +1938,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A few small thin-skinned new potatoes with a little soil in a small wooden bowl. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kartoffel-frueh.webp"
   },
   {
     "id": "kartoffel-festkochend",
@@ -1839,7 +1969,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small pile of firm yellow waxy potatoes, unpeeled. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kartoffel-festkochend.webp"
   },
   {
     "id": "kartoffel-halbfestkochend",
@@ -1868,7 +2000,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small pile of medium all-purpose potatoes, one halved showing pale flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kartoffel-halbfestkochend.webp"
   },
   {
     "id": "kartoffel-mehligkochend",
@@ -1897,7 +2031,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two large floury potatoes, one cut open showing fluffy white interior. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kartoffel-mehligkochend.webp"
   },
   {
     "id": "suesskartoffel",
@@ -1929,7 +2065,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two reddish-brown sweet potatoes, one halved showing bright orange flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/suesskartoffel.webp"
   },
   {
     "id": "feta-schaf",
@@ -1959,7 +2097,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A block of white sheep milk feta cheese in a shallow white dish with a little brine. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/feta-schaf.webp"
   },
   {
     "id": "feta-kuh",
@@ -1993,7 +2133,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A block of white cow milk feta cheese on a small plate, slightly crumbly. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/feta-kuh.webp"
   },
   {
     "id": "feta-ziege",
@@ -2023,7 +2165,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A block of creamy white goat milk feta cheese on a small plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/feta-ziege.webp"
   },
   {
     "id": "pfeffer-schwarz",
@@ -2056,7 +2200,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of whole black peppercorns with a small wooden scoop. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-schwarz.webp"
   },
   {
     "id": "pfeffer-weiss",
@@ -2089,7 +2235,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of whole pale white peppercorns with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-weiss.webp"
   },
   {
     "id": "pfeffer-gruen",
@@ -2122,7 +2270,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of whole green peppercorns with a few on a small spoon. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-gruen.webp"
   },
   {
     "id": "pfeffer-rosa",
@@ -2155,7 +2305,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried pink peppercorns still attached to fine stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-rosa.webp"
   },
   {
     "id": "pfeffer-szechuan",
@@ -2189,7 +2341,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of reddish-brown Szechuan peppercorns with open husks. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-szechuan.webp"
   },
   {
     "id": "korianderblatt",
@@ -2227,7 +2381,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh green coriander leaves with stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/korianderblatt.webp"
   },
   {
     "id": "koriandersamen",
@@ -2258,7 +2414,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of round tan coriander seeds with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/koriandersamen.webp"
   },
   {
     "id": "nelken",
@@ -2289,7 +2447,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of whole dried cloves with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/nelken.webp"
   },
   {
     "id": "liebstoeckel",
@@ -2327,7 +2487,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh green lovage leaves and stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/liebstoeckel.webp"
   },
   {
     "id": "rosmarin-frisch",
@@ -2366,7 +2528,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A few fresh green rosemary sprigs tied with natural twine. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rosmarin-frisch.webp"
   },
   {
     "id": "rosmarin-gerebelt",
@@ -2391,7 +2555,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried rosemary needles. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rosmarin-gerebelt.webp"
   },
   {
     "id": "oregano",
@@ -2430,7 +2596,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried oregano leaves beside a fresh oregano sprig. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/oregano.webp"
   },
   {
     "id": "thymian",
@@ -2468,7 +2636,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh thyme sprigs with tiny leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/thymian.webp"
   },
   {
     "id": "basilikum",
@@ -2506,7 +2676,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh bunch of green basil leaves with stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/basilikum.webp"
   },
   {
     "id": "petersilie",
@@ -2544,7 +2716,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh bunch of flat-leaf parsley with stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/petersilie.webp"
   },
   {
     "id": "dill",
@@ -2582,7 +2756,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh bunch of feathery green dill with stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/dill.webp"
   },
   {
     "id": "schnittlauch",
@@ -2620,7 +2796,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A tied bundle of fresh green chives. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/schnittlauch.webp"
   },
   {
     "id": "majoran",
@@ -2658,7 +2836,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh marjoram sprigs. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/majoran.webp"
   },
   {
     "id": "salbei",
@@ -2696,7 +2876,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Three fresh velvety grey-green sage leaves on a small dish. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/salbei.webp"
   },
   {
     "id": "estragon",
@@ -2734,7 +2916,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh slender tarragon leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/estragon.webp"
   },
   {
     "id": "bohnenkraut",
@@ -2772,7 +2956,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh green savory herb sprigs. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/bohnenkraut.webp"
   },
   {
     "id": "baerlauch",
@@ -2810,7 +2996,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh bunch of broad wild garlic leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/baerlauch.webp"
   },
   {
     "id": "lorbeerblatt",
@@ -2840,7 +3028,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A few dried olive-green bay leaves scattered on a small white dish. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/lorbeerblatt.webp"
   },
   {
     "id": "kuemmel",
@@ -2870,7 +3060,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of caraway seeds with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kuemmel.webp"
   },
   {
     "id": "fenchelsamen",
@@ -2900,7 +3092,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of greenish-brown fennel seeds with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/fenchelsamen.webp"
   },
   {
     "id": "kreuzkuemmel",
@@ -2931,7 +3125,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of cumin seeds with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kreuzkuemmel.webp"
   },
   {
     "id": "muskatnuss",
@@ -2962,7 +3158,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "One whole brown nutmeg seed and one halved nutmeg showing its patterned interior. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/muskatnuss.webp"
   },
   {
     "id": "zimt",
@@ -2993,7 +3191,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small pile of ground cinnamon beside two rolled cinnamon sticks. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zimt.webp"
   },
   {
     "id": "kardamom",
@@ -3024,7 +3224,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of green cardamom pods, some split open showing black seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kardamom.webp"
   },
   {
     "id": "kurkuma",
@@ -3053,7 +3255,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of bright yellow turmeric powder beside a piece of fresh turmeric root. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kurkuma.webp"
   },
   {
     "id": "ingwer",
@@ -3082,7 +3286,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh knobby ginger root with one cut slice showing pale yellow flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/ingwer.webp"
   },
   {
     "id": "senfkoerner",
@@ -3113,7 +3319,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of mixed yellow and brown mustard seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/senfkoerner.webp"
   },
   {
     "id": "wacholderbeeren",
@@ -3144,7 +3352,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dark blue-black dried juniper berries. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/wacholderbeeren.webp"
   },
   {
     "id": "piment",
@@ -3174,7 +3384,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried allspice berries with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/piment.webp"
   },
   {
     "id": "sternanis",
@@ -3205,7 +3417,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Three whole star anise pods on a small white dish. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sternanis.webp"
   },
   {
     "id": "safran",
@@ -3233,7 +3447,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small white dish of deep red saffron threads. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/safran.webp"
   },
   {
     "id": "vanilleschote",
@@ -3264,7 +3480,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two dark vanilla pods on a small plate, one split showing tiny seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/vanilleschote.webp"
   },
   {
     "id": "curryblaetter",
@@ -3292,7 +3510,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh glossy green curry leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/curryblaetter.webp"
   },
   {
     "id": "champignon-braun",
@@ -3327,7 +3547,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A handful of fresh brown chestnut mushrooms with firm rounded caps. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/champignon-braun.webp"
   },
   {
     "id": "shiitake",
@@ -3363,7 +3585,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Several fresh shiitake mushrooms with brown caps and pale stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/shiitake.webp"
   },
   {
     "id": "austernseitling",
@@ -3398,7 +3622,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A cluster of fresh oyster mushrooms with grey-white fan-shaped caps. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/austernseitling.webp"
   },
   {
     "id": "kraeuterseitling",
@@ -3433,7 +3659,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A cluster of fresh king oyster mushrooms with thick pale stems and small brown caps. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kraeuterseitling.webp"
   },
   {
     "id": "pfifferling",
@@ -3468,7 +3696,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A handful of fresh golden chanterelle mushrooms. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfifferling.webp"
   },
   {
     "id": "steinpilz",
@@ -3504,7 +3734,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two fresh porcini mushrooms with thick pale stems and brown caps. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/steinpilz.webp"
   },
   {
     "id": "steinpilz-getrocknet",
@@ -3540,7 +3772,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried porcini mushroom slices. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/steinpilz-getrocknet.webp"
   },
   {
     "id": "morchel",
@@ -3576,7 +3810,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Three fresh morel mushrooms with honeycomb-patterned caps and hollow stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/morchel.webp"
   },
   {
     "id": "enoki",
@@ -3611,7 +3847,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A bunch of fresh enoki mushrooms with long thin white stems and tiny caps. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/enoki.webp"
   },
   {
     "id": "mu-err-pilze",
@@ -3647,7 +3885,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried dark brown wood ear mushrooms. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/mu-err-pilze.webp"
   },
   {
     "id": "portobello",
@@ -3683,7 +3923,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two large fresh portobello mushrooms with broad brown caps. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/portobello.webp"
   },
   {
     "id": "chinakohl",
@@ -3715,7 +3957,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole napa cabbage with pale green crinkled leaves and white ribs. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/chinakohl.webp"
   },
   {
     "id": "daikon",
@@ -3741,7 +3985,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole white daikon radish with a cut section showing crisp white flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/daikon.webp"
   },
   {
     "id": "kimchi",
@@ -3768,7 +4014,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of fresh red fermented napa cabbage kimchi. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kimchi.webp"
   },
   {
     "id": "chilischote",
@@ -3796,7 +4044,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A few fresh red and green chili peppers, one halved showing pale seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/chilischote.webp"
   },
   {
     "id": "chili-getrocknet",
@@ -3825,7 +4075,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small pile of dried red chilies of different sizes. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/chili-getrocknet.webp"
   },
   {
     "id": "pfeffer-lang",
@@ -3859,7 +4111,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of long dried peppercorn spikes. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-lang.webp"
   },
   {
     "id": "pfeffer-kubeben",
@@ -3893,7 +4147,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dark dried cubeb peppercorns with tiny tails. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-kubeben.webp"
   },
   {
     "id": "pfeffer-paradieskoerner",
@@ -3927,7 +4183,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of brownish-grey grains of paradise seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-paradieskoerner.webp"
   },
   {
     "id": "pfeffer-aleppo",
@@ -3961,7 +4219,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of coarse red Aleppo pepper flakes with a little oil sheen. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pfeffer-aleppo.webp"
   },
   {
     "id": "linse-rot",
@@ -3992,7 +4252,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of split red lentils with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/linse-rot.webp"
   },
   {
     "id": "linse-gruen",
@@ -4023,7 +4285,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of green lentils with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/linse-gruen.webp"
   },
   {
     "id": "linse-beluga",
@@ -4054,7 +4318,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of small glossy black beluga lentils. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/linse-beluga.webp"
   },
   {
     "id": "linse-puy",
@@ -4085,7 +4351,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dark green speckled Puy lentils. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/linse-puy.webp"
   },
   {
     "id": "linse-gelb",
@@ -4116,7 +4384,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of split yellow lentils. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/linse-gelb.webp"
   },
   {
     "id": "linse-braun",
@@ -4147,7 +4417,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of brown lentils with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/linse-braun.webp"
   },
   {
     "id": "augenbohne",
@@ -4176,7 +4448,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried black-eyed peas with their characteristic black spots. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/augenbohne.webp"
   },
   {
     "id": "favabohne",
@@ -4205,7 +4479,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dried broad beans. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/favabohne.webp"
   },
   {
     "id": "kopfsalat",
@@ -4237,7 +4513,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole head of fresh green butterhead lettuce. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kopfsalat.webp"
   },
   {
     "id": "romana",
@@ -4269,7 +4547,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A head of fresh crisp romaine lettuce with upright green leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/romana.webp"
   },
   {
     "id": "rucola",
@@ -4301,7 +4581,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh arugula leaves with stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rucola.webp"
   },
   {
     "id": "feldsalat",
@@ -4333,7 +4615,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of fresh lamb lettuce rosettes. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/feldsalat.webp"
   },
   {
     "id": "eisbergsalat",
@@ -4365,7 +4649,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole crisp pale green iceberg lettuce head. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/eisbergsalat.webp"
   },
   {
     "id": "endivie",
@@ -4397,7 +4683,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A head of fresh endive with pale yellow-green leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/endivie.webp"
   },
   {
     "id": "radicchio",
@@ -4429,7 +4717,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A head of deep red radicchio with white veins. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/radicchio.webp"
   },
   {
     "id": "salatgurke",
@@ -4455,7 +4745,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh green cucumber, one whole and a few thick slices. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/salatgurke.webp"
   },
   {
     "id": "aubergine",
@@ -4481,7 +4773,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two glossy purple eggplants, one whole and one halved showing pale flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/aubergine.webp"
   },
   {
     "id": "blumenkohl",
@@ -4513,7 +4807,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole white cauliflower head with green outer leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/blumenkohl.webp"
   },
   {
     "id": "brokkoli",
@@ -4545,7 +4841,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh green broccoli head with dense florets and stalk. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/brokkoli.webp"
   },
   {
     "id": "spinat",
@@ -4572,7 +4870,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh baby spinach leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/spinat.webp"
   },
   {
     "id": "mangold",
@@ -4599,7 +4899,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh Swiss chard with red stems and green leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/mangold.webp"
   },
   {
     "id": "pak-choi",
@@ -4626,7 +4928,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two heads of fresh pak choi with green leaves and white stalks. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pak-choi.webp"
   },
   {
     "id": "okra",
@@ -4652,7 +4956,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small pile of fresh green okra pods. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/okra.webp"
   },
   {
     "id": "kuerbis-hokkaido",
@@ -4679,7 +4985,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole orange Hokkaido squash with a short green stem. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kuerbis-hokkaido.webp"
   },
   {
     "id": "kuerbis-butternuss",
@@ -4706,7 +5014,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole tan butternut squash beside a cut half showing orange flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kuerbis-butternuss.webp"
   },
   {
     "id": "fenchelknolle",
@@ -4732,7 +5042,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two fresh fennel bulbs with feathery green fronds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/fenchelknolle.webp"
   },
   {
     "id": "sellerie-knolle",
@@ -4762,7 +5074,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole knobbly celeriac bulb with roots and tops trimmed. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sellerie-knolle.webp"
   },
   {
     "id": "sellerie-stange",
@@ -4788,7 +5102,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh green celery stalks with leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sellerie-stange.webp"
   },
   {
     "id": "rosenkohl",
@@ -4820,7 +5136,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A cut stalk bearing several small green Brussels sprouts. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rosenkohl.webp"
   },
   {
     "id": "gruenkohl",
@@ -4852,7 +5170,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh curly dark green kale leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/gruenkohl.webp"
   },
   {
     "id": "kohlrabi",
@@ -4889,7 +5209,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two fresh pale green kohlrabi bulbs with trimmed leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kohlrabi.webp"
   },
   {
     "id": "pastinake",
@@ -4919,7 +5241,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two cream-colored parsnips with their tops trimmed. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/pastinake.webp"
   },
   {
     "id": "steckruebe",
@@ -4949,7 +5273,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A whole swede with waxed yellow skin and a cut piece showing pale flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/steckruebe.webp"
   },
   {
     "id": "spitzkohl",
@@ -4981,7 +5307,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A pointed pale green cabbage head. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/spitzkohl.webp"
   },
   {
     "id": "wirsing",
@@ -5013,7 +5341,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A head of crinkled dark green savoy cabbage. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/wirsing.webp"
   },
   {
     "id": "mais",
@@ -5041,7 +5371,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two fresh yellow corn cobs, one with its husk partly open. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/mais.webp"
   },
   {
     "id": "kochbanane",
@@ -5069,7 +5401,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two green-yellow plantains with firm unpeeled skin. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kochbanane.webp"
   },
   {
     "id": "yamswurzel",
@@ -5097,7 +5431,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A brown-skinned yam tuber beside a cut piece showing white flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/yamswurzel.webp"
   },
   {
     "id": "bohnen-gruen",
@@ -5126,7 +5462,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small handful of fresh green beans. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/bohnen-gruen.webp"
   },
   {
     "id": "papaya",
@@ -5153,7 +5491,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A green unripe papaya beside a halved papaya showing pale flesh and seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/papaya.webp"
   },
   {
     "id": "avocado",
@@ -5180,7 +5520,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A ripe dark-green avocado, one whole and one halved showing the pit. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/avocado.webp"
   },
   {
     "id": "tahin",
@@ -5207,7 +5549,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of creamy beige tahini sesame paste with a spoon. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/tahin.webp"
   },
   {
     "id": "tamarinde",
@@ -5235,7 +5579,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A block of dark brown tamarind paste beside a few tamarind pods. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/tamarinde.webp"
   },
   {
     "id": "berbere",
@@ -5263,7 +5609,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of vibrant red-brown Berbere spice blend. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/berbere.webp"
   },
   {
     "id": "ras-el-hanout",
@@ -5291,7 +5639,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of warm brown Ras el-Hanout spice mixture. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/ras-el-hanout.webp"
   },
   {
     "id": "baharat",
@@ -5319,7 +5669,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of dark brown Baharat spice blend. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/baharat.webp"
   },
   {
     "id": "zaatar",
@@ -5347,7 +5699,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of green-brown Zaatar herb and sesame blend. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zaatar.webp"
   },
   {
     "id": "sumach",
@@ -5375,7 +5729,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of deep red sumac powder. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sumach.webp"
   },
   {
     "id": "harissa",
@@ -5402,7 +5758,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of red harissa chili paste with a little oil drizzled on top. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/harissa.webp"
   },
   {
     "id": "datteln",
@@ -5429,7 +5787,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small pile of glossy dark brown dates on a small white dish. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/datteln.webp"
   },
   {
     "id": "granatapfelsirup",
@@ -5457,7 +5817,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small glass bowl of dark pomegranate molasses beside a few fresh pomegranate seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/granatapfelsirup.webp"
   },
   {
     "id": "sesam",
@@ -5483,7 +5845,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of pale sesame seeds with a few scattered beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sesam.webp"
   },
   {
     "id": "kokosraspeln",
@@ -5509,7 +5873,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of shredded dried white coconut. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/kokosraspeln.webp"
   },
   {
     "id": "weinblaetter",
@@ -5538,7 +5904,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A neat stack of rolled vine leaves in brine on a small white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/weinblaetter.webp"
   },
   {
     "id": "filoteig",
@@ -5567,7 +5935,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fanned stack of thin translucent phyllo pastry sheets. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/filoteig.webp"
   },
   {
     "id": "reisnudeln",
@@ -5595,7 +5965,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A bundle of dried flat white rice noodles tied with a thin band. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/reisnudeln.webp"
   },
   {
     "id": "glasnudeln",
@@ -5623,7 +5995,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A bundle of dried transparent glass noodles. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/glasnudeln.webp"
   },
   {
     "id": "reisbandnudeln",
@@ -5651,7 +6025,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A bundle of wide dried flat rice ribbon noodles. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/reisbandnudeln.webp"
   },
   {
     "id": "maismehl",
@@ -5678,7 +6054,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of fine pale yellow cornmeal with a small scoop. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/maismehl.webp"
   },
   {
     "id": "tofu",
@@ -5710,7 +6088,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A block of firm white tofu beside a slice showing its smooth interior. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/tofu.webp"
   },
   {
     "id": "erdnuesse",
@@ -5738,7 +6118,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of roasted peanuts, some shelled and some in their shells. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/erdnuesse.webp"
   },
   {
     "id": "galgant",
@@ -5769,7 +6151,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh knobby galangal rhizome with a few cut slices showing pale pinkish rings. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/galgant.webp"
   },
   {
     "id": "zitronengras",
@@ -5796,7 +6180,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A few fresh pale green lemongrass stalks with trimmed bases. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/zitronengras.webp"
   },
   {
     "id": "limettenblaetter",
@@ -5823,7 +6209,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bunch of fresh glossy dark green kaffir lime leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/limettenblaetter.webp"
   },
   {
     "id": "minze",
@@ -5863,7 +6251,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A fresh bunch of green mint leaves with stems. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/minze.webp"
   },
   {
     "id": "walnuss",
@@ -5890,7 +6280,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of shelled walnut halves beside two whole walnuts in their shells. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/walnuss.webp"
   },
   {
     "id": "paneer",
@@ -5921,7 +6313,9 @@
     "vegan": false,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A block of firm white paneer cheese cut into neat cubes. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/paneer.webp"
   },
   {
     "id": "cashewkerne",
@@ -5948,7 +6342,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of roasted cashew nuts. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/cashewkerne.webp"
   },
   {
     "id": "mett",
@@ -5974,7 +6370,9 @@
     "vegan": false,
     "vegetarian": false,
     "halal": false,
-    "kosher": false
+    "kosher": false,
+    "imagePrompt": "A classic German Mettigel appetizer: raw pork mince formed into a small hedgehog shape with finely chopped onion pieces, served on a simple white ceramic plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/mett.webp"
   },
   {
     "id": "matjes",
@@ -6002,7 +6400,9 @@
     "vegan": false,
     "vegetarian": false,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two matjes herring fillets on a small plate with a few thin onion rings. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/matjes.webp"
   },
   {
     "id": "hering",
@@ -6029,7 +6429,9 @@
     "vegan": false,
     "vegetarian": false,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two fresh raw herring fillets on a pale wooden board with a lemon wedge. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/hering.webp"
   },
   {
     "id": "red-snapper",
@@ -6057,7 +6459,9 @@
     "vegan": false,
     "vegetarian": false,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two fresh red snapper fillets with silvery-red skin on a pale wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/red-snapper.webp"
   },
   {
     "id": "schwarzbrot",
@@ -6086,7 +6490,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A sliced loaf of dark German rye bread with a dense crumb. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/schwarzbrot.webp"
   },
   {
     "id": "tortilla",
@@ -6115,7 +6521,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A neat stack of soft round wheat tortillas. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/tortilla.webp"
   },
   {
     "id": "rote-bete",
@@ -6146,7 +6554,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "Two whole beetroots, one halved showing ruby-red rings, with a few leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rote-bete.webp"
   },
   {
     "id": "mango",
@@ -6174,7 +6584,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A ripe mango, one whole and one cheek cut into a grid of cubes. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/mango.webp"
   },
   {
     "id": "sprossen",
@@ -6207,7 +6619,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of fresh mixed sprouts with delicate white stems and green tips. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sprossen.webp"
   },
   {
     "id": "karamellisierte-zwiebeln",
@@ -6238,7 +6652,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of deep golden caramelized onion slices. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/karamellisierte-zwiebeln.webp"
   },
   {
     "id": "sanddorn",
@@ -6265,7 +6681,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A branch of bright orange sea buckthorn berries with narrow silver-green leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sanddorn.webp"
   },
   {
     "id": "preiselbeeren",
@@ -6292,7 +6710,9 @@
     "vegan": true,
     "vegetarian": true,
     "halal": true,
-    "kosher": true
+    "kosher": true,
+    "imagePrompt": "A small bowl of bright red lingonberries with a few small green leaves. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/preiselbeeren.webp"
   },
   {
     "id": "rentier",
@@ -6319,6 +6739,8 @@
     "vegan": false,
     "vegetarian": false,
     "halal": false,
-    "kosher": false
+    "kosher": false,
+    "imagePrompt": "Thin lean slices of raw reindeer meat arranged on a pale wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rentier.webp"
   }
 ]

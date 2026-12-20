@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature with action-dependent reverse scheduling, the Step Tests feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization, the Catalog Info Pages feature, the Menu feature and the Menu Service Photos feature are implemented and build successfully. Prep Requirements, Time Management, Assistants, Recipe Editor, Catalog Info Pages, Menu, Step Tests and Menu Service Photos await user approval for their latest changes. The Catalog Relations feature is implemented and awaits user approval. Equipment Mode now supports capability-based automatic and contextual tool replacement (plancha, teppan, kitchen machine with whisk/mixers/scale/pot/stove, bread slicing machine, moulinette, blender), full recipe flow variants and grill and teppan equipment; its latest changes await user approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature with action-dependent reverse scheduling, the Step Tests feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization, the Catalog Info Pages feature with cookbook-style ingredient and equipment images, the Menu feature and the Menu Service Photos feature are implemented and build successfully. Prep Requirements, Time Management, Assistants, Recipe Editor, Catalog Info Pages, Menu, Step Tests and Menu Service Photos await user approval for their latest changes. The Catalog Relations feature is implemented and awaits user approval. Equipment Mode now supports capability-based automatic and contextual tool replacement (plancha, teppan, kitchen machine with whisk/mixers/scale/pot/stove, bread slicing machine, moulinette, blender), full recipe flow variants and grill and teppan equipment; its latest changes await user approval.
 
 ## Feature Status
 
@@ -32,7 +32,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Prep Requirements](specs/prep-requirements/state.md) | implemented | pending user approval | Action-dependent advance tasks reverse scheduled from target step, derived lead time, flow placement |
 | [Assistants](specs/assistants/state.md) | implemented | pending user approval | Auto role split with time plan assignments and processings subtasks, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
 | [Menu](specs/menu/state.md) | implemented | pending user approval | Named multi-course menus, per-entry portions and compiler config, global backward timeline from serving, solo Chef lane and team roles with QR handoff |
-| [Catalog Info Pages](specs/catalog-info-pages/state.md) | implemented | pending user approval | Ingredient and equipment info pages, labeled identity-only search results, per-item recipe flow links, enriched equipment descriptions |
+| [Catalog Info Pages](specs/catalog-info-pages/state.md) | implemented | pending user approval | Ingredient and equipment info pages, labeled identity-only search results, per-item recipe flow links, enriched equipment descriptions, cookbook-style catalog images |
 | [Step Tests](specs/step-tests/state.md) | implemented | pending user approval | Optional tests on steps, variants and preparation tasks, common templates, cooking confirmation gate, editor authoring, seeded checks |
 | [Menu Service Photos](specs/menu-service-photos/state.md) | implemented | pending user approval | Per-dish plating reference photos with notes, local compressed storage, QR photo-count hints, dedicated `Service!` serving and decoration phase |
 | [Catalog Relations](specs/catalog-relations/state.md) | implemented | pending user approval | Related recipes with curated links and fallback, ingredient and equipment similar/replacement relations, equipment processing references, editor authoring and full seed content |
@@ -49,6 +49,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Added basic egg recipes: Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei in the German classics plus Tamagoyaki (Tamago) in the Asian cuisine, each with an incrementally generated realistic editorial WebP preview.
 - Added regional German, North Sea and camping recipes: Schweine- and Gemüsesülze, Leber- and Gemüsetterrine, Töttchen, Pfefferpotthast, Pickert, Pumpernickel, Obatzter, Weißwurst, Dampfnudeln, Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen, Thüringer Klöße, Thüringer Rostbratwurst, Sächsische Quarkkeulchen, Dresdner Stollen, Sylter Krabbensalat, Norderneyer Fischsuppe and four camping dishes under `Blitzschnell`, with camping stove and cookware added to the equipment catalog and incrementally generated realistic editorial WebP previews for every recipe.
 - Every recipe preview is a realistic editorial WebP photograph under `public/media/recipes/`, generated incrementally with `npm run recipe-previews` through local ComfyUI FLUX.1 Krea Dev fp8 with deterministic per-dish prompts and special recipe overrides, and converted with `sharp`.
+- Every ingredient and equipment catalog entry carries a representative cookbook-style `imagePrompt` and a 768x576 WebP reference image under `public/media/ingredients/` or `public/media/equipment/`, generated with `npm run catalog-images` through local ComfyUI Z-Image-Turbo int8 and shown on info pages, search cards, ingredient check-in rows and equipment selection rows.
 - Equipment catalog expanded with an electric blender, mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill, bowl, fermentation glass, microwave, microwave-safe lidded dish, camping stove and camping cookware.
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
 - Existing recipes link ingredients to the ingredient reference database and list only accessories and appliances that match their content.
@@ -87,12 +88,13 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - `npm run build`
 - `npm run preview`
 - `npm run recipe-previews`
+- `npm run catalog-images`
 
 ## Open Points Needing User Input
 
 - Review and approve the updated Equipment Mode with replacement-aware alternatives, full flow variants and grill and teppan equipment.
 - Review and approve the Catalog Relations feature.
-- Review and approve the Catalog Info Pages feature.
+- Review and approve the Catalog Info Pages feature, including the new cookbook-style ingredient and equipment images.
 - Review and approve the Step Tests feature, including common templates and seeded checks.
 - Provide own food photographs where available; they take precedence over the generated realistic editorial recipe previews.
 - Review and approve the Menu feature.

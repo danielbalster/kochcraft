@@ -30,7 +30,9 @@
         "geschaehlt",
         "entkernt",
         "geputzt"
-      ]
+      ],
+      "imagePrompt": "A sharp stainless-steel chef knife with a plain unmarked polished blade and handle lying diagonally. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/messer.webp"
     },
     {
       "id": "schneidebrett",
@@ -62,7 +64,9 @@
         "entkernt",
         "geputzt",
         "bereitlegen"
-      ]
+      ],
+      "imagePrompt": "A rectangular wooden cutting board with a simple handle hole. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/schneidebrett.webp"
     },
     {
       "id": "schaeler",
@@ -80,7 +84,9 @@
         "geschaehlt",
         "geputzt",
         "entkernt"
-      ]
+      ],
+      "imagePrompt": "A stainless-steel Y-shaped vegetable peeler. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/schaeler.webp"
     },
     {
       "id": "schneebesen",
@@ -98,7 +104,9 @@
         "verruehren",
         "mischen",
         "schlagen"
-      ]
+      ],
+      "imagePrompt": "A stainless-steel balloon whisk. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/schneebesen.webp"
     },
     {
       "id": "waage",
@@ -113,7 +121,9 @@
       "processingIds": [
         "wiegen",
         "abwiegen"
-      ]
+      ],
+      "imagePrompt": "A compact white digital kitchen scale with a clean weighing platform. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/waage.webp"
     },
     {
       "id": "messbecher",
@@ -129,7 +139,9 @@
         "abmessen",
         "abwiegen",
         "wiegen"
-      ]
+      ],
+      "imagePrompt": "A clear glass measuring jug with raised measurement lines and a handle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/messbecher.webp"
     },
     {
       "id": "sieb",
@@ -148,7 +160,9 @@
         "waschen",
         "gewaschen",
         "abspuelen"
-      ]
+      ],
+      "imagePrompt": "A fine stainless-steel mesh sieve with a long handle and hanging loop. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/sieb.webp"
     },
     {
       "id": "schuessel",
@@ -169,7 +183,9 @@
         "bereitlegen",
         "abdecken",
         "teilen"
-      ]
+      ],
+      "imagePrompt": "A large cream ceramic mixing bowl with a wide rim. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/schuessel.webp"
     },
     {
       "id": "moerser",
@@ -189,7 +205,9 @@
         "mahlen",
         "hacken",
         "mischen"
-      ]
+      ],
+      "imagePrompt": "A heavy grey granite mortar with its matching pestle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/moerser.webp"
     },
     {
       "id": "gewuerzmuehle",
@@ -210,7 +228,9 @@
       "processingIds": [
         "mahlen",
         "zerdrueckt"
-      ]
+      ],
+      "imagePrompt": "A classic wooden spice mill with a turned handle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/gewuerzmuehle.webp"
     },
     {
       "id": "knoblauchpresse",
@@ -229,7 +249,9 @@
         "zerdrueckt",
         "pressen",
         "fein-gehackt"
-      ]
+      ],
+      "imagePrompt": "A stainless-steel garlic press with a hinged basket. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/knoblauchpresse.webp"
     },
     {
       "id": "muskatreibe",
@@ -247,7 +269,9 @@
       "processingIds": [
         "reiben",
         "gerieben"
-      ]
+      ],
+      "imagePrompt": "A small stainless-steel nutmeg grater beside a whole nutmeg. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/muskatreibe.webp"
     },
     {
       "id": "kartoffelpresse",
@@ -265,7 +289,9 @@
       "processingIds": [
         "zerdrueckt",
         "passiert"
-      ]
+      ],
+      "imagePrompt": "A stainless-steel potato ricer with side handles and perforated basket. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/kartoffelpresse.webp"
     },
     {
       "id": "zitruspresse",
@@ -279,7 +305,9 @@
       ],
       "processingIds": [
         "pressen"
-      ]
+      ],
+      "imagePrompt": "A manual stainless-steel citrus press with a half lemon in the basket. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/zitruspresse.webp"
     },
     {
       "id": "topf",
@@ -307,7 +335,9 @@
         "abtropfen",
         "wenden",
         "abdecken"
-      ]
+      ],
+      "imagePrompt": "A tall stainless-steel cooking pot with two side handles and a matching lid. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/topf.webp"
     },
     {
       "id": "pfanne",
@@ -332,7 +362,9 @@
         "teilen",
         "mischen",
         "verruehren"
-      ]
+      ],
+      "imagePrompt": "A black cast-iron frying pan with a long handle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/pfanne.webp"
     },
     {
       "id": "herd",
@@ -353,7 +385,9 @@
         "frittiert",
         "erhitzen",
         "schmelzen"
-      ]
+      ],
+      "imagePrompt": "A freestanding white electric cooktop with four round ceramic cooking zones. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/herd.webp"
     },
     {
       "id": "induktion",
@@ -374,7 +408,9 @@
         "frittiert",
         "erhitzen",
         "schmelzen"
-      ]
+      ],
+      "imagePrompt": "A sleek black glass induction cooktop with four outlined cooking zones. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/induktion.webp"
     },
     {
       "id": "schoepfer",
@@ -389,7 +425,9 @@
       "processingIds": [
         "abtropfen",
         "abgiessen"
-      ]
+      ],
+      "imagePrompt": "A stainless-steel slotted skimmer spoon with a long handle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/schoepfer.webp"
     },
     {
       "id": "dampfgarer",
@@ -408,7 +446,9 @@
         "gekocht",
         "abtropfen",
         "vorheizen"
-      ]
+      ],
+      "imagePrompt": "A multi-tier stainless-steel electric food steamer with a lid. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/dampfgarer.webp"
     },
     {
       "id": "plancha",
@@ -436,7 +476,9 @@
       "heatUpMinutes": 10,
       "autoReplacesIds": [
         "pfanne"
-      ]
+      ],
+      "imagePrompt": "A heavy black steel plancha griddle plate with a short handle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/plancha.webp"
     },
     {
       "id": "teppan",
@@ -467,7 +509,9 @@
       "heatUpMinutes": 10,
       "autoReplacesIds": [
         "pfanne"
-      ]
+      ],
+      "imagePrompt": "A flat rectangular black teppanyaki griddle plate with side handles. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/teppan.webp"
     },
     {
       "id": "gasgrill",
@@ -494,7 +538,9 @@
       "heatUpMinutes": 10,
       "replacesIds": [
         "pfanne"
-      ]
+      ],
+      "imagePrompt": "A stainless-steel gas grill with an open lid showing the cooking grates. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/gasgrill.webp"
     },
     {
       "id": "holzkohlegrill",
@@ -521,7 +567,9 @@
       "heatUpMinutes": 20,
       "replacesIds": [
         "pfanne"
-      ]
+      ],
+      "imagePrompt": "A classic black kettle charcoal grill with a round grate and ash catcher. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/holzkohlegrill.webp"
     },
     {
       "id": "backofen",
@@ -543,7 +591,9 @@
         "vorheizen",
         "erhitzen",
         "wenden"
-      ]
+      ],
+      "imagePrompt": "A built-in stainless-steel oven with a glass door and control knobs. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/backofen.webp"
     },
     {
       "id": "backblech",
@@ -559,7 +609,9 @@
         "gebacken",
         "vorheizen",
         "wenden"
-      ]
+      ],
+      "imagePrompt": "A dark steel baking tray beside a rectangular ceramic baking dish. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/backblech.webp"
     },
     {
       "id": "airfryer",
@@ -586,7 +638,9 @@
         "wenden",
         "teilen"
       ],
-      "heatUpMinutes": 5
+      "heatUpMinutes": 5,
+      "imagePrompt": "A compact black countertop air fryer with its pull-out basket slightly open. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/airfryer.webp"
     },
     {
       "id": "sousvide",
@@ -604,7 +658,9 @@
         "sous-vide-garen",
         "mariniert",
         "wenden"
-      ]
+      ],
+      "imagePrompt": "A stainless-steel sous-vide immersion circulator with a clamp and display panel. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/sousvide.webp"
     },
     {
       "id": "kuechenmaschine",
@@ -663,7 +719,9 @@
         "waage",
         "topf",
         "herd"
-      ]
+      ],
+      "imagePrompt": "A modern multifunction kitchen machine with a stainless mixing bowl, whisk and touch dial. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/kuechenmaschine.webp"
     },
     {
       "id": "mixer",
@@ -686,7 +744,9 @@
         "zerdrueckt",
         "mischen",
         "verruehren"
-      ]
+      ],
+      "imagePrompt": "A countertop stand blender with a tall glass jug and sturdy base. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/mixer.webp"
     },
     {
       "id": "blender",
@@ -737,7 +797,9 @@
             "zerkleiner"
           ]
         }
-      ]
+      ],
+      "imagePrompt": "A compact electric countertop blender with a clear jar and sharp stainless blade assembly. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/blender.webp"
     },
     {
       "id": "stabmixer",
@@ -759,7 +821,9 @@
         "zerdrueckt",
         "verruehren",
         "mischen"
-      ]
+      ],
+      "imagePrompt": "A stainless-steel immersion stick blender with a long shaft. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/stabmixer.webp"
     },
     {
       "id": "entsafter",
@@ -779,7 +843,9 @@
         "entsaften",
         "pressen",
         "abtropfen"
-      ]
+      ],
+      "imagePrompt": "A centrifugal juicer with a tall feed chute and stainless-steel body. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/entsafter.webp"
     },
     {
       "id": "fermentationsglas",
@@ -797,7 +863,9 @@
         "mariniert",
         "abdecken",
         "einweichen"
-      ]
+      ],
+      "imagePrompt": "A large clear glass fermentation jar with a clamp lid and airlock. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/fermentationsglas.webp"
     },
     {
       "id": "schnitzelklopfer",
@@ -812,7 +880,9 @@
       ],
       "processingIds": [
         "klopfen"
-      ]
+      ],
+      "imagePrompt": "A flat metal meat mallet with a textured face and wooden handle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/schnitzelklopfer.webp"
     },
     {
       "id": "rollmatte",
@@ -827,7 +897,9 @@
       "processingIds": [
         "rollen",
         "teilen"
-      ]
+      ],
+      "imagePrompt": "A rolled bamboo sushi mat tied with a thin string. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/rollmatte.webp"
     },
     {
       "id": "fritteuse",
@@ -851,7 +923,9 @@
         "wenden",
         "teilen"
       ],
-      "heatUpMinutes": 10
+      "heatUpMinutes": 10,
+      "imagePrompt": "A stainless-steel deep fryer with a wire frying basket. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/fritteuse.webp"
     },
     {
       "id": "mikrowelle",
@@ -873,7 +947,9 @@
         "schmelzen",
         "aufloesen",
         "abdecken"
-      ]
+      ],
+      "imagePrompt": "A compact white microwave oven with a glass door and simple control dials. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/mikrowelle.webp"
     },
     {
       "id": "mikrowellengeschirr",
@@ -892,7 +968,9 @@
         "schmelzen",
         "aufloesen",
         "abdecken"
-      ]
+      ],
+      "imagePrompt": "A heat-resistant glass bowl with a vented lid suitable for microwave cooking. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/mikrowellengeschirr.webp"
     },
     {
       "id": "muffinform",
@@ -907,7 +985,9 @@
       "processingIds": [
         "gebacken",
         "vorheizen"
-      ]
+      ],
+      "imagePrompt": "A metal muffin baking tin with twelve round cups. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/muffinform.webp"
     },
     {
       "id": "campingkocher",
@@ -927,7 +1007,9 @@
         "geschmort",
         "frittiert",
         "erhitzen"
-      ]
+      ],
+      "imagePrompt": "A compact portable gas camping stove with a single burner and folded pan supports. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/campingkocher.webp"
     },
     {
       "id": "campinggeschirr",
@@ -949,7 +1031,9 @@
         "mischen",
         "abgiessen",
         "abtropfen"
-      ]
+      ],
+      "imagePrompt": "A nested camping cook set with a small pot, frying pan and folding handles. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/campinggeschirr.webp"
     },
     {
       "id": "handmixer",
@@ -976,7 +1060,9 @@
         "mischen",
         "schlagen",
         "kneten"
-      ]
+      ],
+      "imagePrompt": "An electric hand mixer with two beaters attached. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/handmixer.webp"
     },
     {
       "id": "brotschneidemaschine",
@@ -1020,7 +1106,9 @@
         "schneiden",
         "in-scheiben-geschnitten",
         "teilen"
-      ]
+      ],
+      "imagePrompt": "An electric bread slicing machine with a side-mounted loaf cradle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/brotschneidemaschine.webp"
     },
     {
       "id": "moulinette",
@@ -1069,7 +1157,9 @@
         "schneiden",
         "mischen",
         "zerdrueckt"
-      ]
+      ],
+      "imagePrompt": "A compact electric food chopper with a small bowl and rotating blade. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/moulinette.webp"
     }
   ],
   "hygieneRules": [

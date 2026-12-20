@@ -45,6 +45,8 @@ Other commands:
 npm run typecheck
 npm run build
 npm run preview
+npm run recipe-previews
+npm run catalog-images
 ```
 
 `npm run build` performs TypeScript checks and creates the production PWA in `dist/`. `npm run preview` serves that build at the project base path.
