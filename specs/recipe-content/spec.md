@@ -56,6 +56,13 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 - The Asian cuisine provides Tamagoyaki (Tamago) as a Japanese rolled omelette side dish.
 - Each egg recipe includes German step instructions, timing, equipment, dietary flags and an incrementally generated realistic editorial preview.
 
+### Tandoori dishes
+
+- The Indian cuisine provides Tandoori Chicken with bone-in chicken marinated in spiced yogurt and cooked in the oven, with step and flow variants for the air fryer, gas grill and charcoal grill.
+- Tandoori Paneer offers the vegetarian counterpart with paneer, bell pepper and red onion and the same appliance variants.
+- Vegetarian Indian companions Aloo Paratha, Chana Chaat and Dal Palak keep the Indian category at roughly three quarters vegetarian recipes.
+- Every new recipe includes step instructions, timing, equipment, dietary flags, step tests where applicable and an incrementally generated realistic editorial preview.
+
 ### Regional German, North Sea and camping dishes
 
 - Sülzen and Terrinen are available as meat and vegetarian versions.

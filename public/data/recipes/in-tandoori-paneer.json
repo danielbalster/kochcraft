@@ -1,0 +1,687 @@
+{
+  "id": "in-tandoori-paneer",
+  "title": "Tandoori Paneer",
+  "description": "Paneerwürfel mit Paprika und Zwiebel aus würziger Joghurt-Gewürz-Marinade, im heißen Ofen goldbraun gegart. Dazu passen Basmatireis, Naan und ein Zitronenschnitz.",
+  "images": [
+    "media/recipes/in-tandoori-paneer.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Indisch",
+    "Scharf"
+  ],
+  "relatedRecipeIds": [
+    "in-paneer-tikka-masala",
+    "in-tandoori-chicken",
+    "in-palak-paneer",
+    "in-kadai-paneer"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 60,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "paneer",
+      "catalogId": "paneer",
+      "name": "Paneer",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Naturjoghurt",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Paprika",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Rapsöl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver (scharf)",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "alternatives": [
+        "Paprikapulver (edelsüß)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriandersamen",
+      "catalogId": "koriandersamen",
+      "name": "Koriandersamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garam-masala",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 1.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilipulver",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "gasgrill",
+      "mandatory": false
+    },
+    {
+      "id": "holzkohlegrill",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "garen",
+      "name": "Im Ofen garen",
+      "startMinute": 15,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "paneer",
+        "joghurt",
+        "paprika",
+        "zwiebel",
+        "zitrone",
+        "knoblauch",
+        "ingwer",
+        "oel",
+        "paprikapulver",
+        "kreuzkuemmel",
+        "koriandersamen",
+        "garam-masala",
+        "kurkuma",
+        "chilipulver",
+        "salz",
+        "korianderblatt"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "marinade-anruehren",
+      "title": "Marinade anrühren",
+      "description": "Joghurt mit Öl, Zitronensaft, gepresstem Knoblauch, fein geriebenem Ingwer und allen Gewürzen in einer Schüssel glatt verrühren.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "joghurt",
+        "zitrone",
+        "knoblauch",
+        "ingwer",
+        "oel",
+        "paprikapulver",
+        "kreuzkuemmel",
+        "koriandersamen",
+        "garam-masala",
+        "kurkuma",
+        "chilipulver",
+        "salz"
+      ],
+      "equipmentIds": [
+        "schuessel",
+        "zitruspresse",
+        "knoblauchpresse"
+      ]
+    },
+    {
+      "id": "paneer-marinieren",
+      "title": "Paneer marinieren",
+      "description": "Paneerwürfel und Gemüsestücke mit der Marinade vermengen und abgedeckt mindestens 1 Stunde kühl durchziehen lassen.",
+      "durationMinutes": 60,
+      "ingredientIds": [
+        "paneer",
+        "paprika",
+        "zwiebel",
+        "joghurt"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Marinade anrühren und Paneer einlegen",
+      "instruction": "Paneer in etwa 3 cm große Würfel schneiden. Paprika und Zwiebel in grobe Stücke teilen. Knoblauch pressen, Ingwer fein reiben und die Zitrone auspressen. Joghurt mit Öl, Paprikapulver, Kreuzkümmel, gemahlenem Koriandersamen, Garam Masala, Kurkuma, Chilipulver, Salz, Knoblauch, Ingwer und Zitronensaft glatt verrühren. Paneer und Gemüse in der Marinade wenden und zugedeckt mindestens 1 Stunde kühl marinieren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "paneer",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "paprika",
+          "form": "in Stücken"
+        },
+        {
+          "id": "zwiebel",
+          "form": "in Spalten"
+        },
+        {
+          "id": "joghurt",
+          "form": "Naturjoghurt"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "Paprikapulver"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "koriandersamen",
+          "form": "Koriandersamen"
+        },
+        {
+          "id": "garam-masala",
+          "form": "Garam Masala"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "chilipulver",
+          "form": "Chilipulver"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "nextHint": "Backofen auf 200 °C Ober-/Unterhitze vorheizen.",
+      "alertText": "Die Marinade ist fertig. Jetzt den Paneer durchziehen lassen."
+    },
+    {
+      "id": "im-ofen-garen",
+      "phaseId": "garen",
+      "title": "Paneer im Ofen garen",
+      "instruction": "Paneer mit Paprika und Zwiebel auf dem Backblech verteilen und im vorgeheizten Backofen bei 200 °C Ober-/Unterhitze 25 Minuten garen, bis der Paneer an den Kanten goldbraun ist. Nach der Hälfte der Zeit einmal wenden.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze, mittlere Schiene",
+      "ingredients": [
+        {
+          "id": "paneer",
+          "form": "mariniert"
+        },
+        {
+          "id": "paprika",
+          "form": "mariniert"
+        },
+        {
+          "id": "zwiebel",
+          "form": "mariniert"
+        }
+      ],
+      "variants": {
+        "airfryer": {
+          "instruction": "Paneer mit Gemüse in den Korb der Heißluftfritteuse geben und bei 180 °C 18 Minuten garen. Nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 18,
+          "equipmentState": "Heißluftfritteuse: 180 °C",
+          "equipmentIds": [
+            "airfryer"
+          ]
+        }
+      },
+      "alertText": "Der Paneer ist goldbraun. Jetzt anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Der Paneer ist an den Kanten goldbraun und weich, das Gemüse ist gar."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Paneer mit etwas Zitronensaft beträufeln, mit Koriander bestreuen und mit Basmatireis oder Naan servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "Koriander"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Fertig! Tandoori Paneer heiß servieren."
+    }
+  ],
+  "flowVariants": {
+    "airfryer": {
+      "name": "Heißluftfritteuse",
+      "description": "Paneer mit Gemüse im Korb statt im Backofen garen.",
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 15
+        },
+        {
+          "id": "garen",
+          "name": "Im Heißluftfritteusen-Korb garen",
+          "startMinute": 15,
+          "durationMinutes": 18
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 33,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 38,
+      "replacesEquipmentIds": [
+        "backblech"
+      ]
+    },
+    "gasgrill": {
+      "name": "Gasgrill",
+      "description": "Paneer und Gemüse auf dem Gasgrill statt im Ofen grillen.",
+      "steps": [
+        {
+          "id": "gasgrill-tandoori-paneer",
+          "phaseId": "garen",
+          "title": "Tandoori Paneer auf dem Gasgrill grillen",
+          "instruction": "Paneer und Gemüse auf dem heißen Rost bei mittlerer bis hoher direkter Hitze unter mehrmaligem Wenden 15 Minuten goldbraun grillen, bis der Paneer weich und das Gemüse gar ist.",
+          "durationMinutes": 15,
+          "equipmentIds": [
+            "gasgrill"
+          ],
+          "equipmentState": "Gasgrill: mittlere bis hohe direkte Hitze",
+          "ingredients": [
+            {
+              "id": "paneer",
+              "form": "mariniert"
+            },
+            {
+              "id": "paprika",
+              "form": "mariniert"
+            },
+            {
+              "id": "zwiebel",
+              "form": "mariniert"
+            }
+          ],
+          "replacesStepIds": [
+            "im-ofen-garen"
+          ],
+          "alertText": "Der Paneer ist goldbraun. Jetzt anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Der Paneer ist an den Kanten goldbraun und weich, das Gemüse ist gar."
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 15
+        },
+        {
+          "id": "garen",
+          "name": "Grillen",
+          "startMinute": 15,
+          "durationMinutes": 15
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 30,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 35,
+      "replacesEquipmentIds": [
+        "backblech",
+        "backofen"
+      ]
+    },
+    "holzkohlegrill": {
+      "name": "Holzkohlegrill",
+      "description": "Paneer und Gemüse auf dem Holzkohlegrill statt im Ofen grillen.",
+      "steps": [
+        {
+          "id": "holzkohlegrill-tandoori-paneer",
+          "phaseId": "garen",
+          "title": "Tandoori Paneer auf dem Holzkohlegrill grillen",
+          "instruction": "Holzkohlegrill etwa 10 Minuten vorheizen, bis die Kohle durchgeglüht ist. Paneer und Gemüse auf dem heißen Rost bei mittlerer direkter Hitze unter mehrmaligem Wenden 15 Minuten goldbraun grillen, bis der Paneer weich und das Gemüse gar ist.",
+          "durationMinutes": 25,
+          "equipmentIds": [
+            "holzkohlegrill"
+          ],
+          "equipmentState": "Holzkohlegrill: mittlere direkte Hitze",
+          "ingredients": [
+            {
+              "id": "paneer",
+              "form": "mariniert"
+            },
+            {
+              "id": "paprika",
+              "form": "mariniert"
+            },
+            {
+              "id": "zwiebel",
+              "form": "mariniert"
+            }
+          ],
+          "replacesStepIds": [
+            "im-ofen-garen"
+          ],
+          "alertText": "Der Paneer ist goldbraun. Jetzt anrichten.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Der Paneer ist an den Kanten goldbraun und weich, das Gemüse ist gar."
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 15
+        },
+        {
+          "id": "garen",
+          "name": "Grillen",
+          "startMinute": 15,
+          "durationMinutes": 25
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 40,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 45,
+      "replacesEquipmentIds": [
+        "backblech",
+        "backofen"
+      ]
+    }
+  }
+}

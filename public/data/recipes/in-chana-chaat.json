@@ -1,0 +1,360 @@
+{
+  "id": "in-chana-chaat",
+  "title": "Chana Chaat",
+  "description": "Würziger Kichererbsensnack mit Tomaten, roter Zwiebel, Gurke, Joghurt und Tamarinden-Dressing. Frisch, säuerlich und in wenigen Minuten zubereitet.",
+  "images": [
+    "media/recipes/in-chana-chaat.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Vorspeise",
+    "Indisch",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "in-aloo-paratha",
+    "in-tandoori-paneer",
+    "in-dal-palak",
+    "in-pakora"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 0,
+  "ingredients": [
+    {
+      "id": "kichererbsen",
+      "catalogId": "kichererbse",
+      "name": "Gekochte Kichererbsen",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Gekochte schwarze Linsen"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-rot",
+      "name": "Rote Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "gurke",
+      "catalogId": "salatgurke",
+      "name": "Salatgurke",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Naturjoghurt",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "tamarinde",
+      "catalogId": "tamarinde",
+      "name": "Tamarindenpaste",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Zitronensaft"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "alternatives": [
+        "Senföl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garam-masala",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilipulver",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 10,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Tomaten, Gurke, Zwiebel und Koriander waschen und wie in den Schritten beschrieben schneiden. Kichererbsen abgießen und abtropfen lassen.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "kichererbsen",
+        "tomate",
+        "zwiebel",
+        "gurke",
+        "korianderblatt"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "dressing-anruehren",
+      "title": "Dressing anrühren",
+      "description": "Tamarindenpaste mit Öl, Kreuzkümmel, Garam Masala, Chilipulver und Salz in einer kleinen Schüssel verrühren.",
+      "durationMinutes": 3,
+      "ingredientIds": [
+        "tamarinde",
+        "oel",
+        "kreuzkuemmel",
+        "garam-masala",
+        "chilipulver",
+        "salz"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse schneiden und Kichererbsen abtropfen",
+      "instruction": "Tomaten und Salatgurke in kleine Würfel, rote Zwiebel in feine Ringe schneiden. Koriander fein hacken. Kichererbsen abgießen, kalt abspülen und gut abtropfen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schoepfer"
+      ],
+      "ingredients": [
+        {
+          "id": "kichererbsen",
+          "form": "abgetropft"
+        },
+        {
+          "id": "tomate",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "zwiebel",
+          "form": "in Ringen"
+        },
+        {
+          "id": "gurke",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "fein gehackt"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Dressing anrühren."
+    },
+    {
+      "id": "mischen",
+      "phaseId": "anrichten",
+      "title": "Chaat mischen und anrichten",
+      "instruction": "Tamarindenpaste mit Öl, Kreuzkümmel, Garam Masala, Chilipulver und Salz in einer Schüssel verrühren. Kichererbsen, Tomaten, Gurke und Zwiebel zugeben und alles gut vermengen. Mit Joghurt beträufeln, mit Koriander bestreuen und sofort servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "tamarinde",
+          "form": "Tamarindenpaste"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "garam-masala",
+          "form": "Garam Masala"
+        },
+        {
+          "id": "chilipulver",
+          "form": "Chilipulver"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "kichererbsen",
+          "form": "Gekochte Kichererbsen"
+        },
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Rote Zwiebel"
+        },
+        {
+          "id": "gurke",
+          "form": "Salatgurke"
+        },
+        {
+          "id": "joghurt",
+          "form": "Naturjoghurt"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Chana Chaat frisch servieren."
+    }
+  ]
+}

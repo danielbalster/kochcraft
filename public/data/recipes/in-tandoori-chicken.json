@@ -1,0 +1,648 @@
+{
+  "id": "in-tandoori-chicken",
+  "title": "Tandoori Chicken",
+  "description": "Hähnchen aus würziger Joghurt-Gewürz-Marinade, kräftig durchgezogen und im heißen Ofen goldbraun gegart. Dazu passen Basmatireis, Naan und Zwiebelringe.",
+  "images": [
+    "media/recipes/in-tandoori-chicken.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Fleisch",
+    "Hauptgericht",
+    "Indisch",
+    "Scharf"
+  ],
+  "relatedRecipeIds": [
+    "in-chicken-tikka-masala",
+    "in-butter-chicken",
+    "in-chicken-biryani",
+    "in-kadai-chicken"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 120,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "name": "Hähnchenschenkel",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Paneer (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "joghurt",
+      "catalogId": "joghurt",
+      "name": "Naturjoghurt",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Sojajoghurt (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "alternatives": [
+        "Rapsöl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver (scharf)",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "alternatives": [
+        "Paprikapulver (edelsüß)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "koriandersamen",
+      "catalogId": "koriandersamen",
+      "name": "Koriandersamen",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garam-masala",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilipulver",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    },
+    {
+      "id": "gasgrill",
+      "mandatory": false
+    },
+    {
+      "id": "holzkohlegrill",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Im Ofen garen",
+      "startMinute": 10,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 40,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "haehnchen",
+        "joghurt",
+        "zitrone",
+        "knoblauch",
+        "ingwer",
+        "oel",
+        "paprikapulver",
+        "kreuzkuemmel",
+        "koriandersamen",
+        "garam-masala",
+        "kurkuma",
+        "chilipulver",
+        "salz",
+        "korianderblatt"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "marinade-anruehren",
+      "title": "Marinade anrühren",
+      "description": "Joghurt mit Öl, Zitronensaft, gepresstem Knoblauch, fein geriebenem Ingwer und allen Gewürzen in einer Schüssel glatt verrühren.",
+      "durationMinutes": 8,
+      "ingredientIds": [
+        "joghurt",
+        "zitrone",
+        "knoblauch",
+        "ingwer",
+        "oel",
+        "paprikapulver",
+        "kreuzkuemmel",
+        "koriandersamen",
+        "garam-masala",
+        "kurkuma",
+        "chilipulver",
+        "salz"
+      ],
+      "equipmentIds": [
+        "schuessel",
+        "zitruspresse",
+        "knoblauchpresse"
+      ]
+    },
+    {
+      "id": "tandoori-marinieren",
+      "title": "Hähnchen marinieren",
+      "description": "Hähnchen leicht einschneiden, mit der Marinade rundherum einreiben und abgedeckt mindestens 2 Stunden, am besten über Nacht, kühl marinieren.",
+      "durationMinutes": 120,
+      "ingredientIds": [
+        "haehnchen",
+        "joghurt"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Marinade anrühren und Hähnchen einlegen",
+      "instruction": "Hähnchen abspülen, trocken tupfen und an den Keulen oder im Fleisch leicht einschneiden. Knoblauch pressen, Ingwer fein reiben und die Zitrone auspressen. Joghurt mit Öl, Paprikapulver, Kreuzkümmel, gemahlenem Koriandersamen, Garam Masala, Kurkuma, Chilipulver, Salz, Knoblauch, Ingwer und Zitronensaft glatt verrühren. Hähnchen in der Marinade rundherum einreiben und zugedeckt mindestens 2 Stunden kühl marinieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "Hähnchenschenkel"
+        },
+        {
+          "id": "joghurt",
+          "form": "Naturjoghurt"
+        },
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        },
+        {
+          "id": "oel",
+          "form": "Olivenöl"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "Paprikapulver"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "koriandersamen",
+          "form": "Koriandersamen"
+        },
+        {
+          "id": "garam-masala",
+          "form": "Garam Masala"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "chilipulver",
+          "form": "Chilipulver"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "nextHint": "Backofen auf 220 °C Ober-/Unterhitze mit Grillfunktion vorheizen.",
+      "alertText": "Die Marinade ist fertig. Jetzt das Hähnchen durchziehen lassen."
+    },
+    {
+      "id": "im-ofen-garen",
+      "phaseId": "garen",
+      "title": "Hähnchen im Ofen garen",
+      "instruction": "Hähnchen auf dem Backblech verteilen und im vorgeheizten Backofen bei 220 °C Ober-/Unterhitze mit Grillfunktion 30 Minuten garen, bis die Haut goldbraun und knusprig ist. Nach der Hälfte der Zeit einmal wenden.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "220 °C Ober-/Unterhitze mit Grillfunktion, mittlere Schiene",
+      "ingredients": [
+        {
+          "id": "haehnchen",
+          "form": "mariniert"
+        }
+      ],
+      "variants": {
+        "airfryer": {
+          "instruction": "Hähnchen in den Korb der Heißluftfritteuse legen und bei 200 °C 25 Minuten garen. Nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 25,
+          "equipmentState": "Heißluftfritteuse: 200 °C",
+          "equipmentIds": [
+            "airfryer"
+          ]
+        }
+      },
+      "alertText": "Das Hähnchen ist goldbraun. Jetzt die Kerntemperatur prüfen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Oberfläche ist goldbraun und leicht knusprig."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+          "targetValue": 75,
+          "unit": "°C"
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Hähnchen kurz ruhen lassen, mit etwas Zitronensaft beträufeln und mit Koriander bestreut servieren. Dazu passen Basmatireis, Naan und Zwiebelringe.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "Koriander"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Fertig! Tandoori Chicken heiß servieren."
+    }
+  ],
+  "flowVariants": {
+    "airfryer": {
+      "name": "Heißluftfritteuse",
+      "description": "Hähnchen im Korb statt im Backofen garen.",
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "garen",
+          "name": "Im Heißluftfritteusen-Korb garen",
+          "startMinute": 10,
+          "durationMinutes": 25
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 35,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 40,
+      "replacesEquipmentIds": [
+        "backblech"
+      ]
+    },
+    "gasgrill": {
+      "name": "Gasgrill",
+      "description": "Hähnchen auf dem Gasgrill statt im Ofen grillen.",
+      "steps": [
+        {
+          "id": "gasgrill-tandoori",
+          "phaseId": "garen",
+          "title": "Tandoori Chicken auf dem Gasgrill grillen",
+          "instruction": "Hähnchen auf die heißen Roste legen und bei mittlerer bis hoher direkter Hitze unter mehrmaligem Wenden 25 Minuten goldbraun und durchgegart grillen. Die letzten Minuten mit geschlossenem Deckel bei indirekter Hitze fertig garen.",
+          "durationMinutes": 25,
+          "equipmentIds": [
+            "gasgrill"
+          ],
+          "equipmentState": "Gasgrill: mittlere bis hohe direkte Hitze",
+          "ingredients": [
+            {
+              "id": "haehnchen",
+              "form": "mariniert"
+            }
+          ],
+          "replacesStepIds": [
+            "im-ofen-garen"
+          ],
+          "alertText": "Das Hähnchen ist goldbraun. Jetzt die Kerntemperatur prüfen.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Die Oberfläche ist goldbraun und leicht knusprig."
+            },
+            {
+              "id": "pruefung-kerntemperatur",
+              "kind": "temperature",
+              "label": "Kerntemperatur",
+              "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+              "targetValue": 75,
+              "unit": "°C"
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "garen",
+          "name": "Grillen",
+          "startMinute": 10,
+          "durationMinutes": 25
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 35,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 40,
+      "replacesEquipmentIds": [
+        "backblech",
+        "backofen"
+      ]
+    },
+    "holzkohlegrill": {
+      "name": "Holzkohlegrill",
+      "description": "Hähnchen auf dem Holzkohlegrill statt im Ofen grillen.",
+      "steps": [
+        {
+          "id": "holzkohlegrill-tandoori",
+          "phaseId": "garen",
+          "title": "Tandoori Chicken auf dem Holzkohlegrill grillen",
+          "instruction": "Holzkohlegrill etwa 10 Minuten vorheizen, bis die Kohle durchgeglüht ist. Hähnchen auf die heißen Roste legen und bei mittlerer direkter Hitze unter mehrmaligem Wenden 25 Minuten goldbraun und durchgegart grillen. Die letzten Minuten mit geschlossenem Deckel bei indirekter Hitze fertig garen.",
+          "durationMinutes": 35,
+          "equipmentIds": [
+            "holzkohlegrill"
+          ],
+          "equipmentState": "Holzkohlegrill: mittlere direkte Hitze",
+          "ingredients": [
+            {
+              "id": "haehnchen",
+              "form": "mariniert"
+            }
+          ],
+          "replacesStepIds": [
+            "im-ofen-garen"
+          ],
+          "alertText": "Das Hähnchen ist goldbraun. Jetzt die Kerntemperatur prüfen.",
+          "tests": [
+            {
+              "id": "pruefung-optische-pruefung",
+              "kind": "visual",
+              "label": "Optische Prüfung",
+              "description": "Die Oberfläche ist goldbraun und leicht knusprig."
+            },
+            {
+              "id": "pruefung-kerntemperatur",
+              "kind": "temperature",
+              "label": "Kerntemperatur",
+              "description": "Die Kerntemperatur im Inneren hat mindestens 75 °C erreicht.",
+              "targetValue": 75,
+              "unit": "°C"
+            }
+          ]
+        }
+      ],
+      "phases": [
+        {
+          "id": "vorbereiten",
+          "name": "Vorbereiten",
+          "startMinute": 0,
+          "durationMinutes": 10
+        },
+        {
+          "id": "garen",
+          "name": "Grillen",
+          "startMinute": 10,
+          "durationMinutes": 35
+        },
+        {
+          "id": "fertig",
+          "name": "Fertigstellen",
+          "startMinute": 45,
+          "durationMinutes": 5
+        }
+      ],
+      "totalMinutes": 50,
+      "replacesEquipmentIds": [
+        "backblech",
+        "backofen"
+      ]
+    }
+  }
+}

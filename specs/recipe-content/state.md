@@ -5,6 +5,7 @@ Approval: pending user approval
 
 ## Current State
 
+- The Indian cuisine adds Tandoori Chicken and Tandoori Paneer with spiced yogurt marinade, oven base and air fryer, gas grill and charcoal grill variants, plus the vegetarian companions Aloo Paratha, Chana Chaat and Dal Palak; all five carry incrementally generated realistic editorial preview images and keep the Indian category at roughly three quarters vegetarian recipes.
 - The German classics add Sülzen (Schweine-, Gemüsesülze), Terrinen (Leber-, Gemüsetterrine), Westphalian dishes (Töttchen, Pfefferpotthast, Pickert), Bavarian dishes (Obatzter, Weißwurst, Dampfnudeln), North German and Frisian dishes (Labskaus, Birnen, Bohnen und Speck, Graupensuppe, Friesische Bohnensuppe, Friesischer Buchweizenpfannkuchen), Thuringian dishes (Thüringer Klöße, Rostbratwurst), Saxon dishes (Quarkkeulchen, Dresdner Stollen) and North Sea dishes (Sylter Krabbensalat, Norderneyer Fischsuppe); Pumpernickel joins the bread section and quick camping dishes join `Blitzschnell`. The equipment catalog adds `Campingkocher` and `Campinggeschirr`, and the seed version advances.
 - The German classics add Spiegelei, Rührei, Omelett, Weichgekochtes Ei and Hartgekochtes Ei, and the Asian cuisine adds Tamagoyaki (Tamago), each with incrementally generated realistic editorial preview images.
 - The German classics add Sanddorn-Marmelade mit Vanille, Sanddorn-Quark mit Haferflocken, Sanddorn-Pfannkuchen and Sanddorn-Hähnchen mit Kartoffelstampf.

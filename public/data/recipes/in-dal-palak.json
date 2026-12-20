@@ -1,0 +1,452 @@
+{
+  "id": "in-dal-palak",
+  "title": "Dal Palak",
+  "description": "Sämiger Linseneintopf mit Spinat, Kreuzkümmel, Knoblauch und Ingwer. Mild gewürzt, nahrhaft und in einem Topf zubereitet.",
+  "images": [
+    "media/recipes/in-dal-palak.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Indisch",
+    "Eintopf"
+  ],
+  "relatedRecipeIds": [
+    "in-dal-tadka",
+    "in-dal-makhani",
+    "in-tandoori-paneer",
+    "in-aloo-paratha"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "linsen",
+      "catalogId": "linse-rot",
+      "name": "Rote Linsen",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Gelbe Linsen"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "spinat",
+      "catalogId": "spinat",
+      "name": "Spinat",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "g",
+      "alternatives": [
+        "Mangold"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Frischer Ingwer",
+      "mandatory": true,
+      "amount": 15,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kurkuma",
+      "catalogId": "kurkuma",
+      "name": "Kurkuma",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garam-masala",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilipulver",
+      "catalogId": "chilipulver",
+      "name": "Chilipulver",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 10,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 35,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Zwiebel, Knoblauch, Ingwer und Koriander fein hacken. Tomaten würfeln, Spinat waschen und grob schneiden. Linsen abspülen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "linsen",
+        "spinat",
+        "tomate",
+        "zwiebel",
+        "knoblauch",
+        "ingwer",
+        "korianderblatt"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Zwiebel, Knoblauch, Ingwer und Koriander fein hacken. Tomaten würfeln. Spinat waschen und grob schneiden. Rote Linsen in einem Sieb abspülen, bis das Wasser klar läuft.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "linsen",
+          "form": "Rote Linsen"
+        },
+        {
+          "id": "spinat",
+          "form": "groß geschnitten"
+        },
+        {
+          "id": "tomate",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "ingwer",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "fein gehackt"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Topf erhitzen."
+    },
+    {
+      "id": "aromen",
+      "phaseId": "kochen",
+      "title": "Aromen anrösten",
+      "instruction": "Butter im Topf bei mittlerer Hitze schmelzen. Kreuzkümmel und Chilipulver 30 Sekunden rösten, dann Zwiebel, Knoblauch und Ingwer zugeben und 4 Minuten glasig andünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "chilipulver",
+          "form": "Chilipulver"
+        },
+        {
+          "id": "zwiebel",
+          "form": "Zwiebel"
+        },
+        {
+          "id": "knoblauch",
+          "form": "Knoblauchzehen"
+        },
+        {
+          "id": "ingwer",
+          "form": "Frischer Ingwer"
+        }
+      ],
+      "alertText": "Die Aromen duften. Jetzt Tomaten und Linsen zugeben."
+    },
+    {
+      "id": "linsen-kochen",
+      "phaseId": "kochen",
+      "title": "Linsen weich kochen",
+      "instruction": "Tomaten und Kurkuma zugeben, 2 Minuten mitbraten. Linsen und 500 ml Wasser einrühren, aufkochen und bei kleiner Hitze 15 Minuten köcheln lassen, bis die Linsen weich sind. Gelegentlich umrühren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, halb geschlossen",
+      "ingredients": [
+        {
+          "id": "tomate",
+          "form": "Tomaten"
+        },
+        {
+          "id": "kurkuma",
+          "form": "Kurkuma"
+        },
+        {
+          "id": "linsen",
+          "form": "Rote Linsen"
+        }
+      ],
+      "alertText": "Die Linsen sind weich. Jetzt den Spinat unterheben."
+    },
+    {
+      "id": "spinat",
+      "phaseId": "kochen",
+      "title": "Spinat unterheben",
+      "instruction": "Spinat portionsweise unterheben und 5 Minuten bei kleiner Hitze zusammenfallen lassen. Nach Belieben mit dem Stabmixer kurz cremig pürieren. Garam Masala und Salz einrühren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze",
+      "ingredients": [
+        {
+          "id": "spinat",
+          "form": "Spinat"
+        },
+        {
+          "id": "garam-masala",
+          "form": "Garam Masala"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Der Dal ist fertig. Jetzt abschmecken.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Linsen sind weich und der Dal ist sämig, nicht wässrig."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Dal Palak mit Zitronensaft und Salz abschmecken, mit Koriander bestreuen und mit Basmatireis oder Naan warm servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "Zitrone"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "Koriander"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Fertig! Guten Appetit."
+    }
+  ]
+}

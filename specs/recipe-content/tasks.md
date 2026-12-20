@@ -68,3 +68,6 @@
 - [x] Turn Flammkuchen into a Food Compiler with typical topping presets and update the compiler seed count.
 - [x] Regenerate corrected recipe previews for eggs, curries, stews, soups, desserts, dumplings, pancakes, Dolma, Borschtsch, Flammkuchen and Semmelknödel.
 - [x] Verify tests, type check and build after the preview fixes and Flammkuchen compiler update.
+- [x] Add Tandoori Chicken and Tandoori Paneer with oven, air fryer, gas grill and charcoal grill variants.
+- [x] Add Aloo Paratha, Chana Chaat and Dal Palak as vegetarian Indian companions to keep the category diet balance.
+- [x] Generate realistic editorial previews incrementally for the new recipes with the recipe-previews script and verify tests, type check and build.

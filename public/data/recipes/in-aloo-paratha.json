@@ -1,0 +1,394 @@
+{
+  "id": "in-aloo-paratha",
+  "title": "Aloo Paratha",
+  "description": "Weizenvollkornfladen mit würziger Kartoffelfüllung, direkt in der Pfanne gebacken. Dazu passen Joghurt, Butter und eingelegtes Gemüse.",
+  "images": [
+    "media/recipes/in-aloo-paratha.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Indische Küche",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Indisch",
+    "Frühstück"
+  ],
+  "relatedRecipeIds": [
+    "in-tandoori-paneer",
+    "in-chana-chaat",
+    "in-dal-palak",
+    "in-samosa"
+  ],
+  "totalMinutes": 55,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "Weizenvollkornmehl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "wasser",
+      "name": "Wasser",
+      "mandatory": true,
+      "amount": 180,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel",
+      "name": "Kartoffeln",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Süßkartoffeln"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chilischote",
+      "catalogId": "chilischote",
+      "name": "Grüne Chilischote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Öl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "alternatives": [
+        "Ghee"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "garam-masala",
+      "name": "Garam Masala",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "korianderblatt",
+      "catalogId": "korianderblatt",
+      "name": "Koriander",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "messbecher",
+      "mandatory": false
+    },
+    {
+      "id": "kartoffelpresse",
+      "mandatory": false
+    },
+    {
+      "id": "rollmatte",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "ruhen",
+      "name": "Teig ruhen lassen",
+      "startMinute": 15,
+      "durationMinutes": 15
+    },
+    {
+      "id": "backen",
+      "name": "Ausbacken",
+      "startMinute": 30,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 50,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kartoffeln schälen und in Würfel schneiden. Zwiebel, Knoblauch, Chilischote und Koriander fein hacken.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kartoffeln",
+        "zwiebel",
+        "knoblauch",
+        "chilischote",
+        "korianderblatt"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    },
+    {
+      "id": "teig-ansetzen",
+      "title": "Teig ansetzen",
+      "description": "Mehl mit Salz, Wasser und 1 EL Öl zu einem geschmeidigen Teig verkneten und abgedeckt ruhen lassen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "mehl",
+        "wasser",
+        "salz",
+        "oel"
+      ],
+      "equipmentIds": [
+        "schuessel"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Teig kneten und Kartoffeln kochen",
+      "instruction": "Mehl mit Salz, Wasser und 1 EL Öl in einer Schüssel zu einem glatten Teig verkneten. Kartoffeln in Salzwasser etwa 15 Minuten weich kochen, abgießen und ausdampfen lassen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Weizenmehl"
+        },
+        {
+          "id": "wasser",
+          "form": "Wasser"
+        },
+        {
+          "id": "kartoffeln",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        }
+      ],
+      "alertText": "Teig und Kartoffeln sind bereit. Jetzt den Teig ruhen lassen."
+    },
+    {
+      "id": "teig-ruhen",
+      "phaseId": "ruhen",
+      "title": "Teig ruhen lassen",
+      "instruction": "Teig abgedeckt 15 Minuten ruhen lassen, damit er sich gut ausrollen lässt.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "alertText": "Der Teig ist entspannt. Jetzt die Füllung vorbereiten."
+    },
+    {
+      "id": "paratha-backen",
+      "phaseId": "backen",
+      "title": "Parathas füllen und ausbacken",
+      "instruction": "Kartoffeln zerdrücken und mit Zwiebel, Knoblauch, Chilischote, Kreuzkümmel, Garam Masala, Koriander und Salz vermengen. Teig in acht Portionen teilen, flach ausrollen, jeweils etwas Füllung daraufgeben, verschließen und vorsichtig dünn ausrollen. Parathas in der heißen Pfanne mit etwas Öl von beiden Seiten 2–3 Minuten goldbraun ausbacken, dabei leicht andrücken.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "gekocht"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "chilischote",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "kreuzkuemmel",
+          "form": "Kreuzkümmel"
+        },
+        {
+          "id": "garam-masala",
+          "form": "Garam Masala"
+        },
+        {
+          "id": "korianderblatt",
+          "form": "Koriander"
+        },
+        {
+          "id": "oel",
+          "form": "Öl"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Die Parathas sind goldbraun. Jetzt warm servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Fladen sind goldbraun, leicht aufgebläht und rundherum durchgegart."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Servieren",
+      "instruction": "Parathas mit etwas Butter bestreichen und heiß servieren. Dazu passen Naturjoghurt und eingelegtes Gemüse.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "korianderblatt",
+          "form": "Koriander"
+        }
+      ],
+      "alertText": "Fertig! Aloo Paratha heiß servieren."
+    }
+  ]
+}
