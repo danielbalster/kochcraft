@@ -1,9 +1,9 @@
 {
-  "id": "basis-sesam-pinienkerne-roesten",
-  "title": "Sesam und Pinienkerne rösten",
-  "description": "Trockenes Rösten in der Pfanne: So werden Sesam und Pinienkerne goldbraun, nussig und knusprig, ohne anzubrennen.",
+  "id": "basis-pinienkerne-roesten",
+  "title": "Pinienkerne rösten",
+  "description": "Trockenes Rösten in der Pfanne: So werden Pinienkerne goldbraun, nussig und knusprig, ohne anzubrennen.",
   "images": [
-    "media/recipes/basis-sesam-pinienkerne-roesten.webp"
+    "media/recipes/basis-pinienkerne-roesten.webp"
   ],
   "servings": 4,
   "seasons": [
@@ -13,30 +13,14 @@
     "Basisrezepte"
   ],
   "relatedRecipeIds": [
-    "basis-schnitzelpanade",
-    "basis-garam-masala",
     "basis-pesto",
-    "basis-dressing-tahini-zitrone"
+    "basis-schnitzelpanade",
+    "basis-garam-masala"
   ],
-  "totalMinutes": 12,
+  "totalMinutes": 10,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
-    {
-      "id": "sesam",
-      "catalogId": "sesam",
-      "name": "Sesamsamen",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "EL",
-      "vegan": true,
-      "vegetarian": true,
-      "halal": true,
-      "kosher": true,
-      "allergenIds": [
-        "sesame"
-      ]
-    },
     {
       "id": "pinienkerne",
       "name": "Pinienkerne",
@@ -76,7 +60,7 @@
       "id": "roesten",
       "name": "Rösten",
       "startMinute": 0,
-      "durationMinutes": 12
+      "durationMinutes": 10
     }
   ],
   "preparation": [],
@@ -90,32 +74,6 @@
       "equipmentIds": [
         "pfanne",
         "herd"
-      ]
-    },
-    {
-      "id": "sesam-roesten",
-      "phaseId": "roesten",
-      "title": "Sesam goldbraun rösten",
-      "instruction": "Sesam in die Pfanne geben und unter ständigem Schwenken 2–3 Minuten rösten, bis er duftet und goldbraun ist. Sofort auf einen Teller geben.",
-      "durationMinutes": 3,
-      "equipmentIds": [
-        "pfanne",
-        "herd"
-      ],
-      "ingredients": [
-        {
-          "id": "sesam",
-          "form": "goldbraun geröstet"
-        }
-      ],
-      "alertText": "Sesam ist goldbraun. Sofort aus der Pfanne nehmen.",
-      "tests": [
-        {
-          "id": "pruefung-optische-pruefung",
-          "kind": "visual",
-          "label": "Optische Prüfung",
-          "description": "Die Oberfläche ist goldbraun."
-        }
       ]
     },
     {
@@ -148,7 +106,7 @@
       "id": "abkuehlen",
       "phaseId": "roesten",
       "title": "Abkühlen lassen und verwenden",
-      "instruction": "Geröstete Kerne auf einem Teller ausbreiten, kurz abkühlen lassen und nach Belieben mit etwas Salz bestreuen. Sofort verwenden oder luftdicht lagern.",
+      "instruction": "Geröstete Pinienkerne auf einem Teller ausbreiten, kurz abkühlen lassen und nach Belieben mit etwas Salz bestreuen. Sofort verwenden oder luftdicht lagern.",
       "durationMinutes": 4,
       "ingredients": [
         {
@@ -156,7 +114,7 @@
           "form": "optional"
         }
       ],
-      "alertText": "Fertig! Gerösteter Sesam und Pinienkerne sind einsatzbereit."
+      "alertText": "Fertig! Geröstete Pinienkerne sind einsatzbereit."
     }
   ]
 }

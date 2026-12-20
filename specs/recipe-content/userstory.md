@@ -91,7 +91,7 @@ Acceptance criteria:
 As a home cook, I want the remaining requested German, world, Arabic, Indian, Asian, British, Southeast Asian, everyday and base recipes so that I can find dishes from Wurzelgemüse-Eintopf to Bun Cha and Garam Masala in the catalog.
 
 Acceptance criteria:
-- Wurzelgemüse-Eintopf, Hirtensalat, Gemüsemuffins, Dolma, Hünkar Beğendi, Bamya, Süßkartoffel-Kichererbsen-Curry, Gemüse-Bratlinge, Ćevapčići (meat and vegetarian), Pulled Pork, Chili con/sin Carne, Struwen, Kartoffelsalat Essig-Öl/Mayonnaise, Braunkohl mit Pinkel, Kartoffelomelett, Tortilla de patatas, classic Shepherd's Pie, Bun Cha, Reisblatt-Frühlingsrollen, Süßkartoffelpommes, Glasnudel- und Algensalat and the base recipes Garam Masala, Gemüsebrühe and Sesam/Pinienkerne rösten are available.
+- Wurzelgemüse-Eintopf, Hirtensalat, Gemüsemuffins, Dolma, Hünkar Beğendi, Bamya, Süßkartoffel-Kichererbsen-Curry, Gemüse-Bratlinge, Ćevapčići (meat and vegetarian), Pulled Pork, Chili con/sin Carne, Struwen, Kartoffelsalat Essig-Öl/Mayonnaise, Braunkohl mit Pinkel, Kartoffelomelett, Tortilla de patatas, classic Shepherd's Pie, Bun Cha, Reisblatt-Frühlingsrollen, Süßkartoffelpommes, Glasnudel- und Algensalat and the base recipes Garam Masala, Gemüsebrühe, Sesam rösten and Pinienkerne rösten are available.
 - Every new recipe has a generated realistic editorial preview image.
 - Existing duplicates such as Frikadellen/Köfte, Falafel, Sauerteig, Ramen, Miso-Suppe, Pho, Tom Kha, Pad Thai, Sellerieschnitzel, Flammkuchen and Kartoffelpüree remain in the catalog.
 

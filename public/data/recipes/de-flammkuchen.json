@@ -1,7 +1,7 @@
 {
   "id": "de-flammkuchen",
-  "title": "Flammkuchen mit Zwiebeln",
-  "description": "Dünner Flammkuchenteig mit Schmand, Crème fraîche und feinen Zwiebeln. Knusprig aus dem heißen Ofen, der Plancha oder der Heißluftfritteuse.",
+  "title": "Flammkuchen",
+  "description": "Dünner Flammkuchenteig mit Schmand und Crème fraîche, klassisch mit Speck und Zwiebeln oder nach Wahl mit Lauch, Kartoffeln und Räucherlachs. Knusprig aus dem heißen Ofen oder der Heißluftfritteuse.",
   "images": [
     "media/recipes/de-flammkuchen.webp"
   ],
@@ -14,7 +14,8 @@
     "Vegetarisch",
     "Hauptgericht",
     "Ofen",
-    "Schnell"
+    "Schnell",
+    "Food Compiler"
   ],
   "relatedRecipeIds": [
     "de-kartoffelomelett",
@@ -74,18 +75,6 @@
       "allergenIds": [
         "milk"
       ]
-    },
-    {
-      "id": "zwiebel",
-      "catalogId": "zwiebel-gelb",
-      "name": "Zwiebeln",
-      "mandatory": true,
-      "amount": 3,
-      "unit": "Stk.",
-      "vegan": true,
-      "vegetarian": true,
-      "halal": true,
-      "kosher": true
     },
     {
       "id": "pfeffer",
@@ -189,7 +178,6 @@
       "ingredientIds": [
         "schmand",
         "creme-fraiche",
-        "zwiebel",
         "pfeffer",
         "muskat",
         "schnittlauch",
@@ -218,17 +206,13 @@
       "id": "vorbereiten",
       "phaseId": "vorbereiten",
       "title": "Zutaten vorbereiten",
-      "instruction": "Mehl, Wasser, Öl und Salz zu einem glatten Teig verkneten und 15 Minuten ruhen lassen. Zwiebeln in feine Streifen schneiden.",
+      "instruction": "Mehl, Wasser, Öl und Salz zu einem glatten Teig verkneten und 15 Minuten ruhen lassen.",
       "durationMinutes": 15,
       "equipmentIds": [
         "messer",
         "schneidebrett"
       ],
       "ingredients": [
-        {
-          "id": "zwiebel",
-          "form": "Zwiebeln"
-        },
         {
           "id": "schmand",
           "form": "Schmand"
@@ -240,7 +224,7 @@
       "id": "zusammenstellen",
       "phaseId": "vorbereiten",
       "title": "In der Form anrichten",
-      "instruction": "Teig sehr dünn ausrollen und auf das Backblech legen. Schmand und Crème fraîche mit Salz, Pfeffer und Muskat verrühren, den Teig dünn damit bestreichen und die Zwiebeln darauf verteilen.",
+      "instruction": "Teig sehr dünn ausrollen und auf das Backblech legen. Schmand und Crème fraîche mit Salz, Pfeffer und Muskat verrühren, den Teig dünn damit bestreichen und die gewählten Beläge gleichmäßig darauf verteilen.",
       "durationMinutes": 8,
       "equipmentIds": [
         "backblech"
@@ -249,10 +233,6 @@
         {
           "id": "schmand",
           "form": "Schmand"
-        },
-        {
-          "id": "zwiebel",
-          "form": "Zwiebeln"
         }
       ],
       "alertText": "Alles ist angerichtet. Jetzt den Backofen starten."
@@ -307,5 +287,201 @@
       ],
       "alertText": "Fertig! Guten Appetit."
     }
-  ]
+  ],
+  "compiler": {
+    "guidance": [
+      {
+        "id": "flammkuchen-teig",
+        "title": "Dünn ausrollen",
+        "text": "Der Teig muss fast durchscheinend dünn sein. So wird der Flammkuchen knusprig und die Beläge garen in der kurzen Backzeit durch."
+      },
+      {
+        "id": "flammkuchen-creme",
+        "title": "Creme dünn bestreichen",
+        "text": "Schmand und Crème fraîche nur dünn auf dem Teig verteilen. Zu viel Creme weicht den Boden auf."
+      },
+      {
+        "id": "flammkuchen-belag",
+        "title": "Belag sparsam wählen",
+        "text": "Ein bis drei Beläge reichen. Lauch in feine Ringe schneiden, Kartoffeln vorkochen und in dünne Scheiben schneiden, Speck und Zwiebeln nur locker verteilen.",
+        "slotId": "belag"
+      }
+    ],
+    "presets": [
+      {
+        "id": "flammkuchen-speck-zwiebeln",
+        "name": "Speck & Zwiebeln",
+        "description": "Der Klassiker: durchwachsener Speck und feine Zwiebelstreifen auf Crème fraîche.",
+        "selection": {
+          "belag": [
+            "speck",
+            "zwiebel"
+          ]
+        }
+      },
+      {
+        "id": "flammkuchen-lauch-speck",
+        "name": "Lauch & Speck",
+        "description": "Feine Lauchringe mit knusprigem Speck.",
+        "selection": {
+          "belag": [
+            "lauch",
+            "speck"
+          ]
+        }
+      },
+      {
+        "id": "flammkuchen-lachs",
+        "name": "Räucherlachs",
+        "description": "Nach dem Backen mit dünnen Räucherlachsstreifen belegen.",
+        "selection": {
+          "belag": [
+            "lachs"
+          ]
+        }
+      },
+      {
+        "id": "flammkuchen-lauch-kartoffeln",
+        "name": "Lauch & Kartoffeln",
+        "description": "Vegetarisch mit vorgekochten Kartoffelscheiben und Lauch.",
+        "selection": {
+          "belag": [
+            "lauch",
+            "kartoffel"
+          ]
+        }
+      },
+      {
+        "id": "flammkuchen-zwiebeln",
+        "name": "Zwiebeln",
+        "description": "Schlichte vegetarische Variante mit feinen Zwiebelstreifen.",
+        "selection": {
+          "belag": [
+            "zwiebel"
+          ]
+        }
+      }
+    ],
+    "slots": [
+      {
+        "id": "belag",
+        "name": "Belag",
+        "description": "Wähle einen bis drei typische Beläge für deinen Flammkuchen.",
+        "selection": "multi",
+        "required": true,
+        "minSelections": 1,
+        "maxSelections": 3,
+        "defaultOptionIds": [
+          "zwiebel"
+        ],
+        "options": [
+          {
+            "id": "zwiebel",
+            "name": "Zwiebeln",
+            "description": "In feine Streifen geschnitten und locker auf der Crème verteilt.",
+            "ingredients": [
+              {
+                "id": "zwiebel",
+                "catalogId": "zwiebel-gelb",
+                "name": "Zwiebeln",
+                "mandatory": true,
+                "amount": 3,
+                "unit": "Stk.",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "lauch",
+            "name": "Lauch",
+            "description": "In feine Ringe geschnitten, wird im Ofen weich und aromatisch.",
+            "ingredients": [
+              {
+                "id": "lauch",
+                "catalogId": "lauch",
+                "name": "Lauch (Porree)",
+                "mandatory": true,
+                "amount": 1,
+                "unit": "Stange",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "speck",
+            "name": "Speck",
+            "description": "Durchwachsener Speckwürfel oder feine Streifen, wird knusprig gebraten.",
+            "ingredients": [
+              {
+                "id": "speck",
+                "name": "Durchwachsener Speck",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Putenbrust (fettarm)"
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ]
+          },
+          {
+            "id": "lachs",
+            "name": "Räucherlachs",
+            "description": "Dünn geschnittene Lachsstreifen, nach dem Backen auflegen.",
+            "ingredients": [
+              {
+                "id": "lachs",
+                "name": "Räucherlachs",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "alternatives": [
+                  "Räuchertofu (vegan)",
+                  "Lachsforelle"
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "fish"
+                ]
+              }
+            ],
+            "tip": "Räucherlachs erst nach dem Backen auf dem heißen Flammkuchen verteilen."
+          },
+          {
+            "id": "kartoffel",
+            "name": "Kartoffeln",
+            "description": "Vorgekochte Kartoffeln in dünnen Scheiben, herzhaft mit Lauch.",
+            "ingredients": [
+              {
+                "id": "kartoffel",
+                "catalogId": "kartoffel",
+                "name": "Vorgekochte Kartoffeln",
+                "mandatory": true,
+                "amount": 250,
+                "unit": "g",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
 }

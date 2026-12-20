@@ -225,7 +225,7 @@ test('seed compiler recipes are valid and compile with defaults', () => {
     const recipe = JSON.parse(readFileSync(join(recipeDir, file), 'utf8')) as Recipe;
     return hasCompiler(recipe);
   });
-  assert.equal(compilerFiles.length, 11);
+  assert.equal(compilerFiles.length, 12);
 
   for (const file of compilerFiles) {
     const recipe = JSON.parse(readFileSync(join(recipeDir, file), 'utf8')) as Recipe;

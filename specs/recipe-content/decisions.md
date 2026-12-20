@@ -143,3 +143,19 @@ Status: Accepted
 Decision: Render recipe previews locally with FLUX.1 Krea Dev fp8 in ComfyUI (1024x768, 20 steps, cfg 1, Euler, simple, deterministic per-recipe seed) instead of Z-Image-Turbo. Build prompts deterministically from title and description without an LLM call, with dedicated raw-dough and bowl presets, dishware choice by dish type and explicit prompt overrides in `scripts/recipe-preview-overrides.json` for compiler and special recipes. Prompts prohibit text, labels and watermarks and request the finished dish without generic garnish instructions or ingredient props.
 
 Consequences: Previews match the actual prepared dish more closely; base recipes show dough or a bowl instead of a plated meal, compilers and special dishes use fixed prompts, and the script stays fully offline and reproducible per recipe.
+
+## D-019: Separate roasting guides for sesame and pine nuts
+
+Status: Accepted
+
+Decision: Split the combined dry-pan roasting guide into `basis-sesam-roesten` and `basis-pinienkerne-roesten`, each with its own ingredients, steps, timing, preview image and related-recipe references.
+
+Consequences: Each seed has its own focused preparation example for the `in der Pfanne rösten` processing; parent recipes link to both guides.
+
+## D-020: Flammkuchen as Food Compiler with typical toppings
+
+Status: Accepted
+
+Decision: Turn `de-flammkuchen` into a Food Compiler with a multi-select `belag` slot for Zwiebeln, Lauch, Speck, Räucherlachs and Kartoffeln, plus presets for Speck & Zwiebeln, Lauch & Speck, Räucherlachs, Lauch & Kartoffeln and Zwiebeln. Keep the base dough and crème fraîche preparation uncluttered and list topping combinations as presets.
+
+Consequences: Flammkuchen behaves like Pizza with configurable typical toppings while the vegetarian Zwiebeln variant remains the default selection; `tests/foodCompiler.test.ts` expects twelve seed compilers.

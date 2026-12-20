@@ -64,3 +64,7 @@
 - [x] Verify tests, type check and build after the equipment adaptation additions.
 - [x] Add kitchen-machine flow variants for classic sauces Béchamel, Velouté, Espagnole, Béarnaise and Hollandaise.
 - [x] Add whisk, hand mixer, bread slicing machine and moulinette equipment with descriptions, hygiene notes, relations and processing references.
+- [x] Split the sesame and pine nut roasting guide into separate base recipes with distinct previews.
+- [x] Turn Flammkuchen into a Food Compiler with typical topping presets and update the compiler seed count.
+- [x] Regenerate corrected recipe previews for eggs, curries, stews, soups, desserts, dumplings, pancakes, Dolma, Borschtsch, Flammkuchen and Semmelknödel.
+- [x] Verify tests, type check and build after the preview fixes and Flammkuchen compiler update.

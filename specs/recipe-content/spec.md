@@ -127,7 +127,7 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 - The world classics add Hirtensalat, Hünkar Beğendi (vegetarisch), Ćevapčići and vegetarian Ćevapčići, Pulled Pork, Spanish Tortilla de patatas, Chili con Carne, Chili sin Carne and Süßkartoffelpommes from the air fryer.
 - The Arabic section adds Dolma with minced meat and Bamya okra stew; the Indian section adds Süßkartoffel-Kichererbsen-Curry; the Asian section adds Reisblatt-Frühlingsrollen from the air fryer and Glasnudel- und Algensalat; the British section adds a classic Shepherd's Pie; the Southeast Asian section adds Bun Cha.
 - Everyday recipes add Gemüsemuffins and Gemüse-Bratlinge.
-- Base recipes add Garam Masala, Gemüsebrühe and a guide to roasting sesame and pine nuts.
+- Base recipes add Garam Masala, Gemüsebrühe and separate guides to roasting sesame and pine nuts in a dry pan.
 - The equipment catalog adds `Muffinform` with a hygiene note; every new recipe has an incrementally generated realistic editorial preview.
 - Recipes already covered in the catalog (Frikadellen/Buletten/Köfte, Falafel, Sauerteig, Chicken Teriyaki, Ramen, Miso-Suppe, Pho, Tom Kha, Pad Thai, Sellerieschnitzel, Flammkuchen, Kartoffelpüree and the vegetarian Shepherd's Pie) stay unchanged.
 

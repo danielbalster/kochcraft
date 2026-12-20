@@ -95,4 +95,4 @@ Out of scope:
 - Changing the selection resets conflicting flow progress and keeps portions.
 - Normal recipes remain unaffected.
 - The Recipe Editor can author a compiler recipe that loads and compiles in the app.
-- All eleven seed compiler recipes are available in German in the catalog, including the bread compiler and the Auflauf compiler with noodle/potato bases, sauces, cheeses, vegetables and proteins.
+- All twelve seed compiler recipes are available in German in the catalog, including the bread compiler, the Auflauf compiler with noodle/potato bases, sauces, cheeses, vegetables and proteins, and the Flammkuchen compiler with typical savoury toppings.

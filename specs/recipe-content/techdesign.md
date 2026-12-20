@@ -27,7 +27,8 @@
 
 - Pizza, Pasta, Bowl, Salad, Curry, Belegte Brote and Sushi gain additional slot options, presets and replacement alternatives.
 - `brot-backen` adds slots for flour, leavening, additions and shape; shape options omit the base shaping step and contribute their own shaping step.
-- Compiler validation runs for all eleven compiler recipes and compilation is tested with default selections.
+- Compiler validation runs for all twelve compiler recipes and compilation is tested with default selections.
+- `de-flammkuchen` is a Food Compiler with a multi-select `belag` slot for Zwiebeln, Lauch, Speck, Räucherlachs and Kartoffeln, plus presets for Speck & Zwiebeln, Lauch & Speck, Räucherlachs, Lauch & Kartoffeln and Zwiebeln.
 
 ## Verification
 
@@ -81,7 +82,7 @@
 - German standards: `de-bratkartoffeln`, `de-kartoffelkloesse`, `de-sauerkraut`, `de-gurkensalat`, `de-apfelkuchen`, `de-kaesekuchen` (with `basis-muerbeteig`), `de-schweinebraten`, `de-rindergulasch`, `de-frikadellen`.
 - French standards: `fr-omelette-fines-herbes`, `fr-souffle-au-fromage`, `fr-pommes-frites`, `fr-creme-caramel`, `fr-gougere`, `fr-piperade`, `fr-pot-au-feu`, `fr-blanquette-de-veau`, `fr-bouillabaisse`, `fr-cassoulet`.
 - Base sauces: `basis-sauce-veloute`, `basis-sauce-espagnole`, `basis-sauce-bearnaise`.
-- `tests/recipeContent.test.ts` excludes the quick category from the cuisine minimum-count rule and checks the Blitzschnell/microwave setup and the Auflauf compiler slots; `tests/foodCompiler.test.ts` expects eleven seed compilers.
+- `tests/recipeContent.test.ts` excludes the quick category from the cuisine minimum-count rule and checks the Blitzschnell/microwave setup and the Auflauf compiler slots; `tests/foodCompiler.test.ts` expects twelve seed compilers.
 - All new WebP previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.
 
 ## Extended Everyday, World and Base Recipes
@@ -89,7 +90,7 @@
 - German additions: `de-wurzelgemuese-eintopf`, `de-struwen`, `de-kartoffelsalat-essig-oel`, `de-kartoffelsalat-mayonnaise`, `de-braunkohl-mit-pinkel`, `de-kartoffelomelett`.
 - World additions: `wk-tuerkisch-hirtensalat`, `wk-tuerkisch-huenkar-begendi`, `wk-balkan-chevapcici`, `wk-balkan-chevapcici-veg`, `wk-amerikanisch-pulled-pork`, `wk-spanisch-tortilla-de-patatas`, `wk-amerikanisch-chili-con-carne`, `wk-amerikanisch-chili-sin-carne`, `wk-suesskartoffelpommes`.
 - Other cuisine additions: `ar-dolma-hackfleisch`, `ar-bamya-okra`, `in-suesskartoffel-kichererbsen-curry`, `as-reisblatt-fruehlingsrollen`, `as-glasnudel-algensalat`, `uk-shepherds-pie`, `sea-vietnam-bun-cha`, `gemuese-muffins`, `gemuese-bratlinge`.
-- Base additions: `basis-garam-masala`, `basis-gemuesebruehe`, `basis-sesam-pinienkerne-roesten`.
+- Base additions: `basis-garam-masala`, `basis-gemuesebruehe`, `basis-sesam-roesten`, `basis-pinienkerne-roesten`.
 - `public/data/equipment.json` adds `muffinform` with a hygiene note; `public/data/editor/version.json` advances the seed version.
 - Air fryer recipes (`as-reisblatt-fruehlingsrollen`, `wk-suesskartoffelpommes`) declare `airfryer` as mandatory equipment.
 - All new recipes use realistic editorial WebP previews generated incrementally with `npm run recipe-previews -- --only <ids>`.

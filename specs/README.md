@@ -64,7 +64,7 @@ A feature is final only after explicit user approval. Completed implementation i
 - QR-based install onboarding, native install prompt handling and a print-ready poster are implemented.
 - Recipe editor is implemented, including Food Compiler authoring, automatic ids, browser-hosted ingredient/equipment/processing/unit databases, JSON import/export with conflict branching, and the `window.kochcraft` machine interface.
 - Home screen presents a randomized discovery carousel and shuffled, finite-paginated browsing.
-- Food Compiler is implemented with eleven German seed compiler recipes, including a bread compiler, Couscous-Salat and the Auflauf compiler for noodle or potato bases, sauces, cheeses, vegetables and proteins.
+- Food Compiler is implemented with twelve German seed compiler recipes, including a bread compiler, Couscous-Salat, Flammkuchen with typical toppings and the Auflauf compiler for noodle or potato bases, sauces, cheeses, vegetables and proteins.
 - Sub-recipes are implemented: first-class `Basisrezepte` recipes referenced from parent ingredients, pre-made by default and optionally merged into the parent flow; dressings, sauces, doughs, marinades, pastes and bases are extracted across the recipe collection and compiler options.
 - Dietary flags (vegan, vegetarian, halal, kosher) cover all ingredients, a persisted global filter applies strictly to recipes, compiler options, check-in and the editor database, can be switched off entirely, and equipment entries carry kitchen hygiene notes with general hygiene rules.
 - Local settings are implemented as a header-triggered overlay that hosts the dietary filter and allergen display controls.
