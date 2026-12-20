@@ -9,6 +9,7 @@ import sharp from 'sharp';
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const recipeDir = path.join(repoRoot, 'public', 'data', 'recipes');
 const mediaDir = path.join(repoRoot, 'public', 'media', 'recipes');
+const overridesPath = path.join(repoRoot, 'scripts', 'recipe-preview-overrides.json');
 const defaultComfyUrl = process.env.COMFYUI_URL ?? 'http://127.0.0.1:8188';
 const clientId = 'kochcraft-recipe-previews';
 
@@ -21,7 +22,7 @@ const options = {
   filter: null,
   limit: null,
   seed: null,
-  steps: 8,
+  steps: 20,
   timeoutSeconds: 900,
   width: 1024,
   height: 768,
@@ -29,6 +30,17 @@ const options = {
   outputHeight: 576,
   quality: 80,
 };
+
+let promptOverrides = {};
+
+async function loadPromptOverrides() {
+  try {
+    promptOverrides = JSON.parse(await readFile(overridesPath, 'utf8'));
+  } catch (error) {
+    if (error.code === 'ENOENT') return;
+    throw new Error(`Could not read ${overridesPath}: ${error.message}`);
+  }
+}
 
 function printHelp() {
   console.log(`Generate realistic editorial preview images for all recipes via ComfyUI.
@@ -44,14 +56,15 @@ Options:
   --no-json           Do not update the recipe JSON image references
   --url <url>         ComfyUI base URL (default: $COMFYUI_URL or http://127.0.0.1:8188)
   --seed <n>          Override the deterministic per-recipe seed
-  --steps <n>         Sampling steps (default: 8)
+  --steps <n>         Sampling steps (default: 20)
   --quality <n>       WebP quality 1-100 (default: 80)
   --timeout <s>       Per-image timeout in seconds (default: 900)
   --help              Show this help
 
-Requires ComfyUI with the Z-Image-Turbo int8 models:
-  models/diffusion_models/z_image_turbo_int8_convrot.safetensors
-  models/text_encoders/qwen_3_4b_fp8_mixed.safetensors
+Requires ComfyUI with the FLUX.1 Krea Dev fp8 models:
+  models/diffusion_models/flux1-krea-dev_fp8_scaled.safetensors
+  models/text_encoders/clip_l.safetensors
+  models/text_encoders/t5xxl_fp16.safetensors
   models/vae/ae.safetensors`);
 }
 
@@ -115,24 +128,57 @@ function stableSeed(id) {
   return digest.readUInt32BE(0) % 2147483647;
 }
 
-function buildPrompt(recipe) {
-  const ingredients = (recipe.ingredients ?? [])
-    .map((ingredient) => ingredient.name)
-    .filter(Boolean)
-    .slice(0, 10)
-    .join(', ');
+function cleanDescription(recipe) {
   const description = (recipe.description ?? '').trim();
-  const descriptionPart =
-    description && !/[.!?]$/.test(description) ? `${description}.` : description;
-  const details = [
-    descriptionPart,
-    ingredients ? `Main ingredients: ${ingredients}.` : '',
-  ]
-    .filter(Boolean)
-    .join(' ');
-  const subject = details ? `${recipe.title}: ${details}` : `${recipe.title}.`;
+  return description && !/[.!?]$/.test(description) ? `${description}.` : description;
+}
 
-  return `Professional editorial food photograph of ${subject} Plated on a dark ceramic plate, elegant restaurant plating, three-quarter top-down close-up view, food fills most of the frame, soft studio lighting, shallow depth of field, realistic textures, rich natural colors, photorealistic, no text, no watermark, 4:3 landscape composition`;
+function isDoughRecipe(recipe) {
+  return (
+    recipe.id.startsWith('basis-teig-') ||
+    recipe.id === 'pizzateig' ||
+    recipe.id === 'basis-muerbeteig'
+  );
+}
+
+function vesselFor(recipe) {
+  const text = `${recipe.title} ${recipe.description ?? ''}`.toLowerCase();
+  if (
+    /suppe|eintopf|brühe|bruehe|ramen|pho\b|laksa|minestrone|chowder|borscht|borschtsch|tom yum|tom kha|harira|gazpacho|soup/.test(
+      text,
+    )
+  ) {
+    return 'in a ceramic bowl';
+  }
+  if (/\bsalat\b|\bsalad\b|\bbowl\b/.test(text)) return 'in a ceramic bowl';
+  if (
+    recipe.id.startsWith('brot-') ||
+    /stollen|pumpernickel/.test(recipe.title.toLowerCase())
+  ) {
+    return 'on a wooden cutting board';
+  }
+  return 'on a ceramic plate';
+}
+
+function buildPrompt(recipe) {
+  const override = promptOverrides[recipe.id];
+  if (override) {
+    return typeof override === 'string' ? override : override.prompt;
+  }
+
+  const title = (recipe.title ?? recipe.id).trim();
+  const description = cleanDescription(recipe);
+
+  if (isDoughRecipe(recipe)) {
+    return `Close-up food photograph of freshly made raw dough for ${title}: a round ball of dough with a soft flour-dusted surface resting in a light ceramic bowl on a wooden kitchen counter, natural window light, realistic texture, shallow depth of field. No text, no labels, no watermark, no hands, no extra ingredients.`;
+  }
+
+  if (recipe.id.startsWith('basis-')) {
+    return `Close-up food photograph of ${title}: ${description} The ${title} is served in a small plain ceramic bowl on a wooden table, shown up close and filling the frame, freshly prepared, natural daylight, realistic texture and color, shallow depth of field. No text, no labels, no watermark, no packaging, no extra props.`;
+  }
+
+  const subject = description ? `${title}: ${description}` : `${title}.`;
+  return `Food photograph of ${subject} Served ${vesselFor(recipe)}; close-up editorial food photography, the finished dish is the main subject and fills most of the frame. Natural soft daylight, realistic colors and texture, shallow depth of field, clean simple background. No text, no labels, no watermark, no extra garnishes or props.`;
 }
 
 function buildWorkflow(recipe) {
@@ -141,18 +187,19 @@ function buildWorkflow(recipe) {
   return {
     '28': {
       class_type: 'UNETLoader',
-      _meta: { title: 'Load Z-Image-Turbo int8' },
+      _meta: { title: 'Load FLUX.1 Krea Dev fp8' },
       inputs: {
-        unet_name: 'z_image_turbo_int8_convrot.safetensors',
+        unet_name: 'flux1-krea-dev_fp8_scaled.safetensors',
         weight_dtype: 'default',
       },
     },
     '30': {
-      class_type: 'CLIPLoader',
-      _meta: { title: 'Load Qwen3 4B text encoder' },
+      class_type: 'DualCLIPLoader',
+      _meta: { title: 'Load CLIP-L and T5-XXL text encoders' },
       inputs: {
-        clip_name: 'qwen_3_4b_fp8_mixed.safetensors',
-        type: 'lumina2',
+        clip_name1: 'clip_l.safetensors',
+        clip_name2: 't5xxl_fp16.safetensors',
+        type: 'flux',
         device: 'default',
       },
     },
@@ -160,11 +207,6 @@ function buildWorkflow(recipe) {
       class_type: 'VAELoader',
       _meta: { title: 'Load AE VAE' },
       inputs: { vae_name: 'ae.safetensors' },
-    },
-    '11': {
-      class_type: 'ModelSamplingAuraFlow',
-      _meta: { title: 'AuraFlow sampling shift 3' },
-      inputs: { model: ['28', 0], shift: 3 },
     },
     '27': {
       class_type: 'CLIPTextEncode',
@@ -185,14 +227,14 @@ function buildWorkflow(recipe) {
       class_type: 'KSampler',
       _meta: { title: `Sample ${options.steps} steps` },
       inputs: {
-        model: ['11', 0],
+        model: ['28', 0],
         positive: ['27', 0],
         negative: ['33', 0],
         latent_image: ['13', 0],
         seed,
         steps: options.steps,
         cfg: 1,
-        sampler_name: 'res_multistep',
+        sampler_name: 'euler',
         scheduler: 'simple',
         denoise: 1,
       },
@@ -382,6 +424,7 @@ async function main() {
     throw new Error('Invalid --quality');
   }
   await mkdir(mediaDir, { recursive: true });
+  await loadPromptOverrides();
 
   const allRecipes = await loadRecipes();
   const targets = selectRecipes(allRecipes);

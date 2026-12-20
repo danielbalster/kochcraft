@@ -14,7 +14,8 @@
 - Shared cooking archetypes generate consistent preparation, timing and step structures; dish-specific instructions, overrides and alerts keep the content specific.
 - Fish and meat ingredients always provide plant-based replacement alternatives.
 - Optional appliance variants are keyed by equipment id: `kuechenmaschine`, `airfryer`, `dampfgarer`, `sousvide` and `plancha`.
-- Recipe previews are 768x576 WebP files under `public/media/recipes/<id>.webp`, rendered at 1024x768 with local ComfyUI Z-Image-Turbo (8 steps, cfg 1, AuraFlow shift 3) and resized and converted with `sharp`.
+- Recipe previews are 768x576 WebP files under `public/media/recipes/<id>.webp`, rendered at 1024x768 with local ComfyUI FLUX.1 Krea Dev fp8 (20 steps, cfg 1, Euler, simple, deterministic per-recipe seed) and resized and converted with `sharp`.
+- `scripts/generate-recipe-previews.mjs` builds prompts deterministically from recipe title and description without LLM calls: dough recipes use a raw-dough prompt, `basis-` recipes a bowl prompt, other dishes select plate, bowl or cutting board by dish type, and `scripts/recipe-preview-overrides.json` holds explicit prompts for compiler and special recipes. Prompts exclude text, labels and watermarks and request the finished dish without extra garnishes or props.
 
 ## Equipment Catalog
 
@@ -127,4 +128,4 @@
 - Nordsee: `de-sylter-krabbensalat`, `de-norderneyer-fischsuppe`.
 - Camping under `Blitzschnell`: `blitzschnell-camping-nudeln-mit-tomatensauce`, `blitzschnell-camping-bohnen-chili`, `blitzschnell-camping-fladenbrot`, `blitzschnell-camping-fisch-im-folienpaket`.
 - `public/data/equipment.json` adds `campingkocher` and `campinggeschirr` with hygiene notes; `public/data/editor/version.json` advances the seed version so editor databases merge the entries.
-- Meat and fish ingredients carry replacement alternatives; all new PNG previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.
+- Meat and fish ingredients carry replacement alternatives; all new WebP previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.

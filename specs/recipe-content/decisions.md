@@ -135,3 +135,11 @@ Status: Accepted
 Decision: Replace the pixel-art preview pipeline with realistic editorial food photographs: render at 1024x768 with the existing local ComfyUI Z-Image-Turbo workflow (8 steps, cfg 1, AuraFlow shift 3) using an editorial food-photography prompt and no pixel post-processing, convert with `sharp` to 768x576 WebP (quality 80) under `public/media/recipes/<id>.webp`, and generate incrementally with the `recipe-previews` script. Recipe JSON image references point to the WebP files and the PWA precache includes WebP. Own food photographs remain a deferred input that takes precedence over generated previews when available.
 
 Consequences: All recipe previews share a photorealistic editorial style instead of pixel art; the script is resumable per recipe, removes the pixel options, and keeps the deterministic per-recipe seed. A style LoRA is deferred until after the photoreal baseline.
+
+## D-018: FLUX.1 Krea Dev with deterministic per-dish prompts
+
+Status: Accepted
+
+Decision: Render recipe previews locally with FLUX.1 Krea Dev fp8 in ComfyUI (1024x768, 20 steps, cfg 1, Euler, simple, deterministic per-recipe seed) instead of Z-Image-Turbo. Build prompts deterministically from title and description without an LLM call, with dedicated raw-dough and bowl presets, dishware choice by dish type and explicit prompt overrides in `scripts/recipe-preview-overrides.json` for compiler and special recipes. Prompts prohibit text, labels and watermarks and request the finished dish without generic garnish instructions or ingredient props.
+
+Consequences: Previews match the actual prepared dish more closely; base recipes show dough or a bowl instead of a plated meal, compilers and special dishes use fixed prompts, and the script stays fully offline and reproducible per recipe.
