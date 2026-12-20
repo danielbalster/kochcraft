@@ -182,7 +182,10 @@ function buildPrompt(recipe) {
 }
 
 function buildWorkflow(recipe) {
-  const seed = options.seed ?? stableSeed(recipe.id);
+  const override = promptOverrides[recipe.id];
+  const overrideSeed =
+    override && typeof override === 'object' && Number.isFinite(override.seed) ? override.seed : null;
+  const seed = options.seed ?? overrideSeed ?? stableSeed(recipe.id);
   const prefix = `recipe_previews/${recipe.id}`;
   return {
     '28': {
