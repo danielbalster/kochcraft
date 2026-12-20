@@ -61,6 +61,47 @@ export function SettingsDialog({ open, onClose }: { open: boolean; onClose: () =
           </button>
         </div>
 
+        <section className="settings-section" aria-label="App aktualisieren">
+          <span className="settings-section-title">App aktualisieren</span>
+          <p className="fine-print">
+            Lädt die neueste Version von Kochcraft vom Server. Deine lokalen Einstellungen, Fortschritte und Rezepte
+            bleiben erhalten.
+          </p>
+          <div className="settings-update-row">
+            <button
+              type="button"
+              className="button button-small button-ghost"
+              onClick={() => void checkForAppUpdate()}
+              disabled={updateBusy}
+            >
+              <UpdateIcon width={17} height={17} />
+              {appUpdate.status === 'checking'
+                ? 'Suche nach Update …'
+                : appUpdate.status === 'updating'
+                  ? 'Wird aktualisiert …'
+                  : 'Nach Update suchen'}
+            </button>
+            {updateMessage ? (
+              <p
+                className={`fine-print settings-update-status${appUpdate.status === 'error' ? ' settings-update-status-error' : ''}`}
+                role={appUpdate.status === 'error' ? 'alert' : 'status'}
+                aria-live="polite"
+              >
+                {updateMessage}
+              </p>
+            ) : null}
+          </div>
+          {updateBusy ? (
+            <div
+              className="settings-update-progress"
+              role="progressbar"
+              aria-label="Update wird geprüft und geladen"
+            >
+              <span className="settings-update-progress-bar" />
+            </div>
+          ) : null}
+        </section>
+
         <section className="settings-section" aria-label="Ernährungsfilter">
           <DietaryFilterBar />
         </section>
@@ -118,37 +159,6 @@ export function SettingsDialog({ open, onClose }: { open: boolean; onClose: () =
           ) : null}
         </section>
 
-        <section className="settings-section" aria-label="App aktualisieren">
-          <span className="settings-section-title">App aktualisieren</span>
-          <p className="fine-print">
-            Lädt die neueste Version von Kochcraft vom Server. Deine lokalen Einstellungen, Fortschritte und Rezepte
-            bleiben erhalten.
-          </p>
-          <div className="settings-update-row">
-            <button
-              type="button"
-              className="button button-small button-ghost"
-              onClick={() => void checkForAppUpdate()}
-              disabled={updateBusy}
-            >
-              <UpdateIcon width={17} height={17} />
-              {appUpdate.status === 'checking'
-                ? 'Suche nach Update …'
-                : appUpdate.status === 'updating'
-                  ? 'Wird aktualisiert …'
-                  : 'Nach Update suchen'}
-            </button>
-            {updateMessage ? (
-              <p
-                className={`fine-print settings-update-status${appUpdate.status === 'error' ? ' settings-update-status-error' : ''}`}
-                role={appUpdate.status === 'error' ? 'alert' : 'status'}
-                aria-live="polite"
-              >
-                {updateMessage}
-              </p>
-            ) : null}
-          </div>
-        </section>
       </div>
     </div>
   );

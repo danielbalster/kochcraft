@@ -5543,6 +5543,41 @@ ol {
   color: var(--danger);
 }
 
+.settings-update-progress {
+  position: relative;
+  height: 6px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--surface-2);
+}
+
+.settings-update-progress-bar {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 38%;
+  border-radius: inherit;
+  background: var(--primary);
+  animation: settings-update-progress-slide 1.2s ease-in-out infinite;
+}
+
+@keyframes settings-update-progress-slide {
+  0% {
+    transform: translateX(-110%);
+  }
+
+  100% {
+    transform: translateX(270%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .settings-update-progress-bar {
+    width: 100%;
+    animation: none;
+    opacity: 0.65;
+  }
+}
+
 .settings-allergen-actions {
   display: flex;
   justify-content: flex-end;

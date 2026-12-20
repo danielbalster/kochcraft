@@ -11,7 +11,8 @@
 - The dietary section renders `DietaryFilterBar`, which contains the persisted on/off checkbox and the four criteria chips.
 - The allergen section uses `useAllergenSettings()` and `useEditorDatabase()` to list allergens from the browser database, toggle overall visibility and include or exclude individual allergens.
 - Allergen descriptions and notes are shown in the settings list.
-- The update section uses `useAppUpdate()` and `checkForAppUpdate()` from `src/lib/appUpdate.ts`.
+- The update section is rendered first in `SettingsDialog`, before the dietary and allergen sections, and uses `useAppUpdate()` and `checkForAppUpdate()` from `src/lib/appUpdate.ts`.
+- While `checking` or `updating`, the section renders an indeterminate `role="progressbar"` with an animated bar; reduced-motion preferences show a static bar instead.
 
 ## App update
 
@@ -22,7 +23,7 @@
 
 ## Styles
 
-- Global styles add `.settings-overlay`, `.settings-dialog`, `.settings-section`, `.settings-allergen-*` and `.settings-update-*` classes using the shared theme custom properties with a mobile breakpoint.
+- Global styles add `.settings-overlay`, `.settings-dialog`, `.settings-section`, `.settings-allergen-*` and `.settings-update-*` classes, including the sliding `.settings-update-progress-bar` animation, using the shared theme custom properties with a mobile breakpoint.
 
 ## Verification
 

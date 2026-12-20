@@ -24,6 +24,7 @@ Acceptance criteria:
 As a user, I want a clear update button in the settings overlay so that I can pull the latest published version without guessing how to refresh an installed app.
 
 Acceptance criteria:
-- The settings overlay contains an `App aktualisieren` section with a `Nach Update suchen` button.
+- The `App aktualisieren` section appears at the top of the settings overlay and contains a `Nach Update suchen` button.
+- While the check or update is running, an animated progress bar shows activity.
 - The button checks the server for a new version and shows German feedback for checking, up-to-date, updating, unavailable and failed states.
 - When a new version is available, the app reloads into it and keeps local settings, progress and data intact.

@@ -29,13 +29,15 @@ Out of scope: accounts, cross-device sync, server-side settings, theme control c
 
 ### Settings content
 
+- The overlay shows the `App aktualisieren` section first, above the other sections.
+- The `App aktualisieren` section contains a `Nach Update suchen` button.
 - The overlay contains the complete `Ernährungsfilter` controls, moved off the home and ingredient check-in pages.
 - The overlay contains the `Allergene` switch and, while enabled, a selectable list of allergens.
-- The overlay contains an `App aktualisieren` section with a `Nach Update suchen` button.
 - Every setting persists in IndexedDB settings with a localStorage startup cache.
 
 ### App update
 
+- While a check or update is running, the section shows an animated progress bar so the user can see activity.
 - Pressing `Nach Update suchen` checks the service worker registration for a new version from the origin server.
 - The section shows German status feedback while checking, when the app is already current, while a new version is installed and when the check fails.
 - When a new version is found, the app waits for the new service worker to activate and reloads into the latest version.
