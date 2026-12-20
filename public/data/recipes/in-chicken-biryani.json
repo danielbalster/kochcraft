@@ -71,7 +71,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "zwiebel",
@@ -147,7 +150,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "bruehe",
@@ -161,7 +167,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "celery"
+      ]
     },
     {
       "id": "koriander",

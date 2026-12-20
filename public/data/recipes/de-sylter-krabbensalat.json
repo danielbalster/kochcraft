@@ -38,7 +38,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "crustaceans"
+      ]
     },
     {
       "id": "mayonnaise",
@@ -52,7 +55,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
     },
     {
       "id": "sahne",
@@ -67,7 +73,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "zitrone",

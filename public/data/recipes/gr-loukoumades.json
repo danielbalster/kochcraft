@@ -36,7 +36,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "hefe",
@@ -135,7 +138,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "nuts"
+      ]
     },
     {
       "id": "sesam",
@@ -146,7 +152,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "sesame"
+      ]
     }
   ],
   "equipment": [

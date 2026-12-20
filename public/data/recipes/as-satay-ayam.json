@@ -51,7 +51,12 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "peanuts",
+        "soybeans"
+      ]
     },
     {
       "id": "oel",
@@ -73,7 +78,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "peanuts"
+      ]
     }
   ],
   "equipment": [

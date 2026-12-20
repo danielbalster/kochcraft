@@ -73,7 +73,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "senf",
@@ -85,7 +88,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "mustard"
+      ]
     },
     {
       "id": "essig",
@@ -133,7 +139,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "nuts"
+      ]
     },
     {
       "id": "salz",

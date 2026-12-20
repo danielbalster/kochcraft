@@ -39,7 +39,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "fish"
+      ]
     },
     {
       "id": "muscheln",
@@ -53,7 +56,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "molluscs"
+      ]
     },
     {
       "id": "tomaten",
@@ -113,7 +119,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
     },
     {
       "id": "moehre",
@@ -196,7 +205,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "salz",

@@ -36,7 +36,11 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "milk"
+      ]
     },
     {
       "id": "butter",
@@ -51,7 +55,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "knoblauch",

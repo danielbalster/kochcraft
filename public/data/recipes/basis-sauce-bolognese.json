@@ -67,7 +67,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
     },
     {
       "id": "hack",
@@ -108,7 +111,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
     },
     {
       "id": "bruehe",
@@ -122,7 +128,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "celery"
+      ]
     },
     {
       "id": "oel",

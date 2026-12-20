@@ -39,7 +39,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "apfel",
@@ -88,7 +91,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
     },
     {
       "id": "semmelbroesel",
@@ -99,7 +105,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "butter",
@@ -114,7 +123,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "zitrone",
@@ -151,7 +163,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     }
   ],
   "equipment": [

@@ -61,7 +61,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
     },
     {
       "id": "zucchini",
@@ -148,7 +151,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
     },
     {
       "id": "lorbeer",
@@ -207,7 +214,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "milk"
+      ]
     }
   ],
   "equipment": [

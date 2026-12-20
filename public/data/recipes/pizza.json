@@ -36,7 +36,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     }
   ],
   "equipment": [
@@ -396,7 +399,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ],
             "tip": "Passt besonders gut zu Spinat und Pilzen."
@@ -448,7 +454,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -467,7 +476,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ],
             "tip": "Vor dem Verteilen gut abtropfen lassen."
@@ -487,7 +499,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -506,7 +521,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ],
             "tip": "Feta nur grob zerbröseln und erst nach der Hälfte der Backzeit ergänzen."
@@ -526,7 +544,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": false,
-                "kosher": false
+                "kosher": false,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           }
@@ -787,7 +808,10 @@
                 "vegan": false,
                 "vegetarian": false,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "fish"
+                ]
               }
             ]
           },
@@ -808,7 +832,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "soybeans"
+                ]
               }
             ]
           }
@@ -911,7 +938,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": false,
-                "kosher": false
+                "kosher": false,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           }

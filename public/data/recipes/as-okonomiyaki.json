@@ -36,7 +36,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "wasser",
@@ -62,7 +65,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
     },
     {
       "id": "weisskohl",
@@ -109,7 +115,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans",
+        "gluten"
+      ]
     },
     {
       "id": "sauce",
@@ -137,7 +147,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
     },
     {
       "id": "oel",
@@ -159,7 +172,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "sesame"
+      ]
     },
     {
       "id": "salz",

@@ -102,7 +102,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "mehl",
@@ -114,7 +117,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "sahne",
@@ -129,7 +135,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "eigelb",
@@ -140,7 +149,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
     },
     {
       "id": "zitrone",
@@ -163,7 +175,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
     },
     {
       "id": "weisswein",
@@ -177,7 +193,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
     },
     {
       "id": "lorbeer",

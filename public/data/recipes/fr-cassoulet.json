@@ -153,7 +153,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
     },
     {
       "id": "weisswein",
@@ -167,7 +171,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
     },
     {
       "id": "olivenoel",

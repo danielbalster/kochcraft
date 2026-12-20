@@ -87,7 +87,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
     },
     {
       "id": "oel",
@@ -134,7 +138,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "mustard"
+      ]
     },
     {
       "id": "salz",

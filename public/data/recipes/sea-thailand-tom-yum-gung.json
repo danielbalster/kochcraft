@@ -40,7 +40,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "crustaceans"
+      ]
     },
     {
       "id": "bruehe",
@@ -52,7 +55,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
     },
     {
       "id": "zitronengras",
@@ -147,7 +154,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans",
+        "gluten"
+      ]
     },
     {
       "id": "koriander",

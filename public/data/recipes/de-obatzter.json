@@ -35,7 +35,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "frischkaese",
@@ -49,7 +52,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "butter",
@@ -65,7 +71,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "zwiebel",
@@ -129,7 +138,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "salz",

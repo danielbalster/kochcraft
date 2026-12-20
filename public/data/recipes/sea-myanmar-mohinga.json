@@ -40,7 +40,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "fish"
+      ]
     },
     {
       "id": "nudeln",
@@ -148,7 +151,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
     },
     {
       "id": "tamarinde",
@@ -163,7 +170,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
     },
     {
       "id": "sojasauce",
@@ -175,7 +185,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans",
+        "gluten"
+      ]
     },
     {
       "id": "limette",

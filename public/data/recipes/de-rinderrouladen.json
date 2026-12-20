@@ -51,7 +51,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "mustard"
+      ]
     },
     {
       "id": "zwiebel",
@@ -74,7 +77,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
     },
     {
       "id": "speck",
@@ -113,7 +119,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
     },
     {
       "id": "bruehe",
@@ -127,7 +136,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "celery"
+      ]
     },
     {
       "id": "lorbeer",
@@ -154,7 +166,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "salz",

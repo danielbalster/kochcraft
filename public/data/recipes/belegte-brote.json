@@ -359,7 +359,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -377,7 +380,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -395,7 +401,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -413,7 +422,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -431,7 +443,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -449,7 +464,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -467,7 +485,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           }
@@ -497,7 +518,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ],
             "tip": "Rechtzeitig temperieren, damit sie sich dünn streichen lässt."
@@ -516,7 +540,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -534,7 +561,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "sesame"
+                ]
               }
             ]
           },
@@ -552,7 +582,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -605,7 +638,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               },
               {
                 "id": "aufstrich-joghurt",
@@ -619,7 +655,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           }
@@ -647,7 +686,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": false,
-                "kosher": false
+                "kosher": false,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -763,7 +805,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "eggs"
+                ]
               }
             ],
             "equipment": [
@@ -840,7 +885,10 @@
                 "vegan": false,
                 "vegetarian": false,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "fish"
+                ]
               }
             ]
           },
@@ -861,7 +909,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -879,7 +930,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "soybeans"
+                ]
               }
             ]
           },
@@ -900,7 +954,10 @@
                 "vegan": false,
                 "vegetarian": false,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "fish"
+                ]
               }
             ]
           },
@@ -1021,7 +1078,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "mustard"
+                ]
               }
             ]
           },

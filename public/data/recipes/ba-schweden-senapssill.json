@@ -41,7 +41,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "fish"
+      ]
     },
     {
       "id": "senf",
@@ -53,7 +56,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "mustard"
+      ]
     },
     {
       "id": "senfkoerner",
@@ -65,7 +71,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "mustard"
+      ]
     },
     {
       "id": "essig",
@@ -127,7 +136,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "salz",

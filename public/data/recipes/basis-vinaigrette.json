@@ -53,7 +53,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "mustard"
+      ]
     },
     {
       "id": "salz",

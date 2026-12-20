@@ -2,7 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
 import { DietBadges } from '../components/DietBadges';
-import { DietaryFilterBar } from '../components/DietaryFilterBar';
+import { AllergenTags } from '../components/AllergenSummary';
 import { SubRecipePanel } from '../components/SubRecipePanel';
 import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
 import { catalogInfoPath, resolveIngredientCatalogEntry } from '../lib/catalogInfo';
@@ -108,8 +108,6 @@ export function IngredientCheckinPage() {
         </p>
       </header>
 
-      <DietaryFilterBar />
-
       {hasActiveFilters && hiddenCount > 0 ? (
         <div className="info-box">
           <strong>Ernährungsfilter:</strong> {hiddenCount}{' '}
@@ -186,6 +184,7 @@ export function IngredientCheckinPage() {
                       {ingredient.mandatory ? 'Pflicht' : 'Optional'}
                     </span>
                     <DietBadges flags={ingredient} showUnknown />
+                    <AllergenTags allergenIds={ingredient.allergenIds} />
                   </span>
                   <span className="ingredient-meta">
                     <span className="ingredient-amount">{ingredientAmountLabel(ingredient, recipe.servings, portions)}</span>

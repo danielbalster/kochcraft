@@ -31,7 +31,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "peanuts"
+      ]
     },
     {
       "id": "kokosmilch",
@@ -57,7 +60,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "soybeans"
+      ]
     },
     {
       "id": "ingwer",
@@ -115,7 +122,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans",
+        "gluten"
+      ]
     }
   ],
   "equipment": [

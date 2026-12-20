@@ -39,7 +39,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "sauce",
@@ -78,7 +81,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "milk"
+      ]
     }
   ],
   "equipment": [

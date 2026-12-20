@@ -38,6 +38,10 @@ export function combineDietFlags(flagsList: DietFlags[]): RequiredDietFlags {
   return combined;
 }
 
+export function effectiveDietaryFlags(enabled: boolean, flags: DietFlagKey[]): DietFlagKey[] {
+  return enabled ? flags : [];
+}
+
 export function ingredientMatchesDiet(ingredient: DietFlags, activeFlags: DietFlagKey[]): boolean {
   return activeFlags.every((flag) => ingredient[flag] === true);
 }

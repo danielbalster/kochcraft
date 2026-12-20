@@ -548,7 +548,11 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "celery",
+                  "gluten"
+                ]
               }
             ]
           },
@@ -588,7 +592,11 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "celery",
+                  "gluten"
+                ]
               }
             ],
             "tip": "Rote Linsen quellen schnell – die Köchelzeit reicht ohne Einweichen."
@@ -707,7 +715,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "nuts"
+                ]
               },
               {
                 "id": "sauce-sahne",
@@ -721,7 +732,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           }
@@ -820,7 +834,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "soybeans"
+                ]
               }
             ],
             "equipment": [
@@ -959,7 +976,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -981,7 +1001,10 @@
                 "vegan": false,
                 "vegetarian": false,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "fish"
+                ]
               }
             ]
           },
@@ -1002,7 +1025,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "soybeans"
+                ]
               }
             ]
           }
@@ -1220,7 +1246,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -1238,7 +1267,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -1256,7 +1288,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           }
@@ -1359,7 +1394,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "peanuts"
+                ]
               }
             ]
           }

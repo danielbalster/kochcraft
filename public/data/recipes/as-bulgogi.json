@@ -51,7 +51,12 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "soybeans",
+        "sesame"
+      ]
     },
     {
       "id": "fruehlingszwiebel",
@@ -97,7 +102,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "sesame"
+      ]
     }
   ],
   "equipment": [

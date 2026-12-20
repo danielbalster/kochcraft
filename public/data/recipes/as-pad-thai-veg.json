@@ -49,7 +49,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
     },
     {
       "id": "ei",
@@ -64,7 +67,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
     },
     {
       "id": "sojasprossen",
@@ -75,7 +81,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
     },
     {
       "id": "fruehlingszwiebel",
@@ -113,7 +122,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
     },
     {
       "id": "sojasauce",
@@ -125,7 +137,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans",
+        "gluten"
+      ]
     },
     {
       "id": "palmzucker",
@@ -150,7 +166,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "peanuts"
+      ]
     },
     {
       "id": "limette",

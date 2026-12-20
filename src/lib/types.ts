@@ -28,6 +28,7 @@ export interface Ingredient extends DietFlags {
   alternatives?: string[];
   note?: string;
   prepRequirement?: IngredientPrepRequirement;
+  allergenIds?: string[];
 }
 
 export interface RecipeEquipment {
@@ -82,6 +83,7 @@ export interface IngredientCatalogItem extends DietFlags {
   image?: string;
   imagePrompt?: string;
   tags?: string[];
+  allergenIds?: string[];
   similarIds?: string[];
   replacesIds?: string[];
 }
@@ -100,7 +102,14 @@ export interface UnitItem {
   label: string;
 }
 
-export type EditorCollection = 'ingredients' | 'equipment' | 'processing' | 'units';
+export interface AllergenItem {
+  id: string;
+  name: string;
+  description?: string;
+  note?: string;
+}
+
+export type EditorCollection = 'ingredients' | 'equipment' | 'processing' | 'units' | 'allergens';
 
 export type DatabaseItemOrigin = 'seed' | 'local' | 'import' | 'branch';
 
@@ -115,6 +124,7 @@ export type StoredIngredient = IngredientCatalogItem & DatabaseItemMeta;
 export type StoredEquipmentItem = EquipmentItem & DatabaseItemMeta;
 export type StoredProcessingItem = ProcessingItem & DatabaseItemMeta;
 export type StoredUnitItem = UnitItem & DatabaseItemMeta;
+export type StoredAllergen = AllergenItem & DatabaseItemMeta;
 
 export interface MergeSummary {
   added: number;
@@ -132,6 +142,7 @@ export interface EditorDatabase {
   equipment: StoredEquipmentItem[];
   processing: StoredProcessingItem[];
   units: StoredUnitItem[];
+  allergens: StoredAllergen[];
 }
 
 export type StepTestKind =

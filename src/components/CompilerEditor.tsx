@@ -1,5 +1,6 @@
 import { makeId } from '../lib/recipeEditor';
 import type {
+  AllergenItem,
   CompilerConfig,
   CompilerOption,
   CompilerPreset,
@@ -22,6 +23,7 @@ export function CompilerEditor({
   recipe,
   catalog,
   ingredientCatalog = [],
+  allergens = [],
   units = [],
   processing = [],
   recipes = [],
@@ -30,6 +32,7 @@ export function CompilerEditor({
   recipe: Recipe;
   catalog: EquipmentItem[];
   ingredientCatalog?: StoredIngredient[];
+  allergens?: AllergenItem[];
   units?: string[];
   processing?: StoredProcessingItem[];
   recipes?: Recipe[];
@@ -365,6 +368,7 @@ export function CompilerEditor({
                               updateOption(slotIndex, optionIndex, { ingredients: ingredients.length ? ingredients : undefined })
                             }
                             ingredientCatalog={ingredientCatalog}
+                            allergens={allergens}
                             units={units}
                             recipes={recipes}
                             currentRecipeId={recipe.id}

@@ -71,7 +71,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
     },
     {
       "id": "zitrone",
@@ -97,7 +100,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "petersilie",

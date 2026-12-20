@@ -5237,3 +5237,203 @@ ol {
     color: #000;
   }
 }
+
+/* Local settings dialog and allergen display */
+.settings-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  overflow-y: auto;
+  background: rgba(8, 12, 10, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.settings-dialog {
+  width: min(640px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: var(--shadow-md);
+}
+
+.settings-dialog-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.settings-dialog-head h2 {
+  margin-top: 4px;
+}
+
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+}
+
+.settings-section .dietary-filter {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.settings-section-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.settings-section-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.settings-master-toggle .dietary-filter-label {
+  color: var(--text);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.dietary-filter-chips-disabled {
+  opacity: 0.5;
+}
+
+.dietary-filter-chips-disabled .chip-button {
+  cursor: not-allowed;
+}
+
+.settings-allergen-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.settings-allergen-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-allergen-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 11px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.settings-allergen-item input {
+  margin-top: 3px;
+  flex: 0 0 auto;
+}
+
+.settings-allergen-item > span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.settings-allergen-item .fine-print {
+  margin: 0;
+}
+
+.allergen-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  margin-top: 0.75rem;
+  padding: 8px 10px;
+  border: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--surface-2) 55%, transparent);
+}
+
+.allergen-summary-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.allergen-summary-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.allergen-summary-note {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  opacity: 0.8;
+}
+
+.allergen-tags {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.allergen-tags-detail {
+  margin-top: 0.4rem;
+}
+
+.allergen-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.1rem 0.45rem;
+  border: 1px dashed color-mix(in srgb, var(--accent) 45%, var(--border));
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--accent) 7%, var(--surface));
+  color: var(--text-muted);
+  font-size: 0.66rem;
+  font-weight: 600;
+}
+
+@media (max-width: 560px) {
+  .settings-overlay {
+    padding: 12px;
+    align-items: start;
+  }
+
+  .settings-dialog {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .settings-section {
+    padding: 14px;
+  }
+}

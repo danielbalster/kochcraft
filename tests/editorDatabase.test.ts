@@ -13,6 +13,7 @@ function database(overrides: Partial<EditorDatabase> = {}): EditorDatabase {
     equipment: [],
     processing: [],
     units: [],
+    allergens: [],
     ...overrides,
   };
 }
@@ -64,6 +65,19 @@ test('import merge branches conflicting items without overwriting local data', (
   assert.equal(merged.units.find((item) => item.id === 'gramm')?.label, 'g');
   assert.equal(merged.units.find((item) => item.branchedFrom === 'gramm')?.label, 'Gramm (Variante 2)');
   assert.equal(merged.units.find((item) => item.id === 'liter')?.label, 'l');
+});
+
+test('import and merge cover the allergen collection', () => {
+  const incoming = parseImportedDatabase({
+    allergens: [{ id: 'gluten', name: 'Glutenhaltiges Getreide', description: 'Beschreibung', note: 'Hinweis' }],
+  });
+  assert.equal(incoming.allergens.length, 1);
+  assert.equal(incoming.allergens[0].description, 'Beschreibung');
+  assert.equal(incoming.allergens[0].note, 'Hinweis');
+
+  const { database: merged, summary } = mergeEditorDatabases(database(), incoming, false);
+  assert.equal(summary.added, 1);
+  assert.equal(merged.allergens[0].id, 'gluten');
 });
 
 test('seeded shuffle is deterministic and keeps all items', () => {

@@ -18,6 +18,7 @@ import { useDietaryFilters } from '../lib/useDietaryFilters';
 import type {
   EditorCollection,
   EditorDatabase,
+  StoredAllergen,
   StoredEquipmentItem,
   StoredIngredient,
   StoredProcessingItem,
@@ -26,9 +27,9 @@ import type {
 import { ImagePickerField } from './ImagePickerField';
 import { CommaListField, IdCheckboxPicker, UnitField } from './RecipeEditorForms';
 
-const collections: EditorCollection[] = ['ingredients', 'equipment', 'processing', 'units'];
+const collections: EditorCollection[] = ['ingredients', 'equipment', 'processing', 'units', 'allergens'];
 
-type StoredAny = StoredIngredient | StoredEquipmentItem | StoredProcessingItem | StoredUnitItem;
+type StoredAny = StoredIngredient | StoredEquipmentItem | StoredProcessingItem | StoredUnitItem | StoredAllergen;
 
 function displayName(item: StoredAny): string {
   return 'label' in item ? item.label : item.name;
@@ -105,6 +106,8 @@ export function DatabaseManager({
       item = { id, name: '', category: 'Allgemein', updatedAt: now, origin: 'local', modified: true };
     } else if (collection === 'processing') {
       item = { id, name: '', category: '', updatedAt: now, origin: 'local', modified: true };
+    } else if (collection === 'allergens') {
+      item = { id, name: '', description: '', note: '', updatedAt: now, origin: 'local', modified: true };
     } else {
       item = { id, label: 'Neue Einheit', updatedAt: now, origin: 'local', modified: true };
     }
@@ -177,6 +180,10 @@ export function DatabaseManager({
     id: item.id,
     label: `${item.name || item.id}${item.action ? ` (${item.action})` : ''}`,
   }));
+  const allergenOptions = database.allergens.map((item) => ({
+    id: item.id,
+    label: item.name || item.id,
+  }));
 
   return (
     <div className="database-manager">
@@ -185,7 +192,7 @@ export function DatabaseManager({
           <div>
             <h2>Datenbanken</h2>
             <p className="fine-print">
-              Zutaten, Geräte, Processings und Einheiten liegen im Browser (IndexedDB) und lassen sich als JSON
+              Zutaten, Geräte, Processings, Einheiten und Allergene liegen im Browser (IndexedDB) und lassen sich als JSON
               exportieren und zusammenführen. Processings beschreiben Tätigkeiten wie schälen, schneiden oder garen
               und steuern die automatische Aufteilung in Teilaufgaben. Maschinenschnittstelle:{' '}
               <code>window.kochcraft</code> (siehe <code>help()</code>).
@@ -330,7 +337,9 @@ export function DatabaseManager({
                         ? 'Zutat bearbeiten'
                         : collection === 'equipment'
                           ? 'Gerät bearbeiten'
-                          : 'Processing bearbeiten'}
+                          : collection === 'allergens'
+                            ? 'Allergen bearbeiten'
+                            : 'Processing bearbeiten'}
                     </h4>
                     <div className="editor-row-actions">
                       <span className="fine-print">ID: {selected.id}</span>
@@ -464,7 +473,7 @@ export function DatabaseManager({
                         />
                       </label>
                       <label className="field field-wide">
-                        <span>Allergene / Unverträglichkeiten</span>
+                        <span>Allergene / Unverträglichkeiten (Freitext)</span>
                         <textarea
                           className="textarea"
                           rows={2}
@@ -472,6 +481,17 @@ export function DatabaseManager({
                           onChange={(event) => patchSelected({ allergies: event.target.value || undefined })}
                         />
                       </label>
+                      <div className="field field-wide">
+                        <span>Allergene aus der Datenbank</span>
+                        <IdCheckboxPicker
+                          options={allergenOptions}
+                          emptyLabel="Noch keine Allergene in der Datenbank."
+                          value={(selected as StoredIngredient).allergenIds ?? []}
+                          onChange={(allergenIds) =>
+                            patchSelected({ allergenIds: allergenIds.length ? allergenIds : undefined })
+                          }
+                        />
+                      </div>
                       <label className="field field-wide">
                         <span>Geschichte &amp; Hintergrund</span>
                         <textarea
@@ -644,6 +664,37 @@ export function DatabaseManager({
                           }
                         />
                       </div>
+                    </div>
+                  ) : null}
+
+                  {collection === 'allergens' ? (
+                    <div className="form-grid form-grid-compact">
+                      <label className="field">
+                        <span>Name</span>
+                        <input
+                          className="input"
+                          value={(selected as StoredAllergen).name}
+                          onChange={(event) => patchSelected({ name: event.target.value })}
+                        />
+                      </label>
+                      <label className="field field-wide">
+                        <span>Beschreibung</span>
+                        <textarea
+                          className="textarea"
+                          rows={2}
+                          value={(selected as StoredAllergen).description ?? ''}
+                          onChange={(event) => patchSelected({ description: event.target.value || undefined })}
+                        />
+                      </label>
+                      <label className="field field-wide">
+                        <span>Hinweis</span>
+                        <textarea
+                          className="textarea"
+                          rows={2}
+                          value={(selected as StoredAllergen).note ?? ''}
+                          onChange={(event) => patchSelected({ note: event.target.value || undefined })}
+                        />
+                      </label>
                     </div>
                   ) : null}
 

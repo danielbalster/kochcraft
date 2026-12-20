@@ -47,3 +47,12 @@ Status: Accepted
 Decision: Every equipment catalog item carries a German `hygiene` note covering cleaning, cross-contamination and care. The equipment catalog also carries a top-level `hygieneRules` list of general kitchen hygiene best practices. Both are editable in the editor database, part of the seed database and shown on the equipment selection screen.
 
 Consequences: Hygiene guidance is available where tools are chosen, stays data-driven, and ships through the existing seed merge.
+
+
+## D-007: Dietary filter on/off switch in local settings
+
+Status: Accepted
+
+Decision: The dietary filter controls move from the home and check-in pages into the shared local settings overlay. An `Ernährungsfilter` checkbox switches the whole feature on or off, persisted separately from the criteria. When off, `useDietaryFilters()` exposes no active flags, `DietBadges` renders nothing, and all filtering paths behave as if no criteria were selected.
+
+Consequences: Users who do not need dietary filtering see a clean interface without dietary pills or hidden results. Existing stored criteria remain saved while the switch is off and return when it is switched on again.

@@ -5,9 +5,11 @@
 As a home cook with dietary preferences, I want to enable vegan, vegetarian, halal and kosher criteria globally so that recipes and ingredients are filtered consistently across the app.
 
 Acceptance criteria:
-- The home page offers toggle chips for Vegan, Vegetarisch, Halal and Kosher.
+- The global settings overlay, opened from the header button next to the editor, offers toggle chips for Vegan, Vegetarisch, Halal and Kosher.
+- An `Ernährungsfilter` checkbox switches the filter on or off; it is on by default.
+- While switched off, no dietary tags are shown anywhere and no results are filtered.
 - Multiple criteria can be active at once and combine with AND logic.
-- The selection persists after reload and offline and resets with one action.
+- The enabled state and selection persist after reload and offline and reset with one action.
 - Search, category counts, category browsing, daily suggestion and discovery all respect the active filter.
 
 ## US-2: Ingredient flags and badges
@@ -15,7 +17,7 @@ Acceptance criteria:
 As a home cook, I want to see which dietary criteria an ingredient or recipe satisfies so that I can judge compatibility at a glance.
 
 Acceptance criteria:
-- Recipe cards and the recipe detail screen show dietary badges derived from the ingredients.
+- Recipe cards and the recipe detail screen show dietary badges derived from the ingredients while the filter is enabled.
 - Ingredient check-in rows show dietary badges and mark unverified ingredients.
 - The recipe detail screen notes when the recipe does not fulfill active criteria.
 - Filtered check-in lists state how many ingredients are hidden and compute progress on visible rows.

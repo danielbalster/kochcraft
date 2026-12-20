@@ -1,14 +1,16 @@
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { REPOSITORY_URL } from '../lib/legal';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
-import { ChefIcon, EditIcon, MoonIcon, QrCodeIcon, ScanIcon, SunIcon } from './Icons';
+import { ChefIcon, EditIcon, MoonIcon, QrCodeIcon, ScanIcon, SettingsIcon, SunIcon } from './Icons';
+import { SettingsDialog } from './SettingsDialog';
 
 export function AppShell({ children }: { children: ReactNode }) {
   const { theme, toggleTheme } = useTheme();
   const location = useLocation();
   const isHome = location.pathname === '/';
+  const [settingsOpen, setSettingsOpen] = useState(false);
 
   return (
     <div className="app-shell">
@@ -38,6 +40,16 @@ export function AppShell({ children }: { children: ReactNode }) {
             >
               <EditIcon />
             </Link>
+            <button
+              type="button"
+              className="icon-button"
+              aria-label="Einstellungen öffnen"
+              title="Einstellungen"
+              aria-expanded={settingsOpen}
+              onClick={() => setSettingsOpen(true)}
+            >
+              <SettingsIcon />
+            </button>
             <Link
               to="/assistenz"
               className="icon-button"
@@ -67,6 +79,7 @@ export function AppShell({ children }: { children: ReactNode }) {
         </div>
       </header>
       <main className={isHome ? 'app-main' : 'app-main app-main-sub'}>{children}</main>
+      <SettingsDialog open={settingsOpen} onClose={() => setSettingsOpen(false)} />
       <footer className="app-footer">
         <div className="app-footer-inner">
           <span className="app-footer-note">

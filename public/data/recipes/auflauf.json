@@ -60,7 +60,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     }
   ],
   "equipment": [
@@ -437,7 +440,11 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten",
+                  "eggs"
+                ]
               }
             ],
             "equipment": [
@@ -563,7 +570,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               },
               {
                 "id": "milch",
@@ -578,7 +588,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               },
               {
                 "id": "muskat",
@@ -666,7 +679,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ],
             "tip": "Etwas Reibekäse obenauf macht die Kruste knuspriger."
@@ -709,7 +725,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               },
               {
                 "id": "paprika",
@@ -776,7 +795,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -795,7 +817,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -814,7 +839,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": false,
-                "kosher": false
+                "kosher": false,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ],
             "tip": "Gruyère brennt schneller – in der zweiten Hälfte der Backzeit mit Folie abdecken."
@@ -835,7 +863,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -854,7 +885,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -873,7 +907,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           }
@@ -1247,7 +1284,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "soybeans"
+                ]
               }
             ],
             "equipment": [

@@ -439,7 +439,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -457,7 +460,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -475,7 +481,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           },
@@ -493,7 +502,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ]
           }
@@ -543,7 +555,10 @@
                 "vegan": false,
                 "vegetarian": false,
                 "halal": false,
-                "kosher": false
+                "kosher": false,
+                "allergenIds": [
+                  "eggs"
+                ]
               }
             ],
             "tip": "Die Eier erst bei ausgeschalteter Hitze unterheben, sonst gerinnen sie."
@@ -711,7 +726,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": false,
-                "kosher": false
+                "kosher": false,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -919,7 +937,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -940,7 +961,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "soybeans"
+                ]
               }
             ]
           }

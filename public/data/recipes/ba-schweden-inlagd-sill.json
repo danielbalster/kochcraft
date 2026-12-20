@@ -41,7 +41,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "fish"
+      ]
     },
     {
       "id": "zwiebel",
@@ -136,7 +139,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "mustard"
+      ]
     },
     {
       "id": "salz",

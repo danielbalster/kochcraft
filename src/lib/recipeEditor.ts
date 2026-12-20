@@ -299,6 +299,12 @@ export function normalizeImportedRecipe(recipe: Recipe): Recipe {
           ...slot,
           options: slot.options.map((option) => ({
             ...option,
+            ingredients: option.ingredients
+              ? option.ingredients.map((ingredient) => ({
+                  ...ingredient,
+                  allergenIds: normalizeRelationIds(ingredient.allergenIds),
+                }))
+              : undefined,
             preparation: option.preparation
               ? option.preparation.map(normalizePreparationTask)
               : undefined,
@@ -321,6 +327,7 @@ export function normalizeImportedRecipe(recipe: Recipe): Recipe {
     ingredients: (recipe.ingredients ?? []).map((ingredient) => ({
       ...ingredient,
       mandatory: Boolean(ingredient.mandatory),
+      allergenIds: normalizeRelationIds(ingredient.allergenIds),
       prepRequirement: normalizePrepRequirement(ingredient.prepRequirement),
     })),
     equipment: (recipe.equipment ?? []).map((item) => ({

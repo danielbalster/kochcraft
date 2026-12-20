@@ -75,7 +75,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "tzatziki",
@@ -87,7 +90,11 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "milk",
+        "sulphites"
+      ]
     },
     {
       "id": "tomate",

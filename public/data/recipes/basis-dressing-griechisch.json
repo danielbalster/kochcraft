@@ -44,7 +44,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "sulphites"
+      ]
     },
     {
       "id": "oregano",

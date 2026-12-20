@@ -125,7 +125,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "celery"
+      ]
     },
     {
       "id": "salz",

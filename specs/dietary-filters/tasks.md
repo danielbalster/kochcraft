@@ -9,4 +9,5 @@
 - [x] Add hygiene notes to equipment entries and general hygiene rules to the equipment screen.
 - [x] Add tests for flags, strict matching, compiler filtering and hygiene data.
 - [x] Run type check, tests and production build.
+- [x] Move the filter into the local settings overlay and add a persisted on/off switch that suppresses tags and filtering.
 - [ ] User review and approval.

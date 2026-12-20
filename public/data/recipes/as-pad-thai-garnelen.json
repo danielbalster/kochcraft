@@ -38,7 +38,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "crustaceans"
+      ]
     },
     {
       "id": "reisnudeln",
@@ -61,7 +64,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
     },
     {
       "id": "sojasprossen",
@@ -72,7 +78,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
     },
     {
       "id": "fruehlingszwiebel",
@@ -110,7 +119,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
     },
     {
       "id": "fischsauce",
@@ -124,7 +136,10 @@
       "vegan": false,
       "vegetarian": false,
       "halal": true,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "fish"
+      ]
     },
     {
       "id": "palmzucker",
@@ -149,7 +164,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "peanuts"
+      ]
     },
     {
       "id": "limette",

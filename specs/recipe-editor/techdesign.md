@@ -46,15 +46,15 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 
 - `src/lib/editorDatabase.ts` defines the stored model and merge logic.
 - IndexedDB database `kochcraft` (version 2) adds an `editorDatabase` object store holding the full database document under key `main`.
-- Seed files live under `public/data/editor/`: `version.json`, `ingredients.json`, `processing.json` and `units.json`; equipment seeds from `public/data/equipment.json`.
+- Seed files live under `public/data/editor/`: `version.json`, `ingredients.json`, `processing.json`, `units.json` and `allergens.json`; equipment seeds from `public/data/equipment.json`.
 - Each stored item carries metadata `updatedAt`, `origin` (`seed`, `local`, `import`, `branch`), `modified` and optional `branchedFrom`.
 - `ensureEditorDatabase()` creates the database from the seed on first run and merges a new seed version when `seedVersion` or `schemaVersion` changes.
 - `mergeEditorDatabases(local, incoming, seedMode)` compares item signatures without metadata. Unmodified seed items update in seed mode; same-id conflicts keep the local item and add the incoming item with id `<id>-variante-<n>`, `branchedFrom` and a variant suffix in the name or label.
-- Database export uses format `kochcraft-editor-database` with `schemaVersion`, `seedVersion`, `exportedAt` and the four collections. Import parses this document and merges it with branch-on-conflict.
-- Ingredient entries store `preparation`, `storage`, `stock`, `freshness`, `cooling`, `nutrition`, `allergies`, `background`, `category`, `defaultUnit`, `tags` and the boolean dietary flags `vegan`, `vegetarian`, `halal`, `kosher`.
+- Database export uses format `kochcraft-editor-database` with `schemaVersion`, `seedVersion`, `exportedAt` and the five collections. Import parses this document and merges it with branch-on-conflict.
+- Ingredient entries store `preparation`, `storage`, `stock`, `freshness`, `cooling`, `nutrition`, `allergies`, `background`, `category`, `defaultUnit`, `tags`, `allergenIds` and the boolean dietary flags `vegan`, `vegetarian`, `halal`, `kosher`.
 - Equipment entries store `description`, `usage`, `notes` and `hygiene`.
 - Ingredient and equipment image fields use the shared `src/components/ImagePickerField.tsx` control with preview, device file picker, replacement and removal. Existing static image paths and picked data URLs both resolve through `assetUrl()`; picked files are resized and compressed to a data URL stored in the entry `image` field so database export/import remains self-contained.
-- Processing entries store `name`, `category`, `action`, `description` and `note`; the collection is labeled `Processings`.
+- Processing entries store `name`, `category`, `action`, `description` and `note`; the collection is labeled `Processings`. Allergen entries store `name`, `description` and `note`; the collection is labeled `Allergene`.
 - The database manager filters ingredient rows strictly by the active global dietary filter and edits dietary flags and equipment hygiene in the item forms.
 - Recipe ingredients store an optional `catalogId` referencing an ingredient database entry.
 

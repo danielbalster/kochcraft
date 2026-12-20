@@ -3,6 +3,7 @@ import { assetUrl } from './recipes.ts';
 import { makeId } from './recipeEditor.ts';
 import { normalizeRelationIds } from './relations.ts';
 import type {
+  AllergenItem,
   DatabaseItemMeta,
   EditorCollection,
   EditorDatabase,
@@ -11,6 +12,7 @@ import type {
   IngredientCatalogItem,
   MergeSummary,
   ProcessingItem,
+  StoredAllergen,
   StoredEquipmentItem,
   StoredIngredient,
   StoredProcessingItem,
@@ -19,7 +21,7 @@ import type {
 } from './types';
 
 export const DATABASE_FORMAT = 'kochcraft-editor-database';
-export const EDITOR_DATABASE_SCHEMA_VERSION = 1;
+export const EDITOR_DATABASE_SCHEMA_VERSION = 2;
 const EDITOR_DATABASE_KEY = 'main';
 
 interface SeedFile {
@@ -33,12 +35,13 @@ interface SeedDatabase {
   database: EditorDatabase;
 }
 
-type StoredItem = StoredIngredient | StoredEquipmentItem | StoredProcessingItem | StoredUnitItem;
+type StoredItem = StoredIngredient | StoredEquipmentItem | StoredProcessingItem | StoredUnitItem | StoredAllergen;
 type CollectionItemMap = {
   ingredients: StoredIngredient;
   equipment: StoredEquipmentItem;
   processing: StoredProcessingItem;
   units: StoredUnitItem;
+  allergens: StoredAllergen;
 };
 
 type CollectionInputMap = {
@@ -46,6 +49,7 @@ type CollectionInputMap = {
   equipment: EquipmentItem;
   processing: ProcessingItem;
   units: UnitItem;
+  allergens: AllergenItem;
 };
 
 async function fetchJson<T>(path: string): Promise<T> {
@@ -177,11 +181,19 @@ export function mergeEditorDatabases(
   const equipment = mergeCollection('equipment', local.equipment, incoming.equipment, { seedMode, now });
   const processing = mergeCollection('processing', local.processing, incoming.processing, { seedMode, now });
   const units = mergeCollection('units', local.units, incoming.units, { seedMode, now });
+  const allergens = mergeCollection('allergens', local.allergens, incoming.allergens, { seedMode, now });
   const summary: MergeSummary = {
-    added: ingredients.added + equipment.added + processing.added + units.added,
-    updated: ingredients.updated + equipment.updated + processing.updated + units.updated,
-    unchanged: ingredients.unchanged + equipment.unchanged + processing.unchanged + units.unchanged,
-    branched: [...ingredients.branched, ...equipment.branched, ...processing.branched, ...units.branched],
+    added: ingredients.added + equipment.added + processing.added + units.added + allergens.added,
+    updated: ingredients.updated + equipment.updated + processing.updated + units.updated + allergens.updated,
+    unchanged:
+      ingredients.unchanged + equipment.unchanged + processing.unchanged + units.unchanged + allergens.unchanged,
+    branched: [
+      ...ingredients.branched,
+      ...equipment.branched,
+      ...processing.branched,
+      ...units.branched,
+      ...allergens.branched,
+    ],
   };
   return {
     database: {
@@ -193,6 +205,7 @@ export function mergeEditorDatabases(
       equipment: equipment.items,
       processing: processing.items,
       units: units.items,
+      allergens: allergens.items,
     },
     summary,
   };
@@ -211,6 +224,7 @@ function createSeedDatabase(seedVersion: string, schemaVersion: number, seed: Se
     equipment: seed.equipment,
     processing: seed.processing,
     units: seed.units,
+    allergens: seed.allergens,
   };
 }
 
@@ -219,12 +233,13 @@ let seedPromise: Promise<SeedDatabase> | null = null;
 export function loadSeedDatabase(): Promise<SeedDatabase> {
   if (!seedPromise) {
     seedPromise = (async () => {
-      const [meta, ingredients, equipment, processing, units] = await Promise.all([
-        fetchOptional<SeedFile>('data/editor/version.json', { seedVersion: '2026-12-19.14', schemaVersion: 1 }),
+      const [meta, ingredients, equipment, processing, units, allergens] = await Promise.all([
+        fetchOptional<SeedFile>('data/editor/version.json', { seedVersion: '2026-12-20.4', schemaVersion: 2 }),
         fetchOptional<IngredientCatalogItem[]>('data/editor/ingredients.json', []),
         fetchOptional<{ equipment?: EquipmentItem[] }>('data/equipment.json', { equipment: [] }),
         fetchOptional<ProcessingItem[]>('data/editor/processing.json', []),
         fetchOptional<UnitItem[]>('data/editor/units.json', []),
+        fetchOptional<AllergenItem[]>('data/editor/allergens.json', []),
       ]);
       const now = Date.now();
       return {
@@ -238,6 +253,7 @@ export function loadSeedDatabase(): Promise<SeedDatabase> {
           equipment: (equipment.equipment ?? []).map((item) => seedItem(item, now)),
           processing: processing.map((item) => seedItem(item, now)),
           units: units.map((item) => seedItem(item, now)),
+          allergens: allergens.map((item) => seedItem(item, now)),
         },
       };
     })();
@@ -257,6 +273,7 @@ function normalizeStoredDatabase(database: EditorDatabase): EditorDatabase {
     equipment: Array.isArray(database.equipment) ? database.equipment : [],
     processing: Array.isArray(database.processing) ? database.processing : [],
     units: Array.isArray(database.units) ? database.units : [],
+    allergens: Array.isArray(database.allergens) ? database.allergens : [],
   };
 }
 
@@ -344,7 +361,28 @@ function normalizeCollectionItem<T extends StoredItem>(
   }
   const name = typeof record.name === 'string' ? record.name.trim() : '';
   if (!name) return null;
-  const id = typeof record.id === 'string' && record.id ? record.id : makeId(collection === 'equipment' ? 'geraet' : collection === 'processing' ? 'verarbeitung' : 'zutat');
+  const id =
+    typeof record.id === 'string' && record.id
+      ? record.id
+      : makeId(
+          collection === 'equipment'
+            ? 'geraet'
+            : collection === 'processing'
+              ? 'verarbeitung'
+              : collection === 'allergens'
+                ? 'allergen'
+                : 'zutat',
+        );
+  if (collection === 'allergens') {
+    const item: StoredAllergen = {
+      id,
+      name,
+      description: typeof record.description === 'string' ? record.description : undefined,
+      note: typeof record.note === 'string' ? record.note : undefined,
+      ...meta,
+    };
+    return item as T;
+  }
   if (collection === 'ingredients') {
     const tags = Array.isArray(record.tags)
       ? record.tags.filter((tag): tag is string => typeof tag === 'string')
@@ -367,6 +405,7 @@ function normalizeCollectionItem<T extends StoredItem>(
       image: typeof record.image === 'string' ? record.image : undefined,
       imagePrompt: typeof record.imagePrompt === 'string' ? record.imagePrompt : undefined,
       tags: tags && tags.length ? tags : undefined,
+      allergenIds: normalizeRelationIds(record.allergenIds),
       similarIds: normalizeRelationIds(record.similarIds),
       replacesIds: normalizeRelationIds(record.replacesIds),
       vegan: dietFlag('vegan'),
@@ -438,6 +477,7 @@ export function parseImportedDatabase(input: unknown): EditorDatabase {
     equipment: mapItems<StoredEquipmentItem>('equipment', record.equipment),
     processing: mapItems<StoredProcessingItem>('processing', record.processing),
     units: mapItems<StoredUnitItem>('units', record.units),
+    allergens: mapItems<StoredAllergen>('allergens', record.allergens),
   };
 }
 
@@ -451,6 +491,7 @@ export function exportDatabasePayload(database: EditorDatabase) {
     equipment: database.equipment,
     processing: database.processing,
     units: database.units,
+    allergens: database.allergens,
   };
 }
 
@@ -496,6 +537,7 @@ export function newCollectionItemId(collection: EditorCollection): string {
     equipment: 'geraet',
     processing: 'verarbeitung',
     units: 'einheit',
+    allergens: 'allergen',
   };
   return makeId(prefixes[collection]);
 }
@@ -506,6 +548,7 @@ export function collectionLabel(collection: EditorCollection): string {
     equipment: 'Geräte',
     processing: 'Processings',
     units: 'Einheiten',
+    allergens: 'Allergene',
   };
   return labels[collection];
 }

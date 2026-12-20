@@ -36,7 +36,11 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": false
+      "kosher": false,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
     },
     {
       "id": "miso",
@@ -50,7 +54,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
     },
     {
       "id": "tofu",
@@ -64,7 +71,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
     },
     {
       "id": "fruehlingszwiebel",
@@ -110,7 +120,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "sesame"
+      ]
     }
   ],
   "equipment": [

@@ -28,6 +28,7 @@ function seedDatabase(): EditorDatabase {
     equipment: equipment.map((item) => ({ ...item, ...stamp })),
     processing: [],
     units: [],
+    allergens: [],
   };
 }
 

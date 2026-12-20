@@ -5,6 +5,7 @@ import { test } from 'node:test';
 import {
   DIET_FLAG_ORDER,
   combineDietFlags,
+  effectiveDietaryFlags,
   filterCompilerSelectionByDiet,
   ingredientMatchesDiet,
   recipeDietFlags,
@@ -56,6 +57,11 @@ test('every catalog ingredient and recipe ingredient carries all dietary flags',
     }
   }
   assert.ok(total > 0);
+});
+
+test('disabled dietary filters suppress active criteria', () => {
+  assert.deepEqual(effectiveDietaryFlags(true, ['vegan', 'halal']), ['vegan', 'halal']);
+  assert.deepEqual(effectiveDietaryFlags(false, ['vegan', 'halal']), []);
 });
 
 test('recipe dietary flags require every ingredient to confirm the flag', () => {

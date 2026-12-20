@@ -37,7 +37,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "eier",
@@ -52,7 +55,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
     },
     {
       "id": "salz",
@@ -180,7 +186,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ],
             "steps": [
@@ -217,7 +226,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               }
             ],
             "steps": [
@@ -254,7 +266,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               },
               {
                 "id": "kraeuter",
@@ -306,7 +321,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               },
               {
                 "id": "parmesan",
@@ -318,7 +336,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": false,
-                "kosher": false
+                "kosher": false,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ],
             "steps": [
@@ -359,7 +380,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "gluten"
+                ]
               },
               {
                 "id": "sesam",
@@ -371,7 +395,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "sesame"
+                ]
               }
             ],
             "steps": [

@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { ChevronRightIcon, ClockIcon, QrCodeIcon, SearchIcon, UsersIcon } from '../components/Icons';
 import { CatalogInfoCard } from '../components/CatalogInfoCard';
 import { RecipeCard } from '../components/RecipeCard';
-import { DietaryFilterBar } from '../components/DietaryFilterBar';
 import { searchCatalogInfo } from '../lib/catalogInfo';
 import { INSTALL_QR_ASSET } from '../lib/install';
 import {
@@ -138,8 +137,6 @@ export function HomePage() {
           onChange={(event) => setQuery(event.target.value)}
         />
       </div>
-
-      <DietaryFilterBar />
 
       {loading ? <p className="status-note">Rezepte werden geladen ...</p> : null}
       {failed ? <p className="status-note">Die Rezepte konnten nicht geladen werden.</p> : null}

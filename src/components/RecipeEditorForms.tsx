@@ -8,6 +8,7 @@ import {
   createStepTestFromTemplate,
 } from '../lib/stepTests';
 import type {
+  AllergenItem,
   BackgroundTimerDefinition,
   CompilerOptionStep,
   EquipmentItem,
@@ -247,6 +248,7 @@ type IngredientEditorProps = {
   ingredients: Ingredient[];
   onChange: (next: Ingredient[]) => void;
   ingredientCatalog?: StoredIngredient[];
+  allergens?: AllergenItem[];
   units?: string[];
   recipes?: Recipe[];
   currentRecipeId?: string;
@@ -257,6 +259,7 @@ export function IngredientListEditor({
   ingredients,
   onChange,
   ingredientCatalog = [],
+  allergens = [],
   units = [],
   recipes = [],
   currentRecipeId,
@@ -302,6 +305,7 @@ export function IngredientListEditor({
       vegetarian: entry.vegetarian,
       halal: entry.halal,
       kosher: entry.kosher,
+      allergenIds: entry.allergenIds,
     });
   };
   const selectSubRecipe = (index: number, subRecipeId: string) => {
@@ -313,6 +317,7 @@ export function IngredientListEditor({
     if (!target) return;
     const ingredient = ingredients[index];
     const flags = recipeDietFlags(target);
+    const allergenIds = [...new Set(target.ingredients.flatMap((entry) => entry.allergenIds ?? []))];
     update(index, {
       subRecipeId: target.id,
       name: ingredient.name || target.title,
@@ -322,6 +327,7 @@ export function IngredientListEditor({
       vegetarian: flags.vegetarian,
       halal: flags.halal,
       kosher: flags.kosher,
+      allergenIds: allergenIds.length > 0 ? allergenIds : undefined,
     });
   };
   return (
@@ -481,6 +487,18 @@ export function IngredientListEditor({
                     </label>
                   );
                 })}
+                {allergens.length > 0 ? (
+                  <details className="editor-details field-wide">
+                    <summary>Allergene ({ingredient.allergenIds?.length ?? 0})</summary>
+                    <IdCheckboxPicker
+                      options={allergens.map((entry) => ({ id: entry.id, label: entry.name || entry.id }))}
+                      value={ingredient.allergenIds ?? []}
+                      onChange={(allergenIds) =>
+                        update(index, { allergenIds: allergenIds.length ? allergenIds : undefined })
+                      }
+                    />
+                  </details>
+                ) : null}
                 <label className="checkbox-inline">
                   <input
                     type="checkbox"
@@ -529,8 +547,18 @@ export function IngredientListEditor({
                     ) : null}
                     {catalogEntry.allergies ? (
                       <>
-                        <dt>Allergene</dt>
+                        <dt>Allergene / Unverträglichkeiten</dt>
                         <dd>{catalogEntry.allergies}</dd>
+                      </>
+                    ) : null}
+                    {catalogEntry.allergenIds && catalogEntry.allergenIds.length > 0 ? (
+                      <>
+                        <dt>Allergen-Tags</dt>
+                        <dd>
+                          {catalogEntry.allergenIds
+                            .map((id) => allergens.find((entry) => entry.id === id)?.name ?? id)
+                            .join(', ')}
+                        </dd>
                       </>
                     ) : null}
                     {catalogEntry.background ? (

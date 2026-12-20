@@ -97,7 +97,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "soybeans"
+      ]
     },
     {
       "id": "erdnuesse",
@@ -109,7 +113,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "peanuts"
+      ]
     },
     {
       "id": "koriander",

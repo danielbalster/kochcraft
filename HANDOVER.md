@@ -9,7 +9,7 @@
 
 ## Current Focus
 
-The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature with action-dependent reverse scheduling, the Step Tests feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization, the Catalog Info Pages feature with cookbook-style ingredient and equipment images, the Menu feature and the Menu Service Photos feature are implemented and build successfully. Prep Requirements, Time Management, Assistants, Recipe Editor, Catalog Info Pages, Menu, Step Tests and Menu Service Photos await user approval for their latest changes. The Catalog Relations feature is implemented and awaits user approval. Equipment Mode now supports capability-based automatic and contextual tool replacement (plancha, teppan, kitchen machine with whisk/mixers/scale/pot/stove, bread slicing machine, moulinette, blender), full recipe flow variants and grill and teppan equipment; its latest changes await user approval.
+The application foundation, the cooking flow, the QR install onboarding, the Recipe Editor with browser-hosted reference databases, editable processings and preparation subtasks, and machine interface, the Food Compiler, the Sub-Recipes feature, the expanded German recipe collection with microwave quick recipes, the Auflauf compiler, German and French culinary-training standards, dietary filters, kitchen hygiene notes, the Prep Requirements feature with action-dependent reverse scheduling, the Step Tests feature, the Assistants feature, the assistant-enabled Zeitplan with drag assignment and busy/waiting visualization, the Catalog Info Pages feature with cookbook-style ingredient and equipment images, the Menu feature and the Menu Service Photos feature are implemented and build successfully. Prep Requirements, Time Management, Assistants, Recipe Editor, Catalog Info Pages, Menu, Step Tests and Menu Service Photos await user approval for their latest changes. The Catalog Relations feature is implemented and awaits user approval. Equipment Mode now supports capability-based automatic and contextual tool replacement (plancha, teppan, kitchen machine with whisk/mixers/scale/pot/stove, bread slicing machine, moulinette, blender), full recipe flow variants and grill and teppan equipment; its latest changes await user approval. Local Settings with the relocated dietary filter and on/off switch, and the Allergens feature with its seed database, ingredient tagging, combined recipe list and display settings are implemented and await user approval.
 
 ## Feature Status
 
@@ -28,7 +28,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Food Compiler](specs/food-compiler/state.md) | implemented | approved | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring, dietary option filtering |
 | [Development Workflow](specs/development-workflow/state.md) | implemented | approved | Skill, specs, approval gate, handover |
 | [Sub-Recipes](specs/sub-recipes/state.md) | implemented | approved | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
-| [Dietary Filters](specs/dietary-filters/state.md) | implemented | approved | Vegan/vegetarian/halal/kosher flags and persisted strict filters for recipes and ingredients, hygiene notes |
+| [Dietary Filters](specs/dietary-filters/state.md) | implemented | pending user approval | Vegan/vegetarian/halal/kosher flags, persisted strict filters with on/off switch in local settings, hygiene notes |
 | [Prep Requirements](specs/prep-requirements/state.md) | implemented | pending user approval | Action-dependent advance tasks reverse scheduled from target step, derived lead time, flow placement |
 | [Assistants](specs/assistants/state.md) | implemented | pending user approval | Auto role split with time plan assignments and processings subtasks, per-role QR with full scenario, camera scanner, role views with timeline, timers and derived handoffs |
 | [Menu](specs/menu/state.md) | implemented | pending user approval | Named multi-course menus, per-entry portions and compiler config, global backward timeline from serving, solo Chef lane and team roles with QR handoff |
@@ -36,6 +36,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Step Tests](specs/step-tests/state.md) | implemented | pending user approval | Optional tests on steps, variants and preparation tasks, common templates, cooking confirmation gate, editor authoring, seeded checks |
 | [Menu Service Photos](specs/menu-service-photos/state.md) | implemented | pending user approval | Per-dish plating reference photos with notes, local compressed storage, QR photo-count hints, dedicated `Service!` serving and decoration phase |
 | [Catalog Relations](specs/catalog-relations/state.md) | implemented | pending user approval | Related recipes with curated links and fallback, ingredient and equipment similar/replacement relations, equipment processing references, editor authoring and full seed content |
+| [Local Settings](specs/local-settings/state.md) | implemented | pending user approval | Header settings overlay hosting the dietary filter and allergen display controls |
+| [Allergens](specs/allergens/state.md) | implemented | pending user approval | Fourteen default allergens, editable database, tagged catalog and recipe ingredients, quiet combined recipe list, optional per-allergen display |
 
 ## What Exists
 
@@ -60,6 +62,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Sub-recipes as first-class `Basisrezepte` recipes: parent ingredients reference them by id, default to pre-made/available, and offer `Selbst zubereiten` to merge scaled ingredients, equipment, preparation, phases, steps and sequential time into the parent flow; recipe detail and ingredient check-in expose links and toggles; base recipes have their own catalog category and stay out of daily suggestion and discovery.
 - Dietary flags (vegan, vegetarian, halal, kosher) cover all catalog, recipe and compiler option ingredients; a persisted global multi-select filter bar strictly filters recipes, compiler options, ingredient check-in and the editor ingredient database, with badges and unverified markers.
 - Kitchen hygiene: every equipment catalog item carries a German hygiene and cleaning note, general hygiene rules are shown on the equipment screen, and both are editable in the Recipe Editor database.
+- Local settings overlay: the header settings button right of the editor opens a modal with the relocated dietary filter (on/off switch, four criteria chips) and allergen display controls (off by default, per-allergen selection).
+- Allergens: the editor database carries fourteen seeded allergens with name, description and note; catalog ingredients and all recipe and compiler option ingredients carry allergen tags; recipe pages show a quiet combined allergen section when enabled, and check-in and catalog info pages show subtle tags.
 - Recipe Editor at `/editor` with drafts, structured forms, automatic ids, filterable catalog recipe picker, compiler authoring, sub-recipe linking, image handling, German validation, import and export.
 - Browser-hosted reference databases in IndexedDB for ingredients, equipment, processing and units, seeded from static JSON, with ingredient knowledge fields, a shared image picker field with preview for ingredient and equipment images, JSON export, merge import and branch-on-conflict seed updates.
 - Machine interface at `window.kochcraft` for databases, catalog recipes, drafts, validation, merge and JSON exchange.
@@ -94,6 +98,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 - Review and approve the updated Equipment Mode with replacement-aware alternatives, full flow variants and grill and teppan equipment.
 - Review and approve the Catalog Relations feature.
+- Review and approve the Local Settings overlay and the updated Dietary Filters specification.
+- Review and approve the Allergens feature and review ingredient allergen classifications on request.
 - Review and approve the Catalog Info Pages feature, including the new cookbook-style ingredient and equipment images.
 - Review and approve the Step Tests feature, including common templates and seeded checks.
 - Provide own food photographs where available; they take precedence over the generated realistic editorial recipe previews.
@@ -109,16 +115,17 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 1. Review and approve the updated Equipment Mode with alternatives, flow variants, plancha, teppan and grill adaptations.
 2. Review and approve the Catalog Relations feature, including seeded related recipes, ingredient/tool relations and tool processing tags.
-3. Review and approve the Menu feature, Step Tests feature and Menu Service Photos feature.
-4. Test assistant and menu QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
-5. Test camera photo capture and the `Service!` phase on real Android and iOS phones.
-6. Refine common test templates and seeded recipe tests based on user feedback.
-7. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
-8. Refine menu scheduling equipment capacity assumptions and holding-wait presentation based on user feedback.
-9. Refine heat-up defaults and seed ingredient requirements based on user feedback.
-10. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
-11. Use own food photographs as recipe previews where available, replacing the generated editorial previews.
-12. Continue using the spec-driven-development skill for new features, changes and session close.
+3. Review and approve Local Settings and the updated Dietary Filters feature; review Allergens and refine classifications on request.
+4. Review and approve the Menu feature, Step Tests feature and Menu Service Photos feature.
+5. Test assistant and menu QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
+6. Test camera photo capture and the `Service!` phase on real Android and iOS phones.
+7. Refine common test templates and seeded recipe tests based on user feedback.
+8. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
+9. Refine menu scheduling equipment capacity assumptions and holding-wait presentation based on user feedback.
+10. Refine heat-up defaults and seed ingredient requirements based on user feedback.
+11. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
+12. Use own food photographs as recipe previews where available, replacing the generated editorial previews.
+13. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 

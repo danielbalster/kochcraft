@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { AddToMenuPanel } from '../components/AddToMenuPanel';
+import { RecipeAllergens } from '../components/AllergenSummary';
 import { BackLink } from '../components/AppShell';
 import { CompilerPanel } from '../components/CompilerPanel';
 import { DietBadges } from '../components/DietBadges';
@@ -180,6 +181,7 @@ export function RecipePage() {
             </div>
           ) : null}
           <p className="recipe-description">{recipe.description}</p>
+          <RecipeAllergens recipe={recipe} />
 
           <div className="meta-row meta-row-large">
             <span>

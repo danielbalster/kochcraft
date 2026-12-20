@@ -1,10 +1,17 @@
 import { useCallback, useEffect, useSyncExternalStore } from 'react';
 import { getSetting, setSetting } from './db';
-import { normalizeDietFlags } from './dietary';
+import { effectiveDietaryFlags, normalizeDietFlags } from './dietary';
 import type { DietFlagKey } from './types';
 
 const SETTING_KEY = 'dietaryFilters';
+const ENABLED_SETTING_KEY = 'dietaryFilterEnabled';
 const CACHE_KEY = 'kochcraft-dietary-filters';
+const ENABLED_CACHE_KEY = 'kochcraft-dietary-enabled';
+
+interface DietaryState {
+  flags: DietFlagKey[];
+  enabled: boolean;
+}
 
 function readCache(): DietFlagKey[] {
   try {
@@ -16,15 +23,25 @@ function readCache(): DietFlagKey[] {
   }
 }
 
-function writeCache(flags: DietFlagKey[]): void {
+function readEnabledCache(): boolean {
   try {
-    localStorage.setItem(CACHE_KEY, JSON.stringify(flags));
+    const raw = localStorage.getItem(ENABLED_CACHE_KEY);
+    return raw === null ? true : raw !== '0';
+  } catch {
+    return true;
+  }
+}
+
+function writeCache(state: DietaryState): void {
+  try {
+    localStorage.setItem(CACHE_KEY, JSON.stringify(state.flags));
+    localStorage.setItem(ENABLED_CACHE_KEY, state.enabled ? '1' : '0');
   } catch {
     /* settings remain persisted in IndexedDB */
   }
 }
 
-let current: DietFlagKey[] = readCache();
+let current: DietaryState = { flags: readCache(), enabled: readEnabledCache() };
 let loadStarted = false;
 const listeners = new Set<() => void>();
 
@@ -37,30 +54,42 @@ function subscribe(listener: () => void): () => void {
   return () => listeners.delete(listener);
 }
 
-function getSnapshot(): DietFlagKey[] {
+function getSnapshot(): DietaryState {
   return current;
 }
 
-function setActiveFlags(next: DietFlagKey[]): void {
-  const normalized = normalizeDietFlags(next);
-  if (normalized.length === current.length && normalized.every((flag, index) => flag === current[index])) {
-    return;
-  }
-  current = normalized;
+function sameState(a: DietaryState, b: DietaryState): boolean {
+  return (
+    a.enabled === b.enabled &&
+    a.flags.length === b.flags.length &&
+    a.flags.every((flag, index) => flag === b.flags[index])
+  );
+}
+
+function updateState(next: DietaryState): void {
+  if (sameState(next, current)) return;
+  current = next;
   writeCache(current);
-  void setSetting(SETTING_KEY, current);
   emit();
+}
+
+function setActiveFlags(next: DietFlagKey[]): void {
+  updateState({ ...current, flags: normalizeDietFlags(next) });
 }
 
 function ensureLoaded(): void {
   if (loadStarted) return;
   loadStarted = true;
-  void getSetting<unknown>(SETTING_KEY, []).then((saved) => {
-    const normalized = normalizeDietFlags(saved);
-    if (normalized.length === current.length && normalized.every((flag, index) => flag === current[index])) {
-      return;
-    }
-    current = normalized;
+  void Promise.all([
+    getSetting<unknown>(SETTING_KEY, []),
+    getSetting<unknown>(ENABLED_SETTING_KEY, true),
+  ]).then(([saved, savedEnabled]) => {
+    const next: DietaryState = {
+      flags: normalizeDietFlags(saved),
+      enabled: savedEnabled !== false,
+    };
+    if (sameState(next, current)) return;
+    current = next;
     writeCache(current);
     emit();
   });
@@ -83,21 +112,23 @@ export async function storeDietaryFilters(flags: DietFlagKey[]): Promise<DietFla
 }
 
 export function useDietaryFilters() {
-  const activeFlags = useSyncExternalStore(subscribe, getSnapshot, getSnapshot);
+  const state = useSyncExternalStore(subscribe, getSnapshot, getSnapshot);
 
   useEffect(() => {
     ensureLoaded();
   }, []);
 
+  const activeFlags = effectiveDietaryFlags(state.enabled, state.flags);
+
   const toggleFlag = useCallback(
     (flag: DietFlagKey) => {
       setActiveFlags(
-        activeFlags.includes(flag)
-          ? activeFlags.filter((entry) => entry !== flag)
-          : [...activeFlags, flag],
+        current.flags.includes(flag)
+          ? current.flags.filter((entry) => entry !== flag)
+          : [...current.flags, flag],
       );
     },
-    [activeFlags],
+    [],
   );
 
   const clearFlags = useCallback(() => {
@@ -108,11 +139,19 @@ export function useDietaryFilters() {
     setActiveFlags(flags);
   }, []);
 
+  const setEnabled = useCallback((enabled: boolean) => {
+    updateState({ ...current, enabled });
+    void setSetting(ENABLED_SETTING_KEY, enabled);
+  }, []);
+
   return {
     activeFlags,
+    selectedFlags: state.flags,
+    enabled: state.enabled,
     hasActiveFilters: activeFlags.length > 0,
     toggleFlag,
     clearFlags,
     setFlags,
+    setEnabled,
   };
 }

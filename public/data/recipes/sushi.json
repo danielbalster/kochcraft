@@ -543,7 +543,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "sesame"
+                ]
               }
             ],
             "steps": [
@@ -604,7 +607,10 @@
                 "vegan": false,
                 "vegetarian": false,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "fish"
+                ]
               }
             ],
             "tip": "Fisch immer kalt halten und zügig verarbeiten."
@@ -627,7 +633,10 @@
                 "vegan": false,
                 "vegetarian": false,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "fish"
+                ]
               }
             ]
           },
@@ -699,7 +708,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "eggs"
+                ]
               }
             ]
           },
@@ -721,7 +733,10 @@
                 "vegan": false,
                 "vegetarian": false,
                 "halal": true,
-                "kosher": false
+                "kosher": false,
+                "allergenIds": [
+                  "fish"
+                ]
               }
             ]
           },
@@ -739,7 +754,10 @@
                 "vegan": false,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "milk"
+                ]
               }
             ]
           },
@@ -778,7 +796,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "soybeans"
+                ]
               }
             ],
             "tip": "Tofu vor dem Braten gut trocken tupfen."
@@ -825,7 +846,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "sesame"
+                ]
               }
             ]
           },
@@ -843,7 +867,11 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "soybeans",
+                  "gluten"
+                ]
               }
             ]
           },
@@ -879,7 +907,10 @@
                 "vegan": true,
                 "vegetarian": true,
                 "halal": true,
-                "kosher": true
+                "kosher": true,
+                "allergenIds": [
+                  "sulphites"
+                ]
               }
             ]
           },

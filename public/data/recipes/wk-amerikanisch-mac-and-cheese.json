@@ -37,7 +37,11 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "eggs"
+      ]
     },
     {
       "id": "sauce",
@@ -49,7 +53,12 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "milk",
+        "mustard"
+      ]
     },
     {
       "id": "brokkoli",

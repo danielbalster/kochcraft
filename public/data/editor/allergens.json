@@ -1,0 +1,86 @@
+[
+  {
+    "id": "gluten",
+    "name": "Glutenhaltiges Getreide",
+    "description": "Weizen, Dinkel, Roggen, Gerste, Hafer und daraus hergestellte Erzeugnisse.",
+    "note": "Auch in Mehl, Teig, Pasta, Brot und Panade enthalten; auf glutenfreie Kennzeichnung achten."
+  },
+  {
+    "id": "crustaceans",
+    "name": "Krebstiere",
+    "description": "Garnelen, Krabben, Hummer, Langusten und daraus hergestellte Erzeugnisse.",
+    "note": "Häufig in Meeresfrüchtegerichten, Saucen und Füllungen."
+  },
+  {
+    "id": "eggs",
+    "name": "Eier",
+    "description": "Eier und Eiprodukte, zum Beispiel in Gebäck, Saucen, Nudeln und Panade.",
+    "note": "Auch verarbeitete Eiprodukte wie Eigelb, Eiklar und Vollei beachten."
+  },
+  {
+    "id": "fish",
+    "name": "Fisch",
+    "description": "Fisch und Fischerzeugnisse, zum Beispiel Filet, Räucherfisch, Fischsauce und Fischfond.",
+    "note": "Kann auch in Würzsaucen und Pasten versteckt sein."
+  },
+  {
+    "id": "peanuts",
+    "name": "Erdnüsse",
+    "description": "Erdnüsse und daraus hergestellte Erzeugnisse, oft in Snacks, Saucen und Ölen.",
+    "note": "Hülsenfrucht; Erdnussöl kann raffiniert oder kaltgepresst vorliegen."
+  },
+  {
+    "id": "soybeans",
+    "name": "Sojabohnen",
+    "description": "Sojabohnen und Sojaerzeugnisse wie Tofu, Edamame, Sojasauce, Miso und Sojamehl.",
+    "note": "In asiatischen Saucen, Fertigprodukten und Ersatzprodukten häufig enthalten."
+  },
+  {
+    "id": "milk",
+    "name": "Milch",
+    "description": "Milch und Milchprodukte, zum Beispiel Butter, Sahne, Käse, Joghurt und Quark.",
+    "note": "Im Alltag oft im Zusammenhang mit Laktose genannt; Milcheiweiß kann ebenfalls reagieren."
+  },
+  {
+    "id": "nuts",
+    "name": "Schalenfrüchte / Nüsse",
+    "description": "Mandeln, Haselnüsse, Walnüsse, Cashews, Pekannüsse, Paranüsse, Pistazien und Macadamia.",
+    "note": "Auch in Nussmischungen, Marzipan, Pesto und Backwaren enthalten."
+  },
+  {
+    "id": "celery",
+    "name": "Sellerie",
+    "description": "Knollen-, Stangen- und Blattsellerie sowie Selleriesalz und Sellerieextrakt.",
+    "note": "Auch in Gewürzmischungen, Brühen, Suppen und Fertigsaucen enthalten."
+  },
+  {
+    "id": "mustard",
+    "name": "Senf",
+    "description": "Senfkörner, Senfzubereitungen und daraus hergestellte Erzeugnisse.",
+    "note": "Häufig in Dressings, Marinaden, Würzmitteln und Wurstwaren."
+  },
+  {
+    "id": "sesame",
+    "name": "Sesamsamen",
+    "description": "Sesamsamen, Sesammus (Tahin) und daraus hergestellte Erzeugnisse.",
+    "note": "Auch auf Backwaren, Hummus, Saucen und Gewürzmischungen."
+  },
+  {
+    "id": "sulphites",
+    "name": "Schwefeldioxid und Sulfite",
+    "description": "Schwefeldioxid und Sulfite, zum Beispiel in Wein, Trockenobst und konservierten Lebensmitteln.",
+    "note": "Kennzeichnungspflicht ab 10 mg/kg oder 10 mg/l."
+  },
+  {
+    "id": "lupins",
+    "name": "Lupinen",
+    "description": "Lupinenmehl, Lupinenprotein und daraus hergestellte Erzeugnisse.",
+    "note": "Häufig in Mehlen, Eiweißpulvern, Backwaren und Ersatzprodukten."
+  },
+  {
+    "id": "molluscs",
+    "name": "Weichtiere",
+    "description": "Muscheln, Tintenfisch, Schnecken, Austern und daraus hergestellte Erzeugnisse.",
+    "note": "Auch in Meeresfrüchtemischungen, Saucen und Füllungen."
+  }
+]

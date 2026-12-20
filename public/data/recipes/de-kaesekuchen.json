@@ -36,7 +36,12 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "eggs",
+        "milk"
+      ]
     },
     {
       "id": "quark",
@@ -48,7 +53,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "zucker",
@@ -72,7 +80,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
     },
     {
       "id": "sahne",
@@ -87,7 +98,10 @@
       "vegan": false,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
     },
     {
       "id": "zitrone",
@@ -122,7 +136,10 @@
       "vegan": true,
       "vegetarian": true,
       "halal": true,
-      "kosher": true
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
     },
     {
       "id": "butter",
@@ -142,7 +159,10 @@
         "label": "Zimmertemperatur",
         "description": "Butter rechtzeitig aus dem Kühlschrank nehmen, damit sie weich ist.",
         "durationMinutes": 30
-      }
+      },
+      "allergenIds": [
+        "milk"
+      ]
     }
   ],
   "equipment": [

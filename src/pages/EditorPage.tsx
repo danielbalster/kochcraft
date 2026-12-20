@@ -657,6 +657,7 @@ export function EditorPage() {
                   ingredients={active.recipe.ingredients}
                   onChange={(ingredients) => setRecipe({ ingredients })}
                   ingredientCatalog={database?.ingredients ?? []}
+                  allergens={database?.allergens ?? []}
                   units={unitLabels}
                   recipes={recipes ?? []}
                   currentRecipeId={active.recipe.id}
@@ -717,6 +718,7 @@ export function EditorPage() {
                   recipe={active.recipe}
                   catalog={catalog}
                   ingredientCatalog={database?.ingredients ?? []}
+                  allergens={database?.allergens ?? []}
                   units={unitLabels}
                   processing={database?.processing ?? []}
                   recipes={recipes ?? []}

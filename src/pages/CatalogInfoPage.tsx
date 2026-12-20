@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
+import { AllergenTags } from '../components/AllergenSummary';
 import { DietBadges } from '../components/DietBadges';
 import { catalogInfoKindLabel, catalogInfoPath, type CatalogInfoKind } from '../lib/catalogInfo';
 import { resolveCatalogRelations, resolveEquipmentProcessings } from '../lib/relations';
@@ -163,6 +164,7 @@ export function CatalogInfoPage({ kind }: { kind: CatalogInfoKind }) {
         <span className={`pill info-kind-pill info-kind-${kind}`}>{kindLabel}</span>
         <h1>{entry.name}</h1>
         {ingredient ? <DietBadges flags={ingredient} showUnknown className="diet-badges-detail" /> : null}
+        {ingredient ? <AllergenTags allergenIds={ingredient.allergenIds} className="allergen-tags-detail" /> : null}
         {entry.category ? <p className="info-page-category">{entry.category}</p> : null}
         {tags.length > 0 ? (
           <div className="tag-row">
