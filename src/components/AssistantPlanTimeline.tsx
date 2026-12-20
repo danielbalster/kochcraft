@@ -48,6 +48,10 @@ export function AssistantPlanTimeline({
 }: AssistantPlanTimelineProps) {
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
+  const [zoom, setZoom] = useState(1);
+  const changeZoom = (delta: number) => {
+    setZoom((current) => Math.max(1, Math.min(4, Math.round((current + delta) * 2) / 2)));
+  };
   const total = Math.max(planDurationMinutes(plan), 1);
   const ticks = flowAxisTicks(total);
   const roleName = (id: string) => roleById(plan, id)?.name ?? id;
@@ -87,7 +91,37 @@ export function AssistantPlanTimeline({
 
   return (
     <div className="plan-timeline">
-      <div className="plan-timeline-rows">
+      <div className="plan-timeline-toolbar">
+        <span className="fine-print">
+          Zeiten beziehen sich auf den Kochstart. Aufgaben lassen sich per Ziehen oder Auswahl einer Rolle zuweisen.
+        </span>
+        <div className="plan-zoom-controls" role="group" aria-label="Zeitplan-Zoom">
+          <button
+            type="button"
+            className="button button-small button-ghost"
+            onClick={() => changeZoom(-0.5)}
+            disabled={zoom <= 1}
+            aria-label="Zeitplan verkleinern"
+          >
+            −
+          </button>
+          <span className="plan-zoom-value" aria-live="polite">
+            {zoom}×
+          </span>
+          <button
+            type="button"
+            className="button button-small button-ghost"
+            onClick={() => changeZoom(0.5)}
+            disabled={zoom >= 4}
+            aria-label="Zeitplan vergrößern"
+          >
+            +
+          </button>
+        </div>
+      </div>
+
+      <div className="plan-timeline-scroll">
+        <div className="plan-timeline-rows" style={{ width: `${zoom * 100}%` }}>
         <div className="plan-lane plan-lane-axis">
           <div className="plan-lane-label" />
           <div className="plan-axis">
@@ -203,6 +237,7 @@ export function AssistantPlanTimeline({
             </div>
           );
         })}
+        </div>
       </div>
 
       <ul className="plan-legend" aria-label="Legende">

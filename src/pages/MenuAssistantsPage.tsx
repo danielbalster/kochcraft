@@ -248,6 +248,15 @@ export function MenuAssistantsPage() {
               );
             return (
               <article className="card assistant-role-card" key={role.id}>
+                {entry?.error ? (
+                  <p className="info-box" role="alert">
+                    {entry.error}
+                  </p>
+                ) : entry?.image ? (
+                  <div className="assistant-qr-frame">
+                    <img src={entry.image} alt={`QR-Code für ${role.name}`} width={240} height={240} />
+                  </div>
+                ) : null}
                 <div className="assistant-role-card-head">
                   <span className="assistant-role-icon" aria-hidden="true">
                     {role.kind === 'chef' ? <ChefIcon width={20} height={20} /> : <UsersIcon width={20} height={20} />}
@@ -326,15 +335,6 @@ export function MenuAssistantsPage() {
                   {tasks.length > 5 ? <li className="fine-print">und {tasks.length - 5} weitere ...</li> : null}
                   {tasks.length === 0 ? <li className="fine-print">Keine Aufgaben zugeordnet.</li> : null}
                 </ul>
-                {entry?.error ? (
-                  <p className="info-box" role="alert">
-                    {entry.error}
-                  </p>
-                ) : entry?.image ? (
-                  <div className="assistant-qr-frame">
-                    <img src={entry.image} alt={`QR-Code für ${role.name}`} width={240} height={240} />
-                  </div>
-                ) : null}
                 <div className="button-row">
                   {entry?.code ? (
                     <>

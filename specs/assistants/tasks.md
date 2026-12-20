@@ -22,4 +22,6 @@
 - [x] Share time plan assistant count and task assignments with the assistant plan and QR payload.
 - [x] Add editor preparation subtasks and editable processing action verbs.
 - [x] Add targeted tests for plan determinism, subtasks, processings, scheduling, waits, handoffs, payload codec and QR encoder.
+- [x] Show the zoomable Gantt timeline with assignment and reset on the assistants setup page.
+- [x] Lead each role QR card with the QR code and show role information below.
 - [x] Run type check, tests and production build; update state and request user review.

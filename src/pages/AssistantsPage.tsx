@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
+import { AssistantPlanTimeline } from '../components/AssistantPlanTimeline';
 import { RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { ChefIcon, ClockIcon, MinusIcon, PlusIcon, QrCodeIcon, UsersIcon } from '../components/Icons';
 import {
@@ -18,7 +19,7 @@ import {
   encodeAssistantPayload,
 } from '../lib/assistantPayload';
 import { qrSvgDataUri } from '../lib/qr';
-import { formatMinutes, getIngredient, getSelectedEquipment } from '../lib/recipes';
+import { formatMinutes, getIngredient, getSelectedEquipment, resolveRecipePhases } from '../lib/recipes';
 import type { AssistantScenario } from '../lib/types';
 import { useEquipmentCatalog } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
@@ -135,8 +136,42 @@ export function AssistantsPage() {
   }
 
   const changeCount = (delta: number) => {
-    update({ assistantCount: clampAssistantCount(assistantCount + delta) });
+    const nextCount = clampAssistantCount(assistantCount + delta);
+    update((current) => {
+      const assignments = current.assistantAssignments ?? {};
+      const validRoleIds = new Set([
+        'chef',
+        ...Array.from({ length: nextCount }, (_, index) => `assist-${index + 1}`),
+      ]);
+      const filtered = Object.fromEntries(
+        Object.entries(assignments).filter(([, roleId]) => validRoleIds.has(roleId)),
+      );
+      return {
+        ...current,
+        assistantCount: nextCount,
+        assistantAssignments: Object.keys(filtered).length > 0 ? filtered : undefined,
+      };
+    });
   };
+
+  const assignTask = (taskId: string, roleId: string) => {
+    update((current) => ({
+      ...current,
+      assistantAssignments: {
+        ...(current.assistantAssignments ?? {}),
+        [taskId]: roleId,
+      },
+    }));
+  };
+
+  const resetAssignments = () => {
+    update((current) => ({ ...current, assistantAssignments: undefined }));
+  };
+
+  const catalog = catalogData.equipment;
+  const selectedEquipment = getSelectedEquipment(recipe, state.equipment, catalog);
+  const phaseNames = new Map(resolveRecipePhases(recipe, selectedEquipment).map((phase) => [phase.id, phase.name]));
+  const hasAssignments = Object.keys(state.assistantAssignments ?? {}).length > 0;
 
   const activeEntry = fullscreenRole ? qrEntries.find((entry) => entry.roleId === fullscreenRole) : undefined;
 
@@ -204,6 +239,26 @@ export function AssistantsPage() {
         </div>
       </section>
 
+      <section className="section" aria-labelledby="assistant-timeline-heading">
+        <div className="section-head">
+          <div>
+            <h2 id="assistant-timeline-heading">Zeitplan</h2>
+            <p className="section-note">
+              Chef und Assistenten auf gemeinsamen Spuren: Aufgaben, Arbeits- und Wartezeiten sowie Liefertermine im
+              Überblick.
+            </p>
+          </div>
+          {hasAssignments ? (
+            <button type="button" className="button button-small button-ghost" onClick={resetAssignments}>
+              Zuweisung zurücksetzen
+            </button>
+          ) : null}
+        </div>
+        <div className="card">
+          <AssistantPlanTimeline plan={plan} phaseNames={phaseNames} onAssign={assignTask} />
+        </div>
+      </section>
+
       <section className="section" aria-labelledby="assistant-roles-heading">
         <div className="section-head">
           <h2 id="assistant-roles-heading">Rollen und QR-Codes</h2>
@@ -215,6 +270,15 @@ export function AssistantsPage() {
             const tasks = roleTasks(plan, role.id);
             return (
               <article className="card assistant-role-card" key={role.id}>
+                {entry?.error ? (
+                  <p className="info-box" role="alert">
+                    {entry.error}
+                  </p>
+                ) : entry?.image ? (
+                  <div className="assistant-qr-frame">
+                    <img src={entry.image} alt={`QR-Code für ${role.name}`} width={240} height={240} />
+                  </div>
+                ) : null}
                 <div className="assistant-role-card-head">
                   <span className="assistant-role-icon" aria-hidden="true">
                     {role.kind === 'chef' ? <ChefIcon width={20} height={20} /> : <UsersIcon width={20} height={20} />}
@@ -255,15 +319,6 @@ export function AssistantsPage() {
                   {tasks.length > 5 ? <li className="fine-print">und {tasks.length - 5} weitere ...</li> : null}
                   {tasks.length === 0 ? <li className="fine-print">Keine Aufgaben zugeordnet.</li> : null}
                 </ul>
-                {entry?.error ? (
-                  <p className="info-box" role="alert">
-                    {entry.error}
-                  </p>
-                ) : entry?.image ? (
-                  <div className="assistant-qr-frame">
-                    <img src={entry.image} alt={`QR-Code für ${role.name}`} width={240} height={240} />
-                  </div>
-                ) : null}
                 <div className="button-row">
                   {entry?.code ? (
                     <>

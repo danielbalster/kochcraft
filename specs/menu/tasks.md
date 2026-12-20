@@ -38,6 +38,7 @@
 
 - [x] Add serve-time parsing and absolute clock label helpers including midnight wrapping.
 - [x] Add zoom controls and horizontal scrolling wrapper to the global timeline.
+- [x] Lead team role QR cards with the QR code and show role information below.
 - [x] Show absolute clock times in the timeline axis, tooltips, task list, delivery and waiting labels, plan summary, role cards and shared role view when a serving time is set.
 - [x] Add custom assistant role names to the menu model, plan derivation and QR payload role names.
 - [x] Add assistant name inputs to the menu editor and team setup role cards and filter removed roles on count shrink.

@@ -38,6 +38,8 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
   - A scheduler computes task start offsets from recipe timing, ingredient and phase dependencies, lane availability and active time; passive process waits do not block a lane; advance tasks with a target step (such as preheating before the oven step) are placed backwards from that step start.
   - Busy time and waiting time (process waits and handoff waits) are distinguished so timelines show when a participant works, waits for a machine or waits for a delivery.
 - The setup preview shows each role with its name and ordered task list, including durations and ingredients, before anything is started.
+- The setup displays the shared Chef and assistant timeline as a zoomable, horizontally scrollable Gantt view with drag-and-drop and role-select assignment, busy and waiting periods, delivery markers and a reset to automatic assignment, matching the menu editor timeline.
+- Each role QR card shows the QR code first with the role information and task list below.
 
 ### QR code and scenario payload
 

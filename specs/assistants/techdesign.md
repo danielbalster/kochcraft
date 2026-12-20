@@ -68,10 +68,10 @@ Pure, deterministic helpers:
 - `src/lib/qr.ts` — self-contained QR matrix and SVG renderer.
 - `src/lib/assistantScanner.ts` — camera lifecycle, `BarcodeDetector` feature detection and decode loop, cleanup.
 - `src/lib/useProcessings.ts` — loads editable processings for plan derivation.
-- `src/pages/AssistantsPage.tsx` — assistant count stepper, role plan preview, per-role QR cards with large display mode, entry to the chef role view.
+- `src/pages/AssistantsPage.tsx` — assistant count stepper, shared Gantt timeline with drag/select assignment and reset, role plan preview, per-role QR cards with QR code first and large display mode, entry to the chef role view.
 - `src/pages/AssistantJoinPage.tsx` — join screen with scanner, manual paste and link fallback, or role view when a payload is present.
 - `src/components/AssistantRoleView.tsx` — shared role view: header, START gate, timeline, task list with checks, timers, delivery markers and `Geliefert` controls.
-- `src/components/AssistantPlanTimeline.tsx` — recipe time plan lanes with drag-and-drop assignment, busy/waiting bars, delivery markers and task role selectors.
+- `src/components/AssistantPlanTimeline.tsx` — recipe lanes with 1×–4× zoom in a horizontal scroll container, drag-and-drop assignment, busy/waiting bars, delivery markers and task role selectors; shared by the time plan and assistants setup.
 - `src/components/AssistantQrScanner.tsx` — camera preview, scan state, German error states and cancel action.
 
 ## Screens and Interactions
