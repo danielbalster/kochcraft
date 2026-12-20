@@ -177,3 +177,12 @@ export function DownloadIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function WarningIcon(props: IconProps) {
+  return (
+    <svg {...base} strokeWidth={2.6} {...props}>
+      <path d="M12 3.5 21 19.5H3z" />
+      <path d="M12 9.5v4.5M12 17v.4" />
+    </svg>
+  );
+}

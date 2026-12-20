@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { REPOSITORY_URL } from '../lib/legal';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
-import { ChefIcon, EditIcon, MoonIcon, QrCodeIcon, ScanIcon, SettingsIcon, SunIcon } from './Icons';
+import { ChefIcon, EditIcon, MoonIcon, QrCodeIcon, ScanIcon, SettingsIcon, SunIcon, WarningIcon } from './Icons';
 import { SettingsDialog } from './SettingsDialog';
 
 export function AppShell({ children }: { children: ReactNode }) {
@@ -16,13 +16,26 @@ export function AppShell({ children }: { children: ReactNode }) {
     <div className="app-shell">
       <header className="app-header">
         <div className="app-header-inner">
-          <Link to="/" className="brand" aria-label="Kochcraft – Startseite">
-            <img src={assetUrl('icons/icon.svg')} alt="" className="brand-mark" width={38} height={38} />
-            <span className="brand-text">
-              <span className="brand-name">Kochcraft</span>
-              <span className="brand-tagline">Entspannt kochen</span>
-            </span>
-          </Link>
+          <div className="brand-group">
+            <Link to="/" className="brand" aria-label="Kochcraft – Startseite">
+              <img src={assetUrl('icons/icon.svg')} alt="" className="brand-mark" width={38} height={38} />
+              <span className="brand-text">
+                <span className="brand-name">Kochcraft</span>
+                <span className="brand-tagline">Entspannt kochen</span>
+              </span>
+            </Link>
+            <button
+              type="button"
+              className="brand-warning"
+              aria-label="Achtung: diese Seite ist nur für mich, nicht für Sie gedacht. Nicht nutzen!"
+              title="Achtung: diese Seite ist nur für mich, nicht für Sie gedacht. Nicht nutzen!"
+              onClick={() =>
+                window.alert('Achtung: diese Seite ist nur für mich, nicht für Sie gedacht. Nicht nutzen!')
+              }
+            >
+              <WarningIcon width={24} height={24} />
+            </button>
+          </div>
           <div className="header-actions">
             <Link
               to="/menue"
