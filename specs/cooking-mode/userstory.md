@@ -66,5 +66,6 @@ As a home cook, I want a clear completion screen and the option to restart.
 
 Acceptance criteria:
 - After the last step, a German completion screen appears.
+- The completion screen presents the image of the finished dish when one is available.
 - Running background timers remain usable.
 - I can return to the recipe or restart cooking mode with confirmation.

@@ -2008,6 +2008,15 @@ ol {
   margin-top: 6px;
 }
 
+.cooking-finish-image {
+  width: 100%;
+  max-width: 420px;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+}
+
 .finish-badge {
   width: 84px;
   height: 84px;

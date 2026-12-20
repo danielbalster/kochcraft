@@ -72,7 +72,7 @@ Out of scope: voice control, remote appliance control, and multi-recipe cooking 
 
 ### Finished state and reset
 
-- After the final step is confirmed, the screen shows a German completion state with a success badge, recipe title and actions to return to the recipe or restart cooking mode.
+- After the final step is confirmed, the screen shows a German completion state with a success badge, recipe title, the dish image and actions to return to the recipe or restart cooking mode.
 - Running background timers remain available on the completion screen.
 - Restarting cooking mode asks for confirmation and resets progress to the first step.
 - A top-bar action also offers a confirmed restart while cooking is active.

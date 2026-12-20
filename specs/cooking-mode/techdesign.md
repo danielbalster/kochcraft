@@ -60,4 +60,4 @@ Stored at `recipeState[recipeId].cooking`.
 - Progress: phase eyebrow, step counter and progress track.
 - Step card: title, variant pill, instruction, next hint, equipment cards, equipment state, ingredient list, background-timer notice, big timer or timer-expired alert, primary confirmation action and next-step preview.
 - Running timers section reused on the active and finished screens.
-- Finished card with completion badge, summary text and actions.
+- Finished card with completion badge, summary text, the dish's primary preview image (resolved through `assetUrl(recipe.images[0])` when present) and actions.

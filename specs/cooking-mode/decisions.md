@@ -79,3 +79,11 @@ Status: Accepted
 Decision: Provide restart actions on the active and finished screens guarded by a confirmation prompt.
 
 Consequences: Accidental taps do not discard cooking progress.
+
+## D-011: Dish image on the completion screen
+
+Status: Accepted
+
+Decision: Show the recipe's primary preview image on the finished screen when the recipe provides one.
+
+Consequences: The completed cooking ends with a visual presentation of the dish; recipes without an image keep the text-only completion card.

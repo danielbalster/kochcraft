@@ -1,7 +1,7 @@
 # State: Cooking Mode
 
 Status: implemented
-Approval: approved
+Approval: pending user approval
 
 ## Current State
 
@@ -14,7 +14,7 @@ Approval: approved
 - Notification permission action in the cooking top bar and permission request on handover from preparation.
 - Cooking progress persistence and resume with accurate remaining times.
 - Screen wake lock while cooking or background timers are active.
-- Finished screen with running timers, return action and confirmed reset.
+- Finished screen with dish image, running timers, return action and confirmed reset.
 
 ## Open Questions
 
@@ -22,4 +22,4 @@ Approval: approved
 
 ## Next Steps
 
-- Collect user review and approval for the cooking mode specification and implementation.
+- Collect user review and approval for the dish image on the cooking completion screen.

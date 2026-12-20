@@ -22,7 +22,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Time Management](specs/time-management/state.md) | implemented | pending user approval | Summary cards, lead time, buffer, compact flow graph, assistant lanes, subtasks, drag assignment, busy/waiting times |
 | [Equipment Mode](specs/equipment-mode/state.md) | implemented | pending user approval | Generic catalog, replacement-aware selection, step and flow variants, plancha, teppan, grills, hygiene notes |
 | [Preparation Mode](specs/preparation-mode/state.md) | implemented | approved | Relaxed advance-task checklist |
-| [Cooking Mode](specs/cooking-mode/state.md) | implemented | approved | Step flow, timers, parallel timers, alerts, resume |
+| [Cooking Mode](specs/cooking-mode/state.md) | implemented | pending user approval | Step flow, timers, parallel timers, alerts, resume, dish image on completion |
 | [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, auto ids, local reference databases with processings action verbs, editable preparation subtasks, merge/branch, machine interface, validation, export, compiler authoring, dietary and hygiene fields |
 | [Install QR](specs/install-qr/state.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
 | [Food Compiler](specs/food-compiler/state.md) | implemented | approved | Configurable slots, presets, guidance, compiled flow, seed compilers, editor authoring, dietary option filtering |
@@ -96,6 +96,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Open Points Needing User Input
 
+- Review and approve the dish image on the cooking mode completion screen.
 - Review and approve the updated Equipment Mode with replacement-aware alternatives, full flow variants and grill and teppan equipment.
 - Review and approve the Catalog Relations feature.
 - Review and approve the Local Settings overlay and the updated Dietary Filters specification.

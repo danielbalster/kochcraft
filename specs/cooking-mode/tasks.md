@@ -13,5 +13,6 @@
 - [x] Add screen wake lock while cooking or timers are active.
 - [x] Add phase label, step counter and progress track.
 - [x] Add finished screen with remaining background timers, return action and confirmed restart.
+- [x] Show the dish's preview image on the finished screen.
 - [x] Add top-bar notification and restart actions.
 - [x] Review and approve the cooking mode feature with the user.

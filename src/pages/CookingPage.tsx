@@ -8,6 +8,7 @@ import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from '../componen
 import { playAlertTone, primeAudio } from '../lib/audio';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
 import {
+  assetUrl,
   equipmentName,
   formatClock,
   formatMinutes,
@@ -353,6 +354,13 @@ export function CookingPage() {
             {recipe.title} ist fertig – guten Appetit! Du kannst den Kochmodus jederzeit neu starten oder zum Rezept
             zurückkehren.
           </p>
+          {recipe.images[0] ? (
+            <img
+              className="cooking-finish-image"
+              src={assetUrl(recipe.images[0])}
+              alt={recipe.title}
+            />
+          ) : null}
           <div className="button-row">
             <Link to={`/rezept/${recipe.id}`} className="button button-primary">
               Zurück zum Rezept
