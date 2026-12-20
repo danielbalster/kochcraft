@@ -1,0 +1,216 @@
+{
+  "id": "es-aioli",
+  "title": "Aioli",
+  "description": "Cremige andalusische Knoblauch-Aioli aus Eigelb, Olivenöl und Zitrone – der Dip zu Patatas bravas, Brot und gegrilltem Gemüse.",
+  "images": [
+    "media/recipes/es-aioli.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Tapa",
+    "Dip",
+    "Sauce",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "es-patatas-alioli",
+    "es-mojo-verde",
+    "es-mojo-rojo",
+    "es-patatas-bravas"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 4,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eigelb",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 250,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    },
+    {
+      "id": "knoblauchpresse",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "emulgieren",
+      "name": "Emulgieren",
+      "startMinute": 5,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Abschmecken",
+      "startMinute": 13,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "knoblauch-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Knoblauch vorbereiten",
+      "instruction": "Knoblauch schälen und fein hacken oder durch die Knoblauchpresse drücken. Zitrone auspressen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "knoblauchpresse",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "zitrone"
+        }
+      ]
+    },
+    {
+      "id": "aioli-emulgieren",
+      "phaseId": "emulgieren",
+      "title": "Aioli cremig aufschlagen",
+      "instruction": "Knoblauch mit Eigelb, einem Spritzer Zitronensaft und Salz im Becher des Stabmixers glatt pürieren. Olivenöl in sehr dünnem Strahl unter ständigem Mixen einlaufen lassen, bis die Aioli cremig andickt.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "stabmixer",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Aioli ist cremig, glänzend und dickt am Löffel an."
+        }
+      ]
+    },
+    {
+      "id": "aioli-abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Aioli mit Salz und Zitronensaft abschmecken und in einer Schüssel als Dip servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "zitrone"
+        }
+      ],
+      "alertText": "Fertig! Aioli servieren."
+    }
+  ]
+}

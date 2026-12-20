@@ -1,0 +1,266 @@
+{
+  "id": "es-mojo-verde",
+  "title": "Mojo verde",
+  "description": "Grüne kanarische Sauce aus Koriander, Petersilie, Knoblauch, Kreuzkümmel, Sherry-Essig und Olivenöl – kräftiger Dip zu Kartoffeln, Brot und Grillgemüse.",
+  "images": [
+    "media/recipes/es-mojo-verde.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Dip",
+    "Sauce",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "es-mojo-rojo",
+    "es-aioli",
+    "es-patatas-bravas",
+    "es-pimientos-de-padron"
+  ],
+  "totalMinutes": 26,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "koriander",
+      "catalogId": "korianderblatt",
+      "name": "Korianderblatt",
+      "amount": 1,
+      "unit": "Bund",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 1,
+      "unit": "Bund",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Grüne Paprika",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "jerez-essig",
+      "name": "Sherry-Essig",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 120,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "moerser",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "blender",
+      "mandatory": false
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 8
+    },
+    {
+      "id": "mischen",
+      "name": "Mörsern & Mixen",
+      "startMinute": 8,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Durchziehen & Servieren",
+      "startMinute": 16,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "kraeuter-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Kräuter und Knoblauch vorbereiten",
+      "instruction": "Koriander und Petersilie waschen, trocken schütteln und grob hacken. Knoblauch schälen und grob hacken. Paprika optional fein würfeln.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "koriander"
+        },
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika"
+        }
+      ]
+    },
+    {
+      "id": "mojo-verde-mischen",
+      "phaseId": "mischen",
+      "title": "Mojo verde fein mixen",
+      "instruction": "Kreuzkümmel im Mörser zerstoßen. Knoblauch, Kräuter, Paprika, Kreuzkümmel, Sherry-Essig und Salz im Mörser oder Blender grob zerkleinern. Olivenöl langsam einrühren, bis eine sämige grüne Sauce entsteht.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "moerser",
+        "blender",
+        "stabmixer",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "koriander"
+        },
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Sauce ist sämig und nicht zu flüssig."
+        }
+      ]
+    },
+    {
+      "id": "mojo-verde-servieren",
+      "phaseId": "fertig",
+      "title": "Durchziehen lassen und servieren",
+      "instruction": "Mojo verde mit Salz abschmecken, 10 Minuten durchziehen lassen und in einer Schüssel als Dip servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Mojo verde servieren."
+    }
+  ]
+}

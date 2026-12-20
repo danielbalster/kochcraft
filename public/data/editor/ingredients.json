@@ -7424,5 +7424,91 @@
     ],
     "imagePrompt": "A small white ceramic bowl filled with smooth pale yellow mayonnaise swirled on the surface, a plain spoon resting beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the mayonnaise fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
     "image": "media/ingredients/mayonnaise.webp"
+  },
+  {
+    "id": "haehnchenbrust",
+    "name": "Hähnchenbrustfilet",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Trocken tupfen und in Streifen oder Stücke schneiden.",
+    "storage": "Gekühlt lagern.",
+    "stock": "Mageres Geflügelfleisch für Panaden und Pfannengerichte.",
+    "freshness": "Frisch innerhalb von ein bis zwei Tagen verarbeiten.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Eiweißreich und fettarm.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "In Spanien für Lágrimas de pollo und viele Tapas beliebt.",
+    "tags": [
+      "Fleisch",
+      "Geflügel",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "haehnchenfluegel"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Two raw fresh skinless chicken breast fillets lying side by side on a plain white ceramic plate, pale pink glossy meat. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the chicken fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/haehnchenbrust.webp"
+  },
+  {
+    "id": "haehnchenfluegel",
+    "name": "Hähnchenflügel",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Waschen, trocken tupfen und an der Gelenkstelle teilen.",
+    "storage": "Gekühlt lagern.",
+    "stock": "Geflügel für Ofen- und Grill-Tapas.",
+    "freshness": "Frisch innerhalb von ein bis zwei Tagen verarbeiten.",
+    "cooling": "Im Kühlschrank lagern.",
+    "nutrition": "Eiweiß- und fettreich mit knuspriger Haut.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Alitas de pollo sind in Spanien als Tapas beliebt.",
+    "tags": [
+      "Fleisch",
+      "Geflügel",
+      "Spanisch"
+    ],
+    "similarIds": [
+      "haehnchenbrust"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "A small pile of raw fresh chicken wings with pale pink skin and visible joints on a plain white ceramic plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the chicken wings fill most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/haehnchenfluegel.webp"
+  },
+  {
+    "id": "jamon-iberico",
+    "name": "Jamón Ibérico (luftgetrockneter Schinken)",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Hauchdünn aufschneiden und auf Zimmertemperatur kommen lassen.",
+    "storage": "Kühl und luftdicht lagern.",
+    "stock": "Edler Eichelschinken für Käse- und Schinkenplatten.",
+    "freshness": "Gekühlt mehrere Wochen haltbar.",
+    "cooling": "Im Kühlschrank lagern und vor dem Servieren temperieren.",
+    "nutrition": "Reich an Eiweiß und ungesättigten Fettsäuren.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Iberischer Schinken aus dem Südwesten Spaniens.",
+    "tags": [
+      "Fleisch",
+      "Spanisch",
+      "Schinken"
+    ],
+    "similarIds": [
+      "serrano-schinken",
+      "speck",
+      "chorizo"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Thin slices of deep ruby-red jamón ibérico with glossy white marbled fat arranged in a loose fan on a small white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ham fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/jamon-iberico.webp"
   }
 ]

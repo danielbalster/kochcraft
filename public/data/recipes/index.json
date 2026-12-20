@@ -505,6 +505,15 @@
     "es-chorizo-vino.json",
     "es-calamares-fritos.json",
     "es-datiles-bacon.json",
-    "tapas.json"
+    "tapas.json",
+    "es-lagrimas-de-pollo.json",
+    "es-alitas-de-pollo.json",
+    "es-tortilla-espanola.json",
+    "es-jamon-serrano.json",
+    "es-jamon-iberico.json",
+    "es-aceitunas.json",
+    "es-aioli.json",
+    "es-mojo-verde.json",
+    "es-mojo-rojo.json"
   ]
 }

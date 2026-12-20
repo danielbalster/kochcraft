@@ -1,0 +1,160 @@
+{
+  "id": "es-jamon-serrano",
+  "title": "Jamón serrano",
+  "description": "Hauchdünn geschnittener Jamón Serrano, auf Zimmertemperatur gebracht und mit Brot oder Mandeln serviert.",
+  "images": [
+    "media/recipes/es-jamon-serrano.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fleisch",
+    "Tapa",
+    "Schinken",
+    "Kalt",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-jamon-iberico",
+    "es-queso-membrillo",
+    "es-pan-con-tomate",
+    "es-aceitunas"
+  ],
+  "totalMinutes": 14,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "schinken",
+      "catalogId": "serrano-schinken",
+      "name": "Jamón Serrano",
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Geräucherter Tofu (vegan)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "mandeln",
+      "catalogId": "mandeln",
+      "name": "Mandeln",
+      "amount": 40,
+      "unit": "g",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "nuts"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "baguette",
+      "catalogId": "baguette",
+      "name": "Baguette",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten & Servieren",
+      "startMinute": 10,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "schinken-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Schinken temperieren und schneiden",
+      "instruction": "Jamón Serrano aus dem Kühlschrank nehmen und 10 Minuten auf Zimmertemperatur kommen lassen. In hauchdünne Scheiben schneiden, falls ein Stück vorhanden ist.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schinken"
+        }
+      ]
+    },
+    {
+      "id": "schinken-anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Schinkenscheiben locker auf einer Schüssel anrichten, optional mit Mandeln und Baguettescheiben ergänzen, mit einem Hauch Olivenöl beträufeln und servieren.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "schinken"
+        },
+        {
+          "id": "mandeln"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "baguette"
+        }
+      ],
+      "alertText": "Fertig! Jamón serrano servieren."
+    }
+  ]
+}

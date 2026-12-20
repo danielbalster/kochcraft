@@ -74,3 +74,4 @@
 - [x] Add 30 Spanish tapas recipes in a new Spanische Tapas category with German content, diet flags, alternatives, step tests and preview images.
 - [x] Add Spanish ingredient catalog entries and the Cazuela and Tortillapfanne equipment entries with images, allergens, relations, dietary flags and hygiene notes.
 - [x] Add the Tapas Food Compiler with tapa and extras slots, presets and guidance, and verify tests, type check and build.
+- [x] Add Lágrimas de pollo, Alitas de pollo, Tortilla española, Jamón Serrano, Jamón Ibérico, Aceitunas and the dips Aioli, Mojo verde and Mojo rojo with ingredients, previews and corrected images for Dátiles con bacon, Chorizo al vino and Huevos rotos.

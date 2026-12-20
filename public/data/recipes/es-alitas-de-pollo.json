@@ -1,0 +1,291 @@
+{
+  "id": "es-alitas-de-pollo",
+  "title": "Alitas de pollo (Chicken Wings)",
+  "description": "Knusprig gebackene Hähnchenflügel mit geräuchertem Paprika, Knoblauch und Zitrone – die spanische Tapas-Variante der Chicken Wings.",
+  "images": [
+    "media/recipes/es-alitas-de-pollo.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fleisch",
+    "Tapa",
+    "Hähnchen",
+    "Ofen"
+  ],
+  "relatedRecipeIds": [
+    "es-lagrimas-de-pollo",
+    "es-patatas-bravas",
+    "es-aioli",
+    "es-gambas-ajillo"
+  ],
+  "totalMinutes": 62,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fluegel",
+      "catalogId": "haehnchenfluegel",
+      "name": "Hähnchenflügel",
+      "amount": 800,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilztopping (vegetarisch)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 3,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-rauch",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-scharf",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver rosenscharf",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "honig",
+      "catalogId": "honig",
+      "name": "Honig",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": false,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "marinieren",
+      "name": "Marinieren",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "backen",
+      "name": "Im Ofen knusprig backen",
+      "startMinute": 25,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Servieren",
+      "startMinute": 60,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "fluegel-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Flügel teilen und trocken tupfen",
+      "instruction": "Hähnchenflügel waschen, trocken tupfen und an der Gelenkstelle in Flügel und Drumettes teilen. Knoblauch fein hacken.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "fluegel"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ]
+    },
+    {
+      "id": "marinieren",
+      "phaseId": "marinieren",
+      "title": "Flügel marinieren",
+      "instruction": "Olivenöl mit geräuchertem und scharfem Paprikapulver, Knoblauch, Zitronensaft, optional Honig, Salz und Pfeffer verrühren. Flügel in der Schüssel damit vermengen und 15 Minuten marinieren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "fluegel"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "paprika-rauch"
+        },
+        {
+          "id": "paprika-scharf"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "honig"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Flügel goldbraun backen",
+      "instruction": "Backofen auf 200 °C Ober-/Unterhitze vorheizen. Flügel auf dem Backblech verteilen und 30–35 Minuten backen, nach der Hälfte wenden, bis die Haut knusprig und goldbraun ist.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "fluegel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Haut ist kross und goldbraun, das Fleisch durchgegart."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Heiß servieren",
+      "instruction": "Alitas de pollo auf einer Schüssel anrichten, mit Zitronenspalten servieren und sofort genießen.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "zitrone"
+        }
+      ],
+      "alertText": "Fertig! Alitas de pollo heiß servieren."
+    }
+  ]
+}

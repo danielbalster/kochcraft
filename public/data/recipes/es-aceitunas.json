@@ -1,0 +1,183 @@
+{
+  "id": "es-aceitunas",
+  "title": "Aceitunas",
+  "description": "Ein simples Schälchen spanischer Oliven mit Olivenöl, Zitronenschale und Meersalz – der schnellste Klassiker jeder Tapas-Runde.",
+  "images": [
+    "media/recipes/es-aceitunas.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Oliven",
+    "Kalt",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-aceitunas-alinadas",
+    "es-almendras-tostadas",
+    "es-pan-con-tomate",
+    "es-queso-membrillo"
+  ],
+  "totalMinutes": 15,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "oliven",
+      "catalogId": "oliven",
+      "name": "Spanische Oliven (grün und schwarz)",
+      "amount": 300,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 1,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "amount": 1,
+      "unit": "Zehe",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Meersalz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "fertig",
+      "name": "Marinieren & Servieren",
+      "startMinute": 5,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "oliven-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Oliven abtropfen und Zitrone schneiden",
+      "instruction": "Oliven abgießen und abtropfen lassen. Zitronenschale dünn abreiben und die Hälfte der Zitrone in Spalten schneiden. Knoblauch optional fein hacken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "oliven"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ]
+    },
+    {
+      "id": "oliven-anrichten",
+      "phaseId": "fertig",
+      "title": "Mit Öl und Zitrone servieren",
+      "instruction": "Oliven mit Olivenöl, Zitronenabrieb, optional Knoblauch und Petersilie in einer Schüssel vermengen, mit Meersalz bestreuen und mit Zitronenspalten servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "oliven"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Aceitunas servieren."
+    }
+  ]
+}

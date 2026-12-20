@@ -164,6 +164,6 @@ Consequences: Flammkuchen behaves like Pizza with configurable typical toppings 
 
 Status: Accepted
 
-Decision: Add Spanish tapas as a dedicated `Spanische Tapas` catalog category with 30 recipes, a new `tapas` Food Compiler, 18 Spanish ingredient catalog entries and two dedicated tools (`Cazuela`, `Tortillapfanne`), keeping the category at roughly three quarters vegetarian with animal recipes tagged `Fleisch` or `Fisch`.
+Decision: Add Spanish tapas as a dedicated `Spanische Tapas` catalog category with 30 recipes, a new `tapas` Food Compiler, 21 Spanish ingredient catalog entries and two dedicated tools (`Cazuela`, `Tortillapfanne`), keeping the category at roughly three quarters vegetarian with animal recipes tagged `Fleisch` or `Fisch`.
 
 Consequences: Tapas are browsable as their own cuisine category with its own compiler; `tests/recipeContent.test.ts` checks the category, compiler and new equipment, and `tests/foodCompiler.test.ts` expects thirteen seed compilers.

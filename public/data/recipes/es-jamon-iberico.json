@@ -1,0 +1,142 @@
+{
+  "id": "es-jamon-iberico",
+  "title": "Jamón Ibérico",
+  "description": "Intensiv marmorierter Jamón Ibérico in hauchdünnen Scheiben – nussig, aromatisch und pur bei Zimmertemperatur serviert.",
+  "images": [
+    "media/recipes/es-jamon-iberico.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fleisch",
+    "Tapa",
+    "Schinken",
+    "Kalt",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "es-jamon-serrano",
+    "es-queso-membrillo",
+    "es-pan-con-tomate",
+    "es-almendras-tostadas"
+  ],
+  "totalMinutes": 18,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "schinken",
+      "catalogId": "jamon-iberico",
+      "name": "Jamón Ibérico",
+      "amount": 120,
+      "unit": "g",
+      "alternatives": [
+        "Geräucherter Tofu (vegan)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "baguette",
+      "catalogId": "baguette",
+      "name": "Baguette",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 1,
+      "unit": "EL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Temperieren & Schneiden",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten & Servieren",
+      "startMinute": 15,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "schinken-temperieren",
+      "phaseId": "vorbereiten",
+      "title": "Schinken auf Zimmertemperatur bringen",
+      "instruction": "Jamón Ibérico aus dem Kühlschrank nehmen und 15 Minuten auf Zimmertemperatur kommen lassen, damit das Fett weich und aromatisch wird. In hauchdünne Scheiben schneiden.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "schinken"
+        }
+      ]
+    },
+    {
+      "id": "schinken-anrichten",
+      "phaseId": "fertig",
+      "title": "Fächerförmig anrichten",
+      "instruction": "Schinkenscheiben fächerförmig auf einer Schüssel anrichten, optional mit Baguette ergänzen, hauchdünn mit Olivenöl beträufeln und sofort servieren.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "schinken"
+        },
+        {
+          "id": "baguette"
+        },
+        {
+          "id": "olivenoel"
+        }
+      ],
+      "alertText": "Fertig! Jamón Ibérico servieren."
+    }
+  ]
+}

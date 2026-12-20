@@ -153,16 +153,19 @@ test('Auflauf compiler offers noodle and potato bases with sauce, cheese, vegeta
   assert.ok(slots.get('protein')?.options.some((option) => option.id === 'tofu'));
 });
 
-test('Spanish tapas category provides 30 tapas and a Tapas Food Compiler', () => {
+test('Spanish tapas category provides at least 30 tapas and a Tapas Food Compiler', () => {
   const { recipes } = loadRecipes();
   const category = recipeCategories.find((entry) => entry.id === 'tapas');
   assert.ok(category, 'Spanische Tapas category should exist');
   const tapas = recipes.filter((recipe) => recipeCategory(recipe).id === 'tapas');
   const compiler = tapas.find((recipe) => recipe.id === 'tapas');
   assert.ok(compiler?.compiler, 'Tapas compiler should exist');
-  assert.ok(tapas.filter((recipe) => recipe.id !== 'tapas').length >= 30, 'at least 30 tapas recipes should exist');
+  assert.ok(tapas.filter((recipe) => recipe.id !== 'tapas').length >= 39, 'at least 39 tapas recipes should exist');
   assert.ok(tapas.some((recipe) => recipe.id === 'es-albondigas'));
   assert.ok(tapas.some((recipe) => recipe.id === 'es-patatas-fritas'));
+  for (const id of ['es-lagrimas-de-pollo', 'es-alitas-de-pollo', 'es-tortilla-espanola', 'es-jamon-serrano', 'es-jamon-iberico', 'es-aceitunas', 'es-aioli', 'es-mojo-verde', 'es-mojo-rojo']) {
+    assert.ok(tapas.some((recipe) => recipe.id === id), `${id} should exist in the tapas category`);
+  }
   const slots = new Map(compiler.compiler.slots.map((slot) => [slot.id, slot]));
   assert.ok((slots.get('tapas')?.options.length ?? 0) >= 10, 'compiler should offer many tapa options');
   assert.ok((slots.get('tapas')?.maxSelections ?? 0) >= 5, 'compiler should allow a full tapas platter');

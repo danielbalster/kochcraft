@@ -1,0 +1,291 @@
+{
+  "id": "es-mojo-rojo",
+  "title": "Mojo rojo",
+  "description": "Würzige rote kanarische Sauce aus gerösteter Paprika, Knoblauch, Kreuzkümmel, geräuchertem Paprikapulver und Sherry-Essig – kräftiger Dip zu Tapas und Kartoffeln.",
+  "images": [
+    "media/recipes/es-mojo-rojo.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Vegetarisch",
+    "Vegan",
+    "Tapa",
+    "Dip",
+    "Sauce",
+    "Kalt"
+  ],
+  "relatedRecipeIds": [
+    "es-mojo-verde",
+    "es-aioli",
+    "es-patatas-bravas",
+    "es-pimientos-de-padron"
+  ],
+  "totalMinutes": 44,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "paprika-rot",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "piquillo",
+      "catalogId": "pimientos-piquillo",
+      "name": "Pimientos del Piquillo",
+      "amount": 100,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 3,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika-rauch",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chili",
+      "catalogId": "chiliflocken",
+      "name": "Chiliflocken",
+      "amount": 0.5,
+      "unit": "TL",
+      "mandatory": false,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kreuzkuemmel",
+      "catalogId": "kreuzkuemmel",
+      "name": "Kreuzkümmel",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "jerez-essig",
+      "name": "Sherry-Essig",
+      "amount": 2,
+      "unit": "EL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "olivenoel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "amount": 100,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "moerser",
+      "mandatory": true
+    },
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "blender",
+      "mandatory": false
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "roesten",
+      "name": "Paprika rösten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "mischen",
+      "name": "Mörsern & Mixen",
+      "startMinute": 25,
+      "durationMinutes": 8
+    },
+    {
+      "id": "fertig",
+      "name": "Durchziehen & Servieren",
+      "startMinute": 33,
+      "durationMinutes": 11
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "paprika-roesten",
+      "phaseId": "roesten",
+      "title": "Paprika im Ofen rösten",
+      "instruction": "Backofen auf 200 °C Oberhitze vorheizen. Rote Paprika auf das Backblech legen und 20 Minuten rösten, bis die Haut Blasen wirft. Kurz abkühlen, häuten und grob zerteilen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "backblech",
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika-rot"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Paprikahaut ist dunkel und lässt sich leicht abziehen."
+        }
+      ]
+    },
+    {
+      "id": "mojo-rojo-mischen",
+      "phaseId": "mischen",
+      "title": "Mojo rojo fein mixen",
+      "instruction": "Knoblauch, Kreuzkümmel und Chiliflocken im Mörser zerstoßen. Mit gerösteter Paprika, Piquillos, geräuchertem Paprikapulver, Sherry-Essig und Salz im Blender fein pürieren. Olivenöl langsam einrühren, bis die Sauce sämig ist.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "moerser",
+        "blender",
+        "stabmixer",
+        "schuessel",
+        "messer"
+      ],
+      "ingredients": [
+        {
+          "id": "paprika-rot"
+        },
+        {
+          "id": "piquillo"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "paprika-rauch"
+        },
+        {
+          "id": "chili"
+        },
+        {
+          "id": "kreuzkuemmel"
+        },
+        {
+          "id": "essig"
+        },
+        {
+          "id": "olivenoel"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-consistency",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Sauce ist sämig und glatt püriert."
+        }
+      ]
+    },
+    {
+      "id": "mojo-rojo-servieren",
+      "phaseId": "fertig",
+      "title": "Durchziehen lassen und servieren",
+      "instruction": "Mojo rojo mit Salz abschmecken, 10 Minuten durchziehen lassen und in einer Schüssel als Dip servieren.",
+      "durationMinutes": 11,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Mojo rojo servieren."
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "id": "es-lagrimas-de-pollo",
+  "title": "Lágrimas de pollo (Knusprige Hähnchenstreifen)",
+  "description": "Knusprig panierte Hähnchenstreifen mit Paprika und Knoblauch – heiß aus der Fritteuse mit Zitrone serviert.",
+  "images": [
+    "media/recipes/es-lagrimas-de-pollo.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Spanische Tapas",
+    "Fleisch",
+    "Tapa",
+    "Hähnchen",
+    "Frittieren"
+  ],
+  "relatedRecipeIds": [
+    "es-alitas-de-pollo",
+    "es-calamares-fritos",
+    "es-patatas-fritas",
+    "es-aioli"
+  ],
+  "totalMinutes": 39,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "haehnchen",
+      "catalogId": "haehnchenbrust",
+      "name": "Hähnchenbrustfilet",
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilztopping (vegetarisch)"
+      ],
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": false,
+      "halal": false,
+      "kosher": false
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "amount": 2,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "amount": 80,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "paniermehl",
+      "name": "Semmelbrösel",
+      "amount": 150,
+      "unit": "g",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprikapulver-geraeuchert",
+      "name": "Paprikapulver geräuchert",
+      "amount": 1,
+      "unit": "TL",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehen",
+      "amount": 2,
+      "unit": "Zehen",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "amount": 0.5,
+      "unit": "Stk.",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl zum Frittieren",
+      "amount": 600,
+      "unit": "ml",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "schneebesen",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "zitruspresse",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "panieren",
+      "name": "Panieren",
+      "startMinute": 15,
+      "durationMinutes": 12
+    },
+    {
+      "id": "frittieren",
+      "name": "Frittieren",
+      "startMinute": 27,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Salzen & Servieren",
+      "startMinute": 37,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "streifen-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Hähnchen in Streifen schneiden",
+      "instruction": "Hähnchenbrust trocken tupfen und in etwa 1,5 cm breite, fingerlange Streifen schneiden. Mit gepresstem Knoblauch, etwas Zitronensaft, geräuchertem Paprikapulver, Salz und Pfeffer 10 Minuten marinieren.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "zitruspresse"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchen"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "zitrone"
+        },
+        {
+          "id": "paprika"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ]
+    },
+    {
+      "id": "panieren",
+      "phaseId": "panieren",
+      "title": "Streifen panieren",
+      "instruction": "Mehl, verquirlte Eier und Semmelbrösel in drei Schüsseln bereitstellen. Hähnchenstreifen zuerst in Mehl, dann in Ei und zuletzt in Semmelbrösel wenden und leicht andrücken.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "schuessel",
+        "schneebesen"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchen"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "eier"
+        },
+        {
+          "id": "paniermehl"
+        }
+      ]
+    },
+    {
+      "id": "frittieren",
+      "phaseId": "frittieren",
+      "title": "Lágrimas knusprig frittieren",
+      "instruction": "Öl in der Fritteuse auf 180 °C erhitzen. Hähnchenstreifen portionsweise 3–4 Minuten frittieren, bis sie goldbraun und durchgegart sind. Auf dem Sieb abtropfen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "fritteuse",
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "haehnchen"
+        },
+        {
+          "id": "oel"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-visual",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Streifen sind goldbraun und knusprig."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Salzen und mit Zitrone servieren",
+      "instruction": "Lágrimas de pollo salzen, auf einer Schüssel mit Zitronenspalten anrichten und sofort heiß servieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "salz"
+        },
+        {
+          "id": "zitrone"
+        }
+      ],
+      "alertText": "Fertig! Lágrimas de pollo heiß servieren."
+    }
+  ]
+}
