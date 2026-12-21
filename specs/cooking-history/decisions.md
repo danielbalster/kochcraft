@@ -39,3 +39,11 @@ Status: Accepted
 Decision: Ratings use five stars storing integer values from 0 to 5. Clicking a star sets that count and clicking the active star resets the rating to 0.
 
 Consequences: Zero stars is an explicit unrated state reachable with the same control, without a separate rating widget.
+
+## D-006: Latest positive rating on recipe preview images
+
+Status: Accepted
+
+Decision: Recipe cards derive a per-recipe rating from the most recent history entry item with a positive rating and render it as a compact five-star badge at the top left of the preview image, opposite the favorite heart. All other history items stay visible in the history view.
+
+Consequences: The preview stays uncluttered because unrated recipes show no badge, menu-cooked dishes contribute to recipe ratings, and rating changes propagate live to every card without additional storage.

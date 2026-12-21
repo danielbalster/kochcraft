@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useSyncExternalStore } from 'react';
+import { useCallback, useEffect, useMemo, useSyncExternalStore } from 'react';
 import {
   getCookingHistoryEntry,
   listCookingHistory,
@@ -86,6 +86,19 @@ export function historyItemRating(
   itemId: string,
 ): number {
   return entry?.items.find((item) => item.id === itemId)?.rating ?? 0;
+}
+
+export function latestRecipeRatings(entries: CookingHistoryEntry[]): Map<string, number> {
+  const ratings = new Map<string, number>();
+  for (const entry of sortHistoryEntries(entries)) {
+    for (const item of entry.items) {
+      const rating = clampHistoryRating(item.rating);
+      if (rating > 0 && !ratings.has(item.recipeId)) {
+        ratings.set(item.recipeId, rating);
+      }
+    }
+  }
+  return ratings;
 }
 
 export function formatHistoryDate(timestamp: number): string {
@@ -194,4 +207,12 @@ export function useCookingHistory() {
 
 export function historyItemsWithRating(entry: CookingHistoryEntry): CookingHistoryItem[] {
   return entry.items;
+}
+
+export function useRecipeRatings(): Map<string, number> {
+  const entries = useSyncExternalStore(subscribe, getSnapshot, getSnapshot);
+  useEffect(() => {
+    ensureLoaded();
+  }, []);
+  return useMemo(() => latestRecipeRatings(entries), [entries]);
 }

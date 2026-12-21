@@ -44,6 +44,12 @@ Out of scope: accounts, cross-device sync, sharing ratings with other users, rat
 - An empty history shows a German hint explaining how to complete a recipe or menu.
 - Header navigation and the home page offer entry points to the history view.
 
+### Recipe preview ratings
+
+- Recipe cards show a compact five-star badge overlaid on the preview image beside the favorite heart whenever a rating exists for the recipe.
+- The badge uses the most recent positive rating for that recipe across history entries, including dishes rated in completed menus, and is hidden when no rating exists.
+- Changing or clearing a rating updates the preview badge immediately through the shared history store.
+
 ### Persistence
 
 - History entries persist in the IndexedDB `cookingHistory` store with in-memory fallback following the existing database pattern.

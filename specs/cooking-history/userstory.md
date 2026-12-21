@@ -30,3 +30,13 @@ Acceptance criteria:
 - The completion card lists each dish with a five-star rating control.
 - Reloading the completion screen does not duplicate the history entry.
 - Restarting the menu session allows a new completion entry later.
+
+## US-4: See ratings on recipe previews
+
+As a cook, I want to see the saved rating on a recipe's preview image so that I can recognize well-rated recipes while browsing.
+
+Acceptance criteria:
+- Recipe cards show a five-star badge on the preview image when the recipe has a rating.
+- The badge reflects the newest positive rating for the recipe, including from completed menus.
+- Recipes without a rating show no badge.
+- Editing or clearing the rating updates the badge immediately.

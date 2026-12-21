@@ -6,6 +6,7 @@ import {
   createRecipeHistoryEntry,
   formatHistoryDate,
   historyItemRating,
+  latestRecipeRatings,
   withHistoryItemRating,
 } from '../src/lib/cookingHistory.ts';
 import {
@@ -99,4 +100,35 @@ test('history persists entries and lists newest first', async () => {
   const stored = await getCookingHistoryEntry('hist-new');
   assert.equal(stored?.title, 'Neu');
   assert.equal(formatHistoryDate(2000).length > 0, true);
+});
+
+test('latest recipe ratings pick the newest positive rating per recipe across entries', () => {
+  const older = createRecipeHistoryEntry({
+    id: 'hist-r1',
+    recipeId: 'r1',
+    title: 'Alt',
+    completedAt: 100,
+  });
+  const newer = createMenuHistoryEntry({
+    id: 'hist-r2',
+    menuId: 'm1',
+    title: 'Menü',
+    completedAt: 200,
+    recipes: [
+      { id: 'e1', recipeId: 'r1', title: 'Alt' },
+      { id: 'e2', recipeId: 'r2', title: 'Neu' },
+    ],
+  });
+  const ratedOlder = withHistoryItemRating(older, 'r1', 3);
+  const ratedNewer = withHistoryItemRating(withHistoryItemRating(newer, 'e1', 5), 'e2', 4);
+  const unrated = createRecipeHistoryEntry({
+    id: 'hist-r3',
+    recipeId: 'r3',
+    title: 'Ohne',
+    completedAt: 300,
+  });
+  const ratings = latestRecipeRatings([ratedOlder, ratedNewer, unrated]);
+  assert.equal(ratings.get('r1'), 5);
+  assert.equal(ratings.get('r2'), 4);
+  assert.equal(ratings.has('r3'), false);
 });

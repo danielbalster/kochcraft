@@ -6480,3 +6480,30 @@ ol {
     flex-direction: column;
   }
 }
+
+.recipe-rating-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  box-shadow: var(--shadow-sm);
+  backdrop-filter: blur(6px);
+}
+
+.recipe-rating-badge .star-rating {
+  gap: 1px;
+}
+
+.recipe-rating-badge .star-rating-star {
+  opacity: 0.35;
+}
+
+.recipe-rating-badge .star-rating-star.active {
+  opacity: 1;
+}

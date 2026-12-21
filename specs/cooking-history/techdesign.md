@@ -10,7 +10,9 @@
 
 - `src/lib/cookingHistory.ts` provides rating clamping, id generation, entry factories for recipes and menus, immutable rating updates, date formatting and a shared external store.
 - `useCookingHistory()` exposes `entries`, `loaded`, `recordEntry(entry)` and `setRating(entryId, itemId, rating)` with `useSyncExternalStore` and IndexedDB persistence.
+- `latestRecipeRatings(entries)` derives the newest positive rating per recipe across recipe and menu entries; `useRecipeRatings()` subscribes to the shared store and returns that map.
 - `StarRating` in `src/components/StarRating.tsx` renders five stars with an interactive button mode (`aria-pressed`, German labels, click active star to clear) and a read-only image mode.
+- `RecipeCard` reads `useRecipeRatings()` and renders `StarRating` inside a translucent `.recipe-rating-badge` over the preview image only when the recipe has a rating.
 - `StarIcon` and `HistoryIcon` live in `src/components/Icons.tsx`.
 
 ## Screens and Interactions
@@ -27,7 +29,7 @@
 
 ## Styles
 
-- Global styles add star rating controls, completion rating card, history list and menu completion rating rows with mobile wrapping.
+- Global styles add star rating controls, recipe preview rating badge, completion rating card, history list and menu completion rating rows with mobile wrapping.
 
 ## Verification
 

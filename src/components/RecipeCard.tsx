@@ -1,7 +1,9 @@
 import { Link } from 'react-router-dom';
 import { DietBadges } from './DietBadges';
 import { FavoriteButton } from './FavoriteButton';
+import { StarRating } from './StarRating';
 import { recipeDietFlags } from '../lib/dietary';
+import { useRecipeRatings } from '../lib/cookingHistory';
 import { hasCompiler } from '../lib/foodCompiler';
 import { assetUrl, formatMinutes } from '../lib/recipes';
 import { useUserContentStatus, userContentStatusLabel } from '../lib/useUserContent';
@@ -11,11 +13,17 @@ import { ClockIcon, UsersIcon } from './Icons';
 export function RecipeCard({ recipe }: { recipe: Recipe }) {
   const userStatus = useUserContentStatus('recipes', recipe.id);
   const marker = userContentStatusLabel(userStatus);
+  const rating = useRecipeRatings().get(recipe.id) ?? 0;
   return (
     <div className="recipe-card">
       <Link to={`/rezept/${recipe.id}`} className="recipe-card-link">
         <div className="recipe-card-media">
           <img src={assetUrl(recipe.images[0])} alt={recipe.title} loading="lazy" />
+          {rating > 0 ? (
+            <span className="recipe-rating-badge">
+              <StarRating value={rating} label="Bewertung" size={14} />
+            </span>
+          ) : null}
         </div>
         <div className="recipe-card-body">
           <div className="tag-row">
