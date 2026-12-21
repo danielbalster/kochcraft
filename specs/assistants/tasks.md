@@ -29,3 +29,4 @@
 - [x] Run type check, tests and production build; update state and request user review.
 - [x] Support preparation and step dependency edges in the shared assistant scheduler across lanes.
 - [x] Disambiguate duplicate preparation and step titles with `(Vorbereitung)` and `(Rezeptschritt)` suffixes and add a targeted test.
+- [x] Group multi-action cooking steps, render neutral group frames with busy/waiting substeps and normalize combined salt and pepper seasoning to `Würzen` with targeted tests.

@@ -39,7 +39,7 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
   - A scheduler computes task start offsets from recipe timing, ingredient and phase dependencies, lane availability and active time; passive process waits do not block a lane; advance tasks with a target step (such as preheating before the oven step) are placed backwards from that step start.
   - Busy time and waiting time (process waits and handoff waits) are distinguished so timelines show when a participant works, waits for a machine or waits for a delivery.
 - The setup preview shows each role with its name and ordered task list, including durations and ingredients, before anything is started.
-- The setup displays the shared Chef and assistant timeline as a zoomable, horizontally scrollable Gantt view with drag-and-drop and role-select assignment, collapsible work step groups whose Unterschritte are nested instructions, busy and waiting periods, delivery markers and a reset to automatic assignment, matching the menu editor timeline.
+- The setup displays the shared Chef and assistant timeline as a zoomable, horizontally scrollable Gantt view with drag-and-drop and role-select assignment, collapsible work step groups whose Unterschritte are nested instructions with their own busy or waiting style inside a neutral group frame, delivery markers and a reset to automatic assignment, matching the menu editor timeline. Combined salt and pepper seasoning is normalized to `Würzen` in derived Unterschritte.
 - Each role QR card shows the QR code first with the role information and task list below.
 
 ### QR code and scenario payload
@@ -70,7 +70,7 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
 
 - Assigned preparation work steps and cooking steps appear in planned order with title, German instruction, tests carried from the source step or task, duration, ingredient amounts scaled to the selected portions with prep form, and required equipment. Grouped work steps list their Unterschritte as special instructions for the whole step.
 - The role view includes a timeline showing the role's tasks across the recipe phases, when each task should be finished and when a delivery is due to another role.
-- Task start offsets and handoff deadlines follow the shared scheduler, including grouped work steps assigned as a whole and explicit preparation-to-preparation, step-to-step and step-to-preparation dependencies across lanes.
+- Task start offsets and handoff deadlines follow the shared scheduler, including grouped preparation and cooking work steps assigned as a whole and explicit preparation-to-preparation, step-to-step and step-to-preparation dependencies across lanes.
 - Every task has a check-off control; checked tasks are saved and visibly marked.
 - Timed steps and background timers run like in cooking mode with an absolute end timestamp, a one-minute extension, visual expired state, acoustic and vibration alerts, system notification when permitted and wake lock while active.
 - The next task and upcoming delivery deadlines are visible while working through the lane.

@@ -275,7 +275,7 @@
         {
           "id": "flach-klopfen",
           "title": "Flach klopfen",
-          "description": "Hähnchenbrust längs halbieren, zwischen Frischhaltefolie legen und mit dem Schnitzelklopfer gleichmäßig dünn klopfen. Salzen und pfeffern.",
+          "description": "Hähnchenbrust längs halbieren, zwischen Frischhaltefolie legen und mit dem Schnitzelklopfer gleichmäßig dünn klopfen. Würzen.",
           "durationMinutes": 5,
           "processings": [
             "klopfen"

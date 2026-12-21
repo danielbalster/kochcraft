@@ -201,9 +201,10 @@ const ACTION_ADVERBS = new Set([
   'warm',
   'wie',
   'zuerst',
+  'zwischen',
 ]);
 const PURE_WAIT_RE =
-  /(ruhen|gehen lassen|einweichen|ziehen|marinieren|kuhl|abkuhl|stehen|quellen|abtropfen|fermentieren)/;
+  /(ruhen|gehen lassen|einweichen|ziehen lassen|marinieren|kuhl|abkuhl|stehen|quellen|abtropfen|fermentieren)/;
 const PROCESS_WAIT_RE =
   /(vorheiz|aufheiz|backen|uberbacken|gratinieren|schmoren|kocheln|dampfen|garen|frittieren|timer)/;
 const GENERIC_PREP_RE =
@@ -283,11 +284,18 @@ function cleanClause(clause: string): string {
   return `${trimmed[0].toLocaleUpperCase('de-DE')}${trimmed.slice(1)}`;
 }
 
+function normalizeSeasoningPhrases(text: string): string {
+  return text
+    .replace(/\b(?:salzen\s+und\s+pfeffern|pfeffern\s+und\s+salzen)\b/gi, 'würzen')
+    .replace(/\bsalzen\s*,\s*pfeffern\b/gi, 'würzen')
+    .replace(/\b(?:mit\s+)?salz\s+und\s+pfeffer\s+(?:würzen|abschmecken|bestreuen|zugeben)\b/gi, 'würzen');
+}
+
 function splitActionText(
   text: string,
   vocabulary: ActionVocabulary = DEFAULT_VOCABULARY,
 ): string[] {
-  const sentences = text
+  const sentences = normalizeSeasoningPhrases(text)
     .replace(/\s+/g, ' ')
     .trim()
     .split(/[.!?](?:\s+|$)|;\s*/)
@@ -391,10 +399,29 @@ export function splitPreparationTask(
     clauses = splitActionText(description, vocabulary);
   }
   if (clauses.length < 2) return single;
+  const derived = derivedSubtasks(
+    clauses,
+    duration,
+    recipe,
+    task.ingredientIds ?? [],
+    task.equipmentIds ?? [],
+  );
+  return derived.length > 1 ? derived : single;
+}
+
+function derivedSubtasks(
+  clauses: string[],
+  duration: number | undefined,
+  recipe: Recipe,
+  fallbackIngredientIds: string[],
+  fallbackEquipmentIds: string[],
+): PreparationSubtask[] {
+  if (!duration || duration < 4 || duration > 90) return [];
+  if (clauses.length < 2) return [];
   const limited = clauses.slice(0, 8);
   const count = limited.length;
   const base = Math.floor(duration / count);
-  if (base < 1) return single;
+  if (base < 1) return [];
 
   return limited.map((clause, index) => {
     const minutes = index === count - 1 ? duration - base * (count - 1) : base;
@@ -403,11 +430,38 @@ export function splitPreparationTask(
       title: clause,
       instruction: clause,
       durationMinutes: minutes,
-      ingredientIds:
-        matchedIngredients.length > 0 ? matchedIngredients : [...(task.ingredientIds ?? [])],
-      equipmentIds: [...(task.equipmentIds ?? [])],
+      ingredientIds: matchedIngredients.length > 0 ? matchedIngredients : [...fallbackIngredientIds],
+      equipmentIds: [...fallbackEquipmentIds],
     };
   });
+}
+
+export function splitStepTask(
+  step: Recipe['steps'][number],
+  recipe: Recipe,
+  processings: ProcessingItem[] = [],
+): PreparationSubtask[] {
+  const fallbackIngredientIds = (step.ingredients ?? []).map((ingredient) => ingredient.id);
+  const fallbackEquipmentIds = step.equipmentIds ?? [];
+  const single: PreparationSubtask[] = [
+    {
+      title: step.title,
+      instruction: step.instruction,
+      durationMinutes: step.durationMinutes,
+      ingredientIds: [...fallbackIngredientIds],
+      equipmentIds: [...fallbackEquipmentIds],
+    },
+  ];
+  if (step.backgroundTimer) return single;
+  const clauses = splitActionText(step.instruction, buildActionVocabulary(processings));
+  const derived = derivedSubtasks(
+    clauses,
+    step.durationMinutes,
+    recipe,
+    fallbackIngredientIds,
+    fallbackEquipmentIds,
+  );
+  return derived.length > 1 ? derived : single;
 }
 
 export type TaskTimingLike = {
@@ -678,6 +732,23 @@ function buildTasks(
     for (const ingredient of step.ingredients ?? []) {
       if (ingredient.form) ingredientForms[ingredient.id] = ingredient.form;
     }
+    const stepSubtasks = splitStepTask(resolved, recipe, processings);
+    const groupSubsteps =
+      stepSubtasks.length > 1
+        ? stepSubtasks.map((subtask, index) => ({
+            id: subtask.id || `${index + 1}`,
+            title: subtask.title,
+            instruction: subtask.instruction,
+            durationMinutes: subtask.durationMinutes,
+            processings: subtask.processings ? [...subtask.processings] : undefined,
+            ingredientIds: [...subtask.ingredientIds],
+            equipmentIds: [...subtask.equipmentIds],
+            tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
+          }))
+        : undefined;
+    const processingIds = groupSubsteps
+      ? uniqueStrings(groupSubsteps.flatMap((subtask) => subtask.processings ?? []))
+      : [];
     tasks.push({
       id: `step:${step.id}`,
       kind: 'step',
@@ -686,11 +757,16 @@ function buildTasks(
       title: resolved.title,
       instruction: resolved.instruction,
       phaseId: step.phaseId,
+      substeps: groupSubsteps,
       durationMinutes: resolved.durationMinutes,
       startOffsetMinutes: startOffset,
       earliestStartMinutes: startOffset,
-      ingredientIds: (step.ingredients ?? []).map((ingredient) => ingredient.id),
+      ingredientIds: uniqueStrings([
+        ...(step.ingredients ?? []).map((ingredient) => ingredient.id),
+        ...(groupSubsteps ? groupSubsteps.flatMap((subtask) => subtask.ingredientIds) : []),
+      ]),
       ingredientForms: Object.keys(ingredientForms).length > 0 ? ingredientForms : undefined,
+      processingIds: processingIds.length > 0 ? processingIds : undefined,
       equipmentIds: resolved.equipmentIds ?? [],
       equipmentState: resolved.equipmentState,
       backgroundTimer: step.backgroundTimer,

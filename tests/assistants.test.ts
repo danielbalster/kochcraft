@@ -140,6 +140,47 @@ test('disambiguates preparation and step tasks that share a title', () => {
   assert.equal(titleOf('prep:zutaten-vorbereiten')?.includes('Rezeptschritt'), false);
 });
 
+test('groups cooking steps with derived substeps and combines seasoning as Würzen', () => {
+  const recipe = sampleRecipe();
+  recipe.steps = [
+    {
+      id: 'zutaten',
+      phaseId: 'vorbereiten',
+      title: 'Zutaten vorbereiten',
+      instruction:
+        'Schnitzel zwischen Folie dünn klopfen, salzen und pfeffern. Mehl, verquirlte Eier und Semmelbrösel in drei Teller geben.',
+      durationMinutes: 12,
+      equipmentIds: ['messer'],
+      ingredients: [{ id: 'zwiebel' }],
+    },
+  ];
+  const plan = buildAssistantPlan({ recipe, scenario: sampleScenario(1) });
+  const step = plan.tasks.find((task) => task.id === 'step:zutaten');
+  assert.ok(step?.substeps && step.substeps.length >= 2);
+  assert.ok(step.substeps.some((substep) => substep.title === 'Schnitzel würzen'));
+  assert.equal(step.substeps.some((substep) => /salzen|pfeffern/i.test(substep.title)), false);
+  assert.equal(step.durationMinutes, 12);
+  assert.equal(
+    step.substeps.reduce((sum, substep) => sum + (substep.durationMinutes ?? 0), 0),
+    12,
+  );
+  assert.equal(plan.tasks.some((task) => task.id.startsWith('step:zutaten:')), false);
+
+  const seasoned = splitPreparationTask(
+    {
+      id: 'season',
+      title: 'Fleisch vorbereiten',
+      description: 'Fleisch salzen und pfeffern. Mit Salz und Pfeffer abschmecken.',
+      durationMinutes: 8,
+    },
+    recipe,
+  );
+  assert.deepEqual(
+    seasoned.map((subtask) => subtask.title),
+    ['Fleisch würzen', 'Würzen'],
+  );
+});
+
 test('assistant roles always fill the requested count when tasks exist', () => {
   const recipe = sampleRecipe();
   const plan = buildAssistantPlan({ recipe, scenario: sampleScenario(4) });
@@ -556,6 +597,20 @@ test('task assignments reschedule lanes, derive delivery waits and expose busy a
     instruction: 'Teig abgedeckt gehen lassen.',
     durationMinutes: 60,
   };
+  const breadingTask: AssistantTask = {
+    ...busyTask,
+    id: 'breading',
+    title: 'Eiern',
+    instruction: 'Schnitzel durch die verquirlten Eier ziehen.',
+    durationMinutes: 1,
+  };
+  const restingTask: AssistantTask = {
+    ...busyTask,
+    id: 'resting',
+    title: 'Zucchini salzen',
+    instruction: 'Auf Küchenpapier 10 Minuten ziehen lassen.',
+    durationMinutes: 10,
+  };
   assert.equal(taskActivity(busyTask), 'busy');
   assert.equal(taskActivity(processTask), 'waiting');
   assert.equal(taskSpanMinutes(processTask), 20);
@@ -564,6 +619,8 @@ test('task assignments reschedule lanes, derive delivery waits and expose busy a
   assert.equal(taskActivity(passiveTask), 'waiting');
   assert.equal(taskActiveMinutes(passiveTask), 0);
   assert.equal(taskWaitMinutes(passiveTask), 60);
+  assert.equal(taskActivity(breadingTask), 'busy');
+  assert.equal(taskActivity(restingTask), 'waiting');
 });
 
 test('preparation and step dependencies constrain scheduling across lanes', () => {

@@ -323,7 +323,7 @@
         {
           "id": "flach-klopfen",
           "title": "Flach klopfen",
-          "description": "Blumenkohlröschen zwischen Frischhaltefolie flach drücken. Sellerie- und Auberginescheiben mit dem Schnitzelklopfer vorsichtig dünn klopfen. Mit Pfeffer würzen.",
+          "description": "Blumenkohlröschen zwischen Frischhaltefolie flach drücken. Sellerie- und Auberginescheiben mit dem Schnitzelklopfer vorsichtig dünn klopfen. Würzen.",
           "durationMinutes": 5,
           "processings": [
             "klopfen"
@@ -332,6 +332,7 @@
             "blumenkohl",
             "sellerie",
             "aubergine",
+            "salz",
             "pfeffer"
           ],
           "equipmentIds": [

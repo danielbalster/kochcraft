@@ -238,7 +238,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                   return (
                     <div
                       key={task.key}
-                      className={`plan-lane-task plan-lane-task-${activity}${hasSubsteps ? ' plan-lane-task-group' : ''}${hasSubsteps && collapsed ? ' plan-lane-task-collapsed' : ''}${draggingTask === task.key ? ' plan-lane-task-dragging' : ''}`}
+                      className={`plan-lane-task${hasSubsteps ? ' plan-lane-task-group' : ` plan-lane-task-${activity}`}${hasSubsteps && collapsed ? ' plan-lane-task-collapsed' : ''}${draggingTask === task.key ? ' plan-lane-task-dragging' : ''}`}
                       style={spanStyle(start, end, hasSubsteps ? 6 : 3)}
                       draggable
                       onDragStart={(event) => handleDragStart(event, task)}
@@ -248,15 +248,19 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                       }}
                       title={taskTooltip(plan, task)}
                     >
-                      <span
-                        className="plan-lane-task-active"
-                        style={{ width: `${activePercent}%` }}
-                      />
-                      {wait > 0 ? (
-                        <span
-                          className="plan-lane-task-wait"
-                          style={{ left: `${activePercent}%`, width: `${waitPercent}%` }}
-                        />
+                      {!hasSubsteps ? (
+                        <>
+                          <span
+                            className="plan-lane-task-active"
+                            style={{ width: `${activePercent}%` }}
+                          />
+                          {wait > 0 ? (
+                            <span
+                              className="plan-lane-task-wait"
+                              style={{ left: `${activePercent}%`, width: `${waitPercent}%` }}
+                            />
+                          ) : null}
+                        </>
                       ) : null}
                       {hasSubsteps && task.substeps ? (
                         <PlanGroupContent

@@ -285,13 +285,14 @@
         {
           "id": "flach-klopfen",
           "title": "Flach klopfen",
-          "description": "Selleriescheiben zwischen Frischhaltefolie mit dem Schnitzelklopfer vorsichtig dünn klopfen. Mit Pfeffer würzen.",
+          "description": "Selleriescheiben zwischen Frischhaltefolie mit dem Schnitzelklopfer vorsichtig dünn klopfen. Würzen.",
           "durationMinutes": 5,
           "processings": [
             "klopfen"
           ],
           "ingredientIds": [
             "sellerie",
+            "salz",
             "pfeffer"
           ],
           "equipmentIds": [

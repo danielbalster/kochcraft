@@ -5940,6 +5940,8 @@ ol {
   justify-content: center;
   gap: 2px;
   padding: 2px 3px;
+  border-color: color-mix(in srgb, var(--primary) 42%, var(--border));
+  background: var(--surface-2);
 }
 
 .plan-lane-task-head {
@@ -5993,7 +5995,7 @@ ol {
   z-index: 1;
   display: flex;
   align-items: stretch;
-  gap: 1px;
+  gap: 2px;
   flex: 1 1 auto;
   min-width: 0;
   min-height: 0;
@@ -6006,8 +6008,26 @@ ol {
   overflow: hidden;
   padding: 0 3px;
   border: 1px solid color-mix(in srgb, var(--primary) 28%, var(--border));
-  border-radius: 4px;
+  border-radius: 5px;
   background: color-mix(in srgb, var(--primary) 14%, var(--surface));
+}
+
+.plan-lane-substep-busy {
+  border-color: transparent;
+  background: linear-gradient(90deg, var(--primary), color-mix(in srgb, var(--primary) 70%, var(--accent)));
+}
+
+.plan-lane-substep-busy .plan-lane-substep-label {
+  color: var(--primary-contrast);
+}
+
+.plan-lane-substep-waiting {
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 45%, var(--surface)) 0 4px,
+    color-mix(in srgb, var(--accent) 22%, var(--surface)) 4px 8px
+  );
 }
 
 .plan-lane-substep-label {

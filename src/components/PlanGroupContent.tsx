@@ -1,3 +1,4 @@
+import { taskActivity } from '../lib/assistants';
 import { formatMinutes } from '../lib/recipes';
 import type { TaskSubstep } from '../lib/types';
 
@@ -51,10 +52,11 @@ export function PlanGroupContent({
             ]
               .filter(Boolean)
               .join(' · ');
+            const activity = taskActivity(substep);
             return (
               <span
                 key={`${substep.id}-${index}`}
-                className="plan-lane-substep"
+                className={`plan-lane-substep plan-lane-substep-${activity}`}
                 style={{ flexGrow: duration, flexBasis: 0 }}
                 title={detail}
               >

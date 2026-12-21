@@ -31,7 +31,7 @@ Assistant planning data:
 - `layoutPhaseLanes()` sorts phases, assigns each phase to the first free lane, tracks lane ends and computes the total span.
 - `FlowGraph` positions phase bars by percentage of total span, adds a patterned overlay for concurrent phases, draws axis ticks and renders a legend.
 - `flowAxisTicks()` provides shared axis ticks for both phase graph and lane timeline.
-- `splitPreparationTask()` uses explicit Unterschritte when present and otherwise splits title or description clauses into action clauses using the built-in cooking vocabulary plus `Processings` actions.
+- `splitPreparationTask()` uses explicit Unterschritte when present and otherwise splits title or description clauses into action clauses using the built-in cooking vocabulary plus `Processings` actions. `splitStepTask()` derives the same Unterschritte from cooking step instructions when a step contains multiple action clauses and has no background timer. The splitter merges combined salt and pepper seasoning into `Würzen`, and passive wait detection requires `ziehen lassen` so active breading (`durch das Ei ziehen`) stays work.
 - Dependency edges combine ingredient producers, preparation `beforeStepId`, preparation `dependsOnPreparationIds`, step `dependsOnPreparationIds` and step `dependsOnStepIds`; group tasks use their `prep:<id>` ids for preparation dependencies.
 - `buildTasks()` creates one group task (`prep:<id>`) with `substeps` whenever a preparation task has more than one derived clause or explicit Unterschritte. Group duration, ingredients, equipment, processings and starts use the work step as a whole; no separate child tasks are created, so substeps cannot be assigned individually.
 - `scheduleAssistantTasks()` orders tasks by dependencies, earliest recipe offsets, lane availability and active time; passive waits do not block the lane; preparation tasks with a `beforeStepId` are placed backwards from the target step start and block that step until finished.
@@ -59,7 +59,7 @@ Assistant planning data:
 
 - One row per role (`Chef` first, then assistant roles) with a lane label and a horizontal time track.
 - Task bars are positioned by start offset and total span, with an active busy fill and a patterned waiting fill for process waits.
-- Group task bars render the work step title with an expand/collapse toggle and nested substep segments proportional to their durations. Substeps are not draggable or assignable; dragging the group moves the whole work step.
+- Group task bars render a neutral frame with the work step title, an expand/collapse toggle and nested substep segments proportional to their durations; each substep segment uses the busy or waiting fill from `taskActivity()`. Substeps are not draggable or assignable; dragging the group moves the whole work step.
 - Handoff waits render as patterned background segments between or before tasks; delivery deadlines render as markers on the delivering lane.
 - Task bars and groups are draggable between lanes; dropping calls the assignment callback. The assignment list below offers a role selector per task or group for touch and keyboard use and lists Unterschritte as non-interactive instructions.
 - Each task row shows start, end, activity state, delivery deadlines and incoming handoff waits in German.

@@ -103,3 +103,11 @@ Status: Accepted
 Decision: When a preparation task and a cooking step normalize to the same title, the derived plan appends `(Vorbereitung)` for preparation tasks and `(Rezeptschritt)` for cooking steps.
 
 Consequences: Recipes with a generic preparation task and a same-named first step stay readable in shared Gantt timelines, assignment lists, role views and menu plans; task ids, assignment keys and handoff keys stay unchanged.
+
+## D-014: Cooking step groups, group frames and combined seasoning
+
+Status: Accepted
+
+Decision: Multi-action cooking steps with sufficient duration become grouped work steps with derived Unterschritte alongside preparation work steps. Gantt timelines render groups as neutral frames and style each nested substep according to its own busy or waiting activity. Derived Unterschritte normalize combined salt and pepper seasoning to `Würzen`, and `ziehen` counts as passive waiting only in the `ziehen lassen` form.
+
+Consequences: Cooking steps such as `Zutaten vorbereiten (Rezeptschritt)` show nested action instructions in one group, breading (`durch das Ei ziehen`) stays busy, and salt plus pepper appears as a single `Würzen` action instead of separate substeps.

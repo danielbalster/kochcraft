@@ -87,3 +87,11 @@ Status: Accepted
 Decision: Preparation tasks with explicit or derived Unterschritte become one grouped work step in plans and Gantt timelines. Unterschritte carry special instructions for the entire work step, stay attached to the group, are not separately assignable or draggable, and can be collapsed and expanded in the timeline. Only the group is moved, assigned or handed off.
 
 Consequences: A work step is delegated to one person as a whole while detailed instructions remain visible inside the group. Existing parallel assignment of individual subtasks is superseded; assignments and handoffs use the group task id, while explicit and derived Unterschritte remain available as instructions and durations.
+
+## D-012: Cooking step groups, group frames and combined seasoning
+
+Status: Accepted
+
+Decision: Multi-action cooking steps with sufficient duration become grouped work steps with derived Unterschritte just like preparation tasks. Group bars render as neutral frames, while every nested Unterschritt shows its own busy or waiting style. The action splitter merges combined salt and pepper seasoning into a single `Würzen` action and treats `ziehen` as passive only in the `ziehen lassen` form.
+
+Consequences: Cooking steps such as `Zutaten vorbereiten (Rezeptschritt)` appear as collapsible groups with work and wait substeps, while breading text (`durch das Ei ziehen`) no longer marks a task as waiting. Seasoning appears as one combined action instead of separate salting and peppering substeps.
