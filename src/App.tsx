@@ -9,6 +9,7 @@ import { EquipmentInfoPage, IngredientInfoPage } from './pages/CatalogInfoPage';
 import { CookingPage } from './pages/CookingPage';
 import { EditorPage } from './pages/EditorPage';
 import { EquipmentPage } from './pages/EquipmentPage';
+import { HistoryPage } from './pages/HistoryPage';
 import { HomePage } from './pages/HomePage';
 import { ImprintPage } from './pages/ImprintPage';
 import { IngredientCheckinPage } from './pages/IngredientCheckinPage';
@@ -49,6 +50,7 @@ export default function App() {
             <Route path="/rezept/:id/vorbereitung" element={<PreparationPage />} />
             <Route path="/rezept/:id/assistenz" element={<AssistantsPage />} />
             <Route path="/rezept/:id/kochen" element={<CookingPage />} />
+            <Route path="/verlauf" element={<HistoryPage />} />
             <Route path="/zutat/:id" element={<IngredientInfoPage />} />
             <Route path="/geraet/:id" element={<EquipmentInfoPage />} />
             <Route path="/assistenz" element={<AssistantJoinPage />} />

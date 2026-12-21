@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { REPOSITORY_URL } from '../lib/legal';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
-import { ChefIcon, EditIcon, MoonIcon, QrCodeIcon, ScanIcon, SettingsIcon, SunIcon, WarningIcon } from './Icons';
+import { ChefIcon, EditIcon, HistoryIcon, MoonIcon, QrCodeIcon, ScanIcon, SettingsIcon, SunIcon, WarningIcon } from './Icons';
 import { SettingsDialog } from './SettingsDialog';
 
 export function AppShell({ children }: { children: ReactNode }) {
@@ -37,6 +37,14 @@ export function AppShell({ children }: { children: ReactNode }) {
             </button>
           </div>
           <div className="header-actions">
+            <Link
+              to="/verlauf"
+              className="icon-button"
+              aria-label="Kochverlauf öffnen"
+              title="Kochverlauf"
+            >
+              <HistoryIcon />
+            </Link>
             <Link
               to="/menue"
               className="icon-button"

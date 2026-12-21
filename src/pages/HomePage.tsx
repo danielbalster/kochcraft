@@ -1,6 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRightIcon, ClockIcon, HeartIcon, QrCodeIcon, SearchIcon, UsersIcon } from '../components/Icons';
+import {
+  ChevronRightIcon,
+  ClockIcon,
+  HeartIcon,
+  HistoryIcon,
+  QrCodeIcon,
+  SearchIcon,
+  UsersIcon,
+} from '../components/Icons';
 import { CatalogInfoCard } from '../components/CatalogInfoCard';
 import { RecipeCard } from '../components/RecipeCard';
 import { searchCatalogInfo } from '../lib/catalogInfo';
@@ -366,6 +374,20 @@ export function HomePage() {
         </div>
         <Link to="/menue" className="button button-primary">
           Menüs öffnen
+        </Link>
+      </section>
+
+      <section className="card home-menu-callout home-history-callout" aria-labelledby="home-history-heading">
+        <div>
+          <span className="eyebrow">Kochverlauf</span>
+          <h2 id="home-history-heading">Gekochte Rezepte &amp; Menüs</h2>
+          <p>
+            Sieh nach, was du zuletzt gekocht hast, und halte deine Bewertung mit bis zu fünf Sternen fest.
+          </p>
+        </div>
+        <Link to="/verlauf" className="button button-soft">
+          <HistoryIcon width={18} height={18} />
+          Verlauf öffnen
         </Link>
       </section>
 

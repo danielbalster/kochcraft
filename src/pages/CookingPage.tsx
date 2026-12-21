@@ -4,8 +4,15 @@ import { BackLink } from '../components/AppShell';
 import { CompilerNotice } from '../components/CompilerNotice';
 import { EquipmentTag, RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { StepTestChecklist } from '../components/StepTestChecklist';
+import { StarRating } from '../components/StarRating';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from '../components/Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
+import {
+  createRecipeHistoryEntry,
+  historyItemRating,
+  newCookingHistoryId,
+  useCookingHistory,
+} from '../lib/cookingHistory';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
 import {
   assetUrl,
@@ -36,7 +43,12 @@ function createInitialCooking(steps: ResolvedStep[]): CookingProgress {
   };
 }
 
-function advanceCooking(cooking: CookingProgress, steps: ResolvedStep[], nextIndex: number): CookingProgress {
+function advanceCooking(
+  cooking: CookingProgress,
+  steps: ResolvedStep[],
+  nextIndex: number,
+  historyEntryId?: string,
+): CookingProgress {
   if (nextIndex >= steps.length) {
     return {
       ...cooking,
@@ -45,6 +57,7 @@ function advanceCooking(cooking: CookingProgress, steps: ResolvedStep[], nextInd
       stepTimerAlerted: false,
       checkedTestIds: [],
       finished: true,
+      historyEntryId: historyEntryId ?? cooking.historyEntryId,
     };
   }
   const next = steps[nextIndex];
@@ -64,11 +77,14 @@ export function CookingPage() {
   const catalog = useEquipment();
   const refs = useCatalogRefs();
   const { recipe, state, loaded, update, ready, missingSlots } = useFlowRecipe(id);
+  const { entries: historyEntries, recordEntry: recordHistory, setRating: setHistoryRating } =
+    useCookingHistory();
   const [now, setNow] = useState(() => Date.now());
   const [notificationPermission, setNotificationPermission] = useState<NotificationPermission | 'unsupported'>(
     () => (notificationsSupported() ? Notification.permission : 'unsupported'),
   );
   const alertedRef = useRef<Set<string>>(new Set());
+  const legacyHistoryRef = useRef<string | null>(null);
 
   const selectedEquipment = useMemo(
     () => (recipe ? getSelectedEquipment(recipe, state.equipment, catalog ?? []) : []),
@@ -113,6 +129,25 @@ export function CookingPage() {
       return { ...current, cooking: createInitialCooking(resolvedSteps) };
     });
   }, [loaded, ready, recipe, cooking, resolvedSteps, update]);
+
+  useEffect(() => {
+    if (!loaded || !recipe || !cooking?.finished || cooking.historyEntryId) return;
+    if (legacyHistoryRef.current === recipe.id) return;
+    legacyHistoryRef.current = recipe.id;
+    const entryId = newCookingHistoryId();
+    recordHistory(
+      createRecipeHistoryEntry({
+        id: entryId,
+        recipeId: recipe.id,
+        title: recipe.title,
+        completedAt: Date.now(),
+      }),
+    );
+    update((current) => {
+      if (!current.cooking?.finished || current.cooking.historyEntryId) return current;
+      return { ...current, cooking: { ...current.cooking, historyEntryId: entryId } };
+    });
+  }, [loaded, recipe, cooking, recordHistory, update]);
 
   useEffect(() => {
     if (!cooking || cooking.finished || !currentStep) return;
@@ -184,8 +219,20 @@ export function CookingPage() {
 
   const confirmCurrentStep = () => {
     primeAudio();
-    if (!cooking || !currentStep || !testsDone) return;
+    if (!cooking || !currentStep || !testsDone || !recipe) return;
     const bgDefinition = currentStep.backgroundTimer;
+    const willFinish = cooking.stepIndex + 1 >= resolvedSteps.length;
+    const historyEntryId = willFinish ? newCookingHistoryId() : undefined;
+    if (historyEntryId) {
+      recordHistory(
+        createRecipeHistoryEntry({
+          id: historyEntryId,
+          recipeId: recipe.id,
+          title: recipe.title,
+          completedAt: Date.now(),
+        }),
+      );
+    }
     update((current) => {
       if (!current.cooking || current.cooking.finished) return current;
       let timers = current.cooking.backgroundTimers;
@@ -205,6 +252,7 @@ export function CookingPage() {
           { ...current.cooking, backgroundTimers: timers },
           resolvedSteps,
           current.cooking.stepIndex + 1,
+          historyEntryId,
         ),
       };
     });
@@ -339,6 +387,8 @@ export function CookingPage() {
   };
 
   if (cooking.finished) {
+    const historyEntry = historyEntries.find((entry) => entry.id === cooking.historyEntryId);
+    const rating = historyItemRating(historyEntry, recipe.id);
     return (
       <div className="page page-cooking">
         <div className="cooking-topbar">
@@ -361,6 +411,22 @@ export function CookingPage() {
               alt={recipe.title}
             />
           ) : null}
+          <div className="finish-rating">
+            <span className="eyebrow">Bewertung</span>
+            <h2>Wie hat es geschmeckt?</h2>
+            <StarRating
+              value={rating}
+              label={`${recipe.title} bewerten`}
+              onChange={(value) => {
+                if (cooking.historyEntryId) setHistoryRating(cooking.historyEntryId, recipe.id, value);
+              }}
+            />
+            <p className="fine-print">
+              {rating > 0
+                ? `${rating} von 5 Sternen gespeichert.`
+                : 'Tippe auf einen Stern, um das Rezept zu bewerten. Nochmal tippen entfernt die Bewertung.'}
+            </p>
+          </div>
           <div className="button-row">
             <Link to={`/rezept/${recipe.id}`} className="button button-primary">
               Zurück zum Rezept

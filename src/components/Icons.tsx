@@ -196,6 +196,23 @@ export function WarningIcon(props: IconProps) {
   );
 }
 
+export function StarIcon({ filled, ...props }: IconProps & { filled?: boolean }) {
+  return (
+    <svg {...base} fill={filled ? 'currentColor' : 'none'} {...props}>
+      <path d="M12 3.4l2.65 5.37 5.93.86-4.29 4.18 1.01 5.9L12 16.93l-5.3 2.78 1.01-5.9L3.42 9.63l5.93-.86z" />
+    </svg>
+  );
+}
+
+export function HistoryIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M4.2 12a7.8 7.8 0 1 0 2.3-5.5" />
+      <path d="M4 4v4h4M12 8v4.2l2.7 1.6" />
+    </svg>
+  );
+}
+
 export function HeartIcon({ filled, ...props }: IconProps & { filled?: boolean }) {
   return (
     <svg {...base} fill={filled ? 'currentColor' : 'none'} {...props}>

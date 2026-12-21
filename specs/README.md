@@ -53,6 +53,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | [allergens](allergens/spec.md) | implemented | pending user approval | Editable allergen database with fourteen defaults, tagged catalog and recipe ingredients, subtle combined recipe allergen list and optional per-allergen display settings |
 | [user-content](user-content/spec.md) | implemented | pending user approval | User content layer for new, overridden and deleted recipes and catalog entries blended with project master data, reference-protected deletion, update reconciliation with conflict branching, hard schema conflict warning, modifications overview and JSON export/import |
 | [favorites](favorites/spec.md) | implemented | pending user approval | Locally stored recipe favorites with one-click heart toggles on recipe cards and detail pages and a `Favoriten` chip with count on the home page combinable with search and dietary filters |
+| [cooking-history](cooking-history/spec.md) | implemented | pending user approval | Local history of completed recipes and menus, 0–5 star ratings on completion screens and editable history view with links |
 
 ## Current Snapshot
 
@@ -83,4 +84,5 @@ A feature is final only after explicit user approval. Completed implementation i
 - Catalog relations are implemented: related recipes with curated links and deterministic fallback, ingredient and equipment similar/replacement relations, equipment processing references with seed processings, editor authoring, validation and populated seed content.
 - User content is implemented: an IndexedDB user content layer for new, overridden and deleted recipes and catalog entries blends with project master data across all screens, blocks deletion while references exist, keeps and branches user modifications on project updates, warns on hard schema conflicts with an export option, and offers a `Meine Änderungen` overview with JSON export/import and a `window.kochcraft.userContent` machine interface.
 - Favorites are implemented: recipe cards and the recipe detail page carry a heart toggle that persists recipe favorites locally in IndexedDB, and the home page offers a `Favoriten` chip with count that filters the grid and combines with search and dietary filters.
+- Cooking history is implemented: completed recipes and menus are stored locally in IndexedDB, the completion screens offer 0–5 star ratings per recipe, and `/verlauf` lists entries newest first with links and editable ratings.
 - See `HANDOVER.md` for current focus and next steps.

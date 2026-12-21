@@ -423,6 +423,7 @@ export interface CookingProgress {
   backgroundTimers: RunningTimer[];
   finished: boolean;
   checkedTestIds?: string[];
+  historyEntryId?: string;
 }
 
 export interface RecipeState {
@@ -735,10 +736,31 @@ export interface MenuRoleSession {
   completedTaskKeys: string[];
   deliveredHandoffIds: string[];
   servedEntryIds?: string[];
+  historyEntryId?: string;
   stepTimer?: {
     taskKey: string;
     endsAt: number;
     alerted: boolean;
   };
   backgroundTimers: RunningTimer[];
+}
+
+export type CookingHistoryKind = 'recipe' | 'menu';
+
+export interface CookingHistoryItem {
+  id: string;
+  recipeId: string;
+  title: string;
+  courseTitle?: string;
+  rating: number;
+}
+
+export interface CookingHistoryEntry {
+  id: string;
+  kind: CookingHistoryKind;
+  title: string;
+  completedAt: number;
+  recipeId?: string;
+  menuId?: string;
+  items: CookingHistoryItem[];
 }

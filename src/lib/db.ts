@@ -1,5 +1,12 @@
 import { openDB, type DBSchema, type IDBPDatabase } from 'idb';
-import type { AssistantSession, Menu, MenuPhotoRecord, MenuRoleSession, RecipeState } from './types';
+import type {
+  AssistantSession,
+  CookingHistoryEntry,
+  Menu,
+  MenuPhotoRecord,
+  MenuRoleSession,
+  RecipeState,
+} from './types';
 
 interface KochcraftDB extends DBSchema {
   settings: {
@@ -38,10 +45,14 @@ interface KochcraftDB extends DBSchema {
     key: string;
     value: unknown;
   };
+  cookingHistory: {
+    key: string;
+    value: CookingHistoryEntry;
+  };
 }
 
 const DB_NAME = 'kochcraft';
-const DB_VERSION = 6;
+const DB_VERSION = 7;
 
 let dbPromise: Promise<IDBPDatabase<KochcraftDB>> | null = null;
 
@@ -55,6 +66,7 @@ const memory: {
   menuRoleSessions: Map<string, MenuRoleSession>;
   menuPhotos: Map<string, MenuPhotoRecord>;
   userContent: Map<string, unknown>;
+  cookingHistory: Map<string, CookingHistoryEntry>;
 } = {
   settings: new Map(),
   recipeState: new Map(),
@@ -65,6 +77,7 @@ const memory: {
   menuRoleSessions: new Map(),
   menuPhotos: new Map(),
   userContent: new Map(),
+  cookingHistory: new Map(),
 };
 
 function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
@@ -97,6 +110,9 @@ function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
         }
         if (!database.objectStoreNames.contains('userContent')) {
           database.createObjectStore('userContent');
+        }
+        if (!database.objectStoreNames.contains('cookingHistory')) {
+          database.createObjectStore('cookingHistory');
         }
       },
     });
@@ -434,4 +450,53 @@ export async function deleteMenuPhotosForMenu(menuId: string): Promise<void> {
     }
   }
   for (const id of ids) memory.menuPhotos.delete(id);
+}
+
+
+function cloneHistoryEntry(entry: CookingHistoryEntry): CookingHistoryEntry {
+  return { ...entry, items: entry.items.map((item) => ({ ...item })) };
+}
+
+function sortHistoryEntries(entries: CookingHistoryEntry[]): CookingHistoryEntry[] {
+  return [...entries].sort((a, b) => b.completedAt - a.completedAt || a.id.localeCompare(b.id));
+}
+
+export async function listCookingHistory(): Promise<CookingHistoryEntry[]> {
+  if (!hasIdb()) {
+    return sortHistoryEntries(Array.from(memory.cookingHistory.values()).map(cloneHistoryEntry));
+  }
+  try {
+    const database = await openDatabase();
+    const values = await database.getAll('cookingHistory');
+    return sortHistoryEntries(values.map(cloneHistoryEntry));
+  } catch {
+    return sortHistoryEntries(Array.from(memory.cookingHistory.values()).map(cloneHistoryEntry));
+  }
+}
+
+export async function getCookingHistoryEntry(id: string): Promise<CookingHistoryEntry | undefined> {
+  if (!hasIdb()) {
+    const entry = memory.cookingHistory.get(id);
+    return entry ? cloneHistoryEntry(entry) : undefined;
+  }
+  try {
+    const database = await openDatabase();
+    const entry = await database.get('cookingHistory', id);
+    return entry ? cloneHistoryEntry(entry) : undefined;
+  } catch {
+    const entry = memory.cookingHistory.get(id);
+    return entry ? cloneHistoryEntry(entry) : undefined;
+  }
+}
+
+export async function putCookingHistoryEntry(entry: CookingHistoryEntry): Promise<void> {
+  const stored = cloneHistoryEntry(entry);
+  memory.cookingHistory.set(stored.id, stored);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('cookingHistory', stored, stored.id);
+  } catch {
+    memory.cookingHistory.set(stored.id, stored);
+  }
 }

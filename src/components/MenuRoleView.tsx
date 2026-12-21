@@ -3,9 +3,16 @@ import { BackLink } from './AppShell';
 import { EquipmentTag, RefIcon, useCatalogRefs } from './CatalogRef';
 import { MenuPhotoImage } from './MenuPhotoImage';
 import { StepTestChecklist } from './StepTestChecklist';
+import { StarRating } from './StarRating';
 import { TaskSubstepList } from './TaskSubstepList';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from './Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
+import {
+  createMenuHistoryEntry,
+  historyItemRating,
+  newCookingHistoryId,
+  useCookingHistory,
+} from '../lib/cookingHistory';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
 import {
   menuCustomizationLabel,
@@ -190,6 +197,7 @@ export function MenuRoleView({
   const [localMenuLoaded, setLocalMenuLoaded] = useState(false);
   const [enlargedPhoto, setEnlargedPhoto] = useState<{ photo: MenuPhotoRef; title: string } | null>(null);
   const alertedRef = useRef<Set<string>>(new Set());
+  const historyRecordedRef = useRef<string | null>(null);
 
   const createDefault = (): MenuRoleSession => ({
     key: sessionKey,
@@ -201,6 +209,11 @@ export function MenuRoleView({
     backgroundTimers: [],
   });
   const { session, loaded, update, reset } = useMenuRoleSession(sessionKey, createDefault);
+  const {
+    entries: historyEntries,
+    recordEntry: recordHistory,
+    setRating: setHistoryRating,
+  } = useCookingHistory();
 
   const started = Boolean(session?.startedAt);
   const completedTaskKeys = session?.completedTaskKeys ?? [];
@@ -209,6 +222,12 @@ export function MenuRoleView({
   const backgroundTimers = session?.backgroundTimers ?? [];
   const currentTask = roleTaskList.find((task) => !completedTaskKeys.includes(task.key));
   const allDone = roleTaskList.length > 0 && completedTaskKeys.length >= roleTaskList.length && !currentTask;
+  const allServed =
+    plan.entries.length > 0 && plan.entries.every((entry) => servedEntryIds.includes(entry.id));
+  const menuComplete = started && allDone && allServed;
+  const historyEntry = session?.historyEntryId
+    ? historyEntries.find((entry) => entry.id === session.historyEntryId)
+    : undefined;
 
   useEffect(() => {
     let active = true;
@@ -242,6 +261,37 @@ export function MenuRoleView({
   const localLabel = (minutes: number) => `+${formatMinutes(Math.max(0, Math.round(localOffset(minutes))))}`;
   const timeLabel = (minutes: number) =>
     plan.serveAt ? menuTimeLabel(minutes, plan.serveAt) : localLabel(minutes);
+
+  useEffect(() => {
+    historyRecordedRef.current = null;
+  }, [sessionKey]);
+
+  useEffect(() => {
+    if (!loaded || !session) return;
+    if (session.historyEntryId) {
+      historyRecordedRef.current = session.historyEntryId;
+      return;
+    }
+    if (!session.startedAt || !menuComplete) return;
+    if (historyRecordedRef.current) return;
+    const entryId = newCookingHistoryId();
+    historyRecordedRef.current = entryId;
+    recordHistory(
+      createMenuHistoryEntry({
+        id: entryId,
+        menuId: plan.menuId,
+        title: plan.menuName,
+        completedAt: Date.now(),
+        recipes: plan.entries.map((entry) => ({
+          id: entry.id,
+          recipeId: entry.recipeId,
+          title: entry.recipe.title,
+          courseTitle: entry.courseTitle,
+        })),
+      }),
+    );
+    update((current) => (current.historyEntryId ? current : { ...current, historyEntryId: entryId }));
+  }, [loaded, session, menuComplete, plan, recordHistory, update]);
 
   useWakeLock(Boolean(loaded && started && (currentTask || backgroundTimers.length > 0)));
 
@@ -343,6 +393,7 @@ export function MenuRoleView({
     primeAudio();
     reset();
     alertedRef.current.clear();
+    historyRecordedRef.current = null;
   };
 
   const enableNotifications = async () => {
@@ -576,7 +627,38 @@ export function MenuRoleView({
         </section>
       ) : null}
 
-      {allDone ? (
+      {menuComplete ? (
+        <section className="assistant-complete menu-complete" aria-live="polite">
+          <div className="assistant-complete-head">
+            <div className="finish-badge" aria-hidden="true">
+              <CheckIcon width={36} height={36} />
+            </div>
+            <div>
+              <h2>Menü abgeschlossen</h2>
+              <p>
+                „{plan.menuName}“ ist komplett serviert. Behalte deinen Eindruck zu den Gerichten fest.
+              </p>
+            </div>
+          </div>
+          <ul className="menu-complete-ratings">
+            {plan.entries.map((entry) => (
+              <li key={entry.id}>
+                <div>
+                  <span className="eyebrow">{entry.courseTitle}</span>
+                  <strong>{entry.recipe.title}</strong>
+                </div>
+                <StarRating
+                  value={historyItemRating(historyEntry, entry.id)}
+                  label={`${entry.recipe.title} bewerten`}
+                  onChange={(value) => {
+                    if (session?.historyEntryId) setHistoryRating(session.historyEntryId, entry.id, value);
+                  }}
+                />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : allDone ? (
         <section className="assistant-complete" aria-live="polite">
           <div className="finish-badge" aria-hidden="true">
             <CheckIcon width={36} height={36} />
