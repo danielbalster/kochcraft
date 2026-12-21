@@ -3,6 +3,7 @@ import { BackLink } from './AppShell';
 import { EquipmentTag, RefIcon, useCatalogRefs } from './CatalogRef';
 import { MenuPhotoImage } from './MenuPhotoImage';
 import { StepTestChecklist } from './StepTestChecklist';
+import { TaskSubstepList } from './TaskSubstepList';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from './Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
@@ -801,6 +802,7 @@ export function MenuRoleView({
                       </span>
                       <h3>{task.title}</h3>
                       <p>{task.instruction}</p>
+                      <TaskSubstepList substeps={task.substeps} />
                       <StepTestChecklist tests={task.tests} />
                       {task.comment ? (
                         <div className="assistant-task-comment">

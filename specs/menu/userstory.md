@@ -47,7 +47,7 @@ As a master chef, I want to split the menu work across Chef and assistant roles 
 Acceptance criteria:
 - An assistant count stepper adds up to the maximum number of assistants, with deterministic balanced roles across the whole menu.
 - The global timeline shows Chef and assistant lanes with busy and waiting times.
-- Tasks can be dragged between lanes or reassigned by selector, and assignments persist and drive handoffs and the QR payload.
+- Tasks and work step groups can be dragged between lanes or reassigned by selector; groups with Unterschritten collapse and expand and move only as a whole, and assignments persist and drive handoffs and the QR payload.
 - Reset restores the automatic assignment.
 
 ## US-6: Hand each role a QR code

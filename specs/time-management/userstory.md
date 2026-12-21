@@ -68,3 +68,14 @@ Acceptance criteria:
 - Busy time and process waiting time are visually distinct on task bars.
 - Gaps waiting for a delivery or handover are highlighted and explained.
 - A legend labels busy, process wait, handoff wait and delivery deadlines.
+
+## US-8: Work steps with Unterschritten as collapsible groups
+
+As a participant, I want a work step with Unterschritten to appear as one group in the Gantt timeline so that I see my whole task and its instructions without separately delegated pieces.
+
+Acceptance criteria:
+- A work step with Unterschritten is shown as a group bar with its nested Unterschritte when expanded.
+- Groups can be collapsed and expanded.
+- Unterschritte cannot be assigned or transferred to another person; they are special instructions for the whole work step.
+- Dragging or assigning a group moves the whole group with all Unterschritte.
+- Task list and role views show Unterschritte as instructions under the work step and only offer one role selector for the group.

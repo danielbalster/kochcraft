@@ -229,6 +229,50 @@ test('team menu plan fills requested assistant roles and honors task overrides',
   assert.equal(clampMenuAssistantCount(99), 6);
 });
 
+test('menu plan keeps preparation subtasks as non-assignable substeps of one group task', () => {
+  const recipe = recipeA();
+  recipe.preparation = [
+    {
+      id: 'gemuese',
+      title: 'Gemüse vorbereiten',
+      durationMinutes: 10,
+      ingredientIds: ['salat'],
+      subtasks: [
+        { id: 'waschen', title: 'Salat waschen', durationMinutes: 4, ingredientIds: ['salat'] },
+        { id: 'schneiden', title: 'Salat schneiden', durationMinutes: 6, ingredientIds: ['salat'] },
+      ],
+    },
+  ];
+  const menu: Menu = {
+    id: 'menu-group',
+    name: 'Gruppenmenü',
+    assistantCount: 1,
+    taskAssignments: {},
+    courses: [{ id: 'course-a', title: 'Salat', entries: [{ id: 'entry-a', recipeId: 'menu-salad', portions: 2 }] }],
+  };
+  const recipes = new Map<string, Recipe>([['menu-salad', recipe]]);
+  const plan = buildMenuPlan({ menu, recipesById: recipes });
+  const group = plan.tasks.find((task) => task.key === 'entry-a:prep:gemuese');
+  assert.ok(group);
+  assert.deepEqual(
+    group.substeps?.map((substep) => [substep.id, substep.title, substep.durationMinutes]),
+    [
+      ['waschen', 'Salat waschen', 4],
+      ['schneiden', 'Salat schneiden', 6],
+    ],
+  );
+  assert.equal(group.durationMinutes, 10);
+  assert.equal(plan.tasks.some((task) => task.key.includes('prep:gemuese:')), false);
+  assert.equal(plan.tasks.some((task) => task.parentTaskKey), false);
+  const overridden = buildMenuPlan({
+    menu: { ...menu, taskAssignments: { [group.key]: 'assist-1' } },
+    recipesById: recipes,
+  });
+  const assignedGroup = overridden.tasks.find((task) => task.key === 'entry-a:prep:gemuese');
+  assert.equal(assignedGroup?.roleId, 'assist-1');
+  assert.ok(menuRoleTasks(overridden, 'assist-1').some((task) => task.key === group.key));
+});
+
 test('backward schedule avoids lane and shared equipment conflicts', () => {
   const plan = buildMenuPlan({ menu: sampleMenu(1), recipesById: recipesById() });
 

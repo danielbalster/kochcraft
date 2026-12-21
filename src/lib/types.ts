@@ -420,6 +420,17 @@ export type AssistantTaskKind = 'preparation' | 'step';
 export type AssistantRoleKind = 'chef' | 'assistant';
 export type AssistantTaskActivity = 'busy' | 'waiting';
 
+export interface TaskSubstep {
+  id: string;
+  title: string;
+  instruction: string;
+  durationMinutes?: number;
+  processings?: string[];
+  ingredientIds: string[];
+  equipmentIds: string[];
+  tests?: StepTest[];
+}
+
 export interface AssistantTask {
   id: string;
   kind: AssistantTaskKind;
@@ -429,6 +440,7 @@ export interface AssistantTask {
   instruction: string;
   phaseId?: string;
   parentTaskId?: string;
+  substeps?: TaskSubstep[];
   durationMinutes?: number;
   startOffsetMinutes: number;
   earliestStartMinutes?: number;
@@ -581,6 +593,7 @@ export interface MenuTask {
   instruction: string;
   phaseId?: string;
   parentTaskKey?: string;
+  substeps?: TaskSubstep[];
   durationMinutes?: number;
   startOffsetMinutes: number;
   ingredientIds: string[];

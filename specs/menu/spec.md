@@ -71,9 +71,9 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 ### Global scheduler
 
 - The menu has one serving anchor; the global schedule is expressed relative to serving (`0 min`), with tasks placed as late as possible before it.
-- Every menu entry contributes its merged preparation checklist including generated heat-up and ingredient requirement tasks, preparation subtasks derived from explicit recipe subtasks or editable `Processings`, phases and cooking steps.
+- Every menu entry contributes its merged preparation checklist including generated heat-up and ingredient requirement tasks, grouped preparation work steps with Unterschritte derived from explicit recipe subtasks or editable `Processings`, phases and cooking steps.
 - Tasks are placed backwards from the serving anchor so the final active work of each recipe completes at serving time; advance lead-time work and targeted advance tasks such as preheating are placed earlier so targeted tasks end when their dependent step starts.
-- The schedule respects within-recipe step order, ingredient and subtask dependencies, phase timing and concurrency, and participant lane availability: active busy work blocks a lane, passive process waits do not.
+- The schedule respects within-recipe step order, ingredient and work step dependencies, phase timing and concurrency, and participant lane availability: active busy work blocks a lane, passive process waits do not.
 - Shared equipment constraints are respected: tasks occupying the same appliance or equipment resource do not overlap while that resource is in single capacity.
 - The plan reports the overall start-before-serving duration as the earliest task start to serving, including lead time.
 - Busy work, process waits, handoff waits and holding waits until serving are distinguished and visualized like in the recipe time plan.
@@ -83,7 +83,7 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - The plan summary shows the absolute start time before serving when a serving clock time is configured.
 - Without assistants, the menu shows one Chef lane covering all courses and recipes.
 - With one or more assistants, the menu shows Chef and assistant lanes across all entries; automatic global role assignment is deterministic, names roles from typical lanes and balances workload across the whole menu, filling unused lanes with meaningful tasks.
-- Tasks can be dragged between lanes or reassigned through a role selector in the menu task list; assignments persist on the menu and drive the menu role plan and QR payload; a reset action restores automatic assignment.
+- Tasks and work step groups can be dragged between lanes or reassigned through a role selector in the menu task list; groups with Unterschritten collapse and expand in the Gantt timeline and move only as a whole; assignments persist on the menu and drive the menu role plan and QR payload; a reset action restores automatic assignment.
 - Handoffs are derived when a task in one role depends on a task or ingredient prepared by another role, including across menu entries.
 
 ### Solo execution
@@ -116,7 +116,7 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 
 ### Custom comments
 
-- Every menu task (cooking step and preparation task or subtask) can carry a custom German comment, editable in the global timeline task list.
+- Every menu task (cooking step and preparation work step) can carry a custom German comment, editable in the global timeline task list; Unterschritte inside a group are instructions without their own comment or role.
 - Every role, including Chef and assistant roles, can carry a custom role comment, editable in the menu editor and in the team QR setup.
 - Comments are stored on the saved menu, survive reloads and stay attached to their task key or role id when the plan is recomputed.
 - Task comments appear in the menu timeline task list, in task tooltips and in the shared role view on the task card.

@@ -27,3 +27,4 @@
 - [x] Replace ingredient and equipment image path text fields with a shared reusable image picker field including preview.
 - [x] Group recipe editor sections into switchable tabs with validation issue counts.
 - [x] Review and approve the recipe editor feature with the user.
+- [x] Label editable preparation subtasks as Unterschritte as special instructions for the whole work step.

@@ -70,7 +70,7 @@ Status: Accepted
 
 Decision: Preparation tasks use explicit editable subtasks when present. Otherwise the plan splits preparation task titles and descriptions into action subtasks using built-in German cooking verbs extended by the user-editable `Processings` reference database, whose entries carry an optional action verb. Subtasks carry ingredient and processing references so handoffs and role views stay accurate.
 
-Consequences: Existing and imported recipes gain parallelizable sub-tasks without manual edits, while recipe authors can define exact subtasks and refine the action vocabulary in the editor. Task ids stay deterministic across devices for the same recipe and processings.
+Consequences: Existing and imported recipes gain structured action clauses without manual edits, while recipe authors can define exact Unterschritte and refine the action vocabulary in the editor. Task ids stay deterministic across devices for the same recipe and processings; grouping and non-transferability are defined in D-012.
 
 ## D-010: Shared scheduler and dependency-driven offsets
 
@@ -87,3 +87,11 @@ Status: Accepted
 Decision: Tasks are classified as busy or waiting (background timers and passive process tasks). Task spans split into active busy and waiting portions; handoff waits are derived as idle gaps before dependent tasks while another lane's delivery is outstanding.
 
 Consequences: Timelines and role views distinguish hands-on work from machine, process or delivery waits without changing stored recipe content.
+
+## D-012: Work step groups with non-transferable Unterschritte
+
+Status: Accepted
+
+Decision: A preparation task with explicit Unterschritte or multiple derived action clauses becomes one `AssistantTask`/`MenuTask` with `substeps`. Unterschritte are instructions for the whole work step, are assigned and moved only through their group, and are rendered nested inside collapsible group bars in Gantt timelines.
+
+Consequences: Substeps never appear as separate assignable tasks or role lanes. Handoffs, timers, comments and assignments use the work step group id/key, while role views and task lists show the Unterschritte instructions under the group.

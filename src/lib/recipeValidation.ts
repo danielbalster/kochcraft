@@ -82,28 +82,28 @@ function validatePreparationSubtasks(
 ): void {
   if (!task.subtasks || task.subtasks.length === 0) return;
   for (const duplicate of findDuplicates(task.subtasks.map((subtask) => subtask.id))) {
-    add(context, `Teilaufgaben-ID "${duplicate}" wird in ${label} mehrfach verwendet.`);
+    add(context, `Unterschritte-ID "${duplicate}" wird in ${label} mehrfach verwendet.`);
   }
   for (const subtask of task.subtasks) {
-    if (!isNonEmpty(subtask.id)) add(context, `Teilaufgabe in ${label} hat keine ID.`);
+    if (!isNonEmpty(subtask.id)) add(context, `Unterschritt in ${label} hat keine ID.`);
     if (!isNonEmpty(subtask.title)) {
-      add(context, `Teilaufgabe "${subtask.id || 'ohne ID'}" in ${label} hat keinen Titel.`);
+      add(context, `Unterschritt "${subtask.id || 'ohne ID'}" in ${label} hat keinen Titel.`);
     }
     if (!isNonNegative(subtask.durationMinutes)) {
-      add(context, `Dauer von Teilaufgabe "${subtask.title || subtask.id}" in ${label} darf nicht negativ sein.`);
+      add(context, `Dauer von Unterschritt "${subtask.title || subtask.id}" in ${label} darf nicht negativ sein.`);
     }
     validateStepTests(
       subtask.tests,
       add,
       context,
-      `Teilaufgabe "${subtask.title || subtask.id}" in ${label}`,
+      `Unterschritt "${subtask.title || subtask.id}" in ${label}`,
     );
     if (processingIds) {
       for (const processingId of subtask.processings ?? []) {
         if (!processingIds.has(processingId)) {
           add(
             context,
-            `Processing "${processingId}" in Teilaufgabe "${subtask.title || subtask.id}" von ${label} ist nicht in der Datenbank vorhanden.`,
+            `Processing "${processingId}" in Unterschritt "${subtask.title || subtask.id}" von ${label} ist nicht in der Datenbank vorhanden.`,
           );
         }
       }

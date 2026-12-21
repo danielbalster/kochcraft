@@ -134,7 +134,7 @@ Status: Accepted
 
 Decision: Preparation tasks carry an optional list of explicit subtasks with generated ids, durations, processing references and ingredient/equipment references. `Processings` entries carry an optional action verb that extends the time plan's subtask-splitting vocabulary; authors can edit both in the editor.
 
-Consequences: User-authored recipes can define exact parallelizable subtasks and teach custom cooking actions without code changes, while imported and existing recipes without subtasks fall back to deterministic splitting using the built-in verbs and processing actions.
+Consequences: User-authored recipes can define exact Unterschritte and teach custom cooking actions without code changes, while imported and existing recipes without Unterschritte fall back to deterministic splitting using the built-in verbs and processing actions. See D-020 for work step grouping and non-transferable substep semantics.
 
 ## D-018: Shared image picker field for catalog entries
 
@@ -151,3 +151,11 @@ Status: Accepted
 Decision: Split the recipe form into switchable section tabs (Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler and Prüfen & Export) inside the recipe workspace, with validation issue counts on each tab.
 
 Consequences: Authors navigate long recipes section by section without scrolling through every form; all sections remain mounted as controlled draft state when switching tabs, and validation stays visible per section.
+
+## D-020: Unterschritte are special work step instructions
+
+Status: Accepted
+
+Decision: The editor labels preparation subtasks `Unterschritte` and describes them as special instructions for the whole work step. They are authored with title, description, duration, processing, ingredient, equipment and test references, but the time plan renders the work step as one collapsible group and does not delegate Unterschritte individually.
+
+Consequences: Authors gain a place for detailed work step instructions without turning them into separately assigned assistant tasks. The stored `PreparationTask.subtasks` field remains the data source.

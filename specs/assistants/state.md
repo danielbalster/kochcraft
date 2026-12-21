@@ -6,14 +6,14 @@ Approval: pending user approval
 ## Current State
 
 - Recipe detail links to the assistants setup at `/rezept/:id/assistenz` and the header links to the join screen at `/assistenz`.
-- The recipe time plan adds assistants, shows Chef and assistant lanes, derives preparation subtasks from explicit recipe subtasks or editable processings and lets the user drag or select tasks onto roles; assignments and assistant count persist in recipe state and feed the assistant plan.
+- The recipe time plan adds assistants, shows Chef and assistant lanes, groups preparation work steps with explicit or derived Unterschritte and lets the user drag or select tasks and groups onto roles; group substeps are instructions only, and assignments and assistant count persist in recipe state and feed the assistant plan.
 - The app derives deterministic typical roles (`Chef`, `Vorbereitung`, `Beilage`, `Ofen`, `Sauce`, fallback `Assistenz N`) with shared scheduling, dependency-driven start offsets, handoff deadlines and busy/process/handoff waiting times; preparation tasks with a target step (preheating, ingredient states) are placed backwards from that step start.
-- The setup shows the assistant count stepper, the shared zoomable Gantt timeline with drag/select assignment and reset, role preview honoring time plan assignments, and per-role QR cards that lead with the QR code and show role information below, with large display and per-role actions to open a role on the same device.
+- The setup shows the assistant count stepper, the shared zoomable Gantt timeline with collapsible work step groups, nested substeps, whole-group drag/select assignment and reset, role preview honoring time plan assignments, and per-role QR cards that lead with the QR code and show role information below, with large display and per-role actions to open a role on the same device.
 - A self-contained byte-mode QR encoder generates SVG codes for the full scenario payload with plan role assignments, ingredient choices and alternatives; payloads stay compact across the seed recipes.
 - The join screen offers an in-app camera scanner using `getUserMedia` and native `BarcodeDetector`, with German error guidance, manual link paste and phone camera fallback.
 - The shared role view provides local START, role overview, relative timeline with task bars and delivery markers, task list with scaled ingredients and alternatives, check-offs, step and background timers, alerts, notifications, wake lock, `Geliefert` confirmations and local session persistence.
 - Assistant session state stores payload scenario hash, role, start time, completed tasks, delivered handoffs, step timer and background timers in the `assistantSessions` IndexedDB store; assistant count and task assignments save in recipe state.
-- Targeted tests cover plan determinism, role filling, subtasks/processings, assignments, scheduling, waits, handoffs, payload codec and QR matrix output.
+- Targeted tests cover plan determinism, role filling, grouped substeps/processings, whole-group assignments, scheduling, waits, handoffs, payload codec and QR matrix output.
 - Type check, tests and production build pass.
 
 ## Open Questions

@@ -922,18 +922,19 @@ export function PreparationListEditor({
               </button>
               <div className="field field-wide editor-subtasks">
                 <div className="editor-subhead">
-                  <span>Teilaufgaben (Processings)</span>
+                  <span>Unterschritte</span>
                   <button
                     type="button"
                     className="button button-small button-ghost"
                     onClick={() => addSubtask(index)}
                   >
-                    Teilaufgabe hinzufügen
+                    Unterschritt hinzufügen
                   </button>
                 </div>
                 <p className="fine-print">
-                  Teilaufgaben lassen sich im Zeitplan parallel an Assistenten verteilen. Ohne eigene Teilaufgaben
-                  teilt Kochcraft die Aufgabe automatisch über Processings in Aktionen auf.
+                  Unterschritte sind spezielle Instruktionen für den gesamten Arbeitsschritt. Im Zeitplan werden sie
+                  als Gruppe angezeigt und nicht einzeln an andere Personen verteilt. Ohne eigene Unterschritte teilt
+                  Kochcraft die Aufgabe automatisch über Processings in Aktionen auf.
                 </p>
                 {(task.subtasks ?? []).map((subtask, subtaskIndex) => (
                   <div className="editor-row-card" key={subtask.id || subtaskIndex}>

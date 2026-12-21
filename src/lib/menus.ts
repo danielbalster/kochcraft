@@ -544,6 +544,15 @@ function buildEntryBundle(
       instruction: task.instruction,
       phaseId: task.phaseId,
       parentTaskKey: task.parentTaskId ? `${entry.id}:${task.parentTaskId}` : undefined,
+      substeps: task.substeps
+        ? task.substeps.map((substep) => ({
+            ...substep,
+            processings: substep.processings ? [...substep.processings] : undefined,
+            ingredientIds: [...substep.ingredientIds],
+            equipmentIds: [...substep.equipmentIds],
+            tests: substep.tests ? substep.tests.map((test) => ({ ...test })) : undefined,
+          }))
+        : undefined,
       durationMinutes: task.durationMinutes,
       startOffsetMinutes: 0,
       ingredientIds: [...task.ingredientIds],

@@ -21,7 +21,8 @@ Assistant planning data:
 - `RecipeState.assistantCount`: assistant count shared with the assistants feature; zero shows the phase-only flow graph.
 - `RecipeState.assistantAssignments`: map from task id to role id for user-delegated tasks.
 - `AssistantPlan`: roles, tasks, handoffs, start offsets and earliest recipe offsets built by `buildAssistantPlan()`.
-- `PreparationTask.subtasks`: optional explicit editable subtasks with id, title, description, duration, `processings` ids, ingredient ids and equipment ids.
+- `TaskSubstep`: id, title, instruction, optional duration, optional processings, ingredient ids, equipment ids and optional tests; carried as `substeps` on grouped `AssistantTask` and `MenuTask` entries.
+- `PreparationTask.subtasks`: optional explicit editable Unterschritte with id, title, description, duration, `processings` ids, ingredient ids and equipment ids.
 - `ProcessingItem.action`: optional action verb on editable `Processings` entries used to recognize cooking actions.
 
 ## Helpers
@@ -30,7 +31,8 @@ Assistant planning data:
 - `layoutPhaseLanes()` sorts phases, assigns each phase to the first free lane, tracks lane ends and computes the total span.
 - `FlowGraph` positions phase bars by percentage of total span, adds a patterned overlay for concurrent phases, draws axis ticks and renders a legend.
 - `flowAxisTicks()` provides shared axis ticks for both phase graph and lane timeline.
-- `splitPreparationTask()` uses explicit subtasks when present and otherwise splits title or description clauses into action subtasks using the built-in cooking vocabulary plus `Processings` actions.
+- `splitPreparationTask()` uses explicit Unterschritte when present and otherwise splits title or description clauses into action clauses using the built-in cooking vocabulary plus `Processings` actions.
+- `buildTasks()` creates one group task (`prep:<id>`) with `substeps` whenever a preparation task has more than one derived clause or explicit Unterschritte. Group duration, ingredients, equipment, processings and starts use the work step as a whole; no separate child tasks are created, so substeps cannot be assigned individually.
 - `scheduleAssistantTasks()` orders tasks by dependencies, earliest recipe offsets, lane availability and active time; passive waits do not block the lane; preparation tasks with a `beforeStepId` are placed backwards from the target step start and block that step until finished.
 - `flowPhasesWithLead()` positions advance tasks at `lead + targetStart - duration` using shared step start offsets, so targeted heat-up and requirement bars sit just before their dependent step and can appear inside the active timeline when lead is zero.
 - The effective lead time derives from each advance task's overflow past its target step start, with manual lead time as floor.
@@ -56,8 +58,9 @@ Assistant planning data:
 
 - One row per role (`Chef` first, then assistant roles) with a lane label and a horizontal time track.
 - Task bars are positioned by start offset and total span, with an active busy fill and a patterned waiting fill for process waits.
+- Group task bars render the work step title with an expand/collapse toggle and nested substep segments proportional to their durations. Substeps are not draggable or assignable; dragging the group moves the whole work step.
 - Handoff waits render as patterned background segments between or before tasks; delivery deadlines render as markers on the delivering lane.
-- Task bars are draggable between lanes; dropping calls the assignment callback. The assignment list below offers a role selector per task for touch and keyboard use.
+- Task bars and groups are draggable between lanes; dropping calls the assignment callback. The assignment list below offers a role selector per task or group for touch and keyboard use and lists Unterschritte as non-interactive instructions.
 - Each task row shows start, end, activity state, delivery deadlines and incoming handoff waits in German.
 - A legend distinguishes work, process wait, handoff wait and delivery deadline in both themes.
 - The axis uses shared tick steps and remains readable on narrow screens.

@@ -143,3 +143,11 @@ Status: Proposed
 Decision: The compact menu payload is bumped to version 4. It encodes the guest list (id, name, diet flags, allergen ids), customization tuples with guest id and optional personal compiler selection, and decodes versions 2 and 3 by migrating free-text person names into guests.
 
 Consequences: Participant devices show the same guest labels and warnings as the master. Outdated payloads remain readable and keep working through migration.
+
+## D-013: Menu work step groups with Unterschritte
+
+Status: Accepted
+
+Decision: Menu plans carry preparation work steps with explicit or derived Unterschritte as one `MenuTask` with nested `substeps`. Menu Gantt timelines render them as collapsible group bars with nested substep segments; groups are dragged, assigned, commented and handed off as a whole, while Unterschritte remain instructions.
+
+Consequences: Global role assignment and backward scheduling treat a work step as one unit. Menu task keys use the work step group key and QR payload assignments remain stable across recipient devices.

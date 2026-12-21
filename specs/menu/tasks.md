@@ -69,3 +69,4 @@
 - [x] Clone guests on menu duplication and clean up customizations when a guest is removed.
 - [x] Add styles and targeted tests for guests, personal variations, conflict warnings, migration and payload round-trip.
 - [x] Run type check, tests and production build; update state and request user review.
+- [x] Group menu preparation work steps with Unterschritte and render them as collapsible, whole-group Gantt groups.

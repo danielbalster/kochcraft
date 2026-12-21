@@ -244,8 +244,8 @@ export function AssistantsPage() {
           <div>
             <h2 id="assistant-timeline-heading">Zeitplan</h2>
             <p className="section-note">
-              Chef und Assistenten auf gemeinsamen Spuren: Aufgaben, Arbeits- und Wartezeiten sowie Liefertermine im
-              Überblick.
+              Chef und Assistenten auf gemeinsamen Spuren: Aufgaben, Gruppen mit Unterschritten, Arbeits- und
+              Wartezeiten sowie Liefertermine im Überblick.
             </p>
           </div>
           {hasAssignments ? (

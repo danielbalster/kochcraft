@@ -10,7 +10,7 @@ Approval: pending user approval
 - Draft list supports create, open, duplicate, delete, catalog recipe loading and JSON import.
 - Structured forms cover basics, media, ingredients, equipment, phases, preparation, steps, variants and Food Compiler authoring, grouped into switchable section tabs (Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler, Prüfen & Export) with validation issue counts; switching drafts returns to Grunddaten.
 - Recipe and child ids are generated automatically; id inputs are removed and the recipe id is read-only.
-- Preparation tasks support editable nested subtasks with generated ids, durations, processing references, ingredients and equipment.
+- Preparation tasks support editable nested Unterschritte (special instructions for the whole work step) with generated ids, durations, processing references, ingredients and equipment; the time plan renders them as collapsible work step groups.
 - Browser-hosted database view manages ingredients, equipment, processings and units in IndexedDB, seeded from `public/data/`; processing entries carry an editable action verb and the collection is labeled `Processings`.
 - Ingredient database entries include preparation, storage, stock, freshness, cooling, nutrition, allergies and background fields and cover detailed vegetarian base ingredients.
 - The equipment seed includes preparation and multifunction accessories such as mortar, garlic press, nutmeg grater, potato ricer, citrus press, juicer, spice mill and electric blender.

@@ -1,5 +1,6 @@
 import { useState, type DragEvent } from 'react';
 import { flowAxisTicks } from './FlowGraph';
+import { PlanGroupContent } from './PlanGroupContent';
 import {
   deliveriesForTask,
   deriveLaneWaits,
@@ -36,6 +37,9 @@ function taskTooltip(plan: AssistantPlan, task: AssistantTask): string {
     `Start ${offsetLabel(task.startOffsetMinutes)}`,
     `Ende ${offsetLabel(taskEndOffset(task))}`,
     taskActivity(task) === 'waiting' ? 'Warten' : 'Arbeit',
+    ...(task.substeps && task.substeps.length > 0
+      ? [`Unterschritte: ${task.substeps.map((substep) => substep.title).join(', ')}`]
+      : []),
     ...deliveries,
   ];
   return parts.join(' · ');
@@ -48,7 +52,16 @@ export function AssistantPlanTimeline({
 }: AssistantPlanTimelineProps) {
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
+  const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(() => new Set());
   const [zoom, setZoom] = useState(1);
+  const toggleGroup = (taskId: string) => {
+    setCollapsedGroups((current) => {
+      const next = new Set(current);
+      if (next.has(taskId)) next.delete(taskId);
+      else next.add(taskId);
+      return next;
+    });
+  };
   const changeZoom = (delta: number) => {
     setZoom((current) => Math.max(1, Math.min(4, Math.round((current + delta) * 2) / 2)));
   };
@@ -93,7 +106,8 @@ export function AssistantPlanTimeline({
     <div className="plan-timeline">
       <div className="plan-timeline-toolbar">
         <span className="fine-print">
-          Zeiten beziehen sich auf den Kochstart. Aufgaben lassen sich per Ziehen oder Auswahl einer Rolle zuweisen.
+          Zeiten beziehen sich auf den Kochstart. Aufgaben lassen sich per Ziehen oder Auswahl einer Rolle zuweisen;
+          Gruppen mit Unterschritten werden nur als Ganzes verschoben.
         </span>
         <div className="plan-zoom-controls" role="group" aria-label="Zeitplan-Zoom">
           <button
@@ -196,11 +210,13 @@ export function AssistantPlanTimeline({
                   const activity = taskActivity(task);
                   const activePercent = span > 0 ? (active / span) * 100 : 100;
                   const waitPercent = span > 0 ? (wait / span) * 100 : 0;
+                  const hasSubsteps = Boolean(task.substeps && task.substeps.length > 0);
+                  const collapsed = collapsedGroups.has(task.id);
                   return (
                     <div
                       key={task.id}
-                      className={`plan-lane-task plan-lane-task-${activity}${draggingTask === task.id ? ' plan-lane-task-dragging' : ''}`}
-                      style={spanStyle(start, end, 3)}
+                      className={`plan-lane-task plan-lane-task-${activity}${hasSubsteps ? ' plan-lane-task-group' : ''}${hasSubsteps && collapsed ? ' plan-lane-task-collapsed' : ''}${draggingTask === task.id ? ' plan-lane-task-dragging' : ''}`}
+                      style={spanStyle(start, end, hasSubsteps ? 6 : 3)}
                       draggable
                       onDragStart={(event) => handleDragStart(event, task)}
                       onDragEnd={() => {
@@ -219,7 +235,16 @@ export function AssistantPlanTimeline({
                           style={{ left: `${activePercent}%`, width: `${waitPercent}%` }}
                         />
                       ) : null}
-                      <span className="plan-lane-task-label">{task.title}</span>
+                      {hasSubsteps && task.substeps ? (
+                        <PlanGroupContent
+                          title={task.title}
+                          substeps={task.substeps}
+                          collapsed={collapsed}
+                          onToggle={() => toggleGroup(task.id)}
+                        />
+                      ) : (
+                        <span className="plan-lane-task-label">{task.title}</span>
+                      )}
                     </div>
                   );
                 })}
@@ -286,12 +311,31 @@ export function AssistantPlanTimeline({
                           : 'Warten'
                         : 'Arbeit'}
                     </span>
-                    {task.parentTaskId ? <span className="pill pill-soft">Teilaufgabe</span> : null}
+                    {task.substeps && task.substeps.length > 0 ? (
+                      <span className="pill pill-soft">{task.substeps.length} Unterschritte</span>
+                    ) : null}
                   </div>
                   <span className="fine-print">
                     {kindLabel} · Start {offsetLabel(task.startOffsetMinutes)} · Ende{' '}
                     {offsetLabel(taskEndOffset(task))}
                   </span>
+                  {task.substeps && task.substeps.length > 0 ? (
+                    <ul className="plan-task-substeps">
+                      {task.substeps.map((substep, index) => (
+                        <li key={`${substep.id}-${index}`}>
+                          <strong>{substep.title}</strong>
+                          {typeof substep.durationMinutes === 'number' ? (
+                            <span className="fine-print">
+                              {formatMinutes(Math.round(substep.durationMinutes))}
+                            </span>
+                          ) : null}
+                          {substep.instruction && substep.instruction !== substep.title ? (
+                            <span className="fine-print">{substep.instruction}</span>
+                          ) : null}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
                   {deliveries.map((handoff) => (
                     <span className="plan-task-delivery" key={handoff.id}>
                       Liefern bis {offsetLabel(handoff.deadlineOffsetMinutes)} an{' '}

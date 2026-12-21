@@ -9,12 +9,12 @@ Time management shows how a recipe fits into the user's schedule by combining a 
 - Show a compact visual overview of concurrent and sequential phases.
 - Show total active time, required advance lead time, buffer and when to start before serving.
 - Make parallel work such as boiling potatoes while searing steak immediately understandable.
-- Let the user add assistants directly in the time plan, see one lane per chef and assistant, and delegate tasks and subtasks by drag-and-drop or role selection.
+- Let the user add assistants directly in the time plan, see one lane per chef and assistant, and delegate tasks and work step groups by drag-and-drop or role selection.
 - Show when each task can start and when it must be delivered to the next person, and highlight busy and waiting times.
 
 ## Scope
 
-In scope: time summary cards, compact phase flow graph, phase legend, lead-time hint, assistant count control in the time plan, per-role lanes with task and subtask bars, subtitle derivation from preparation tasks and editable processings, drag-and-drop and select-based task assignment, start and delivery times, busy and waiting highlighting, shared task assignment persistence and assistant plan integration.
+In scope: time summary cards, compact phase flow graph, phase legend, lead-time hint, assistant count control in the time plan, per-role lanes with task bars and grouped work steps with Unterschritten, subtitle derivation from preparation tasks and editable processings, group collapse and expand, drag-and-drop and select-based task and group assignment, start and delivery times, busy and waiting highlighting, shared task assignment persistence and assistant plan integration.
 
 Out of scope: calendar integration, scheduling reminders, automatic timeline editing during cooking, and live inter-device sync.
 
@@ -46,13 +46,15 @@ Out of scope: calendar integration, scheduling reminders, automatic timeline edi
 ### Assistant delegation in the time plan
 
 - A stepper in the time plan adds or removes assistants in addition to the chef, from zero assistants to the maximum assistant count, and persists the count with the recipe state.
-- With zero assistants, the time plan keeps the phase flow graph and explains that assistants reveal tasks and subtasks.
+- With zero assistants, the time plan keeps the phase flow graph and explains that assistants reveal tasks and groups with Unterschritten.
 - With one or more assistants, the timeline shows one lane per participant: `Chef` plus the derived assistant roles.
-- Preparation tasks become subtasks that can be assigned in parallel. Explicit subtasks from the recipe editor are used as authored; otherwise preparation tasks are split deterministically into action subtasks using the editable `Processings` reference database and the built-in German cooking-action vocabulary.
-- Preparation tasks that describe separate actions, such as peeling potatoes and cutting onions, appear as separate task bars that can run in parallel on different lanes.
-- Cooking steps and preparation subtasks appear with title, start time, end time and activity state.
+- Preparation tasks with Unterschritten become one work step group. Explicit Unterschritte from the recipe editor are used as authored; otherwise preparation tasks are split deterministically into action clauses using the editable `Processings` reference database and the built-in German cooking-action vocabulary.
+- Unterschritte are special instructions for the whole work step. They are shown inside the group and cannot be assigned or transferred to another person individually.
+- Work step groups collapse and expand in the Gantt timeline, showing the work step title and its nested Unterschritte when expanded.
+- Groups are moved and assigned only as a whole; dragging or selecting a role moves the entire work step with all Unterschritte.
+- Cooking steps and work step groups appear with title, start time, end time and activity state.
 - Every task shows when it can start and, when another participant depends on it, when it must be delivered to the next person.
-- Tasks can be dragged from one lane to another or reassigned through a role selector in the task list.
+- Tasks and groups can be dragged from one lane to another or reassigned through a role selector in the task list.
 - Task assignments persist with the recipe state, drive the assistant plan, and are handed to the assistants QR payload so delegated work carries over to the role views.
 - A reset action restores the automatic role assignment.
 
@@ -74,7 +76,7 @@ Out of scope: calendar integration, scheduling reminders, automatic timeline edi
 - Steak mit Kartoffeln shows the potato phase running in parallel with preparation, pan heating, searing and resting.
 - Total, lead, buffer and start-before-serving values match the recipe definition.
 - Recipes with overnight soaking show the lead-time hint and a start-before-serving value that includes the lead time.
-- Adding assistants in the time plan shows a lane per chef and assistant with preparation subtasks and cooking steps.
-- Moving a task to another lane updates the schedule, delivery times and wait gaps and persists across reloads.
+- Adding assistants in the time plan shows a lane per chef and assistant with preparation work step groups and cooking steps.
+- Moving a task or group to another lane updates the schedule, delivery times and wait gaps and persists across reloads; groups move as a whole.
 - Busy work and waiting-for-process or waiting-for-handoff periods are visually distinguishable in both themes.
 - The flow graph and lane timeline remain readable on narrow mobile screens and in both themes.

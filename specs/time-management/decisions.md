@@ -62,7 +62,7 @@ Status: Accepted
 
 Decision: Preparation tasks can carry explicit editable subtasks with an optional `Processings` reference. When subtasks are absent, the plan derives them deterministically from the task title or description using the built-in German cooking-action vocabulary extended by user-editable processing actions. Recipe users can edit the `Processings` database and preparation subtasks in the recipe editor.
 
-Consequences: Hand-authored recipes control their parallel subtasks explicitly, while existing and imported recipes still produce useful subtask splits without manual work. New cooking actions can be taught without changing code.
+Consequences: Hand-authored recipes control their Unterschritte explicitly, while existing and imported recipes still produce useful action clauses without manual work. New cooking actions can be taught without changing code. Grouping and non-transferability of these Unterschritte are defined in D-011.
 
 ## D-009: Drag-and-drop plus role selector
 
@@ -79,3 +79,11 @@ Status: Accepted
 Decision: Task bars split into active busy time and passive waiting time. Process waits come from background timers and passive activity keywords such as resting, proofing, soaking or baking. Handoff waits are gaps before a dependent task while another lane's output is outstanding.
 
 Consequences: Users can distinguish hands-on work from machine or process time and see where a lane is blocked by a delivery, and the scheduler can overlap passive waits with other active tasks on the same lane.
+
+## D-011: Work steps with Unterschritten form non-transferable groups
+
+Status: Accepted
+
+Decision: Preparation tasks with explicit or derived Unterschritte become one grouped work step in plans and Gantt timelines. Unterschritte carry special instructions for the entire work step, stay attached to the group, are not separately assignable or draggable, and can be collapsed and expanded in the timeline. Only the group is moved, assigned or handed off.
+
+Consequences: A work step is delegated to one person as a whole while detailed instructions remain visible inside the group. Existing parallel assignment of individual subtasks is superseded; assignments and handoffs use the group task id, while explicit and derived Unterschritte remain available as instructions and durations.

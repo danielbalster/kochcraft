@@ -354,7 +354,7 @@ export function splitPreparationTask(
       return {
         id: subtask.id,
         title: subtask.title,
-        instruction: subtask.description ?? task.description ?? subtask.title,
+        instruction: subtask.description?.trim() || subtask.title,
         durationMinutes: minutes,
         processings: subtask.processings ? [...subtask.processings] : undefined,
         ingredientIds: subtask.ingredientIds ?? task.ingredientIds ?? [],
@@ -396,7 +396,7 @@ export function splitPreparationTask(
     const matchedIngredients = matchIngredientIds(clause, recipe);
     return {
       title: clause,
-      instruction: task.description?.trim() || clause,
+      instruction: clause,
       durationMinutes: minutes,
       ingredientIds:
         matchedIngredients.length > 0 ? matchedIngredients : [...(task.ingredientIds ?? [])],
@@ -489,6 +489,10 @@ function totalDuration(tasks: AssistantTask[]): number {
   return tasks.reduce((sum, task) => sum + (task.durationMinutes ?? 0), 0);
 }
 
+function uniqueStrings(values: string[]): string[] {
+  return values.filter((value, index, list) => value && list.indexOf(value) === index);
+}
+
 function uniqueName(base: string, used: Set<string>): string {
   if (!used.has(base)) return base;
   let suffix = 2;
@@ -574,7 +578,8 @@ function buildTasks(
     const explicitSubtasks = Boolean(preparation.subtasks && preparation.subtasks.length > 0);
     const subtasks = splitPreparationTask(preparation, recipe, processings);
     const beforeStepId = preparation.beforeStepId?.trim() || undefined;
-    if (subtasks.length <= 1 && !explicitSubtasks) {
+    const isGroup = subtasks.length > 1 || explicitSubtasks;
+    if (!isGroup) {
       const subtask = subtasks[0];
       tasks.push({
         id: `prep:${preparation.id}`,
@@ -594,25 +599,46 @@ function buildTasks(
       });
       continue;
     }
-    subtasks.forEach((subtask, index) => {
-      const suffix = explicitSubtasks ? subtask.id || `${index + 1}` : `${index + 1}`;
-      tasks.push({
-        id: `prep:${preparation.id}:${suffix}`,
-        kind: 'preparation',
-        sourceId: preparation.id,
-        parentTaskId: preparation.id,
-        roleId: '',
-        title: subtask.title,
-        instruction: subtask.instruction,
-        durationMinutes: subtask.durationMinutes,
-        startOffsetMinutes: 0,
-        earliestStartMinutes: 0,
-        ingredientIds: subtask.ingredientIds,
-        processingIds: subtask.processings,
-        equipmentIds: subtask.equipmentIds,
-        ...(beforeStepId ? { beforeStepId } : {}),
-        tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
-      });
+    const groupSubsteps = subtasks.map((subtask, index) => ({
+      id: subtask.id || `${index + 1}`,
+      title: subtask.title,
+      instruction: subtask.instruction,
+      durationMinutes: subtask.durationMinutes,
+      processings: subtask.processings ? [...subtask.processings] : undefined,
+      ingredientIds: [...subtask.ingredientIds],
+      equipmentIds: [...subtask.equipmentIds],
+      tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
+    }));
+    const ingredientIds = uniqueStrings([
+      ...(preparation.ingredientIds ?? []),
+      ...groupSubsteps.flatMap((subtask) => subtask.ingredientIds),
+    ]);
+    const equipmentIds = uniqueStrings([
+      ...(preparation.equipmentIds ?? []),
+      ...groupSubsteps.flatMap((subtask) => subtask.equipmentIds),
+    ]);
+    const processingIds = uniqueStrings(groupSubsteps.flatMap((subtask) => subtask.processings ?? []));
+    const durationMinutes =
+      preparation.durationMinutes ??
+      groupSubsteps.reduce((sum, subtask) => sum + (subtask.durationMinutes ?? 0), 0);
+    tasks.push({
+      id: `prep:${preparation.id}`,
+      kind: 'preparation',
+      sourceId: preparation.id,
+      roleId: '',
+      title: preparation.title || groupSubsteps[0]?.title || preparation.id,
+      instruction:
+        preparation.description?.trim() ||
+        groupSubsteps.map((subtask) => subtask.title).join(' · '),
+      substeps: groupSubsteps,
+      durationMinutes,
+      startOffsetMinutes: 0,
+      earliestStartMinutes: 0,
+      ingredientIds,
+      processingIds: processingIds.length > 0 ? processingIds : undefined,
+      equipmentIds,
+      ...(beforeStepId ? { beforeStepId } : {}),
+      tests: preparation.tests ? preparation.tests.map((test) => ({ ...test })) : undefined,
     });
   }
 
@@ -761,7 +787,13 @@ export function buildAssistantPlan(input: BuildAssistantPlanInput): AssistantPla
   if (input.taskAssignments) {
     const roleIds = new Set(roles.map((role) => role.id));
     for (const task of tasks) {
-      const target = input.taskAssignments[task.id];
+      let target = input.taskAssignments[task.id];
+      if (!target && task.substeps && task.substeps.length > 0) {
+        const legacyKey = Object.keys(input.taskAssignments).find((key) =>
+          key.startsWith(`prep:${task.sourceId}:`),
+        );
+        if (legacyKey) target = input.taskAssignments[legacyKey];
+      }
       if (target && roleIds.has(target)) task.roleId = target;
     }
   }

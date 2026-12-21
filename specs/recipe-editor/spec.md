@@ -39,11 +39,11 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - Units: choose a common unit from a dropdown or enter a custom unit.
 - Equipment: select required recipe equipment from the browser-hosted equipment database and mark items as mandatory or optional. The database is seeded from the shared catalog.
 - Phases: edit phase name, start minute, duration and concurrent flag for the flow graph.
-- Preparation: add tasks with title, description, duration hint, ingredient references, equipment references and optional doneness tests, and add editable subtasks with title, description, duration, processing reference, ingredient references, equipment references and optional tests.
+- Preparation: add tasks with title, description, duration hint, ingredient references, equipment references and optional doneness tests, and add editable Unterschritte with title, description, duration, processing reference, ingredient references, equipment references and optional tests. Unterschritte are special instructions for the whole work step and are not delegated individually.
 - Steps: add, remove and reorder steps with title, instruction, duration, phase, equipment references, equipment state, ingredient uses with processing form, alert text, next hint, background timer, optional tests and appliance variants.
-- Tests: steps, variants, preparation tasks and subtasks edit tests with kind, label, description, target value and unit; common templates for consistency, toothpick, core temperature, visual doneness, volume, stiff peaks and custom checks can be added from a picker.
+- Tests: steps, variants, preparation tasks and Unterschritte edit tests with kind, label, description, target value and unit; common templates for consistency, toothpick, core temperature, visual doneness, volume, stiff peaks and custom checks can be added from a picker.
 - Processing form: select a processing step from the processing database dropdown or enter a custom value.
-- Processings: processing entries carry an optional action verb so the time plan can recognize cooking actions when deriving preparation subtasks.
+- Processings: processing entries carry an optional action verb so the time plan can recognize cooking actions when deriving preparation Unterschritte.
 
 ### Catalog recipe picker
 
@@ -85,9 +85,9 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 ### Validation
 
 - Required fields are checked before export: recipe id, title, description, base servings and at least one ingredient and step.
-- Generated ids keep ingredient, phase, preparation, preparation-subtask and step ids unique within a recipe.
+- Generated ids keep ingredient, phase, preparation, preparation-substep and step ids unique within a recipe.
 - Step phase references match a defined phase.
-- Preparation subtasks have a title, non-negative durations and only reference processings defined in the database.
+- Preparation Unterschritte have a title, non-negative durations and only reference processings defined in the database.
 - Tests have a non-empty id and label, unique ids within their step or task and non-negative target values.
 - Numeric timing and serving values are valid positive values.
 - Related recipe ids are checked for empty, duplicate, self-referencing and unknown entries.

@@ -57,3 +57,13 @@ Acceptance criteria:
 - Assigning a task in the time plan updates the assistant plan roles, task order, handoff deadlines and QR payload.
 - Busy work, process waits and handoff waits are visible on the timeline and in the shared role timeline.
 - Recipe authors can edit preparation subtasks and processing action verbs in the recipe editor.
+
+## US-9: Grouped substeps in the Gantt timeline
+
+As a participant, I want work steps with Unterschritten displayed as collapsible groups so that the timeline stays organized and each group is delegated as a whole.
+
+Acceptance criteria:
+- Work step groups render with collapse/expand controls and nested Unterschritte segments.
+- Unterschritte cannot be dragged or assigned separately; only the group has a role selector.
+- Dragging a group moves all Unterschritte together.
+- Role views list Unterschritte under the work step as instructions.

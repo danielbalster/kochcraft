@@ -39,8 +39,8 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 - Recipe, ingredient, phase, preparation, step, compiler slot, option, preset and guidance ids are generated automatically; no editable id inputs are rendered.
 - Ingredient editing selects from the ingredient database, fills name and default unit, and displays knowledge fields.
 - Units use `UnitField` with the database unit list and a custom option; step ingredient processing uses `ProcessingField` with the processing database and a custom option.
-- Preparation tasks edit optional nested subtasks with generated ids, title, description, duration, processing select, ingredient picker and equipment picker. Imported recipes normalize subtask arrays.
-- Processing entries store an optional `action` verb used by the shared assistant/time plan subtask splitter; `useProcessings()` loads the editable processings database for plan derivation.
+- Preparation tasks edit optional nested Unterschritte with generated ids, title, description, duration, processing select, ingredient picker and equipment picker. Imported recipes normalize the subtask arrays into entries that the time plan renders as collapsible work step groups with non-transferable instructions.
+- Processing entries store an optional `action` verb used by the shared assistant/time plan substep splitter; `useProcessings()` loads the editable processings database for plan derivation.
 
 ## Reference Databases
 
@@ -84,7 +84,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 
 - Required: id, title, description, servings greater than zero, at least one ingredient, at least one step, total minutes not negative.
 - Ingredients: unique ids, non-empty names, non-negative amounts when provided.
-- Preparation subtasks: unique ids per task, non-empty titles, non-negative durations and processing references present in the database when available.
+- Preparation Unterschritte: unique ids per task, non-empty titles, non-negative durations and processing references present in the database when available.
 - Steps: unique ids, phase reference matching a phase id, non-negative durations, background timer minutes greater than zero when present.
 - Phases: duration greater than zero, start minute not negative.
 - Variant keys reference catalog equipment ids.

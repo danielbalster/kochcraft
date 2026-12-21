@@ -12,4 +12,8 @@
 - [x] Show task start and end times, delivery deadlines, busy work, process waits and handoff waits.
 - [x] Add assistant editor subtasks and editable processings action verbs.
 - [x] Add targeted tests for subtasks, assignments, scheduling, waits and busy/waiting classification.
+- [x] Group preparation tasks with explicit or derived Unterschritte into one non-transferable work step with nested substeps.
+- [x] Render groups in Gantt timelines with collapse/expand and whole-group drag and assignment.
+- [x] Show Unterschritte as instructions in task lists and role views.
+- [x] Add targeted tests for grouped substeps, whole-group assignment and menu group tasks.
 - [x] Run type check, tests and build; update state and request user review.

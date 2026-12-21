@@ -6,12 +6,13 @@
 
 - `AssistantTaskKind = 'preparation' | 'step'`.
 - `AssistantTaskActivity = 'busy' | 'waiting'`.
-- `AssistantTask`: `id`, `kind`, `sourceId`, optional `parentTaskId`, `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes`, optional `earliestStartMinutes`, `ingredientIds`, optional `ingredientForms`, optional `processingIds`, `equipmentIds`, optional `equipmentState`, optional `beforeStepId`, optional `backgroundTimer`, optional `alertText`, optional `nextHint`, optional `concurrent`.
+- `TaskSubstep`: `id`, `title`, `instruction`, optional `durationMinutes`, optional `processings`, `ingredientIds`, `equipmentIds`, optional `tests`.
+- `AssistantTask`: `id`, `kind`, `sourceId`, optional `parentTaskId`, optional `substeps`, `roleId`, `title`, `instruction`, optional `phaseId`, `durationMinutes`, `startOffsetMinutes`, optional `earliestStartMinutes`, `ingredientIds`, optional `ingredientForms`, optional `processingIds`, `equipmentIds`, optional `equipmentState`, optional `beforeStepId`, optional `backgroundTimer`, optional `alertText`, optional `nextHint`, optional `concurrent`.
 - `AssistantHandoff`: `id`, `fromRoleId`, `toRoleId`, `fromTaskId`, `toTaskId`, `label`, `deadlineOffsetMinutes` and `ingredientIds`.
 - `AssistantLaneWait`: `id`, `roleId`, `startMinutes`, `endMinutes`, `reason: 'handoff' | 'process'`, optional `taskId`, optional `handoffId`, `label`.
 - `AssistantRole`: `id`, `name`, `kind: 'chef' | 'assistant'`, ordered `taskIds`.
 - `AssistantPlan`: `version`, `recipeId`, `portions`, `equipmentIds`, `compilerSelection`, `includedSubRecipes`, `ingredientChecks`, `assistantCount`, `roles`, `tasks`, `handoffs`.
-- `PreparationTask.subtasks`: optional explicit editable subtasks with `id`, `title`, `description`, `durationMinutes`, `processings`, `ingredientIds` and `equipmentIds`.
+- `PreparationTask.subtasks`: optional explicit editable Unterschritte with `id`, `title`, `description`, `durationMinutes`, `processings`, `ingredientIds` and `equipmentIds`.
 - `ProcessingItem.action`: optional action verb on editable processings.
 - `AssistantScenarioPayload`: compact encoded form of the plan plus the target `roleId`.
 - `AssistantSession`: `key`, `scenarioHash`, `roleId`, `startedAt?`, `completedTaskIds`, `deliveredHandoffIds`, `stepTimer?: { taskId: string; endsAt: number; alerted: boolean }`, `backgroundTimers: RunningTimer[]`.
@@ -22,7 +23,7 @@
 Pure, deterministic helpers:
 
 - `buildAssistantPlan(input)`: takes the resolved flow recipe, portions, merged preparation checklist, selected equipment ids, ingredient check state, assistant count, optional processings and optional task assignments, and returns an `AssistantPlan`.
-- Task collection merges generated preparation tasks and explicit preparation tasks from `preparationChecklist(...)` with cooking steps. Each preparation task uses `splitPreparationTask(...)`: explicit subtasks keep their ids (`prep:<task>:<subtask>`), otherwise title or description clauses are split into action subtasks (`prep:<task>:<n>`). Subtask durations divide the parent duration; single tasks keep `prep:<task>`.
+- Task collection merges generated preparation tasks and explicit preparation tasks from `preparationChecklist(...)` with cooking steps. Each preparation task uses `splitPreparationTask(...)`: explicit Unterschritte are used as authored and title or description clauses are split into action clauses otherwise. A preparation task with multiple clauses or explicit Unterschritte becomes one group task (`prep:<task>`) carrying nested `substeps`, with grouped duration, ingredients, equipment, processings and tests; single work steps stay a plain task (`prep:<task>`).
 - The splitter recognizes German cooking verbs from a built-in list plus `Processings` entries' `action` verbs, splits sentences and action clauses, inherits subjects for subordinate clauses, and maps ingredient names into subtasks.
 - Classification uses phase membership, concurrent flags, background timers, equipment ids (`backofen`, `airfryer`, `dampfgarer`, `herd`, `topf`, `pfanne`, `messer`, `schneidebrett`) and title/instruction keywords for preparation, stove, oven, side and sauce lanes.
 - Lane balancing assigns tasks to the chef lane and assistant lanes by cumulative duration, phase proximity and ingredient overlap, guaranteeing every task has exactly one role. Unused assistant lanes receive split preparation or side tasks; fallback names are `Assistenz N`.
@@ -70,8 +71,8 @@ Pure, deterministic helpers:
 - `src/lib/useProcessings.ts` — loads editable processings for plan derivation.
 - `src/pages/AssistantsPage.tsx` — assistant count stepper, shared Gantt timeline with drag/select assignment and reset, role plan preview, per-role QR cards with QR code first and large display mode, entry to the chef role view.
 - `src/pages/AssistantJoinPage.tsx` — join screen with scanner, manual paste and link fallback, or role view when a payload is present.
-- `src/components/AssistantRoleView.tsx` — shared role view: header, START gate, timeline, task list with checks, timers, delivery markers and `Geliefert` controls.
-- `src/components/AssistantPlanTimeline.tsx` — recipe lanes with 1×–4× zoom in a horizontal scroll container, drag-and-drop assignment, busy/waiting bars, delivery markers and task role selectors; shared by the time plan and assistants setup.
+- `src/components/AssistantRoleView.tsx` — shared role view: header, START gate, timeline, task list with checks, substep instructions, timers, delivery markers and `Geliefert` controls.
+- `src/components/AssistantPlanTimeline.tsx` — recipe lanes with 1×–4× zoom in a horizontal scroll container, drag-and-drop assignment, busy/waiting bars, delivery markers, collapsible group bars with nested substep segments and task/group role selectors; shared by the time plan and assistants setup.
 - `src/components/AssistantQrScanner.tsx` — camera preview, scan state, German error states and cancel action.
 
 ## Screens and Interactions

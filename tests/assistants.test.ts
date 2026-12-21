@@ -446,31 +446,44 @@ test('buildAssistantPlan keeps explicit subtasks, processings and task assignmen
     recipe,
     scenario: sampleScenario(1),
     taskAssignments: {
-      'prep:gemuese:schaelen': 'chef',
-      'prep:gemuese:schneiden': 'assist-1',
+      'prep:gemuese': 'assist-1',
     },
   });
-  const subtasks = plan.tasks.filter((task) => task.parentTaskId === 'gemuese');
+  const group = plan.tasks.find((task) => task.id === 'prep:gemuese');
+  assert.ok(group);
   assert.deepEqual(
-    subtasks.map((task) => task.id),
-    ['prep:gemuese:schaelen', 'prep:gemuese:schneiden'],
+    group.substeps?.map((subtask) => [subtask.id, subtask.title, subtask.durationMinutes]),
+    [
+      ['schaelen', 'Möhren schälen', 4],
+      ['schneiden', 'Möhren schneiden', 6],
+    ],
   );
-  assert.deepEqual(subtasks[0].processingIds, ['schaelen']);
-  assert.equal(subtasks[0].roleId, 'chef');
-  assert.equal(subtasks[1].roleId, 'assist-1');
-  assert.ok(roleTasks(plan, 'assist-1').some((task) => task.id === 'prep:gemuese:schneiden'));
+  assert.deepEqual(group.substeps?.[0].processings, ['schaelen']);
+  assert.deepEqual(group.processingIds, ['schaelen', 'schneiden']);
+  assert.equal(group.roleId, 'assist-1');
+  assert.equal(group.durationMinutes, 10);
+  assert.equal(plan.tasks.some((task) => task.parentTaskId), false);
+  assert.equal(plan.tasks.some((task) => task.id === 'prep:gemuese:schaelen'), false);
+  assert.ok(roleTasks(plan, 'assist-1').some((task) => task.id === 'prep:gemuese'));
   const assignedIds = plan.roles.flatMap((role) => role.taskIds);
   assert.equal(assignedIds.length, plan.tasks.length);
   assert.equal(new Set(assignedIds).size, plan.tasks.length);
   const handoff = plan.handoffs.find(
-    (entry) => entry.fromTaskId === 'prep:gemuese:schneiden' && entry.toTaskId === 'step:garen',
+    (entry) => entry.fromTaskId === 'prep:gemuese' && entry.toTaskId === 'step:garen',
   );
   assert.ok(handoff);
   assert.equal(handoff.toRoleId, 'chef');
   const step = plan.tasks.find((task) => task.id === 'step:garen');
   assert.ok(step);
-  assert.ok(step.startOffsetMinutes >= 6);
+  assert.ok(step.startOffsetMinutes >= 10);
   assert.equal(handoff.deadlineOffsetMinutes, step.startOffsetMinutes);
+
+  const legacyAssignmentPlan = buildAssistantPlan({
+    recipe,
+    scenario: sampleScenario(1),
+    taskAssignments: { 'prep:gemuese:schneiden': 'assist-1' },
+  });
+  assert.equal(legacyAssignmentPlan.tasks.find((task) => task.id === 'prep:gemuese')?.roleId, 'assist-1');
   assert.equal(clampTimelineAssistantCount(0), 0);
   assert.equal(clampTimelineAssistantCount(99), 6);
 });
@@ -478,7 +491,7 @@ test('buildAssistantPlan keeps explicit subtasks, processings and task assignmen
 test('task assignments reschedule lanes, derive delivery waits and expose busy and waiting states', () => {
   const recipe = parallelRecipe();
   const scenario = sampleScenario(1);
-  const prepIds = ['prep:kartoffeln-prep:1', 'prep:kartoffeln-prep:2', 'prep:zwiebeln-prep'];
+  const prepIds = ['prep:kartoffeln-prep', 'prep:zwiebeln-prep'];
   const assignments: Record<string, string> = {
     'step:garen': 'chef',
   };
@@ -500,7 +513,10 @@ test('task assignments reschedule lanes, derive delivery waits and expose busy a
 
   const chefWaits = deriveLaneWaits(plan, 'chef');
   assert.ok(chefWaits.some((wait) => wait.reason === 'handoff' && wait.taskId === step.id));
-  const deliveries = deliveriesForTask(plan, 'prep:kartoffeln-prep:1');
+  const potatoGroup = plan.tasks.find((entry) => entry.id === 'prep:kartoffeln-prep');
+  assert.equal(potatoGroup?.substeps?.length, 2);
+  assert.equal(potatoGroup?.substeps?.[0].title, 'Kartoffeln schälen');
+  const deliveries = deliveriesForTask(plan, 'prep:kartoffeln-prep');
   assert.ok(deliveries.length > 0);
   assert.ok(deliveries.every((handoff) => handoff.deadlineOffsetMinutes >= step.startOffsetMinutes));
 

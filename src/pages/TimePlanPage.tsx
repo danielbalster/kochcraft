@@ -215,8 +215,8 @@ export function TimePlanPage() {
               <UsersIcon width={20} height={20} /> Mit Assistenten parallelisieren
             </h2>
             <p className="fine-print">
-              Füge Assistenten hinzu, um Aufgaben und Teilaufgaben auf eigene Spuren zu verteilen. Ziehe Aufgaben in
-              eine Spur oder wähle die Rolle direkt.
+              Füge Assistenten hinzu, um Aufgaben auf eigene Spuren zu verteilen. Gruppen mit Unterschritten werden
+              nur als Ganzes verschoben und zugewiesen.
             </p>
           </div>
           <div className="stepper">
@@ -258,7 +258,7 @@ export function TimePlanPage() {
         ) : (
           <p className="fine-print">
             Ohne Assistenten zeigt der Zeitplan die Hauptphasen. Mit Assistenten erscheinen einzelne Aufgaben und
-            Teilaufgaben mit Arbeits- und Wartezeiten.
+            Gruppen mit Unterschritten samt Arbeits- und Wartezeiten.
           </p>
         )}
         <div className="button-row">
@@ -285,16 +285,16 @@ export function TimePlanPage() {
         {timelineCount === 0 || !plan ? (
           <>
             <p className="fine-print">
-              Hauptphasen auf einer Zeitachse. Füge oben Assistenten hinzu, um Aufgaben und Teilaufgaben parallel zu
-              verteilen.
+              Hauptphasen auf einer Zeitachse. Füge oben Assistenten hinzu, um Aufgaben und Gruppen mit Unterschritten
+              auf Assistenten zu verteilen.
             </p>
             <FlowGraph phases={flow.phases} totalMinutes={flow.totalMinutes} />
           </>
         ) : (
           <>
             <p className="fine-print">
-              Spuren für Chef und Assistenten mit Aufgaben, Teilaufgaben, Start- und Lieferzeiten sowie markierten
-              Arbeits- und Wartezeiten.
+              Spuren für Chef und Assistenten mit Aufgaben, Gruppen mit Unterschritten, Start- und Lieferzeiten sowie
+              markierten Arbeits- und Wartezeiten.
             </p>
             <AssistantPlanTimeline plan={plan} phaseNames={phaseNames} onAssign={assignTask} />
           </>

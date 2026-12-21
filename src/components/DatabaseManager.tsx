@@ -297,7 +297,7 @@ export function DatabaseManager({
             <p className="fine-print">
               Zutaten, Geräte, Processings, Einheiten und Allergene liegen im Browser (IndexedDB) und lassen sich als JSON
               exportieren und zusammenführen. Processings beschreiben Tätigkeiten wie schälen, schneiden oder garen
-              und steuern die automatische Aufteilung in Teilaufgaben. Maschinenschnittstelle:{' '}
+              und steuern die automatische Aufteilung in Unterschritte. Maschinenschnittstelle:{' '}
               <code>window.kochcraft</code> (siehe <code>help()</code>).
             </p>
           </div>

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { BackLink } from './AppShell';
 import { EquipmentTag, RefIcon, useCatalogRefs } from './CatalogRef';
 import { StepTestChecklist } from './StepTestChecklist';
+import { TaskSubstepList } from './TaskSubstepList';
 import { BellIcon, CheckIcon, ClockIcon, PlusIcon, TimerIcon } from './Icons';
 import { playAlertTone, primeAudio } from '../lib/audio';
 import { notificationsSupported, notify, requestNotificationPermission } from '../lib/notifications';
@@ -555,6 +556,7 @@ export function AssistantRoleView({
                     </span>
                     <h3>{task.title}</h3>
                     <p>{task.instruction}</p>
+                    <TaskSubstepList substeps={task.substeps} />
                     <StepTestChecklist tests={task.tests} />
                     <div className="meta-row">
                       {task.durationMinutes !== undefined ? (

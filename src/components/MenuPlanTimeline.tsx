@@ -1,5 +1,6 @@
 import { useState, type DragEvent } from 'react';
 import { flowAxisTicks } from './FlowGraph';
+import { PlanGroupContent } from './PlanGroupContent';
 import {
   deriveMenuLaneWaits,
   menuCustomizationLabel,
@@ -51,6 +52,9 @@ function taskTooltip(plan: MenuPlan, task: MenuTask): string {
     `Start ${timeLabel(task.startOffsetMinutes)}`,
     `Ende ${timeLabel(menuTaskEndOffset(task))}`,
     menuTaskActivity(task) === 'waiting' ? 'Warten' : 'Arbeit',
+    ...(task.substeps && task.substeps.length > 0
+      ? [`Unterschritte: ${task.substeps.map((substep) => substep.title).join(', ')}`]
+      : []),
     ...(entryLabels.length > 0 ? [`Teller-Label: ${entryLabels.join('; ')}`] : []),
     ...(task.comment ? [`Notiz: ${task.comment}`] : []),
     ...deliveries,
@@ -60,7 +64,16 @@ function taskTooltip(plan: MenuPlan, task: MenuTask): string {
 export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTimelineProps) {
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
+  const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(() => new Set());
   const [zoom, setZoom] = useState(1);
+  const toggleGroup = (taskKey: string) => {
+    setCollapsedGroups((current) => {
+      const next = new Set(current);
+      if (next.has(taskKey)) next.delete(taskKey);
+      else next.add(taskKey);
+      return next;
+    });
+  };
   const timeLabel = (offset: number) => menuTimeLabel(offset, plan.serveAt);
   const changeZoom = (delta: number) => {
     setZoom((current) => Math.max(1, Math.min(4, Math.round((current + delta) * 2) / 2)));
@@ -118,7 +131,8 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
         <span className="fine-print">
           {plan.serveAt
             ? `Uhrzeiten beziehen sich auf das Servieren um ${plan.serveAt} Uhr.`
-            : 'Zeiten relativ zum Servieren. Lege eine Servierzeit fest, um Uhrzeiten anzuzeigen.'}
+            : 'Zeiten relativ zum Servieren. Lege eine Servierzeit fest, um Uhrzeiten anzuzeigen.'}{' '}
+          Gruppen mit Unterschritten werden nur als Ganzes verschoben.
         </span>
         <div className="plan-zoom-controls" role="group" aria-label="Zeitplan-Zoom">
           <button
@@ -219,11 +233,13 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                   const activity = menuTaskActivity(task);
                   const activePercent = span > 0 ? (active / span) * 100 : 100;
                   const waitPercent = span > 0 ? (wait / span) * 100 : 0;
+                  const hasSubsteps = Boolean(task.substeps && task.substeps.length > 0);
+                  const collapsed = collapsedGroups.has(task.key);
                   return (
                     <div
                       key={task.key}
-                      className={`plan-lane-task plan-lane-task-${activity}${draggingTask === task.key ? ' plan-lane-task-dragging' : ''}`}
-                      style={spanStyle(start, end, 3)}
+                      className={`plan-lane-task plan-lane-task-${activity}${hasSubsteps ? ' plan-lane-task-group' : ''}${hasSubsteps && collapsed ? ' plan-lane-task-collapsed' : ''}${draggingTask === task.key ? ' plan-lane-task-dragging' : ''}`}
+                      style={spanStyle(start, end, hasSubsteps ? 6 : 3)}
                       draggable
                       onDragStart={(event) => handleDragStart(event, task)}
                       onDragEnd={() => {
@@ -242,7 +258,16 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                           style={{ left: `${activePercent}%`, width: `${waitPercent}%` }}
                         />
                       ) : null}
-                      <span className="plan-lane-task-label">{task.title}</span>
+                      {hasSubsteps && task.substeps ? (
+                        <PlanGroupContent
+                          title={task.title}
+                          substeps={task.substeps}
+                          collapsed={collapsed}
+                          onToggle={() => toggleGroup(task.key)}
+                        />
+                      ) : (
+                        <span className="plan-lane-task-label">{task.title}</span>
+                      )}
                     </div>
                   );
                 })}
@@ -325,13 +350,32 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                           : 'Warten'
                         : 'Arbeit'}
                     </span>
-                    {task.parentTaskKey ? <span className="pill pill-soft">Teilaufgabe</span> : null}
+                    {task.substeps && task.substeps.length > 0 ? (
+                      <span className="pill pill-soft">{task.substeps.length} Unterschritte</span>
+                    ) : null}
                   </div>
                   <span className="fine-print">
                     {entry ? `${entry.courseTitle} · ${entry.recipe.title} · ` : ''}
                     {kindLabel} · Start {timeLabel(task.startOffsetMinutes)} · Ende{' '}
                     {timeLabel(menuTaskEndOffset(task))}
                   </span>
+                  {task.substeps && task.substeps.length > 0 ? (
+                    <ul className="plan-task-substeps">
+                      {task.substeps.map((substep, index) => (
+                        <li key={`${substep.id}-${index}`}>
+                          <strong>{substep.title}</strong>
+                          {typeof substep.durationMinutes === 'number' ? (
+                            <span className="fine-print">
+                              {formatMinutes(Math.round(substep.durationMinutes))}
+                            </span>
+                          ) : null}
+                          {substep.instruction && substep.instruction !== substep.title ? (
+                            <span className="fine-print">{substep.instruction}</span>
+                          ) : null}
+                        </li>
+                      ))}
+                    </ul>
+                  ) : null}
                   {taskLabels.length > 0 ? (
                     <div className="menu-dish-labels">
                       {taskLabels.map((label) => (
