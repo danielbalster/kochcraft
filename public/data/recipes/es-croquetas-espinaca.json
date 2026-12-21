@@ -339,7 +339,11 @@
         {
           "id": "paniermehl"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1.25
+      }
     },
     {
       "id": "croquetas-frittieren",
@@ -364,7 +368,11 @@
           "description": "Die Croquetas sind gleichmäßig goldbraun."
         }
       ],
-      "alertText": "Fertig! Croquetas de espinaca heiß servieren."
+      "alertText": "Fertig! Croquetas de espinaca heiß servieren.",
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 0.6666666666666666
+      }
     }
   ]
 }

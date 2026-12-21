@@ -508,7 +508,11 @@
           "form": "als Klebepaste"
         }
       ],
-      "alertText": "Alle Rollen sind gewickelt. Jetzt das Öl erhitzen."
+      "alertText": "Alle Rollen sind gewickelt. Jetzt das Öl erhitzen.",
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1.25
+      }
     },
     {
       "id": "frittieren",
@@ -552,7 +556,11 @@
           "label": "Optische Prüfung",
           "description": "Oberfläche und Rand sind goldbraun und knusprig."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1
+      }
     },
     {
       "id": "servieren",

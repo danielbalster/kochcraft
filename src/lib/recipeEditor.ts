@@ -6,6 +6,7 @@ import type {
   IngredientPrepRequirement,
   PreparationSubtask,
   PreparationTask,
+  ProductionRate,
   Recipe,
   SeasonTag,
   StepTest,
@@ -252,9 +253,35 @@ function normalizeFlowVariants(
   return entries.length > 0 ? Object.fromEntries(entries) : undefined;
 }
 
+function normalizeProductionRate(value: unknown): ProductionRate | undefined {
+  if (!value || typeof value !== 'object') return undefined;
+  const record = value as Record<string, unknown>;
+  const itemCount =
+    typeof record.itemCount === 'number' && Number.isFinite(record.itemCount)
+      ? record.itemCount
+      : undefined;
+  const minutesPerItem =
+    typeof record.minutesPerItem === 'number' && Number.isFinite(record.minutesPerItem)
+      ? record.minutesPerItem
+      : undefined;
+  if (!itemCount || itemCount < 1 || !minutesPerItem || minutesPerItem <= 0) return undefined;
+  const setupMinutes =
+    typeof record.setupMinutes === 'number' &&
+    Number.isFinite(record.setupMinutes) &&
+    record.setupMinutes > 0
+      ? record.setupMinutes
+      : undefined;
+  return {
+    itemCount,
+    minutesPerItem,
+    ...(setupMinutes !== undefined ? { setupMinutes } : {}),
+  };
+}
+
 function normalizeCookingStep<T extends CookingStep>(step: T): T {
   return {
     ...step,
+    productionRate: normalizeProductionRate(step.productionRate),
     dependsOnStepIds: normalizeRelationIds(step.dependsOnStepIds),
     dependsOnPreparationIds: normalizeRelationIds(step.dependsOnPreparationIds),
     tests: normalizeStepTests(step.tests),
@@ -298,6 +325,7 @@ function normalizePreparationTask(task: PreparationTask): PreparationTask {
     : [];
   return {
     ...task,
+    productionRate: normalizeProductionRate(task.productionRate),
     beforeStepId: normalizeOptionalRef(task.beforeStepId),
     dependsOnPreparationIds: normalizeRelationIds(task.dependsOnPreparationIds),
     subtasks: subtasks.length ? subtasks : undefined,

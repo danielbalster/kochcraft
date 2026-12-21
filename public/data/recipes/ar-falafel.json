@@ -363,7 +363,11 @@
           "form": "Pfeffer"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Falafel frittieren."
+      "alertText": "Alles erledigt. Weiter mit: Falafel frittieren.",
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1.25
+      }
     },
     {
       "id": "falafel-frittieren",
@@ -391,7 +395,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1.25
+      }
     },
     {
       "id": "abtropfen",

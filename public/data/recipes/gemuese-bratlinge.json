@@ -296,7 +296,11 @@
           "id": "kartoffeln",
           "form": "geformt"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 0.75
+      }
     },
     {
       "id": "bratlinge-braten",
@@ -323,7 +327,11 @@
           "label": "Optische Prüfung",
           "description": "Oberfläche und Rand sind goldbraun und knusprig."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 2.25
+      }
     },
     {
       "id": "servieren",

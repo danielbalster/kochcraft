@@ -440,7 +440,11 @@
           "id": "kaese"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Überbacken."
+      "alertText": "Alles erledigt. Weiter mit: Überbacken.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1
+      }
     },
     {
       "id": "backen",
@@ -461,7 +465,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 2.25
+      }
     },
     {
       "id": "servieren",

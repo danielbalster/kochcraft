@@ -427,7 +427,11 @@
           "id": "mais"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Goldbraun ausbacken."
+      "alertText": "Alles erledigt. Weiter mit: Goldbraun ausbacken.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 0.75
+      }
     },
     {
       "id": "backen",
@@ -449,7 +453,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1.5
+      }
     },
     {
       "id": "servieren",

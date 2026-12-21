@@ -942,3 +942,34 @@ test('menu plan honors preparation and step dependencies across lanes', () => {
   assert.ok(stepA.startOffsetMinutes + menuTaskSpanMinutes(stepA) <= stepB.startOffsetMinutes);
   assert.ok(prepB.startOffsetMinutes + menuTaskSpanMinutes(prepB) <= stepB.startOffsetMinutes);
 });
+
+test('menu scheduler pipelines rated preparation and cooking steps backwards from serving', () => {
+  const main = recipeB();
+  main.preparation[0] = {
+    ...main.preparation[0],
+    productionRate: { itemCount: 4, minutesPerItem: 2, setupMinutes: 2 },
+  };
+  main.steps[0] = {
+    ...main.steps[0],
+    productionRate: { itemCount: 4, minutesPerItem: 3, setupMinutes: 3 },
+  };
+  const menu = sampleMenu(2);
+  const plan = buildMenuPlan({
+    menu,
+    recipesById: new Map([
+      ['menu-salad', recipeA()],
+      ['menu-main', main],
+    ]),
+  });
+  const prep = plan.tasks.find((task) => task.entryId === 'entry-b' && task.kind === 'preparation');
+  const step = plan.tasks.find((task) => task.entryId === 'entry-b' && task.sourceId === 'braten');
+  assert.ok(prep);
+  assert.ok(step);
+  assert.ok(step.startOffsetMinutes < menuTaskEndOffset(prep));
+  const handoff = plan.handoffs.find(
+    (entry) => entry.fromTaskKey === prep.key && entry.toTaskKey === step.key,
+  );
+  assert.ok(handoff);
+  assert.equal(handoff.deadlineOffsetMinutes, step.startOffsetMinutes);
+  assert.ok(menuTaskEndOffset(step) <= 0.001);
+});

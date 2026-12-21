@@ -32,3 +32,6 @@
 - [x] Group multi-action cooking steps, render neutral group frames with busy/waiting substeps and normalize combined salt and pepper seasoning to `Würzen` with targeted tests.
 - [x] Derive grouped task activity and active minutes from substeps, tighten pure wait matching and add a regression test.
 - [x] Stack overlapping task spans in role lanes into sub-rows in the Gantt timelines and add a regression test.
+- [x] Add `ProductionRate` to preparation tasks, cooking steps, assistant tasks and menu tasks with editor fields, normalization and validation.
+- [x] Implement pipeline overlap in assistant and menu schedulers with first-item handoff deadlines and hard-dependency fallback.
+- [x] Seed production rates broadly for countable batch items and add targeted scheduler, validation and content tests.

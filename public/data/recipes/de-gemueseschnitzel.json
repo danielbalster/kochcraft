@@ -370,7 +370,12 @@
             "schuessel"
           ]
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 2,
+        "setupMinutes": 2
+      }
     }
   ],
   "steps": [
@@ -458,7 +463,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 2.5
+      }
     },
     {
       "id": "servieren",

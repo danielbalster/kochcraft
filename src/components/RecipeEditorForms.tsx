@@ -16,6 +16,7 @@ import type {
   IngredientPrepRequirement,
   Phase,
   PreparationTask,
+  ProductionRate,
   Recipe,
   RecipeEquipment,
   StepTest,
@@ -960,6 +961,102 @@ export function PhaseListEditor({
   );
 }
 
+function formatRateTotal(minutes: number): string {
+  return `${Number(minutes.toFixed(2))}`;
+}
+
+export function ProductionRateEditor({
+  rate,
+  durationMinutes,
+  onChange,
+}: {
+  rate?: ProductionRate;
+  durationMinutes?: number;
+  onChange: (next: ProductionRate | undefined) => void;
+}) {
+  if (!rate) {
+    const defaultCount = 4;
+    return (
+      <div className="field field-wide">
+        <span>Produktionsrate</span>
+        <div className="editor-row-actions">
+          <span className="fine-print">Gleiche Stücke im Takt, z. B. Panierstraße oder Bratlinge.</span>
+          <button
+            type="button"
+            className="button button-small button-ghost"
+            onClick={() =>
+              onChange({
+                itemCount: defaultCount,
+                minutesPerItem: durationMinutes ? durationMinutes / defaultCount : 1,
+              })
+            }
+          >
+            Produktionsrate hinzufügen
+          </button>
+        </div>
+      </div>
+    );
+  }
+  const setup = rate.setupMinutes ?? 0;
+  const total = setup + rate.itemCount * rate.minutesPerItem;
+  const update = (patch: Partial<ProductionRate>) => {
+    const next: ProductionRate = { ...rate, ...patch };
+    if (next.setupMinutes === undefined || next.setupMinutes <= 0) delete next.setupMinutes;
+    onChange(next);
+  };
+  return (
+    <div className="field field-wide">
+      <span>Produktionsrate</span>
+      <div className="form-grid form-grid-compact">
+        <label className="field">
+          <span>Stückzahl</span>
+          <input
+            className="input"
+            type="number"
+            min={1}
+            step={1}
+            value={rate.itemCount}
+            onChange={(e) => update({ itemCount: Number(e.target.value) })}
+          />
+        </label>
+        <label className="field">
+          <span>Min. pro Stück</span>
+          <input
+            className="input"
+            type="number"
+            min={0}
+            step="any"
+            value={rate.minutesPerItem}
+            onChange={(e) => update({ minutesPerItem: Number(e.target.value) })}
+          />
+        </label>
+        <label className="field">
+          <span>Rüstzeit (Min.)</span>
+          <input
+            className="input"
+            type="number"
+            min={0}
+            step="any"
+            value={rate.setupMinutes ?? ''}
+            onChange={(e) => update({ setupMinutes: e.target.value === '' ? undefined : Number(e.target.value) })}
+          />
+        </label>
+      </div>
+      <div className="editor-row-actions">
+        <span className="fine-print">
+          Ergibt {formatRateTotal(total)} Min.
+          {durationMinutes !== undefined && Math.abs(total - durationMinutes) > 0.01
+            ? ` · Dauer ist ${durationMinutes} Min.`
+            : ''}
+        </span>
+        <button type="button" className="button button-small button-ghost" onClick={() => onChange(undefined)}>
+          Produktionsrate entfernen
+        </button>
+      </div>
+    </div>
+  );
+}
+
 export function PreparationListEditor({
   tasks,
   onChange,
@@ -1109,6 +1206,11 @@ export function PreparationListEditor({
                     }
                   />
                 </label>
+                <ProductionRateEditor
+                  rate={task.productionRate}
+                  durationMinutes={task.durationMinutes}
+                  onChange={(productionRate) => update(index, { productionRate })}
+                />
                 <label className="field field-wide">
                   <span>Beschreibung</span>
                   <textarea
@@ -1653,6 +1755,11 @@ export function StepListEditor({
                     }
                   />
                 </label>
+                <ProductionRateEditor
+                  rate={step.productionRate}
+                  durationMinutes={step.durationMinutes}
+                  onChange={(productionRate) => update(index, { productionRate })}
+                />
                 <label className="field">
                   <span>Gerätezustand</span>
                   <input

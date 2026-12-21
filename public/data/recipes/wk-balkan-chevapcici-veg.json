@@ -272,7 +272,11 @@
           "id": "hack",
           "form": "zu Röllchen geformt"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 0.6666666666666666
+      }
     },
     {
       "id": "braten",
@@ -299,7 +303,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1
+      }
     },
     {
       "id": "servieren",

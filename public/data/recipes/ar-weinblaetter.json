@@ -325,7 +325,11 @@
           "form": "Rundkornreis"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Weinblätter garen."
+      "alertText": "Alles erledigt. Weiter mit: Weinblätter garen.",
+      "productionRate": {
+        "itemCount": 30,
+        "minutesPerItem": 0.8333333333333334
+      }
     },
     {
       "id": "rollen-garen",
@@ -353,7 +357,11 @@
           "form": "Olivenöl"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Abkühlen und servieren."
+      "alertText": "Alles erledigt. Weiter mit: Abkühlen und servieren.",
+      "productionRate": {
+        "itemCount": 30,
+        "minutesPerItem": 1.4
+      }
     },
     {
       "id": "abkuehlen",

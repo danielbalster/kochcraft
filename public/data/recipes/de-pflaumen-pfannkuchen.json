@@ -415,7 +415,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 2
+      }
     },
     {
       "id": "servieren",
@@ -431,7 +435,11 @@
           "id": "puderzucker"
         }
       ],
-      "alertText": "Fertig! Pflaumen-Pfannkuchen servieren."
+      "alertText": "Fertig! Pflaumen-Pfannkuchen servieren.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 0.5
+      }
     }
   ]
 }

@@ -355,7 +355,11 @@
           "id": "hackfleisch"
         }
       ],
-      "alertText": "Alle Sarma sind gerollt. Jetzt schmoren."
+      "alertText": "Alle Sarma sind gerollt. Jetzt schmoren.",
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 2.0833333333333335
+      }
     },
     {
       "id": "schmoren",
@@ -393,7 +397,11 @@
           "id": "hackfleisch"
         }
       ],
-      "alertText": "Die Sarma sind weich geschmort."
+      "alertText": "Die Sarma sind weich geschmort.",
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 4.583333333333333
+      }
     },
     {
       "id": "servieren",

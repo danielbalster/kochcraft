@@ -1,5 +1,5 @@
 import { findSubRecipeCycle } from './subRecipes.ts';
-import type { Ingredient, PreparationTask, Recipe, StepTest } from './types';
+import type { Ingredient, PreparationTask, ProductionRate, Recipe, StepTest } from './types';
 
 export type ValidationSection =
   | 'basics'
@@ -70,6 +70,37 @@ function validateStepTests(
     if (test.targetValue !== undefined && (!Number.isFinite(test.targetValue) || test.targetValue < 0)) {
       add(context, `Zielwert von Prüfung "${test.label || test.id}" in ${label} darf nicht negativ sein.`);
     }
+  }
+}
+
+function validateProductionRate(
+  rate: ProductionRate | undefined,
+  durationMinutes: number | undefined,
+  add: (section: ValidationSection, message: string) => void,
+  context: ValidationSection,
+  label: string,
+): void {
+  if (!rate) return;
+  if (!Number.isInteger(rate.itemCount) || rate.itemCount < 1) {
+    add(context, `Produktionsrate von ${label} braucht eine ganze Stückzahl ab 1.`);
+  }
+  if (!Number.isFinite(rate.minutesPerItem) || rate.minutesPerItem <= 0) {
+    add(context, `Produktionsrate von ${label} muss länger als 0 Minuten pro Stück sein.`);
+  }
+  if (rate.setupMinutes !== undefined && (!Number.isFinite(rate.setupMinutes) || rate.setupMinutes < 0)) {
+    add(context, `Rüstzeit der Produktionsrate von ${label} darf nicht negativ sein.`);
+  }
+  if (!Number.isFinite(rate.itemCount) || !Number.isFinite(rate.minutesPerItem)) return;
+  const total = (rate.setupMinutes ?? 0) + rate.itemCount * rate.minutesPerItem;
+  if (durationMinutes === undefined) {
+    add(context, `${label} hat eine Produktionsrate, aber keine Dauer.`);
+    return;
+  }
+  if (Math.abs(total - durationMinutes) > 0.01) {
+    add(
+      context,
+      `Produktionsrate von ${label} ergibt ${total} Minuten (Rüstzeit plus Stückzahl mal Minuten pro Stück), die Dauer ist aber ${durationMinutes} Minuten.`,
+    );
   }
 }
 
@@ -320,6 +351,13 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
       'Vorbereitung',
     );
     validateStepTests(task.tests, add, 'preparation', `Aufgabe "${task.title || task.id}"`);
+    validateProductionRate(
+      task.productionRate,
+      task.durationMinutes,
+      add,
+      'preparation',
+      `Aufgabe "${task.title || task.id}"`,
+    );
     validatePreparationSubtasks(
       task,
       add,
@@ -378,6 +416,13 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
       'Vorbereitung',
     );
     validateStepTests(step.tests, add, 'steps', `Schritt "${step.title || step.id}"`);
+    validateProductionRate(
+      step.productionRate,
+      step.durationMinutes,
+      add,
+      'steps',
+      `Schritt "${step.title || step.id}"`,
+    );
     if (step.variants) {
       for (const [key, variant] of Object.entries(step.variants)) {
         validateStepTests(
@@ -444,6 +489,13 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
           add('steps', `Dauer von "${step.title || step.id}" in Ablaufvariante "${key}" darf nicht negativ sein.`);
         }
         validateStepTests(step.tests, add, 'steps', `Schritt "${step.title || step.id}" in Ablaufvariante "${key}"`);
+        validateProductionRate(
+          step.productionRate,
+          step.durationMinutes,
+          add,
+          'steps',
+          `Schritt "${step.title || step.id}" in Ablaufvariante "${key}"`,
+        );
         for (const replacedId of step.replacesStepIds ?? []) {
           if (!baseStepIds.has(replacedId)) {
             add('steps', `Ablaufvariante "${key}" ersetzt unbekannten Schritt "${replacedId}".`);
@@ -652,6 +704,13 @@ function validateCompiler(
           'compiler',
           `Schritt "${step.title || step.id}" in Option "${option.name || option.id}"`,
         );
+        validateProductionRate(
+          step.productionRate,
+          step.durationMinutes,
+          add,
+          'compiler',
+          `Schritt "${step.title || step.id}" in Option "${option.name || option.id}"`,
+        );
         if (step.variants) {
           for (const [key, variant] of Object.entries(step.variants)) {
             validateStepTests(
@@ -693,6 +752,13 @@ function validateCompiler(
           );
           validateStepTests(
             task.tests,
+            add,
+            'compiler',
+            `Vorbereitungsaufgabe "${task.title || task.id}" in Option "${option.name || option.id}"`,
+          );
+          validateProductionRate(
+            task.productionRate,
+            task.durationMinutes,
             add,
             'compiler',
             `Vorbereitungsaufgabe "${task.title || task.id}" in Option "${option.name || option.id}"`,

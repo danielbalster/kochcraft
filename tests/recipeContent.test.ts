@@ -320,3 +320,33 @@ test('validation reports unknown, self and cyclic dependency references', () => 
   assert.match(messages, /Schritt-Abhängigkeitszyklus/);
   assert.match(messages, /unbekannten Schritt/);
 });
+
+test('seed recipes carry production rates where items are produced in batches', () => {
+  const { recipes } = loadRecipes();
+  const rated = recipes.filter(
+    (recipe) =>
+      (recipe.preparation ?? []).some((task) => task.productionRate) ||
+      recipe.steps.some((step) => step.productionRate),
+  );
+  assert.ok(rated.length >= 30, `expected broad seed production rates, got ${rated.length}`);
+  const schnitzelIds = [
+    'de-wiener-schnitzel',
+    'de-haehnchen-schnitzel',
+    'de-sellerie-schnitzel',
+    'de-zucchini-schnitzel',
+    'de-gemueseschnitzel',
+  ];
+  for (const id of schnitzelIds) {
+    const recipe = recipes.find((entry) => entry.id === id);
+    assert.ok(recipe, `${id} exists`);
+    const panier = recipe.preparation.find((task) => task.id === 'panierstrasse');
+    assert.equal(panier?.productionRate?.itemCount, 4, `${id} Panierstraße produces four items`);
+    const fryStep = recipe.steps.find((step) => step.productionRate);
+    assert.equal(fryStep?.productionRate?.itemCount, 4, `${id} frying step consumes four items`);
+  }
+  const frikadellen = recipes.find((entry) => entry.id === 'de-frikadellen');
+  const formStep = frikadellen?.steps.find((step) => step.id === 'frikadellen-formen');
+  const fryStep = frikadellen?.steps.find((step) => step.id === 'frikadellen-braten');
+  assert.equal(formStep?.productionRate?.itemCount, 8);
+  assert.equal(fryStep?.productionRate?.itemCount, 8);
+});

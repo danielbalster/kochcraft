@@ -32,3 +32,4 @@
 - [x] Add reorder controls for ingredients, preparation tasks, Unterschritte and steps.
 - [x] Add preparation-to-preparation, step-to-step and step-to-preparation dependency fields with validation.
 - [x] Carry dependencies through normalization, sub-recipe prefixing, compiler copying, assistant and menu scheduling.
+- [x] Add editable production rates to preparation tasks and cooking steps with normalization and validation.

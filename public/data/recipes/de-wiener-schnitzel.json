@@ -306,7 +306,12 @@
             "schuessel"
           ]
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 2,
+        "setupMinutes": 2
+      }
     }
   ],
   "steps": [
@@ -388,7 +393,11 @@
           "targetValue": 60,
           "unit": "°C"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 3
+      }
     },
     {
       "id": "servieren",

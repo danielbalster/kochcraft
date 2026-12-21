@@ -266,7 +266,11 @@
           "label": "Optische Prüfung",
           "description": "Die Tortilla ist außen goldbraun und innen noch etwas saftig."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 6,
+        "minutesPerItem": 2.1666666666666665
+      }
     },
     {
       "id": "tortilla-servieren",
@@ -284,7 +288,11 @@
           "id": "petersilie"
         }
       ],
-      "alertText": "Fertig! Tortilla española servieren."
+      "alertText": "Fertig! Tortilla española servieren.",
+      "productionRate": {
+        "itemCount": 6,
+        "minutesPerItem": 0.8333333333333334
+      }
     }
   ]
 }

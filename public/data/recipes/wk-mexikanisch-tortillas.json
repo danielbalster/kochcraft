@@ -257,7 +257,11 @@
           "id": "mehl"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Tortillas ausbacken."
+      "alertText": "Alles erledigt. Weiter mit: Tortillas ausbacken.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1.25
+      }
     },
     {
       "id": "ausbacken",
@@ -271,7 +275,11 @@
         "schoepfer"
       ],
       "equipmentState": "Mittlere bis hohe Hitze, ohne Fett",
-      "alertText": "Alles erledigt. Weiter mit: Servieren."
+      "alertText": "Alles erledigt. Weiter mit: Servieren.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1.5
+      }
     },
     {
       "id": "servieren",

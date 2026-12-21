@@ -429,7 +429,11 @@
           "id": "mais"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Goldbraun ausbacken."
+      "alertText": "Alles erledigt. Weiter mit: Goldbraun ausbacken.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 0.75
+      }
     },
     {
       "id": "backen",
@@ -465,6 +469,10 @@
             "plancha"
           ]
         }
+      },
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1.5
       }
     },
     {

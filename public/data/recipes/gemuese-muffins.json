@@ -382,7 +382,11 @@
           "id": "mehl",
           "form": "Teig"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 0.3333333333333333
+      }
     },
     {
       "id": "backen",
@@ -409,7 +413,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 2.0833333333333335
+      }
     },
     {
       "id": "abkuehlen",

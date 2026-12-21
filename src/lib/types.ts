@@ -241,11 +241,18 @@ export interface PreparationSubtask {
   tests?: StepTest[];
 }
 
+export interface ProductionRate {
+  itemCount: number;
+  minutesPerItem: number;
+  setupMinutes?: number;
+}
+
 export interface PreparationTask {
   id: string;
   title: string;
   description?: string;
   durationMinutes?: number;
+  productionRate?: ProductionRate;
   ingredientIds?: string[];
   equipmentIds?: string[];
   beforeStepId?: string;
@@ -279,6 +286,7 @@ export interface CookingStep {
   title: string;
   instruction: string;
   durationMinutes?: number;
+  productionRate?: ProductionRate;
   concurrent?: boolean;
   dependsOnStepIds?: string[];
   dependsOnPreparationIds?: string[];
@@ -456,6 +464,7 @@ export interface AssistantTask {
   parentTaskId?: string;
   substeps?: TaskSubstep[];
   durationMinutes?: number;
+  productionRate?: ProductionRate;
   startOffsetMinutes: number;
   earliestStartMinutes?: number;
   ingredientIds: string[];
@@ -611,6 +620,7 @@ export interface MenuTask {
   parentTaskKey?: string;
   substeps?: TaskSubstep[];
   durationMinutes?: number;
+  productionRate?: ProductionRate;
   startOffsetMinutes: number;
   ingredientIds: string[];
   ingredientForms?: Record<string, string>;

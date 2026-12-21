@@ -416,7 +416,11 @@
           "form": "Mais-Tortillas"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Tacos füllen."
+      "alertText": "Alles erledigt. Weiter mit: Tacos füllen.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 0.5
+      }
     },
     {
       "id": "tacos-fuellen",
@@ -454,7 +458,11 @@
           "form": "Limette"
         }
       ],
-      "alertText": "Fertig! Guten Appetit."
+      "alertText": "Fertig! Guten Appetit.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 0.625
+      }
     }
   ]
 }

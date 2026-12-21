@@ -77,3 +77,4 @@
 - [x] Add Lágrimas de pollo, Alitas de pollo, Tortilla española, Jamón Serrano, Jamón Ibérico, Aceitunas and the dips Aioli, Mojo verde and Mojo rojo with ingredients, previews and corrected images for Dátiles con bacon, Chorizo al vino and Huevos rotos.
 - [x] Add the `Panierstraße` preparation task with Unterschritte `Flach klopfen`, `Mehlen`, `Eiern` and `Panieren` to all five schnitzel recipes and verify tests, type check and build.
 - [x] Remove generic `Zutaten vorbereiten` preparation tasks and duplicate breading steps from the schnitzel recipes, put `Arbeitsplatz einrichten` first, and align phases, descriptions and equipment.
+- [x] Add production rates to countable batch recipes such as schnitzel, meatballs, dumplings, pancakes, croquettes, rolls, tortillas, tapas and muffins.

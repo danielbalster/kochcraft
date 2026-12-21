@@ -242,7 +242,11 @@
           "form": "als Füllung"
         }
       ],
-      "nextHint": "Klöße formen und bereitstellen."
+      "nextHint": "Klöße formen und bereitstellen.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1.25
+      }
     },
     {
       "id": "kloesse-garen",
@@ -261,7 +265,11 @@
         "schoepfer"
       ],
       "equipmentState": "leicht kochend",
-      "alertText": "Klöße sind fertig. Mit dem Schaumlöffel herausheben."
+      "alertText": "Klöße sind fertig. Mit dem Schaumlöffel herausheben.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 2.5
+      }
     }
   ]
 }

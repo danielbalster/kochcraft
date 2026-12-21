@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
+import { validateRecipe } from '../src/lib/recipeValidation.ts';
 import {
   applyRolePlan,
   buildAssistantPlan,
@@ -11,6 +12,9 @@ import {
   deriveLaneWaits,
   handoffsForTask,
   layoutTimelineRows,
+  pipelineConsumerStart,
+  pipelineProducerLatestStart,
+  productionRateTotalMinutes,
   roleTasks,
   splitPreparationTask,
   taskActiveMinutes,
@@ -797,4 +801,77 @@ test('steak and ale pie lane tasks never overlap in time or within a timeline ro
       }
     }
   }
+});
+
+
+test('production rates pipeline producer and consumer tasks and fall back without a matching rate', () => {
+  const recipe = sampleRecipe();
+  recipe.phases = [{ id: 'vorbereiten', name: 'Vorbereiten', startMinute: 0, durationMinutes: 30 }];
+  recipe.preparation = [
+    {
+      id: 'panierstrasse',
+      title: 'Panierstraße',
+      durationMinutes: 10,
+      productionRate: { itemCount: 4, minutesPerItem: 2, setupMinutes: 2 },
+      ingredientIds: ['zwiebel'],
+      equipmentIds: ['messer'],
+    },
+  ];
+  recipe.steps = [
+    {
+      id: 'braten',
+      phaseId: 'vorbereiten',
+      title: 'Panierte Stücke braten',
+      instruction: 'Panierte Stücke knusprig braten.',
+      durationMinutes: 16,
+      productionRate: { itemCount: 4, minutesPerItem: 4 },
+      equipmentIds: ['topf', 'herd'],
+      ingredients: [{ id: 'zwiebel' }],
+    },
+  ];
+  const plan = buildAssistantPlan({
+    recipe,
+    scenario: sampleScenario(1),
+    taskAssignments: { 'prep:panierstrasse': 'assist-1', 'step:braten': 'chef' },
+  });
+  const prep = plan.tasks.find((task) => task.id === 'prep:panierstrasse');
+  const fry = plan.tasks.find((task) => task.id === 'step:braten');
+  assert.ok(prep);
+  assert.ok(fry);
+  assert.deepEqual(prep.productionRate, { itemCount: 4, minutesPerItem: 2, setupMinutes: 2 });
+  assert.equal(productionRateTotalMinutes(prep.productionRate!), 10);
+  assert.equal(prep.startOffsetMinutes, 0);
+  assert.equal(fry.startOffsetMinutes, 4);
+  assert.ok(fry.startOffsetMinutes < taskEndOffset(prep));
+  const handoff = plan.handoffs.find(
+    (entry) => entry.fromTaskId === prep.id && entry.toTaskId === fry.id,
+  );
+  assert.ok(handoff);
+  assert.equal(handoff.deadlineOffsetMinutes, fry.startOffsetMinutes);
+  assert.equal(pipelineConsumerStart(prep.startOffsetMinutes, prep, fry), 4);
+  assert.equal(pipelineProducerLatestStart(fry.startOffsetMinutes, prep, fry), 0);
+
+  recipe.steps[0] = { ...recipe.steps[0], productionRate: undefined };
+  const fallback = buildAssistantPlan({
+    recipe,
+    scenario: sampleScenario(1),
+    taskAssignments: { 'prep:panierstrasse': 'assist-1', 'step:braten': 'chef' },
+  });
+  const fallbackStep = fallback.tasks.find((task) => task.id === 'step:braten');
+  assert.ok(fallbackStep);
+  assert.ok(fallbackStep.startOffsetMinutes >= 10);
+});
+
+test('production rate validation checks setup plus items against duration', () => {
+  const recipe = sampleRecipe();
+  recipe.preparation[0].durationMinutes = 10;
+  recipe.preparation[0].productionRate = { itemCount: 4, minutesPerItem: 2, setupMinutes: 2 };
+  recipe.steps[0].durationMinutes = 15;
+  recipe.steps[0].productionRate = { itemCount: 4, minutesPerItem: 3, setupMinutes: 3 };
+  const issues = validateRecipe(recipe);
+  assert.equal(issues.length, 0);
+  recipe.preparation[0].productionRate = { itemCount: 4, minutesPerItem: 2, setupMinutes: 4 };
+  const messages = validateRecipe(recipe).map((issue) => issue.message).join(' | ');
+  assert.match(messages, /Produktionsrate/);
+  assert.match(messages, /Dauer ist aber 10 Minuten/);
 });

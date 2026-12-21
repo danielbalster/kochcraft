@@ -670,7 +670,11 @@
           "form": "Pfeffer"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Zwiebel-Pickles und Kräuter-Aioli anrühren."
+      "alertText": "Alles erledigt. Weiter mit: Zwiebel-Pickles und Kräuter-Aioli anrühren.",
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 3.75
+      }
     },
     {
       "id": "pickles-und-aioli",
@@ -785,7 +789,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 3
+      }
     },
     {
       "id": "burger-bauen",

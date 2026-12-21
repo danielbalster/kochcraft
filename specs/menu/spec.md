@@ -130,6 +130,8 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - All user-facing labels, instructions and errors are German; screens are mobile-first and usable in bright and dark themes.
 - The feature works offline after the app has loaded and needs no backend or inter-device sync.
 
+- The global scheduler honors production rates for preparation tasks and cooking steps: rated producer and consumer tasks with matching item counts overlap from first-item readiness with first-item handoff deadlines, and unmatched pairs keep a hard dependency.
+
 ## Success Criteria
 
 - A user creates a named menu with salad, main course and dessert, configures each recipe's portions and compilers, and reloads the page with the menu intact.

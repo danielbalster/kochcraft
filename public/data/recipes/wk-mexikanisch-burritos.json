@@ -470,7 +470,11 @@
           "id": "tortillas"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Burritos goldbraun rösten."
+      "alertText": "Alles erledigt. Weiter mit: Burritos goldbraun rösten.",
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 1.5
+      }
     },
     {
       "id": "roesten",
@@ -497,7 +501,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 1.5
+      }
     }
   ]
 }

@@ -262,7 +262,11 @@
           "id": "hackfleisch",
           "form": "geformt"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1
+      }
     },
     {
       "id": "frikadellen-braten",
@@ -291,7 +295,11 @@
           "targetValue": 70,
           "unit": "°C"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 2
+      }
     },
     {
       "id": "servieren",

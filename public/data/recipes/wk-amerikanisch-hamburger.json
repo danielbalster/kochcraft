@@ -325,7 +325,11 @@
           "form": "Pfeffer"
         }
       ],
-      "alertText": "Alles erledigt. Weiter mit: Belag und Sauce vorbereiten."
+      "alertText": "Alles erledigt. Weiter mit: Belag und Sauce vorbereiten.",
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 2
+      }
     },
     {
       "id": "gemuese-und-sauce",
@@ -405,7 +409,11 @@
           "targetValue": 70,
           "unit": "°C"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 2.5
+      }
     },
     {
       "id": "broetchen-toasten",

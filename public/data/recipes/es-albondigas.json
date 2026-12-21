@@ -294,7 +294,11 @@
         {
           "id": "mehl"
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1.25
+      }
     },
     {
       "id": "bällchen-anbraten",
@@ -321,7 +325,11 @@
           "label": "Optische Prüfung",
           "description": "Die Bällchen sind rundum kräftig angebraten."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 0.6666666666666666
+      }
     },
     {
       "id": "sauce-anbraten",

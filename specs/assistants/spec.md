@@ -37,6 +37,7 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
   - Assistant role names derive from their lane; fallback names are `Assistenz 1`, `Assistenz 2` and so on.
   - Task assignments made in the recipe time plan override the automatic role split and are respected by the assistant plan and QR payload.
   - A scheduler computes task start offsets from recipe timing, ingredient and phase dependencies, lane availability and active time; passive process waits do not block a lane; advance tasks with a target step (such as preheating before the oven step) are placed backwards from that step start.
+  - Tasks with a production rate (`itemCount`, `minutesPerItem`, optional `setupMinutes`) pipeline producer and consumer tasks: the consumer may start once the producer's first item is ready and runs alongside the producer while items arrive at the producer rate. Handoffs carry the first-item deadline; unmatched rates or item counts fall back to a hard dependency.
   - Busy time and waiting time (process waits and handoff waits) are distinguished so timelines show when a participant works, waits for a machine or waits for a delivery.
   - Group tasks derive their activity and active time from their substeps, so mixed work steps with a passive phrase such as cooling or simmering keep their active work time and reserve lane availability.
   - Overlapping task spans within a role lane are stacked in sub-rows in the Gantt timeline so task bars never overlay each other.

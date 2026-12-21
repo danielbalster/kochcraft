@@ -318,7 +318,11 @@
           "form": "eingeweicht"
         }
       ],
-      "nextHint": "Rollen dünn mit Öl bestreichen und in den Korb legen."
+      "nextHint": "Rollen dünn mit Öl bestreichen und in den Korb legen.",
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1.25
+      }
     },
     {
       "id": "airfryer-garen",
@@ -344,7 +348,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun und knusprig."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 12,
+        "minutesPerItem": 1
+      }
     },
     {
       "id": "servieren",

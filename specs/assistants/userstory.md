@@ -85,3 +85,13 @@ As a participant, I want overlapping task spans in my role lane stacked on separ
 Acceptance criteria:
 - Grouped work steps with busy substeps and passive wait phrases reserve their active work time in lane scheduling.
 - Overlapping task spans in the same role lane are rendered in separate sub-rows and never overlay each other.
+
+
+## US-12: Pipeline repeated items with production rates
+
+As a participant, I want batch-like tasks such as a Panierstraße to produce items at a rate so that frying can begin as soon as the first schnitzel is ready.
+
+Acceptance criteria:
+- Rated producer and consumer tasks overlap when their item counts match, and the handoff deadline is the first-item delivery at consumer start.
+- When rates or item counts do not match, the consumer keeps the full dependency on the producer.
+- The recipe editor authors and validates the rate, and the duration matches setup plus item count times minutes per item.

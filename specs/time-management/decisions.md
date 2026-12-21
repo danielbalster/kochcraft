@@ -95,3 +95,12 @@ Status: Accepted
 Decision: Multi-action cooking steps with sufficient duration become grouped work steps with derived Unterschritte just like preparation tasks. Group bars render as neutral frames, while every nested Unterschritt shows its own busy or waiting style. The action splitter merges combined salt and pepper seasoning into a single `Würzen` action and treats `ziehen` as passive only in the `ziehen lassen` form.
 
 Consequences: Cooking steps such as `Zutaten vorbereiten (Rezeptschritt)` appear as collapsible groups with work and wait substeps, while breading text (`durch das Ei ziehen`) no longer marks a task as waiting. Seasoning appears as one combined action instead of separate salting and peppering substeps.
+
+
+## D-013: Production-rate pipelining in the shared scheduler
+
+Status: Accepted
+
+Decision: Preparation tasks and cooking steps can declare `productionRate: { itemCount, minutesPerItem, setupMinutes? }`. Consecutive rated tasks with matching item counts form a pipeline dependency in the shared scheduler: the consumer starts when the first item is ready and overlaps the producer, while unmatched pairs keep a hard dependency. Timelines and task lists show the overlapped schedule.
+
+Consequences: Batch work such as Panierstraße and frying overlaps without changing role lanes, reducing total calendar time while keeping duration and rate validation aligned.

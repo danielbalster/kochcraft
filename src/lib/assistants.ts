@@ -19,6 +19,7 @@ import type {
   EquipmentItem,
   PreparationTask,
   ProcessingItem,
+  ProductionRate,
   Recipe,
   StepTest,
 } from './types';
@@ -474,9 +475,69 @@ export type TaskTimingLike = {
   title: string;
   instruction: string;
   durationMinutes?: number;
+  productionRate?: ProductionRate;
   backgroundTimer?: { label: string; minutes: number; alertText?: string };
   substeps?: TaskSubstepTiming[];
 };
+
+export function productionRateTotalMinutes(rate: ProductionRate): number {
+  return (rate.setupMinutes ?? 0) + rate.itemCount * rate.minutesPerItem;
+}
+
+export function productionRateFirstItemMinutes(rate: ProductionRate): number {
+  return (rate.setupMinutes ?? 0) + rate.minutesPerItem;
+}
+
+export function pipelineRatesMatch(producer: TaskTimingLike, consumer: TaskTimingLike): boolean {
+  const producerRate = producer.productionRate;
+  const consumerRate = consumer.productionRate;
+  return Boolean(
+    producerRate &&
+      consumerRate &&
+      producerRate.itemCount > 0 &&
+      producerRate.minutesPerItem > 0 &&
+      consumerRate.minutesPerItem > 0 &&
+      producerRate.itemCount === consumerRate.itemCount,
+  );
+}
+
+export function pipelineConsumerStart(
+  producerStart: number,
+  producer: TaskTimingLike,
+  consumer: TaskTimingLike,
+): number {
+  const producerRate = producer.productionRate;
+  const consumerRate = consumer.productionRate;
+  if (!producerRate || !consumerRate) return producerStart + taskSpanMinutes(producer);
+  const producerSetup = producerRate.setupMinutes ?? 0;
+  const consumerSetup = consumerRate.setupMinutes ?? 0;
+  let earliest = Number.NEGATIVE_INFINITY;
+  for (let item = 1; item <= consumerRate.itemCount; item += 1) {
+    const emission = producerStart + producerSetup + item * producerRate.minutesPerItem;
+    const needOffset = consumerSetup + (item - 1) * consumerRate.minutesPerItem;
+    earliest = Math.max(earliest, emission - needOffset);
+  }
+  return earliest;
+}
+
+export function pipelineProducerLatestStart(
+  consumerStart: number,
+  producer: TaskTimingLike,
+  consumer: TaskTimingLike,
+): number {
+  const producerRate = producer.productionRate;
+  const consumerRate = consumer.productionRate;
+  if (!producerRate || !consumerRate) return consumerStart - taskSpanMinutes(producer);
+  const producerSetup = producerRate.setupMinutes ?? 0;
+  const consumerSetup = consumerRate.setupMinutes ?? 0;
+  let latest = Number.POSITIVE_INFINITY;
+  for (let item = 1; item <= consumerRate.itemCount; item += 1) {
+    const emissionOffset = producerSetup + item * producerRate.minutesPerItem;
+    const needOffset = consumerSetup + (item - 1) * consumerRate.minutesPerItem;
+    latest = Math.min(latest, consumerStart + needOffset - emissionOffset);
+  }
+  return latest;
+}
 
 function clauseActivity(title: string, instruction: string): AssistantTaskActivity {
   const text = normalizeText(`${title} ${instruction}`);
@@ -724,6 +785,7 @@ function buildTasks(
         title: subtask.title,
         instruction: subtask.instruction,
         durationMinutes: subtask.durationMinutes,
+        productionRate: preparation.productionRate ? { ...preparation.productionRate } : undefined,
         startOffsetMinutes: 0,
         earliestStartMinutes: 0,
         ingredientIds: subtask.ingredientIds,
@@ -770,6 +832,7 @@ function buildTasks(
         groupSubsteps.map((subtask) => subtask.title).join(' · '),
       substeps: groupSubsteps,
       durationMinutes,
+      productionRate: preparation.productionRate ? { ...preparation.productionRate } : undefined,
       startOffsetMinutes: 0,
       earliestStartMinutes: 0,
       ingredientIds,
@@ -821,6 +884,7 @@ function buildTasks(
       phaseId: step.phaseId,
       substeps: groupSubsteps,
       durationMinutes: resolved.durationMinutes,
+      productionRate: resolved.productionRate ? { ...resolved.productionRate } : undefined,
       startOffsetMinutes: startOffset,
       earliestStartMinutes: startOffset,
       ingredientIds: uniqueStrings([
@@ -979,8 +1043,14 @@ export function buildAssistantPlan(input: BuildAssistantPlanInput): AssistantPla
   };
 }
 
-function buildTaskDependencies(tasks: AssistantTask[]): Map<string, Set<string>> {
+interface TaskDependencyGraph {
+  deps: Map<string, Set<string>>;
+  pipeline: Set<string>;
+}
+
+function buildTaskDependencies(tasks: AssistantTask[]): TaskDependencyGraph {
   const deps = new Map<string, Set<string>>();
+  const pipeline = new Set<string>();
   for (const task of tasks) deps.set(task.id, new Set());
   const producers = new Map<string, AssistantTask[]>();
   for (const task of tasks) {
@@ -1030,13 +1100,26 @@ function buildTaskDependencies(tasks: AssistantTask[]): Map<string, Set<string>>
     if (previous && !task.concurrent) deps.get(task.id)!.add(previous.id);
     lastStepByPhase.set(key, task);
   }
-  return deps;
+  const rated = tasks.filter((task) => task.productionRate && task.productionRate.itemCount > 0);
+  for (let index = 1; index < rated.length; index += 1) {
+    const producer = rated[index - 1];
+    const consumer = rated[index];
+    if (pipelineRatesMatch(producer, consumer)) deps.get(consumer.id)!.add(producer.id);
+  }
+  const byId = new Map(tasks.map((task) => [task.id, task]));
+  for (const task of tasks) {
+    for (const depId of deps.get(task.id) ?? []) {
+      const producer = byId.get(depId);
+      if (producer && pipelineRatesMatch(producer, task)) pipeline.add(`${producer.id}->${task.id}`);
+    }
+  }
+  return { deps, pipeline };
 }
 
 export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantRole[]): void {
   const roleIds = new Set(roles.map((role) => role.id));
   const chefId = roles.find((role) => role.kind === 'chef')?.id ?? roles[0]?.id ?? 'chef';
-  const deps = buildTaskDependencies(tasks);
+  const { deps, pipeline } = buildTaskDependencies(tasks);
   const order = new Map(tasks.map((task, index) => [task.id, index]));
   const byId = new Map(tasks.map((task) => [task.id, task]));
   const ends = new Map<string, number>();
@@ -1098,12 +1181,16 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
       let allDone = true;
       let depEnd = 0;
       for (const dep of deps.get(taskId) ?? []) {
-        const depEndTime = ends.get(dep);
-        if (depEndTime === undefined) {
+        if (ends.get(dep) === undefined) {
           allDone = false;
           break;
         }
-        depEnd = Math.max(depEnd, depEndTime);
+        const depTask = byId.get(dep);
+        if (depTask && pipeline.has(`${dep}->${taskId}`)) {
+          depEnd = Math.max(depEnd, pipelineConsumerStart(depTask.startOffsetMinutes, depTask, task));
+        } else {
+          depEnd = Math.max(depEnd, ends.get(dep)!);
+        }
       }
       if (!allDone) continue;
       const roleId = roleIds.has(task.roleId) ? task.roleId : chefId;
@@ -1201,6 +1288,7 @@ export function deriveHandoffs(
         .filter((name, index, list) => list.indexOf(name) === index);
       const nameLabel = names.length > 2 ? `${names.slice(0, 2).join(', ')} u. a.` : names.join(', ');
       const fromEnd = taskEndOffset(entry.fromTask);
+      const pipelined = pipelineRatesMatch(entry.fromTask, entry.toTask);
       return {
         id: `handoff:${key}`,
         fromRoleId: entry.fromTask.roleId,
@@ -1208,7 +1296,9 @@ export function deriveHandoffs(
         fromTaskId: entry.fromTask.id,
         toTaskId: entry.toTask.id,
         label: `${nameLabel} von ${fromRole?.name ?? 'Assistenz'}`,
-        deadlineOffsetMinutes: Math.max(fromEnd, entry.toTask.startOffsetMinutes),
+        deadlineOffsetMinutes: pipelined
+          ? entry.toTask.startOffsetMinutes
+          : Math.max(fromEnd, entry.toTask.startOffsetMinutes),
         ingredientIds: [...entry.ingredientIds],
       };
     })

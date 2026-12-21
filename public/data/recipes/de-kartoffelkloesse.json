@@ -256,7 +256,11 @@
           "form": "zu Klößen geformt"
         }
       ],
-      "nextHint": "Wasserbad vorbereiten und Klöße vorsichtig einlegen."
+      "nextHint": "Wasserbad vorbereiten und Klöße vorsichtig einlegen.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1.875
+      }
     },
     {
       "id": "kloesse-ziehen",
@@ -269,7 +273,11 @@
         "herd"
       ],
       "equipmentState": "milde Hitze, nicht kochend",
-      "alertText": "Klöße sind fertig, wenn sie an der Oberfläche schwimmen."
+      "alertText": "Klöße sind fertig, wenn sie an der Oberfläche schwimmen.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 2.5
+      }
     },
     {
       "id": "servieren",

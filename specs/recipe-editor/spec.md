@@ -106,6 +106,8 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - The recipe index is updated manually or through a provided copyable index entry when a new recipe is added.
 - Import accepts a recipe JSON file and populates a draft; missing images are flagged for upload.
 
+- Preparation tasks and cooking steps support an optional production rate (item count, minutes per item, optional setup time), authored, normalized and validated against the task duration.
+
 ## Success Criteria
 
 - A user can create a recipe with images, ingredients, equipment, phases, preparation tasks and timed steps entirely in the browser.

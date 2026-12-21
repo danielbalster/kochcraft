@@ -1,6 +1,8 @@
 import {
   MAX_ASSISTANTS,
   buildAssistantPlan,
+  pipelineProducerLatestStart,
+  pipelineRatesMatch,
   taskActiveMinutes,
   taskActivity,
   taskSpanMinutes,
@@ -554,6 +556,7 @@ function buildEntryBundle(
           }))
         : undefined,
       durationMinutes: task.durationMinutes,
+      productionRate: task.productionRate ? { ...task.productionRate } : undefined,
       startOffsetMinutes: 0,
       ingredientIds: [...task.ingredientIds],
       ingredientForms: task.ingredientForms ? { ...task.ingredientForms } : undefined,
@@ -612,11 +615,13 @@ function buildEntryBundle(
 interface DependencyMaps {
   predecessors: Map<string, Set<string>>;
   successors: Map<string, Set<string>>;
+  pipeline: Set<string>;
 }
 
 function buildMenuDependencies(tasks: MenuTask[], entries: MenuPlanEntry[]): DependencyMaps {
   const predecessors = new Map<string, Set<string>>();
   const successors = new Map<string, Set<string>>();
+  const pipeline = new Set<string>();
   for (const task of tasks) {
     predecessors.set(task.key, new Set());
     successors.set(task.key, new Set());
@@ -689,8 +694,25 @@ function buildMenuDependencies(tasks: MenuTask[], entries: MenuPlanEntry[]): Dep
         addDep(lastStepKey, task.key);
       }
     }
+    const rated = entryTasks.filter((task) => task.productionRate && task.productionRate.itemCount > 0);
+    for (let index = 1; index < rated.length; index += 1) {
+      const producer = rated[index - 1];
+      const consumer = rated[index];
+      if (pipelineRatesMatch(producer, consumer)) addDep(consumer.key, producer.key);
+    }
   }
-  return { predecessors, successors };
+  const taskByKey = new Map(tasks.map((task) => [task.key, task]));
+  for (const [successorKey, predecessorKeys] of predecessors) {
+    const consumer = taskByKey.get(successorKey);
+    if (!consumer) continue;
+    for (const predecessorKey of predecessorKeys) {
+      const producer = taskByKey.get(predecessorKey);
+      if (producer && pipelineRatesMatch(producer, consumer)) {
+        pipeline.add(`${producer.key}->${consumer.key}`);
+      }
+    }
+  }
+  return { predecessors, successors, pipeline };
 }
 
 function taskOrderKeys(tasks: MenuTask[]): Map<string, number> {
@@ -957,9 +979,10 @@ function scheduleMenuTasks(
           break;
         }
         successorCount += 1;
-        latestEnd = successorCount === 1
-          ? successor.startOffsetMinutes
-          : Math.min(latestEnd, successor.startOffsetMinutes);
+        const bound = deps.pipeline.has(`${key}->${successorKey}`)
+          ? pipelineProducerLatestStart(successor.startOffsetMinutes, task, successor) + taskSpanMinutes(task)
+          : successor.startOffsetMinutes;
+        latestEnd = successorCount === 1 ? bound : Math.min(latestEnd, bound);
       }
       if (!allSuccessorsDone) continue;
       const index = order.get(key) ?? 0;
@@ -1037,6 +1060,7 @@ function deriveMenuHandoffs(
         .map((id) => ingredientNames.get(id) ?? id)
         .filter((name, index, list) => list.indexOf(name) === index);
       const nameLabel = names.length > 2 ? `${names.slice(0, 2).join(', ')} u. a.` : names.join(', ');
+      const pipelined = pipelineRatesMatch(item.fromTask, item.toTask);
       handoffs.push({
         id: `menu-handoff:${key}`,
         fromRoleId: item.fromTask.roleId,
@@ -1045,7 +1069,9 @@ function deriveMenuHandoffs(
         toTaskKey: item.toTask.key,
         entryId: entry.id,
         label: `${nameLabel} von ${fromRole?.name ?? 'Assistenz'}`,
-        deadlineOffsetMinutes: Math.max(taskEndOffset(item.fromTask), item.toTask.startOffsetMinutes),
+        deadlineOffsetMinutes: pipelined
+          ? item.toTask.startOffsetMinutes
+          : Math.max(taskEndOffset(item.fromTask), item.toTask.startOffsetMinutes),
         ingredientIds: [...item.ingredientIds],
       });
     }

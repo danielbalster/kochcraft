@@ -100,6 +100,7 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 ### Schnitzel preparation
 
 - Wiener Schnitzel, Hähnchenschnitzel, Sellerieschnitzel, Zucchinischnitzel and Gemüseschnitzel keep `Arbeitsplatz einrichten` as the first preparation task followed by `Panierstraße` with the Unterschritte `Flach klopfen`, `Mehlen`, `Eiern` and `Panieren`.
+- Countable batch recipes such as schnitzel, meatballs, dumplings, pancakes, croquettes, rolls, tortillas and muffins carry production rates on their forming and cooking steps with item counts that match the recipe content.
 - Panierstraße is the single source for breading; cooking steps cover only primary ingredient preparation where needed, heating the fat, frying and serving, without repeating the breading or a generic `Zutaten vorbereiten` task.
 - Each Unterschritt carries German instructions, duration, action verb processing, ingredient and equipment references; the recipes declare the tools they use, including the Schnitzelklopfer and mixing bowl, and their phases and total times match the workflows.
 

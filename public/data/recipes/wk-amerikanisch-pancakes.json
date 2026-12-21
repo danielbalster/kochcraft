@@ -362,7 +362,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 1.875
+      }
     },
     {
       "id": "servieren",
@@ -381,7 +385,11 @@
           "id": "ahornsirup"
         }
       ],
-      "alertText": "Fertig! Guten Appetit."
+      "alertText": "Fertig! Guten Appetit.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 0.5
+      }
     }
   ],
   "flowVariants": {

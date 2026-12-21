@@ -375,7 +375,11 @@
           "label": "Optische Prüfung",
           "description": "Die Oberfläche ist goldbraun."
         }
-      ]
+      ],
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 2.25
+      }
     },
     {
       "id": "servieren",
@@ -394,7 +398,11 @@
           "id": "sahne"
         }
       ],
-      "alertText": "Fertig! Sanddorn-Pfannkuchen warm servieren."
+      "alertText": "Fertig! Sanddorn-Pfannkuchen warm servieren.",
+      "productionRate": {
+        "itemCount": 8,
+        "minutesPerItem": 0.875
+      }
     }
   ]
 }

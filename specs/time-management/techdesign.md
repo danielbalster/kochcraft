@@ -78,3 +78,5 @@ Assistant planning data:
 - `layoutTimelineRows(entries)` in `src/lib/assistants.ts` assigns overlapping task spans within a role lane to separate sub-rows by greedy interval layout.
 - `AssistantPlanTimeline` and `MenuPlanTimeline` size each lane track by row count and position task bars by sub-row so bars never overlay.
 - `taskActivity()` and `taskActiveMinutes()` derive grouped task activity and active minutes from their substeps; pure wait matching uses whole-word patterns.
+
+- Production rates (`ProductionRate` in `src/lib/types.ts`) are carried onto assistant and menu tasks; `pipelineRatesMatch`, `pipelineConsumerStart` and `pipelineProducerLatestStart` in `src/lib/assistants.ts` drive overlapping producer/consumer scheduling in both the forward assistant planner and the backward menu scheduler.

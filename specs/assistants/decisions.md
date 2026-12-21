@@ -120,3 +120,12 @@ Status: Accepted
 Decision: Group tasks derive their busy or waiting state and active minutes from their substeps instead of matching wait keywords against the whole instruction. Pure wait keywords match whole words only. Overlapping task spans within a role lane are stacked in sub-rows by the Gantt timeline layout.
 
 Consequences: Mixed work steps keep their active work time and reserve lane availability, passive waits still do not block a lane, and no task bars overlay each other within a role lane.
+
+
+## D-016: Production-rate pipelining
+
+Status: Accepted
+
+Decision: Preparation tasks and cooking steps may carry `productionRate: { itemCount, minutesPerItem, setupMinutes? }`. The scheduler pipelines consecutive rated tasks with matching item counts so the consumer starts when the first item is ready and overlaps the producer; handoffs expose the consumer start as the first-item deadline. Unmatched rates or item counts fall back to a hard dependency. Lane derivation stays unchanged.
+
+Consequences: Batch-like work such as Panierstraße and frying pipelines model real item flow and reduce makespan without changing role assignments. Recipe duration and rate must agree, enforced by validation and editor normalization.
