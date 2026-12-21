@@ -406,9 +406,10 @@
     {
       "id": "topf",
       "name": "Topf",
+      "type": "Topf",
       "category": "Kochen",
-      "description": "Hochwandiger Kochtopf für Flüssigkeiten und Schmorgerichte.",
-      "usage": "Zum Kochen von Pasta, Kartoffeln, Suppen, Saucen und Eintöpfen.",
+      "description": "Kochtopf in typischen Bauarten, Größen, Materialien und Beschichtungen für Flüssigkeiten und Schmorgerichte.",
+      "usage": "Zum Kochen von Pasta, Kartoffeln, Suppen, Saucen und Eintöpfen; Bauart, Durchmesser, Material und Beschichtung werden passend zur Aufgabe gewählt.",
       "hygiene": "Deckel und Griffe nach Kontakt mit rohen Lebensmitteln mit heißem Wasser und Spülmittel reinigen. Töpfe nicht über Nacht mit Speiseresten stehen lassen.",
       "similarIds": [
         "pfanne",
@@ -430,15 +431,94 @@
         "wenden",
         "abdecken"
       ],
+      "variations": [
+        {
+          "id": "form",
+          "label": "Bauart",
+          "options": [
+            "Kochtopf",
+            "Stielkasserolle",
+            "Bratentopf",
+            "Suppentopf",
+            "Schnellkochtopf"
+          ],
+          "defaultOption": "Kochtopf",
+          "notes": {
+            "Kochtopf": "Standardtopf für Pasta, Kartoffeln, Gemüse, Suppen und Saucen.",
+            "Stielkasserolle": "Kleiner Topf mit langem Stiel für Saucen, Milch, Schokolade und kleine Mengen.",
+            "Bratentopf": "Hoher, schwerer Topf zum Schmoren und Braten von Fleisch, Gulasch und Eintöpfen.",
+            "Suppentopf": "Großer Topf für Suppen, Brühen, Eintöpfe und Pasta für viele Portionen.",
+            "Schnellkochtopf": "Drucktopf zum schnellen Garen von Kartoffeln, Gemüse, Hülsenfrüchten und Fleisch."
+          }
+        },
+        {
+          "id": "size",
+          "label": "Größe",
+          "options": [
+            "16 cm",
+            "18 cm",
+            "20 cm",
+            "22 cm",
+            "24 cm",
+            "28 cm",
+            "32 cm"
+          ],
+          "defaultOption": "24 cm",
+          "notes": {
+            "16 cm": "1–1,5 l für Saucen, Reis, Milch und Eier.",
+            "18 cm": "1,5–2 l für kleine Portionen, Beilagen und Saucen.",
+            "20 cm": "2–3 l für 2 Personen, Reis und kleine Suppen.",
+            "22 cm": "3–4 l für 2–3 Personen, Pasta und Gemüse.",
+            "24 cm": "4–5 l für 3–4 Personen, Pasta, Kartoffeln und Suppen.",
+            "28 cm": "6–8 l für Familien, Suppen, Eintöpfe und Pasta.",
+            "32 cm": "8–12 l für große Mengen, Brühen, Eintöpfe und Meal Prep."
+          }
+        },
+        {
+          "id": "material",
+          "label": "Material",
+          "options": [
+            "Edelstahl",
+            "Aluminium",
+            "Gusseisen emailliert",
+            "Kupfer",
+            "Keramik"
+          ],
+          "defaultOption": "Edelstahl",
+          "notes": {
+            "Edelstahl": "Robust, spülmaschinengeeignet, geschmacksneutral und induktionsgeeignet.",
+            "Aluminium": "Leicht und gut wärmeleitend; unbeschichtete Varianten vertragen keine säurehaltigen Speisen.",
+            "Gusseisen emailliert": "Schwer, wärmespeichernd und säurebeständig; ideal zum Schmoren und Servieren.",
+            "Kupfer": "Sehr gute Wärmeleitfähigkeit für Saucen und empfindliche Speisen; von Hand reinigen.",
+            "Keramik": "Wärmespeichernd und servierfreundlich; empfindlich gegen Temperaturschocks."
+          }
+        },
+        {
+          "id": "coating",
+          "label": "Beschichtung",
+          "options": [
+            "Unbeschichtet",
+            "Antihaft (PTFE)",
+            "Keramik"
+          ],
+          "defaultOption": "Unbeschichtet",
+          "notes": {
+            "Unbeschichtet": "Für hohe Temperaturen, Schmoren und Anbraten; hält allen Utensilien stand.",
+            "Antihaft (PTFE)": "Wenig Fett und leichte Reinigung; nur mit Holz oder Silikon und mittlerer Hitze.",
+            "Keramik": "PFAS-freie Antihaftalternative; hitzebeständig, aber empfindlicher gegen Kratzer."
+          }
+        }
+      ],
       "imagePrompt": "A tall stainless-steel cooking pot with two side handles and a matching lid. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
       "image": "media/equipment/topf.webp"
     },
     {
       "id": "pfanne",
       "name": "Pfanne",
+      "type": "Pfanne",
       "category": "Kochen",
-      "description": "Flache Pfanne zum Braten und Anbraten bei hoher Hitze.",
-      "usage": "Für Pfannkuchen, Gemüse, Fleisch, Fisch und Eierspeisen; eignet sich auch zum Schwenken und Reduzieren.",
+      "description": "Pfanne in typischen Bauarten, Größen, Materialien und Beschichtungen zum Braten und Anbraten.",
+      "usage": "Für Pfannkuchen, Gemüse, Fleisch, Fisch und Eierspeisen; eignet sich auch zum Schwenken und Reduzieren. Bauart, Durchmesser, Material und Beschichtung werden passend zur Aufgabe gewählt.",
       "hygiene": "Nach Gebrauch Fettreste entfernen und gründlich reinigen; nach rohem Fleisch oder Fisch zusätzlich heiß abspülen und trocknen.",
       "similarIds": [
         "topf",
@@ -456,6 +536,80 @@
         "teilen",
         "mischen",
         "verruehren"
+      ],
+      "variations": [
+        {
+          "id": "form",
+          "label": "Bauart",
+          "options": [
+            "Bratpfanne",
+            "Gusseisenpfanne",
+            "Grillpfanne",
+            "Crêpepfanne",
+            "Wok",
+            "Sauteuse"
+          ],
+          "defaultOption": "Bratpfanne",
+          "notes": {
+            "Bratpfanne": "Klassische runde Pfanne für Fleisch, Gemüse, Eier und Pfannkuchen.",
+            "Gusseisenpfanne": "Schwere Pfanne mit sehr guter Wärmespeicherung für scharfes Anbraten und Steaks.",
+            "Grillpfanne": "Pfanne mit Rippen für Grillmuster und zum Abtropfen von Fett.",
+            "Crêpepfanne": "Flache, niedrige Pfanne für hauchdünne Pfannkuchen und Crêpes.",
+            "Wok": "Tiefe, gewölbte Pfanne zum scharfen Anbraten, Schwenken und für asiatische Gerichte.",
+            "Sauteuse": "Hohe Pfanne mit langem Stiel für Saucen, Risotto und Schongaren."
+          }
+        },
+        {
+          "id": "size",
+          "label": "Größe",
+          "options": [
+            "20 cm",
+            "24 cm",
+            "26 cm",
+            "28 cm",
+            "32 cm"
+          ],
+          "defaultOption": "28 cm",
+          "notes": {
+            "20 cm": "1–2 Portionen, Eier, kleine Gemüsemengen und Saucen.",
+            "24 cm": "2 Personen, Fleisch, Pfannkuchen und Gemüse.",
+            "26 cm": "2–3 Personen, Standardgröße für Braten, Gemüse und Pasta.",
+            "28 cm": "3–4 Personen, große Pfannkuchen und Familienportionen.",
+            "32 cm": "4–6 Personen, große Mengen, Paella und Schwenkgerichte."
+          }
+        },
+        {
+          "id": "material",
+          "label": "Material",
+          "options": [
+            "Gusseisen",
+            "Edelstahl",
+            "Aluminium",
+            "Kohlenstoffstahl"
+          ],
+          "defaultOption": "Gusseisen",
+          "notes": {
+            "Gusseisen": "Sehr wärmespeichernd, ofenfest und langlebig; einbrennen und pflegen.",
+            "Edelstahl": "Kratzfest, spülmaschinengeeignet und induktionsgeeignet; ggf. mehr Fett nötig.",
+            "Aluminium": "Leicht und gut wärmeleitend; oft mit Antihaftbeschichtung.",
+            "Kohlenstoffstahl": "Leicht, schnell heiß und robust wie Gusseisen; einbrennen und trocken halten."
+          }
+        },
+        {
+          "id": "coating",
+          "label": "Beschichtung",
+          "options": [
+            "Unbeschichtet",
+            "Antihaft (PTFE)",
+            "Keramik"
+          ],
+          "defaultOption": "Unbeschichtet",
+          "notes": {
+            "Unbeschichtet": "Für scharfes Anbraten und hohe Hitze; ideal für Gusseisen, Kohlenstoffstahl und Edelstahl.",
+            "Antihaft (PTFE)": "Für Eier, Pfannkuchen und empfindliche Speisen; mittlere Hitze und Holz oder Silikon.",
+            "Keramik": "PFAS-freie Antihaftalternative; für mittlere Hitze und schonende Reinigung."
+          }
+        }
       ],
       "imagePrompt": "A black cast-iron frying pan with a long handle. Cookbook kitchen equipment glossary photograph, one single tool isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tool fills most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
       "image": "media/equipment/pfanne.webp"

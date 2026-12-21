@@ -21,7 +21,18 @@ Acceptance criteria:
 - The selection summary appears next to the equipment name and survives a reload.
 - Unticking and re-ticking `Behälter` restores the previously chosen variation.
 
-## US-3: Author variations in the Recipe Editor
+## US-3: Choose a typical pot or pan
+
+As a home cook, I want to pick the form, size, material and coating of my pot or pan for a recipe, so that the equipment plan matches the cookware I actually use.
+
+Acceptance criteria:
+
+- Selecting `Topf` or `Pfanne` shows `Bauart`, `Größe`, `Material` and `Beschichtung` selectors with typical defaults such as 24 cm pot or 28 cm pan.
+- Each selected option displays its typical use or care note.
+- The info pages for `Topf` and `Pfanne` list all forms, sizes, materials, coatings and notes.
+- Searching `Stielkasserolle` finds `Topf`; searching `Kohlenstoffstahl` finds `Pfanne`.
+
+## US-4: Author variations in the Recipe Editor
 
 As a recipe author, I want to edit an equipment type and its variation axes in the database manager, so that I can extend or change tool variations.
 

@@ -48,6 +48,7 @@ export interface EquipmentVariationAxis {
   id: string;
   label: string;
   options: string[];
+  defaultOption?: string;
   notes?: Record<string, string>;
 }
 

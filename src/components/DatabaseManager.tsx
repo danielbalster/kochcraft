@@ -111,6 +111,21 @@ function VariationAxesEditor({
                   onChange={(options) => updateAxis(index, { options })}
                 />
               </label>
+              <label className="field">
+                <span>Standard</span>
+                <select
+                  className="select"
+                  value={axis.defaultOption ?? ''}
+                  onChange={(event) => updateAxis(index, { defaultOption: event.target.value || undefined })}
+                >
+                  <option value="">Erste Option</option>
+                  {axis.options.map((option) => (
+                    <option key={option} value={option}>
+                      {option}
+                    </option>
+                  ))}
+                </select>
+              </label>
               <label className="field field-wide">
                 <span>Hinweise (Wert: Hinweis pro Zeile)</span>
                 <textarea

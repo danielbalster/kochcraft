@@ -31,3 +31,19 @@ Status: Accepted
 Decision: Variation choices do not rewrite instructions, step durations, heat-up times or equipment replacements.
 
 Consequences: Existing adaptation behavior remains predictable. Variation-aware recipe logic can build on the stored state later without migration.
+
+## D-005: Variation axes may declare a default option
+
+Status: Accepted
+
+Decision: An axis may carry `defaultOption`; selection uses it when no valid stored value exists, otherwise the first option.
+
+Consequences: Typical defaults such as 24 cm for a pot or 28 cm for a pan are independent of option display order, and invalid defaults fall back safely.
+
+## D-006: Extend Topf and Pfanne instead of adding duplicate tools
+
+Status: Accepted
+
+Decision: Typical pot and pan forms, sizes, materials, coatings and uses live as variation axes on the existing `topf` and `pfanne` catalog entries.
+
+Consequences: Every existing recipe keeps its equipment ids and automatically gains variation choices. Separate specialty entries such as `Tortillapfanne` and `Cazuela` stay independent.

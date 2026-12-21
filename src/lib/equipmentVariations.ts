@@ -58,7 +58,15 @@ export function normalizeVariationAxes(value: unknown): EquipmentVariationAxis[]
     }
     usedIds.add(id);
     const notes = normalizeNotes(record.notes);
-    axes.push({ id, label: resolvedLabel, options, ...(notes ? { notes } : {}) });
+    const rawDefault = typeof record.defaultOption === 'string' ? record.defaultOption.trim() : '';
+    const defaultOption = rawDefault && options.includes(rawDefault) ? rawDefault : undefined;
+    axes.push({
+      id,
+      label: resolvedLabel,
+      options,
+      ...(defaultOption ? { defaultOption } : {}),
+      ...(notes ? { notes } : {}),
+    });
   });
   return axes.length > 0 ? axes : undefined;
 }
@@ -88,7 +96,13 @@ export function resolveVariationSelection(
   for (const axis of item.variations ?? []) {
     if (axis.options.length === 0) continue;
     const candidate = stored?.[axis.id];
-    selection[axis.id] = candidate && axis.options.includes(candidate) ? candidate : axis.options[0];
+    if (candidate && axis.options.includes(candidate)) {
+      selection[axis.id] = candidate;
+    } else if (axis.defaultOption && axis.options.includes(axis.defaultOption)) {
+      selection[axis.id] = axis.defaultOption;
+    } else {
+      selection[axis.id] = axis.options[0];
+    }
   }
   return selection;
 }

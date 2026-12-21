@@ -4,19 +4,19 @@
 
 New optional fields in `src/lib/types.ts`:
 
-- `EquipmentVariationAxis`: `{ id: string; label: string; options: string[]; notes?: Record<string, string> }`.
+- `EquipmentVariationAxis`: `{ id: string; label: string; options: string[]; defaultOption?: string; notes?: Record<string, string> }`.
 - `EquipmentItem.type?: string` and `EquipmentItem.variations?: EquipmentVariationAxis[]`.
 - `RecipeState.equipmentVariations?: Record<string, Record<string, string>>`.
 
-The `Behälter` seed entry lives in `public/data/equipment.json` with axes `class`, `size` and `material` plus notes for classes, GN footprints, depths and materials.
+The `Behälter` seed entry lives in `public/data/equipment.json` with axes `class`, `size` and `material` plus notes for classes, GN footprints, depths and materials. The existing `topf` and `pfanne` entries keep their ids and gain `type` plus `form`, `size`, `material` and `coating` axes with defaults and usage notes.
 
 ## Helpers and Components
 
 Add `src/lib/equipmentVariations.ts`:
 
-- `normalizeVariationAxes(value)` trims, deduplicates and drops invalid axes, options and notes; generates stable ids when missing.
+- `normalizeVariationAxes(value)` trims, deduplicates and drops invalid axes, options, defaults and notes; generates stable ids when missing.
 - `variationOptionNote(axis, option)` resolves exact, base and suffix notes and joins them.
-- `resolveVariationSelection(item, stored)` applies defaults and ignores unknown stored options.
+- `resolveVariationSelection(item, stored)` applies stored values, then `defaultOption`, then the first option, and ignores unknown stored options.
 - `equipmentVariationSummary(item, stored)` joins selected values with ` · `.
 
 `src/lib/editorDatabase.ts` normalizes `type` and `variations` on equipment import and seed parsing. `src/lib/catalogInfo.ts` includes type, axis labels, options and notes in equipment search text.
@@ -25,7 +25,7 @@ Add `src/lib/equipmentVariations.ts`:
 
 `src/pages/EquipmentPage.tsx` renders one select per axis for active equipment with variations, shows the selected option note, persists changes to `RecipeState.equipmentVariations` and displays the variation summary next to the equipment name.
 
-`src/components/DatabaseManager.tsx` edits the equipment type and variation axes with label, comma-separated options and `key: note` note lines.
+`src/components/DatabaseManager.tsx` edits the equipment type and variation axes with label, comma-separated options, default option and `key: note` note lines.
 
 ## Screens and Interactions
 
