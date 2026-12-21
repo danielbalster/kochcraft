@@ -301,6 +301,28 @@ export function CompilerEditor({
                       ...baseStepOptions,
                       ...optionSteps.map((step) => ({ id: step.id, title: step.title || step.id })),
                     ];
+                    const preparationOptions = Array.from(
+                      new Map(
+                        [...recipe.preparation, ...(option.preparation ?? [])].map((task, taskIndex) => [
+                          task.id,
+                          {
+                            id: task.id,
+                            label: task.title.trim() || task.id || `Vorbereitung ${taskIndex + 1}`,
+                          },
+                        ]),
+                      ).values(),
+                    );
+                    const combinedStepOptions = Array.from(
+                      new Map(
+                        [...recipe.steps, ...optionSteps].map((step, stepIndex) => [
+                          step.id,
+                          {
+                            id: step.id,
+                            label: `Schritt ${stepIndex + 1}: ${step.title || step.id}`,
+                          },
+                        ]),
+                      ).values(),
+                    );
                     const omitIngredientOptions = Array.from(
                       new Map(ingredientOptions.map((entry) => [entry.id, entry])).values(),
                     );
@@ -401,6 +423,7 @@ export function CompilerEditor({
                             catalog={catalog}
                             processings={processing}
                             steps={anchorOptions}
+                            preparationOptions={preparationOptions}
                           />
                         </details>
 
@@ -426,6 +449,8 @@ export function CompilerEditor({
                             catalog={catalog}
                             processing={processing}
                             anchors={anchorOptions}
+                            preparationOptions={preparationOptions}
+                            stepOptions={combinedStepOptions}
                           />
                         </details>
 

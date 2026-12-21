@@ -556,3 +556,74 @@ test('task assignments reschedule lanes, derive delivery waits and expose busy a
   assert.equal(taskActiveMinutes(passiveTask), 0);
   assert.equal(taskWaitMinutes(passiveTask), 60);
 });
+
+test('preparation and step dependencies constrain scheduling across lanes', () => {
+  const recipe = sampleRecipe();
+  recipe.preparation = [
+    {
+      id: 'prep-a',
+      title: 'Prep A',
+      durationMinutes: 5,
+      ingredientIds: ['zwiebel'],
+      equipmentIds: ['messer'],
+    },
+    {
+      id: 'prep-b',
+      title: 'Prep B',
+      durationMinutes: 4,
+      ingredientIds: ['butter'],
+      equipmentIds: ['messer'],
+      dependsOnPreparationIds: ['prep-a'],
+    },
+  ];
+  recipe.steps = [
+    {
+      id: 's1',
+      phaseId: 'garen',
+      title: 'Schritt 1',
+      instruction: 'Schritt eins.',
+      durationMinutes: 5,
+      equipmentIds: ['topf'],
+      concurrent: true,
+    },
+    {
+      id: 's2',
+      phaseId: 'garen',
+      title: 'Schritt 2',
+      instruction: 'Schritt zwei.',
+      durationMinutes: 5,
+      equipmentIds: ['topf'],
+      concurrent: true,
+      dependsOnStepIds: ['s1'],
+    },
+    {
+      id: 's3',
+      phaseId: 'garen',
+      title: 'Schritt 3',
+      instruction: 'Schritt drei.',
+      durationMinutes: 5,
+      equipmentIds: ['topf'],
+      dependsOnPreparationIds: ['prep-b'],
+    },
+  ];
+  const plan = buildAssistantPlan({
+    recipe,
+    scenario: sampleScenario(1),
+    taskAssignments: {
+      'prep:prep-a': 'chef',
+      'prep:prep-b': 'assist-1',
+      'step:s1': 'assist-1',
+      'step:s2': 'chef',
+      'step:s3': 'assist-1',
+    },
+  });
+  const byId = (id: string) => plan.tasks.find((task) => task.id === id)!;
+  const prepA = byId('prep:prep-a');
+  const prepB = byId('prep:prep-b');
+  const step1 = byId('step:s1');
+  const step2 = byId('step:s2');
+  const step3 = byId('step:s3');
+  assert.ok(prepB.startOffsetMinutes >= prepA.startOffsetMinutes + taskSpanMinutes(prepA));
+  assert.ok(step2.startOffsetMinutes >= step1.startOffsetMinutes + taskSpanMinutes(step1));
+  assert.ok(step3.startOffsetMinutes >= prepB.startOffsetMinutes + taskSpanMinutes(prepB));
+});

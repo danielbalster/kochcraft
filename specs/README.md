@@ -35,7 +35,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection, capability-based automatic and contextual tool replacement, step and flow variants, grills, teppan, whisk, mixers, bread slicer, moulinette |
 | [preparation-mode](preparation-mode/spec.md) | implemented | approved | Relaxed checklist for non-time-critical tasks |
 | [cooking-mode](cooking-mode/spec.md) | implemented | pending user approval | Step-by-step cooking with timers, alerts, resume and dish image on completion |
-| [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app tabbed workspace, auto ids, local reference databases with merge/branch, editable processings and preparation subtasks, machine interface, export and compiler authoring |
+| [recipe-editor](recipe-editor/spec.md) | implemented | pending user approval | In-app tabbed workspace with collapsible reorderable lists and dependencies, auto ids, local reference databases with merge/branch, editable processings and preparation subtasks, machine interface, export and compiler authoring |
 | [install-qr](install-qr/spec.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
 | [food-compiler](food-compiler/spec.md) | implemented | approved | Configurable recipe slots, presets, guidance and compiled cooking flow including the Tapas-Platte compiler |
 | [development-workflow](development-workflow/spec.md) | implemented | approved | Spec-driven skill, approval gate and session handover |

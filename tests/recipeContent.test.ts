@@ -274,3 +274,49 @@ test('recipe ingredient catalog references exist in the seed database', () => {
     }
   }
 });
+
+test('validation reports unknown, self and cyclic dependency references', () => {
+  const recipe = {
+    id: 'dep-test',
+    title: 'Abhängigkeitstest',
+    description: 'Test',
+    images: [],
+    servings: 2,
+    seasons: ['all'],
+    tags: [],
+    totalMinutes: 10,
+    leadTimeMinutes: 0,
+    bufferMinutes: 0,
+    ingredients: [{ id: 'i1', name: 'Zutat', mandatory: true }],
+    equipment: [{ id: 'messer', mandatory: true }],
+    phases: [{ id: 'p1', name: 'Phase', startMinute: 0, durationMinutes: 10 }],
+    preparation: [
+      { id: 'prep-a', title: 'A', durationMinutes: 2, dependsOnPreparationIds: ['prep-b'] },
+      { id: 'prep-b', title: 'B', durationMinutes: 2, dependsOnPreparationIds: ['prep-a'] },
+      { id: 'prep-c', title: 'C', dependsOnPreparationIds: ['prep-c', 'unbekannt'] },
+    ],
+    steps: [
+      {
+        id: 's1',
+        phaseId: 'p1',
+        title: 'S1',
+        instruction: 'X',
+        dependsOnStepIds: ['s2', 'unbekannt'],
+        dependsOnPreparationIds: ['unbekannt-prep'],
+      },
+      {
+        id: 's2',
+        phaseId: 'p1',
+        title: 'S2',
+        instruction: 'Y',
+        dependsOnStepIds: ['s1'],
+      },
+    ],
+  } as unknown as Recipe;
+  const messages = validateRecipe(recipe).map((issue) => issue.message).join(' | ');
+  assert.match(messages, /Vorbereitungs-Abhängigkeitszyklus/);
+  assert.match(messages, /darf nicht von sich selbst abhängen/);
+  assert.match(messages, /unbekannte Vorbereitung/);
+  assert.match(messages, /Schritt-Abhängigkeitszyklus/);
+  assert.match(messages, /unbekannten Schritt/);
+});

@@ -595,6 +595,9 @@ function buildTasks(
         processingIds: subtask.processings,
         equipmentIds: subtask.equipmentIds,
         ...(beforeStepId ? { beforeStepId } : {}),
+        ...(preparation.dependsOnPreparationIds
+          ? { dependsOnPreparationIds: [...preparation.dependsOnPreparationIds] }
+          : {}),
         tests: subtask.tests ? subtask.tests.map((test) => ({ ...test })) : undefined,
       });
       continue;
@@ -638,6 +641,9 @@ function buildTasks(
       processingIds: processingIds.length > 0 ? processingIds : undefined,
       equipmentIds,
       ...(beforeStepId ? { beforeStepId } : {}),
+      ...(preparation.dependsOnPreparationIds
+        ? { dependsOnPreparationIds: [...preparation.dependsOnPreparationIds] }
+        : {}),
       tests: preparation.tests ? preparation.tests.map((test) => ({ ...test })) : undefined,
     });
   }
@@ -834,9 +840,23 @@ function buildTaskDependencies(tasks: AssistantTask[]): Map<string, Set<string>>
       }
     }
   }
+  const prepBySource = new Map<string, AssistantTask>();
   const stepBySource = new Map<string, AssistantTask>();
   for (const task of tasks) {
+    if (task.kind === 'preparation') prepBySource.set(task.sourceId, task);
     if (task.kind === 'step') stepBySource.set(task.sourceId, task);
+  }
+  for (const task of tasks) {
+    for (const prepId of task.dependsOnPreparationIds ?? []) {
+      const producer = prepBySource.get(prepId);
+      if (producer && producer.id !== task.id) deps.get(task.id)!.add(producer.id);
+    }
+    if (task.kind === 'step') {
+      for (const stepId of task.dependsOnStepIds ?? []) {
+        const prerequisite = stepBySource.get(stepId);
+        if (prerequisite && prerequisite.id !== task.id) deps.get(task.id)!.add(prerequisite.id);
+      }
+    }
   }
   for (const task of tasks) {
     if (task.kind !== 'preparation' || !task.beforeStepId) continue;

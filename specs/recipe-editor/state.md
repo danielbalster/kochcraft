@@ -9,6 +9,8 @@ Approval: pending user approval
 - Drafts load from and save to the `recipeDrafts` IndexedDB store, including uploaded image blobs.
 - Draft list supports create, open, duplicate, delete, catalog recipe loading and JSON import.
 - Structured forms cover basics, media, ingredients, equipment, phases, preparation, steps, variants and Food Compiler authoring, grouped into switchable section tabs (Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler, Prüfen & Export) with validation issue counts; switching drafts returns to Grunddaten.
+- Ingredients, preparation tasks, Unterschritte and steps use collapsible summary cards with per-item and bulk expand/collapse controls, up/down reorder buttons and automatic expansion for new items, tuned for touch and pointer use on phone, tablet and desktop.
+- Preparation tasks support dependencies on other preparation tasks; steps support dependencies on other steps and on preparation tasks. Picker fields, German validation for missing/self/cyclic references, sub-recipe id prefixing, compiler option copying and assistant/menu scheduling edges are implemented.
 - Recipe and child ids are generated automatically; id inputs are removed and the recipe id is read-only.
 - Preparation tasks support editable nested Unterschritte (special instructions for the whole work step) with generated ids, durations, processing references, ingredients and equipment; the time plan renders them as collapsible work step groups.
 - Browser-hosted database view manages ingredients, equipment, processings and units in IndexedDB, seeded from `public/data/`; processing entries carry an editable action verb and the collection is labeled `Processings`.

@@ -6011,3 +6011,116 @@ ol {
   margin: 0.15rem 0 0;
   font-size: 0.88rem;
 }
+
+/* Collapsible editor list cards */
+.editor-collapsible-card {
+  padding: 10px 12px;
+}
+
+.editor-collapsible-open {
+  border-color: color-mix(in srgb, var(--primary) 28%, var(--border));
+}
+
+.editor-collapsible-head {
+  align-items: center;
+  flex-wrap: nowrap;
+}
+
+.editor-collapse-toggle {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 2px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.editor-collapse-toggle:hover {
+  background: color-mix(in srgb, var(--primary) 7%, transparent);
+}
+
+.editor-collapse-toggle:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.editor-collapse-chevron {
+  flex: 0 0 auto;
+  width: 18px;
+  color: var(--primary);
+  font-size: 0.72rem;
+  line-height: 1;
+  text-align: center;
+}
+
+.editor-collapse-title {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 700;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.editor-collapse-summary {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.editor-collapsible-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.editor-collapse-hint {
+  margin: -4px 0 0;
+}
+
+.editor-subtask-card {
+  background: var(--surface-2);
+}
+
+.editor-subhead .editor-row-actions {
+  align-items: center;
+}
+
+@media (max-width: 680px) {
+  .editor-collapsible-head {
+    align-items: flex-start;
+  }
+
+  .editor-collapse-toggle {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    row-gap: 2px;
+  }
+
+  .editor-collapse-title {
+    white-space: normal;
+  }
+
+  .editor-collapse-summary {
+    flex-basis: 100%;
+    padding-left: 26px;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+  }
+
+  .editor-collapsible-head .editor-row-actions {
+    flex: 0 0 auto;
+  }
+}

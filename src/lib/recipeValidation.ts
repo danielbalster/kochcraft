@@ -73,6 +73,65 @@ function validateStepTests(
   }
 }
 
+function findDependencyCycle(graph: Map<string, string[]>): string[] | null {
+  const visiting = new Set<string>();
+  const visited = new Set<string>();
+  const stack: string[] = [];
+  const visit = (id: string): string[] | null => {
+    if (visited.has(id)) return null;
+    if (visiting.has(id)) {
+      const index = stack.indexOf(id);
+      return [...stack.slice(index), id];
+    }
+    visiting.add(id);
+    stack.push(id);
+    for (const dep of graph.get(id) ?? []) {
+      const cycle = visit(dep);
+      if (cycle) return cycle;
+    }
+    stack.pop();
+    visiting.delete(id);
+    visited.add(id);
+    return null;
+  };
+  for (const id of graph.keys()) {
+    const cycle = visit(id);
+    if (cycle) return cycle;
+  }
+  return null;
+}
+
+function validateDependencyRefs(
+  ids: string[] | undefined,
+  selfId: string,
+  knownIds: Set<string>,
+  add: (section: ValidationSection, message: string) => void,
+  context: ValidationSection,
+  label: string,
+  kind: 'Vorbereitung' | 'Schritt',
+  refKind: 'Vorbereitung' | 'Schritt',
+): void {
+  if (!ids || ids.length === 0) return;
+  for (const duplicate of findDuplicates(ids)) {
+    add(context, `${kind} "${label}" nennt ${refKind} "${duplicate}" mehrfach als Abhängigkeit.`);
+  }
+  const referenceNoun = refKind === 'Vorbereitung' ? 'Vorbereitungs-Referenz' : 'Schritt-Referenz';
+  const unknownPhrase = refKind === 'Vorbereitung' ? 'eine unbekannte Vorbereitung' : 'einen unbekannten Schritt';
+  for (const id of ids) {
+    if (!isNonEmpty(id)) {
+      add(context, `${kind} "${label}" hat eine leere ${referenceNoun}.`);
+      continue;
+    }
+    if (id === selfId) {
+      add(context, `${kind} "${label}" darf nicht von sich selbst abhängen.`);
+      continue;
+    }
+    if (!knownIds.has(id)) {
+      add(context, `${kind} "${label}" verweist auf ${unknownPhrase} "${id}".`);
+    }
+  }
+}
+
 function validatePreparationSubtasks(
   task: PreparationTask,
   add: (section: ValidationSection, message: string) => void,
@@ -239,6 +298,7 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
 
   const processingIds = options.processingIds;
 
+  const preparationIds = new Set(recipe.preparation.map((task) => task.id));
   for (const duplicate of findDuplicates(recipe.preparation.map((task) => task.id))) {
     add('preparation', `Vorbereitungs-ID "${duplicate}" wird mehrfach verwendet.`);
   }
@@ -249,6 +309,16 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
       add('preparation', `Dauer von "${task.title || task.id}" darf nicht negativ sein.`);
     }
     validateBeforeStepId(task.beforeStepId, 'preparation', `Aufgabe "${task.title || task.id}"`);
+    validateDependencyRefs(
+      task.dependsOnPreparationIds,
+      task.id,
+      preparationIds,
+      add,
+      'preparation',
+      task.title || task.id,
+      'Vorbereitung',
+      'Vorbereitung',
+    );
     validateStepTests(task.tests, add, 'preparation', `Aufgabe "${task.title || task.id}"`);
     validatePreparationSubtasks(
       task,
@@ -258,6 +328,10 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
       `Aufgabe "${task.title || task.id}"`,
     );
   }
+  const prepCycle = findDependencyCycle(
+    new Map(recipe.preparation.map((task) => [task.id, task.dependsOnPreparationIds ?? []])),
+  );
+  if (prepCycle) add('preparation', `Vorbereitungs-Abhängigkeitszyklus: ${prepCycle.join(' → ')}.`);
 
   if (recipe.steps.length === 0) add('steps', 'Mindestens ein Schritt wird benötigt.');
   for (const duplicate of findDuplicates(recipe.steps.map((step) => step.id))) {
@@ -283,6 +357,26 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
         add('steps', `Hintergrund-Timer von "${step.title || step.id}" muss länger als 0 Minuten sein.`);
       }
     }
+    validateDependencyRefs(
+      step.dependsOnStepIds,
+      step.id,
+      stepIds,
+      add,
+      'steps',
+      step.title || step.id,
+      'Schritt',
+      'Schritt',
+    );
+    validateDependencyRefs(
+      step.dependsOnPreparationIds,
+      step.id,
+      preparationIds,
+      add,
+      'steps',
+      step.title || step.id,
+      'Schritt',
+      'Vorbereitung',
+    );
     validateStepTests(step.tests, add, 'steps', `Schritt "${step.title || step.id}"`);
     if (step.variants) {
       for (const [key, variant] of Object.entries(step.variants)) {
@@ -298,6 +392,11 @@ export function validateRecipe(recipe: Recipe, options: ValidationOptions = {}):
       }
     }
   }
+
+  const stepDependencyCycle = findDependencyCycle(
+    new Map(recipe.steps.map((step) => [step.id, step.dependsOnStepIds ?? []])),
+  );
+  if (stepDependencyCycle) add('steps', `Schritt-Abhängigkeitszyklus: ${stepDependencyCycle.join(' → ')}.`);
 
   if (recipe.flowVariants) {
     const baseStepIds = new Set(recipe.steps.map((step) => step.id));
@@ -378,6 +477,7 @@ function validateCompiler(
   }
   const basePhaseIds = new Set(recipe.phases.map((phase) => phase.id));
   const baseStepIds = new Set(recipe.steps.map((step) => step.id));
+  const basePreparationIds = new Set(recipe.preparation.map((task) => task.id));
   const baseIngredientIds = new Set(recipe.ingredients.map((ingredient) => ingredient.id));
   const optionStepIds: string[] = [];
   const optionIngredientIds: string[] = [];
@@ -428,6 +528,7 @@ function validateCompiler(
         add('compiler', `Option "${option.id || 'ohne ID'}" in Slot "${slot.name || slot.id}" hat keinen Namen.`);
       }
       const optionOwnStepIds = new Set((option.steps ?? []).map((step) => step.id));
+      const optionOwnPreparationIds = new Set((option.preparation ?? []).map((task) => task.id));
       const validateOptionBeforeStepId = (value: string | undefined, label: string) => {
         if (value === undefined) return;
         if (!isNonEmpty(value)) {
@@ -525,6 +626,26 @@ function validateCompiler(
         if (step.afterStepId && !baseStepIds.has(step.afterStepId) && !ownStepIds.has(step.afterStepId)) {
           add('compiler', `Schritt "${step.title || step.id}" in Option "${option.name || option.id}" verweist auf einen unbekannten Anker-Schritt.`);
         }
+        validateDependencyRefs(
+          step.dependsOnStepIds,
+          step.id,
+          new Set([...baseStepIds, ...optionOwnStepIds]),
+          add,
+          'compiler',
+          `${step.title || step.id}" in Option "${option.name || option.id}`,
+          'Schritt',
+          'Schritt',
+        );
+        validateDependencyRefs(
+          step.dependsOnPreparationIds,
+          step.id,
+          new Set([...basePreparationIds, ...optionOwnPreparationIds]),
+          add,
+          'compiler',
+          `${step.title || step.id}" in Option "${option.name || option.id}`,
+          'Schritt',
+          'Vorbereitung',
+        );
         validateStepTests(
           step.tests,
           add,
@@ -559,6 +680,16 @@ function validateCompiler(
           validateOptionBeforeStepId(
             task.beforeStepId,
             `Vorbereitungsaufgabe in Option "${option.name || option.id}"`,
+          );
+          validateDependencyRefs(
+            task.dependsOnPreparationIds,
+            task.id,
+            new Set([...basePreparationIds, ...optionOwnPreparationIds]),
+            add,
+            'compiler',
+            `${task.title || task.id}" in Option "${option.name || option.id}`,
+            'Vorbereitung',
+            'Vorbereitung',
           );
           validateStepTests(
             task.tests,

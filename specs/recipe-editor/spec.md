@@ -39,7 +39,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - Units: choose a common unit from a dropdown or enter a custom unit.
 - Equipment: select required recipe equipment from the browser-hosted equipment database and mark items as mandatory or optional. The database is seeded from the shared catalog.
 - Phases: edit phase name, start minute, duration and concurrent flag for the flow graph.
-- Preparation: add tasks with title, description, duration hint, ingredient references, equipment references and optional doneness tests, and add editable Unterschritte with title, description, duration, processing reference, ingredient references, equipment references and optional tests. Unterschritte are special instructions for the whole work step and are not delegated individually.
+- Preparation: add and reorder tasks with title, description, duration hint, ingredient references, equipment references, preparation dependencies and optional doneness tests, and add and reorder editable Unterschritte with title, description, duration, processing reference, ingredient references, equipment references and optional tests. Unterschritte are special instructions for the whole work step and are not delegated individually.
 - Steps: add, remove and reorder steps with title, instruction, duration, phase, equipment references, equipment state, ingredient uses with processing form, alert text, next hint, background timer, optional tests and appliance variants.
 - Tests: steps, variants, preparation tasks and Unterschritte edit tests with kind, label, description, target value and unit; common templates for consistency, toothpick, core temperature, visual doneness, volume, stiff peaks and custom checks can be added from a picker.
 - Processing form: select a processing step from the processing database dropdown or enter a custom value.
@@ -121,3 +121,5 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - The editor works offline and in both themes.
 - `window.kochcraft` allows an AI agent to query, modify and export databases and drafts in a running app session.
 - `window.kochcraft` exposes the persisted global dietary filter and accepts strict dietary filters for catalog recipes and database ingredients.
+
+- Long lists of ingredients, preparation tasks with Unterschritte and steps use collapsible cards operated by touch and pointer: each card shows a summary line when collapsed and expands to its form fields, with per-item and bulk expand/collapse controls for phone, tablet and desktop. Newly added items open automatically and all three lists support reordering with up/down controls.

@@ -561,6 +561,10 @@ function buildEntryBundle(
       equipmentIds: [...task.equipmentIds],
       equipmentState: task.equipmentState,
       beforeStepId: task.beforeStepId,
+      ...(task.dependsOnPreparationIds
+        ? { dependsOnPreparationIds: [...task.dependsOnPreparationIds] }
+        : {}),
+      ...(task.dependsOnStepIds ? { dependsOnStepIds: [...task.dependsOnStepIds] } : {}),
       backgroundTimer: task.backgroundTimer ? { ...task.backgroundTimer } : undefined,
       alertText: task.alertText,
       nextHint: task.nextHint,
@@ -637,12 +641,30 @@ function buildMenuDependencies(tasks: MenuTask[], entries: MenuPlanEntry[]): Dep
     }
     const stepTasks = entryTasks.filter((task) => task.kind === 'step');
     const stepBySource = new Map(stepTasks.map((task) => [task.sourceId, task]));
+    const prepBySource = new Map(
+      entryTasks.filter((task) => task.kind === 'preparation').map((task) => [task.sourceId, task]),
+    );
 
     for (const task of stepTasks) {
       for (const ingredientId of task.ingredientIds) {
         for (const producer of producersByIngredient.get(ingredientId) ?? []) {
           addDep(task.key, producer.key);
         }
+      }
+      for (const prepId of task.dependsOnPreparationIds ?? []) {
+        const producer = prepBySource.get(prepId);
+        if (producer) addDep(task.key, producer.key);
+      }
+      for (const stepId of task.dependsOnStepIds ?? []) {
+        const prerequisite = stepBySource.get(stepId);
+        if (prerequisite) addDep(task.key, prerequisite.key);
+      }
+    }
+    for (const task of entryTasks) {
+      if (task.kind !== 'preparation') continue;
+      for (const prepId of task.dependsOnPreparationIds ?? []) {
+        const prerequisite = prepBySource.get(prepId);
+        if (prerequisite) addDep(task.key, prerequisite.key);
       }
     }
 

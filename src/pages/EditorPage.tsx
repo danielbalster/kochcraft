@@ -928,6 +928,14 @@ export function EditorPage() {
                   ingredients={active.recipe.ingredients}
                   catalog={catalog}
                   processing={database?.processing ?? []}
+                  preparationOptions={active.recipe.preparation.map((task, taskIndex) => ({
+                    id: task.id,
+                    label: task.title.trim() || task.id || `Vorbereitung ${taskIndex + 1}`,
+                  }))}
+                  stepOptions={active.recipe.steps.map((step, stepIndex) => ({
+                    id: step.id,
+                    label: `Schritt ${stepIndex + 1}: ${step.title || step.id}`,
+                  }))}
                 />
               </section>
               ) : null}

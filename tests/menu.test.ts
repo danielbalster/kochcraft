@@ -884,3 +884,61 @@ test('menu photo helpers collect references, clone records and clean up orphans'
   assert.deepEqual(await listMenuPhotos('menu-helper-src'), []);
   assert.ok(await getMenuPhoto(cloned[0].id));
 });
+
+test('menu plan honors preparation and step dependencies across lanes', () => {
+  const recipe = recipeA();
+  recipe.preparation = [
+    { id: 'prep-a', title: 'Prep A', durationMinutes: 5, ingredientIds: ['salat'] },
+    {
+      id: 'prep-b',
+      title: 'Prep B',
+      durationMinutes: 4,
+      ingredientIds: ['dressing'],
+      dependsOnPreparationIds: ['prep-a'],
+    },
+  ];
+  recipe.steps = [
+    {
+      id: 'step-a',
+      phaseId: 'zubereiten',
+      title: 'Schritt A',
+      instruction: 'A.',
+      durationMinutes: 4,
+      equipmentIds: ['topf'],
+      concurrent: true,
+    },
+    {
+      id: 'step-b',
+      phaseId: 'zubereiten',
+      title: 'Schritt B',
+      instruction: 'B.',
+      durationMinutes: 3,
+      equipmentIds: ['topf'],
+      concurrent: true,
+      dependsOnStepIds: ['step-a'],
+      dependsOnPreparationIds: ['prep-b'],
+    },
+  ];
+  const menu: Menu = {
+    id: 'menu-deps',
+    name: 'Abhängigkeitsmenü',
+    assistantCount: 1,
+    taskAssignments: {
+      'entry-d:prep:prep-a': 'chef',
+      'entry-d:prep:prep-b': 'assist-1',
+      'entry-d:step:step-a': 'assist-1',
+      'entry-d:step:step-b': 'chef',
+    },
+    courses: [{ id: 'course-d', title: 'Gang', entries: [{ id: 'entry-d', recipeId: 'menu-salad', portions: 2 }] }],
+  };
+  const recipes = new Map<string, Recipe>([['menu-salad', recipe]]);
+  const plan = buildMenuPlan({ menu, recipesById: recipes });
+  const byKey = (key: string) => plan.tasks.find((task) => task.key === `entry-d:${key}`)!;
+  const prepA = byKey('prep:prep-a');
+  const prepB = byKey('prep:prep-b');
+  const stepA = byKey('step:step-a');
+  const stepB = byKey('step:step-b');
+  assert.ok(prepA.startOffsetMinutes + menuTaskSpanMinutes(prepA) <= prepB.startOffsetMinutes);
+  assert.ok(stepA.startOffsetMinutes + menuTaskSpanMinutes(stepA) <= stepB.startOffsetMinutes);
+  assert.ok(prepB.startOffsetMinutes + menuTaskSpanMinutes(prepB) <= stepB.startOffsetMinutes);
+});

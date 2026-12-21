@@ -255,6 +255,8 @@ function normalizeFlowVariants(
 function normalizeCookingStep<T extends CookingStep>(step: T): T {
   return {
     ...step,
+    dependsOnStepIds: normalizeRelationIds(step.dependsOnStepIds),
+    dependsOnPreparationIds: normalizeRelationIds(step.dependsOnPreparationIds),
     tests: normalizeStepTests(step.tests),
     variants: step.variants
       ? Object.fromEntries(
@@ -297,6 +299,7 @@ function normalizePreparationTask(task: PreparationTask): PreparationTask {
   return {
     ...task,
     beforeStepId: normalizeOptionalRef(task.beforeStepId),
+    dependsOnPreparationIds: normalizeRelationIds(task.dependsOnPreparationIds),
     subtasks: subtasks.length ? subtasks : undefined,
     tests: normalizeStepTests(task.tests),
   };

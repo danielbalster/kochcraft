@@ -27,3 +27,4 @@
 - [x] Show the zoomable Gantt timeline with assignment and reset on the assistants setup page.
 - [x] Lead each role QR card with the QR code and show role information below.
 - [x] Run type check, tests and production build; update state and request user review.
+- [x] Support preparation and step dependency edges in the shared assistant scheduler across lanes.

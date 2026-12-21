@@ -187,6 +187,10 @@ function insertOptionStep(
     ...plainStep,
     ingredients: plainStep.ingredients ? plainStep.ingredients.map((use) => ({ ...use })) : undefined,
     equipmentIds: plainStep.equipmentIds ? [...plainStep.equipmentIds] : undefined,
+    dependsOnStepIds: plainStep.dependsOnStepIds ? [...plainStep.dependsOnStepIds] : undefined,
+    dependsOnPreparationIds: plainStep.dependsOnPreparationIds
+      ? [...plainStep.dependsOnPreparationIds]
+      : undefined,
     tests: plainStep.tests ? plainStep.tests.map((test) => ({ ...test })) : undefined,
     variants: plainStep.variants
       ? Object.fromEntries(

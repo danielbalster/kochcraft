@@ -239,6 +239,7 @@ export interface PreparationTask {
   ingredientIds?: string[];
   equipmentIds?: string[];
   beforeStepId?: string;
+  dependsOnPreparationIds?: string[];
   subtasks?: PreparationSubtask[];
   tests?: StepTest[];
 }
@@ -269,6 +270,8 @@ export interface CookingStep {
   instruction: string;
   durationMinutes?: number;
   concurrent?: boolean;
+  dependsOnStepIds?: string[];
+  dependsOnPreparationIds?: string[];
   backgroundTimer?: BackgroundTimerDefinition;
   equipmentIds?: string[];
   equipmentState?: string;
@@ -450,6 +453,8 @@ export interface AssistantTask {
   equipmentIds: string[];
   equipmentState?: string;
   beforeStepId?: string;
+  dependsOnPreparationIds?: string[];
+  dependsOnStepIds?: string[];
   backgroundTimer?: BackgroundTimerDefinition;
   alertText?: string;
   nextHint?: string;
@@ -602,6 +607,8 @@ export interface MenuTask {
   equipmentIds: string[];
   equipmentState?: string;
   beforeStepId?: string;
+  dependsOnPreparationIds?: string[];
+  dependsOnStepIds?: string[];
   backgroundTimer?: BackgroundTimerDefinition;
   alertText?: string;
   nextHint?: string;

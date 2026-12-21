@@ -189,6 +189,12 @@ function resolveNode(
             .map((use) => ({ ...use, id: `${idPrefix}${use.id}` }))
         : undefined,
       equipmentIds: step.equipmentIds ? [...step.equipmentIds] : undefined,
+      dependsOnStepIds: step.dependsOnStepIds
+        ? step.dependsOnStepIds.map((ref) => `${idPrefix}${ref}`)
+        : undefined,
+      dependsOnPreparationIds: step.dependsOnPreparationIds
+        ? step.dependsOnPreparationIds.map((ref) => `${idPrefix}${ref}`)
+        : undefined,
       tests: step.tests ? step.tests.map((test) => ({ ...test })) : undefined,
       variants: step.variants
         ? Object.fromEntries(
@@ -219,6 +225,9 @@ function resolveNode(
         : undefined,
       equipmentIds: task.equipmentIds ? [...task.equipmentIds] : undefined,
       beforeStepId: task.beforeStepId ? `${idPrefix}${task.beforeStepId}` : undefined,
+      dependsOnPreparationIds: task.dependsOnPreparationIds
+        ? task.dependsOnPreparationIds.map((ref) => `${idPrefix}${ref}`)
+        : undefined,
       tests: task.tests ? task.tests.map((test) => ({ ...test })) : undefined,
       subtasks: task.subtasks
         ? task.subtasks.map((subtask) => ({

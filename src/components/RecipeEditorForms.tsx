@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { DIET_FLAG_ORDER, dietFlagLabels, recipeDietFlags } from '../lib/dietary';
 import { makeId } from '../lib/recipeEditor';
 import {
@@ -26,6 +26,128 @@ import type {
 } from '../lib/types';
 
 const CUSTOM_OPTION = '__custom__';
+
+function moveEntry<T>(items: T[], index: number, direction: -1 | 1): T[] {
+  const target = index + direction;
+  if (target < 0 || target >= items.length) return items;
+  const next = [...items];
+  [next[index], next[target]] = [next[target], next[index]];
+  return next;
+}
+
+function useCollapsibleEntries() {
+  const [expanded, setExpanded] = useState<Set<string>>(() => new Set());
+  const toggle = (id: string) =>
+    setExpanded((current) => {
+      const next = new Set(current);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+  const open = (id: string) =>
+    setExpanded((current) => {
+      if (current.has(id)) return current;
+      const next = new Set(current);
+      next.add(id);
+      return next;
+    });
+  const setAll = (ids: string[], value: boolean) =>
+    setExpanded((current) => {
+      const next = new Set(current);
+      for (const id of ids) {
+        if (value) next.add(id);
+        else next.delete(id);
+      }
+      return next;
+    });
+  return { expanded, toggle, open, setAll };
+}
+
+function CollapsibleEditorCard({
+  open,
+  onToggle,
+  title,
+  summary,
+  actions,
+  children,
+  className,
+}: {
+  open: boolean;
+  onToggle: () => void;
+  title: string;
+  summary?: string;
+  actions?: ReactNode;
+  children: ReactNode;
+  className?: string;
+}) {
+  return (
+    <div className={`editor-row-card editor-collapsible-card${open ? ' editor-collapsible-open' : ''}${className ? ` ${className}` : ''}`}>
+      <div className="editor-row-head editor-collapsible-head">
+        <button type="button" className="editor-collapse-toggle" aria-expanded={open} onClick={onToggle}>
+          <span className="editor-collapse-chevron" aria-hidden="true">
+            {open ? '▾' : '▸'}
+          </span>
+          <span className="editor-collapse-title">{title}</span>
+          {summary ? <span className="editor-collapse-summary">{summary}</span> : null}
+        </button>
+        {actions ? <div className="editor-row-actions">{actions}</div> : null}
+      </div>
+      {open ? <div className="editor-collapsible-body">{children}</div> : null}
+    </div>
+  );
+}
+
+function MoveButtons({
+  index,
+  total,
+  label,
+  onMove,
+}: {
+  index: number;
+  total: number;
+  label: string;
+  onMove: (direction: -1 | 1) => void;
+}) {
+  return (
+    <>
+      <button
+        type="button"
+        className="button button-small button-ghost"
+        onClick={() => onMove(-1)}
+        disabled={index === 0}
+        aria-label={`${label} nach oben verschieben`}
+        title="Nach oben verschieben"
+      >
+        ↑
+      </button>
+      <button
+        type="button"
+        className="button button-small button-ghost"
+        onClick={() => onMove(1)}
+        disabled={index === total - 1}
+        aria-label={`${label} nach unten verschieben`}
+        title="Nach unten verschieben"
+      >
+        ↓
+      </button>
+    </>
+  );
+}
+
+function CollapseAllButton({
+  allOpen,
+  onToggleAll,
+}: {
+  allOpen: boolean;
+  onToggleAll: () => void;
+}) {
+  return (
+    <button type="button" className="button button-small button-ghost" onClick={onToggleAll}>
+      {allOpen ? 'Alle einklappen' : 'Alle ausklappen'}
+    </button>
+  );
+}
+
 
 export function CommaListField({
   value,
@@ -265,15 +387,20 @@ export function IngredientListEditor({
   currentRecipeId,
   steps = [],
 }: IngredientEditorProps) {
+  const collapse = useCollapsibleEntries();
+  const keyOf = (ingredient: Ingredient, index: number) => ingredient.id || `__index_${index}`;
+  const allIds = ingredients.map(keyOf);
+  const allOpen = allIds.length > 0 && allIds.every((id) => collapse.expanded.has(id));
   const update = (index: number, patch: Partial<Ingredient>) => {
     onChange(ingredients.map((item, itemIndex) => (itemIndex === index ? { ...item, ...patch } : item)));
   };
   const remove = (index: number) => onChange(ingredients.filter((_, itemIndex) => itemIndex !== index));
-  const add = () =>
-    onChange([
-      ...ingredients,
-      { id: makeId('zutat'), name: '', mandatory: true },
-    ]);
+  const move = (index: number, direction: -1 | 1) => onChange(moveEntry(ingredients, index, direction));
+  const add = () => {
+    const id = makeId('zutat');
+    collapse.open(id);
+    onChange([...ingredients, { id, name: '', mandatory: true }]);
+  };
   const updateRequirement = (index: number, patch: Partial<IngredientPrepRequirement>) => {
     const current = ingredients[index].prepRequirement;
     const merged: IngredientPrepRequirement = { label: '', ...(current ?? {}), ...patch };
@@ -333,17 +460,64 @@ export function IngredientListEditor({
   return (
     <div className="editor-subsection">
       <div className="editor-subhead">
-        <h4>Zutaten</h4>
-        <button type="button" className="button button-small button-ghost" onClick={add}>
-          Zutat hinzufügen
-        </button>
+        <h4>Zutaten ({ingredients.length})</h4>
+        <div className="editor-row-actions">
+          {ingredients.length > 0 ? (
+            <CollapseAllButton
+              allOpen={allOpen}
+              onToggleAll={() => collapse.setAll(allIds, !allOpen)}
+            />
+          ) : null}
+          <button type="button" className="button button-small button-ghost" onClick={add}>
+            Zutat hinzufügen
+          </button>
+        </div>
       </div>
-      {ingredients.length === 0 ? <p className="fine-print">Noch keine Zutaten.</p> : null}
+      {ingredients.length > 0 ? (
+        <p className="fine-print editor-collapse-hint">Zutat antippen, um sie aufzuklappen oder zu bearbeiten.</p>
+      ) : (
+        <p className="fine-print">Noch keine Zutaten.</p>
+      )}
       <div className="editor-list">
         {ingredients.map((ingredient, index) => {
+          const key = keyOf(ingredient, index);
           const catalogEntry = ingredient.catalogId ? catalogById.get(ingredient.catalogId) : undefined;
+          const amountLabel =
+            ingredient.amount !== undefined || ingredient.unit
+              ? `${ingredient.amount ?? ''}${ingredient.amount !== undefined && ingredient.unit ? ' ' : ''}${ingredient.unit ?? ''}`.trim()
+              : '';
+          const summary = [
+            amountLabel,
+            ingredient.mandatory ? 'Pflicht' : 'Optional',
+            ingredient.prepRequirement?.label ? `Vorbereitung: ${ingredient.prepRequirement.label}` : '',
+          ]
+            .filter(Boolean)
+            .join(' · ');
           return (
-            <div className="editor-row-card" key={ingredient.id}>
+            <CollapsibleEditorCard
+              key={key}
+              open={collapse.expanded.has(key)}
+              onToggle={() => collapse.toggle(key)}
+              title={ingredient.name.trim() || 'Zutat ohne Namen'}
+              summary={summary}
+              actions={
+                <>
+                  <MoveButtons
+                    index={index}
+                    total={ingredients.length}
+                    label="Zutat"
+                    onMove={(direction) => move(index, direction)}
+                  />
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => remove(index)}
+                  >
+                    Entfernen
+                  </button>
+                </>
+              }
+            >
               <div className="form-grid form-grid-compact">
                 <label className="field field-wide">
                   <span>Aus der Zutaten-Datenbank</span>
@@ -507,9 +681,6 @@ export function IngredientListEditor({
                   />
                   <span>Pflichtzutat</span>
                 </label>
-                <button type="button" className="button button-small button-ghost editor-remove" onClick={() => remove(index)}>
-                  Entfernen
-                </button>
               </div>
               {catalogEntry ? (
                 <details className="editor-details">
@@ -570,7 +741,7 @@ export function IngredientListEditor({
                   </dl>
                 </details>
               ) : null}
-            </div>
+            </CollapsibleEditorCard>
           );
         })}
       </div>
@@ -796,6 +967,7 @@ export function PreparationListEditor({
   catalog,
   processings = [],
   steps = [],
+  preparationOptions,
 }: {
   tasks: PreparationTask[];
   onChange: (next: PreparationTask[]) => void;
@@ -803,15 +975,25 @@ export function PreparationListEditor({
   catalog: EquipmentItem[];
   processings?: StoredProcessingItem[];
   steps?: StepOption[];
+  preparationOptions?: { id: string; label: string }[];
 }) {
+  const collapse = useCollapsibleEntries();
+  const subtaskCollapse = useCollapsibleEntries();
+  const taskKey = (task: PreparationTask, index: number) => task.id || `__index_${index}`;
+  const allTaskIds = tasks.map(taskKey);
+  const allOpen = allTaskIds.length > 0 && allTaskIds.every((id) => collapse.expanded.has(id));
   const update = (index: number, patch: Partial<PreparationTask>) =>
     onChange(tasks.map((task, itemIndex) => (itemIndex === index ? { ...task, ...patch } : task)));
   const remove = (index: number) => onChange(tasks.filter((_, itemIndex) => itemIndex !== index));
-  const add = () =>
+  const move = (index: number, direction: -1 | 1) => onChange(moveEntry(tasks, index, direction));
+  const add = () => {
+    const id = makeId('vorbereitung');
+    collapse.open(id);
     onChange([
       ...tasks,
-      { id: makeId('vorbereitung'), title: '', description: '', durationMinutes: undefined },
+      { id, title: '', description: '', durationMinutes: undefined },
     ]);
+  };
   const updateSubtask = (
     taskIndex: number,
     subtaskIndex: number,
@@ -825,10 +1007,12 @@ export function PreparationListEditor({
   };
   const addSubtask = (taskIndex: number) => {
     const task = tasks[taskIndex];
+    const subtaskId = makeId('teil');
+    subtaskCollapse.open(`${taskKey(task, taskIndex)}:${subtaskId}`);
     update(taskIndex, {
       subtasks: [
         ...(task.subtasks ?? []),
-        { id: makeId('teil'), title: '', processings: undefined },
+        { id: subtaskId, title: '', processings: undefined },
       ],
     });
   };
@@ -837,90 +1021,164 @@ export function PreparationListEditor({
     const subtasks = (task.subtasks ?? []).filter((_, index) => index !== subtaskIndex);
     update(taskIndex, { subtasks: subtasks.length ? subtasks : undefined });
   };
+  const moveSubtask = (taskIndex: number, subtaskIndex: number, direction: -1 | 1) => {
+    const task = tasks[taskIndex];
+    if (!task.subtasks) return;
+    update(taskIndex, { subtasks: moveEntry(task.subtasks, subtaskIndex, direction) });
+  };
   const equipmentOptions = catalog.map((item) => ({ id: item.id, label: item.name }));
+  const prepOptions = preparationOptions ?? tasks.map((task, index) => ({
+    id: taskKey(task, index),
+    label: task.title.trim() || task.id || `Vorbereitung ${index + 1}`,
+  }));
   return (
     <div className="editor-subsection">
       <div className="editor-subhead">
-        <h4>Vorbereitung</h4>
-        <button type="button" className="button button-small button-ghost" onClick={add}>
-          Aufgabe hinzufügen
-        </button>
+        <h4>Vorbereitung ({tasks.length})</h4>
+        <div className="editor-row-actions">
+          {tasks.length > 0 ? (
+            <CollapseAllButton
+              allOpen={allOpen}
+              onToggleAll={() => collapse.setAll(allTaskIds, !allOpen)}
+            />
+          ) : null}
+          <button type="button" className="button button-small button-ghost" onClick={add}>
+            Aufgabe hinzufügen
+          </button>
+        </div>
       </div>
-      {tasks.length === 0 ? <p className="fine-print">Noch keine Vorbereitungsaufgaben.</p> : null}
+      {tasks.length > 0 ? (
+        <p className="fine-print editor-collapse-hint">Aufgabe antippen, um sie aufzuklappen oder zu bearbeiten.</p>
+      ) : (
+        <p className="fine-print">Noch keine Vorbereitungsaufgaben.</p>
+      )}
       <div className="editor-list">
-        {tasks.map((task, index) => (
-          <div className="editor-row-card" key={index}>
-            <div className="form-grid form-grid-compact">
-              <label className="field">
-                <span>Titel</span>
-                <input className="input" value={task.title} onChange={(e) => update(index, { title: e.target.value })} />
-              </label>
-              <label className="field">
-                <span>Dauer (Min.)</span>
-                <input
-                  className="input"
-                  type="number"
-                  value={task.durationMinutes ?? ''}
-                  onChange={(e) =>
-                    update(index, { durationMinutes: e.target.value === '' ? undefined : Number(e.target.value) })
-                  }
-                />
-              </label>
-              <label className="field field-wide">
-                <span>Beschreibung</span>
-                <textarea
-                  className="textarea"
-                  rows={2}
-                  value={task.description ?? ''}
-                  onChange={(e) => update(index, { description: e.target.value })}
-                />
-              </label>
-              <label className="field">
-                <span>Bereit vor Schritt</span>
-                <select
-                  className="select"
-                  value={task.beforeStepId ?? ''}
-                  onChange={(e) => update(index, { beforeStepId: e.target.value || undefined })}
-                >
-                  <option value="">– Rezeptstart –</option>
-                  {steps.map((step) => (
-                    <option key={step.id} value={step.id}>
-                      {step.title || step.id}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <details className="editor-details">
-                <summary>Prüfungen ({task.tests?.length ?? 0})</summary>
-                <TestListEditor
-                  tests={task.tests ?? []}
-                  onChange={(tests) => update(index, { tests })}
-                />
-              </details>
-              <div className="field field-wide">
-                <span>Zutaten</span>
-                <IdCheckboxPicker
-                  options={ingredientOptions}
-                  value={task.ingredientIds ?? []}
-                  onChange={(ingredientIds) =>
-                    update(index, { ingredientIds: ingredientIds.length ? ingredientIds : undefined })
-                  }
-                />
+        {tasks.map((task, index) => {
+          const key = taskKey(task, index);
+          const beforeStep = task.beforeStepId ? steps.find((step) => step.id === task.beforeStepId) : undefined;
+          const summary = [
+            task.durationMinutes !== undefined ? `${task.durationMinutes} Min.` : '',
+            task.beforeStepId
+              ? `vor ${beforeStep?.title || task.beforeStepId}`
+              : 'ohne Schrittbezug',
+            task.dependsOnPreparationIds?.length
+              ? `${task.dependsOnPreparationIds.length} Abhängigkeit(en)`
+              : '',
+            task.subtasks?.length ? `${task.subtasks.length} Unterschritte` : '',
+          ]
+            .filter(Boolean)
+            .join(' · ');
+          return (
+            <CollapsibleEditorCard
+              key={key}
+              open={collapse.expanded.has(key)}
+              onToggle={() => collapse.toggle(key)}
+              title={task.title.trim() || 'Aufgabe ohne Titel'}
+              summary={summary}
+              actions={
+                <>
+                  <MoveButtons
+                    index={index}
+                    total={tasks.length}
+                    label="Aufgabe"
+                    onMove={(direction) => move(index, direction)}
+                  />
+                  <button
+                    type="button"
+                    className="button button-small button-ghost"
+                    onClick={() => remove(index)}
+                  >
+                    Entfernen
+                  </button>
+                </>
+              }
+            >
+              <div className="form-grid form-grid-compact">
+                <label className="field">
+                  <span>Titel</span>
+                  <input className="input" value={task.title} onChange={(e) => update(index, { title: e.target.value })} />
+                </label>
+                <label className="field">
+                  <span>Dauer (Min.)</span>
+                  <input
+                    className="input"
+                    type="number"
+                    value={task.durationMinutes ?? ''}
+                    onChange={(e) =>
+                      update(index, { durationMinutes: e.target.value === '' ? undefined : Number(e.target.value) })
+                    }
+                  />
+                </label>
+                <label className="field field-wide">
+                  <span>Beschreibung</span>
+                  <textarea
+                    className="textarea"
+                    rows={2}
+                    value={task.description ?? ''}
+                    onChange={(e) => update(index, { description: e.target.value })}
+                  />
+                </label>
+                <label className="field">
+                  <span>Bereit vor Schritt</span>
+                  <select
+                    className="select"
+                    value={task.beforeStepId ?? ''}
+                    onChange={(e) => update(index, { beforeStepId: e.target.value || undefined })}
+                  >
+                    <option value="">– Rezeptstart –</option>
+                    {steps.map((step) => (
+                      <option key={step.id} value={step.id}>
+                        {step.title || step.id}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                <div className="field field-wide">
+                  <span>Abhängig von Vorbereitungen</span>
+                  <IdCheckboxPicker
+                    searchable
+                    searchPlaceholder="Vorbereitung suchen ..."
+                    options={prepOptions.filter((option) => option.id !== key)}
+                    value={task.dependsOnPreparationIds ?? []}
+                    onChange={(dependsOnPreparationIds) =>
+                      update(index, {
+                        dependsOnPreparationIds: dependsOnPreparationIds.length
+                          ? dependsOnPreparationIds
+                          : undefined,
+                      })
+                    }
+                    emptyLabel="Keine weiteren Vorbereitungen vorhanden."
+                  />
+                </div>
+                <details className="editor-details">
+                  <summary>Prüfungen ({task.tests?.length ?? 0})</summary>
+                  <TestListEditor
+                    tests={task.tests ?? []}
+                    onChange={(tests) => update(index, { tests })}
+                  />
+                </details>
+                <div className="field field-wide">
+                  <span>Zutaten</span>
+                  <IdCheckboxPicker
+                    options={ingredientOptions}
+                    value={task.ingredientIds ?? []}
+                    onChange={(ingredientIds) =>
+                      update(index, { ingredientIds: ingredientIds.length ? ingredientIds : undefined })
+                    }
+                  />
+                </div>
+                <div className="field field-wide">
+                  <span>Geräte</span>
+                  <IdCheckboxPicker
+                    options={equipmentOptions}
+                    value={task.equipmentIds ?? []}
+                    onChange={(equipmentIds) =>
+                      update(index, { equipmentIds: equipmentIds.length ? equipmentIds : undefined })
+                    }
+                  />
+                </div>
               </div>
-              <div className="field field-wide">
-                <span>Geräte</span>
-                <IdCheckboxPicker
-                  options={equipmentOptions}
-                  value={task.equipmentIds ?? []}
-                  onChange={(equipmentIds) =>
-                    update(index, { equipmentIds: equipmentIds.length ? equipmentIds : undefined })
-                  }
-                />
-              </div>
-              <button type="button" className="button button-small button-ghost editor-remove" onClick={() => remove(index)}>
-                Entfernen
-              </button>
-              <div className="field field-wide editor-subtasks">
+              <div className="editor-subtasks">
                 <div className="editor-subhead">
                   <span>Unterschritte</span>
                   <button
@@ -936,109 +1194,135 @@ export function PreparationListEditor({
                   als Gruppe angezeigt und nicht einzeln an andere Personen verteilt. Ohne eigene Unterschritte teilt
                   Kochcraft die Aufgabe automatisch über Processings in Aktionen auf.
                 </p>
-                {(task.subtasks ?? []).map((subtask, subtaskIndex) => (
-                  <div className="editor-row-card" key={subtask.id || subtaskIndex}>
-                    <div className="form-grid form-grid-compact">
-                      <label className="field">
-                        <span>Titel</span>
-                        <input
-                          className="input"
-                          value={subtask.title}
-                          onChange={(e) => updateSubtask(index, subtaskIndex, { title: e.target.value })}
-                        />
-                      </label>
-                      <label className="field">
-                        <span>Dauer (Min.)</span>
-                        <input
-                          className="input"
-                          type="number"
-                          value={subtask.durationMinutes ?? ''}
-                          onChange={(e) =>
-                            updateSubtask(index, subtaskIndex, {
-                              durationMinutes: e.target.value === '' ? undefined : Number(e.target.value),
-                            })
-                          }
-                        />
-                      </label>
-                      <label className="field">
-                        <span>Processing</span>
-                        <select
-                          className="select"
-                          value={subtask.processings?.[0] ?? ''}
-                          onChange={(e) =>
-                            updateSubtask(index, subtaskIndex, {
-                              processings: e.target.value ? [e.target.value] : undefined,
-                            })
-                          }
-                        >
-                          <option value="">– kein Processing –</option>
-                          {processings.map((processing) => (
-                            <option key={processing.id} value={processing.id}>
-                              {processing.action
-                                ? `${processing.name} (${processing.action})`
-                                : processing.name}
-                            </option>
-                          ))}
-                        </select>
-                      </label>
-                      <label className="field field-wide">
-                        <span>Beschreibung</span>
-                        <textarea
-                          className="textarea"
-                          rows={2}
-                          value={subtask.description ?? ''}
-                          onChange={(e) =>
-                            updateSubtask(index, subtaskIndex, {
-                              description: e.target.value || undefined,
-                            })
-                          }
-                        />
-                      </label>
-                      <details className="editor-details">
-                        <summary>Prüfungen ({subtask.tests?.length ?? 0})</summary>
-                        <TestListEditor
-                          tests={subtask.tests ?? []}
-                          onChange={(tests) => updateSubtask(index, subtaskIndex, { tests })}
-                        />
-                      </details>
-                      <div className="field field-wide">
-                        <span>Zutaten</span>
-                        <IdCheckboxPicker
-                          options={ingredientOptions}
-                          value={subtask.ingredientIds ?? []}
-                          onChange={(ingredientIds) =>
-                            updateSubtask(index, subtaskIndex, {
-                              ingredientIds: ingredientIds.length ? ingredientIds : undefined,
-                            })
-                          }
-                        />
+                {(task.subtasks ?? []).map((subtask, subtaskIndex) => {
+                  const subtaskKey = `${key}:${subtask.id || subtaskIndex}`;
+                  const subtaskSummary = [
+                    subtask.durationMinutes !== undefined ? `${subtask.durationMinutes} Min.` : '',
+                    subtask.processings?.[0] ?? '',
+                  ]
+                    .filter(Boolean)
+                    .join(' · ');
+                  return (
+                    <CollapsibleEditorCard
+                      key={subtaskKey}
+                      className="editor-subtask-card"
+                      open={subtaskCollapse.expanded.has(subtaskKey)}
+                      onToggle={() => subtaskCollapse.toggle(subtaskKey)}
+                      title={subtask.title.trim() || `Unterschritt ${subtaskIndex + 1}`}
+                      summary={subtaskSummary}
+                      actions={
+                        <>
+                          <MoveButtons
+                            index={subtaskIndex}
+                            total={(task.subtasks ?? []).length}
+                            label="Unterschritt"
+                            onMove={(direction) => moveSubtask(index, subtaskIndex, direction)}
+                          />
+                          <button
+                            type="button"
+                            className="button button-small button-ghost"
+                            onClick={() => removeSubtask(index, subtaskIndex)}
+                          >
+                            Entfernen
+                          </button>
+                        </>
+                      }
+                    >
+                      <div className="form-grid form-grid-compact">
+                        <label className="field">
+                          <span>Titel</span>
+                          <input
+                            className="input"
+                            value={subtask.title}
+                            onChange={(e) => updateSubtask(index, subtaskIndex, { title: e.target.value })}
+                          />
+                        </label>
+                        <label className="field">
+                          <span>Dauer (Min.)</span>
+                          <input
+                            className="input"
+                            type="number"
+                            value={subtask.durationMinutes ?? ''}
+                            onChange={(e) =>
+                              updateSubtask(index, subtaskIndex, {
+                                durationMinutes: e.target.value === '' ? undefined : Number(e.target.value),
+                              })
+                            }
+                          />
+                        </label>
+                        <label className="field">
+                          <span>Processing</span>
+                          <select
+                            className="select"
+                            value={subtask.processings?.[0] ?? ''}
+                            onChange={(e) =>
+                              updateSubtask(index, subtaskIndex, {
+                                processings: e.target.value ? [e.target.value] : undefined,
+                              })
+                            }
+                          >
+                            <option value="">– kein Processing –</option>
+                            {processings.map((processing) => (
+                              <option key={processing.id} value={processing.id}>
+                                {processing.action
+                                  ? `${processing.name} (${processing.action})`
+                                  : processing.name}
+                              </option>
+                            ))}
+                          </select>
+                        </label>
+                        <label className="field field-wide">
+                          <span>Beschreibung</span>
+                          <textarea
+                            className="textarea"
+                            rows={2}
+                            value={subtask.description ?? ''}
+                            onChange={(e) =>
+                              updateSubtask(index, subtaskIndex, {
+                                description: e.target.value || undefined,
+                              })
+                            }
+                          />
+                        </label>
+                        <details className="editor-details">
+                          <summary>Prüfungen ({subtask.tests?.length ?? 0})</summary>
+                          <TestListEditor
+                            tests={subtask.tests ?? []}
+                            onChange={(tests) => updateSubtask(index, subtaskIndex, { tests })}
+                          />
+                        </details>
+                        <div className="field field-wide">
+                          <span>Zutaten</span>
+                          <IdCheckboxPicker
+                            options={ingredientOptions}
+                            value={subtask.ingredientIds ?? []}
+                            onChange={(ingredientIds) =>
+                              updateSubtask(index, subtaskIndex, {
+                                ingredientIds: ingredientIds.length ? ingredientIds : undefined,
+                              })
+                            }
+                          />
+                        </div>
+                        <div className="field field-wide">
+                          <span>Geräte</span>
+                          <IdCheckboxPicker
+                            options={equipmentOptions}
+                            value={subtask.equipmentIds ?? []}
+                            onChange={(equipmentIds) =>
+                              updateSubtask(index, subtaskIndex, {
+                                equipmentIds: equipmentIds.length ? equipmentIds : undefined,
+                              })
+                            }
+                          />
+                        </div>
                       </div>
-                      <div className="field field-wide">
-                        <span>Geräte</span>
-                        <IdCheckboxPicker
-                          options={equipmentOptions}
-                          value={subtask.equipmentIds ?? []}
-                          onChange={(equipmentIds) =>
-                            updateSubtask(index, subtaskIndex, {
-                              equipmentIds: equipmentIds.length ? equipmentIds : undefined,
-                            })
-                          }
-                        />
-                      </div>
-                      <button
-                        type="button"
-                        className="button button-small button-ghost editor-remove"
-                        onClick={() => removeSubtask(index, subtaskIndex)}
-                      >
-                        Entfernen
-                      </button>
-                    </div>
-                  </div>
-                ))}
+                    </CollapsibleEditorCard>
+                  );
+                })}
               </div>
-            </div>
-          </div>
-        ))}
+            </CollapsibleEditorCard>
+          );
+        })}
       </div>
     </div>
   );
@@ -1173,6 +1457,8 @@ export function StepListEditor({
   catalog,
   processing = [],
   anchors,
+  preparationOptions = [],
+  stepOptions,
 }: {
   steps: CompilerOptionStep[];
   onChange: (next: CompilerOptionStep[]) => void;
@@ -1181,47 +1467,79 @@ export function StepListEditor({
   catalog: EquipmentItem[];
   processing?: StoredProcessingItem[];
   anchors?: { id: string; title: string }[];
+  preparationOptions?: { id: string; label: string }[];
+  stepOptions?: { id: string; label: string }[];
 }) {
+  const collapse = useCollapsibleEntries();
+  const keyOf = (step: CompilerOptionStep, index: number) => step.id || `__index_${index}`;
+  const allIds = steps.map(keyOf);
+  const allOpen = allIds.length > 0 && allIds.every((id) => collapse.expanded.has(id));
   const update = (index: number, patch: Partial<CompilerOptionStep>) =>
     onChange(steps.map((step, itemIndex) => (itemIndex === index ? { ...step, ...patch } : step)));
   const remove = (index: number) => onChange(steps.filter((_, itemIndex) => itemIndex !== index));
-  const move = (index: number, direction: -1 | 1) => {
-    const target = index + direction;
-    if (target < 0 || target >= steps.length) return;
-    const next = [...steps];
-    [next[index], next[target]] = [next[target], next[index]];
-    onChange(next);
-  };
-  const add = () =>
+  const move = (index: number, direction: -1 | 1) => onChange(moveEntry(steps, index, direction));
+  const add = () => {
+    const id = makeId('schritt');
+    collapse.open(id);
     onChange([
       ...steps,
       {
-        id: makeId('schritt'),
+        id,
         phaseId: phases[0]?.id ?? '',
         title: '',
         instruction: '',
       },
     ]);
+  };
 
   const ingredientOptions = ingredients.map((ingredient) => ({ id: ingredient.id, label: `${ingredient.name || ingredient.id}` }));
   const equipmentOptions = catalog.map((item) => ({ id: item.id, label: item.name }));
   const processingOptions = processing.map((item) => item.name);
+  const stepDependencyOptions =
+    stepOptions ??
+    steps.map((step, index) => ({
+      id: step.id,
+      label: `Schritt ${index + 1}: ${step.title || step.id}`,
+    }));
 
   return (
     <div className="editor-subsection">
       <div className="editor-subhead">
-        <h4>Schritte</h4>
-        <button type="button" className="button button-small button-ghost" onClick={add}>
-          Schritt hinzufügen
-        </button>
+        <h4>Schritte ({steps.length})</h4>
+        <div className="editor-row-actions">
+          {steps.length > 0 ? (
+            <CollapseAllButton allOpen={allOpen} onToggleAll={() => collapse.setAll(allIds, !allOpen)} />
+          ) : null}
+          <button type="button" className="button button-small button-ghost" onClick={add}>
+            Schritt hinzufügen
+          </button>
+        </div>
       </div>
-      {steps.length === 0 ? <p className="fine-print">Noch keine Schritte.</p> : null}
+      {steps.length > 0 ? (
+        <p className="fine-print editor-collapse-hint">Schritt antippen, um ihn aufzuklappen oder zu bearbeiten.</p>
+      ) : (
+        <p className="fine-print">Noch keine Schritte.</p>
+      )}
       <div className="editor-list">
         {steps.map((step, index) => {
+          const key = keyOf(step, index);
           const variants = step.variants ?? {};
           const variantKeys = Object.keys(variants);
           const uses = stepIngredients(step);
           const backgroundTimer = step.backgroundTimer;
+          const phaseName = phases.find((phase) => phase.id === step.phaseId)?.name || step.phaseId;
+          const dependencies = [
+            (step.dependsOnStepIds?.length ?? 0) + (step.dependsOnPreparationIds?.length ?? 0),
+          ][0];
+          const summary = [
+            step.title.trim() || 'Ohne Titel',
+            phaseName,
+            step.durationMinutes !== undefined ? `${step.durationMinutes} Min.` : '',
+            step.concurrent ? 'parallel' : '',
+            dependencies ? `${dependencies} Abhängigkeit(en)` : '',
+          ]
+            .filter(Boolean)
+            .join(' · ');
           const updateUse = (useIndex: number, patch: { id?: string; form?: string }) => {
             const nextUses = uses.map((use, itemIndex) => (itemIndex === useIndex ? { ...use, ...patch } : use));
             update(index, { ingredients: nextUses });
@@ -1258,26 +1576,31 @@ export function StepListEditor({
             update(index, { backgroundTimer: timer });
           };
           return (
-            <div className="editor-row-card editor-step-card" key={index}>
-              <div className="editor-row-head">
-                <strong>Schritt {index + 1}</strong>
-                <div className="editor-row-actions">
-                  <button type="button" className="button button-small button-ghost" onClick={() => move(index, -1)} disabled={index === 0}>
-                    ↑
-                  </button>
+            <CollapsibleEditorCard
+              key={key}
+              className="editor-step-card"
+              open={collapse.expanded.has(key)}
+              onToggle={() => collapse.toggle(key)}
+              title={`Schritt ${index + 1}`}
+              summary={summary}
+              actions={
+                <>
+                  <MoveButtons
+                    index={index}
+                    total={steps.length}
+                    label="Schritt"
+                    onMove={(direction) => move(index, direction)}
+                  />
                   <button
                     type="button"
                     className="button button-small button-ghost"
-                    onClick={() => move(index, 1)}
-                    disabled={index === steps.length - 1}
+                    onClick={() => remove(index)}
                   >
-                    ↓
-                  </button>
-                  <button type="button" className="button button-small button-ghost" onClick={() => remove(index)}>
                     Entfernen
                   </button>
-                </div>
-              </div>
+                </>
+              }
+            >
               <div className="form-grid form-grid-compact">
                 <label className="field">
                   <span>Phase</span>
@@ -1354,6 +1677,38 @@ export function StepListEditor({
                   />
                   <span>Parallel möglich</span>
                 </label>
+                <div className="field field-wide">
+                  <span>Benötigt Vorbereitungen</span>
+                  <IdCheckboxPicker
+                    searchable
+                    searchPlaceholder="Vorbereitung suchen ..."
+                    options={preparationOptions}
+                    value={step.dependsOnPreparationIds ?? []}
+                    onChange={(dependsOnPreparationIds) =>
+                      update(index, {
+                        dependsOnPreparationIds: dependsOnPreparationIds.length
+                          ? dependsOnPreparationIds
+                          : undefined,
+                      })
+                    }
+                    emptyLabel="Keine Vorbereitungen vorhanden."
+                  />
+                </div>
+                <div className="field field-wide">
+                  <span>Abhängig von Schritten</span>
+                  <IdCheckboxPicker
+                    searchable
+                    searchPlaceholder="Schritt suchen ..."
+                    options={stepDependencyOptions.filter((option) => option.id !== key)}
+                    value={step.dependsOnStepIds ?? []}
+                    onChange={(dependsOnStepIds) =>
+                      update(index, {
+                        dependsOnStepIds: dependsOnStepIds.length ? dependsOnStepIds : undefined,
+                      })
+                    }
+                    emptyLabel="Keine weiteren Schritte vorhanden."
+                  />
+                </div>
               </div>
 
               <details className="editor-details">
@@ -1523,7 +1878,7 @@ export function StepListEditor({
                   </button>
                 </div>
               </details>
-            </div>
+            </CollapsibleEditorCard>
           );
         })}
       </div>

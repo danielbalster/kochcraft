@@ -136,3 +136,14 @@ Acceptance criteria:
 - Selecting a tab shows only that section; switching drafts returns to Grunddaten.
 - Tabs with validation problems show the issue count, and Prüfen & Export shows the total issue count.
 - Draft changes survive switching tabs without losing unsaved input.
+
+## US-15: Edit long recipes with collapsible lists and dependencies
+
+As the recipe owner, I want long ingredient, preparation and step lists collapsed by default with clear summaries, reorder controls and dependency fields so that I can edit on a phone, tablet or desktop without losing track.
+
+Acceptance criteria:
+- Ingredients, preparation tasks, Unterschritte and steps are collapsible cards showing a summary and expand to their fields.
+- Each list offers per-card and bulk expand/collapse, new entries open automatically, and up/down buttons reorder entries.
+- Preparation tasks can depend on other preparation tasks; steps can depend on other steps and on preparation tasks.
+- Validation reports missing, self-referencing and cyclic dependencies in German.
+- Scheduling respects the dependencies across assistant lanes and menu timelines.

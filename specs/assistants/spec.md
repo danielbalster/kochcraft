@@ -69,7 +69,7 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
 
 - Assigned preparation work steps and cooking steps appear in planned order with title, German instruction, tests carried from the source step or task, duration, ingredient amounts scaled to the selected portions with prep form, and required equipment. Grouped work steps list their Unterschritte as special instructions for the whole step.
 - The role view includes a timeline showing the role's tasks across the recipe phases, when each task should be finished and when a delivery is due to another role.
-- Task start offsets and handoff deadlines follow the shared scheduler, including grouped work steps assigned as a whole in the recipe time plan.
+- Task start offsets and handoff deadlines follow the shared scheduler, including grouped work steps assigned as a whole and explicit preparation-to-preparation, step-to-step and step-to-preparation dependencies across lanes.
 - Every task has a check-off control; checked tasks are saved and visibly marked.
 - Timed steps and background timers run like in cooking mode with an absolute end timestamp, a one-minute extension, visual expired state, acoustic and vibration alerts, system notification when permitted and wake lock while active.
 - The next task and upcoming delivery deadlines are visible while working through the lane.

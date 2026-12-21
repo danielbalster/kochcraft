@@ -28,3 +28,7 @@
 - [x] Group recipe editor sections into switchable tabs with validation issue counts.
 - [x] Review and approve the recipe editor feature with the user.
 - [x] Label editable preparation subtasks as Unterschritte as special instructions for the whole work step.
+- [x] Make ingredient, preparation, Unterschritt and step lists collapsible with summaries and bulk controls.
+- [x] Add reorder controls for ingredients, preparation tasks, Unterschritte and steps.
+- [x] Add preparation-to-preparation, step-to-step and step-to-preparation dependency fields with validation.
+- [x] Carry dependencies through normalization, sub-recipe prefixing, compiler copying, assistant and menu scheduling.

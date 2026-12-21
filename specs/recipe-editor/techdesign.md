@@ -32,6 +32,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 - Draft list actions: create, open, duplicate, delete, import JSON and pick a catalog recipe through `CatalogRecipePicker`.
 - Catalog recipe picker filters by name, category and tag; the search button applies the filters and selecting a result loads the recipe into a draft.
 - Editor panel tabs: Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler and Prüfen & Export. Each tab renders one editor section, resets to Grunddaten when another draft is opened and shows its validation issue count; the Prüfen & Export tab shows the total issue count and validation summary.
+- `IngredientListEditor`, `PreparationListEditor` (including nested Unterschritte) and `StepListEditor` share collapsible cards with summary headers, per-item and bulk expand/collapse, up/down reorder buttons and automatic expansion for newly added entries; responsive styles keep the controls usable on phone, tablet and desktop.
 - Shared form components live in `src/components/RecipeEditorForms.tsx`; compiler authoring lives in `src/components/CompilerEditor.tsx`; database management lives in `src/components/DatabaseManager.tsx`.
 - Draft helpers live in `src/lib/recipeEditor.ts`; validation lives in `src/lib/recipeValidation.ts`.
 - `listRecipeDrafts` and `deleteRecipeDraft` extend `src/lib/db.ts` for the draft workspace.
@@ -40,6 +41,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 - Ingredient editing selects from the ingredient database, fills name and default unit, and displays knowledge fields.
 - Units use `UnitField` with the database unit list and a custom option; step ingredient processing uses `ProcessingField` with the processing database and a custom option.
 - Preparation tasks edit optional nested Unterschritte with generated ids, title, description, duration, processing select, ingredient picker and equipment picker. Imported recipes normalize the subtask arrays into entries that the time plan renders as collapsible work step groups with non-transferable instructions.
+- Preparation tasks carry `dependsOnPreparationIds`; steps carry `dependsOnStepIds` and `dependsOnPreparationIds`. The editor exposes searchable checkbox pickers, including combined base and option choices in compiler options; normalization cleans the arrays and `subRecipes.ts` prefixes references for included sub-recipes.
 - Processing entries store an optional `action` verb used by the shared assistant/time plan substep splitter; `useProcessings()` loads the editable processings database for plan derivation.
 
 ## Reference Databases
@@ -85,6 +87,7 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 - Required: id, title, description, servings greater than zero, at least one ingredient, at least one step, total minutes not negative.
 - Ingredients: unique ids, non-empty names, non-negative amounts when provided.
 - Preparation Unterschritte: unique ids per task, non-empty titles, non-negative durations and processing references present in the database when available.
+- Dependencies: preparation-to-preparation, step-to-step and step-to-preparation references must exist, must not self-reference and must not form cycles; compiler option references are checked against base and option ids.
 - Steps: unique ids, phase reference matching a phase id, non-negative durations, background timer minutes greater than zero when present.
 - Phases: duration greater than zero, start minute not negative.
 - Variant keys reference catalog equipment ids.

@@ -159,3 +159,19 @@ Status: Accepted
 Decision: The editor labels preparation subtasks `Unterschritte` and describes them as special instructions for the whole work step. They are authored with title, description, duration, processing, ingredient, equipment and test references, but the time plan renders the work step as one collapsible group and does not delegate Unterschritte individually.
 
 Consequences: Authors gain a place for detailed work step instructions without turning them into separately assigned assistant tasks. The stored `PreparationTask.subtasks` field remains the data source.
+
+## D-021: Collapsible, reorderable editor lists for long recipes
+
+Status: Accepted
+
+Decision: Ingredients, preparation tasks, Unterschritte and steps render as collapsible cards with a summary header, single-card and bulk expand/collapse controls and up/down reorder buttons. New items open automatically, and layouts adapt to phone, tablet and desktop touch targets.
+
+Consequences: Long recipes stay editable without scrolling through every expanded form; summaries show the key facts needed to locate an entry before opening it. Ordering is stored in array order and used by plans and checklists.
+
+## D-022: Explicit preparation and step dependencies
+
+Status: Accepted
+
+Decision: Preparation tasks carry `dependsOnPreparationIds`; cooking steps carry `dependsOnStepIds` and `dependsOnPreparationIds` alongside the existing preparation `beforeStepId` step dependency. The editor validates unknown, self-referencing and cyclic references. Assistant and menu schedulers add dependency edges so dependent tasks wait for their prerequisites across roles and lanes, while existing same-phase step order and ingredient handoffs remain.
+
+Consequences: Authors can express real kitchen order beyond list position, including steps that need specific preparations or other steps and preparations that build on other preparations. Reordering changes default order and tie-breaking, while explicit dependencies remain authoritative.
