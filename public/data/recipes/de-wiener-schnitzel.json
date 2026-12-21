@@ -182,6 +182,10 @@
     {
       "id": "schuessel",
       "mandatory": false
+    },
+    {
+      "id": "schnitzelklopfer",
+      "mandatory": true
     }
   ],
   "phases": [
@@ -236,6 +240,91 @@
         "schneidebrett",
         "pfanne",
         "herd"
+      ]
+    },
+    {
+      "id": "panierstrasse",
+      "title": "Panierstraße",
+      "description": "Drei Schüsseln für Mehl, verquirlte Eier und Panade bereitstellen. Das Kalbsschnitzel flach klopfen, mehlieren, durch das Ei ziehen und panieren.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "kalbsschnitzel",
+        "mehl",
+        "eier",
+        "semmelbroesel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "schnitzelklopfer",
+        "schuessel"
+      ],
+      "subtasks": [
+        {
+          "id": "flach-klopfen",
+          "title": "Flach klopfen",
+          "description": "Kalbsschnitzel zwischen Frischhaltefolie legen und mit dem Schnitzelklopfer gleichmäßig dünn klopfen. Salzen und pfeffern.",
+          "durationMinutes": 5,
+          "processings": [
+            "klopfen"
+          ],
+          "ingredientIds": [
+            "kalbsschnitzel",
+            "salz",
+            "pfeffer"
+          ],
+          "equipmentIds": [
+            "schnitzelklopfer"
+          ]
+        },
+        {
+          "id": "mehlen",
+          "title": "Mehlen",
+          "description": "Das Kalbsschnitzel rundum in Mehl wenden und überschüssiges Mehl abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "mehl",
+            "kalbsschnitzel"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "eiern",
+          "title": "Eiern",
+          "description": "Das Kalbsschnitzel durch die verquirlten Eier ziehen, sodass alles rundum gleichmäßig mit Ei bedeckt ist.",
+          "durationMinutes": 1,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "eier",
+            "kalbsschnitzel"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "panieren",
+          "title": "Panieren",
+          "description": "Das Kalbsschnitzel in Semmelbröseln wenden, die Panier leicht andrücken und überschüssige Brösel abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "kalbsschnitzel",
+            "semmelbroesel"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        }
       ]
     }
   ],

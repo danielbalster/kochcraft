@@ -299,6 +299,100 @@
         "herd",
         "schnitzelklopfer"
       ]
+    },
+    {
+      "id": "panierstrasse",
+      "title": "Panierstraße",
+      "description": "Drei Schüsseln für Mehl, verquirlte Eier und Panade bereitstellen. Das Gemüse flach klopfen, mehlieren, durch das Ei ziehen und panieren.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "blumenkohl",
+        "sellerie",
+        "aubergine",
+        "mehl",
+        "eier",
+        "semmelbroesel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "schnitzelklopfer",
+        "schuessel"
+      ],
+      "subtasks": [
+        {
+          "id": "flach-klopfen",
+          "title": "Flach klopfen",
+          "description": "Blumenkohlröschen zwischen Frischhaltefolie flach drücken. Sellerie- und Auberginescheiben mit dem Schnitzelklopfer vorsichtig dünn klopfen. Mit Pfeffer würzen.",
+          "durationMinutes": 5,
+          "processings": [
+            "klopfen"
+          ],
+          "ingredientIds": [
+            "blumenkohl",
+            "sellerie",
+            "aubergine",
+            "pfeffer"
+          ],
+          "equipmentIds": [
+            "schnitzelklopfer"
+          ]
+        },
+        {
+          "id": "mehlen",
+          "title": "Mehlen",
+          "description": "Das Gemüse rundum in Mehl wenden und überschüssiges Mehl abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "mehl",
+            "blumenkohl",
+            "sellerie",
+            "aubergine"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "eiern",
+          "title": "Eiern",
+          "description": "Das Gemüse durch die verquirlten Eier ziehen, sodass alles rundum gleichmäßig mit Ei bedeckt ist.",
+          "durationMinutes": 1,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "eier",
+            "blumenkohl",
+            "sellerie",
+            "aubergine"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "panieren",
+          "title": "Panieren",
+          "description": "Das Gemüse in Semmelbröseln wenden, die Panier leicht andrücken und überschüssige Brösel abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "blumenkohl",
+            "sellerie",
+            "aubergine",
+            "semmelbroesel"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        }
+      ]
     }
   ],
   "steps": [

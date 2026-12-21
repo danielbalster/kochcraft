@@ -75,3 +75,4 @@
 - [x] Add Spanish ingredient catalog entries and the Cazuela and Tortillapfanne equipment entries with images, allergens, relations, dietary flags and hygiene notes.
 - [x] Add the Tapas Food Compiler with tapa and extras slots, presets and guidance, and verify tests, type check and build.
 - [x] Add Lágrimas de pollo, Alitas de pollo, Tortilla española, Jamón Serrano, Jamón Ibérico, Aceitunas and the dips Aioli, Mojo verde and Mojo rojo with ingredients, previews and corrected images for Dátiles con bacon, Chorizo al vino and Huevos rotos.
+- [x] Add the `Panierstraße` preparation task with Unterschritte `Flach klopfen`, `Mehlen`, `Eiern` and `Panieren` to all five schnitzel recipes and verify tests, type check and build.

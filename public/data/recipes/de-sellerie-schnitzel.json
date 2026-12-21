@@ -263,6 +263,90 @@
         "pfanne",
         "herd"
       ]
+    },
+    {
+      "id": "panierstrasse",
+      "title": "Panierstraße",
+      "description": "Drei Schüsseln für Mehl, verquirlte Eier und Panade bereitstellen. Die Selleriescheiben flach klopfen, mehlieren, durch das Ei ziehen und panieren.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "sellerie",
+        "mehl",
+        "eier",
+        "semmelbroesel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "schnitzelklopfer",
+        "schuessel"
+      ],
+      "subtasks": [
+        {
+          "id": "flach-klopfen",
+          "title": "Flach klopfen",
+          "description": "Selleriescheiben zwischen Frischhaltefolie mit dem Schnitzelklopfer vorsichtig dünn klopfen. Mit Pfeffer würzen.",
+          "durationMinutes": 5,
+          "processings": [
+            "klopfen"
+          ],
+          "ingredientIds": [
+            "sellerie",
+            "pfeffer"
+          ],
+          "equipmentIds": [
+            "schnitzelklopfer"
+          ]
+        },
+        {
+          "id": "mehlen",
+          "title": "Mehlen",
+          "description": "Die Selleriescheiben rundum in Mehl wenden und überschüssiges Mehl abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "mehl",
+            "sellerie"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "eiern",
+          "title": "Eiern",
+          "description": "Die Selleriescheiben durch die verquirlten Eier ziehen, sodass alles rundum gleichmäßig mit Ei bedeckt ist.",
+          "durationMinutes": 1,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "eier",
+            "sellerie"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "panieren",
+          "title": "Panieren",
+          "description": "Die Selleriescheiben in Semmelbröseln wenden, die Panier leicht andrücken und überschüssige Brösel abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "sellerie",
+            "semmelbroesel"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        }
+      ]
     }
   ],
   "steps": [

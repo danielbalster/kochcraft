@@ -97,6 +97,11 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 - Unused accessories, redundant appliance duplicates and variant appliances without a matching step variant are omitted; equipment referenced in steps or preparation is declared on the recipe.
 - Recipe validation tests verify that every referenced catalog id exists in the seed database.
 
+### Schnitzel preparation
+
+- Wiener Schnitzel, Hähnchenschnitzel, Sellerieschnitzel, Zucchinischnitzel and Gemüseschnitzel each include a preparation task `Panierstraße` with the Unterschritte `Flach klopfen`, `Mehlen`, `Eiern` and `Panieren`.
+- Each Unterschritt carries German instructions, duration, action verb processing, ingredient and equipment references; the recipes declare the tools they use, including the Schnitzelklopfer.
+
 ### Everyday dishes, soups and curries
 
 - The collection includes Smash Burger, American Pancakes, homemade Weizentortillas, Quesadillas with cheese and vegetables or chicken, vegetable Burritos, bean Enchiladas, `Fenchel mit Red Snapper`, Mettigel, Heringssalat with red beet, Matjessalat, and a vegetarian lasagne with a Schwarzbrot ragù.

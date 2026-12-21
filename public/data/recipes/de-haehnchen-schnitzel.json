@@ -253,6 +253,91 @@
         "pfanne",
         "herd"
       ]
+    },
+    {
+      "id": "panierstrasse",
+      "title": "Panierstraße",
+      "description": "Drei Schüsseln für Mehl, verquirlte Eier und Panade bereitstellen. Die Hähnchenbrust flach klopfen, mehlieren, durch das Ei ziehen und panieren.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "haehnchenbrust",
+        "mehl",
+        "eier",
+        "semmelbroesel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "schnitzelklopfer",
+        "schuessel"
+      ],
+      "subtasks": [
+        {
+          "id": "flach-klopfen",
+          "title": "Flach klopfen",
+          "description": "Hähnchenbrust längs halbieren, zwischen Frischhaltefolie legen und mit dem Schnitzelklopfer gleichmäßig dünn klopfen. Salzen und pfeffern.",
+          "durationMinutes": 5,
+          "processings": [
+            "klopfen"
+          ],
+          "ingredientIds": [
+            "haehnchenbrust",
+            "salz",
+            "pfeffer"
+          ],
+          "equipmentIds": [
+            "schnitzelklopfer"
+          ]
+        },
+        {
+          "id": "mehlen",
+          "title": "Mehlen",
+          "description": "Die Hähnchenbrust rundum in Mehl wenden und überschüssiges Mehl abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "mehl",
+            "haehnchenbrust"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "eiern",
+          "title": "Eiern",
+          "description": "Die Hähnchenbrust durch die verquirlten Eier ziehen, sodass alles rundum gleichmäßig mit Ei bedeckt ist.",
+          "durationMinutes": 1,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "eier",
+            "haehnchenbrust"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "panieren",
+          "title": "Panieren",
+          "description": "Die Hähnchenbrust in Semmelbröseln wenden, die Panier leicht andrücken und überschüssige Brösel abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "haehnchenbrust",
+            "semmelbroesel"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        }
+      ]
     }
   ],
   "steps": [

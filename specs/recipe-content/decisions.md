@@ -167,3 +167,11 @@ Status: Accepted
 Decision: Add Spanish tapas as a dedicated `Spanische Tapas` catalog category with 30 recipes, a new `tapas` Food Compiler, 21 Spanish ingredient catalog entries and two dedicated tools (`Cazuela`, `Tortillapfanne`), keeping the category at roughly three quarters vegetarian with animal recipes tagged `Fleisch` or `Fisch`.
 
 Consequences: Tapas are browsable as their own cuisine category with its own compiler; `tests/recipeContent.test.ts` checks the category, compiler and new equipment, and `tests/foodCompiler.test.ts` expects thirteen seed compilers.
+
+## D-022: Panierstraße preparation for schnitzel recipes
+
+Status: Accepted
+
+Decision: Give Wiener Schnitzel, Hähnchenschnitzel, Sellerieschnitzel, Zucchinischnitzel and Gemüseschnitzel an explicit preparation task `Panierstraße` with the Unterschritte `Flach klopfen`, `Mehlen`, `Eiern` and `Panieren`, each with German description, duration, processing, ingredient and equipment references. Declare the Schnitzelklopfer and mixing bowl on the recipes.
+
+Consequences: Preparation checklist, time plan and assistants show the breading work as one grouped preparation task with four non-transferable substeps, while the existing cooking steps remain unchanged.

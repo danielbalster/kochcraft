@@ -29,7 +29,7 @@ A feature is final only after explicit user approval. Completed implementation i
 | --- | --- | --- | --- |
 | [app-shell](app-shell/spec.md) | implemented | approved | Installable German PWA, themes, routing, persistence, hosting |
 | [recipe-catalog](recipe-catalog/spec.md) | implemented | approved | Static recipes, search, categories, daily suggestion, discovery carousel, shuffled pagination, detail |
-| [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, Spanish tapas, bread section, alternatives, appliances, compiler content, plancha, teppan, grill and kitchen-machine adaptations |
+| [recipe-content](recipe-content/spec.md) | implemented | pending user approval | Cuisine categories, Spanish tapas, bread section, alternatives, appliances, compiler content, plancha, teppan, grill and kitchen-machine adaptations, schnitzel Panierstraße preparation |
 | [ingredient-checkin](ingredient-checkin/spec.md) | implemented | approved | Scaled ingredient checklist with tags and alternatives |
 | [time-management](time-management/spec.md) | implemented | pending user approval | Timing summary, compact flow graph, assistant lanes, collapsible work step groups with non-transferable Unterschritte, whole-group assignment, busy/waiting times, disambiguated preparation and step titles |
 | [equipment-mode](equipment-mode/spec.md) | implemented | pending user approval | Equipment selection, capability-based automatic and contextual tool replacement, step and flow variants, grills, teppan, whisk, mixers, bread slicer, moulinette |
