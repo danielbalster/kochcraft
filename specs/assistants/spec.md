@@ -38,8 +38,10 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
   - Task assignments made in the recipe time plan override the automatic role split and are respected by the assistant plan and QR payload.
   - A scheduler computes task start offsets from recipe timing, ingredient and phase dependencies, lane availability and active time; passive process waits do not block a lane; advance tasks with a target step (such as preheating before the oven step) are placed backwards from that step start.
   - Busy time and waiting time (process waits and handoff waits) are distinguished so timelines show when a participant works, waits for a machine or waits for a delivery.
+  - Group tasks derive their activity and active time from their substeps, so mixed work steps with a passive phrase such as cooling or simmering keep their active work time and reserve lane availability.
+  - Overlapping task spans within a role lane are stacked in sub-rows in the Gantt timeline so task bars never overlay each other.
 - The setup preview shows each role with its name and ordered task list, including durations and ingredients, before anything is started.
-- The setup displays the shared Chef and assistant timeline as a zoomable, horizontally scrollable Gantt view with drag-and-drop and role-select assignment, collapsible work step groups whose Unterschritte are nested instructions with their own busy or waiting style inside a neutral group frame, delivery markers and a reset to automatic assignment, matching the menu editor timeline. Combined salt and pepper seasoning is normalized to `Würzen` in derived Unterschritte.
+- The setup displays the shared Chef and assistant timeline as a zoomable, horizontally scrollable Gantt view with drag-and-drop and role-select assignment, collapsible work step groups whose Unterschritte are nested instructions with their own busy or waiting style inside a neutral group frame, stacked sub-rows for overlapping task spans, delivery markers and a reset to automatic assignment, matching the menu editor timeline. Combined salt and pepper seasoning is normalized to `Würzen` in derived Unterschritte.
 - Each role QR card shows the QR code first with the role information and task list below.
 
 ### QR code and scenario payload

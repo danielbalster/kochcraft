@@ -204,7 +204,7 @@ const ACTION_ADVERBS = new Set([
   'zwischen',
 ]);
 const PURE_WAIT_RE =
-  /(ruhen|gehen lassen|einweichen|ziehen lassen|marinieren|kuhl|abkuhl|stehen|quellen|abtropfen|fermentieren)/;
+  /\b(?:ruhen|gehen lassen|einweichen|ziehen lassen|marinieren|abkuhlen|kuhlen|kuhl|kalt stellen|stehen lassen|quellen|abtropfen|fermentieren)\b/;
 const PROCESS_WAIT_RE =
   /(vorheiz|aufheiz|backen|uberbacken|gratinieren|schmoren|kocheln|dampfen|garen|frittieren|timer)/;
 const GENERIC_PREP_RE =
@@ -464,17 +464,41 @@ export function splitStepTask(
   return derived.length > 1 ? derived : single;
 }
 
+export type TaskSubstepTiming = {
+  title: string;
+  instruction: string;
+  durationMinutes?: number;
+};
+
 export type TaskTimingLike = {
   title: string;
   instruction: string;
   durationMinutes?: number;
   backgroundTimer?: { label: string; minutes: number; alertText?: string };
+  substeps?: TaskSubstepTiming[];
 };
+
+function clauseActivity(title: string, instruction: string): AssistantTaskActivity {
+  const text = normalizeText(`${title} ${instruction}`);
+  return PURE_WAIT_RE.test(text) || PROCESS_WAIT_RE.test(text) ? 'waiting' : 'busy';
+}
+
+function clauseActiveMinutes(title: string, instruction: string, span: number): number {
+  if (span <= 0) return 0;
+  if (clauseActivity(title, instruction) === 'busy') return span;
+  const text = normalizeText(`${title} ${instruction}`);
+  if (PURE_WAIT_RE.test(text)) return 0;
+  return Math.min(2, span);
+}
 
 export function taskActivity(task: TaskTimingLike): AssistantTaskActivity {
   if (task.backgroundTimer) return 'waiting';
-  const text = normalizeText(`${task.title} ${task.instruction}`);
-  return PURE_WAIT_RE.test(text) || PROCESS_WAIT_RE.test(text) ? 'waiting' : 'busy';
+  if (task.substeps && task.substeps.length > 0) {
+    return task.substeps.some((substep) => clauseActivity(substep.title, substep.instruction) === 'busy')
+      ? 'busy'
+      : 'waiting';
+  }
+  return clauseActivity(task.title, task.instruction);
 }
 
 export function taskSpanMinutes(task: TaskTimingLike): number {
@@ -486,15 +510,53 @@ export function taskSpanMinutes(task: TaskTimingLike): number {
 export function taskActiveMinutes(task: TaskTimingLike): number {
   const span = taskSpanMinutes(task);
   if (span <= 0) return 0;
-  if (taskActivity(task) === 'busy') return span;
   if (task.backgroundTimer) return Math.min(2, span);
-  const text = normalizeText(`${task.title} ${task.instruction}`);
-  if (PURE_WAIT_RE.test(text)) return 0;
-  return Math.min(2, span);
+  if (task.substeps && task.substeps.length > 0) {
+    const active = task.substeps.reduce((sum, substep) => {
+      const substepSpan =
+        typeof substep.durationMinutes === 'number' && substep.durationMinutes > 0
+          ? substep.durationMinutes
+          : 0;
+      return sum + clauseActiveMinutes(substep.title, substep.instruction, substepSpan);
+    }, 0);
+    return Math.min(span, active);
+  }
+  return clauseActiveMinutes(task.title, task.instruction, span);
 }
 
 export function taskWaitMinutes(task: TaskTimingLike): number {
   return Math.max(0, taskSpanMinutes(task) - taskActiveMinutes(task));
+}
+
+export interface TimelineRowEntry {
+  id: string;
+  startMinutes: number;
+  endMinutes: number;
+}
+
+export function layoutTimelineRows(entries: TimelineRowEntry[]): {
+  rows: Map<string, number>;
+  rowCount: number;
+} {
+  const sorted = [...entries].sort(
+    (a, b) =>
+      a.startMinutes - b.startMinutes ||
+      a.endMinutes - b.endMinutes ||
+      a.id.localeCompare(b.id),
+  );
+  const rowEnds: number[] = [];
+  const rows = new Map<string, number>();
+  for (const entry of sorted) {
+    let row = rowEnds.findIndex((end) => end <= entry.startMinutes);
+    if (row === -1) {
+      row = rowEnds.length;
+      rowEnds.push(entry.endMinutes);
+    } else {
+      rowEnds[row] = entry.endMinutes;
+    }
+    rows.set(entry.id, row);
+  }
+  return { rows, rowCount: Math.max(1, rowEnds.length) };
 }
 
 export function clampAssistantCount(value: number): number {

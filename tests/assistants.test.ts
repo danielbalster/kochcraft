@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { test } from 'node:test';
 import {
   applyRolePlan,
@@ -8,14 +10,16 @@ import {
   deliveriesForTask,
   deriveLaneWaits,
   handoffsForTask,
+  layoutTimelineRows,
   roleTasks,
   splitPreparationTask,
   taskActiveMinutes,
   taskActivity,
+  taskEndOffset,
   taskSpanMinutes,
   taskWaitMinutes,
 } from '../src/lib/assistants.ts';
-import type { AssistantScenario, AssistantTask, ProcessingItem, Recipe } from '../src/lib/types.ts';
+import type { AssistantScenario, AssistantTask, EquipmentItem, ProcessingItem, Recipe } from '../src/lib/types.ts';
 import {
   buildAssistantLink,
   createAssistantPayload,
@@ -708,4 +712,89 @@ test('preparation and step dependencies constrain scheduling across lanes', () =
   assert.ok(prepB.startOffsetMinutes >= prepA.startOffsetMinutes + taskSpanMinutes(prepA));
   assert.ok(step2.startOffsetMinutes >= step1.startOffsetMinutes + taskSpanMinutes(step1));
   assert.ok(step3.startOffsetMinutes >= prepB.startOffsetMinutes + taskSpanMinutes(prepB));
+});
+
+test('grouped tasks derive activity and active time from their substeps', () => {
+  const group: AssistantTask = {
+    id: 'group',
+    kind: 'step',
+    sourceId: 'group',
+    roleId: 'chef',
+    title: 'Zutaten vorbereiten',
+    instruction: 'Fleisch schneiden und anbraten. 45 Minuten schmoren lassen. Abkühlen lassen.',
+    durationMinutes: 15,
+    startOffsetMinutes: 0,
+    ingredientIds: [],
+    equipmentIds: [],
+    substeps: [
+      { id: '1', title: 'Fleisch schneiden', instruction: 'Fleisch schneiden', durationMinutes: 4, ingredientIds: [], equipmentIds: [] },
+      { id: '2', title: 'Fleisch anbraten', instruction: 'Fleisch anbraten', durationMinutes: 3, ingredientIds: [], equipmentIds: [] },
+      { id: '3', title: 'Schmoren lassen', instruction: '45 Minuten zugedeckt schmoren lassen', durationMinutes: 1, ingredientIds: [], equipmentIds: [] },
+      { id: '4', title: 'Abkühlen lassen', instruction: 'Abkühlen lassen', durationMinutes: 7, ingredientIds: [], equipmentIds: [] },
+    ],
+  };
+  assert.equal(taskActivity(group), 'busy');
+  assert.equal(taskActiveMinutes(group), 8);
+  assert.equal(taskWaitMinutes(group), 7);
+});
+
+test('steak and ale pie lane tasks never overlap in time or within a timeline row', () => {
+  const recipe = {
+    ...JSON.parse(readFileSync(join(process.cwd(), 'public', 'data', 'recipes', 'uk-steak-ale-pie.json'), 'utf8')),
+  } as Recipe;
+  const catalog = (JSON.parse(readFileSync(join(process.cwd(), 'public', 'data', 'equipment.json'), 'utf8')) as {
+    equipment: EquipmentItem[];
+  }).equipment;
+  const equipmentIds = recipe.equipment.filter((entry) => entry.mandatory).map((entry) => entry.id);
+  const plan = buildAssistantPlan({
+    recipe,
+    catalog,
+    scenario: { ...sampleScenario(1), recipeId: recipe.id, equipmentIds },
+  });
+  const stepTask = plan.tasks.find((task) => task.id === 'step:vorbereiten');
+  const workplaceTask = plan.tasks.find((task) => task.id === 'prep:arbeitsplatz-einrichten');
+  assert.ok(stepTask);
+  assert.ok(workplaceTask);
+  assert.equal(taskActivity(stepTask), 'busy');
+  assert.ok(taskActiveMinutes(stepTask) > 0);
+
+  for (const role of plan.roles) {
+    const tasks = roleTasks(plan, role.id);
+    const busy = tasks.filter((task) => taskActiveMinutes(task) > 0);
+    for (const [index, first] of busy.entries()) {
+      for (const second of busy.slice(index + 1)) {
+        const firstStart = first.startOffsetMinutes;
+        const firstEnd = firstStart + taskActiveMinutes(first);
+        const secondStart = second.startOffsetMinutes;
+        const secondEnd = secondStart + taskActiveMinutes(second);
+        assert.equal(
+          firstStart < secondEnd && secondStart < firstEnd,
+          false,
+          `active overlap between ${first.id} and ${second.id}`,
+        );
+      }
+    }
+
+    const layout = layoutTimelineRows(
+      tasks.map((task) => ({
+        id: task.id,
+        startMinutes: task.startOffsetMinutes,
+        endMinutes: taskEndOffset(task),
+      })),
+    );
+    for (const [index, first] of tasks.entries()) {
+      for (const second of tasks.slice(index + 1)) {
+        if (layout.rows.get(first.id) !== layout.rows.get(second.id)) continue;
+        const firstStart = first.startOffsetMinutes;
+        const firstEnd = taskEndOffset(first);
+        const secondStart = second.startOffsetMinutes;
+        const secondEnd = taskEndOffset(second);
+        assert.equal(
+          firstStart < secondEnd && secondStart < firstEnd,
+          false,
+          `timeline overlap between ${first.id} and ${second.id} in row ${layout.rows.get(first.id)}`,
+        );
+      }
+    }
+  }
 });

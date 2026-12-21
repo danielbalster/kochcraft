@@ -71,3 +71,10 @@ Assistant planning data:
 - Assistant count and task assignments persist in `RecipeState` through `useRecipeState`.
 - Assignments are filtered when the assistant count shrinks so removed roles do not keep stale assignments.
 - The assistants setup and QR payload consume the same assignment map through the shared assistant plan.
+
+
+## Timeline row layout
+
+- `layoutTimelineRows(entries)` in `src/lib/assistants.ts` assigns overlapping task spans within a role lane to separate sub-rows by greedy interval layout.
+- `AssistantPlanTimeline` and `MenuPlanTimeline` size each lane track by row count and position task bars by sub-row so bars never overlay.
+- `taskActivity()` and `taskActiveMinutes()` derive grouped task activity and active minutes from their substeps; pure wait matching uses whole-word patterns.

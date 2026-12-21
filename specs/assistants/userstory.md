@@ -76,3 +76,12 @@ Acceptance criteria:
 - A preparation task and a cooking step with the same normalized title appear as `<title> (Vorbereitung)` and `<title> (Rezeptschritt)`.
 - Tasks with unique titles keep their recipe titles unchanged.
 - Task ids, role assignments and handoff keys stay unchanged.
+
+
+## US-11: Non-overlapping task bars in role lanes
+
+As a participant, I want overlapping task spans in my role lane stacked on separate rows and grouped work steps to count their active work time, so that no task bar overlays another action in the timeline.
+
+Acceptance criteria:
+- Grouped work steps with busy substeps and passive wait phrases reserve their active work time in lane scheduling.
+- Overlapping task spans in the same role lane are rendered in separate sub-rows and never overlay each other.

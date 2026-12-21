@@ -111,3 +111,12 @@ Status: Accepted
 Decision: Multi-action cooking steps with sufficient duration become grouped work steps with derived Unterschritte alongside preparation work steps. Gantt timelines render groups as neutral frames and style each nested substep according to its own busy or waiting activity. Derived Unterschritte normalize combined salt and pepper seasoning to `Würzen`, and `ziehen` counts as passive waiting only in the `ziehen lassen` form.
 
 Consequences: Cooking steps such as `Zutaten vorbereiten (Rezeptschritt)` show nested action instructions in one group, breading (`durch das Ei ziehen`) stays busy, and salt plus pepper appears as a single `Würzen` action instead of separate substeps.
+
+
+## D-015: Substep-driven activity and stacked timeline rows
+
+Status: Accepted
+
+Decision: Group tasks derive their busy or waiting state and active minutes from their substeps instead of matching wait keywords against the whole instruction. Pure wait keywords match whole words only. Overlapping task spans within a role lane are stacked in sub-rows by the Gantt timeline layout.
+
+Consequences: Mixed work steps keep their active work time and reserve lane availability, passive waits still do not block a lane, and no task bars overlay each other within a role lane.

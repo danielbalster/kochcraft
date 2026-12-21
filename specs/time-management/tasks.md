@@ -20,3 +20,4 @@
 - [x] Respect explicit preparation and step dependencies in assistant scheduling across lanes.
 - [x] Disambiguate duplicate preparation and step titles with kind suffixes in the timeline and task list.
 - [x] Group multi-action cooking steps as well, render group frames with busy/waiting substeps and normalize combined salt and pepper seasoning to `Würzen`.
+- [x] Derive grouped task activity and active time from substeps and stack overlapping task bars into sub-rows in the Gantt timeline.

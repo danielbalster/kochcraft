@@ -15,6 +15,7 @@ import {
   menuTaskWaitMinutes,
   menuTimeLabel,
 } from '../lib/menus';
+import { layoutTimelineRows } from '../lib/assistants';
 import { formatMinutes } from '../lib/recipes';
 import type { MenuPlan, MenuTask } from '../lib/types';
 
@@ -184,6 +185,13 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
 
           {plan.roles.map((role, roleIndex) => {
           const tasks = menuRoleTasks(plan, role.id);
+          const rowLayout = layoutTimelineRows(
+            tasks.map((task) => ({
+              id: task.key,
+              startMinutes: task.startOffsetMinutes,
+              endMinutes: menuTaskEndOffset(task),
+            })),
+          );
           const tone = roleTone(roleIndex);
           const waits = deriveMenuLaneWaits(plan, role.id).filter(
             (wait) => wait.reason === 'handoff' || wait.reason === 'holding',
@@ -204,6 +212,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                 className={`plan-lane-track${dragOverRole === role.id ? ' plan-lane-track-drop' : ''}`}
                 role="group"
                 aria-label={`Zeitspur ${role.name}`}
+                style={{ height: `${rowLayout.rowCount * 46 + 8}px` }}
                 onDragOver={(event) => {
                   event.preventDefault();
                   event.dataTransfer.dropEffect = 'move';
@@ -239,7 +248,12 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                     <div
                       key={task.key}
                       className={`plan-lane-task${hasSubsteps ? ' plan-lane-task-group' : ` plan-lane-task-${activity}`}${hasSubsteps && collapsed ? ' plan-lane-task-collapsed' : ''}${draggingTask === task.key ? ' plan-lane-task-dragging' : ''}`}
-                      style={spanStyle(start, end, hasSubsteps ? 6 : 3)}
+                      style={{
+                        ...spanStyle(start, end, hasSubsteps ? 6 : 3),
+                        top: `${8 + (rowLayout.rows.get(task.key) ?? 0) * 46}px`,
+                        bottom: 'auto',
+                        height: '38px',
+                      }}
                       draggable
                       onDragStart={(event) => handleDragStart(event, task)}
                       onDragEnd={() => {

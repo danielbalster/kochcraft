@@ -72,3 +72,4 @@
 - [x] Run type check, tests and production build; update state and request user review.
 - [x] Group menu preparation work steps with Unterschritte and render them as collapsible, whole-group Gantt groups.
 - [x] Honor explicit preparation and step dependency fields in menu backward scheduling.
+- [x] Derive grouped task activity from substeps and stack overlapping task bars in the menu Gantt timeline into sub-rows.

@@ -50,7 +50,7 @@ Out of scope: calendar integration, scheduling reminders, automatic timeline edi
 - With one or more assistants, the timeline shows one lane per participant: `Chef` plus the derived assistant roles.
 - Preparation tasks and cooking steps with Unterschritten become one work step group. Explicit preparation Unterschritte from the recipe editor are used as authored; otherwise multi-action preparation tasks and cooking steps are split deterministically into action clauses using the editable `Processings` reference database and the built-in German cooking-action vocabulary. Applying salt and pepper together is always normalized to a single `Würzen` action.
 - Unterschritte are special instructions for the whole work step. They are shown inside the group and cannot be assigned or transferred to another person individually.
-- Work step groups collapse and expand in the Gantt timeline, showing the work step title and its nested Unterschritte when expanded. Group bars use a neutral frame while each nested Unterschritt is rendered in its own busy or waiting style.
+- Work step groups collapse and expand in the Gantt timeline, showing the work step title and its nested Unterschritte when expanded. Group bars use a neutral frame while each nested Unterschritt is rendered in its own busy or waiting style. Overlapping task spans within a lane stack in sub-rows.
 - Groups are moved and assigned only as a whole; dragging or selecting a role moves the entire work step with all Unterschritte.
 - Cooking steps and work step groups appear with title, start time, end time and activity state; preparation tasks and cooking steps that share a title are labeled `(Vorbereitung)` and `(Rezeptschritt)` to stay distinct.
 - Explicit dependencies between preparation tasks and between steps are respected across lanes, including preparation tasks required by a step, on top of same-phase step order and ingredient handoffs.
@@ -64,6 +64,8 @@ Out of scope: calendar integration, scheduling reminders, automatic timeline edi
 - Busy time covers active work such as peeling, cutting, mixing or cleaning.
 - Waiting time covers passive process waits such as simmering, baking, resting, proofing or soaking, and gaps where a lane waits for a delivery or handover from another lane.
 - Busy and waiting portions of task bars and handoff wait gaps are visually distinct and labeled in the legend.
+- Grouped work steps derive their busy or waiting state and active time from their substeps, so mixed steps keep active work time in scheduling.
+- Overlapping task spans in a role lane are stacked on separate sub-rows so bars never overlay each other.
 - Wait gaps name the dependency they wait for in their tooltip and task details.
 
 ### Navigation

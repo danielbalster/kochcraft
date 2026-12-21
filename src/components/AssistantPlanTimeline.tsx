@@ -5,6 +5,7 @@ import {
   deliveriesForTask,
   deriveLaneWaits,
   handoffsForTask,
+  layoutTimelineRows,
   planDurationMinutes,
   roleById,
   roleTasks,
@@ -159,6 +160,13 @@ export function AssistantPlanTimeline({
 
         {plan.roles.map((role, roleIndex) => {
           const tasks = roleTasks(plan, role.id);
+          const rowLayout = layoutTimelineRows(
+            tasks.map((task) => ({
+              id: task.id,
+              startMinutes: task.startOffsetMinutes,
+              endMinutes: taskEndOffset(task),
+            })),
+          );
           const handoffWaits = deriveLaneWaits(plan, role.id).filter(
             (wait) => wait.reason === 'handoff',
           );
@@ -181,6 +189,7 @@ export function AssistantPlanTimeline({
                 className={`plan-lane-track${dragOverRole === role.id ? ' plan-lane-track-drop' : ''}`}
                 role="group"
                 aria-label={`Zeitspur ${role.name}`}
+                style={{ height: `${rowLayout.rowCount * 46 + 8}px` }}
                 onDragOver={(event) => {
                   event.preventDefault();
                   event.dataTransfer.dropEffect = 'move';
@@ -216,7 +225,12 @@ export function AssistantPlanTimeline({
                     <div
                       key={task.id}
                       className={`plan-lane-task${hasSubsteps ? ' plan-lane-task-group' : ` plan-lane-task-${activity}`}${hasSubsteps && collapsed ? ' plan-lane-task-collapsed' : ''}${draggingTask === task.id ? ' plan-lane-task-dragging' : ''}`}
-                      style={spanStyle(start, end, hasSubsteps ? 6 : 3)}
+                      style={{
+                        ...spanStyle(start, end, hasSubsteps ? 6 : 3),
+                        top: `${8 + (rowLayout.rows.get(task.id) ?? 0) * 46}px`,
+                        bottom: 'auto',
+                        height: '38px',
+                      }}
                       draggable
                       onDragStart={(event) => handleDragStart(event, task)}
                       onDragEnd={() => {
