@@ -647,6 +647,59 @@ test('task assignments reschedule lanes, derive delivery waits and expose busy a
   assert.equal(taskActivity(restingTask), 'waiting');
 });
 
+test('concurrent steps in sequential phases stay parallel unless explicitly dependent', () => {
+  const recipe = sampleRecipe();
+  recipe.preparation = [];
+  recipe.phases = [
+    { id: 'garen', name: 'Kartoffeln garen', startMinute: 0, durationMinutes: 18 },
+    { id: 'pulpo', name: 'Pulpo schneiden', startMinute: 18, durationMinutes: 5 },
+    { id: 'fertig', name: 'Anrichten', startMinute: 23, durationMinutes: 4 },
+  ];
+  recipe.steps = [
+    {
+      id: 'kartoffeln-garen',
+      phaseId: 'garen',
+      title: 'Kartoffeln garen',
+      instruction: 'Kartoffeln garen.',
+      durationMinutes: 18,
+      concurrent: true,
+    },
+    {
+      id: 'pulpo-vorbereiten',
+      phaseId: 'pulpo',
+      title: 'Pulpo schneiden',
+      instruction: 'Pulpo schneiden.',
+      durationMinutes: 5,
+      concurrent: true,
+    },
+    {
+      id: 'anrichten',
+      phaseId: 'fertig',
+      title: 'Anrichten',
+      instruction: 'Alles anrichten.',
+      durationMinutes: 4,
+      dependsOnStepIds: ['kartoffeln-garen', 'pulpo-vorbereiten'],
+    },
+  ];
+  const plan = buildAssistantPlan({
+    recipe,
+    scenario: sampleScenario(1),
+    taskAssignments: {
+      'step:kartoffeln-garen': 'chef',
+      'step:pulpo-vorbereiten': 'assist-1',
+    },
+  });
+  const byId = (id: string) => plan.tasks.find((task) => task.id === id)!;
+  const kartoffeln = byId('step:kartoffeln-garen');
+  const pulpo = byId('step:pulpo-vorbereiten');
+  const anrichten = byId('step:anrichten');
+  assert.equal(kartoffeln.startOffsetMinutes, 0);
+  assert.equal(pulpo.startOffsetMinutes, 0);
+  assert.deepEqual(anrichten.dependsOnStepIds, ['kartoffeln-garen', 'pulpo-vorbereiten']);
+  assert.ok(anrichten.startOffsetMinutes >= kartoffeln.startOffsetMinutes + taskSpanMinutes(kartoffeln));
+  assert.ok(anrichten.startOffsetMinutes >= pulpo.startOffsetMinutes + taskSpanMinutes(pulpo));
+});
+
 test('preparation and step dependencies constrain scheduling across lanes', () => {
   const recipe = sampleRecipe();
   recipe.preparation = [

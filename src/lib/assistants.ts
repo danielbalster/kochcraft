@@ -852,7 +852,9 @@ function buildTasks(
 
   for (const resolved of resolvedSteps) {
     const step = resolved;
-    const startOffset = stepOffsets.get(step.id) ?? 0;
+    const explicitDependencies = step.dependsOnStepIds && step.dependsOnStepIds.length > 0;
+    const startOffset =
+      step.concurrent || explicitDependencies ? 0 : stepOffsets.get(step.id) ?? 0;
     const ingredientForms: Record<string, string> = {};
     for (const ingredient of step.ingredients ?? []) {
       if (ingredient.form) ingredientForms[ingredient.id] = ingredient.form;
@@ -899,6 +901,7 @@ function buildTasks(
       alertText: step.alertText,
       nextHint: step.nextHint,
       concurrent: step.concurrent,
+      ...(step.dependsOnStepIds ? { dependsOnStepIds: [...step.dependsOnStepIds] } : {}),
       tests: resolved.tests ? resolved.tests.map((test) => ({ ...test })) : undefined,
     });
   }

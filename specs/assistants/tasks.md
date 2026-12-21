@@ -35,3 +35,4 @@
 - [x] Add `ProductionRate` to preparation tasks, cooking steps, assistant tasks and menu tasks with editor fields, normalization and validation.
 - [x] Implement pipeline overlap in assistant and menu schedulers with first-item handoff deadlines and hard-dependency fallback.
 - [x] Seed production rates broadly for countable batch items and add targeted scheduler, validation and content tests.
+- [x] Copy explicit `dependsOnStepIds` onto assistant tasks and keep concurrent or explicitly dependent steps free from sequential phase offsets, with a regression test for parallel steps across sequential phases.
