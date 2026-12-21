@@ -23,6 +23,7 @@
 - [x] Add German styles for menu list, editor, global timeline, QR setup, join screen and role view in both themes.
 - [x] Add targeted tests for backward scheduling, lane and equipment constraints, role assignment and overrides, payload codec and solo coverage.
 - [x] Run type check, tests and production build; update state and request user review.
+- [x] Inherit disambiguated preparation and step titles from the shared assistant plan in menu tasks.
 
 ## Comments Addition
 

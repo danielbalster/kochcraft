@@ -37,6 +37,11 @@ const CATEGORY_NAMES: Partial<Record<TaskCategory, string>> = {
   sauce: 'Sauce',
 };
 
+const TASK_KIND_TITLE_SUFFIXES: Record<AssistantTask['kind'], string> = {
+  preparation: 'Vorbereitung',
+  step: 'Rezeptschritt',
+};
+
 const POOL_CATEGORIES: TaskCategory[] = ['prep', 'parallel', 'oven', 'sauce'];
 
 const OVEN_EQUIPMENT = new Set(['backofen', 'ofen', 'airfryer', 'dampfgarer', 'mikrowelle', 'grill', 'pizzaofen']);
@@ -493,6 +498,20 @@ function uniqueStrings(values: string[]): string[] {
   return values.filter((value, index, list) => value && list.indexOf(value) === index);
 }
 
+function disambiguateTaskTitles(tasks: AssistantTask[]): void {
+  const kindsByTitle = new Map<string, Set<AssistantTask['kind']>>();
+  for (const task of tasks) {
+    const key = normalizeText(task.title);
+    const kinds = kindsByTitle.get(key) ?? new Set<AssistantTask['kind']>();
+    kinds.add(task.kind);
+    kindsByTitle.set(key, kinds);
+  }
+  for (const task of tasks) {
+    if ((kindsByTitle.get(normalizeText(task.title))?.size ?? 0) < 2) continue;
+    task.title = `${task.title} (${TASK_KIND_TITLE_SUFFIXES[task.kind]})`;
+  }
+}
+
 function uniqueName(base: string, used: Set<string>): string {
   if (!used.has(base)) return base;
   let suffix = 2;
@@ -681,6 +700,8 @@ function buildTasks(
       tests: resolved.tests ? resolved.tests.map((test) => ({ ...test })) : undefined,
     });
   }
+
+  disambiguateTaskTitles(tasks);
 
   const finalPhaseId =
     phases.length > 1

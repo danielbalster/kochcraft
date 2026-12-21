@@ -67,3 +67,12 @@ Acceptance criteria:
 - Unterschritte cannot be dragged or assigned separately; only the group has a role selector.
 - Dragging a group moves all Unterschritte together.
 - Role views list Unterschritte under the work step as instructions.
+
+## US-10: Distinguish same-named preparation tasks and steps
+
+As a participant, I want a preparation task and a cooking step with the same recipe title to be labeled by kind, so that I can tell them apart in timelines, task lists and role views.
+
+Acceptance criteria:
+- A preparation task and a cooking step with the same normalized title appear as `<title> (Vorbereitung)` and `<title> (Rezeptschritt)`.
+- Tasks with unique titles keep their recipe titles unchanged.
+- Task ids, role assignments and handoff keys stay unchanged.

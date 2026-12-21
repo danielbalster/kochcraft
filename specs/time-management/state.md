@@ -11,6 +11,7 @@ Approval: pending user approval
 - Assistant stepper in the time plan persists the assistant count with the recipe state; zero assistants keeps the phase graph, one or more assistants show Chef and assistant lanes.
 - Preparation tasks with explicit Unterschritte or deterministic splitting via built-in German action verbs and editable `Processings` actions become one grouped work step with nested substeps; substeps are non-transferable instructions, not separate assignable tasks.
 - Lane timeline shows task bars and group bars with nested substeps, collapse/expand controls, start and end times, busy work and process wait fills, handoff wait gaps, delivery deadline markers and a legend; groups move and assign only as a whole.
+- Preparation tasks and cooking steps that normalize to the same title are disambiguated with `(Vorbereitung)` and `(Rezeptschritt)` suffixes in bars, tooltips and the task list.
 - Tasks and groups can be dragged between lanes or reassigned with a role selector; assignments persist and feed the shared assistant plan and QR payload.
 - Automatic distribution reset restores derived role assignment.
 - Processings reference entries carry editable action verbs and preparation Unterschritte are editable in the recipe editor.

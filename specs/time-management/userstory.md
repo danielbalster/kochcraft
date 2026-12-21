@@ -46,6 +46,7 @@ Acceptance criteria:
 - With zero assistants the phase flow graph stays visible.
 - With one or more assistants the timeline shows one lane each for Chef and the assistant roles.
 - Preparation tasks appear as subtasks that can run in parallel, such as peeling and cutting.
+- Preparation tasks and cooking steps with the same title are distinguished by `(Vorbereitung)` and `(Rezeptschritt)` labels.
 
 ## US-6: Delegate tasks by drag and assign
 

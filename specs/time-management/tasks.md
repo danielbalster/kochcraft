@@ -18,3 +18,4 @@
 - [x] Add targeted tests for grouped substeps, whole-group assignment and menu group tasks.
 - [x] Run type check, tests and build; update state and request user review.
 - [x] Respect explicit preparation and step dependencies in assistant scheduling across lanes.
+- [x] Disambiguate duplicate preparation and step titles with kind suffixes in the timeline and task list.

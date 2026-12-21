@@ -131,6 +131,15 @@ test('buildAssistantPlan creates deterministic role plan covering every task onc
   assert.deepEqual(repeat, plan);
 });
 
+test('disambiguates preparation and step tasks that share a title', () => {
+  const plan = buildAssistantPlan({ recipe: sampleRecipe(), scenario: sampleScenario(1) });
+  const titleOf = (id: string) => plan.tasks.find((task) => task.id === id)?.title;
+  assert.equal(titleOf('prep:zutaten-vorbereiten'), 'Zutaten vorbereiten (Vorbereitung)');
+  assert.equal(titleOf('step:zutaten'), 'Zutaten vorbereiten (Rezeptschritt)');
+  assert.equal(titleOf('step:sauce'), 'Sauce kochen');
+  assert.equal(titleOf('prep:zutaten-vorbereiten')?.includes('Rezeptschritt'), false);
+});
+
 test('assistant roles always fill the requested count when tasks exist', () => {
   const recipe = sampleRecipe();
   const plan = buildAssistantPlan({ recipe, scenario: sampleScenario(4) });

@@ -71,7 +71,7 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 ### Global scheduler
 
 - The menu has one serving anchor; the global schedule is expressed relative to serving (`0 min`), with tasks placed as late as possible before it.
-- Every menu entry contributes its merged preparation checklist including generated heat-up and ingredient requirement tasks, grouped preparation work steps with Unterschritte derived from explicit recipe subtasks or editable `Processings`, phases and cooking steps.
+- Every menu entry contributes its merged preparation checklist including generated heat-up and ingredient requirement tasks, grouped preparation work steps with Unterschritte derived from explicit recipe subtasks or editable `Processings`, phases and cooking steps; preparation and step tasks sharing a title inherit the `(Vorbereitung)` and `(Rezeptschritt)` disambiguation suffixes.
 - Tasks are placed backwards from the serving anchor so the final active work of each recipe completes at serving time; advance lead-time work and targeted advance tasks such as preheating are placed earlier so targeted tasks end when their dependent step starts.
 - The schedule respects within-recipe step order, ingredient and work step dependencies, explicit preparation-to-preparation and step-to-step dependencies, phase timing and concurrency, and participant lane availability: active busy work blocks a lane, passive process waits do not.
 - Shared equipment constraints are respected: tasks occupying the same appliance or equipment resource do not overlap while that resource is in single capacity.

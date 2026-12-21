@@ -95,3 +95,11 @@ Status: Accepted
 Decision: A preparation task with explicit Unterschritte or multiple derived action clauses becomes one `AssistantTask`/`MenuTask` with `substeps`. Unterschritte are instructions for the whole work step, are assigned and moved only through their group, and are rendered nested inside collapsible group bars in Gantt timelines.
 
 Consequences: Substeps never appear as separate assignable tasks or role lanes. Handoffs, timers, comments and assignments use the work step group id/key, while role views and task lists show the Unterschritte instructions under the group.
+
+## D-013: Disambiguated task titles across task kinds
+
+Status: Accepted
+
+Decision: When a preparation task and a cooking step normalize to the same title, the derived plan appends `(Vorbereitung)` for preparation tasks and `(Rezeptschritt)` for cooking steps.
+
+Consequences: Recipes with a generic preparation task and a same-named first step stay readable in shared Gantt timelines, assignment lists, role views and menu plans; task ids, assignment keys and handoff keys stay unchanged.

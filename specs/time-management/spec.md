@@ -52,7 +52,7 @@ Out of scope: calendar integration, scheduling reminders, automatic timeline edi
 - Unterschritte are special instructions for the whole work step. They are shown inside the group and cannot be assigned or transferred to another person individually.
 - Work step groups collapse and expand in the Gantt timeline, showing the work step title and its nested Unterschritte when expanded.
 - Groups are moved and assigned only as a whole; dragging or selecting a role moves the entire work step with all Unterschritte.
-- Cooking steps and work step groups appear with title, start time, end time and activity state.
+- Cooking steps and work step groups appear with title, start time, end time and activity state; preparation tasks and cooking steps that share a title are labeled `(Vorbereitung)` and `(Rezeptschritt)` to stay distinct.
 - Explicit dependencies between preparation tasks and between steps are respected across lanes, including preparation tasks required by a step, on top of same-phase step order and ingredient handoffs.
 - Every task shows when it can start and, when another participant depends on it, when it must be delivered to the next person.
 - Tasks and groups can be dragged from one lane to another or reassigned through a role selector in the task list.

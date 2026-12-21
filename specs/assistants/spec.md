@@ -32,6 +32,7 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
   - Preparation tasks with explicit Unterschritte or deterministic action clauses derived from the recipe text, the built-in German cooking-action vocabulary and the editable `Processings` reference database form one work step task with nested `substeps`; Unterschritte are special instructions for the whole work step and are not separately assignable or transferable.
   - Tasks and work step groups are grouped into typical role lanes such as `Vorbereitung`, `Herd`, `Ofen`, `Beilage` or `Sauce`, based on phase, equipment, concurrent flags and task content.
   - Every task is assigned to exactly one role. The master keeps the primary cooking sequence and finishing work; assistants take parallel preparation and side work.
+  - When a preparation task and a cooking step normalize to the same title, the plan disambiguates them with `(Vorbereitung)` and `(Rezeptschritt)` suffixes so timelines, task lists and role views show distinct labels.
   - Work is balanced across the available role count. When fewer roles are needed than assistants selected, remaining roles receive meaningful sharing of prep and side tasks instead of staying empty.
   - Assistant role names derive from their lane; fallback names are `Assistenz 1`, `Assistenz 2` and so on.
   - Task assignments made in the recipe time plan override the automatic role split and are respected by the assistant plan and QR payload.

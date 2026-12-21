@@ -28,3 +28,4 @@
 - [x] Lead each role QR card with the QR code and show role information below.
 - [x] Run type check, tests and production build; update state and request user review.
 - [x] Support preparation and step dependency edges in the shared assistant scheduler across lanes.
+- [x] Disambiguate duplicate preparation and step titles with `(Vorbereitung)` and `(Rezeptschritt)` suffixes and add a targeted test.
