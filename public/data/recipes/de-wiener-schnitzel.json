@@ -1,7 +1,7 @@
 {
   "id": "de-wiener-schnitzel",
   "title": "Wiener Schnitzel",
-  "description": "Dünn geklopftes Kalbsschnitzel in knuspriger Panier, klassisch in Butterschmalz gebraten. Dazu Zitrone und Petersilienkartoffeln.",
+  "description": "Dünn geklopftes Kalbsschnitzel in knuspriger Panier, klassisch in Butterschmalz gebraten. Dazu Zitrone und Petersilie.",
   "images": [
     "media/recipes/de-wiener-schnitzel.webp"
   ],
@@ -181,7 +181,7 @@
     },
     {
       "id": "schuessel",
-      "mandatory": false
+      "mandatory": true
     },
     {
       "id": "schnitzelklopfer",
@@ -210,36 +210,17 @@
   ],
   "preparation": [
     {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
-      "durationMinutes": 10,
-      "ingredientIds": [
-        "kalbsschnitzel",
-        "mehl",
-        "eier",
-        "semmelbroesel",
-        "butterschmalz",
-        "zitrone",
-        "salz",
-        "pfeffer",
-        "petersilie"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ]
-    },
-    {
       "id": "arbeitsplatz-einrichten",
       "title": "Arbeitsplatz einrichten",
-      "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "description": "Schneidebrett, Messer, Pfanne, Herd, Schüssel und Schnitzelklopfer griffbereit aufstellen, damit der Ablauf zügig gelingt.",
       "durationMinutes": 5,
       "equipmentIds": [
         "messer",
         "schneidebrett",
         "pfanne",
-        "herd"
+        "herd",
+        "schuessel",
+        "schnitzelklopfer"
       ]
     },
     {
@@ -330,24 +311,6 @@
   ],
   "steps": [
     {
-      "id": "vorbereiten",
-      "phaseId": "vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "instruction": "Schnitzel zwischen Folie dünn klopfen, salzen und pfeffern. Mehl, verquirlte Eier und Semmelbrösel in drei Teller geben.",
-      "durationMinutes": 10,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ],
-      "ingredients": [
-        {
-          "id": "kalbsschnitzel",
-          "form": "Kalbsschnitzel"
-        }
-      ],
-      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
-    },
-    {
       "id": "pfanne-erhitzen",
       "phaseId": "fertig",
       "title": "Pfanne erhitzen",
@@ -379,8 +342,8 @@
     {
       "id": "garen",
       "phaseId": "fertig",
-      "title": "Hauptzutat garen",
-      "instruction": "Schnitzel erst in Mehl, dann in Ei und zuletzt in Semmelbröseln wenden, die Panier leicht andrücken. In heißem Butterschmalz bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
+      "title": "Schnitzel goldbraun braten",
+      "instruction": "Die panierten Schnitzel in heißem Butterschmalz bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
       "durationMinutes": 12,
       "equipmentIds": [
         "pfanne",
@@ -390,22 +353,26 @@
       "ingredients": [
         {
           "id": "kalbsschnitzel",
-          "form": "Kalbsschnitzel"
+          "form": "paniert"
+        },
+        {
+          "id": "butterschmalz",
+          "form": "im heißen Fett"
         }
       ],
       "variants": {
         "plancha": {
-          "instruction": "Kalbsschnitzel auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "instruction": "Die panierten Kalbsschnitzel auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
           "durationMinutes": 12,
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
         },
         "airfryer": {
-          "instruction": "Kalbsschnitzel im Korb der Heißluftfritteuse bei 190 °C 12 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "instruction": "Die panierten Kalbsschnitzel im Korb der Heißluftfritteuse bei 190 °C 12 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
           "durationMinutes": 12,
           "equipmentState": "Heißluftfritteuse: 190 °C"
         }
       },
-      "alertText": "Die Hauptzutat ist gar. Jetzt abschmecken und anrichten.",
+      "alertText": "Die Schnitzel sind goldbraun. Jetzt abtropfen lassen und anrichten.",
       "tests": [
         {
           "id": "pruefung-optische-pruefung",
@@ -426,25 +393,17 @@
     {
       "id": "servieren",
       "phaseId": "anrichten",
-      "title": "Abschmecken und servieren",
+      "title": "Anrichten und servieren",
       "instruction": "Schnitzel auf Küchenpapier abtropfen lassen, mit Zitrone und Petersilie servieren.",
       "durationMinutes": 3,
       "ingredients": [
         {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        },
-        {
           "id": "zitrone",
-          "form": "Zitrone"
+          "form": "in Spalten"
         },
         {
           "id": "petersilie",
-          "form": "Petersilie"
+          "form": "gehackt"
         }
       ],
       "alertText": "Fertig! Sofort servieren."

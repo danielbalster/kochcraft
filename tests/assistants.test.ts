@@ -166,6 +166,22 @@ test('groups cooking steps with derived substeps and combines seasoning as Würz
   );
   assert.equal(plan.tasks.some((task) => task.id.startsWith('step:zutaten:')), false);
 
+  const decimalRecipe = sampleRecipe();
+  decimalRecipe.steps = [
+    {
+      id: 'schneiden',
+      phaseId: 'vorbereiten',
+      title: 'Zucchini schneiden',
+      instruction: 'Zucchini in 0,5 cm dicke Scheiben schneiden und salzen.',
+      durationMinutes: 8,
+    },
+  ];
+  const decimalPlan = buildAssistantPlan({ recipe: decimalRecipe, scenario: sampleScenario(1) });
+  const decimalStep = decimalPlan.tasks.find((task) => task.id === 'step:schneiden');
+  assert.ok(decimalStep?.substeps && decimalStep.substeps.length >= 2);
+  assert.ok(decimalStep.substeps.some((substep) => substep.title.includes('0,5 cm')));
+  assert.equal(decimalStep.substeps.some((substep) => substep.title === '0'), false);
+
   const seasoned = splitPreparationTask(
     {
       id: 'season',

@@ -1,7 +1,7 @@
 {
   "id": "de-haehnchen-schnitzel",
   "title": "Hähnchenschnitzel",
-  "description": "Dünn geklopftes Hähnchenbrustschnitzel in knuspriger Panier, klassisch in Butterschmalz gebraten. Die Panade lässt sich von Semmelbröseln bis Panko, Kräutern oder Parmesan variieren.",
+  "description": "Dünn geklopftes Hähnchenbrustschnitzel in knuspriger Panier, klassisch in Butterschmalz gebraten. Dazu Zitrone und Petersilie.",
   "images": [
     "media/recipes/de-haehnchen-schnitzel.webp"
   ],
@@ -196,7 +196,7 @@
     },
     {
       "id": "schuessel",
-      "mandatory": false
+      "mandatory": true
     }
   ],
   "phases": [
@@ -221,37 +221,17 @@
   ],
   "preparation": [
     {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
-      "durationMinutes": 10,
-      "ingredientIds": [
-        "haehnchenbrust",
-        "mehl",
-        "eier",
-        "semmelbroesel",
-        "butterschmalz",
-        "zitrone",
-        "salz",
-        "pfeffer",
-        "petersilie"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schnitzelklopfer"
-      ]
-    },
-    {
       "id": "arbeitsplatz-einrichten",
       "title": "Arbeitsplatz einrichten",
-      "description": "Schneidebrett, Messer, Schüsseln und Pfanne griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "description": "Schneidebrett, Messer, Pfanne, Herd, Schüssel und Schnitzelklopfer griffbereit aufstellen, damit der Ablauf zügig gelingt.",
       "durationMinutes": 5,
       "equipmentIds": [
         "messer",
         "schneidebrett",
         "pfanne",
-        "herd"
+        "herd",
+        "schuessel",
+        "schnitzelklopfer"
       ]
     },
     {
@@ -342,46 +322,6 @@
   ],
   "steps": [
     {
-      "id": "vorbereiten",
-      "phaseId": "vorbereiten",
-      "title": "Schnitzel klopfen und Panierstraße aufbauen",
-      "instruction": "Hähnchenbrust längs halbieren, zwischen Frischhaltefolie legen und mit dem Schnitzelklopfer gleichmäßig dünn klopfen. Salzen und pfeffern. Mehl, verquirlte Eier und Semmelbrösel in drei Schüsseln geben; für Kräuter-, Parmesan- oder Sesampanier die Zutaten direkt unter die Brösel mischen.",
-      "durationMinutes": 10,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schnitzelklopfer",
-        "schuessel"
-      ],
-      "ingredients": [
-        {
-          "id": "haehnchenbrust",
-          "form": "dünn geklopft"
-        },
-        {
-          "id": "mehl",
-          "form": "in eine Schüssel"
-        },
-        {
-          "id": "eier",
-          "form": "verquirlt in eine Schüssel"
-        },
-        {
-          "id": "semmelbroesel",
-          "form": "in eine Schüssel"
-        },
-        {
-          "id": "salz",
-          "form": "zum Würzen"
-        },
-        {
-          "id": "pfeffer",
-          "form": "zum Würzen"
-        }
-      ],
-      "alertText": "Alles ist vorbereitet. Jetzt die Pfanne erhitzen."
-    },
-    {
       "id": "pfanne-erhitzen",
       "phaseId": "fertig",
       "title": "Pfanne erhitzen",
@@ -413,8 +353,8 @@
     {
       "id": "garen",
       "phaseId": "fertig",
-      "title": "Panieren und goldbraun braten",
-      "instruction": "Schnitzel erst in Mehl, dann in Ei und zuletzt in der gewählten Panade wenden, die Panier leicht andrücken. In heißem Butterschmalz bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
+      "title": "Hähnchenschnitzel goldbraun braten",
+      "instruction": "Die panierten Hähnchenschnitzel in heißem Butterschmalz bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
       "durationMinutes": 12,
       "equipmentIds": [
         "pfanne",
@@ -427,35 +367,23 @@
           "form": "paniert"
         },
         {
-          "id": "mehl",
-          "form": "zum Mehlieren"
-        },
-        {
-          "id": "eier",
-          "form": "zum Wenden"
-        },
-        {
-          "id": "semmelbroesel",
-          "form": "als Panade"
-        },
-        {
           "id": "butterschmalz",
           "form": "im heißen Fett"
         }
       ],
       "variants": {
         "plancha": {
-          "instruction": "Paniertes Hähnchenschnitzel auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
+          "instruction": "Die panierten Hähnchenschnitzel auf der heißen Plancha-Grillplatte von beiden Seiten kräftig angrillen und durchgaren.",
           "durationMinutes": 12,
           "equipmentState": "Plancha-Grillplatte: hohe Hitze"
         },
         "airfryer": {
-          "instruction": "Paniertes Hähnchenschnitzel im Korb der Heißluftfritteuse bei 190 °C 12 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "instruction": "Die panierten Hähnchenschnitzel im Korb der Heißluftfritteuse bei 190 °C 12 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
           "durationMinutes": 12,
           "equipmentState": "Heißluftfritteuse: 190 °C"
         }
       },
-      "alertText": "Die Schnitzel sind gar. Jetzt abschmecken und anrichten.",
+      "alertText": "Die Schnitzel sind goldbraun. Jetzt abtropfen lassen und anrichten.",
       "tests": [
         {
           "id": "pruefung-optische-pruefung",
@@ -468,25 +396,17 @@
     {
       "id": "servieren",
       "phaseId": "anrichten",
-      "title": "Abschmecken und servieren",
+      "title": "Anrichten und servieren",
       "instruction": "Schnitzel auf Küchenpapier abtropfen lassen, mit Zitrone und Petersilie servieren.",
       "durationMinutes": 3,
       "ingredients": [
         {
-          "id": "salz",
-          "form": "Salz"
-        },
-        {
-          "id": "pfeffer",
-          "form": "Pfeffer"
-        },
-        {
           "id": "zitrone",
-          "form": "Zitrone"
+          "form": "in Spalten"
         },
         {
           "id": "petersilie",
-          "form": "Petersilie"
+          "form": "gehackt"
         }
       ],
       "alertText": "Fertig! Sofort servieren."

@@ -224,7 +224,7 @@
     },
     {
       "id": "schuessel",
-      "mandatory": false
+      "mandatory": true
     },
     {
       "id": "airfryer",
@@ -244,13 +244,13 @@
       "id": "vorbereiten",
       "name": "Vorbereiten",
       "startMinute": 0,
-      "durationMinutes": 20
+      "durationMinutes": 25
     },
     {
       "id": "fertig",
       "name": "Zubereiten",
-      "startMinute": 20,
-      "durationMinutes": 15
+      "startMinute": 25,
+      "durationMinutes": 10
     },
     {
       "id": "anrichten",
@@ -261,42 +261,19 @@
   ],
   "preparation": [
     {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
-      "durationMinutes": 15,
-      "ingredientIds": [
-        "blumenkohl",
-        "aubergine",
-        "sellerie",
-        "mehl",
-        "eier",
-        "semmelbroesel",
-        "butterschmalz",
-        "zitrone",
-        "salz",
-        "pfeffer",
-        "petersilie"
-      ],
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schäler, Topf, Sieb, Pfanne, Herd, Schüssel und Schnitzelklopfer griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
       "equipmentIds": [
         "messer",
         "schneidebrett",
         "schaeler",
         "topf",
-        "sieb"
-      ]
-    },
-    {
-      "id": "arbeitsplatz-einrichten",
-      "title": "Arbeitsplatz einrichten",
-      "description": "Schneidebrett, Messer, Topf, Pfanne, Schnitzelklopfer und Schüsseln griffbereit aufstellen, damit der Ablauf zügig gelingt.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "topf",
+        "sieb",
         "pfanne",
         "herd",
+        "schuessel",
         "schnitzelklopfer"
       ]
     },
@@ -433,90 +410,10 @@
       "alertText": "Das Gemüse ist vorgegart. Jetzt flach klopfen."
     },
     {
-      "id": "klopfen",
-      "phaseId": "vorbereiten",
-      "title": "Gemüse flach klopfen",
-      "instruction": "Blumenkohlröschen zwischen Frischhaltefolie flach drücken. Sellerie- und Auberginescheiben mit dem Schnitzelklopfer vorsichtig und gleichmäßig dünn klopfen. Mit Pfeffer würzen. Mehl, verquirlte Eier und Semmelbrösel in drei Schüsseln bereitstellen.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "schnitzelklopfer",
-        "schneidebrett",
-        "schuessel"
-      ],
-      "ingredients": [
-        {
-          "id": "blumenkohl",
-          "form": "flach gedrückt"
-        },
-        {
-          "id": "sellerie",
-          "form": "dünn geklopft"
-        },
-        {
-          "id": "aubergine",
-          "form": "dünn geklopft"
-        },
-        {
-          "id": "pfeffer",
-          "form": "zum Würzen"
-        },
-        {
-          "id": "mehl",
-          "form": "in eine Schüssel"
-        },
-        {
-          "id": "eier",
-          "form": "verquirlt in eine Schüssel"
-        },
-        {
-          "id": "semmelbroesel",
-          "form": "in eine Schüssel"
-        }
-      ],
-      "alertText": "Alles ist vorbereitet. Jetzt panieren."
-    },
-    {
-      "id": "panieren",
-      "phaseId": "fertig",
-      "title": "Gemüse panieren",
-      "instruction": "Alle Gemüsestücke erst in Mehl, dann in Ei und zuletzt in der gewählten Panade wenden. Die Panier leicht andrücken.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "schuessel"
-      ],
-      "ingredients": [
-        {
-          "id": "blumenkohl",
-          "form": "paniert"
-        },
-        {
-          "id": "sellerie",
-          "form": "paniert"
-        },
-        {
-          "id": "aubergine",
-          "form": "paniert"
-        },
-        {
-          "id": "mehl",
-          "form": "zum Mehlieren"
-        },
-        {
-          "id": "eier",
-          "form": "zum Wenden"
-        },
-        {
-          "id": "semmelbroesel",
-          "form": "als Panade"
-        }
-      ],
-      "alertText": "Die Gemüseschnitzel sind paniert. Jetzt die Pfanne erhitzen."
-    },
-    {
       "id": "braten",
       "phaseId": "fertig",
       "title": "Goldbraun braten",
-      "instruction": "Butterschmalz in der Pfanne bei mittlerer bis hoher Hitze erhitzen. Gemüseschnitzel hineingeben und bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
+      "instruction": "Butterschmalz in der Pfanne bei mittlerer bis hoher Hitze erhitzen. Die panierten Gemüseschnitzel hineingeben und bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
       "durationMinutes": 10,
       "equipmentIds": [
         "pfanne",
@@ -577,10 +474,6 @@
         {
           "id": "petersilie",
           "form": "gehackt"
-        },
-        {
-          "id": "salz",
-          "form": "zum Abschmecken"
         }
       ],
       "alertText": "Fertig! Sofort servieren."

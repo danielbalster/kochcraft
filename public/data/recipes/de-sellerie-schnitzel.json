@@ -22,7 +22,7 @@
     "fr-crepes-pilzrahm",
     "de-haehnchen-schnitzel"
   ],
-  "totalMinutes": 30,
+  "totalMinutes": 35,
   "leadTimeMinutes": 0,
   "bufferMinutes": 5,
   "ingredients": [
@@ -201,7 +201,7 @@
     },
     {
       "id": "schuessel",
-      "mandatory": false
+      "mandatory": true
     },
     {
       "id": "sieb",
@@ -213,55 +213,37 @@
       "id": "vorbereiten",
       "name": "Vorbereiten",
       "startMinute": 0,
-      "durationMinutes": 15
+      "durationMinutes": 25
     },
     {
       "id": "fertig",
       "name": "Zubereiten",
-      "startMinute": 15,
-      "durationMinutes": 13
+      "startMinute": 25,
+      "durationMinutes": 8
     },
     {
       "id": "anrichten",
       "name": "Anrichten",
-      "startMinute": 28,
+      "startMinute": 33,
       "durationMinutes": 2
     }
   ],
   "preparation": [
     {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
-      "durationMinutes": 10,
-      "ingredientIds": [
-        "sellerie",
-        "mehl",
-        "eier",
-        "semmelbroesel",
-        "butterschmalz",
-        "zitrone",
-        "salz",
-        "pfeffer",
-        "petersilie"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler"
-      ]
-    },
-    {
       "id": "arbeitsplatz-einrichten",
       "title": "Arbeitsplatz einrichten",
-      "description": "Schneidebrett, Messer, Topf, Pfanne und Schüsseln griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "description": "Schneidebrett, Messer, Schäler, Topf, Sieb, Pfanne, Herd, Schüssel und Schnitzelklopfer griffbereit aufstellen, damit der Ablauf zügig gelingt.",
       "durationMinutes": 5,
       "equipmentIds": [
         "messer",
         "schneidebrett",
+        "schaeler",
         "topf",
+        "sieb",
         "pfanne",
-        "herd"
+        "herd",
+        "schuessel",
+        "schnitzelklopfer"
       ]
     },
     {
@@ -355,7 +337,7 @@
       "id": "vorbereiten",
       "phaseId": "vorbereiten",
       "title": "Sellerie schälen und schneiden",
-      "instruction": "Knollensellerie schälen, in etwa 1 cm dicke Scheiben schneiden und salzen. Mehl, verquirlte Eier und Semmelbrösel in drei Schüsseln bereitstellen.",
+      "instruction": "Knollensellerie schälen und in etwa 1 cm dicke Scheiben schneiden.",
       "durationMinutes": 10,
       "equipmentIds": [
         "messer",
@@ -367,22 +349,6 @@
         {
           "id": "sellerie",
           "form": "in Scheiben"
-        },
-        {
-          "id": "mehl",
-          "form": "in eine Schüssel"
-        },
-        {
-          "id": "eier",
-          "form": "verquirlt in eine Schüssel"
-        },
-        {
-          "id": "semmelbroesel",
-          "form": "in eine Schüssel"
-        },
-        {
-          "id": "salz",
-          "form": "zum Würzen"
         }
       ],
       "alertText": "Der Sellerie ist geschnitten. Jetzt kurz vorgaren."
@@ -412,45 +378,10 @@
       "alertText": "Der Sellerie ist vorgegart. Jetzt dünn klopfen und panieren."
     },
     {
-      "id": "panieren",
-      "phaseId": "fertig",
-      "title": "Klopfen und panieren",
-      "instruction": "Selleriescheiben zwischen Frischhaltefolie mit dem Schnitzelklopfer vorsichtig dünn klopfen, mit Pfeffer würzen und erst in Mehl, dann in Ei und zuletzt in der gewählten Panade wenden. Panier leicht andrücken.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "schnitzelklopfer",
-        "schneidebrett",
-        "schuessel"
-      ],
-      "ingredients": [
-        {
-          "id": "sellerie",
-          "form": "dünn geklopft"
-        },
-        {
-          "id": "mehl",
-          "form": "zum Mehlieren"
-        },
-        {
-          "id": "eier",
-          "form": "zum Wenden"
-        },
-        {
-          "id": "semmelbroesel",
-          "form": "als Panade"
-        },
-        {
-          "id": "pfeffer",
-          "form": "zum Würzen"
-        }
-      ],
-      "alertText": "Die Scheiben sind paniert. Jetzt die Pfanne erhitzen."
-    },
-    {
       "id": "braten",
       "phaseId": "fertig",
       "title": "Goldbraun braten",
-      "instruction": "Butterschmalz in der Pfanne bei mittlerer bis hoher Hitze erhitzen. Sellerieschnitzel hineingeben und bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
+      "instruction": "Butterschmalz in der Pfanne bei mittlerer bis hoher Hitze erhitzen. Die panierten Sellerieschnitzel hineingeben und bei mittlerer Hitze von beiden Seiten etwa 3–4 Minuten goldbraun backen, dabei die Pfanne leicht schwenken.",
       "durationMinutes": 8,
       "equipmentIds": [
         "pfanne",
@@ -503,10 +434,6 @@
         {
           "id": "petersilie",
           "form": "gehackt"
-        },
-        {
-          "id": "salz",
-          "form": "zum Abschmecken"
         }
       ],
       "alertText": "Fertig! Sofort servieren."

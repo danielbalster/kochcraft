@@ -236,7 +236,7 @@ function splitSentenceClauses(
   sentence: string,
   vocabulary: ActionVocabulary = DEFAULT_VOCABULARY,
 ): string[] {
-  const parts = sentence.split(/(,\s*|\s+und\s+)/i);
+  const parts = sentence.split(/(,(?!\d)\s*|\s+und\s+)/i);
   const clauses: string[] = [];
   let current = '';
   for (let index = 0; index < parts.length; index += 2) {
