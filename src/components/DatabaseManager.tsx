@@ -3,7 +3,6 @@ import {
   collectionLabel,
   databaseUnitLabels,
   exportDatabasePayload,
-  mergeEditorDatabases,
   mergeSummaryText,
   newCollectionItemId,
   parseImportedDatabase,
@@ -14,6 +13,12 @@ import { DietBadges } from './DietBadges';
 import { ingredientMatchesDiet } from '../lib/dietary';
 import { downloadBlob } from '../lib/recipeEditor';
 import { normalizeText } from '../lib/recipes';
+import {
+  applyDatabaseItemToUserContent,
+  deleteUserContentItem,
+  importSummaryText,
+  mergeImportedEditorDatabase,
+} from '../lib/userContent';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
 import type {
   EditorCollection,
@@ -23,10 +28,12 @@ import type {
   StoredIngredient,
   StoredProcessingItem,
   StoredUnitItem,
+  UserContentReference,
 } from '../lib/types';
 import { RefIcon } from './CatalogRef';
 import { ImagePickerField } from './ImagePickerField';
 import { CommaListField, IdCheckboxPicker, UnitField } from './RecipeEditorForms';
+import { ReferenceWarningDialog } from './ReferenceWarningDialog';
 
 const collections: EditorCollection[] = ['ingredients', 'equipment', 'processing', 'units', 'allergens'];
 
@@ -41,18 +48,31 @@ function defaultUnitForUnits(units: string[]): string | undefined {
 }
 
 export function DatabaseManager({
-  database,
-  onChange,
+  database: sourceDatabase,
+  initialTarget,
   onMessage,
 }: {
   database: EditorDatabase;
-  onChange: (database: EditorDatabase) => void;
+  initialTarget?: { collection: EditorCollection; id?: string } | null;
   onMessage: (message: string) => void;
 }) {
+  const [database, setDatabase] = useState<EditorDatabase>(sourceDatabase);
   const [collection, setCollection] = useState<EditorCollection>('ingredients');
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [filter, setFilter] = useState('');
+  const [warning, setWarning] = useState<{ title: string; references: UserContentReference[] } | null>(null);
   const { activeFlags, hasActiveFilters } = useDietaryFilters();
+
+  useEffect(() => {
+    setDatabase(sourceDatabase);
+  }, [sourceDatabase]);
+
+  useEffect(() => {
+    if (!initialTarget) return;
+    setCollection(initialTarget.collection);
+    setFilter('');
+    if (initialTarget.id) setSelectedId(initialTarget.id);
+  }, [initialTarget]);
 
   const items = database[collection] as StoredAny[];
   const selected = items.find((item) => item.id === selectedId) ?? null;
@@ -82,7 +102,22 @@ export function DatabaseManager({
   }, [items, filter, collection, activeFlags]);
 
   const persistItem = (collectionName: EditorCollection, item: StoredAny, isNew: boolean) => {
-    onChange(updateDatabaseCollectionItem(database, collectionName, item as never, isNew));
+    const now = Date.now();
+    const userStatus = isNew || item.userStatus === 'new' ? 'new' : 'modified';
+    const optimistic = {
+      ...item,
+      updatedAt: now,
+      origin: isNew || item.origin === 'local' || item.origin === 'branch' ? 'local' : item.origin,
+      modified: true,
+      userStatus,
+    } as StoredAny;
+    setDatabase((current) => updateDatabaseCollectionItem(current, collectionName, optimistic as never, isNew));
+    void applyDatabaseItemToUserContent(collectionName, optimistic as unknown as Record<string, unknown>).catch(
+      (error) => {
+        setDatabase(sourceDatabase);
+        onMessage(error instanceof Error ? error.message : 'Speichern fehlgeschlagen.');
+      },
+    );
   };
 
   const patchSelected = (patch: Record<string, unknown>) => {
@@ -97,32 +132,97 @@ export function DatabaseManager({
     if (collection === 'ingredients') {
       item = {
         id,
-        name: '',
+        name: 'Neue Zutat',
         defaultUnit: defaultUnitForUnits(unitLabels),
         updatedAt: now,
         origin: 'local',
         modified: true,
+        userStatus: 'new',
       };
     } else if (collection === 'equipment') {
-      item = { id, name: '', category: 'Allgemein', updatedAt: now, origin: 'local', modified: true };
+      item = {
+        id,
+        name: 'Neues Gerät',
+        category: 'Allgemein',
+        updatedAt: now,
+        origin: 'local',
+        modified: true,
+        userStatus: 'new',
+      };
     } else if (collection === 'processing') {
-      item = { id, name: '', category: '', updatedAt: now, origin: 'local', modified: true };
+      item = {
+        id,
+        name: 'Neues Processing',
+        category: '',
+        updatedAt: now,
+        origin: 'local',
+        modified: true,
+        userStatus: 'new',
+      };
     } else if (collection === 'allergens') {
-      item = { id, name: '', description: '', note: '', updatedAt: now, origin: 'local', modified: true };
+      item = {
+        id,
+        name: 'Neues Allergen',
+        description: '',
+        note: '',
+        updatedAt: now,
+        origin: 'local',
+        modified: true,
+        userStatus: 'new',
+      };
     } else {
-      item = { id, label: 'Neue Einheit', updatedAt: now, origin: 'local', modified: true };
+      item = {
+        id,
+        label: 'Neue Einheit',
+        updatedAt: now,
+        origin: 'local',
+        modified: true,
+        userStatus: 'new',
+      };
     }
-    onChange(updateDatabaseCollectionItem(database, collection, item as never, true));
+    persistItem(collection, item, true);
     setSelectedId(id);
+  };
+
+  const requestDelete = async (collectionName: EditorCollection, item: StoredAny) => {
+    const title = displayName(item) || 'Eintrag';
+    if (item.userStatus === 'modified') {
+      if (!window.confirm(`Änderung an "${title}" verwerfen und den Projektzustand wiederherstellen?`)) return;
+      const result = await deleteUserContentItem(collectionName, item.id);
+      if (!result.ok && result.references.length > 0) {
+        setWarning({ title, references: result.references });
+        return;
+      }
+      onMessage(result.ok ? `Änderung an "${title}" verworfen.` : `Keine Änderung zum Verwerfen gefunden.`);
+      return;
+    }
+    const isOwn = item.userStatus === 'new';
+    const question = isOwn
+      ? `"${title}" wirklich löschen?`
+      : `"${title}" aus dem Katalog ausblenden?`;
+    if (!window.confirm(question)) return;
+    const result = await deleteUserContentItem(collectionName, item.id);
+    if (!result.ok && result.references.length > 0) {
+      setWarning({ title, references: result.references });
+      return;
+    }
+    if (!result.ok) {
+      onMessage(`"${title}" konnte nicht geändert werden.`);
+      return;
+    }
+    if (result.action === 'hidden' || result.action === 'removed') {
+      setDatabase((current) => removeDatabaseCollectionItem(current, collectionName, item.id));
+      const rest = (database[collectionName] as StoredAny[]).filter((entry) => entry.id !== item.id);
+      if (selectedId === item.id) setSelectedId(rest[0]?.id ?? null);
+      onMessage(result.action === 'hidden' ? `"${title}" ausgeblendet.` : `"${title}" gelöscht.`);
+      return;
+    }
+    onMessage(`"${title}" verarbeitet.`);
   };
 
   const removeSelected = () => {
     if (!selected) return;
-    if (!window.confirm(`"${displayName(selected) || 'Eintrag'}" wirklich löschen?`)) return;
-    const next = removeDatabaseCollectionItem(database, collection, selected.id);
-    onChange(next);
-    const rest = (next[collection] as StoredAny[]).filter((item) => item.id !== selected.id);
-    setSelectedId(rest[0]?.id ?? null);
+    void requestDelete(collection, selected);
   };
 
   const exportDatabase = () => {
@@ -136,9 +236,8 @@ export function DatabaseManager({
     try {
       const text = await file.text();
       const incoming = parseImportedDatabase(text);
-      const { database: merged, summary } = mergeEditorDatabases(database, incoming, false);
-      onChange(merged);
-      onMessage(`Datenbank zusammengeführt: ${mergeSummaryText(summary)}.`);
+      const summary = await mergeImportedEditorDatabase(incoming);
+      onMessage(`Datenbank zusammengeführt: ${importSummaryText(summary)}.`);
     } catch {
       onMessage('Die Datenbankdatei konnte nicht gelesen werden.');
     }
@@ -147,13 +246,17 @@ export function DatabaseManager({
   const addUnit = () => {
     const now = Date.now();
     const id = newCollectionItemId('units');
-    onChange(
-      updateDatabaseCollectionItem(
-        database,
-        'units',
-        { id, label: 'Neue Einheit', updatedAt: now, origin: 'local', modified: true },
-        true,
-      ),
+    persistItem(
+      'units',
+      {
+        id,
+        label: 'Neue Einheit',
+        updatedAt: now,
+        origin: 'local',
+        modified: true,
+        userStatus: 'new',
+      },
+      true,
     );
   };
 
@@ -162,8 +265,7 @@ export function DatabaseManager({
   };
 
   const removeUnit = (unit: StoredUnitItem) => {
-    if (!window.confirm(`Einheit "${unit.label}" wirklich löschen?`)) return;
-    onChange(removeDatabaseCollectionItem(database, 'units', unit.id));
+    void requestDelete('units', unit);
   };
 
   const lastMerge = database.lastMerge;
@@ -318,6 +420,11 @@ export function DatabaseManager({
                       <span className="fine-print">
                         {'category' in item && item.category ? item.category : item.id}
                         {item.branchedFrom ? ' · Variante' : ''}
+                        {item.userStatus ? (
+                          <span className={`user-content-marker user-content-marker-${item.userStatus}`}>
+                            {item.userStatus === 'new' ? 'Eigene' : 'Geändert'}
+                          </span>
+                        ) : null}
                       </span>
                       {collection === 'ingredients' ? (
                         <DietBadges flags={item as StoredIngredient} showUnknown />
@@ -351,9 +458,16 @@ export function DatabaseManager({
                             : 'Processing bearbeiten'}
                     </h4>
                     <div className="editor-row-actions">
-                      <span className="fine-print">ID: {selected.id}</span>
+                      <span className="fine-print">
+                        ID: {selected.id}
+                        {selected.userStatus ? (
+                          <span className={`user-content-marker user-content-marker-${selected.userStatus}`}>
+                            {selected.userStatus === 'new' ? 'Eigene' : 'Geändert'}
+                          </span>
+                        ) : null}
+                      </span>
                       <button type="button" className="button button-small button-ghost" onClick={removeSelected}>
-                        Entfernen
+                        {selected.userStatus === 'modified' ? 'Verwerfen' : 'Entfernen'}
                       </button>
                     </div>
                   </div>
@@ -760,6 +874,11 @@ export function DatabaseManager({
           </div>
         )}
       </section>
+      <ReferenceWarningDialog
+        title={warning?.title ?? ''}
+        references={warning?.references ?? null}
+        onClose={() => setWarning(null)}
+      />
     </div>
   );
 }

@@ -1,5 +1,6 @@
 import { useMemo, useState, type FormEvent } from 'react';
 import { normalizeText, recipeCategories, recipeCategory } from '../lib/recipes';
+import { useUserContent, userContentStatusLabel } from '../lib/useUserContent';
 import type { Recipe } from '../lib/types';
 
 interface CatalogFilters {
@@ -19,6 +20,7 @@ export function CatalogRecipePicker({
   const [categoryId, setCategoryId] = useState('all');
   const [tag, setTag] = useState('all');
   const [filters, setFilters] = useState<CatalogFilters>({ name: '', categoryId: 'all', tag: 'all' });
+  const { statuses } = useUserContent();
 
   const tags = useMemo(() => {
     const set = new Set<string>();
@@ -94,7 +96,16 @@ export function CatalogRecipePicker({
         {results.map((recipe) => (
           <li key={recipe.id}>
             <button type="button" className="catalog-picker-item" onClick={() => onPick(recipe.id)}>
-              <strong>{recipe.title}</strong>
+              <strong>
+                {recipe.title}
+                {userContentStatusLabel(statuses.get(`recipes:${recipe.id}`)) ? (
+                  <span
+                    className={`user-content-marker user-content-marker-${statuses.get(`recipes:${recipe.id}`)}`}
+                  >
+                    {userContentStatusLabel(statuses.get(`recipes:${recipe.id}`))}
+                  </span>
+                ) : null}
+              </strong>
               <span className="fine-print">
                 {recipeCategory(recipe).label}
                 {recipe.tags.length > 1 ? ` · ${recipe.tags.slice(1, 3).join(', ')}` : ''}

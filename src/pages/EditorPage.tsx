@@ -1,9 +1,12 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { BackLink } from '../components/AppShell';
 import { CatalogRecipePicker } from '../components/CatalogRecipePicker';
 import { CompilerEditor } from '../components/CompilerEditor';
 import { DatabaseManager } from '../components/DatabaseManager';
 import { EditIcon } from '../components/Icons';
+import { ReferenceWarningDialog } from '../components/ReferenceWarningDialog';
+import { UserContentOverview } from '../components/UserContentOverview';
 import {
   EquipmentPicker,
   CommaListField,
@@ -14,12 +17,9 @@ import {
   IngredientListEditor,
 } from '../components/RecipeEditorForms';
 import { deleteRecipeDraft, listRecipeDrafts, putRecipeDraft } from '../lib/db';
+import { databaseUnitLabels } from '../lib/editorDatabase';
 import {
-  databaseUnitLabels,
-  ensureEditorDatabase,
-  saveEditorDatabase,
-} from '../lib/editorDatabase';
-import {
+  blobToCompressedDataUrl,
   createDraftFromRecipe,
   createEmptyRecipe,
   downloadBlob,
@@ -36,7 +36,15 @@ import {
 } from '../lib/recipeEditor';
 import { assetUrl, formatMinutes } from '../lib/recipes';
 import { validateRecipe, validationSectionLabels, type ValidationIssue, type ValidationSection } from '../lib/recipeValidation';
-import type { EditorDatabase, Recipe, SeasonTag } from '../lib/types';
+import {
+  allUserContentEntries,
+  applyRecipeToUserContent,
+  deleteUserContentItem,
+  loadProjectContent,
+} from '../lib/userContent';
+import { useUserContent } from '../lib/useUserContent';
+import type { EditorCollection, Recipe, SeasonTag, UserContentReference } from '../lib/types';
+import { useEditorDatabase } from '../lib/useEditorDatabase';
 import { useRecipes } from '../lib/useRecipes';
 
 const sourceLabels: Record<RecipeDraft['source'], string> = {
@@ -67,13 +75,25 @@ function ImagePreview({ image }: { image: DraftImage }) {
 
 export function EditorPage() {
   const { recipes } = useRecipes();
+  const { database } = useEditorDatabase();
+  const userContent = useUserContent();
+  const [searchParams, setSearchParams] = useSearchParams();
   const [drafts, setDrafts] = useState<RecipeDraft[]>([]);
   const [draftsLoaded, setDraftsLoaded] = useState(false);
-  const [database, setDatabase] = useState<EditorDatabase | null>(null);
-  const [databaseLoaded, setDatabaseLoaded] = useState(false);
-  const [view, setView] = useState<'recipes' | 'database'>('recipes');
+  const [view, setView] = useState<'recipes' | 'database' | 'changes'>('recipes');
   const [activeId, setActiveId] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
+  const [applying, setApplying] = useState(false);
+  const [projectRecipeIds, setProjectRecipeIds] = useState<Set<string>>(new Set());
+  const [databaseTarget, setDatabaseTarget] = useState<{
+    collection: EditorCollection;
+    id?: string;
+  } | null>(null);
+  const [deleteWarning, setDeleteWarning] = useState<{
+    title: string;
+    references: UserContentReference[];
+  } | null>(null);
+  const handledQueryRef = useRef<string | null>(null);
 
   useEffect(() => {
     let mounted = true;
@@ -88,24 +108,17 @@ export function EditorPage() {
         setDraftsLoaded(true);
       });
     void loadDrafts();
-    ensureEditorDatabase().then((loadedDatabase) => {
-      if (!mounted) return;
-      setDatabase(loadedDatabase);
-      setDatabaseLoaded(true);
-    });
-    const handleDatabaseChanged = () => {
-      void ensureEditorDatabase().then((loadedDatabase) => {
-        if (mounted) setDatabase(loadedDatabase);
-      });
-    };
+    loadProjectContent()
+      .then((project) => {
+        if (mounted) setProjectRecipeIds(new Set(project.recipes.map((recipe) => recipe.id)));
+      })
+      .catch(() => undefined);
     const handleDraftsChanged = () => {
       void loadDrafts();
     };
-    window.addEventListener('kochcraft:database-changed', handleDatabaseChanged);
     window.addEventListener('kochcraft:drafts-changed', handleDraftsChanged);
     return () => {
       mounted = false;
-      window.removeEventListener('kochcraft:database-changed', handleDatabaseChanged);
       window.removeEventListener('kochcraft:drafts-changed', handleDraftsChanged);
     };
   }, []);
@@ -117,15 +130,16 @@ export function EditorPage() {
     }
   }, [drafts, draftsLoaded]);
 
-  useEffect(() => {
-    if (!databaseLoaded || !database) return;
-    void saveEditorDatabase(database);
-  }, [database, databaseLoaded]);
-
+  const databaseLoaded = Boolean(database);
   const catalog = database?.equipment ?? [];
   const unitLabels = database ? databaseUnitLabels(database) : [];
 
   const active = drafts.find((draft) => draft.id === activeId) ?? null;
+  const draftTarget =
+    active && projectRecipeIds.has(active.recipe.id)
+      ? 'modified'
+      : 'new';
+  const activeProjectRecipe = Boolean(active && projectRecipeIds.has(active.recipe.id));
 
   const updateDraft = (id: string, mutator: (draft: RecipeDraft) => RecipeDraft) => {
     setDrafts((current) =>
@@ -154,15 +168,121 @@ export function EditorPage() {
     setMessage('Neuer Entwurf erstellt.');
   };
 
-  const loadCatalogRecipe = (recipeId: string) => {
+  const openRecipeInEditor = (recipeId: string) => {
     if (!recipeId) return;
     const recipe = recipes?.find((item) => item.id === recipeId);
-    if (!recipe) return;
-    const draft = createDraftFromRecipe(recipe, 'catalog');
+    if (!recipe) {
+      setMessage('Rezept nicht gefunden.');
+      return;
+    }
+    const existing = drafts.find((draft) => draft.recipe.id === recipeId);
+    if (existing) {
+      setActiveId(existing.id);
+      setView('recipes');
+      setMessage(`"${recipe.title}" im Editor geöffnet.`);
+      return;
+    }
+    const draft = createDraftFromRecipe(
+      recipe,
+      projectRecipeIds.has(recipeId) ? 'catalog' : 'new',
+    );
     setDrafts((current) => [draft, ...current]);
     setActiveId(draft.id);
     setView('recipes');
     setMessage(`"${recipe.title}" als Entwurf geladen.`);
+  };
+
+  const loadCatalogRecipe = (recipeId: string) => {
+    if (!recipeId) return;
+    openRecipeInEditor(recipeId);
+  };
+
+  useEffect(() => {
+    const queryKey = searchParams.toString();
+    if (!queryKey || handledQueryRef.current === queryKey) return;
+    if (!draftsLoaded || !recipes) return;
+    const recipeParam = searchParams.get('rezept');
+    if (recipeParam) {
+      handledQueryRef.current = queryKey;
+      openRecipeInEditor(recipeParam);
+      const next = new URLSearchParams(searchParams);
+      next.delete('rezept');
+      setSearchParams(next, { replace: true });
+      return;
+    }
+    if (searchParams.get('bereich') === 'datenbanken') {
+      handledQueryRef.current = queryKey;
+      const collectionParam = searchParams.get('sammlung');
+      const entryParam = searchParams.get('eintrag') ?? undefined;
+      const allowed: EditorCollection[] = [
+        'ingredients',
+        'equipment',
+        'processing',
+        'units',
+        'allergens',
+      ];
+      const targetCollection = allowed.includes(collectionParam as EditorCollection)
+        ? (collectionParam as EditorCollection)
+        : 'ingredients';
+      setDatabaseTarget({ collection: targetCollection, id: entryParam });
+      setView('database');
+      const next = new URLSearchParams(searchParams);
+      next.delete('bereich');
+      next.delete('sammlung');
+      next.delete('eintrag');
+      setSearchParams(next, { replace: true });
+    }
+  }, [searchParams, draftsLoaded, recipes, drafts, projectRecipeIds, setSearchParams]);
+
+  const applyDraft = async () => {
+    if (!active || issues.length > 0 || applying) return;
+    setApplying(true);
+    try {
+      const imageByPath = new Map(active.images.map((image) => [image.path, image]));
+      const images: string[] = [];
+      for (const path of active.recipe.images) {
+        const image = imageByPath.get(path);
+        if (image?.blob) {
+          images.push(await blobToCompressedDataUrl(image.blob));
+        } else {
+          images.push(path);
+        }
+      }
+      const recipeToApply: Recipe = { ...active.recipe, images };
+      const entry = await applyRecipeToUserContent(recipeToApply);
+      setMessage(
+        entry.status === 'modified'
+          ? `"${recipeToApply.title}" als Änderung übernommen.`
+          : `"${recipeToApply.title}" als eigenes Rezept übernommen.`,
+      );
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : 'Übernehmen fehlgeschlagen.');
+    } finally {
+      setApplying(false);
+    }
+  };
+
+  const removeProjectRecipe = async () => {
+    if (!active) return;
+    const title = active.recipe.title || active.recipe.id;
+    const actionLabel = activeProjectRecipe ? 'ausblenden oder Änderung verwerfen' : 'löschen';
+    if (!window.confirm(`"${title}" wirklich ${actionLabel}?`)) return;
+    try {
+      const result = await deleteUserContentItem('recipes', active.recipe.id);
+      if (!result.ok && result.references.length > 0) {
+        setDeleteWarning({ title, references: result.references });
+        return;
+      }
+      if (!result.ok) {
+        setMessage(`"${title}" konnte nicht geändert werden.`);
+        return;
+      }
+      if (result.action === 'hidden') setMessage(`"${title}" aus dem Katalog ausgeblendet.`);
+      else if (result.action === 'reverted') setMessage(`Änderung an "${title}" verworfen.`);
+      else if (result.action === 'removed') setMessage(`"${title}" gelöscht.`);
+    } catch (error) {
+      setMessage(error instanceof Error ? error.message : 'Aktion fehlgeschlagen.');
+    }
   };
 
   const duplicate = (id: string) => {
@@ -378,11 +498,35 @@ export function EditorPage() {
             </span>
           ) : null}
         </button>
+        <button
+          type="button"
+          className={`category-chip${view === 'changes' ? ' active' : ''}`}
+          onClick={() => setView('changes')}
+        >
+          Meine Änderungen
+          {userContent.document ? (
+            <span className="category-chip-count">{allUserContentEntries(userContent.document).length}</span>
+          ) : null}
+        </button>
       </nav>
 
-      {view === 'database' ? (
+      {view === 'changes' ? (
+        <UserContentOverview
+          onOpenRecipe={openRecipeInEditor}
+          onOpenDatabaseEntry={(collection, id) => {
+            setDatabaseTarget({ collection, id });
+            setView('database');
+            setMessage(null);
+          }}
+          onMessage={setMessage}
+        />
+      ) : view === 'database' ? (
         database ? (
-          <DatabaseManager database={database} onChange={setDatabase} onMessage={setMessage} />
+          <DatabaseManager
+            database={database}
+            initialTarget={databaseTarget}
+            onMessage={setMessage}
+          />
         ) : (
           <p className="status-note">Datenbank wird geladen ...</p>
         )
@@ -424,7 +568,11 @@ export function EditorPage() {
                   <button type="button" className="editor-draft-open" onClick={() => openDraft(draft.id)}>
                     <strong>{draft.recipe.title || draft.recipe.id || 'Ohne Titel'}</strong>
                     <span className="fine-print">
-                      {sourceLabels[draft.source]} · {new Date(draft.updatedAt).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })}
+                      {sourceLabels[draft.source]} ·{' '}
+                      {projectRecipeIds.has(draft.recipe.id)
+                        ? 'Überschreibt Projekt-Rezept'
+                        : 'Eigenes Rezept'}{' '}
+                      · {new Date(draft.updatedAt).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })}
                     </span>
                   </button>
                   <div className="editor-draft-actions">
@@ -454,7 +602,14 @@ export function EditorPage() {
               <section className="card editor-section" aria-labelledby="editor-basics-heading">
                 <div className="editor-section-head">
                   <h2 id="editor-basics-heading">Grunddaten</h2>
-                  <span className="pill pill-soft">{formatMinutes(active.recipe.totalMinutes)}</span>
+                  <div className="tag-row">
+                    <span
+                      className={`user-content-marker user-content-marker-${draftTarget === 'modified' ? 'modified' : 'new'}`}
+                    >
+                      {draftTarget === 'modified' ? 'Überschreibt Projekt-Rezept' : 'Eigenes Rezept'}
+                    </span>
+                    <span className="pill pill-soft">{formatMinutes(active.recipe.totalMinutes)}</span>
+                  </div>
                 </div>
                 {renderIssues('basics')}
                 <div className="form-grid">
@@ -748,13 +903,23 @@ export function EditorPage() {
                     </ul>
                   </div>
                 ) : (
-                  <p className="fine-print">Die Validierung ist erfolgreich. Export und Index-Eintrag sind bereit.</p>
+                  <p className="fine-print">
+                    Die Validierung ist erfolgreich. Übernahme in die App, Export und Index-Eintrag sind bereit.
+                  </p>
                 )}
 
                 <div className="button-row">
                   <button
                     type="button"
                     className="button button-primary"
+                    onClick={() => void applyDraft()}
+                    disabled={issues.length > 0 || applying}
+                  >
+                    {applying ? 'Wird übernommen …' : 'Übernehmen'}
+                  </button>
+                  <button
+                    type="button"
+                    className="button button-ghost"
                     onClick={exportJson}
                     disabled={issues.length > 0}
                   >
@@ -768,6 +933,15 @@ export function EditorPage() {
                   >
                     Bilder exportieren
                   </button>
+                  {activeProjectRecipe ? (
+                    <button
+                      type="button"
+                      className="button button-ghost"
+                      onClick={() => void removeProjectRecipe()}
+                    >
+                      Aus Katalog entfernen
+                    </button>
+                  ) : null}
                 </div>
 
                 <div className="editor-index-entry">
@@ -798,6 +972,11 @@ export function EditorPage() {
         </div>
       </div>
       )}
+      <ReferenceWarningDialog
+        title={deleteWarning?.title ?? ''}
+        references={deleteWarning?.references ?? null}
+        onClose={() => setDeleteWarning(null)}
+      />
     </div>
   );
 }

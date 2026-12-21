@@ -24,14 +24,18 @@ export const DATABASE_FORMAT = 'kochcraft-editor-database';
 export const EDITOR_DATABASE_SCHEMA_VERSION = 2;
 const EDITOR_DATABASE_KEY = 'main';
 
-interface SeedFile {
+export interface SeedFile {
   seedVersion: string;
   schemaVersion: number;
+  contentSchemaVersion?: number;
+  recipesVersion?: string;
 }
 
-interface SeedDatabase {
+export interface SeedDatabase {
   seedVersion: string;
   schemaVersion: number;
+  contentSchemaVersion: number;
+  recipesVersion: string;
   database: EditorDatabase;
 }
 
@@ -66,7 +70,7 @@ async function fetchOptional<T>(path: string, fallback: T): Promise<T> {
   }
 }
 
-function stableStringify(value: unknown): string {
+export function stableStringify(value: unknown): string {
   if (Array.isArray(value)) {
     return `[${value.map(stableStringify).join(',')}]`;
   }
@@ -81,12 +85,31 @@ function stableStringify(value: unknown): string {
 }
 
 function stripMeta<T extends DatabaseItemMeta>(item: T): Omit<T, keyof DatabaseItemMeta> {
-  const { updatedAt: _updatedAt, origin: _origin, modified: _modified, branchedFrom: _branchedFrom, ...content } = item;
+  const {
+    updatedAt: _updatedAt,
+    origin: _origin,
+    modified: _modified,
+    branchedFrom: _branchedFrom,
+    userStatus: _userStatus,
+    ...content
+  } = item;
   return content;
 }
 
 export function itemSignature(item: StoredItem): string {
   return stableStringify(stripMeta(item));
+}
+
+export function stripDatabaseMeta<T>(item: T): Omit<T, keyof DatabaseItemMeta> {
+  const {
+    updatedAt: _updatedAt,
+    origin: _origin,
+    modified: _modified,
+    branchedFrom: _branchedFrom,
+    userStatus: _userStatus,
+    ...content
+  } = item as T & DatabaseItemMeta;
+  return content as Omit<T, keyof DatabaseItemMeta>;
 }
 
 function withBranchName(item: StoredItem, suffix: string): StoredItem {
@@ -234,7 +257,12 @@ export function loadSeedDatabase(): Promise<SeedDatabase> {
   if (!seedPromise) {
     seedPromise = (async () => {
       const [meta, ingredients, equipment, processing, units, allergens] = await Promise.all([
-        fetchOptional<SeedFile>('data/editor/version.json', { seedVersion: '2026-12-20.4', schemaVersion: 2 }),
+        fetchOptional<SeedFile>('data/editor/version.json', {
+          seedVersion: '2026-12-20.4',
+          schemaVersion: 2,
+          contentSchemaVersion: 1,
+          recipesVersion: '2026-12-21.1',
+        }),
         fetchOptional<IngredientCatalogItem[]>('data/editor/ingredients.json', []),
         fetchOptional<{ equipment?: EquipmentItem[] }>('data/equipment.json', { equipment: [] }),
         fetchOptional<ProcessingItem[]>('data/editor/processing.json', []),
@@ -245,6 +273,8 @@ export function loadSeedDatabase(): Promise<SeedDatabase> {
       return {
         seedVersion: meta.seedVersion,
         schemaVersion: meta.schemaVersion,
+        contentSchemaVersion: meta.contentSchemaVersion ?? 1,
+        recipesVersion: meta.recipesVersion ?? meta.seedVersion,
         database: {
           schemaVersion: meta.schemaVersion,
           seedVersion: meta.seedVersion,

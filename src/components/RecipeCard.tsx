@@ -3,10 +3,13 @@ import { DietBadges } from './DietBadges';
 import { recipeDietFlags } from '../lib/dietary';
 import { hasCompiler } from '../lib/foodCompiler';
 import { assetUrl, formatMinutes } from '../lib/recipes';
+import { useUserContentStatus, userContentStatusLabel } from '../lib/useUserContent';
 import type { Recipe } from '../lib/types';
 import { ClockIcon, UsersIcon } from './Icons';
 
 export function RecipeCard({ recipe }: { recipe: Recipe }) {
+  const userStatus = useUserContentStatus('recipes', recipe.id);
+  const marker = userContentStatusLabel(userStatus);
   return (
     <Link to={`/rezept/${recipe.id}`} className="recipe-card">
       <div className="recipe-card-media">
@@ -14,6 +17,9 @@ export function RecipeCard({ recipe }: { recipe: Recipe }) {
       </div>
       <div className="recipe-card-body">
         <div className="tag-row">
+          {marker ? (
+            <span className={`user-content-marker user-content-marker-${userStatus}`}>{marker}</span>
+          ) : null}
           {recipe.tags.slice(0, 2).map((tag) => (
             <span className="tag" key={tag}>
               {tag}

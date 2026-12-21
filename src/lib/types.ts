@@ -118,6 +118,7 @@ export interface DatabaseItemMeta {
   origin: DatabaseItemOrigin;
   modified?: boolean;
   branchedFrom?: string;
+  userStatus?: 'new' | 'modified';
 }
 
 export type StoredIngredient = IngredientCatalogItem & DatabaseItemMeta;
@@ -143,6 +144,62 @@ export interface EditorDatabase {
   processing: StoredProcessingItem[];
   units: StoredUnitItem[];
   allergens: StoredAllergen[];
+}
+
+export type UserContentStatus = 'new' | 'modified' | 'deleted';
+
+export type UserContentCollection =
+  | 'recipes'
+  | 'ingredients'
+  | 'equipment'
+  | 'processing'
+  | 'units'
+  | 'allergens';
+
+export type UserContentDatabaseCollection = Exclude<UserContentCollection, 'recipes'>;
+
+export interface UserContentEntry<T> {
+  id: string;
+  status: UserContentStatus;
+  updatedAt: number;
+  baseSignature?: string;
+  baseVersion?: string;
+  item?: T;
+  branchedFrom?: string;
+}
+
+export interface UserContentReconcileSummary {
+  added: number;
+  updated: number;
+  kept: number;
+  branched: string[];
+  removed: number;
+  discarded?: number;
+  details?: string[];
+  at?: number;
+}
+
+export interface UserContentDocument {
+  format: 'kochcraft-user-content';
+  schemaVersion: number;
+  projectVersion: string;
+  updatedAt: number;
+  lastReconcile?: UserContentReconcileSummary;
+  projectHashes?: Partial<Record<UserContentCollection, Record<string, string>>>;
+  recipes: UserContentEntry<Recipe>[];
+  ingredients: UserContentEntry<IngredientCatalogItem>[];
+  equipment: UserContentEntry<EquipmentItem>[];
+  processing: UserContentEntry<ProcessingItem>[];
+  units: UserContentEntry<UnitItem>[];
+  allergens: UserContentEntry<AllergenItem>[];
+}
+
+export interface UserContentReference {
+  kind: 'recipe' | 'ingredient' | 'equipment' | 'processing' | 'unit' | 'allergen' | 'menu';
+  id: string;
+  title: string;
+  detail: string;
+  path: string;
 }
 
 export type StepTestKind =

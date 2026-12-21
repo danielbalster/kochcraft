@@ -33,3 +33,4 @@ Approval: pending user approval
 ## Next Steps
 
 - Refine editor forms, database workflows or the machine interface on request.
+- User-created, overridden and deleted recipes and database entries blended with project master data are implemented in `specs/user-content/`.

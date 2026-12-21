@@ -34,10 +34,14 @@ interface KochcraftDB extends DBSchema {
     key: string;
     value: MenuPhotoRecord;
   };
+  userContent: {
+    key: string;
+    value: unknown;
+  };
 }
 
 const DB_NAME = 'kochcraft';
-const DB_VERSION = 5;
+const DB_VERSION = 6;
 
 let dbPromise: Promise<IDBPDatabase<KochcraftDB>> | null = null;
 
@@ -50,6 +54,7 @@ const memory: {
   menus: Map<string, Menu>;
   menuRoleSessions: Map<string, MenuRoleSession>;
   menuPhotos: Map<string, MenuPhotoRecord>;
+  userContent: Map<string, unknown>;
 } = {
   settings: new Map(),
   recipeState: new Map(),
@@ -59,6 +64,7 @@ const memory: {
   menus: new Map(),
   menuRoleSessions: new Map(),
   menuPhotos: new Map(),
+  userContent: new Map(),
 };
 
 function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
@@ -88,6 +94,9 @@ function openDatabase(): Promise<IDBPDatabase<KochcraftDB>> {
         }
         if (!database.objectStoreNames.contains('menuPhotos')) {
           database.createObjectStore('menuPhotos');
+        }
+        if (!database.objectStoreNames.contains('userContent')) {
+          database.createObjectStore('userContent');
         }
       },
     });
@@ -216,6 +225,29 @@ export async function putEditorDatabaseEntry(key: string, value: unknown): Promi
     await database.put('editorDatabase', value, key);
   } catch {
     memory.editorDatabase.set(key, value);
+  }
+}
+
+export async function getUserContentEntry<T>(key: string): Promise<T | undefined> {
+  if (!hasIdb()) {
+    return memory.userContent.get(key) as T | undefined;
+  }
+  try {
+    const database = await openDatabase();
+    return (await database.get('userContent', key)) as T | undefined;
+  } catch {
+    return memory.userContent.get(key) as T | undefined;
+  }
+}
+
+export async function putUserContentEntry(key: string, value: unknown): Promise<void> {
+  memory.userContent.set(key, value);
+  if (!hasIdb()) return;
+  try {
+    const database = await openDatabase();
+    await database.put('userContent', value, key);
+  } catch {
+    memory.userContent.set(key, value);
   }
 }
 

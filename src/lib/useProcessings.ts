@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ensureEditorDatabase } from './editorDatabase';
+import { USER_CONTENT_CHANGED_EVENT, loadEffectiveEditorDatabase } from './userContent';
 import type { ProcessingItem } from './types';
 
 export function useProcessings(): ProcessingItem[] {
@@ -8,7 +8,7 @@ export function useProcessings(): ProcessingItem[] {
   useEffect(() => {
     let active = true;
     const load = () => {
-      ensureEditorDatabase()
+      loadEffectiveEditorDatabase()
         .then((database) => {
           if (active) setProcessings(database.processing);
         })
@@ -18,10 +18,10 @@ export function useProcessings(): ProcessingItem[] {
     };
     void load();
     const handleDatabaseChanged = () => void load();
-    window.addEventListener('kochcraft:database-changed', handleDatabaseChanged);
+    window.addEventListener(USER_CONTENT_CHANGED_EVENT, handleDatabaseChanged);
     return () => {
       active = false;
-      window.removeEventListener('kochcraft:database-changed', handleDatabaseChanged);
+      window.removeEventListener(USER_CONTENT_CHANGED_EVENT, handleDatabaseChanged);
     };
   }, []);
 

@@ -167,7 +167,14 @@ export function CatalogInfoPage({ kind }: { kind: CatalogInfoKind }) {
 
       <header className="page-heading info-page-heading">
         <span className={`pill info-kind-pill info-kind-${kind}`}>{kindLabel}</span>
-        <h1>{entry.name}</h1>
+        <h1>
+          {entry.name}
+          {entry.userStatus ? (
+            <span className={`user-content-marker user-content-marker-${entry.userStatus}`}>
+              {entry.userStatus === 'new' ? 'Eigene' : 'Geändert'}
+            </span>
+          ) : null}
+        </h1>
         {ingredient ? <DietBadges flags={ingredient} showUnknown className="diet-badges-detail" /> : null}
         {ingredient ? <AllergenTags allergenIds={ingredient.allergenIds} className="allergen-tags-detail" /> : null}
         {entry.category ? <p className="info-page-category">{entry.category}</p> : null}

@@ -1,24 +1,55 @@
 import { deleteRecipeDraft, getRecipeDraft, listRecipeDrafts, putRecipeDraft } from './db';
 import {
   DATABASE_FORMAT,
-  ensureEditorDatabase,
   exportDatabasePayload,
-  mergeEditorDatabases,
+  newCollectionItemId,
   parseImportedDatabase,
-  removeDatabaseCollectionItem,
-  saveEditorDatabase,
   serializeEditorDatabase,
-  updateDatabaseCollectionItem,
 } from './editorDatabase';
 import { filterRecipesByDiet, ingredientMatchesDiet, normalizeDietFlags } from './dietary';
 import { createDraftFromRecipe, createEmptyRecipe, normalizeImportedRecipe, type RecipeDraft } from './recipeEditor';
 import { loadStoredDietaryFilters, storeDietaryFilters } from './useDietaryFilters';
 import { validateRecipe, type ValidationIssue } from './recipeValidation';
-import { loadRecipes, normalizeText, recipeCategories, recipeCategory, searchRecipes } from './recipes';
-import type { DietFlagKey, EditorCollection, EditorDatabase, MergeSummary, Recipe } from './types';
+import { normalizeText, recipeCategories, recipeCategory, searchRecipes } from './recipes';
+import {
+  DATABASE_COLLECTIONS,
+  LEGACY_DATABASE_CHANGED_EVENT,
+  USER_CONTENT_CHANGED_EVENT,
+  USER_CONTENT_FORMAT,
+  applyDatabaseItemToUserContent,
+  applyRecipeToUserContent,
+  checkUserContentReferences,
+  deleteUserContentItem,
+  entriesOf,
+  importUserContentJson,
+  loadEffectiveEditorDatabase,
+  loadEffectiveRecipes,
+  mergeImportedEditorDatabase,
+  prepareUserContent,
+  reconcileUserContentNow,
+  restoreUserContentItem,
+  revertUserContentOverride,
+  serializeUserContentDocument,
+  type UserContentImportSummary,
+} from './userContent';
+import type {
+  DietFlagKey,
+  EditorCollection,
+  EditorDatabase,
+  MergeSummary,
+  Recipe,
+  UserContentCollection,
+  UserContentDatabaseCollection,
+  UserContentDocument,
+  UserContentEntry,
+  UserContentReconcileSummary,
+  UserContentReference,
+  UserContentStatus,
+} from './types';
 
-export const DATABASE_CHANGED_EVENT = 'kochcraft:database-changed';
+export const DATABASE_CHANGED_EVENT = LEGACY_DATABASE_CHANGED_EVENT;
 export const DRAFTS_CHANGED_EVENT = 'kochcraft:drafts-changed';
+export const USER_CONTENT_EVENT = USER_CONTENT_CHANGED_EVENT;
 
 export interface RecipeSearchFilter {
   search?: string;
@@ -29,6 +60,41 @@ export interface RecipeSearchFilter {
 
 export interface DatabaseListOptions {
   dietary?: DietFlagKey[];
+}
+
+export interface UserContentListedEntry {
+  collection: UserContentCollection;
+  id: string;
+  status: UserContentStatus;
+  updatedAt: number;
+  baseSignature?: string;
+  baseVersion?: string;
+  branchedFrom?: string;
+  item?: unknown;
+}
+
+export interface KochcraftUserContentApi {
+  get(): Promise<UserContentDocument>;
+  list(collection?: UserContentCollection): Promise<UserContentListedEntry[]>;
+  exportJson(): Promise<string>;
+  importJson(json: string | unknown): Promise<{
+    summary: UserContentImportSummary;
+    reconciliation: UserContentReconcileSummary;
+  }>;
+  reconcile(): Promise<UserContentReconcileSummary>;
+  applyRecipe(recipe: Recipe): Promise<UserContentEntry<Recipe>>;
+  applyDatabaseItem(
+    collection: UserContentDatabaseCollection,
+    item: Record<string, unknown>,
+  ): Promise<unknown>;
+  deleteItem(collection: UserContentCollection, id: string): Promise<{
+    ok: boolean;
+    action: 'removed' | 'reverted' | 'hidden' | 'none';
+    references: UserContentReference[];
+  }>;
+  revert(collection: UserContentCollection, id: string): Promise<boolean>;
+  restore(collection: UserContentCollection, id: string): Promise<boolean>;
+  checkReferences(collection: UserContentCollection, id: string): Promise<UserContentReference[]>;
 }
 
 export interface KochcraftMachineApi {
@@ -60,13 +126,8 @@ export interface KochcraftMachineApi {
     delete(id: string): Promise<void>;
     exportJson(id: string): Promise<string>;
   };
+  userContent: KochcraftUserContentApi;
   validate(recipe: Recipe): Promise<ValidationIssue[]>;
-}
-
-function notifyDatabaseChanged(): void {
-  if (typeof window !== 'undefined') {
-    window.dispatchEvent(new CustomEvent(DATABASE_CHANGED_EVENT));
-  }
 }
 
 function notifyDraftsChanged(): void {
@@ -89,48 +150,62 @@ function normalizeDraft(draft: RecipeDraft): RecipeDraft {
   };
 }
 
+function mergeSummaryFromImport(summary: UserContentImportSummary): MergeSummary {
+  return {
+    added: summary.added,
+    updated: summary.updated,
+    unchanged: summary.unchanged,
+    branched: summary.branched,
+  };
+}
+
 export function createMachineInterface(): KochcraftMachineApi {
   const api: KochcraftMachineApi = {
-    version: '1.0.0',
+    version: '1.1.0',
     help() {
       return [
         'Kochcraft machine interface (window.kochcraft)',
         'All methods return Promises. All data is stored in IndexedDB.',
-        'database.get() -> full editor database { ingredients, equipment, processing, units, allergens }',
+        'database.get() -> effective editor database { ingredients, equipment, processing, units, allergens } (project + user content)',
         'database.exportJson() -> serialized JSON (format: kochcraft-editor-database)',
-        'database.importJson(json) / database.merge(data) -> merge with conflict branching, returns MergeSummary',
-        'database.list(collection, { dietary? }) -> items of ingredients | equipment | processing | units | allergens; dietary strictly filters ingredients',
-        'database.upsert(collection, item) -> create (id auto-generated) or patch existing item (ingredients accept vegan/vegetarian/halal/kosher booleans, allergenIds, similarIds, replacesIds; equipment accepts hygiene, heatUpMinutes, similarIds, replacesIds, processingIds)',
-        'database.remove(collection, id) -> delete item, returns boolean',
-        'recipes.list({ search, category, tag, dietary? }) -> catalog recipes (category = id or label; dietary = vegan | vegetarian | halal | kosher, strict)',
-        'recipes.get(id) -> catalog recipe',
+        'database.importJson(json) / database.merge(data) -> merge into user content with conflict branching, returns MergeSummary',
+        'database.list(collection, { dietary? }) -> effective items of ingredients | equipment | processing | units | allergens; dietary strictly filters ingredients',
+        'database.upsert(collection, item) -> writes a user entry (new or override); ingredients accept vegan/vegetarian/halal/kosher booleans, allergenIds, similarIds, replacesIds; equipment accepts hygiene, heatUpMinutes, similarIds, replacesIds, processingIds',
+        'database.remove(collection, id) -> reference-protected delete/hide or revert override, returns boolean',
+        'recipes.list({ search, category, tag, dietary? }) -> effective catalog recipes (category = id or label; dietary = vegan | vegetarian | halal | kosher, strict)',
+        'recipes.get(id) -> effective catalog recipe',
         'filters.get() / set([...]) / clear() -> persisted global dietary filter (vegan, vegetarian, halal, kosher)',
         'drafts.list() / get(id) / save(draft) / create(partialRecipe) / delete(id) / exportJson(id)',
         'validate(recipe) -> German validation issues',
-        `Import/export format: ${DATABASE_FORMAT}`,
+        'userContent.get() -> full user content document (new, modified and deleted entries for recipes and databases)',
+        'userContent.list(collection?) -> user content entries with collection and status',
+        'userContent.applyRecipe(recipe) -> applies a recipe as new user recipe or as override when the id exists in the project',
+        'userContent.applyDatabaseItem(collection, item) -> creates or overrides a database item',
+        'userContent.deleteItem(collection, id) / revert(collection, id) / restore(collection, id) / checkReferences(collection, id)',
+        'userContent.reconcile() -> compares project master data with the user content layer and branches conflicts, returns German-summary fields',
+        'userContent.exportJson() / importJson(json) -> portable user content document with embedded media, merge with branch-on-conflict',
+        `User content import/export format: ${USER_CONTENT_FORMAT}`,
+        `Database import/export format: ${DATABASE_FORMAT}`,
       ];
     },
     database: {
       async get() {
-        return ensureEditorDatabase();
+        return loadEffectiveEditorDatabase();
       },
       async exportJson() {
-        const database = await ensureEditorDatabase();
+        const database = await loadEffectiveEditorDatabase();
         return serializeEditorDatabase(database);
       },
       async importJson(json: string) {
         return api.database.merge(JSON.parse(json));
       },
       async merge(data: unknown) {
-        const current = await ensureEditorDatabase();
         const incoming = parseImportedDatabase(data);
-        const { database, summary } = mergeEditorDatabases(current, incoming, false);
-        await saveEditorDatabase(database);
-        notifyDatabaseChanged();
-        return summary;
+        const summary = await mergeImportedEditorDatabase(incoming);
+        return mergeSummaryFromImport(summary);
       },
       async list(collection: EditorCollection, options?: DatabaseListOptions) {
-        const database = await ensureEditorDatabase();
+        const database = await loadEffectiveEditorDatabase();
         const items = database[collection] as unknown[];
         const dietary = normalizeDietFlags(options?.dietary);
         if (collection === 'ingredients' && dietary.length > 0) {
@@ -140,39 +215,30 @@ export function createMachineInterface(): KochcraftMachineApi {
       },
       async upsert(collection: EditorCollection, item: Record<string, unknown>) {
         if (!item || typeof item !== 'object') throw new Error('Ungültiger Eintrag.');
-        const database = await ensureEditorDatabase();
-        const existing =
-          typeof item.id === 'string'
+        const database = await loadEffectiveEditorDatabase();
+        const effectiveExisting =
+          typeof item.id === 'string' && item.id
             ? (database[collection] as { id: string }[]).find((entry) => entry.id === item.id)
             : undefined;
-        const effective = existing ? { ...existing, ...item } : item;
-        const parsed = parseImportedDatabase({ [collection]: [effective] });
-        const entries = parsed[collection] as unknown[];
-        if (entries.length === 0) throw new Error('Ungültiger Eintrag.');
-        const normalized = entries[0] as { id: string };
-        const next = updateDatabaseCollectionItem(
-          database,
-          collection,
-          normalized as never,
-          !existing,
+        const patch = { ...item };
+        if (typeof patch.id !== 'string' || !patch.id) {
+          patch.id = newCollectionItemId(collection);
+        }
+        const effective = effectiveExisting ? { ...effectiveExisting, ...patch } : patch;
+        const entry = await applyDatabaseItemToUserContent(
+          collection as UserContentDatabaseCollection,
+          effective as Record<string, unknown>,
         );
-        await saveEditorDatabase(next);
-        notifyDatabaseChanged();
-        return normalized;
+        return entry.item ? structuredClone(entry.item) : null;
       },
       async remove(collection: EditorCollection, id: string) {
-        const database = await ensureEditorDatabase();
-        const exists = (database[collection] as { id: string }[]).some((entry) => entry.id === id);
-        if (!exists) return false;
-        const next = removeDatabaseCollectionItem(database, collection, id);
-        await saveEditorDatabase(next);
-        notifyDatabaseChanged();
-        return true;
+        const result = await deleteUserContentItem(collection as UserContentCollection, id);
+        return result.ok;
       },
     },
     recipes: {
       async list(filter: RecipeSearchFilter = {}) {
-        let recipes = await loadRecipes();
+        let recipes = await loadEffectiveRecipes();
         if (filter.search) {
           recipes = searchRecipes(recipes, filter.search);
         }
@@ -199,7 +265,7 @@ export function createMachineInterface(): KochcraftMachineApi {
         return recipes.map((recipe) => structuredClone(recipe));
       },
       async get(id: string) {
-        const recipes = await loadRecipes();
+        const recipes = await loadEffectiveRecipes();
         const recipe = recipes.find((entry) => entry.id === id);
         return recipe ? structuredClone(recipe) : null;
       },
@@ -264,10 +330,61 @@ export function createMachineInterface(): KochcraftMachineApi {
         return JSON.stringify(draft.recipe, null, 2) + '\n';
       },
     },
+    userContent: {
+      async get() {
+        return structuredClone(await prepareUserContent());
+      },
+      async list(collection?: UserContentCollection) {
+        const document = await prepareUserContent();
+        const collections = collection ? [collection] : [...DATABASE_COLLECTIONS, 'recipes' as const];
+        const result: UserContentListedEntry[] = [];
+        for (const name of collections) {
+          for (const entry of entriesOf(document, name)) {
+            result.push({
+              collection: name,
+              ...(structuredClone(entry) as Omit<UserContentListedEntry, 'collection'>),
+            });
+          }
+        }
+        return result;
+      },
+      async exportJson() {
+        const document = await prepareUserContent();
+        return serializeUserContentDocument(document);
+      },
+      async importJson(json: string | unknown) {
+        return importUserContentJson(json);
+      },
+      async reconcile() {
+        return reconcileUserContentNow();
+      },
+      async applyRecipe(recipe: Recipe) {
+        return applyRecipeToUserContent(recipe);
+      },
+      async applyDatabaseItem(
+        collection: UserContentDatabaseCollection,
+        item: Record<string, unknown>,
+      ) {
+        const entry = await applyDatabaseItemToUserContent(collection, item);
+        return entry.item ? structuredClone(entry.item) : entry;
+      },
+      async deleteItem(collection: UserContentCollection, id: string) {
+        return deleteUserContentItem(collection, id);
+      },
+      async revert(collection: UserContentCollection, id: string) {
+        return revertUserContentOverride(collection, id);
+      },
+      async restore(collection: UserContentCollection, id: string) {
+        return restoreUserContentItem(collection, id);
+      },
+      async checkReferences(collection: UserContentCollection, id: string) {
+        return checkUserContentReferences(collection, id);
+      },
+    },
     async validate(recipe: Recipe) {
-      const database = await ensureEditorDatabase();
+      const database = await loadEffectiveEditorDatabase();
       const equipmentIds = new Set(database.equipment.map((item) => item.id));
-      const catalogRecipes = await loadRecipes().catch(() => [] as Recipe[]);
+      const catalogRecipes = await loadEffectiveRecipes().catch(() => [] as Recipe[]);
       const recipesById = new Map(catalogRecipes.map((item) => [item.id, item]));
       recipesById.set(recipe.id, recipe);
       return validateRecipe(recipe, { equipmentIds, recipesById });
@@ -282,3 +399,12 @@ export function installMachineInterface(): void {
 }
 
 export { exportDatabasePayload };
+
+export type {
+  EditorDatabase,
+  UserContentDocument,
+  UserContentImportSummary,
+  UserContentReconcileSummary,
+  UserContentReference,
+  UserContentStatus,
+};

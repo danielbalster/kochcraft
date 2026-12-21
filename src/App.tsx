@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import { AppShell } from './components/AppShell';
 import { CatalogRefProvider } from './components/CatalogRef';
+import { UserContentConflictDialog } from './components/UserContentConflictDialog';
 import { AssistantJoinPage } from './pages/AssistantJoinPage';
 import { AssistantsPage } from './pages/AssistantsPage';
 import { EquipmentInfoPage, IngredientInfoPage } from './pages/CatalogInfoPage';
@@ -58,6 +59,7 @@ export default function App() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </CatalogRefProvider>
+        <UserContentConflictDialog />
       </AppShell>
     </HashRouter>
   );

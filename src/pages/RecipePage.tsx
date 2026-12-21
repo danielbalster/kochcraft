@@ -26,12 +26,15 @@ import { useDietaryFilters } from '../lib/useDietaryFilters';
 import { requestNotificationPermission } from '../lib/notifications';
 import { useEquipmentCatalog, useRecipes } from '../lib/useRecipes';
 import { useFlowRecipe } from '../lib/useFlowRecipe';
+import { useUserContentStatus, userContentStatusLabel } from '../lib/useUserContent';
 
 export function RecipePage() {
   const { id } = useParams();
   const catalogData = useEquipmentCatalog();
   const refs = useCatalogRefs();
   const { recipes: allRecipes } = useRecipes();
+  const recipeUserStatus = useUserContentStatus('recipes', id);
+  const recipeUserMarker = userContentStatusLabel(recipeUserStatus);
   const { activeFlags, hasActiveFilters, clearFlags } = useDietaryFilters();
   const {
     recipe,
@@ -174,6 +177,11 @@ export function RecipePage() {
 
         <div className="recipe-intro">
           <div className="tag-row">
+            {recipeUserMarker ? (
+              <span className={`user-content-marker user-content-marker-${recipeUserStatus}`}>
+                {recipeUserMarker}
+              </span>
+            ) : null}
             {recipe.tags.map((tag) => (
               <span className="tag" key={tag}>
                 {tag}

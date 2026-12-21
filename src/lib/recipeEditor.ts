@@ -73,16 +73,27 @@ export function createEmptyRecipe(): Recipe {
   };
 }
 
+function dataUrlInfo(path: string): { fileName: string; mimeType: string } | null {
+  const match = path.match(/^data:([^;,]+)[^,]*,/);
+  if (!match) return null;
+  const mimeType = match[1];
+  const extension = imageExtension(mimeType, '');
+  return { fileName: `bild-${Date.now().toString(36)}${extension}`, mimeType };
+}
+
 export function createDraftFromRecipe(recipe: Recipe, source: RecipeDraft['source'], id?: string): RecipeDraft {
   const draftId = id ?? makeId('draft');
   const cloned = structuredClone(recipe);
-  const images: DraftImage[] = (cloned.images ?? []).map((path, index) => ({
-    id: makeId('image'),
-    path,
-    fileName: path.split('/').pop() ?? `bild-${index + 1}`,
-    mimeType: '',
-    missing: source === 'import',
-  }));
+  const images: DraftImage[] = (cloned.images ?? []).map((path, index) => {
+    const dataInfo = dataUrlInfo(path);
+    return {
+      id: makeId('image'),
+      path,
+      fileName: dataInfo?.fileName ?? path.split('/').pop() ?? `bild-${index + 1}`,
+      mimeType: dataInfo?.mimeType ?? '',
+      missing: source === 'import' && !dataInfo,
+    };
+  });
   return {
     id: draftId,
     recipeId: cloned.id ?? draftId,
@@ -360,6 +371,76 @@ export function downloadRecipeJson(recipe: Recipe): void {
   const payload: Recipe = compiler ? { ...rest, compiler } : rest;
   const blob = new Blob([JSON.stringify(payload, null, 2) + '\n'], { type: 'application/json' });
   downloadBlob(`${safeFileSlug(recipe.id || recipe.title || 'rezept')}.json`, blob);
+}
+
+function readBlobAsDataUrl(blob: Blob): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result));
+    reader.onerror = () => reject(new Error('image_read_failed'));
+    reader.readAsDataURL(blob);
+  });
+}
+
+export async function blobToCompressedDataUrl(blob: Blob): Promise<string> {
+  if (blob.type && !blob.type.startsWith('image/')) {
+    throw new Error('not_image');
+  }
+  if (typeof document === 'undefined' || typeof URL === 'undefined') {
+    return readBlobAsDataUrl(blob);
+  }
+  let bitmap: ImageBitmap | null = null;
+  let source: CanvasImageSource | null = null;
+  let width = 0;
+  let height = 0;
+  let cleanup: (() => void) | undefined;
+  try {
+    if (typeof createImageBitmap === 'function') {
+      try {
+        bitmap = await createImageBitmap(blob);
+        source = bitmap;
+        width = bitmap.width;
+        height = bitmap.height;
+        cleanup = () => bitmap?.close();
+      } catch {
+        bitmap = null;
+      }
+    }
+    if (!source) {
+      const url = URL.createObjectURL(blob);
+      try {
+        const image = await new Promise<HTMLImageElement>((resolve, reject) => {
+          const element = new Image();
+          element.onload = () => resolve(element);
+          element.onerror = () => reject(new Error('image_read_failed'));
+          element.src = url;
+        });
+        source = image;
+        width = image.naturalWidth;
+        height = image.naturalHeight;
+        cleanup = () => URL.revokeObjectURL(url);
+      } catch (error) {
+        URL.revokeObjectURL(url);
+        throw error;
+      }
+    }
+    if (!width || !height) throw new Error('image_read_failed');
+    const maxEdge = 1280;
+    const scale = Math.min(1, maxEdge / Math.max(width, height));
+    const targetWidth = Math.max(1, Math.round(width * scale));
+    const targetHeight = Math.max(1, Math.round(height * scale));
+    const canvas = document.createElement('canvas');
+    canvas.width = targetWidth;
+    canvas.height = targetHeight;
+    const context = canvas.getContext('2d');
+    if (!context) return readBlobAsDataUrl(blob);
+    context.drawImage(source, 0, 0, targetWidth, targetHeight);
+    const webp = canvas.toDataURL('image/webp', 0.82);
+    if (webp.startsWith('data:image/webp')) return webp;
+    return canvas.toDataURL('image/jpeg', 0.85);
+  } finally {
+    cleanup?.();
+  }
 }
 
 export function imageExtension(mimeType: string, fileName: string): string {

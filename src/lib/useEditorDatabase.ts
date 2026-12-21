@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ensureEditorDatabase } from './editorDatabase';
+import { USER_CONTENT_CHANGED_EVENT, loadEffectiveEditorDatabase } from './userContent';
 import type { EditorDatabase } from './types';
 
 export function useEditorDatabase() {
@@ -9,7 +9,7 @@ export function useEditorDatabase() {
   useEffect(() => {
     let active = true;
     const load = () => {
-      ensureEditorDatabase()
+      loadEffectiveEditorDatabase()
         .then((loaded) => {
           if (!active) return;
           setDatabase(loaded);
@@ -22,10 +22,10 @@ export function useEditorDatabase() {
     };
     void load();
     const handleDatabaseChanged = () => void load();
-    window.addEventListener('kochcraft:database-changed', handleDatabaseChanged);
+    window.addEventListener(USER_CONTENT_CHANGED_EVENT, handleDatabaseChanged);
     return () => {
       active = false;
-      window.removeEventListener('kochcraft:database-changed', handleDatabaseChanged);
+      window.removeEventListener(USER_CONTENT_CHANGED_EVENT, handleDatabaseChanged);
     };
   }, []);
 
