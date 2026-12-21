@@ -14,6 +14,7 @@ Approval: pending user approval
 - Lane timeline shows task bars and neutral group frames with nested substeps in their own busy or waiting style, collapsed into stacked sub-rows when task spans overlap so bars never overlay, collapse/expand controls, start and end times, busy work and process wait fills, handoff wait gaps, delivery deadline markers and a legend; groups move and assign only as a whole; grouped task activity and active minutes derive from their substeps.
 - Preparation tasks and cooking steps that normalize to the same title are disambiguated with `(Vorbereitung)` and `(Rezeptschritt)` suffixes in bars, tooltips and the task list.
 - Tasks and groups can be dragged between lanes or reassigned with a role selector; assignments persist and feed the shared assistant plan and QR payload.
+- Non-concurrent cooking steps stay strictly ordered across sequential phases, so a delayed preparation step cannot overlap baking or serving steps; later phases start from the real end of the previous step.
 - Automatic distribution reset restores derived role assignment.
 - Processings reference entries carry editable action verbs and preparation Unterschritte are editable in the recipe editor.
 - Navigation back to ingredients, forward to equipment selection and into the assistants QR setup.

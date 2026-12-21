@@ -104,3 +104,11 @@ Status: Accepted
 Decision: Preparation tasks and cooking steps can declare `productionRate: { itemCount, minutesPerItem, setupMinutes? }`. Consecutive rated tasks with matching item counts form a pipeline dependency in the shared scheduler: the consumer starts when the first item is ready and overlaps the producer, while unmatched pairs keep a hard dependency. Timelines and task lists show the overlapped schedule.
 
 Consequences: Batch work such as Panierstraße and frying overlaps without changing role lanes, reducing total calendar time while keeping duration and rate validation aligned.
+
+## D-014: Sequential cooking steps across phases
+
+Status: Accepted
+
+Decision: Non-concurrent cooking steps form one ordered dependency chain across all sequential phases. Concurrent steps and steps with explicit `dependsOnStepIds` are excluded from the chain and rely on the explicit dependency graph.
+
+Consequences: Lane delays in an earlier phase push all later phases, preventing oven baking or final serving from starting while preparation is still running; the timeline matches the recipe step workflow.

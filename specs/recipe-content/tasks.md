@@ -82,3 +82,4 @@
 - [x] Add Kohlrabi in Rahmsauce, Blumenkohl mit Béchamel, Grüne Bohnen in Rahmsauce mit Kartoffeln, Käse-Lauch-Suppe, Rahmspinat mit Kartoffeln and Milchreis mit Zimt und Zucker as vegetarian German companions to keep the category balance.
 - [x] Add Lachsfilet, Blätterteig and Bier to the ingredient database with relations, dietary flags, allergens and generated cookbook images; advance the editor seed version and recipes version.
 - [x] Generate realistic editorial previews for all new recipes and verify tests, type check and build.
+- [x] Remove duplicated generic `Zutaten vorbereiten` preparation tasks from the new salmon and German companion recipes so each recipe has one clear preparation workflow.

@@ -271,31 +271,6 @@
         "stabmixer",
         "messbecher"
       ]
-    },
-    {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Brokkoli waschen und teilen, Kartoffel schälen, Zwiebel und Knoblauch fein hacken, Petersilie grob schneiden.",
-      "durationMinutes": 10,
-      "ingredientIds": [
-        "brokkoli",
-        "kartoffel",
-        "zwiebel",
-        "knoblauch",
-        "butter",
-        "mehl",
-        "bruehe",
-        "sahne",
-        "muskat",
-        "petersilie",
-        "salz",
-        "pfeffer"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler"
-      ]
     }
   ],
   "steps": [

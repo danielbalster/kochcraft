@@ -236,29 +236,6 @@
         "herd",
         "messbecher"
       ]
-    },
-    {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Kohlrabi und Kartoffeln schälen, Kohlrabi in Scheiben schneiden, Petersilie hacken.",
-      "durationMinutes": 15,
-      "ingredientIds": [
-        "kohlrabi",
-        "kartoffeln",
-        "butter",
-        "mehl",
-        "milch",
-        "bruehe",
-        "muskat",
-        "petersilie",
-        "salz",
-        "pfeffer"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler"
-      ]
     }
   ],
   "steps": [

@@ -22,3 +22,4 @@
 - [x] Group multi-action cooking steps as well, render group frames with busy/waiting substeps and normalize combined salt and pepper seasoning to `Würzen`.
 - [x] Derive grouped task activity and active time from substeps and stack overlapping task bars into sub-rows in the Gantt timeline.
 - [x] Pipeline rated preparation and cooking tasks with matching item counts in the shared scheduler and seed countable batch recipes.
+- [x] Chain non-concurrent steps across sequential phases in the assistant time plan so delayed earlier steps push later baking and serving steps; add a regression test.

@@ -291,29 +291,6 @@
         "backblech",
         "schuessel"
       ]
-    },
-    {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Blätterteig vollständig auftauen lassen. Spinat waschen und trocken schleudern, Zwiebel und Knoblauch fein hacken, Feta zerbröseln und Lachsfilet trocken tupfen.",
-      "durationMinutes": 10,
-      "ingredientIds": [
-        "lachs",
-        "blaetterteig",
-        "spinat",
-        "feta",
-        "zwiebel",
-        "knoblauch",
-        "ei",
-        "zitrone",
-        "dill",
-        "salz",
-        "pfeffer"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ]
     }
   ],
   "steps": [
@@ -321,7 +298,7 @@
       "id": "zutaten-vorbereiten",
       "phaseId": "vorbereiten",
       "title": "Zutaten vorbereiten",
-      "instruction": "Blätterteig entrollen und auf Backpapier legen. Lachsfilet kalt abspülen, trocken tupfen, in vier Portionen teilen und salzen und pfeffern. Spinat waschen, Zwiebel und Knoblauch fein hacken, Feta zerbröseln.",
+      "instruction": "Aufgetauten Blätterteig entrollen und auf Backpapier legen. Lachsfilet kalt abspülen, trocken tupfen, in vier Portionen teilen und salzen und pfeffern. Spinat waschen, Zwiebel und Knoblauch fein hacken, Feta zerbröseln.",
       "durationMinutes": 10,
       "equipmentIds": [
         "messer",

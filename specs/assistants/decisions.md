@@ -129,3 +129,11 @@ Status: Accepted
 Decision: Preparation tasks and cooking steps may carry `productionRate: { itemCount, minutesPerItem, setupMinutes? }`. The scheduler pipelines consecutive rated tasks with matching item counts so the consumer starts when the first item is ready and overlaps the producer; handoffs expose the consumer start as the first-item deadline. Unmatched rates or item counts fall back to a hard dependency. Lane derivation stays unchanged.
 
 Consequences: Batch-like work such as Panierstraße and frying pipelines model real item flow and reduce makespan without changing role assignments. Recipe duration and rate must agree, enforced by validation and editor normalization.
+
+## D-017: Cross-phase ordering for sequential cooking steps
+
+Status: Accepted
+
+Decision: The assistant dependency graph chains every non-concurrent cooking step to the previous non-concurrent step across sequential phases, not only within the same phase. Concurrent steps and steps with explicit `dependsOnStepIds` remain outside this chain.
+
+Consequences: A delayed preparation step can no longer overlap later baking or serving steps; later phases wait for the actual end of the previous step rather than relying on nominal phase offsets. Recipe content avoids duplicating generic preparation tasks that repeat the first cooking step, keeping the task list and timeline free of repeated work.

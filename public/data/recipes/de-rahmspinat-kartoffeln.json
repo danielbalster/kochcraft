@@ -254,30 +254,6 @@
         "herd",
         "messbecher"
       ]
-    },
-    {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Spinat waschen, Kartoffeln schälen, Zwiebel und Knoblauch fein hacken.",
-      "durationMinutes": 15,
-      "ingredientIds": [
-        "spinat",
-        "kartoffeln",
-        "zwiebel",
-        "knoblauch",
-        "butter",
-        "mehl",
-        "sahne",
-        "bruehe",
-        "muskat",
-        "salz",
-        "pfeffer"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler"
-      ]
     }
   ],
   "steps": [

@@ -256,30 +256,6 @@
         "stabmixer",
         "messbecher"
       ]
-    },
-    {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Lauch waschen und in Ringe schneiden, Kartoffeln schälen und würfeln, Schnittlauch in Röllchen schneiden.",
-      "durationMinutes": 10,
-      "ingredientIds": [
-        "lauch",
-        "kartoffeln",
-        "butter",
-        "mehl",
-        "bruehe",
-        "sahne",
-        "kaese",
-        "muskat",
-        "schnittlauch",
-        "salz",
-        "pfeffer"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler"
-      ]
     }
   ],
   "steps": [

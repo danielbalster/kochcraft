@@ -36,3 +36,5 @@
 - [x] Implement pipeline overlap in assistant and menu schedulers with first-item handoff deadlines and hard-dependency fallback.
 - [x] Seed production rates broadly for countable batch items and add targeted scheduler, validation and content tests.
 - [x] Copy explicit `dependsOnStepIds` onto assistant tasks and keep concurrent or explicitly dependent steps free from sequential phase offsets, with a regression test for parallel steps across sequential phases.
+- [x] Chain non-concurrent steps across sequential phases in the assistant scheduler so delayed preparation cannot overlap later baking or serving steps; add a regression test.
+- [x] Remove duplicated generic preparation tasks from the new salmon and German companion recipes so task timelines do not repeat ingredient preparation.

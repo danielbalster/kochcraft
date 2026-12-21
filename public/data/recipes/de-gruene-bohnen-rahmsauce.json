@@ -260,31 +260,6 @@
         "herd",
         "messbecher"
       ]
-    },
-    {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Bohnen waschen und putzen, Kartoffeln schälen, Zwiebel hacken.",
-      "durationMinutes": 15,
-      "ingredientIds": [
-        "bohnen",
-        "kartoffeln",
-        "zwiebel",
-        "butter",
-        "mehl",
-        "milch",
-        "bruehe",
-        "bohnenkraut",
-        "muskat",
-        "petersilie",
-        "salz",
-        "pfeffer"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler"
-      ]
     }
   ],
   "steps": [

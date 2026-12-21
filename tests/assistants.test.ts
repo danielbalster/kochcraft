@@ -700,6 +700,65 @@ test('concurrent steps in sequential phases stay parallel unless explicitly depe
   assert.ok(anrichten.startOffsetMinutes >= pulpo.startOffsetMinutes + taskSpanMinutes(pulpo));
 });
 
+test('non-concurrent steps across sequential phases never overlap even when an earlier step is delayed', () => {
+  const recipe = sampleRecipe();
+  recipe.totalMinutes = 40;
+  recipe.equipment = [
+    { id: 'messer', mandatory: true },
+    { id: 'backofen', mandatory: true },
+  ];
+  recipe.phases = [
+    { id: 'vorbereiten', name: 'Vorbereiten', startMinute: 0, durationMinutes: 10 },
+    { id: 'backen', name: 'Backen', startMinute: 10, durationMinutes: 25 },
+    { id: 'fertig', name: 'Fertigstellen', startMinute: 35, durationMinutes: 5 },
+  ];
+  recipe.preparation = [
+    {
+      id: 'arbeitsplatz',
+      title: 'Arbeitsplatz einrichten',
+      description: 'Messer und Blech bereitstellen.',
+      durationMinutes: 5,
+      equipmentIds: ['messer'],
+    },
+  ];
+  recipe.steps = [
+    {
+      id: 'vorbereiten',
+      phaseId: 'vorbereiten',
+      title: 'Teig vorbereiten',
+      instruction: 'Teig ausrollen und füllen.',
+      durationMinutes: 10,
+      equipmentIds: ['messer'],
+    },
+    {
+      id: 'backen',
+      phaseId: 'backen',
+      title: 'Im Ofen backen',
+      instruction: 'Im Ofen goldbraun backen.',
+      durationMinutes: 25,
+      equipmentIds: ['backofen'],
+    },
+    {
+      id: 'servieren',
+      phaseId: 'fertig',
+      title: 'Servieren',
+      instruction: 'Warm servieren.',
+      durationMinutes: 5,
+    },
+  ];
+  const scenario: AssistantScenario = {
+    ...sampleScenario(1),
+    equipmentIds: ['messer', 'backofen'],
+  };
+  const plan = buildAssistantPlan({ recipe, scenario });
+  const byId = (id: string) => plan.tasks.find((task) => task.id === id)!;
+  const prepare = byId('step:vorbereiten');
+  const bake = byId('step:backen');
+  const serve = byId('step:servieren');
+  assert.ok(bake.startOffsetMinutes >= prepare.startOffsetMinutes + taskSpanMinutes(prepare));
+  assert.ok(serve.startOffsetMinutes >= bake.startOffsetMinutes + taskSpanMinutes(bake));
+});
+
 test('preparation and step dependencies constrain scheduling across lanes', () => {
   const recipe = sampleRecipe();
   recipe.preparation = [

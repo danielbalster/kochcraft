@@ -220,28 +220,6 @@
         "herd",
         "messbecher"
       ]
-    },
-    {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Blumenkohl in Röschen teilen, Kartoffeln schälen, Petersilie hacken.",
-      "durationMinutes": 15,
-      "ingredientIds": [
-        "blumenkohl",
-        "kartoffeln",
-        "butter",
-        "mehl",
-        "milch",
-        "muskat",
-        "petersilie",
-        "salz",
-        "pfeffer"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler"
-      ]
     }
   ],
   "steps": [

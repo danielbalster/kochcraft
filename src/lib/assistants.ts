@@ -1095,13 +1095,11 @@ function buildTaskDependencies(tasks: AssistantTask[]): TaskDependencyGraph {
     const stepTask = stepBySource.get(task.beforeStepId);
     if (stepTask && stepTask.id !== task.id) deps.get(stepTask.id)!.add(task.id);
   }
-  const lastStepByPhase = new Map<string, AssistantTask>();
+  let previousStep: AssistantTask | undefined;
   for (const task of tasks) {
-    if (task.kind !== 'step') continue;
-    const key = task.phaseId ?? '__none__';
-    const previous = lastStepByPhase.get(key);
-    if (previous && !task.concurrent) deps.get(task.id)!.add(previous.id);
-    lastStepByPhase.set(key, task);
+    if (task.kind !== 'step' || task.concurrent) continue;
+    if (previousStep) deps.get(task.id)!.add(previousStep.id);
+    previousStep = task;
   }
   const rated = tasks.filter((task) => task.productionRate && task.productionRate.itemCount > 0);
   for (let index = 1; index < rated.length; index += 1) {
