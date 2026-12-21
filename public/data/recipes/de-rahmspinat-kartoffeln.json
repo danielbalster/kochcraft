@@ -1,0 +1,404 @@
+{
+  "id": "de-rahmspinat-kartoffeln",
+  "title": "Rahmspinat mit Kartoffeln",
+  "description": "Cremiger Rahmspinat mit Zwiebel, Knoblauch und Muskat, dazu Salzkartoffeln. Der deutsche Klassiker in seiner schlichtesten und besten Form.",
+  "images": [
+    "media/recipes/de-rahmspinat-kartoffeln.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "spring",
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Klassiker"
+  ],
+  "relatedRecipeIds": [
+    "de-blumenkohl-bechamel",
+    "de-kohlrabi-rahmsauce",
+    "de-gruene-bohnen-rahmsauce",
+    "de-kaese-lauch-suppe"
+  ],
+  "totalMinutes": 44,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "spinat",
+      "name": "Blattspinat",
+      "mandatory": true,
+      "catalogId": "spinat",
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "450 g TK-Blattspinat, aufgetaut"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "catalogId": "kartoffel-festkochend",
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "catalogId": "zwiebel-gelb",
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "catalogId": "knoblauch",
+      "amount": 1,
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "catalogId": "butter",
+      "amount": 25,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "catalogId": "weizenmehl",
+      "amount": 15,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "catalogId": "sahne",
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "catalogId": "gemuesebruehe",
+      "amount": 100,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "catalogId": "muskatnuss",
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "catalogId": "salz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "catalogId": "pfeffer-schwarz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 15,
+      "durationMinutes": 26
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 41,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schäler, Topf, Pfanne, Herd und Messbecher griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "pfanne",
+        "herd",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Spinat waschen, Kartoffeln schälen, Zwiebel und Knoblauch fein hacken.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "spinat",
+        "kartoffeln",
+        "zwiebel",
+        "knoblauch",
+        "butter",
+        "mehl",
+        "sahne",
+        "bruehe",
+        "muskat",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Spinat gründlich waschen und abtropfen lassen. Kartoffeln schälen und halbieren. Zwiebel und Knoblauch fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "spinat"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt die Kartoffeln aufsetzen."
+    },
+    {
+      "id": "kartoffeln-garen",
+      "phaseId": "kochen",
+      "title": "Kartoffeln garen",
+      "instruction": "Kartoffeln in Salzwasser 20 Minuten weich kochen und anschließend abgießen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Die Kartoffeln sind gar. Jetzt den Rahmspinat zubereiten."
+    },
+    {
+      "id": "rahmspinat",
+      "phaseId": "kochen",
+      "title": "Rahmspinat zubereiten",
+      "instruction": "Butter in der Pfanne bei mittlerer Hitze schmelzen. Zwiebel und Knoblauch glasig dünsten, Spinat zugeben und zusammenfallen lassen. Mehl einrühren, Sahne und Gemüsebrühe angießen und 3 Minuten sämig kochen. Mit Muskatnuss, Salz und Pfeffer abschmecken.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "messbecher",
+        "muskatreibe"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "knoblauch"
+        },
+        {
+          "id": "spinat"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Der Rahmspinat ist fertig. Jetzt anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Rahmspinat ist cremig und nicht wässrig."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Rahmspinat auf Teller geben, Kartoffeln daneben anrichten und heiß servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "spinat"
+        },
+        {
+          "id": "kartoffeln"
+        }
+      ],
+      "alertText": "Fertig! Rahmspinat mit Kartoffeln heiß servieren."
+    }
+  ]
+}

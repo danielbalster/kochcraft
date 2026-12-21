@@ -130,3 +130,12 @@
 - Camping under `Blitzschnell`: `blitzschnell-camping-nudeln-mit-tomatensauce`, `blitzschnell-camping-bohnen-chili`, `blitzschnell-camping-fladenbrot`, `blitzschnell-camping-fisch-im-folienpaket`.
 - `public/data/equipment.json` adds `campingkocher` and `campinggeschirr` with hygiene notes; `public/data/editor/version.json` advances the seed version so editor databases merge the entries.
 - Meat and fish ingredients carry replacement alternatives; all new WebP previews are generated incrementally with `npm run recipe-previews -- --only <ids>` into `public/media/recipes/`.
+
+## Lachs Dishes, Brokkoli-Rahmsuppe and German Vegetarian Companions
+
+- Fish additions: `de-lachs-im-blaetterteig`, `de-lachsschnitzel`, `de-lachshappen-im-bierteig`.
+- Vegetarian additions: `de-brokkoli-rahmsuppe`, `de-kohlrabi-rahmsauce`, `de-blumenkohl-bechamel`, `de-gruene-bohnen-rahmsauce`, `de-kaese-lauch-suppe`, `de-rahmspinat-kartoffeln`, `de-milchreis`.
+- `public/data/editor/ingredients.json` adds `lachs`, `blaetterteig` and `bier` with full German knowledge fields, dietary flags, allergen tags, relations and unique image prompts; `public/data/editor/version.json` advances `seedVersion` and `recipesVersion`, and `src/lib/editorDatabase.ts` keeps matching fallback versions.
+- Fish and meat ingredients carry replacement alternatives; the recipes reference existing catalog ingredients such as `spinat`, `feta-schaf`, `brokkoli`, `kohlrabi`, `blumenkohl`, `bohnen-gruen`, `lauch`, `kaese`, `milch`, `sahne`, `reis-rundkorn`, `zucker` and `zimt` via `catalogId`.
+- `de-lachsschnitzel` uses the shared `Arbeitsplatz einrichten` and `Panierstraße` preparation structure with production rates for four cutlets; `de-lachshappen-im-bierteig` uses the fryer with a frying production rate for twenty bites.
+- Cookbook-style ingredient images are generated with `npm run catalog-images -- --kind ingredient --only lachs,blaetterteig,bier` and recipe previews with `npm run recipe-previews -- --only <ids>`; `scripts/recipe-preview-overrides.json` holds dedicated prompts for all new dishes.

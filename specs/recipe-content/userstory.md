@@ -137,3 +137,13 @@ Acceptance criteria:
 - Sylter Krabbensalat and Norderneyer Fischsuppe represent North Sea island cuisine.
 - Camping recipes for noodles, beans chilli, flatbread and fish foil packets use the dedicated camping equipment.
 - Every new recipe has a generated realistic editorial preview image.
+
+## US-15: Cook salmon dishes, Brokkoli-Rahmsuppe and German vegetarian classics
+
+As a home cook, I want salmon dishes, a creamy broccoli soup and German vegetarian classics so that I can prepare both festive fish courses and everyday meat-free meals.
+
+Acceptance criteria:
+- Lachs im Blätterteig mit Spinat und Fetakäse, Lachsschnitzel, Lachshappen im Bierteig and Brokkoli Rahmsuppe are available in the German classics.
+- Kohlrabi in Rahmsauce, Blumenkohl mit Béchamel, Grüne Bohnen in Rahmsauce mit Kartoffeln, Käse-Lauch-Suppe, Rahmspinat mit Kartoffeln and Milchreis mit Zimt und Zucker keep the German category at roughly three quarters vegetarian recipes.
+- Lachsfilet, Blätterteig and Bier are available in the ingredient database with reference images and relations.
+- Every new recipe has a generated realistic editorial preview image.

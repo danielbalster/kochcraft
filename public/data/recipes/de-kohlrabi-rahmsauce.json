@@ -1,0 +1,371 @@
+{
+  "id": "de-kohlrabi-rahmsauce",
+  "title": "Kohlrabi in Rahmsauce",
+  "description": "Zarter Kohlrabi in einer feinen Rahmsauce mit Muskat, dazu Salzkartoffeln. Ein unkomplizierter deutscher Klassiker, der schnell auf dem Tisch steht.",
+  "images": [
+    "media/recipes/de-kohlrabi-rahmsauce.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Klassiker"
+  ],
+  "relatedRecipeIds": [
+    "de-blumenkohl-bechamel",
+    "de-gruene-bohnen-rahmsauce",
+    "de-rahmspinat-kartoffeln",
+    "de-brokkoli-rahmsuppe"
+  ],
+  "totalMinutes": 46,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "kohlrabi",
+      "name": "Kohlrabi",
+      "mandatory": true,
+      "catalogId": "kohlrabi",
+      "amount": 2,
+      "unit": "Stk.",
+      "note": "ca. 800 g",
+      "alternatives": [
+        "Blumenkohl"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "catalogId": "kartoffel-festkochend",
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "catalogId": "butter",
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "catalogId": "weizenmehl",
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "catalogId": "milch",
+      "amount": 250,
+      "unit": "ml",
+      "alternatives": [
+        "Haferdrink (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "catalogId": "gemuesebruehe",
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "catalogId": "muskatnuss",
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "catalogId": "petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "catalogId": "salz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "catalogId": "pfeffer-schwarz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 15,
+      "durationMinutes": 27
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 42,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schäler, Topf, Herd und Messbecher griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Kohlrabi und Kartoffeln schälen, Kohlrabi in Scheiben schneiden, Petersilie hacken.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "kohlrabi",
+        "kartoffeln",
+        "butter",
+        "mehl",
+        "milch",
+        "bruehe",
+        "muskat",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Kohlrabi schälen, vierteln und in etwa 1 cm dicke Scheiben schneiden. Kartoffeln schälen und halbieren. Petersilie fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "kohlrabi"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Gemüse garen."
+    },
+    {
+      "id": "garen",
+      "phaseId": "kochen",
+      "title": "Kartoffeln und Kohlrabi garen",
+      "instruction": "Kartoffeln in Salzwasser 20 Minuten weich kochen. Kohlrabi in den letzten 8 Minuten in einem Sieb über den Kartoffeln dämpfen, bis er bissfest ist. Beides abgießen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "kohlrabi"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Gemüse ist gar. Jetzt die Rahmsauce zubereiten."
+    },
+    {
+      "id": "rahmsauce",
+      "phaseId": "kochen",
+      "title": "Rahmsauce zubereiten",
+      "instruction": "Butter im Topf bei mittlerer Hitze schmelzen. Mehl einrühren und 1 Minute anschwitzen. Milch und Gemüsebrühe unter Rühren angießen, aufkochen und 3 Minuten sämig kochen. Mit Muskatnuss, Salz und Pfeffer abschmecken.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher",
+        "muskatreibe"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Sauce ist sämig. Jetzt den Kohlrabi zugeben."
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Kohlrabi in der Sauce erwärmen und servieren",
+      "instruction": "Kohlrabischeiben in die Rahmsauce geben, 2 Minuten darin erwärmen und mit Petersilie bestreuen. Mit den Kartoffeln servieren.",
+      "durationMinutes": 4,
+      "ingredients": [
+        {
+          "id": "kohlrabi"
+        },
+        {
+          "id": "petersilie"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Fertig! Kohlrabi in Rahmsauce heiß servieren."
+    }
+  ]
+}

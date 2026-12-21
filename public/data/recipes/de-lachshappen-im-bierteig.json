@@ -1,0 +1,390 @@
+{
+  "id": "de-lachshappen-im-bierteig",
+  "title": "Lachshappen im Bierteig",
+  "description": "Knusprig frittierte Lachswürfel in luftigem Bierteig. Die goldbraunen Häppchen schmecken heiß mit Zitrone und Dill am besten.",
+  "images": [
+    "media/recipes/de-lachshappen-im-bierteig.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fisch",
+    "Hauptgericht",
+    "Frittiert"
+  ],
+  "relatedRecipeIds": [
+    "uk-fish-and-chips",
+    "de-lachsschnitzel",
+    "de-lachs-im-blaetterteig",
+    "de-forelle-muellerin"
+  ],
+  "totalMinutes": 33,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lachs",
+      "catalogId": "lachs",
+      "name": "Lachsfilet",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "alternatives": [
+        "Kabeljaufilet",
+        "Tofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "fish"
+      ]
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "bier",
+      "catalogId": "bier",
+      "name": "Bier",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Sprudelwasser (alkoholfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Pflanzenöl zum Frittieren",
+      "mandatory": true,
+      "note": "ca. 1 l",
+      "amount": 1,
+      "unit": "l",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "schneebesen",
+      "mandatory": true
+    },
+    {
+      "id": "fritteuse",
+      "mandatory": true
+    },
+    {
+      "id": "schoepfer",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "frittieren",
+      "name": "Frittieren",
+      "startMinute": 20,
+      "durationMinutes": 10
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 30,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schüssel, Schneebesen, Messbecher, Fritteuse und Schaumlöffel griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "schneebesen",
+        "fritteuse",
+        "schoepfer",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Lachsfilet aus der Kühlung nehmen, Zitrone und Dill waschen und alle Zutaten abwiegen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "lachs",
+        "mehl",
+        "bier",
+        "backpulver",
+        "oel",
+        "zitrone",
+        "dill",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage",
+        "messbecher"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Lachs vorbereiten",
+      "instruction": "Lachsfilet kalt abspülen und gründlich trocken tupfen. In etwa 3 cm große Würfel schneiden und mit Salz und Pfeffer würzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "lachs",
+          "form": "in 3 cm großen Würfeln"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Die Lachswürfel sind vorbereitet. Jetzt den Bierteig anrühren."
+    },
+    {
+      "id": "bierteig-anruehren",
+      "phaseId": "vorbereiten",
+      "title": "Bierteig anrühren",
+      "instruction": "Mehl und Backpulver in einer Schüssel mischen und eine Prise Salz zugeben. Bier abmessen und mit dem Schneebesen langsam unterrühren, bis ein glatter, dickflüssiger Teig entsteht. Den Teig 10 Minuten quellen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel",
+        "schneebesen",
+        "messbecher"
+      ],
+      "ingredients": [
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        },
+        {
+          "id": "backpulver",
+          "form": "Backpulver"
+        },
+        {
+          "id": "bier",
+          "form": "Bier"
+        },
+        {
+          "id": "salz",
+          "form": "eine Prise"
+        }
+      ],
+      "alertText": "Der Teig ist fertig. Jetzt das Öl erhitzen.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Teig ist glatt und dickflüssig und läuft langsam vom Löffel."
+        }
+      ]
+    },
+    {
+      "id": "frittieren",
+      "phaseId": "frittieren",
+      "title": "Lachshappen goldbraun frittieren",
+      "instruction": "Öl in der Fritteuse auf 180 °C erhitzen. Die Lachswürfel portionsweise durch den Bierteig ziehen und 3–4 Minuten goldbraun und knusprig frittieren. Mit dem Schaumlöffel herausheben und auf Küchenpapier abtropfen lassen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "fritteuse",
+        "schoepfer"
+      ],
+      "equipmentState": "180 °C",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "Frittieröl"
+        },
+        {
+          "id": "lachs",
+          "form": "im Bierteig"
+        },
+        {
+          "id": "mehl",
+          "form": "im Teig"
+        },
+        {
+          "id": "bier",
+          "form": "im Teig"
+        },
+        {
+          "id": "backpulver",
+          "form": "im Teig"
+        }
+      ],
+      "alertText": "Die Lachshappen sind goldbraun. Jetzt salzen und servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Der Bierteig ist rundum goldbraun und knusprig."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ],
+      "productionRate": {
+        "itemCount": 20,
+        "minutesPerItem": 0.5
+      }
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Salzen und mit Zitrone servieren",
+      "instruction": "Lachshappen leicht salzen und heiß mit Zitronenspalten und frischem Dill servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "zitrone",
+          "form": "in Spalten"
+        },
+        {
+          "id": "dill",
+          "form": "gehackt"
+        }
+      ],
+      "alertText": "Fertig! Lachshappen sofort heiß servieren."
+    }
+  ]
+}

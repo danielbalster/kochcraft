@@ -168,3 +168,10 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 - The ingredient database adds Spanish ingredients such as Oliven, Baguette, Sherry-Essig, Sherry, Jamón Serrano, Jamón Ibérico, Durchwachsener Speck, Chorizo, Hähnchenbrustfilet, Hähnchenflügel, Gambas, Pulpo, Calamares, Boquerones, Manchego, Membrillo, Pimientos de Padrón, Pimientos del Piquillo, Artischockenherzen, Mandeln and Mayonnaise with German descriptions, dietary flags, allergens, image prompts and reference images.
 - The equipment catalog adds `Cazuela` and `Tortillapfanne` with descriptions, hygiene notes, relations and reference images.
 - Every new recipe includes German instructions, timing, equipment, dietary flags, step tests where applicable and an incrementally generated preview image.
+
+### Lachs dishes, Brokkoli-Rahmsuppe and vegetarian companions
+
+- The German classics add Lachs im Blätterteig mit Spinat und Fetakäse, Lachsschnitzel and Lachshappen im Bierteig as fish recipes with replacement alternatives, step tests where applicable and generated preview images.
+- Brokkoli Rahmsuppe joins the German classics as a creamy vegetarian soup, accompanied by Kohlrabi in Rahmsauce, Blumenkohl mit Béchamel, Grüne Bohnen in Rahmsauce mit Kartoffeln, Käse-Lauch-Suppe, Rahmspinat mit Kartoffeln and Milchreis mit Zimt und Zucker so the German category keeps its vegetarian balance.
+- The ingredient database adds Lachsfilet, Blätterteig and Bier with German knowledge fields, relations, dietary flags, allergen tags and cookbook-style reference images; the editor seed version and recipes version advance.
+- Every new recipe carries German instructions, timing, equipment, dietary flags, step tests where applicable and an incrementally generated realistic editorial preview.

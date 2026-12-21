@@ -1,0 +1,505 @@
+{
+  "id": "de-lachs-im-blaetterteig",
+  "title": "Lachs im Blätterteig mit Spinat und Fetakäse",
+  "description": "Saftiges Lachsfilet mit gedünstetem Blattspinat und Feta in knusprigem Blätterteig. Die Päckchen kommen goldbraun aus dem Ofen und schmecken mit Zitrone und Dill am besten.",
+  "images": [
+    "media/recipes/de-lachs-im-blaetterteig.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fisch",
+    "Hauptgericht",
+    "Ofen",
+    "Blätterteig"
+  ],
+  "relatedRecipeIds": [
+    "de-forelle-muellerin",
+    "gr-spanakopita",
+    "de-lachsschnitzel",
+    "de-lachshappen-im-bierteig"
+  ],
+  "totalMinutes": 56,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lachs",
+      "catalogId": "lachs",
+      "name": "Lachsfilet",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Tofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)",
+        "Kabeljaufilet"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "fish"
+      ]
+    },
+    {
+      "id": "blaetterteig",
+      "catalogId": "blaetterteig",
+      "name": "Blätterteig",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Rollen (je 275 g)",
+      "alternatives": [
+        "Vegane Blätterteigplatten"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten",
+        "milk"
+      ]
+    },
+    {
+      "id": "spinat",
+      "catalogId": "spinat",
+      "name": "Blattspinat",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "alternatives": [
+        "300 g TK-Blattspinat, aufgetaut"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "feta",
+      "catalogId": "feta-schaf",
+      "name": "Feta",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Veganer Feta"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "ei",
+      "catalogId": "eier",
+      "name": "Ei",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Pflanzendrink (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "dill",
+      "catalogId": "dill",
+      "name": "Dill",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 26
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 26,
+      "durationMinutes": 25
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 51,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Pfanne, Herd, Backblech, Backofen und Schüssel griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "backofen",
+        "backblech",
+        "schuessel"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Blätterteig vollständig auftauen lassen. Spinat waschen und trocken schleudern, Zwiebel und Knoblauch fein hacken, Feta zerbröseln und Lachsfilet trocken tupfen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "lachs",
+        "blaetterteig",
+        "spinat",
+        "feta",
+        "zwiebel",
+        "knoblauch",
+        "ei",
+        "zitrone",
+        "dill",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zutaten-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "instruction": "Blätterteig entrollen und auf Backpapier legen. Lachsfilet kalt abspülen, trocken tupfen, in vier Portionen teilen und salzen und pfeffern. Spinat waschen, Zwiebel und Knoblauch fein hacken, Feta zerbröseln.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "blaetterteig",
+          "form": "aufgetaut"
+        },
+        {
+          "id": "lachs",
+          "form": "in vier Portionen"
+        },
+        {
+          "id": "spinat",
+          "form": "gewaschen"
+        },
+        {
+          "id": "feta",
+          "form": "zerbröselt"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Spinat andünsten."
+    },
+    {
+      "id": "spinat-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Spinat mit Zwiebel andünsten",
+      "instruction": "Butter in der Pfanne bei mittlerer Hitze schmelzen. Zwiebel und Knoblauch glasig dünsten, Spinat zugeben und zusammenfallen lassen. Mit Salz, Pfeffer und frisch geriebener Muskatnuss würzen und kurz abkühlen lassen.",
+      "durationMinutes": 6,
+      "equipmentIds": [
+        "pfanne",
+        "herd",
+        "muskatreibe"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "spinat",
+          "form": "Blattspinat"
+        },
+        {
+          "id": "muskat",
+          "form": "frisch gerieben"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Der Spinat ist fertig. Jetzt den Lachs einwickeln."
+    },
+    {
+      "id": "lachs-einwickeln",
+      "phaseId": "vorbereiten",
+      "title": "Lachs füllen und in Blätterteig einwickeln",
+      "instruction": "Ei in einer Schüssel verquirlen. Blätterteig in vier Rechtecke schneiden. Je ein Lachsstück auf die Mitte legen, mit Spinat und zerbröseltem Feta bedecken, die Ränder mit Ei bestreichen, den Teig über dem Lachs zusammenschlagen und gut andrücken. Die Päckchen mit restlichem Ei bestreichen und die Oberfläche leicht einritzen.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "backblech",
+        "schuessel"
+      ],
+      "ingredients": [
+        {
+          "id": "blaetterteig",
+          "form": "in vier Rechtecken"
+        },
+        {
+          "id": "lachs",
+          "form": "roh"
+        },
+        {
+          "id": "spinat",
+          "form": "gedünstet"
+        },
+        {
+          "id": "feta",
+          "form": "zerbröselt"
+        },
+        {
+          "id": "ei",
+          "form": "verquirlt"
+        }
+      ],
+      "alertText": "Die Päckchen sind vorbereitet. Jetzt in den heißen Ofen geben."
+    },
+    {
+      "id": "backen",
+      "phaseId": "backen",
+      "title": "Im Ofen goldbraun backen",
+      "instruction": "Die Lachs-Blätterteig-Päckchen im vorgeheizten Backofen bei 200 °C Ober-/Unterhitze 25 Minuten goldbraun und knusprig backen.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "200 °C Ober-/Unterhitze",
+      "variants": {
+        "airfryer": {
+          "instruction": "Die Lachs-Blätterteig-Päckchen in den Korb der Heißluftfritteuse legen und bei 180 °C 18 Minuten goldbraun backen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 18,
+          "equipmentState": "Heißluftfritteuse: 180 °C",
+          "equipmentIds": [
+            "airfryer"
+          ]
+        }
+      },
+      "alertText": "Die Päckchen sind goldbraun. Kurz ruhen lassen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Der Blätterteig ist rundum goldbraun und knusprig."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren des Lachses hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ]
+    },
+    {
+      "id": "ruhen-und-servieren",
+      "phaseId": "fertig",
+      "title": "Ruhen lassen und servieren",
+      "instruction": "Päckchen 5 Minuten auf dem Blech ruhen lassen, nach Wunsch halbieren und mit Zitronenspalten und frischem Dill servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "in Spalten"
+        },
+        {
+          "id": "dill",
+          "form": "gehackt"
+        }
+      ],
+      "alertText": "Fertig! Lachs im Blätterteig heiß servieren."
+    }
+  ]
+}

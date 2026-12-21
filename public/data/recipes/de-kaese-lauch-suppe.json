@@ -1,0 +1,409 @@
+{
+  "id": "de-kaese-lauch-suppe",
+  "title": "Käse-Lauch-Suppe",
+  "description": "Cremige Käse-Lauch-Suppe mit Kartoffeln, Sahne und geschmolzenem Käse. Wärmend, sättigend und in einer halben Stunde fertig.",
+  "images": [
+    "media/recipes/de-kaese-lauch-suppe.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Suppe",
+    "Klassiker"
+  ],
+  "relatedRecipeIds": [
+    "de-brokkoli-rahmsuppe",
+    "de-kartoffelsuppe",
+    "de-kohlrabi-rahmsauce",
+    "de-rahmspinat-kartoffeln"
+  ],
+  "totalMinutes": 38,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lauch",
+      "name": "Lauch",
+      "mandatory": true,
+      "catalogId": "lauch",
+      "amount": 3,
+      "unit": "Stangen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "catalogId": "kartoffel-festkochend",
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "catalogId": "butter",
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "catalogId": "weizenmehl",
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "catalogId": "gemuesebruehe",
+      "amount": 800,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "catalogId": "sahne",
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "kaese",
+      "name": "Geriebener Käse",
+      "mandatory": true,
+      "catalogId": "kaese",
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Vegane Käsealternative"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "catalogId": "muskatnuss",
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "schnittlauch",
+      "name": "Schnittlauch",
+      "mandatory": false,
+      "catalogId": "schnittlauch",
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "catalogId": "salz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "catalogId": "pfeffer-schwarz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 10,
+      "durationMinutes": 20
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 30,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schäler, Topf, Herd, Stabmixer und Messbecher griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "stabmixer",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Lauch waschen und in Ringe schneiden, Kartoffeln schälen und würfeln, Schnittlauch in Röllchen schneiden.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "lauch",
+        "kartoffeln",
+        "butter",
+        "mehl",
+        "bruehe",
+        "sahne",
+        "kaese",
+        "muskat",
+        "schnittlauch",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Lauch und Kartoffeln vorbereiten",
+      "instruction": "Lauch gründlich waschen, putzen und in feine Ringe schneiden. Kartoffeln schälen und in kleine Würfel schneiden. Schnittlauch in Röllchen schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "lauch"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "schnittlauch"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt den Lauch andünsten."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Lauch andünsten",
+      "instruction": "Butter im Topf bei mittlerer Hitze schmelzen. Lauch und Kartoffelwürfel zugeben und 4 Minuten unter Rühren andünsten. Mehl darüberstäuben und 1 Minute mitrösten.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "lauch"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "mehl"
+        }
+      ],
+      "alertText": "Alles ist angeschwitzt. Jetzt die Brühe angießen."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Mit Brühe kochen",
+      "instruction": "Gemüsebrühe angießen, aufkochen und die Suppe 15 Minuten köcheln lassen, bis die Kartoffeln weich sind.",
+      "durationMinutes": 16,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "bruehe"
+        }
+      ],
+      "alertText": "Die Kartoffeln sind weich. Jetzt die Suppe pürieren."
+    },
+    {
+      "id": "verfeinern",
+      "phaseId": "fertig",
+      "title": "Pürieren und Käse einrühren",
+      "instruction": "Suppe mit dem Stabmixer fein pürieren. Sahne und geriebenen Käse einrühren und bei kleiner Hitze schmelzen lassen, bis die Suppe sämig ist. Mit Muskatnuss, Salz und Pfeffer abschmecken.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "stabmixer",
+        "muskatreibe"
+      ],
+      "ingredients": [
+        {
+          "id": "sahne"
+        },
+        {
+          "id": "kaese"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Suppe ist cremig. Jetzt anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Suppe ist sämig und der Käse vollständig geschmolzen."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Suppe in Schalen füllen, mit Schnittlauchröllchen bestreuen und heiß servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "schnittlauch"
+        }
+      ],
+      "alertText": "Fertig! Käse-Lauch-Suppe heiß servieren."
+    }
+  ]
+}

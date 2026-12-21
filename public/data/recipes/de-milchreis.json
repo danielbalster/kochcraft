@@ -1,0 +1,260 @@
+{
+  "id": "de-milchreis",
+  "title": "Milchreis mit Zimt und Zucker",
+  "description": "Cremiger Milchreis, langsam im Topf gequollen und mit Zimt und Zucker bestreut. Der deutsche Dessert-Klassiker schlechthin.",
+  "images": [
+    "media/recipes/de-milchreis.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Dessert",
+    "Klassiker"
+  ],
+  "relatedRecipeIds": [
+    "de-kaiserschmarrn",
+    "de-bayrische-dampfnudeln",
+    "de-sanddorn-quark",
+    "de-apfelstrudel"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "catalogId": "milch",
+      "amount": 1,
+      "unit": "l",
+      "alternatives": [
+        "Haferdrink (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "reis",
+      "name": "Rundkornreis (Milchreis)",
+      "mandatory": true,
+      "catalogId": "reis-rundkorn",
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": false,
+      "catalogId": "butter",
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Margarine (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "catalogId": "zucker",
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "catalogId": "zimt",
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "catalogId": "salz",
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Aufsetzen",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "kochen",
+      "name": "Quellen lassen",
+      "startMinute": 5,
+      "durationMinutes": 35
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 40,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Großen Topf, Herd und Messbecher griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "zutaten-bereitstellen",
+      "title": "Zutaten bereitstellen",
+      "description": "Milch abmessen, Reis abwiegen und Zimt sowie Zucker bereitstellen.",
+      "durationMinutes": 5,
+      "ingredientIds": [
+        "milch",
+        "reis",
+        "butter",
+        "zucker",
+        "zimt",
+        "salz"
+      ],
+      "equipmentIds": [
+        "messbecher",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "aufsetzen",
+      "phaseId": "vorbereiten",
+      "title": "Milchreis aufsetzen",
+      "instruction": "Milch mit Salz und der Hälfte des Zuckers in einem großen Topf aufkochen. Den Rundkornreis einrühren und erneut kurz aufkochen lassen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "milch"
+        },
+        {
+          "id": "reis"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "zucker"
+        }
+      ],
+      "alertText": "Der Reis ist eingerührt. Jetzt bei kleiner Hitze quellen lassen."
+    },
+    {
+      "id": "quellen",
+      "phaseId": "kochen",
+      "title": "Bei kleiner Hitze quellen lassen",
+      "instruction": "Hitze auf kleine Stufe reduzieren und den Milchreis zugedeckt 35 Minuten quellen lassen. Alle 5 Minuten umrühren, damit nichts ansetzt, bis der Reis weich und cremig ist.",
+      "durationMinutes": 35,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Kleine Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "milch"
+        },
+        {
+          "id": "reis"
+        }
+      ],
+      "alertText": "Der Milchreis ist weich und cremig. Jetzt verfeinern und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Der Reis ist weich und der Milchreis cremig, nicht zu dünn und nicht zu fest."
+        }
+      ]
+    },
+    {
+      "id": "verfeinern",
+      "phaseId": "fertig",
+      "title": "Verfeinern und anrichten",
+      "instruction": "Butter unter den Milchreis rühren. In Schalen füllen, mit dem restlichen Zucker und Zimt bestreuen und warm servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zucker"
+        },
+        {
+          "id": "zimt"
+        }
+      ],
+      "alertText": "Fertig! Milchreis warm servieren."
+    }
+  ]
+}

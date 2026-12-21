@@ -7510,5 +7510,104 @@
     "kosher": false,
     "imagePrompt": "Thin slices of deep ruby-red jamón ibérico with glossy white marbled fat arranged in a loose fan on a small white plate. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ham fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
     "image": "media/ingredients/jamon-iberico.webp"
+  },
+  {
+    "id": "lachs",
+    "name": "Lachsfilet",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Kalt abspülen, trocken tupfen und auf Gräten prüfen; für Schnitzel in gleich große Stücke teilen, für Häppchen würfeln.",
+    "storage": "Gekühlt oder gefroren lagern.",
+    "stock": "Frischware für Braten, Backen und Frittieren.",
+    "freshness": "Frisch innerhalb von 1–2 Tagen verarbeiten.",
+    "cooling": "Bei 0–4 °C kühl lagern; einfrierbar bei −18 °C.",
+    "nutrition": "Eiweißreich mit Omega-3-Fettsäuren und Vitamin D.",
+    "allergies": "Fisch.",
+    "background": "Lachs ist ein beliebter Speisefisch; Zuchtlachs aus Norwegen, Schottland und Chile dominiert den Markt.",
+    "tags": [
+      "Tierisch",
+      "Fisch"
+    ],
+    "similarIds": [
+      "fisch",
+      "matjes",
+      "hering",
+      "red-snapper"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A fresh raw salmon fillet with orange-pink flesh, silvery skin and fine white fat lines on a pale wooden board with a lemon wedge and a sprig of dill. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/lachs.webp",
+    "allergenIds": [
+      "fish"
+    ]
+  },
+  {
+    "id": "blaetterteig",
+    "name": "Blätterteig",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "Packung",
+    "preparation": "Aufgetaute Teigplatten kalt verarbeiten, nicht zu oft kneten und die Ränder vor dem Verschließen mit Ei bestreichen.",
+    "storage": "Gekühlt oder gefroren lagern.",
+    "stock": "Vorrat für herzhafte und süße Gebäckstücke.",
+    "freshness": "Im Kühlschrank wenige Tage, gefroren mehrere Monate haltbar.",
+    "cooling": "Im Kühlschrank lagern; gefroren bei −18 °C aufbewahren und im Kühlschrank auftauen.",
+    "nutrition": "Reich an Kohlenhydraten und Fett durch die Butterplättchen.",
+    "allergies": "Glutenhaltiges Getreide und Milch.",
+    "background": "Blätterteig entsteht durch wiederholtes Falten von Teig und Butter, sodass beim Backen viele dünne Schichten aufblähen.",
+    "tags": [
+      "Backen",
+      "Teig"
+    ],
+    "similarIds": [
+      "filoteig",
+      "weizenmehl",
+      "butter"
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A rolled sheet of raw puff pastry partially unrolled on a floured wooden board, showing its smooth pale yellow surface and layered edges. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/blaetterteig.webp",
+    "allergenIds": [
+      "gluten",
+      "milk"
+    ]
+  },
+  {
+    "id": "bier",
+    "name": "Bier",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "ml",
+    "preparation": "Für Bierteige kalt unter das Mehl rühren, damit der Teig luftig bleibt; vor dem Ausbacken nur kurz ruhen lassen.",
+    "storage": "Kühl, dunkel und stehend lagern.",
+    "stock": "Getränk und Würzmittel für Teige, Saucen und Schmorgerichte.",
+    "freshness": "Geöffnet innerhalb weniger Tage aufbrauchen.",
+    "cooling": "Kühl lagern, vor Licht schützen.",
+    "nutrition": "Enthält Alkohol und Kohlenhydrate; im Teig verdampft ein Teil beim Frittieren.",
+    "allergies": "Glutenhaltiges Getreide (Gerste, Weizen).",
+    "background": "Bier wird aus vergorenem Getreide gebraut und ist in der europäischen Küche Grundlage von Bierteigen und Biersaucen.",
+    "tags": [
+      "Getränk",
+      "Teig",
+      "Frittieren"
+    ],
+    "similarIds": [
+      "hefe",
+      "backpulver",
+      "essig"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "A clear glass of golden beer with a light foamy head on a simple wooden table beside a few barley ears. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/bier.webp",
+    "allergenIds": [
+      "gluten"
+    ]
   }
 ]

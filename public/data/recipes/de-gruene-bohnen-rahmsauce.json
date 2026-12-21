@@ -1,0 +1,414 @@
+{
+  "id": "de-gruene-bohnen-rahmsauce",
+  "title": "Grüne Bohnen in Rahmsauce mit Kartoffeln",
+  "description": "Bissfeste grüne Bohnen in cremiger Rahmsauce mit Bohnenkraut und Salzkartoffeln. Ein herzhaftes, unkompliziertes Alltagsgericht.",
+  "images": [
+    "media/recipes/de-gruene-bohnen-rahmsauce.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "summer",
+    "autumn"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Klassiker"
+  ],
+  "relatedRecipeIds": [
+    "de-kohlrabi-rahmsauce",
+    "de-blumenkohl-bechamel",
+    "de-rahmspinat-kartoffeln",
+    "de-wirsingeintopf"
+  ],
+  "totalMinutes": 44,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "bohnen",
+      "name": "Grüne Bohnen",
+      "mandatory": true,
+      "catalogId": "bohnen-gruen",
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "400 g TK-Bohnen"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "catalogId": "kartoffel-festkochend",
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "catalogId": "zwiebel-gelb",
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "catalogId": "butter",
+      "amount": 25,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "catalogId": "weizenmehl",
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "catalogId": "milch",
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Haferdrink (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "catalogId": "gemuesebruehe",
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "bohnenkraut",
+      "name": "Bohnenkraut",
+      "mandatory": true,
+      "catalogId": "bohnenkraut",
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "catalogId": "muskatnuss",
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "catalogId": "petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "catalogId": "salz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "catalogId": "pfeffer-schwarz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 15,
+      "durationMinutes": 27
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 42,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schäler, Topf, Herd und Messbecher griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Bohnen waschen und putzen, Kartoffeln schälen, Zwiebel hacken.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "bohnen",
+        "kartoffeln",
+        "zwiebel",
+        "butter",
+        "mehl",
+        "milch",
+        "bruehe",
+        "bohnenkraut",
+        "muskat",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Bohnen und Kartoffeln vorbereiten",
+      "instruction": "Bohnen waschen, Enden abschneiden und Bohnen in etwa 3 cm lange Stücke schneiden. Kartoffeln schälen und halbieren. Zwiebel fein hacken. Petersilie hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Gemüse garen."
+    },
+    {
+      "id": "garen",
+      "phaseId": "kochen",
+      "title": "Bohnen und Kartoffeln garen",
+      "instruction": "Kartoffeln in Salzwasser 20 Minuten weich kochen. Bohnen in den letzten 12 Minuten in einem separaten Topf bissfest garen und abgießen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Gemüse ist gar. Jetzt die Rahmsauce zubereiten."
+    },
+    {
+      "id": "rahmsauce",
+      "phaseId": "kochen",
+      "title": "Rahmsauce zubereiten",
+      "instruction": "Butter im Topf schmelzen, Zwiebel glasig dünsten. Mehl einrühren und 1 Minute anschwitzen. Milch und Gemüsebrühe unter Rühren angießen, aufkochen und 3 Minuten sämig kochen. Mit Bohnenkraut, Muskatnuss, Salz und Pfeffer abschmecken. Bohnen in die Sauce geben und erwärmen.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher",
+        "muskatreibe"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "zwiebel"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "bruehe"
+        },
+        {
+          "id": "bohnenkraut"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Bohnen sind in der Sauce. Jetzt anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Rahmsauce ist sämig und die Bohnen sind bissfest."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Bohnen in Rahmsauce mit den Kartoffeln auf Tellern anrichten und mit Petersilie bestreuen.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "bohnen"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Grüne Bohnen in Rahmsauce heiß servieren."
+    }
+  ]
+}

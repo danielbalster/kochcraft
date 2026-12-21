@@ -183,3 +183,11 @@ Status: Accepted
 Decision: In all five schnitzel recipes, `Arbeitsplatz einrichten` is the first preparation task and `Panierstraße` is the second. The generic `Zutaten vorbereiten` preparation task is removed. Cooking steps no longer repeat klopfen, mehlen, eiern or panieren; they keep only the primary ingredient preparation where needed, heating the fat, frying the already breaded pieces and serving. Phases, total times, equipment declarations, descriptions and serving ingredients match the cleaned workflow, and the mixing bowl is mandatory.
 
 Consequences: Each schnitzel recipe has one clear preparation path and one clear cooking path with no duplicated breading tasks, consistent timelines and realistic recipe text.
+
+## D-024: Lachs dishes, Brokkoli-Rahmsuppe and vegetarian German companions
+
+Status: Accepted
+
+Decision: Add Lachs im Blätterteig mit Spinat und Fetakäse, Lachsschnitzel, Lachshappen im Bierteig and Brokkoli Rahmsuppe as German classics, and add Kohlrabi in Rahmsauce, Blumenkohl mit Béchamel, Grüne Bohnen in Rahmsauce mit Kartoffeln, Käse-Lauch-Suppe, Rahmspinat mit Kartoffeln and Milchreis mit Zimt und Zucker as vegetarian German companions to preserve the category balance. Add Lachsfilet, Blätterteig and Bier to the ingredient seed database with relations, dietary flags, allergens and generated catalog images, and advance the editor seed version and recipes version.
+
+Consequences: The German section covers the requested salmon and broccoli soup content while keeping roughly three quarters vegetarian recipes; the new ingredients merge into existing editor databases and every new recipe has a realistic editorial preview.

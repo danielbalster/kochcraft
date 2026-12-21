@@ -1,0 +1,356 @@
+{
+  "id": "de-blumenkohl-bechamel",
+  "title": "Blumenkohl mit Béchamel",
+  "description": "Bissfester Blumenkohl mit samtiger Béchamel, Muskat und Salzkartoffeln. Ein milder deutscher Klassiker, der ganz ohne Schnickschnack auskommt.",
+  "images": [
+    "media/recipes/de-blumenkohl-bechamel.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Klassiker"
+  ],
+  "relatedRecipeIds": [
+    "de-kohlrabi-rahmsauce",
+    "de-gruene-bohnen-rahmsauce",
+    "de-rahmspinat-kartoffeln",
+    "de-brokkoli-rahmsuppe"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "blumenkohl",
+      "name": "Blumenkohl",
+      "mandatory": true,
+      "catalogId": "blumenkohl",
+      "amount": 1,
+      "unit": "Kopf",
+      "note": "ca. 900 g",
+      "alternatives": [
+        "Brokkoli"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "name": "Festkochende Kartoffeln",
+      "mandatory": true,
+      "catalogId": "kartoffel-festkochend",
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "catalogId": "butter",
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "mehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "catalogId": "weizenmehl",
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "catalogId": "milch",
+      "amount": 300,
+      "unit": "ml",
+      "alternatives": [
+        "Haferdrink (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "muskat",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "catalogId": "muskatnuss",
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "catalogId": "petersilie",
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "catalogId": "salz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "catalogId": "pfeffer-schwarz",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 15
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 15,
+      "durationMinutes": 28
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 43,
+      "durationMinutes": 2
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schäler, Topf, Herd und Messbecher griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Blumenkohl in Röschen teilen, Kartoffeln schälen, Petersilie hacken.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "blumenkohl",
+        "kartoffeln",
+        "butter",
+        "mehl",
+        "milch",
+        "muskat",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Blumenkohl waschen, in Röschen teilen und den Strunk in Scheiben schneiden. Kartoffeln schälen und halbieren. Petersilie fein hacken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "blumenkohl"
+        },
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Alles ist vorbereitet. Jetzt das Gemüse garen."
+    },
+    {
+      "id": "garen",
+      "phaseId": "kochen",
+      "title": "Blumenkohl und Kartoffeln garen",
+      "instruction": "Kartoffeln in Salzwasser 20 Minuten weich kochen. Blumenkohl in den letzten 8 Minuten in einem Sieb über den Kartoffeln bissfest dämpfen. Beides abgießen und warm halten.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "kartoffeln"
+        },
+        {
+          "id": "blumenkohl"
+        },
+        {
+          "id": "salz"
+        }
+      ],
+      "alertText": "Gemüse ist gar. Jetzt die Béchamel kochen."
+    },
+    {
+      "id": "bechamel",
+      "phaseId": "kochen",
+      "title": "Béchamel kochen",
+      "instruction": "Butter im Topf bei mittlerer Hitze schmelzen. Mehl einrühren und 1 Minute anschwitzen. Milch unter kräftigem Rühren angießen, aufkochen und 4 Minuten sämig kochen. Mit Muskatnuss, Salz und Pfeffer abschmecken.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher",
+        "muskatreibe"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter"
+        },
+        {
+          "id": "mehl"
+        },
+        {
+          "id": "milch"
+        },
+        {
+          "id": "muskat"
+        },
+        {
+          "id": "salz"
+        },
+        {
+          "id": "pfeffer"
+        }
+      ],
+      "alertText": "Die Béchamel ist fertig. Jetzt den Blumenkohl anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Béchamel ist glatt, sämig und ohne Klümpchen."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Blumenkohl auf Teller geben, großzügig mit Béchamel übergießen, Kartoffeln danebenlegen und mit Petersilie bestreuen.",
+      "durationMinutes": 2,
+      "ingredients": [
+        {
+          "id": "blumenkohl"
+        },
+        {
+          "id": "petersilie"
+        }
+      ],
+      "alertText": "Fertig! Blumenkohl mit Béchamel heiß servieren."
+    }
+  ]
+}

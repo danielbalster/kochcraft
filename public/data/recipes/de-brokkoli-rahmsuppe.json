@@ -1,0 +1,450 @@
+{
+  "id": "de-brokkoli-rahmsuppe",
+  "title": "Brokkoli Rahmsuppe",
+  "description": "Cremige Brokkoli-Rahmsuppe mit Kartoffel, Muskat und einem Hauch Sahne. In wenigen Schritten auf dem Tisch und wunderbar samtig.",
+  "images": [
+    "media/recipes/de-brokkoli-rahmsuppe.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Suppe",
+    "Klassiker"
+  ],
+  "relatedRecipeIds": [
+    "de-kartoffelsuppe",
+    "de-spargel-hollandaise",
+    "fr-soupe-au-pistou",
+    "blitzschnell-brokkoli"
+  ],
+  "totalMinutes": 38,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "brokkoli",
+      "catalogId": "brokkoli",
+      "name": "Brokkoli",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Köpfe",
+      "note": "ca. 800 g",
+      "alternatives": [
+        "750 g TK-Brokkoli"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffel",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauchzehe",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Zehe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "stabmixer",
+      "mandatory": true
+    },
+    {
+      "id": "messbecher",
+      "mandatory": true
+    },
+    {
+      "id": "muskatreibe",
+      "mandatory": false
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "kochen",
+      "name": "Kochen",
+      "startMinute": 12,
+      "durationMinutes": 18
+    },
+    {
+      "id": "puerieren",
+      "name": "Pürieren und verfeinern",
+      "startMinute": 30,
+      "durationMinutes": 5
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 35,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Schäler, Topf, Herd, Stabmixer und Messbecher griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "stabmixer",
+        "messbecher"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Brokkoli waschen und teilen, Kartoffel schälen, Zwiebel und Knoblauch fein hacken, Petersilie grob schneiden.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "brokkoli",
+        "kartoffel",
+        "zwiebel",
+        "knoblauch",
+        "butter",
+        "mehl",
+        "bruehe",
+        "sahne",
+        "muskat",
+        "petersilie",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse vorbereiten",
+      "instruction": "Brokkoli waschen und in Röschen teilen, den Stiel schälen und in Scheiben schneiden. Kartoffel schälen und würfeln. Zwiebel und Knoblauch fein hacken. Petersilie grob schneiden.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "brokkoli",
+          "form": "in Röschen und Scheiben"
+        },
+        {
+          "id": "kartoffel",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        }
+      ],
+      "alertText": "Das Gemüse ist vorbereitet. Jetzt die Aromen andünsten."
+    },
+    {
+      "id": "anduensten",
+      "phaseId": "kochen",
+      "title": "Aromen andünsten und anschwitzen",
+      "instruction": "Butter im Topf bei mittlerer Hitze schmelzen. Zwiebel und Knoblauch 2 Minuten glasig dünsten, Kartoffelwürfel zugeben und 2 Minuten mitbraten. Brokkoli zugeben, kurz anschwitzen, Mehl darüberstäuben und 1 Minute mitrösten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "Butter"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "kartoffel",
+          "form": "gewürfelt"
+        },
+        {
+          "id": "brokkoli",
+          "form": "in Röschen"
+        },
+        {
+          "id": "mehl",
+          "form": "Mehl"
+        }
+      ],
+      "alertText": "Alles ist angeschwitzt. Jetzt die Brühe angießen."
+    },
+    {
+      "id": "koecheln",
+      "phaseId": "kochen",
+      "title": "Mit Brühe aufgießen und köcheln",
+      "instruction": "Gemüsebrühe angießen und unter Rühren aufkochen. Hitze reduzieren und die Suppe zugedeckt etwa 13 Minuten köcheln lassen, bis Brokkoli und Kartoffel weich sind.",
+      "durationMinutes": 13,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "messbecher"
+      ],
+      "equipmentState": "Mittlere Hitze, Deckel drauf",
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "Gemüsebrühe"
+        }
+      ],
+      "alertText": "Das Gemüse ist weich. Jetzt die Suppe pürieren."
+    },
+    {
+      "id": "puerieren",
+      "phaseId": "puerieren",
+      "title": "Pürieren und mit Sahne verfeinern",
+      "instruction": "Suppe mit dem Stabmixer fein und samtig pürieren. Sahne einrühren, mit frisch geriebener Muskatnuss, Salz und Pfeffer abschmecken. Bei Bedarf mit etwas Wasser oder Brühe auf die gewünschte Konsistenz verdünnen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "topf",
+        "stabmixer",
+        "muskatreibe"
+      ],
+      "ingredients": [
+        {
+          "id": "sahne",
+          "form": "Sahne"
+        },
+        {
+          "id": "muskat",
+          "form": "frisch gerieben"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        },
+        {
+          "id": "pfeffer",
+          "form": "Pfeffer"
+        }
+      ],
+      "alertText": "Die Suppe ist sämig und fertig. Jetzt anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Suppe ist sämig, fein püriert und weder zu flüssig noch zu dick."
+        }
+      ]
+    },
+    {
+      "id": "servieren",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Suppe in Schalen füllen, mit gehackter Petersilie bestreuen und heiß servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        }
+      ],
+      "alertText": "Fertig! Brokkoli-Rahmsuppe heiß servieren."
+    }
+  ]
+}

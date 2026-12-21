@@ -1,0 +1,442 @@
+{
+  "id": "de-lachsschnitzel",
+  "title": "Lachsschnitzel",
+  "description": "Zarte Lachsfilets in knuspriger Panier, klassisch in Butterschmalz gebraten. Dazu Zitrone und Petersilie – schnell gemacht und wunderbar saftig.",
+  "images": [
+    "media/recipes/de-lachsschnitzel.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Fisch",
+    "Hauptgericht",
+    "Schnitzel",
+    "Schnell"
+  ],
+  "relatedRecipeIds": [
+    "de-wiener-schnitzel",
+    "de-haehnchen-schnitzel",
+    "de-lachshappen-im-bierteig",
+    "de-lachs-im-blaetterteig"
+  ],
+  "totalMinutes": 28,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "lachs",
+      "catalogId": "lachs",
+      "name": "Lachsfilet",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "alternatives": [
+        "Kabeljaufilet",
+        "Tofu (vegan)",
+        "Herzhaftes Pilzragout (vegetarisch)"
+      ],
+      "vegan": false,
+      "vegetarian": false,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "fish"
+      ]
+    },
+    {
+      "id": "mehl",
+      "catalogId": "weizenmehl",
+      "name": "Mehl",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "alternatives": [
+        "Reismehl (glutenfrei)"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "3 EL Kichererbsenmehl mit Wasser (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "semmelbroesel",
+      "name": "Semmelbrösel",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "alternatives": [
+        "Panko",
+        "Kräuterpanier",
+        "Glutenfreie Semmelbrösel"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "butterschmalz",
+      "name": "Butterschmalz",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenöl"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "zitrone",
+      "name": "Zitrone",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    },
+    {
+      "id": "plancha",
+      "mandatory": false
+    },
+    {
+      "id": "airfryer",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "zubereiten",
+      "name": "Zubereiten",
+      "startMinute": 10,
+      "durationMinutes": 15
+    },
+    {
+      "id": "anrichten",
+      "name": "Anrichten",
+      "startMinute": 25,
+      "durationMinutes": 3
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schneidebrett, Messer, Pfanne, Herd und Schüssel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "pfanne",
+        "herd",
+        "schuessel"
+      ]
+    },
+    {
+      "id": "panierstrasse",
+      "title": "Panierstraße",
+      "description": "Drei Schüsseln für Mehl, verquirlte Eier und Panade bereitstellen. Das Lachsfilet in Schnitzel teilen, trocken tupfen, mehlieren, durch das Ei ziehen und panieren.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "lachs",
+        "mehl",
+        "eier",
+        "semmelbroesel",
+        "salz",
+        "pfeffer"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel"
+      ],
+      "subtasks": [
+        {
+          "id": "trocken-tupfen",
+          "title": "Trocken tupfen und salzen",
+          "description": "Lachsfilet in vier gleich große Schnitzel teilen, kalt abspülen, gründlich trocken tupfen und mit Salz und Pfeffer würzen.",
+          "durationMinutes": 4,
+          "processings": [
+            "teilen",
+            "tupfen"
+          ],
+          "ingredientIds": [
+            "lachs",
+            "salz",
+            "pfeffer"
+          ],
+          "equipmentIds": [
+            "messer",
+            "schneidebrett"
+          ]
+        },
+        {
+          "id": "mehlen",
+          "title": "Mehlen",
+          "description": "Die Lachsstücke rundum in Mehl wenden und überschüssiges Mehl abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "mehl",
+            "lachs"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "eiern",
+          "title": "Eiern",
+          "description": "Die Eier in einer Schüssel verquirlen und die Lachsstücke durch das Ei ziehen, sodass alles rundum gleichmäßig bedeckt ist.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "eier",
+            "lachs"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        },
+        {
+          "id": "panieren",
+          "title": "Panieren",
+          "description": "Die Lachsstücke in Semmelbröseln wenden, die Panier leicht andrücken und überschüssige Brösel abklopfen.",
+          "durationMinutes": 2,
+          "processings": [
+            "wenden"
+          ],
+          "ingredientIds": [
+            "lachs",
+            "semmelbroesel"
+          ],
+          "equipmentIds": [
+            "schuessel"
+          ]
+        }
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 2,
+        "setupMinutes": 2
+      }
+    }
+  ],
+  "steps": [
+    {
+      "id": "pfanne-erhitzen",
+      "phaseId": "zubereiten",
+      "title": "Pfanne erhitzen",
+      "instruction": "Pfanne mit Butterschmalz bei mittlerer Hitze erhitzen, bis das Fett heiß ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "butterschmalz",
+          "form": "Butterschmalz"
+        }
+      ],
+      "alertText": "Das Fett ist heiß. Jetzt die Schnitzel hineingeben.",
+      "variants": {
+        "plancha": {
+          "instruction": "Plancha-Grillplatte mit Butterschmalz bei mittlerer Hitze erhitzen, bis sie heiß ist.",
+          "equipmentState": "Mittlere Hitze",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        }
+      }
+    },
+    {
+      "id": "garen",
+      "phaseId": "zubereiten",
+      "title": "Lachsschnitzel goldbraun braten",
+      "instruction": "Die panierten Lachsschnitzel in heißem Butterschmalz bei mittlerer Hitze von beiden Seiten etwa 3 Minuten goldbraun backen. Vorsichtig wenden, damit die Panier nicht bricht.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze",
+      "ingredients": [
+        {
+          "id": "lachs",
+          "form": "paniert"
+        },
+        {
+          "id": "butterschmalz",
+          "form": "im heißen Fett"
+        }
+      ],
+      "variants": {
+        "plancha": {
+          "instruction": "Die panierten Lachsschnitzel auf der heißen Plancha-Grillplatte von beiden Seiten vorsichtig je 3–4 Minuten goldbraun garen.",
+          "durationMinutes": 12,
+          "equipmentState": "Plancha-Grillplatte: mittlere bis hohe Hitze",
+          "equipmentIds": [
+            "plancha",
+            "herd"
+          ]
+        },
+        "airfryer": {
+          "instruction": "Die panierten Lachsschnitzel im Korb der Heißluftfritteuse bei 190 °C 10 Minuten garen, nach der Hälfte der Zeit vorsichtig wenden.",
+          "durationMinutes": 10,
+          "equipmentState": "Heißluftfritteuse: 190 °C",
+          "equipmentIds": [
+            "airfryer"
+          ]
+        }
+      },
+      "alertText": "Die Schnitzel sind goldbraun. Jetzt abtropfen lassen und anrichten.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Panier ist goldbraun und knusprig."
+        },
+        {
+          "id": "pruefung-kerntemperatur",
+          "kind": "temperature",
+          "label": "Kerntemperatur",
+          "description": "Die Kerntemperatur im Inneren hat mindestens 60 °C erreicht.",
+          "targetValue": 60,
+          "unit": "°C"
+        }
+      ],
+      "productionRate": {
+        "itemCount": 4,
+        "minutesPerItem": 3
+      }
+    },
+    {
+      "id": "servieren",
+      "phaseId": "anrichten",
+      "title": "Anrichten und servieren",
+      "instruction": "Lachsschnitzel auf Küchenpapier abtropfen lassen, mit Zitronenspalten und gehackter Petersilie servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "zitrone",
+          "form": "in Spalten"
+        },
+        {
+          "id": "petersilie",
+          "form": "gehackt"
+        },
+        {
+          "id": "salz",
+          "form": "Salz"
+        }
+      ],
+      "alertText": "Fertig! Sofort servieren."
+    }
+  ]
+}
