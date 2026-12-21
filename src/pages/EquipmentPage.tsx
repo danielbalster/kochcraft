@@ -5,6 +5,11 @@ import { EquipmentRef } from '../components/CatalogRef';
 import { CheckIcon, ChevronRightIcon, InfoIcon } from '../components/Icons';
 import { catalogInfoPath } from '../lib/catalogInfo';
 import {
+  equipmentVariationSummary,
+  resolveVariationSelection,
+  variationOptionNote,
+} from '../lib/equipmentVariations';
+import {
   assetUrl,
   equipmentAdaptsRecipe,
   equipmentName,
@@ -75,6 +80,21 @@ export function EquipmentPage() {
         ? currentSelection.filter((value) => value !== equipmentId)
         : [...currentSelection, equipmentId];
       return { ...current, equipment: nextSelection };
+    });
+  };
+
+  const variationState = state.equipmentVariations ?? {};
+
+  const setEquipmentVariation = (equipmentId: string, axisId: string, value: string) => {
+    update((current) => {
+      const currentMap = current.equipmentVariations ?? {};
+      return {
+        ...current,
+        equipmentVariations: {
+          ...currentMap,
+          [equipmentId]: { ...(currentMap[equipmentId] ?? {}), [axisId]: value },
+        },
+      };
     });
   };
 
@@ -173,6 +193,11 @@ export function EquipmentPage() {
                           </span>
                         ) : null}
                         {!mandatory && enhances ? <span className="pill pill-soft">passt Schritte an</span> : null}
+                        {checked && item.variations?.length ? (
+                          <span className="pill pill-soft">
+                            {equipmentVariationSummary(item, variationState[item.id])}
+                          </span>
+                        ) : null}
                       </label>
                       <Link
                         to={catalogInfoPath('equipment', item.id)}
@@ -184,6 +209,34 @@ export function EquipmentPage() {
                         <span>Info</span>
                       </Link>
                     </div>
+                    {checked && !supersededBy && item.variations?.length ? (
+                      <div className="equipment-variations">
+                        {item.variations.map((axis) => {
+                          const selection = resolveVariationSelection(item, variationState[item.id]);
+                          const value = selection[axis.id] ?? axis.options[0] ?? '';
+                          const note = value ? variationOptionNote(axis, value) : undefined;
+                          return (
+                            <label className="equipment-variation-field" key={axis.id}>
+                              <span>{axis.label}</span>
+                              <select
+                                className="select select-small"
+                                value={value}
+                                onChange={(event) =>
+                                  setEquipmentVariation(item.id, axis.id, event.target.value)
+                                }
+                              >
+                                {axis.options.map((option) => (
+                                  <option key={option} value={option}>
+                                    {option}
+                                  </option>
+                                ))}
+                              </select>
+                              {note ? <span className="fine-print">{note}</span> : null}
+                            </label>
+                          );
+                        })}
+                      </div>
+                    ) : null}
                     {item.hygiene ? (
                       <details className="equipment-hygiene">
                         <summary>Hygiene &amp; Reinigung</summary>

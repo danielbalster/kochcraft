@@ -36,7 +36,14 @@ export function ingredientCatalogSearchText(item: IngredientCatalogItem): string
 }
 
 export function equipmentCatalogSearchText(item: EquipmentItem): string {
-  return normalizeText([item.id, item.name, item.category].join(' '));
+  const variationParts: string[] = [];
+  for (const axis of item.variations ?? []) {
+    variationParts.push(axis.label, ...axis.options);
+    if (axis.notes) {
+      variationParts.push(...Object.keys(axis.notes), ...Object.values(axis.notes));
+    }
+  }
+  return normalizeText([item.id, item.name, item.type ?? '', item.category, ...variationParts].join(' '));
 }
 
 function matchesTokens(haystack: string, tokens: string[]): boolean {

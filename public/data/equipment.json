@@ -165,6 +165,99 @@
       "image": "media/equipment/sieb.webp"
     },
     {
+      "id": "behaelter",
+      "name": "Behälter",
+      "type": "Behälter",
+      "category": "Vorbereitung",
+      "description": "Gastronorm-Behälter, Frischhaltedose oder Vorratsdose zum Vorbereiten, Aufbewahren und Garen.",
+      "usage": "Für Mise en Place, Meal Prep, Aufbewahrung im Kühlschrank oder Vorrat und zum Garen im Backofen. Gastronorm-Größen von GN 1/2 bis GN 1/9 passen in Backofen, Kühlschrank und Bain-Marie; flache Tiefen eignen sich für die Panierstraße.",
+      "hygiene": "Behälter vor dem Befüllen sauber und trocken verwenden, rohe tierische Lebensmittel getrennt von verzehrfertigen Speisen lagern und Deckel, Dichtungen und Ecken nach Gebrauch gründlich reinigen.",
+      "similarIds": [
+        "schuessel",
+        "fermentationsglas",
+        "mikrowellengeschirr"
+      ],
+      "processingIds": [
+        "abdecken",
+        "mariniert",
+        "einweichen",
+        "bereitstellen",
+        "bereitlegen",
+        "teilen"
+      ],
+      "variations": [
+        {
+          "id": "class",
+          "label": "Klasse",
+          "options": [
+            "Gastronorm",
+            "Frischhaltedose",
+            "Vorratsdose"
+          ],
+          "notes": {
+            "Gastronorm": "Normierte Behälter für Backofen, Kühlschrank, Bain-Marie und Panierstraße.",
+            "Frischhaltedose": "Dicht schließende Dose für Kühlschrank, Gefrierfach und Meal Prep.",
+            "Vorratsdose": "Dose für trockene Vorräte, Kräuter, Gewürze und kleinere Reste."
+          }
+        },
+        {
+          "id": "size",
+          "label": "Größe",
+          "options": [
+            "GN 1/2@20mm",
+            "GN 1/2@40mm",
+            "GN 1/2@65mm",
+            "GN 1/2@100mm",
+            "GN 1/3@20mm",
+            "GN 1/3@40mm",
+            "GN 1/3@65mm",
+            "GN 1/3@100mm",
+            "GN 1/4@20mm",
+            "GN 1/4@40mm",
+            "GN 1/4@65mm",
+            "GN 1/4@100mm",
+            "GN 1/6@20mm",
+            "GN 1/6@40mm",
+            "GN 1/6@65mm",
+            "GN 1/6@100mm",
+            "GN 1/9@65mm",
+            "GN 1/9@100mm",
+            "0.5l",
+            "1l",
+            "1.5l",
+            "2l"
+          ],
+          "notes": {
+            "GN 1/2": "Aufläufe, Lasagne, Braten, große Salate, Backofen-Nutzung",
+            "GN 1/3": "Beilagen, Meal Prep für mehrere Tage, Panierstraße",
+            "GN 1/4": "Einzelportionen, Reste, Aufschnitt, Käse im Kühlschrank",
+            "GN 1/6": "Dips, Saucen, geschnittenes Gemüse, Mise en Place",
+            "GN 1/9": "Kräuter, Gewürze, Toppings (z. B. für Pizza- oder Taco-Abende)",
+            "20mm": "Flach für Panierstraße und Vorbereitungsstationen",
+            "40mm": "Flach für Panierstraße und Portionieren",
+            "65mm": "Standardtiefe für Backofen, Aufbewahrung und Mise en Place",
+            "100mm": "Tiefe Behälter für größere Mengen, Meal Prep und Vorrat"
+          }
+        },
+        {
+          "id": "material",
+          "label": "Material",
+          "options": [
+            "Edelstahl",
+            "Plastik",
+            "Glas"
+          ],
+          "notes": {
+            "Edelstahl": "Backofen-, herd- und spülmaschinengeeignet, für Panierstraße und Bain-Marie.",
+            "Plastik": "Leicht und bruchsicher, für Kühlschrank, Gefrierfach und Meal Prep.",
+            "Glas": "Säure- und fettbeständig, geruchsneutral, für Aufbewahrung und direktes Servieren."
+          }
+        }
+      ],
+      "imagePrompt": "A nested stack of rectangular stainless-steel gastronorm containers beside a translucent plastic fresh-keeping box and a clear glass storage jar with a wooden lid. Cookbook kitchen equipment glossary photograph, one single tool group isolated on a plain warm off-white studio background, three-quarter view, soft natural studio light, gentle shadow, realistic materials and texture, clean everyday cookbook reference style, the tools fill most of the frame, no text, no labels, no brand marks, no watermark, no hands.",
+      "image": "media/equipment/behaelter.webp"
+    },
+    {
       "id": "schuessel",
       "name": "Schüssel",
       "category": "Vorbereitung",
@@ -172,6 +265,7 @@
       "usage": "Zum Vermengen, Marinieren und Aufbewahren von Zutaten während der Vorbereitung.",
       "hygiene": "Getrennte Schüsseln für Marinaden mit rohem Fleisch oder Fisch verwenden und diese nicht ungewaschen für fertige Speisen weiterverwenden.",
       "similarIds": [
+        "behaelter",
         "fermentationsglas"
       ],
       "processingIds": [
@@ -959,6 +1053,7 @@
       "usage": "Zum Garen und Aufwärmen in der Mikrowelle, mit Deckel gegen Spritzer und für gleichmäßige Feuchtigkeit.",
       "hygiene": "Vor dem Befüllen sauber und trocken verwenden; Deckel und Gefäß nach Gebrauch gründlich abwaschen, damit sich Speisereste und Feuchtigkeit nicht festsetzen.",
       "similarIds": [
+        "behaelter",
         "mikrowelle"
       ],
       "processingIds": [

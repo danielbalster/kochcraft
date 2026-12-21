@@ -11,6 +11,7 @@ import {
 } from '../lib/editorDatabase';
 import { DietBadges } from './DietBadges';
 import { ingredientMatchesDiet } from '../lib/dietary';
+import { variationAxisId } from '../lib/equipmentVariations';
 import { downloadBlob } from '../lib/recipeEditor';
 import { normalizeText } from '../lib/recipes';
 import {
@@ -29,6 +30,7 @@ import type {
   StoredProcessingItem,
   StoredUnitItem,
   UserContentReference,
+  EquipmentVariationAxis,
 } from '../lib/types';
 import { RefIcon } from './CatalogRef';
 import { ImagePickerField } from './ImagePickerField';
@@ -45,6 +47,91 @@ function displayName(item: StoredAny): string {
 
 function defaultUnitForUnits(units: string[]): string | undefined {
   return units.includes('Stück') ? 'Stück' : undefined;
+}
+
+function variationNotesText(notes?: Record<string, string>): string {
+  return Object.entries(notes ?? {})
+    .map(([key, note]) => `${key}: ${note}`)
+    .join('\n');
+}
+
+function parseVariationNotes(raw: string): Record<string, string> | undefined {
+  const notes: Record<string, string> = {};
+  for (const line of raw.split('\n')) {
+    const separator = line.indexOf(':');
+    if (separator <= 0) continue;
+    const key = line.slice(0, separator).trim();
+    const note = line.slice(separator + 1).trim();
+    if (key && note) notes[key] = note;
+  }
+  return Object.keys(notes).length > 0 ? notes : undefined;
+}
+
+function VariationAxesEditor({
+  axes,
+  onChange,
+}: {
+  axes: EquipmentVariationAxis[];
+  onChange: (next: EquipmentVariationAxis[] | undefined) => void;
+}) {
+  const updateAxis = (index: number, patch: Partial<EquipmentVariationAxis>) => {
+    onChange(axes.map((axis, axisIndex) => (axisIndex === index ? { ...axis, ...patch } : axis)));
+  };
+  const removeAxis = (index: number) => onChange(axes.filter((_, axisIndex) => axisIndex !== index));
+  const addAxis = () => {
+    const used = new Set(axes.map((axis) => axis.id));
+    let index = axes.length + 1;
+    let id = variationAxisId('Neues Merkmal', index - 1);
+    while (used.has(id)) {
+      index += 1;
+      id = variationAxisId('Neues Merkmal', index - 1);
+    }
+    onChange([...axes, { id, label: 'Neues Merkmal', options: [] }]);
+  };
+  return (
+    <div className="field field-wide">
+      <span>Variationen</span>
+      <div className="database-variation-list">
+        {axes.map((axis, index) => (
+          <div className="database-variation-axis" key={axis.id}>
+            <div className="form-grid form-grid-compact">
+              <label className="field">
+                <span>Merkmal</span>
+                <input
+                  className="input"
+                  value={axis.label}
+                  onChange={(event) => updateAxis(index, { label: event.target.value })}
+                />
+              </label>
+              <label className="field">
+                <span>Optionen</span>
+                <CommaListField
+                  value={axis.options}
+                  placeholder="Option 1, Option 2"
+                  onChange={(options) => updateAxis(index, { options })}
+                />
+              </label>
+              <label className="field field-wide">
+                <span>Hinweise (Wert: Hinweis pro Zeile)</span>
+                <textarea
+                  className="textarea"
+                  rows={3}
+                  value={variationNotesText(axis.notes)}
+                  onChange={(event) => updateAxis(index, { notes: parseVariationNotes(event.target.value) })}
+                />
+              </label>
+            </div>
+            <button type="button" className="button button-ghost button-small" onClick={() => removeAxis(index)}>
+              Merkmal entfernen
+            </button>
+          </div>
+        ))}
+        <button type="button" className="button button-ghost button-small" onClick={addAxis}>
+          Merkmal hinzufügen
+        </button>
+      </div>
+    </div>
+  );
 }
 
 export function DatabaseManager({
@@ -686,6 +773,14 @@ export function DatabaseManager({
                         />
                       </label>
                       <label className="field">
+                        <span>Typ</span>
+                        <input
+                          className="input"
+                          value={(selected as StoredEquipmentItem).type ?? ''}
+                          onChange={(event) => patchSelected({ type: event.target.value || undefined })}
+                        />
+                      </label>
+                      <label className="field">
                         <span>Vorheizen (Min.)</span>
                         <input
                           className="input"
@@ -787,6 +882,12 @@ export function DatabaseManager({
                           }
                         />
                       </div>
+                      <VariationAxesEditor
+                        axes={(selected as StoredEquipmentItem).variations ?? []}
+                        onChange={(variations) =>
+                          patchSelected({ variations: variations && variations.length ? variations : undefined })
+                        }
+                      />
                     </div>
                   ) : null}
 

@@ -170,7 +170,7 @@ export function createMachineInterface(): KochcraftMachineApi {
         'database.exportJson() -> serialized JSON (format: kochcraft-editor-database)',
         'database.importJson(json) / database.merge(data) -> merge into user content with conflict branching, returns MergeSummary',
         'database.list(collection, { dietary? }) -> effective items of ingredients | equipment | processing | units | allergens; dietary strictly filters ingredients',
-        'database.upsert(collection, item) -> writes a user entry (new or override); ingredients accept vegan/vegetarian/halal/kosher booleans, allergenIds, similarIds, replacesIds; equipment accepts hygiene, heatUpMinutes, similarIds, replacesIds, processingIds',
+        'database.upsert(collection, item) -> writes a user entry (new or override); ingredients accept vegan/vegetarian/halal/kosher booleans, allergenIds, similarIds, replacesIds; equipment accepts type, variations, hygiene, heatUpMinutes, similarIds, replacesIds, processingIds',
         'database.remove(collection, id) -> reference-protected delete/hide or revert override, returns boolean',
         'recipes.list({ search, category, tag, dietary? }) -> effective catalog recipes (category = id or label; dietary = vegan | vegetarian | halal | kosher, strict)',
         'recipes.get(id) -> effective catalog recipe',

@@ -5,9 +5,10 @@ import { AllergenTags } from '../components/AllergenSummary';
 import { DietBadges } from '../components/DietBadges';
 import { catalogInfoKindLabel, catalogInfoPath, type CatalogInfoKind } from '../lib/catalogInfo';
 import { resolveCatalogRelations, resolveEquipmentProcessings } from '../lib/relations';
+import { variationOptionNote } from '../lib/equipmentVariations';
 import { assetUrl, formatMinutes } from '../lib/recipes';
 import { useEditorDatabase } from '../lib/useEditorDatabase';
-import type { ProcessingItem } from '../lib/types';
+import type { EquipmentItem, ProcessingItem } from '../lib/types';
 
 interface InfoRow {
   label: string;
@@ -83,6 +84,37 @@ function ProcessingTags({ processings }: { processings: ProcessingItem[] }) {
   );
 }
 
+function EquipmentVariations({ item }: { item: EquipmentItem }) {
+  const axes = item.variations ?? [];
+  if (axes.length === 0) return null;
+  return (
+    <div className="info-relation-group equipment-variation-info">
+      <h2>Variationen</h2>
+      {axes.map((axis) => (
+        <div className="variation-axis" key={axis.id}>
+          <h3>{axis.label}</h3>
+          <div className="tag-row">
+            {axis.options.map((option) => (
+              <span className="tag tag-outline" key={option} title={variationOptionNote(axis, option)}>
+                {option}
+              </span>
+            ))}
+          </div>
+          {axis.notes && Object.keys(axis.notes).length > 0 ? (
+            <ul className="variation-notes">
+              {Object.entries(axis.notes).map(([key, note]) => (
+                <li key={key}>
+                  <strong>{key}:</strong> {note}
+                </li>
+              ))}
+            </ul>
+          ) : null}
+        </div>
+      ))}
+    </div>
+  );
+}
+
 function decodeRouteId(raw: string | undefined): string {
   if (!raw) return '';
   try {
@@ -142,6 +174,7 @@ export function CatalogInfoPage({ kind }: { kind: CatalogInfoKind }) {
         { label: 'Geschichte & Hintergrund', value: ingredient.background },
       ]
     : [
+        { label: 'Typ', value: equipment?.type },
         { label: 'Kategorie', value: equipment?.category },
         { label: 'Beschreibung', value: equipment?.description },
         { label: 'Einsatz / Zweck', value: equipment?.usage },
@@ -197,6 +230,7 @@ export function CatalogInfoPage({ kind }: { kind: CatalogInfoKind }) {
         ) : null}
         <section className="card info-card" aria-label={`Informationen zu ${entry.name}`}>
           <InfoGrid rows={rows} />
+        {equipment ? <EquipmentVariations item={equipment} /> : null}
         {ingredientRelations ? (
           <div className="info-relations">
             <RelationLinks title="Ähnliche Zutaten" items={ingredientRelations.similar} kind="ingredient" />

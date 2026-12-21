@@ -1513,6 +1513,71 @@ ol {
   font-weight: 500;
 }
 
+.equipment-variations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 10px;
+  margin: 4px 0 8px 36px;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+
+.equipment-variation-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  font-size: 0.82rem;
+}
+
+.equipment-variation-field > span:first-child {
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.equipment-variation-field .select {
+  width: 100%;
+}
+
+.equipment-variation-info .variation-axis {
+  margin-bottom: 14px;
+}
+
+.equipment-variation-info .variation-axis h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.variation-notes {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.database-variation-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.database-variation-axis {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+
 /* Preparation */
 
 .prep-list {

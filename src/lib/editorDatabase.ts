@@ -1,4 +1,5 @@
 import { getEditorDatabaseEntry, putEditorDatabaseEntry } from './db.ts';
+import { normalizeVariationAxes } from './equipmentVariations.ts';
 import { assetUrl } from './recipes.ts';
 import { makeId } from './recipeEditor.ts';
 import { normalizeRelationIds } from './relations.ts';
@@ -450,6 +451,7 @@ function normalizeCollectionItem<T extends StoredItem>(
     const item: StoredEquipmentItem = {
       id,
       name,
+      type: typeof record.type === 'string' && record.type.trim() ? record.type.trim() : undefined,
       category: typeof record.category === 'string' ? record.category : 'Allgemein',
       description: typeof record.description === 'string' ? record.description : undefined,
       usage: typeof record.usage === 'string' ? record.usage : undefined,
@@ -466,6 +468,7 @@ function normalizeCollectionItem<T extends StoredItem>(
       autoReplacesIds: normalizeRelationIds(record.autoReplacesIds),
       contextualReplaces: normalizeContextRules(record.contextualReplaces),
       processingIds: normalizeRelationIds(record.processingIds),
+      variations: normalizeVariationAxes(record.variations),
       ...meta,
     };
     return item as T;

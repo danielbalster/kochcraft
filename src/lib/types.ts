@@ -44,9 +44,17 @@ export interface EquipmentContextRule {
   verbs?: string[];
 }
 
+export interface EquipmentVariationAxis {
+  id: string;
+  label: string;
+  options: string[];
+  notes?: Record<string, string>;
+}
+
 export interface EquipmentItem {
   id: string;
   name: string;
+  type?: string;
   category: string;
   description?: string;
   usage?: string;
@@ -60,6 +68,7 @@ export interface EquipmentItem {
   autoReplacesIds?: string[];
   contextualReplaces?: EquipmentContextRule[];
   processingIds?: string[];
+  variations?: EquipmentVariationAxis[];
 }
 
 export interface EquipmentCatalog {
@@ -411,6 +420,7 @@ export interface RecipeState {
   portions?: number;
   ingredients?: Record<string, IngredientCheck>;
   equipment?: string[];
+  equipmentVariations?: Record<string, Record<string, string>>;
   preparationDone?: Record<string, boolean>;
   cooking?: CookingProgress;
   compilerSelection?: Record<string, string[]>;
