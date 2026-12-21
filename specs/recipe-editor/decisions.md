@@ -143,3 +143,11 @@ Status: Accepted
 Decision: Edit ingredient and equipment images through a common reusable `ImagePickerField` that shows a preview, opens a device image picker, compresses chosen files into data URLs and supports replacement and removal. Existing catalog image paths remain valid and preview through `assetUrl()`.
 
 Consequences: Catalog entries use the same picker interaction as recipe media while keeping database export/import self-contained, and the image value stays a single string compatible with the machine interface and JSON exchange.
+
+## D-019: Tabbed recipe section navigation
+
+Status: Accepted
+
+Decision: Split the recipe form into switchable section tabs (Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler and Prüfen & Export) inside the recipe workspace, with validation issue counts on each tab.
+
+Consequences: Authors navigate long recipes section by section without scrolling through every form; all sections remain mounted as controlled draft state when switching tabs, and validation stays visible per section.

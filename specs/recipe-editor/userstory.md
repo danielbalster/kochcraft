@@ -126,3 +126,13 @@ Acceptance criteria:
 - `window.kochcraft.help()` lists the available methods and exchange format.
 - Changes persist to IndexedDB and refresh an open editor.
 - The machine-interface reference documents the API and JSON format.
+
+## US-14: Navigate the editor by section tabs
+
+As the recipe owner, I want the long recipe form split into tabs so that I can reach a section quickly and stay focused while editing.
+
+Acceptance criteria:
+- The recipe workspace offers tabs for Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler and Prüfen & Export.
+- Selecting a tab shows only that section; switching drafts returns to Grunddaten.
+- Tabs with validation problems show the issue count, and Prüfen & Export shows the total issue count.
+- Draft changes survive switching tabs without losing unsaved input.

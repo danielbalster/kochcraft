@@ -53,6 +53,33 @@ const sourceLabels: Record<RecipeDraft['source'], string> = {
   import: 'Import',
 };
 
+type RecipeSectionTab =
+  | 'basics'
+  | 'media'
+  | 'ingredients'
+  | 'equipment'
+  | 'phases'
+  | 'preparation'
+  | 'steps'
+  | 'compiler'
+  | 'export';
+
+const recipeSectionTabs: {
+  id: RecipeSectionTab;
+  label: string;
+  sections: ValidationSection[];
+}[] = [
+  { id: 'basics', label: 'Grunddaten', sections: ['basics'] },
+  { id: 'media', label: 'Medien', sections: ['media'] },
+  { id: 'ingredients', label: 'Zutaten', sections: ['ingredients'] },
+  { id: 'equipment', label: 'Geräte', sections: ['equipment'] },
+  { id: 'phases', label: 'Phasen', sections: ['phases'] },
+  { id: 'preparation', label: 'Vorbereitung', sections: ['preparation'] },
+  { id: 'steps', label: 'Schritte', sections: ['steps'] },
+  { id: 'compiler', label: 'Food Compiler', sections: ['compiler'] },
+  { id: 'export', label: 'Prüfen & Export', sections: [] },
+];
+
 function ImagePreview({ image }: { image: DraftImage }) {
   const [url, setUrl] = useState<string | null>(null);
   useEffect(() => {
@@ -81,6 +108,7 @@ export function EditorPage() {
   const [drafts, setDrafts] = useState<RecipeDraft[]>([]);
   const [draftsLoaded, setDraftsLoaded] = useState(false);
   const [view, setView] = useState<'recipes' | 'database' | 'changes'>('recipes');
+  const [recipeTab, setRecipeTab] = useState<RecipeSectionTab>('basics');
   const [activeId, setActiveId] = useState<string | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [applying, setApplying] = useState(false);
@@ -129,6 +157,10 @@ export function EditorPage() {
       void putRecipeDraft(draft.id, draft);
     }
   }, [drafts, draftsLoaded]);
+
+  useEffect(() => {
+    setRecipeTab('basics');
+  }, [activeId]);
 
   const databaseLoaded = Boolean(database);
   const catalog = database?.equipment ?? [];
@@ -599,6 +631,30 @@ export function EditorPage() {
             </div>
           ) : (
             <>
+              <nav className="editor-view-tabs editor-section-tabs" aria-label="Rezept-Bereiche">
+                {recipeSectionTabs.map((tab) => {
+                  const tabIssues =
+                    tab.id === 'export'
+                      ? issues.length
+                      : issues.filter((issue) => tab.sections.includes(issue.section)).length;
+                  return (
+                    <button
+                      key={tab.id}
+                      type="button"
+                      className={`category-chip${recipeTab === tab.id ? ' active' : ''}`}
+                      aria-current={recipeTab === tab.id ? 'page' : undefined}
+                      onClick={() => setRecipeTab(tab.id)}
+                    >
+                      {tab.label}
+                      {tabIssues > 0 ? (
+                        <span className="category-chip-count editor-tab-issues">{tabIssues}</span>
+                      ) : null}
+                    </button>
+                  );
+                })}
+              </nav>
+
+              {recipeTab === 'basics' ? (
               <section className="card editor-section" aria-labelledby="editor-basics-heading">
                 <div className="editor-section-head">
                   <h2 id="editor-basics-heading">Grunddaten</h2>
@@ -717,7 +773,9 @@ export function EditorPage() {
                   </div>
                 </div>
               </section>
+              ) : null}
 
+              {recipeTab === 'media' ? (
               <section className="card editor-section" aria-labelledby="editor-media-heading">
                 <div className="editor-section-head">
                   <h2 id="editor-media-heading">Medien</h2>
@@ -804,7 +862,9 @@ export function EditorPage() {
                   />
                 </label>
               </section>
+              ) : null}
 
+              {recipeTab === 'ingredients' ? (
               <section className="card editor-section" aria-labelledby="editor-ingredients-heading">
                 <h2 id="editor-ingredients-heading">Zutaten</h2>
                 {renderIssues('ingredients')}
@@ -819,7 +879,9 @@ export function EditorPage() {
                   steps={active.recipe.steps}
                 />
               </section>
+              ) : null}
 
+              {recipeTab === 'equipment' ? (
               <section className="card editor-section" aria-labelledby="editor-equipment-heading">
                 <h2 id="editor-equipment-heading">Geräte</h2>
                 {renderIssues('equipment')}
@@ -830,13 +892,17 @@ export function EditorPage() {
                   onChange={(equipment) => setRecipe({ equipment })}
                 />
               </section>
+              ) : null}
 
+              {recipeTab === 'phases' ? (
               <section className="card editor-section" aria-labelledby="editor-phases-heading">
                 <h2 id="editor-phases-heading">Phasen</h2>
                 {renderIssues('phases')}
                 <PhaseListEditor phases={active.recipe.phases} onChange={(phases) => setRecipe({ phases })} />
               </section>
+              ) : null}
 
+              {recipeTab === 'preparation' ? (
               <section className="card editor-section" aria-labelledby="editor-preparation-heading">
                 <h2 id="editor-preparation-heading">Vorbereitung</h2>
                 {renderIssues('preparation')}
@@ -849,7 +915,9 @@ export function EditorPage() {
                   steps={active.recipe.steps}
                 />
               </section>
+              ) : null}
 
+              {recipeTab === 'steps' ? (
               <section className="card editor-section" aria-labelledby="editor-steps-heading">
                 <h2 id="editor-steps-heading">Schritte</h2>
                 {renderIssues('steps')}
@@ -862,7 +930,9 @@ export function EditorPage() {
                   processing={database?.processing ?? []}
                 />
               </section>
+              ) : null}
 
+              {recipeTab === 'compiler' ? (
               <section className="card editor-section" aria-labelledby="editor-compiler-heading">
                 <div className="editor-section-head">
                   <h2 id="editor-compiler-heading">Food Compiler</h2>
@@ -882,7 +952,9 @@ export function EditorPage() {
                   }
                 />
               </section>
+              ) : null}
 
+              {recipeTab === 'export' ? (
               <section className="card editor-section" aria-labelledby="editor-export-heading">
                 <div className="editor-section-head">
                   <h2 id="editor-export-heading">Prüfen &amp; Exportieren</h2>
@@ -962,6 +1034,7 @@ export function EditorPage() {
                   <code>public/media/recipes/</code> ablegen.
                 </p>
               </section>
+              ) : null}
 
               <div className="recipe-footnote">
                 <EditIcon width={17} height={17} />

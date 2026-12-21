@@ -28,10 +28,10 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 
 ## Editor Workspace
 
-- Route `/editor` renders a draft list and an editor panel in `src/pages/EditorPage.tsx`, with a view switch between recipes and databases.
+- Route `/editor` renders a draft list and an editor panel in `src/pages/EditorPage.tsx`, with a top-level view switch between recipes, databases and `Meine Änderungen`.
 - Draft list actions: create, open, duplicate, delete, import JSON and pick a catalog recipe through `CatalogRecipePicker`.
 - Catalog recipe picker filters by name, category and tag; the search button applies the filters and selecting a result loads the recipe into a draft.
-- Editor panel sections: basics, media, ingredients, equipment, phases, preparation, steps, variants, compiler and validation summary.
+- Editor panel tabs: Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler and Prüfen & Export. Each tab renders one editor section, resets to Grunddaten when another draft is opened and shows its validation issue count; the Prüfen & Export tab shows the total issue count and validation summary.
 - Shared form components live in `src/components/RecipeEditorForms.tsx`; compiler authoring lives in `src/components/CompilerEditor.tsx`; database management lives in `src/components/DatabaseManager.tsx`.
 - Draft helpers live in `src/lib/recipeEditor.ts`; validation lives in `src/lib/recipeValidation.ts`.
 - `listRecipeDrafts` and `deleteRecipeDraft` extend `src/lib/db.ts` for the draft workspace.

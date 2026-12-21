@@ -5845,3 +5845,25 @@ ol {
 .schema-conflict-affected {
   margin: 0.75rem 0;
 }
+
+.editor-section-tabs {
+  gap: 6px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.editor-section-tabs .category-chip {
+  font-weight: 600;
+}
+
+.editor-tab-issues {
+  background: rgba(176, 56, 56, 0.16);
+  color: #8a2b2b;
+}
+
+@media (prefers-color-scheme: dark) {
+  .editor-tab-issues {
+    background: rgba(242, 160, 160, 0.16);
+    color: #f2a0a0;
+  }
+}

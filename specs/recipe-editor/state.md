@@ -8,7 +8,7 @@ Approval: pending user approval
 - Recipe editor workspace is implemented at `/editor` with navigation entry in the application header.
 - Drafts load from and save to the `recipeDrafts` IndexedDB store, including uploaded image blobs.
 - Draft list supports create, open, duplicate, delete, catalog recipe loading and JSON import.
-- Structured forms cover basics, media, ingredients, equipment, phases, preparation, steps, variants and Food Compiler authoring.
+- Structured forms cover basics, media, ingredients, equipment, phases, preparation, steps, variants and Food Compiler authoring, grouped into switchable section tabs (Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler, Prüfen & Export) with validation issue counts; switching drafts returns to Grunddaten.
 - Recipe and child ids are generated automatically; id inputs are removed and the recipe id is read-only.
 - Preparation tasks support editable nested subtasks with generated ids, durations, processing references, ingredients and equipment.
 - Browser-hosted database view manages ingredients, equipment, processings and units in IndexedDB, seeded from `public/data/`; processing entries carry an editable action verb and the collection is labeled `Processings`.

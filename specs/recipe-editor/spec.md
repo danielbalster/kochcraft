@@ -28,6 +28,7 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - The editor interface is German.
 - The workspace lists local drafts and recipes available for editing.
 - Users can create a new recipe, load an existing recipe into the editor, duplicate a recipe and remove drafts.
+- The active recipe editor groups its sections into switchable tabs for Grunddaten, Medien, Zutaten, Geräte, Phasen, Vorbereitung, Schritte, Food Compiler and Prüfen & Export. Tabs show validation issue counts and keep the workspace focused on one section at a time.
 
 ### Structured recipe editing
 
