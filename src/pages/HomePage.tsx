@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronRightIcon, ClockIcon, QrCodeIcon, SearchIcon, UsersIcon } from '../components/Icons';
+import { ChevronRightIcon, ClockIcon, HeartIcon, QrCodeIcon, SearchIcon, UsersIcon } from '../components/Icons';
 import { CatalogInfoCard } from '../components/CatalogInfoCard';
 import { RecipeCard } from '../components/RecipeCard';
 import { searchCatalogInfo } from '../lib/catalogInfo';
@@ -20,6 +20,7 @@ import {
   seededShuffle,
 } from '../lib/recipes';
 import { filterRecipesByDiet } from '../lib/dietary';
+import { useFavorites } from '../lib/favorites';
 import { useDietaryFilters } from '../lib/useDietaryFilters';
 import { useEditorDatabase } from '../lib/useEditorDatabase';
 import { useRecipes } from '../lib/useRecipes';
@@ -35,8 +36,10 @@ export function HomePage() {
   const { recipes, loading, failed } = useRecipes();
   const { database } = useEditorDatabase();
   const { activeFlags, hasActiveFilters } = useDietaryFilters();
+  const { favorites } = useFavorites();
   const [query, setQuery] = useState('');
   const [categoryId, setCategoryId] = useState('all');
+  const [favoritesOnly, setFavoritesOnly] = useState(false);
   const [offset, setOffset] = useState(0);
   const [seed, setSeed] = useState(() => Math.floor(Math.random() * 1_000_000_000));
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
@@ -49,13 +52,18 @@ export function HomePage() {
     () => (recipes ? filterRecipesByDiet(recipes, activeFlags) : []),
     [recipes, activeFlags],
   );
+  const favoriteSet = useMemo(() => new Set(favorites), [favorites]);
+  const favoriteRecipes = useMemo(
+    () => filteredRecipes.filter((recipe) => favoriteSet.has(recipe.id)),
+    [filteredRecipes, favoriteSet],
+  );
   const searchResults = useMemo(
-    () => (recipes ? searchRecipes(filteredRecipes, query) : []),
-    [recipes, filteredRecipes, query],
+    () => (recipes ? searchRecipes(favoritesOnly ? favoriteRecipes : filteredRecipes, query) : []),
+    [recipes, filteredRecipes, favoriteRecipes, favoritesOnly, query],
   );
   const infoResults = useMemo(
-    () => (searching && database ? searchCatalogInfo(database, query, activeFlags) : []),
-    [searching, database, query, activeFlags],
+    () => (searching && !favoritesOnly && database ? searchCatalogInfo(database, query, activeFlags) : []),
+    [searching, favoritesOnly, database, query, activeFlags],
   );
   const categoryCounts = useMemo(() => {
     const counts = new Map<string, number>();
@@ -65,15 +73,12 @@ export function HomePage() {
     }
     return counts;
   }, [filteredRecipes]);
-  const categoryResults = useMemo(
-    () =>
-      recipes
-        ? categoryId === 'all'
-          ? filteredRecipes
-          : filteredRecipes.filter((recipe) => recipeCategory(recipe).id === categoryId)
-        : [],
-    [recipes, filteredRecipes, categoryId],
-  );
+  const categoryResults = useMemo(() => {
+    if (!recipes) return [];
+    if (favoritesOnly) return favoriteRecipes;
+    if (categoryId === 'all') return filteredRecipes;
+    return filteredRecipes.filter((recipe) => recipeCategory(recipe).id === categoryId);
+  }, [recipes, filteredRecipes, favoriteRecipes, favoritesOnly, categoryId]);
   const activeCategory = activeCategoryFor(categoryId);
   const daily = useMemo(
     () => (recipes ? pickDailySuggestion(filteredRecipes, today, offset) : null),
@@ -97,7 +102,13 @@ export function HomePage() {
   const displayedInfoResults = infoResults.slice(0, visibleInfoCount);
   const selectCategory = (nextCategoryId: string) => {
     setCategoryId(nextCategoryId);
+    setFavoritesOnly(false);
     setQuery('');
+  };
+  const toggleFavoritesOnly = () => {
+    const next = !favoritesOnly;
+    setFavoritesOnly(next);
+    if (next) setCategoryId('all');
   };
   const reshuffle = () => {
     setSeed(Math.floor(Math.random() * 1_000_000_000));
@@ -111,7 +122,7 @@ export function HomePage() {
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
     setVisibleInfoCount(PAGE_SIZE);
-  }, [query, categoryId, seed]);
+  }, [query, categoryId, favoritesOnly, seed]);
 
   return (
     <div className="page page-home">
@@ -141,7 +152,7 @@ export function HomePage() {
       {loading ? <p className="status-note">Rezepte werden geladen ...</p> : null}
       {failed ? <p className="status-note">Die Rezepte konnten nicht geladen werden.</p> : null}
 
-      {!loading && !failed && !searching && daily ? (
+      {!loading && !failed && !searching && !favoritesOnly && daily ? (
         <section className="daily-card" aria-labelledby="daily-heading">
           <Link to={`/rezept/${daily.id}`} className="daily-media" aria-label={`${daily.title} öffnen`}>
             <img src={assetUrl(daily.images[0])} alt={daily.title} />
@@ -178,7 +189,7 @@ export function HomePage() {
         </section>
       ) : null}
 
-      {!loading && !failed && !searching && discoveryPicks.length > 0 ? (
+      {!loading && !failed && !searching && !favoritesOnly && discoveryPicks.length > 0 ? (
         <section className="section discovery-section" aria-labelledby="discovery-heading">
           <div className="section-head">
             <div>
@@ -209,36 +220,54 @@ export function HomePage() {
 
       {!loading && !failed ? (
         <section className="section" aria-labelledby="recipe-list-heading">
-          {!searching ? (
-            <nav className="category-filter" aria-label="Rezeptkategorien">
-              <button
-                type="button"
-                className={`category-chip${categoryId === 'all' ? ' active' : ''}`}
-                onClick={() => selectCategory('all')}
-              >
-                Alle Rezepte
-                <span className="category-chip-count">{filteredRecipes.length}</span>
-              </button>
-              {recipeCategories.map((category) => {
-                const count = categoryCounts.get(category.id) ?? 0;
-                if (count === 0) return null;
-                return (
-                  <button
-                    type="button"
-                    key={category.id}
-                    className={`category-chip${categoryId === category.id ? ' active' : ''}`}
-                    onClick={() => selectCategory(category.id)}
-                  >
-                    {category.label}
-                    <span className="category-chip-count">{count}</span>
-                  </button>
-                );
-              })}
-            </nav>
-          ) : null}
+          <nav className="category-filter" aria-label="Rezeptkategorien">
+            <button
+              type="button"
+              className={`category-chip${!favoritesOnly && categoryId === 'all' ? ' active' : ''}`}
+              onClick={() => selectCategory('all')}
+            >
+              Alle Rezepte
+              <span className="category-chip-count">{filteredRecipes.length}</span>
+            </button>
+            <button
+              type="button"
+              className={`category-chip category-chip-favorite${favoritesOnly ? ' active' : ''}`}
+              aria-pressed={favoritesOnly}
+              onClick={toggleFavoritesOnly}
+            >
+              <HeartIcon filled={favoritesOnly} width={16} height={16} />
+              Favoriten
+              <span className="category-chip-count">{favoriteRecipes.length}</span>
+            </button>
+            {!searching
+              ? recipeCategories.map((category) => {
+                  const count = categoryCounts.get(category.id) ?? 0;
+                  if (count === 0) return null;
+                  return (
+                    <button
+                      type="button"
+                      key={category.id}
+                      className={`category-chip${!favoritesOnly && categoryId === category.id ? ' active' : ''}`}
+                      onClick={() => selectCategory(category.id)}
+                    >
+                      {category.label}
+                      <span className="category-chip-count">{count}</span>
+                    </button>
+                  );
+                })
+              : null}
+          </nav>
           <div className="section-head">
             <h2 id="recipe-list-heading">
-              {searching ? 'Suchergebnisse' : activeCategory ? activeCategory.label : 'Alle Rezepte'}
+              {searching
+                ? favoritesOnly
+                  ? 'Favoriten – Suchergebnisse'
+                  : 'Suchergebnisse'
+                : favoritesOnly
+                  ? 'Favoriten'
+                  : activeCategory
+                    ? activeCategory.label
+                    : 'Alle Rezepte'}
             </h2>
             <div className="button-row">
               <span className="section-count">
@@ -252,7 +281,11 @@ export function HomePage() {
               ) : null}
             </div>
           </div>
-          {!searching && activeCategory ? <p className="section-note">{activeCategory.description}</p> : null}
+          {favoritesOnly ? (
+            <p className="section-note">Deine lokal gespeicherten Lieblingsrezepte.</p>
+          ) : !searching && activeCategory ? (
+            <p className="section-note">{activeCategory.description}</p>
+          ) : null}
           {displayedRecipes.length > 0 ? (
             <>
               <div className="recipe-grid">
@@ -275,16 +308,24 @@ export function HomePage() {
           ) : (
             <p className="empty-note">
               {hasActiveFilters
-                ? 'Keine passenden Rezepte für die aktiven Ernährungsfilter gefunden. Passe die Filter an oder setze sie zurück.'
-                : searching && infoResults.length > 0
-                  ? 'Keine passenden Rezepte gefunden – passende Info-Seiten stehen unten.'
-                  : 'Keine passenden Rezepte gefunden. Versuche einen anderen Suchbegriff.'}
+                ? favoritesOnly
+                  ? 'Keine Favoriten für die aktiven Ernährungsfilter gefunden. Passe die Filter an oder setze sie zurück.'
+                  : 'Keine passenden Rezepte für die aktiven Ernährungsfilter gefunden. Passe die Filter an oder setze sie zurück.'
+                : favoritesOnly
+                  ? favorites.length === 0
+                    ? 'Noch keine Favoriten gesetzt. Tippe bei einem Rezept auf das Herz, um es hier zu sammeln.'
+                    : searching
+                      ? 'Keine passenden Favoriten gefunden. Versuche einen anderen Suchbegriff.'
+                      : 'Keine Favoriten gefunden.'
+                  : searching && infoResults.length > 0
+                    ? 'Keine passenden Rezepte gefunden – passende Info-Seiten stehen unten.'
+                    : 'Keine passenden Rezepte gefunden. Versuche einen anderen Suchbegriff.'}
             </p>
           )}
         </section>
       ) : null}
 
-      {!loading && !failed && searching && infoResults.length > 0 ? (
+      {!loading && !failed && !favoritesOnly && searching && infoResults.length > 0 ? (
         <section className="section info-results-section" aria-labelledby="info-results-heading">
           <div className="section-head">
             <div>

@@ -5,6 +5,7 @@ import { BackLink } from '../components/AppShell';
 import { IngredientRef, RefIcon, useCatalogRefs } from '../components/CatalogRef';
 import { CompilerPanel } from '../components/CompilerPanel';
 import { DietBadges } from '../components/DietBadges';
+import { FavoriteButton } from '../components/FavoriteButton';
 import { RecipeCard } from '../components/RecipeCard';
 import { SubRecipePanel } from '../components/SubRecipePanel';
 import { ChefIcon, ChevronRightIcon, ClockIcon, MinusIcon, PlusIcon, TimerIcon, UsersIcon } from '../components/Icons';
@@ -189,7 +190,10 @@ export function RecipePage() {
             ))}
             {isCompiler ? <span className="tag tag-compiler">Food Compiler</span> : null}
           </div>
-          <h1>{recipe.title}</h1>
+          <div className="recipe-title-row">
+            <h1>{recipe.title}</h1>
+            <FavoriteButton recipeId={recipe.id} className="favorite-button-detail" />
+          </div>
           <DietBadges flags={recipeDietFlags(recipe)} className="diet-badges-detail" />
           {hasActiveFilters && !recipeMatchesDiet(recipe, activeFlags) ? (
             <div className="info-box">
