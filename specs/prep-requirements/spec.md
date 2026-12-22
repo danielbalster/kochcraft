@@ -23,13 +23,13 @@ Out of scope: live countdown timers or alerts for heat-up and resting during coo
 
 - Equipment catalog items may define a default heat-up time in minutes.
 - A recipe equipment entry may override the catalog heat-up time; an override of zero disables the heat-up task for that recipe.
-- Selected equipment with an effective heat-up time generates an advance task named after the appliance with the heat-up duration.
+- Selected equipment with an effective heat-up time generates an advance task named after the appliance with the heat-up duration. Generated and explicit heat-up tasks are `waiting` activities with zero active minutes: they reserve the appliance, not a human lane.
 - Only equipment that is selected for the recipe contributes a heat-up task: mandatory equipment always, optional equipment only when ticked on the equipment screen.
 - Appliances that typically need heat-up, such as oven, plancha, air fryer, sous-vide circulator and deep fryer, carry catalog defaults.
 
 ### Action dependencies and reverse scheduling
 
-- A heat-up task may depend on a recipe step (action) via the recipe equipment entry's optional `beforeStepId`. When unset, the first recipe step that uses the appliance is the default target; when no step uses it, the task stays tied to recipe start.
+- A heat-up task may depend on a recipe step (action) via the recipe equipment entry's optional `beforeStepId`. When unset, the first recipe step that uses the appliance is the default target; when no step uses it, the task stays tied to recipe start. Explicit preheat tasks without `beforeStepId` also target the first step using their equipment, and every task that uses an appliance waits for that appliance's heat-up task to finish before starting.
 - An ingredient state requirement may declare `beforeStepId`; otherwise it targets the first step that uses the ingredient, falling back to recipe start.
 - Explicit preparation tasks may declare `beforeStepId`; otherwise they stay tied to recipe start.
 - A targeted advance task ends when its target step starts: its start offset is target step start minus its duration. Untargeted tasks end at recipe start (offset zero).
@@ -37,7 +37,7 @@ Out of scope: live countdown timers or alerts for heat-up and resting during coo
 
 ### Ingredient state requirements
 
-- A recipe ingredient may carry one state requirement with a German label, an optional description and an optional duration in minutes.
+- A recipe ingredient may carry one state requirement with a German label, an optional description, an optional duration in minutes and an optional `activity` (`busy` for hands-on work such as rinsing, `waiting` for passive states such as draining, soaking or reaching room temperature).
 - Requirements cover states such as room temperature, draining, rinsing or soaking.
 - Ingredients without a requirement generate no task and show no badge.
 - Each requirement generates an advance task linked to the ingredient, with the ingredient name and requirement label as task title.
@@ -74,7 +74,7 @@ Out of scope: live countdown timers or alerts for heat-up and resting during coo
 
 ### Authoring and validation
 
-- The Recipe Editor ingredient form edits the state requirement label, description, duration and target step.
+- The Recipe Editor ingredient form edits the state requirement label, description, duration, activity and target step.
 - The Recipe Editor equipment selection edits the per-recipe heat-up override and target step; preparation tasks can also select a target step.
 - The editor equipment database form edits the catalog heat-up default.
 - Recipe validation reports a missing requirement label, negative durations or heat-up times and unknown or empty step references.
@@ -88,5 +88,5 @@ Out of scope: live countdown timers or alerts for heat-up and resting during coo
 - A recipe ingredient with room temperature, draining or rinsing shows its badge in the check-in, a hint on recipe detail and a checkable preparation task scheduled from its target step.
 - Ticking an optional appliance with a catalog heat-up time adds its heat-up task and raises the effective lead time only where the target step starts before the heat-up can finish.
 - An oven override of zero removes the heat-up task and its lead-time contribution.
-- Assistant and menu timelines place targeted tasks to finish at the target step start.
+- Assistant and menu timelines place targeted tasks to finish at the target step start, treat heat-up tasks as waiting with zero active time and gate appliance use until heat-up completes.
 - All seed recipes remain valid and build successfully.

@@ -120,3 +120,12 @@ Status: Accepted
 Decision: Non-concurrent cooking steps form one ordered dependency chain across all sequential phases. Concurrent steps and steps with explicit `dependsOnStepIds` are excluded from the chain and rely on the explicit dependency graph.
 
 Consequences: Lane delays in an earlier phase push all later phases, preventing oven baking or final serving from starting while preparation is still running; the timeline matches the recipe step workflow.
+
+
+## D-016: Three-state activity model and tool readiness
+
+Status: Accepted
+
+Decision: Activities are classified as `busy` (hands-on work), `waiting` (passive time where the person is free for other work, such as preheating, machine processes or resting) or `blocked` (waiting while nothing else is ready or overlapping in that lane, including handoff waits and holding until serving). Recipe authors can set an explicit `activity: busy | waiting` on ingredients, preparation tasks, subtasks, cooking steps, step variants and processings; otherwise heating, resting and passive process keywords classify as waiting and active actions such as cutting, stirring or mixing classify as busy. Generated heat-up tasks are waiting with zero active minutes, so they occupy the appliance but never block a human lane. Any task using a tool depends on that tool's heat-up task finishing before it starts, and shared equipment occupancy spans full task spans including heating and passive process time in the assistant and menu schedulers.
+
+Consequences: Timelines and schedules show whether a participant is working, idle with capacity for other work, or genuinely blocked, while appliances are ready before use and never double-booked. Predictive text classification stays deterministic and can be overridden per recipe item in the editor.

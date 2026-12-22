@@ -20,6 +20,15 @@ import type {
 
 export const PREPARATION_HOUSEWORK_THRESHOLD_MINUTES = 60;
 
+export function isEquipmentHeatUpTask(task: {
+  title: string;
+  description?: string;
+  instruction?: string;
+}): boolean {
+  const text = `${task.title} ${task.description ?? ''} ${task.instruction ?? ''}`.toLowerCase();
+  return /vorheiz|aufheiz/.test(text);
+}
+
 export function effectiveHeatUpMinutes(
   entry: RecipeEquipment,
   catalogItem?: EquipmentItem,
@@ -108,6 +117,7 @@ export function ingredientPrepTasks(recipe: Recipe): PreparationTask[] {
       title: `${ingredient.name}: ${label}`,
       description: requirement.description,
       durationMinutes: requirement.durationMinutes,
+      ...(requirement.activity ? { activity: requirement.activity } : {}),
       ingredientIds: [ingredient.id],
       ...(beforeStepId ? { beforeStepId } : {}),
     });
@@ -141,6 +151,7 @@ export function heatUpTasks(
       id: `heatup:${entry.id}`,
       title: `${equipmentName(catalog, entry.id)} vorheizen`,
       durationMinutes: minutes,
+      activity: 'waiting',
       equipmentIds: [entry.id],
       ...(beforeStepId ? { beforeStepId } : {}),
     });
@@ -157,6 +168,7 @@ export function heatUpTasks(
       id: `heatup:${equipmentId}`,
       title: `${equipmentName(catalog, equipmentId)} vorheizen`,
       durationMinutes: minutes,
+      activity: 'waiting',
       equipmentIds: [equipmentId],
       beforeStepId,
     });
@@ -199,9 +211,17 @@ export function preparationChecklist(
       })),
     };
   };
+  const normalizeHeatTaskTarget = (task: PreparationTask): PreparationTask => {
+    if (task.beforeStepId?.trim() || !isEquipmentHeatUpTask(task)) return task;
+    for (const equipmentId of task.equipmentIds ?? []) {
+      const stepId = firstStepUsingEquipment(recipe, equipmentId, selected, catalog);
+      if (stepId) return { ...task, beforeStepId: stepId };
+    }
+    return task;
+  };
   return [
     ...heatUpTasks(recipe, catalog, selected),
-    ...recipe.preparation,
+    ...recipe.preparation.map(normalizeHeatTaskTarget),
     ...ingredientPrepTasks(recipe),
   ].map(adaptTask);
 }

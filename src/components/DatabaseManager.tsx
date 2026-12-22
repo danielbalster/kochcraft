@@ -964,6 +964,25 @@ export function DatabaseManager({
                           onChange={(event) => patchSelected({ action: event.target.value || undefined })}
                         />
                       </label>
+                      <label className="field">
+                        <span>Aktivität</span>
+                        <select
+                          className="select"
+                          value={(selected as StoredProcessingItem).activity ?? ''}
+                          onChange={(event) =>
+                            patchSelected({
+                              activity:
+                                event.target.value === 'busy' || event.target.value === 'waiting'
+                                  ? event.target.value
+                                  : undefined,
+                            })
+                          }
+                        >
+                          <option value="">Automatisch</option>
+                          <option value="busy">Arbeit</option>
+                          <option value="waiting">Warten</option>
+                        </select>
+                      </label>
                       <label className="field field-wide">
                         <span>Beschreibung</span>
                         <textarea

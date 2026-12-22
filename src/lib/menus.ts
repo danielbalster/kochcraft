@@ -5,13 +5,16 @@ import {
   pipelineRatesMatch,
   taskActiveMinutes,
   taskActivity,
+  taskScheduleActivity,
   taskSpanMinutes,
+  taskWaitActivity,
   taskWaitMinutes,
+  waitActivityForInterval,
 } from './assistants.ts';
 import { normalizeAllergenIds, orderAllergenIds, recipeAllergenIds } from './allergens.ts';
 import { DIET_FLAG_ORDER, dietFlagLabels, normalizeDietFlags, recipeDietFlags } from './dietary.ts';
 import { compileRecipe, hasCompiler, isCompilerSelectionReady, resolveCompilerSelection } from './foodCompiler.ts';
-import { effectiveLeadTimeMinutes } from './prepRequirements.ts';
+import { effectiveLeadTimeMinutes, isEquipmentHeatUpTask } from './prepRequirements.ts';
 import {
   formatMinutes,
   getSelectedEquipment,
@@ -22,6 +25,7 @@ import {
 import { resolveSubRecipes } from './subRecipes.ts';
 import type {
   AllergenItem,
+  AssistantTaskActivity,
   EquipmentItem,
   Menu,
   MenuCourse,
@@ -556,6 +560,7 @@ function buildEntryBundle(
           }))
         : undefined,
       durationMinutes: task.durationMinutes,
+      activity: task.activity,
       productionRate: task.productionRate ? { ...task.productionRate } : undefined,
       startOffsetMinutes: 0,
       ingredientIds: [...task.ingredientIds],
@@ -692,6 +697,19 @@ function buildMenuDependencies(tasks: MenuTask[], entries: MenuPlanEntry[]): Dep
       if (task.key === lastStepKey) continue;
       if ((successors.get(task.key)?.size ?? 0) === 0 && lastStepKey) {
         addDep(lastStepKey, task.key);
+      }
+    }
+    const readinessTasks = entryTasks.filter(
+      (task) => task.kind === 'preparation' && isEquipmentHeatUpTask(task) && task.equipmentIds.length > 0,
+    );
+    for (const readiness of readinessTasks) {
+      for (const equipmentId of readiness.equipmentIds) {
+        for (const task of entryTasks) {
+          if (task.key === readiness.key) continue;
+          if (!task.equipmentIds.includes(equipmentId)) continue;
+          if (task.kind === 'preparation' && isEquipmentHeatUpTask(task)) continue;
+          addDep(task.key, readiness.key);
+        }
       }
     }
     const rated = entryTasks.filter((task) => task.productionRate && task.productionRate.itemCount > 0);
@@ -1261,8 +1279,19 @@ export function menuTaskWaitMinutes(task: MenuTask): number {
   return taskWaitMinutes(task);
 }
 
-export function menuTaskActivity(task: MenuTask): 'busy' | 'waiting' {
+export function menuTaskActivity(task: MenuTask): AssistantTaskActivity {
   return taskActivity(task);
+}
+
+export function menuTaskWaitActivity(task: MenuTask, roleTasks: MenuTask[]): 'waiting' | 'blocked' | null {
+  return taskWaitActivity(task, roleTasks);
+}
+
+export function menuTaskScheduleActivity(
+  task: MenuTask,
+  roleTasks: MenuTask[],
+): ReturnType<typeof taskScheduleActivity> {
+  return taskScheduleActivity(task, roleTasks);
 }
 
 export function menuHandoffsForTask(plan: MenuPlan, key: string): MenuHandoff[] {
@@ -1296,6 +1325,7 @@ export function deriveMenuLaneWaits(plan: MenuPlan, roleId: string): MenuLaneWai
       startMinutes: start,
       endMinutes: end,
       reason: 'process',
+      activity: waitActivityForInterval(start, end, tasks, task),
       taskKey: task.key,
       label: task.backgroundTimer?.label ?? `${task.title}: Prozess läuft`,
     });
@@ -1328,6 +1358,7 @@ export function deriveMenuLaneWaits(plan: MenuPlan, roleId: string): MenuLaneWai
         startMinutes: waitStart,
         endMinutes: waitEnd,
         reason: 'handoff',
+        activity: waitActivityForInterval(waitStart, waitEnd, tasks),
         taskKey: task.key,
         handoffId: latestHandoff.id,
         label: `Wartet auf ${latestHandoff.label}`,
@@ -1343,6 +1374,7 @@ export function deriveMenuLaneWaits(plan: MenuPlan, roleId: string): MenuLaneWai
       startMinutes: lastEnd,
       endMinutes: 0,
       reason: 'holding',
+      activity: waitActivityForInterval(lastEnd, 0, tasks),
       label: 'Warten bis zum Servieren',
     });
   }

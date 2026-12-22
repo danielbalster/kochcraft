@@ -62,3 +62,12 @@ Status: Accepted
 Decision: Each advance task contributes `max(0, duration - targetStartMinutes)` to the effective lead time; untargeted tasks contribute their full duration because their target start is zero. The manual lead time remains a floor.
 
 Consequences: Advance work that fits into earlier active recipe time no longer inflates lead time. The flow graph and assistant/menu schedules use the same target offsets so all views stay consistent.
+
+
+## D-010: Heat-up and resting states are waiting and gate tool use
+
+Status: Accepted
+
+Decision: Generated and explicit heat-up tasks carry `activity: waiting` and zero active minutes, so the scheduler does not reserve a participant lane during heating while equipment occupancy covers the full span. Ingredient requirement tasks and preparation items can declare `activity: busy | waiting`; passive states such as draining, soaking, cooling or reaching room temperature default to waiting, active preparation such as rinsing, washing or cutting stays busy. Explicit preheat tasks without `beforeStepId` default their target to the first step using their equipment, and every other task using that appliance depends on the heat-up task finishing in both the assistant and menu dependency graphs.
+
+Consequences: Preheating and resting periods can overlap other human work and appear as free or blocked waiting in Gantt diagrams, while appliances are never used before they reach operating state.

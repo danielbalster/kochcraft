@@ -37,3 +37,5 @@ Approval: pending user approval
 
 - Refine editor forms, database workflows or the machine interface on request.
 - User-created, overridden and deleted recipes and database entries blended with project master data are implemented in `specs/user-content/`.
+
+- Ingredient requirements, preparation tasks, Unterschritte, cooking steps, step variants and processings carry an optional `activity` (`busy` or `waiting`) with `Aktivität` selectors in the editor and normalization on import.

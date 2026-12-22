@@ -9,14 +9,15 @@ import {
   roleById,
   roleTasks,
   taskActiveMinutes,
-  taskActivity,
   taskEndOffset,
+  taskScheduleActivity,
   taskSpanMinutes,
+  taskWaitActivity,
   taskWaitMinutes,
 } from '../lib/assistants';
 import { formatMinutes } from '../lib/recipes';
 import { timelineAxisTicks } from '../lib/timelineTicks';
-import type { AssistantPlan, AssistantTask } from '../lib/types';
+import type { AssistantPlan, AssistantTask, AssistantTaskActivity } from '../lib/types';
 import { useTimelineViewport } from '../lib/useTimelineViewport';
 
 interface AssistantPlanTimelineProps {
@@ -29,7 +30,13 @@ function offsetLabel(minutes: number): string {
   return `+${formatMinutes(Math.round(minutes))}`;
 }
 
-function taskTooltip(plan: AssistantPlan, task: AssistantTask): string {
+function activityLabel(activity: AssistantTaskActivity): string {
+  if (activity === 'busy') return 'Arbeit';
+  if (activity === 'blocked') return 'Warten (blockiert)';
+  return 'Warten (frei)';
+}
+
+function taskTooltip(plan: AssistantPlan, task: AssistantTask, roleTasks: AssistantTask[]): string {
   const roleName = (id: string) => roleById(plan, id)?.name ?? id;
   const deliveries = deliveriesForTask(plan, task.id).map(
     (handoff) => `Liefern bis ${offsetLabel(handoff.deadlineOffsetMinutes)} an ${roleName(handoff.toRoleId)}`,
@@ -38,7 +45,7 @@ function taskTooltip(plan: AssistantPlan, task: AssistantTask): string {
     task.title,
     `Start ${offsetLabel(task.startOffsetMinutes)}`,
     `Ende ${offsetLabel(taskEndOffset(task))}`,
-    taskActivity(task) === 'waiting' ? 'Warten' : 'Arbeit',
+    activityLabel(taskScheduleActivity(task, roleTasks)),
     ...(task.substeps && task.substeps.length > 0
       ? [`Unterschritte: ${task.substeps.map((substep) => substep.title).join(', ')}`]
       : []),
@@ -123,10 +130,20 @@ export function AssistantPlanTimeline({
     const handoffWaits = deriveLaneWaits(plan, role.id).filter(
       (wait) => wait.reason === 'handoff',
     );
+    const taskStates = new Map(
+      tasks.map((task) => [
+        task.id,
+        {
+          activity: taskScheduleActivity(task, tasks),
+          waitActivity: taskWaitActivity(task, tasks),
+        },
+      ]),
+    );
     const deliveries = plan.handoffs.filter((handoff) => handoff.fromRoleId === role.id);
     return {
       role,
       tasks,
+      taskStates,
       rowLayout,
       handoffWaits,
       deliveries,
@@ -134,6 +151,7 @@ export function AssistantPlanTimeline({
       height: rowLayout.rowCount * 46 + 8,
     };
   });
+  const roleTaskLists = new Map(plan.roles.map((role) => [role.id, roleTasks(plan, role.id)]));
 
   return (
     <div className="plan-timeline">
@@ -223,7 +241,7 @@ export function AssistantPlanTimeline({
               })}
             </div>
 
-            {roleRows.map(({ role, tasks, rowLayout, handoffWaits, deliveries, height }) => (
+            {roleRows.map(({ role, tasks, taskStates, rowLayout, handoffWaits, deliveries, height }) => (
               <div
                 className={`plan-lane-track${dragOverRole === role.id ? ' plan-lane-track-drop' : ''}`}
                 key={role.id}
@@ -245,9 +263,9 @@ export function AssistantPlanTimeline({
                 {handoffWaits.map((wait) => (
                   <span
                     key={wait.id}
-                    className="plan-lane-wait-handoff"
+                    className={`plan-lane-wait-handoff plan-lane-wait-${wait.activity}`}
                     style={spanStyle(wait.startMinutes, wait.endMinutes, 1.5)}
-                    title={`${wait.label} · ${offsetLabel(wait.startMinutes)} bis ${offsetLabel(wait.endMinutes)}`}
+                    title={`${wait.label} · ${wait.activity === 'blocked' ? 'blockiert' : 'frei'} · ${offsetLabel(wait.startMinutes)} bis ${offsetLabel(wait.endMinutes)}`}
                   />
                 ))}
                 {tasks.map((task) => {
@@ -256,7 +274,9 @@ export function AssistantPlanTimeline({
                   const span = Math.max(taskSpanMinutes(task), 0);
                   const active = taskActiveMinutes(task);
                   const wait = taskWaitMinutes(task);
-                  const activity = taskActivity(task);
+                  const taskState = taskStates.get(task.id);
+                  const activity = taskState?.activity ?? 'busy';
+                  const waitActivity = taskState?.waitActivity;
                   const activePercent = span > 0 ? (active / span) * 100 : 100;
                   const waitPercent = span > 0 ? (wait / span) * 100 : 0;
                   const hasSubsteps = Boolean(task.substeps && task.substeps.length > 0);
@@ -277,7 +297,7 @@ export function AssistantPlanTimeline({
                         setDraggingTask(null);
                         setDragOverRole(null);
                       }}
-                      title={taskTooltip(plan, task)}
+                      title={taskTooltip(plan, task, tasks)}
                     >
                       {!hasSubsteps ? (
                         <>
@@ -287,7 +307,7 @@ export function AssistantPlanTimeline({
                           />
                           {wait > 0 ? (
                             <span
-                              className="plan-lane-task-wait"
+                              className={`plan-lane-task-wait${waitActivity === 'blocked' ? ' plan-lane-task-wait-blocked' : ''}`}
                               style={{ left: `${activePercent}%`, width: `${waitPercent}%` }}
                             />
                           ) : null}
@@ -298,6 +318,7 @@ export function AssistantPlanTimeline({
                           title={task.title}
                           substeps={task.substeps}
                           collapsed={collapsed}
+                          blockedWait={waitActivity === 'blocked'}
                           onToggle={() => toggleGroup(task.id)}
                         />
                       ) : (
@@ -330,11 +351,11 @@ export function AssistantPlanTimeline({
           </li>
           <li>
             <span className="plan-legend-swatch plan-legend-wait-process" />
-            Warten auf Prozess oder Gerät
+            Warten (frei – andere Arbeit möglich)
           </li>
           <li>
-            <span className="plan-legend-swatch plan-legend-wait-handoff" />
-            Warten auf Lieferung oder Übergabe
+            <span className="plan-legend-swatch plan-legend-wait-blocked" />
+            Warten (blockiert – nichts anderes bereit)
           </li>
           <li>
             <span className="plan-legend-swatch plan-legend-delivery" />
@@ -377,7 +398,7 @@ export function AssistantPlanTimeline({
             const phaseName = task.phaseId ? phaseNames?.get(task.phaseId) : undefined;
             const kindLabel =
               task.kind === 'preparation' ? 'Vorbereitung' : phaseName ?? 'Kochen';
-            const activity = taskActivity(task);
+            const activity = taskScheduleActivity(task, roleTaskLists.get(task.roleId) ?? [task]);
             const waitMinutes = taskWaitMinutes(task);
             const deliveries = deliveriesForTask(plan, task.id);
             const waitings = handoffsForTask(plan, task.id);
@@ -386,12 +407,16 @@ export function AssistantPlanTimeline({
                 <div className="plan-task-main">
                   <div className="plan-task-title-row">
                     <strong>{task.title}</strong>
-                    <span className={`pill ${activity === 'waiting' ? 'pill-optional' : 'pill-soft'}`}>
-                      {activity === 'waiting'
+                    <span className={`pill ${activity === 'blocked' ? 'pill-blocked' : activity === 'waiting' ? 'pill-optional' : 'pill-soft'}`}>
+                      {activity === 'blocked'
                         ? waitMinutes > 0
-                          ? `Warten ${formatMinutes(Math.round(waitMinutes))}`
-                          : 'Warten'
-                        : 'Arbeit'}
+                          ? `Warten blockiert ${formatMinutes(Math.round(waitMinutes))}`
+                          : 'Warten blockiert'
+                        : activity === 'waiting'
+                          ? waitMinutes > 0
+                            ? `Warten frei ${formatMinutes(Math.round(waitMinutes))}`
+                            : 'Warten frei'
+                          : 'Arbeit'}
                     </span>
                     {task.substeps && task.substeps.length > 0 ? (
                       <span className="pill pill-soft">{task.substeps.length} Unterschritte</span>

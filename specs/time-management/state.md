@@ -16,9 +16,11 @@ Approval: pending user approval
 - Tasks and groups can be dragged between lanes or reassigned with a role selector; assignments persist and feed the shared assistant plan and QR payload.
 - Non-concurrent cooking steps stay strictly ordered across sequential phases, so a delayed preparation step cannot overlap baking or serving steps; later phases start from the real end of the previous step.
 - Automatic distribution reset restores derived role assignment.
-- Processings reference entries carry editable action verbs and preparation Unterschritte are editable in the recipe editor.
+- Processings reference entries carry editable action verbs and an optional activity type, and preparation Unterschritte are editable in the recipe editor with activity selectors.
+- Activities distinguish busy work, free waiting (heating, resting and machine processes where another task can run) and blocked waiting (nothing else ready, handoffs and holding until serving). Heat-up tasks are waiting with zero active time, tool use waits for the tool heat-up to finish, and full-span equipment occupancy is enforced in the scheduler.
+- The Gantt legend, task pills, tooltips and bar fills label Arbeit, Warten (frei) and Warten (blockiert).
 - Navigation back to ingredients, forward to equipment selection and into the assistants QR setup.
-- Targeted tests cover substep derivation, explicit Unterschritte, processings vocabulary, grouped work steps, whole-group assignments, scheduling, handoffs, waits and busy/waiting classification.
+- Targeted tests cover substep derivation, explicit Unterschritte, processings vocabulary, grouped work steps, whole-group assignments, scheduling, handoffs, waits, three-state activity classification and tool-readiness gating.
 
 ## Open Questions
 

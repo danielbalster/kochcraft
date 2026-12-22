@@ -480,6 +480,7 @@ function normalizeCollectionItem<T extends StoredItem>(
     description: typeof record.description === 'string' ? record.description : undefined,
     note: typeof record.note === 'string' ? record.note : undefined,
     action: typeof record.action === 'string' && record.action.trim() ? record.action.trim() : undefined,
+    activity: record.activity === 'busy' || record.activity === 'waiting' ? record.activity : undefined,
     ...meta,
   };
   return item as T;

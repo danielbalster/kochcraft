@@ -7,11 +7,13 @@ export function PlanGroupContent({
   substeps,
   collapsed,
   onToggle,
+  blockedWait = false,
 }: {
   title: string;
   substeps: TaskSubstep[];
   collapsed: boolean;
   onToggle: () => void;
+  blockedWait?: boolean;
 }) {
   return (
     <>
@@ -52,7 +54,9 @@ export function PlanGroupContent({
             ]
               .filter(Boolean)
               .join(' · ');
-            const activity = taskActivity(substep);
+            const intrinsicActivity = taskActivity(substep);
+            const activity =
+              intrinsicActivity === 'busy' ? 'busy' : blockedWait ? 'blocked' : 'waiting';
             return (
               <span
                 key={`${substep.id}-${index}`}

@@ -33,3 +33,7 @@
 - [x] Add preparation-to-preparation, step-to-step and step-to-preparation dependency fields with validation.
 - [x] Carry dependencies through normalization, sub-recipe prefixing, compiler copying, assistant and menu scheduling.
 - [x] Add editable production rates to preparation tasks and cooking steps with normalization and validation.
+
+- [x] Add optional `activity` (`busy` | `waiting`) to ingredient requirements, preparation tasks, Unterschritte, cooking steps, variants and processings with normalization in recipe and database imports.
+- [x] Add `Aktivität` selectors (`Automatisch`, `Arbeit`, `Warten`) to the ingredient requirement, preparation task, Unterschritt, step, variant and processing database forms.
+- [x] Run type check, tests and production build.

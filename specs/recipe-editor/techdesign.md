@@ -110,3 +110,11 @@ Drafts are stored in the `recipeDrafts` IndexedDB object store through `getRecip
 
 - Add an editor entry link to the application shell when the workspace is implemented.
 - Update the recipe index file in the repository when a new recipe is published.
+
+
+## Activity authoring
+
+- `IngredientPrepRequirement`, `PreparationTask`, `PreparationSubtask`, `CookingStep`, `StepVariant` and `ProcessingItem` carry optional `activity?: 'busy' | 'waiting'`; assistant and menu tasks and substeps carry it through plan derivation.
+- `normalizeImportedRecipe()` and `parseImportedDatabase()` keep only valid `busy` or `waiting` values and drop others, so automatic classification applies.
+- `ActivitySelect` in `RecipeEditorForms.tsx` renders `Automatisch`, `Arbeit` and `Warten` for ingredient requirements, preparation tasks, Unterschritte, steps and step variants; the processing database form offers the same selector.
+- Steps resolve variant activity through `resolveStep()`, and plan derivation propagates task or step activity onto generated substeps.

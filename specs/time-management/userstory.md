@@ -66,9 +66,10 @@ As a participant, I want tasks to show when they start, when they must be delive
 Acceptance criteria:
 - Each task shows its start time and end time.
 - Delivering tasks show the delivery deadline and receiving role.
-- Busy time and process waiting time are visually distinct on task bars.
-- Gaps waiting for a delivery or handover are highlighted and explained.
-- A legend labels busy, process wait, handoff wait and delivery deadlines.
+- Busy work, free waiting where another task can run, and blocked waiting where nothing else is ready are visually distinct on task bars and substeps.
+- Preheating and resting periods appear as free waiting and leave the participant lane available for other tasks; heating tasks carry no active minutes.
+- Gaps waiting for a delivery or handover are highlighted as blocked unless another task overlaps them and are explained in the tooltip.
+- A legend labels busy work, free waiting, blocked waiting and delivery deadlines.
 
 ## US-9: Navigate the Gantt timeline
 

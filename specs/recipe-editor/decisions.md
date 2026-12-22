@@ -175,3 +175,12 @@ Status: Accepted
 Decision: Preparation tasks carry `dependsOnPreparationIds`; cooking steps carry `dependsOnStepIds` and `dependsOnPreparationIds` alongside the existing preparation `beforeStepId` step dependency. The editor validates unknown, self-referencing and cyclic references. Assistant and menu schedulers add dependency edges so dependent tasks wait for their prerequisites across roles and lanes, while existing same-phase step order and ingredient handoffs remain.
 
 Consequences: Authors can express real kitchen order beyond list position, including steps that need specific preparations or other steps and preparations that build on other preparations. Reordering changes default order and tie-breaking, while explicit dependencies remain authoritative.
+
+
+## D-023: Activity authoring for work and waiting time
+
+Status: Accepted
+
+Decision: Ingredient preparation requirements, preparation tasks, preparation Unterschritte, cooking steps, step variants and `Processings` entries can declare an optional `activity` of `busy` or `waiting`; an empty value keeps automatic classification from timers, substeps and German action keywords. The editor forms expose an `Aktivität` selector with `Automatisch`, `Arbeit` and `Warten`, and import normalization keeps only valid values.
+
+Consequences: Authors can mark passive states such as draining, soaking, resting or heating as waiting and hands-on actions such as stirring, rinsing or cutting as busy, overriding heuristics deterministically across timelines and schedulers.

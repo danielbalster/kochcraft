@@ -49,3 +49,8 @@
 - [x] Add editor target step selectors, normalization and validation for step references.
 - [x] Show target step hints on recipe detail, prep checklist, time plan and flow graph context.
 - [x] Add targeted tests for target detection, lead-time overflow, flow placement, assistant and menu scheduling and validation.
+
+- [x] Add explicit `activity` metadata to ingredient requirements, preparation tasks, subtasks, cooking steps, variants and processings with normalization and editor selectors.
+- [x] Mark generated and explicit heat-up tasks as waiting with zero active time, and default explicit preheat tasks to the first step using their equipment.
+- [x] Add equipment readiness dependencies and full-span equipment occupancy to assistant and menu schedulers.
+- [x] Extend targeted tests for waiting classification, explicit ingredient activity and preheat targeting; run type check, tests and build.

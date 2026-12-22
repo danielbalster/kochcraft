@@ -4436,6 +4436,18 @@ ol {
   border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
 }
 
+.plan-lane-task-blocked {
+  border-color: color-mix(in srgb, var(--danger) 45%, var(--border));
+}
+
+.plan-lane-task-wait-blocked {
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--danger) 28%, var(--surface)) 0 5px,
+    color-mix(in srgb, var(--danger) 12%, var(--surface)) 5px 10px
+  );
+}
+
 .plan-lane-task-label {
   position: relative;
   z-index: 1;
@@ -4524,6 +4536,14 @@ ol {
     135deg,
     color-mix(in srgb, var(--danger) 25%, transparent) 0 4px,
     transparent 4px 8px
+  );
+}
+
+.plan-legend-wait-blocked {
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--danger) 30%, var(--surface)) 0 4px,
+    color-mix(in srgb, var(--danger) 12%, var(--surface)) 4px 8px
   );
 }
 
@@ -6211,6 +6231,15 @@ ol {
   );
 }
 
+.plan-lane-substep-blocked {
+  border-color: color-mix(in srgb, var(--danger) 45%, var(--border));
+  background: repeating-linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--danger) 30%, var(--surface)) 0 4px,
+    color-mix(in srgb, var(--danger) 12%, var(--surface)) 4px 8px
+  );
+}
+
 .plan-lane-substep-label {
   overflow: hidden;
   color: var(--text);
@@ -6613,4 +6642,9 @@ ol {
 
 .recipe-rating-badge .star-rating-star.active {
   opacity: 1;
+}
+
+.pill-blocked {
+  background: color-mix(in srgb, var(--danger) 16%, transparent);
+  color: var(--danger);
 }

@@ -8,9 +8,10 @@ import {
   menuRoleById,
   menuRoleTasks,
   menuTaskActiveMinutes,
-  menuTaskActivity,
   menuTaskEndOffset,
+  menuTaskScheduleActivity,
   menuTaskSpanMinutes,
+  menuTaskWaitActivity,
   menuTaskWaitMinutes,
   menuTimeLabel,
 } from '../lib/menus';
@@ -18,7 +19,7 @@ import { layoutTimelineRows } from '../lib/assistants';
 import { formatMinutes } from '../lib/recipes';
 import { timelineAxisTicks } from '../lib/timelineTicks';
 import { useTimelineViewport } from '../lib/useTimelineViewport';
-import type { MenuPlan, MenuTask } from '../lib/types';
+import type { AssistantTaskActivity, MenuPlan, MenuTask } from '../lib/types';
 
 interface MenuPlanTimelineProps {
   plan: MenuPlan;
@@ -26,7 +27,13 @@ interface MenuPlanTimelineProps {
   onCommentChange?: (taskKey: string, comment: string) => void;
 }
 
-function taskTooltip(plan: MenuPlan, task: MenuTask): string {
+function activityLabel(activity: AssistantTaskActivity): string {
+  if (activity === 'busy') return 'Arbeit';
+  if (activity === 'blocked') return 'Warten (blockiert)';
+  return 'Warten (frei)';
+}
+
+function taskTooltip(plan: MenuPlan, task: MenuTask, roleTasks: MenuTask[]): string {
   const roleName = (id: string) => menuRoleById(plan, id)?.name ?? id;
   const timeLabel = (offset: number) => menuTimeLabel(offset, plan.serveAt);
   const entry = plan.entries.find((item) => item.id === task.entryId);
@@ -53,7 +60,7 @@ function taskTooltip(plan: MenuPlan, task: MenuTask): string {
     `${entry ? `${entry.courseTitle}: ${entry.recipe.title}` : task.recipeId} – ${task.title}`,
     `Start ${timeLabel(task.startOffsetMinutes)}`,
     `Ende ${timeLabel(menuTaskEndOffset(task))}`,
-    menuTaskActivity(task) === 'waiting' ? 'Warten' : 'Arbeit',
+    activityLabel(menuTaskScheduleActivity(task, roleTasks)),
     ...(task.substeps && task.substeps.length > 0
       ? [`Unterschritte: ${task.substeps.map((substep) => substep.title).join(', ')}`]
       : []),
@@ -146,10 +153,20 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
     const waits = deriveMenuLaneWaits(plan, role.id).filter(
       (wait) => wait.reason === 'handoff' || wait.reason === 'holding',
     );
+    const taskStates = new Map(
+      tasks.map((task) => [
+        task.key,
+        {
+          activity: menuTaskScheduleActivity(task, tasks),
+          waitActivity: menuTaskWaitActivity(task, tasks),
+        },
+      ]),
+    );
     const deliveries = plan.handoffs.filter((handoff) => handoff.fromRoleId === role.id);
     return {
       role,
       tasks,
+      taskStates,
       rowLayout,
       tone: roleTone(roleIndex),
       waits,
@@ -157,6 +174,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
       height: rowLayout.rowCount * 46 + 8,
     };
   });
+  const roleTaskLists = new Map(plan.roles.map((role) => [role.id, menuRoleTasks(plan, role.id)]));
 
   return (
     <div className="plan-timeline menu-plan-timeline">
@@ -246,7 +264,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
               })}
             </div>
 
-            {roleRows.map(({ role, tasks, rowLayout, waits, deliveries, height }) => (
+            {roleRows.map(({ role, tasks, taskStates, rowLayout, waits, deliveries, height }) => (
               <div
                 className={`plan-lane-track${dragOverRole === role.id ? ' plan-lane-track-drop' : ''}`}
                 key={role.id}
@@ -268,9 +286,9 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                 {waits.map((wait) => (
                   <span
                     key={wait.id}
-                    className={`plan-lane-wait-${wait.reason === 'holding' ? 'holding' : 'handoff'}`}
+                    className={`plan-lane-wait-${wait.reason === 'holding' ? 'holding' : 'handoff'} plan-lane-wait-${wait.activity}`}
                     style={spanStyle(wait.startMinutes, wait.endMinutes, 1.5)}
-                    title={`${wait.label} · ${timeLabel(wait.startMinutes)} bis ${timeLabel(wait.endMinutes)}`}
+                    title={`${wait.label} · ${wait.activity === 'blocked' ? 'blockiert' : 'frei'} · ${timeLabel(wait.startMinutes)} bis ${timeLabel(wait.endMinutes)}`}
                   />
                 ))}
                 {tasks.map((task) => {
@@ -279,7 +297,9 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                   const span = Math.max(menuTaskSpanMinutes(task), 0);
                   const active = menuTaskActiveMinutes(task);
                   const wait = menuTaskWaitMinutes(task);
-                  const activity = menuTaskActivity(task);
+                  const taskState = taskStates.get(task.key);
+                  const activity = taskState?.activity ?? 'busy';
+                  const waitActivity = taskState?.waitActivity;
                   const activePercent = span > 0 ? (active / span) * 100 : 100;
                   const waitPercent = span > 0 ? (wait / span) * 100 : 0;
                   const hasSubsteps = Boolean(task.substeps && task.substeps.length > 0);
@@ -300,7 +320,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                         setDraggingTask(null);
                         setDragOverRole(null);
                       }}
-                      title={taskTooltip(plan, task)}
+                      title={taskTooltip(plan, task, tasks)}
                     >
                       {!hasSubsteps ? (
                         <>
@@ -310,7 +330,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                           />
                           {wait > 0 ? (
                             <span
-                              className="plan-lane-task-wait"
+                              className={`plan-lane-task-wait${waitActivity === 'blocked' ? ' plan-lane-task-wait-blocked' : ''}`}
                               style={{ left: `${activePercent}%`, width: `${waitPercent}%` }}
                             />
                           ) : null}
@@ -321,6 +341,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                           title={task.title}
                           substeps={task.substeps}
                           collapsed={collapsed}
+                          blockedWait={waitActivity === 'blocked'}
                           onToggle={() => toggleGroup(task.key)}
                         />
                       ) : (
@@ -351,15 +372,11 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
           </li>
           <li>
             <span className="plan-legend-swatch plan-legend-wait-process" />
-            Warten auf Prozess oder Gerät
+            Warten (frei – andere Arbeit möglich)
           </li>
           <li>
-            <span className="plan-legend-swatch plan-legend-wait-handoff" />
-            Warten auf Lieferung oder Übergabe
-          </li>
-          <li>
-            <span className="plan-legend-swatch plan-legend-holding" />
-            Warten bis zum Servieren
+            <span className="plan-legend-swatch plan-legend-wait-blocked" />
+            Warten (blockiert – nichts anderes bereit)
           </li>
           <li>
             <span className="plan-legend-swatch plan-legend-delivery" />
@@ -416,7 +433,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                   .filter(Boolean)
               : [];
             const kindLabel = task.kind === 'preparation' ? 'Vorbereitung' : 'Kochen';
-            const activity = menuTaskActivity(task);
+            const activity = menuTaskScheduleActivity(task, roleTaskLists.get(task.roleId) ?? [task]);
             const waitMinutes = menuTaskWaitMinutes(task);
             const deliveries = menuDeliveriesForTask(plan, task.key);
             const waitings = menuHandoffsForTask(plan, task.key);
@@ -425,12 +442,16 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                 <div className="plan-task-main">
                   <div className="plan-task-title-row">
                     <strong>{task.title}</strong>
-                    <span className={`pill ${activity === 'waiting' ? 'pill-optional' : 'pill-soft'}`}>
-                      {activity === 'waiting'
+                    <span className={`pill ${activity === 'blocked' ? 'pill-blocked' : activity === 'waiting' ? 'pill-optional' : 'pill-soft'}`}>
+                      {activity === 'blocked'
                         ? waitMinutes > 0
-                          ? `Warten ${formatMinutes(Math.round(waitMinutes))}`
-                          : 'Warten'
-                        : 'Arbeit'}
+                          ? `Warten blockiert ${formatMinutes(Math.round(waitMinutes))}`
+                          : 'Warten blockiert'
+                        : activity === 'waiting'
+                          ? waitMinutes > 0
+                            ? `Warten frei ${formatMinutes(Math.round(waitMinutes))}`
+                            : 'Warten frei'
+                          : 'Arbeit'}
                     </span>
                     {task.substeps && task.substeps.length > 0 ? (
                       <span className="pill pill-soft">{task.substeps.length} Unterschritte</span>

@@ -145,3 +145,12 @@ Status: Accepted
 Decision: The assistant dependency graph chains every non-concurrent cooking step to the previous non-concurrent step across sequential phases, not only within the same phase. Concurrent steps and steps with explicit `dependsOnStepIds` remain outside this chain.
 
 Consequences: A delayed preparation step can no longer overlap later baking or serving steps; later phases wait for the actual end of the previous step rather than relying on nominal phase offsets. Recipe content avoids duplicating generic preparation tasks that repeat the first cooking step, keeping the task list and timeline free of repeated work.
+
+
+## D-019: Three-state activity and tool readiness in the shared plan
+
+Status: Accepted
+
+Decision: `AssistantTaskActivity` adds schedule-derived `blocked` to intrinsic `busy` and `waiting`. Tasks carry an optional explicit `activity` from recipe tasks, subtasks, steps, variants, ingredient requirements and processings; otherwise preheating/heating, resting and passive process phrases classify as waiting and active verbs as busy. Preheat and heat-up tasks have zero active minutes and reserve only their equipment. `buildTaskDependencies()` adds a readiness edge from every equipment heat-up task to every other task using that equipment, and `scheduleAssistantTasks()` tracks full-span single-capacity equipment intervals alongside active lane intervals. `taskScheduleActivity()` and `taskWaitActivity()` mark waiting as free when another active task in the lane overlaps it and as blocked otherwise; lane waits carry the same activity state.
+
+Consequences: Preheating and resting never appear as human busy time, other tasks can fill the waiting gap, appliances cannot be used before they are ready, and timelines show whether waiting leaves room for other work or is blocked.

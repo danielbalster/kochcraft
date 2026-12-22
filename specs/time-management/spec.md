@@ -63,9 +63,12 @@ Out of scope: calendar integration, scheduling reminders, automatic timeline edi
 
 ### Busy and waiting times
 
-- Busy time covers active work such as peeling, cutting, mixing or cleaning.
-- Waiting time covers passive process waits such as simmering, baking, resting, proofing or soaking, and gaps where a lane waits for a delivery or handover from another lane.
-- Busy and waiting portions of task bars and handoff wait gaps are visually distinct and labeled in the legend.
+- Busy activity covers hands-on work such as peeling, cutting, stirring, mixing or cleaning.
+- Waiting (free) activity covers passive time where the participant can do something else: preheating and appliance heat-up, baking, simmering, resting, proofing, soaking or machine processes. Waiting tasks do not reserve human lane availability, so other ready work can overlap them; they still occupy their appliance.
+- Blocked waiting covers time where a participant waits and nothing else is ready, including delivery or handover gaps and holding until serving, and passive waits with no overlapping work in the same lane.
+- Recipe items can declare explicit `activity` (`busy` or `waiting`); otherwise heating, resting and passive process verbs classify as waiting while active actions classify as busy. Generated heat-up tasks are waiting with zero active minutes.
+- Appliances cannot be used before they are ready: every task using a tool waits for that tool's heat-up task to finish before starting.
+- Busy, free waiting and blocked waiting portions of task bars, substep segments and lane wait gaps are visually distinct and labeled in the legend.
 - Grouped work steps derive their busy or waiting state and active time from their substeps, so mixed steps keep active work time in scheduling.
 - Overlapping task spans in a role lane are stacked on separate sub-rows so bars never overlay each other.
 - Wait gaps name the dependency they wait for in their tooltip and task details.

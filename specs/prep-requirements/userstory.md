@@ -45,3 +45,14 @@ Acceptance criteria:
 - The equipment database form edits the catalog heat-up default.
 - Validation reports missing labels, negative durations and unknown target steps.
 - JSON import and export and the machine interface preserve the fields.
+
+
+## US-6: Heating and resting as waiting time
+
+As a cook, I want preheating and resting periods to count as waiting rather than active work, and appliances to be unavailable until heated, so that I can do other tasks while heating and never use a tool too early.
+
+Acceptance criteria:
+- Generated and explicit preheat tasks are waiting with zero active minutes and occupy the appliance for their full duration.
+- Tasks using an appliance start only after the appliance's heat-up task finishes.
+- Ingredient states and tasks can be marked busy or waiting; passive states such as draining, soaking or room temperature count as waiting while rinsing, washing and cutting count as work.
+- Explicit preheat tasks without a target step target the first step using their equipment.

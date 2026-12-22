@@ -905,6 +905,7 @@ export function resolveStep(
         ...step,
         instruction: variant.instruction,
         durationMinutes: variant.durationMinutes ?? step.durationMinutes,
+        activity: variant.activity ?? step.activity,
         equipmentState: variant.equipmentState ?? step.equipmentState,
         equipmentIds:
           variant.equipmentIds ?? substituteEquipmentIds(step.equipmentIds, variantKey, catalog),

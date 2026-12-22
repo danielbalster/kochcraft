@@ -125,3 +125,9 @@ Out of scope: server-side upload, automatic git commits, user accounts, collabor
 - `window.kochcraft` exposes the persisted global dietary filter and accepts strict dietary filters for catalog recipes and database ingredients.
 
 - Long lists of ingredients, preparation tasks with Unterschritte and steps use collapsible cards operated by touch and pointer: each card shows a summary line when collapsed and expands to its form fields, with per-item and bulk expand/collapse controls for phone, tablet and desktop. Newly added items open automatically and all three lists support reordering with up/down controls.
+
+
+### Activity metadata
+
+- Ingredient state requirements, preparation tasks, Unterschritte, cooking steps, step variants and `Processings` entries can declare an optional activity of `busy` (hands-on work) or `waiting` (passive time where the cook can do something else); empty keeps automatic classification.
+- Import normalization preserves valid activity values and discards invalid ones.

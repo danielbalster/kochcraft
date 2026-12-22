@@ -41,3 +41,11 @@
 - [x] Add wheel and pinch zoom, pointer-drag panning on non-draggable timeline background and a fixed lane label column to the shared Gantt timeline.
 - [x] Raise timeline zoom to 16×, move compact zoom controls into the legend row and draw zoom-dependent minute ruler ticks with dynamic major and minor intervals.
 - [x] Make the left lane description column collapsible to a narrow colored-dot rail with a header toggle, defaulting collapsed on narrow phone layouts and persisted locally.
+
+## Three-State Activity and Tool Readiness Addition
+
+- [x] Add explicit `activity` metadata, normalization and editor selectors across task, step, variant, ingredient requirement and processing sources.
+- [x] Implement intrinsic busy/waiting classification with zero active minutes for heating and resting and schedule-derived free/blocked waiting helpers.
+- [x] Add equipment readiness dependencies and full-span equipment occupancy to the assistant scheduler.
+- [x] Update timeline bars, substep styles, wait classes, pills, tooltips and legend to Arbeit, Warten (frei) and Warten (blockiert).
+- [x] Add targeted tests for activity classification, blocked versus free waiting, heating lanes, tool readiness and equipment gating; run type check, tests and build.

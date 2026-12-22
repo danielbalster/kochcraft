@@ -757,6 +757,8 @@ test('targeted advance tasks schedule backwards from their dependent step', () =
   assert.ok(heatUp);
   assert.ok(Math.abs(menuTaskEndOffset(heatUp) - bakeStep.startOffsetMinutes) < 0.001);
   assert.ok(Math.abs(heatUp.startOffsetMinutes - (bakeStep.startOffsetMinutes - 15)) < 0.001);
+  assert.equal(heatUp.activity, 'waiting');
+  assert.equal(menuTaskActiveMinutes(heatUp), 0);
   assert.equal(plan.startBeforeServeMinutes, 80);
 });
 

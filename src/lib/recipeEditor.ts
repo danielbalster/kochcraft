@@ -12,6 +12,7 @@ import type {
   StepTest,
   StepTestKind,
   StepVariant,
+  TaskActivity,
 } from './types';
 
 export interface DraftImage {
@@ -150,6 +151,10 @@ function normalizeOptionalRef(value: unknown): string | undefined {
   return typeof value === 'string' && value.trim() ? value.trim() : undefined;
 }
 
+function normalizeActivity(value: unknown): TaskActivity | undefined {
+  return value === 'busy' || value === 'waiting' ? value : undefined;
+}
+
 function normalizePrepRequirement(value: unknown): IngredientPrepRequirement | undefined {
   if (!value || typeof value !== 'object') return undefined;
   const record = value as Record<string, unknown>;
@@ -161,8 +166,9 @@ function normalizePrepRequirement(value: unknown): IngredientPrepRequirement | u
       ? record.durationMinutes
       : undefined;
   const beforeStepId = normalizeOptionalRef(record.beforeStepId);
-  if (!label.trim() && !description && durationMinutes === undefined && !beforeStepId) return undefined;
-  return { label, description, durationMinutes, beforeStepId };
+  const activity = normalizeActivity(record.activity);
+  if (!label.trim() && !description && durationMinutes === undefined && !beforeStepId && !activity) return undefined;
+  return { label, description, durationMinutes, beforeStepId, activity };
 }
 
 function normalizeHeatUp(value: unknown): number | undefined {
@@ -223,6 +229,7 @@ export function normalizeStepTests(value: unknown): StepTest[] | undefined {
 function normalizeStepVariant(variant: StepVariant): StepVariant {
   return {
     ...variant,
+    activity: normalizeActivity(variant.activity),
     equipmentIds: normalizeIdList(variant.equipmentIds),
     tests: normalizeStepTests(variant.tests),
   };
@@ -281,6 +288,7 @@ function normalizeProductionRate(value: unknown): ProductionRate | undefined {
 function normalizeCookingStep<T extends CookingStep>(step: T): T {
   return {
     ...step,
+    activity: normalizeActivity(step.activity),
     productionRate: normalizeProductionRate(step.productionRate),
     dependsOnStepIds: normalizeRelationIds(step.dependsOnStepIds),
     dependsOnPreparationIds: normalizeRelationIds(step.dependsOnPreparationIds),
@@ -310,6 +318,7 @@ function normalizePreparationSubtask(value: unknown): PreparationSubtask | null 
         ? record.description
         : undefined,
     durationMinutes,
+    activity: normalizeActivity(record.activity),
     processings: normalizeIdList(record.processings),
     ingredientIds: normalizeIdList(record.ingredientIds),
     equipmentIds: normalizeIdList(record.equipmentIds),
@@ -325,6 +334,7 @@ function normalizePreparationTask(task: PreparationTask): PreparationTask {
     : [];
   return {
     ...task,
+    activity: normalizeActivity(task.activity),
     productionRate: normalizeProductionRate(task.productionRate),
     beforeStepId: normalizeOptionalRef(task.beforeStepId),
     dependsOnPreparationIds: normalizeRelationIds(task.dependsOnPreparationIds),

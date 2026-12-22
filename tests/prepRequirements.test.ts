@@ -61,13 +61,24 @@ test('heat-up tasks respect selection and explicit preheat tasks', () => {
   assert.deepEqual(mandatoryOnly.map((task) => task.id), ['heatup:backofen']);
   assert.equal(mandatoryOnly[0].title, 'Backofen vorheizen');
   assert.equal(mandatoryOnly[0].durationMinutes, 15);
+  assert.equal(mandatoryOnly[0].activity, 'waiting');
 
   const withPlancha = heatUpTasks(recipe, catalog, ['backofen', 'plancha']);
   assert.deepEqual(withPlancha.map((task) => task.id), ['heatup:backofen', 'heatup:plancha']);
 
   const explicit = sampleRecipe();
+  explicit.steps[0].equipmentIds = ['backofen'];
   explicit.preparation.push({ id: 'ofen', title: 'Backofen vorheizen', durationMinutes: 10, equipmentIds: ['backofen'] });
   assert.deepEqual(heatUpTasks(explicit, catalog).map((task) => task.id), []);
+  const targeted = preparationChecklist(explicit, catalog).find((task) => task.id === 'ofen');
+  assert.equal(targeted?.beforeStepId, 's1');
+  const ingredientWait = sampleRecipe();
+  ingredientWait.ingredients[0].prepRequirement = {
+    label: 'Zimmertemperatur',
+    durationMinutes: 30,
+    activity: 'waiting',
+  };
+  assert.equal(ingredientPrepTasks(ingredientWait)[0].activity, 'waiting');
 });
 
 test('ingredient requirements generate tasks and merge into checklist order', () => {

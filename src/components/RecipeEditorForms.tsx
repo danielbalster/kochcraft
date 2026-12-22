@@ -24,9 +24,36 @@ import type {
   StepVariant,
   StoredIngredient,
   StoredProcessingItem,
+  TaskActivity,
 } from '../lib/types';
 
 const CUSTOM_OPTION = '__custom__';
+
+function ActivitySelect({
+  value,
+  onChange,
+}: {
+  value?: TaskActivity;
+  onChange: (next: TaskActivity | undefined) => void;
+}) {
+  return (
+    <select
+      className="select"
+      value={value ?? ''}
+      onChange={(event) =>
+        onChange(
+          event.target.value === 'busy' || event.target.value === 'waiting'
+            ? event.target.value
+            : undefined,
+        )
+      }
+    >
+      <option value="">Automatisch</option>
+      <option value="busy">Arbeit</option>
+      <option value="waiting">Warten</option>
+    </select>
+  );
+}
 
 function moveEntry<T>(items: T[], index: number, direction: -1 | 1): T[] {
   const target = index + direction;
@@ -408,8 +435,8 @@ export function IngredientListEditor({
     const label = merged.label.trim();
     const description = merged.description?.trim() ? merged.description : undefined;
     const beforeStepId = merged.beforeStepId?.trim() ? merged.beforeStepId : undefined;
-    const next = label || description || merged.durationMinutes !== undefined || beforeStepId
-      ? { label, description, durationMinutes: merged.durationMinutes, beforeStepId }
+    const next = label || description || merged.durationMinutes !== undefined || beforeStepId || merged.activity
+      ? { label, description, durationMinutes: merged.durationMinutes, beforeStepId, activity: merged.activity }
       : undefined;
     update(index, { prepRequirement: next });
   };
@@ -613,6 +640,13 @@ export function IngredientListEditor({
                         durationMinutes: e.target.value === '' ? undefined : Number(e.target.value),
                       })
                     }
+                  />
+                </label>
+                <label className="field">
+                  <span>Aktivität</span>
+                  <ActivitySelect
+                    value={ingredient.prepRequirement?.activity}
+                    onChange={(activity) => updateRequirement(index, { activity })}
                   />
                 </label>
                 <label className="field field-wide">
@@ -1206,6 +1240,13 @@ export function PreparationListEditor({
                     }
                   />
                 </label>
+                <label className="field">
+                  <span>Aktivität</span>
+                  <ActivitySelect
+                    value={task.activity}
+                    onChange={(activity) => update(index, { activity })}
+                  />
+                </label>
                 <ProductionRateEditor
                   rate={task.productionRate}
                   durationMinutes={task.durationMinutes}
@@ -1350,6 +1391,13 @@ export function PreparationListEditor({
                                 durationMinutes: e.target.value === '' ? undefined : Number(e.target.value),
                               })
                             }
+                          />
+                        </label>
+                        <label className="field">
+                          <span>Aktivität</span>
+                          <ActivitySelect
+                            value={subtask.activity}
+                            onChange={(activity) => updateSubtask(index, subtaskIndex, { activity })}
                           />
                         </label>
                         <label className="field">
@@ -1761,6 +1809,13 @@ export function StepListEditor({
                   onChange={(productionRate) => update(index, { productionRate })}
                 />
                 <label className="field">
+                  <span>Aktivität</span>
+                  <ActivitySelect
+                    value={step.activity}
+                    onChange={(activity) => update(index, { activity })}
+                  />
+                </label>
+                <label className="field">
                   <span>Gerätezustand</span>
                   <input
                     className="input"
@@ -1942,6 +1997,13 @@ export function StepListEditor({
                                   durationMinutes: e.target.value === '' ? undefined : Number(e.target.value),
                                 })
                               }
+                            />
+                          </label>
+                          <label className="field">
+                            <span>Aktivität</span>
+                            <ActivitySelect
+                              value={variant.activity}
+                              onChange={(activity) => setVariant(key, { ...variant, activity })}
                             />
                           </label>
                           <label className="field">

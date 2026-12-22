@@ -16,11 +16,14 @@ import {
   pipelineProducerLatestStart,
   productionRateTotalMinutes,
   roleTasks,
+  scheduleAssistantTasks,
   splitPreparationTask,
   taskActiveMinutes,
   taskActivity,
   taskEndOffset,
+  taskScheduleActivity,
   taskSpanMinutes,
+  taskWaitActivity,
   taskWaitMinutes,
 } from '../src/lib/assistants.ts';
 import type { AssistantScenario, AssistantTask, EquipmentItem, ProcessingItem, Recipe } from '../src/lib/types.ts';
@@ -986,4 +989,124 @@ test('production rate validation checks setup plus items against duration', () =
   const messages = validateRecipe(recipe).map((issue) => issue.message).join(' | ');
   assert.match(messages, /Produktionsrate/);
   assert.match(messages, /Dauer ist aber 10 Minuten/);
+});
+
+
+test('distinguishes free waiting from blocked waiting and keeps heating out of the human lane', () => {
+  const baseTask: AssistantTask = {
+    id: 'base',
+    kind: 'preparation',
+    sourceId: 'base',
+    roleId: 'chef',
+    title: 'Zwiebeln schneiden',
+    instruction: 'Zwiebeln schneiden.',
+    durationMinutes: 5,
+    startOffsetMinutes: 0,
+    ingredientIds: [],
+    equipmentIds: [],
+  };
+  const preheat: AssistantTask = {
+    ...baseTask,
+    id: 'preheat',
+    title: 'Backofen vorheizen',
+    instruction: 'Backofen auf 200 Grad vorheizen.',
+    durationMinutes: 15,
+    activity: 'waiting',
+    equipmentIds: ['backofen'],
+  };
+  const explicitWait: AssistantTask = {
+    ...baseTask,
+    id: 'explicit-wait',
+    title: 'Zwiebeln schneiden',
+    instruction: 'Zwiebeln schneiden.',
+    durationMinutes: 10,
+    activity: 'waiting',
+  };
+  const explicitBusy: AssistantTask = {
+    ...baseTask,
+    id: 'explicit-busy',
+    title: 'Teig ruhen lassen',
+    instruction: 'Teig ruhen lassen.',
+    durationMinutes: 10,
+    activity: 'busy',
+  };
+  assert.equal(taskActivity(preheat), 'waiting');
+  assert.equal(taskActiveMinutes(preheat), 0);
+  assert.equal(taskActiveMinutes(explicitWait), 0);
+  assert.equal(taskActivity(explicitBusy), 'busy');
+  assert.equal(taskActiveMinutes(explicitBusy), 10);
+  assert.equal(taskScheduleActivity(preheat, [preheat]), 'blocked');
+  assert.equal(taskScheduleActivity(preheat, [preheat, baseTask]), 'waiting');
+  assert.equal(taskWaitActivity(preheat, [preheat]), 'blocked');
+  assert.equal(taskWaitActivity(preheat, [preheat, baseTask]), 'waiting');
+});
+
+test('scheduler lets other work fill heating waits and gates tool use until the tool is ready', () => {
+  const preheat: AssistantTask = {
+    id: 'prep:heatup:backofen',
+    kind: 'preparation',
+    sourceId: 'heatup:backofen',
+    roleId: 'chef',
+    title: 'Backofen vorheizen',
+    instruction: 'Backofen vorheizen.',
+    durationMinutes: 15,
+    startOffsetMinutes: 0,
+    earliestStartMinutes: 0,
+    ingredientIds: [],
+    equipmentIds: ['backofen'],
+  };
+  const stepA: AssistantTask = {
+    id: 'step:a',
+    kind: 'step',
+    sourceId: 'a',
+    roleId: 'chef',
+    title: 'Gratin backen',
+    instruction: 'Gratin im Ofen backen.',
+    durationMinutes: 20,
+    startOffsetMinutes: 0,
+    earliestStartMinutes: 0,
+    ingredientIds: [],
+    equipmentIds: ['backofen'],
+    concurrent: true,
+  };
+  const stepB: AssistantTask = {
+    ...stepA,
+    id: 'step:b',
+    sourceId: 'b',
+    roleId: 'assist-1',
+    title: 'Brötchen aufbacken',
+    instruction: 'Brötchen im Ofen aufbacken.',
+    durationMinutes: 5,
+  };
+  const prep: AssistantTask = {
+    id: 'prep:zwiebeln',
+    kind: 'preparation',
+    sourceId: 'zwiebeln',
+    roleId: 'chef',
+    title: 'Zwiebeln schneiden',
+    instruction: 'Zwiebeln schneiden.',
+    durationMinutes: 10,
+    startOffsetMinutes: 0,
+    earliestStartMinutes: 0,
+    ingredientIds: [],
+    equipmentIds: [],
+  };
+  const tasks = [preheat, stepA, stepB, prep];
+  const roles = [
+    { id: 'chef', name: 'Chef', kind: 'chef' as const, taskIds: [] },
+    { id: 'assist-1', name: 'Assistenz 1', kind: 'assistant' as const, taskIds: [] },
+  ];
+  scheduleAssistantTasks(tasks, roles);
+  const preheatTask = tasks.find((task) => task.id === preheat.id)!;
+  const taskA = tasks.find((task) => task.id === stepA.id)!;
+  const taskB = tasks.find((task) => task.id === stepB.id)!;
+  const prepTask = tasks.find((task) => task.id === prep.id)!;
+  assert.equal(preheatTask.startOffsetMinutes, 0);
+  assert.ok(taskA.startOffsetMinutes >= 15);
+  assert.ok(taskB.startOffsetMinutes >= 15);
+  const firstOven = taskA.startOffsetMinutes <= taskB.startOffsetMinutes ? taskA : taskB;
+  const secondOven = firstOven === taskA ? taskB : taskA;
+  assert.ok(secondOven.startOffsetMinutes >= firstOven.startOffsetMinutes + (firstOven.durationMinutes ?? 0));
+  assert.equal(prepTask.startOffsetMinutes, 0);
+  assert.ok(taskScheduleActivity(preheatTask, [preheatTask, prepTask]) === 'waiting');
 });

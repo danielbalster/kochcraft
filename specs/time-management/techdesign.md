@@ -24,6 +24,8 @@ Assistant planning data:
 - `TaskSubstep`: id, title, instruction, optional duration, optional processings, ingredient ids, equipment ids and optional tests; carried as `substeps` on grouped `AssistantTask` and `MenuTask` entries.
 - `PreparationTask.subtasks`: optional explicit editable Unterschritte with id, title, description, duration, `processings` ids, ingredient ids and equipment ids.
 - `ProcessingItem.action`: optional action verb on editable `Processings` entries used to recognize cooking actions.
+- `TaskActivity = 'busy' | 'waiting'` with optional `activity` on ingredient requirements, preparation tasks, preparation subtasks, cooking steps, step variants, processings, assistant tasks and menu tasks. `AssistantTaskActivity` adds the schedule-derived state `'blocked'`.
+- `AssistantLaneWait.activity` and `MenuLaneWait.activity` carry `'waiting' | 'blocked'` for each derived wait segment.
 
 ## Helpers
 
@@ -37,7 +39,9 @@ Assistant planning data:
 - `scheduleAssistantTasks()` orders tasks by dependencies, earliest recipe offsets, lane availability and active time; passive waits do not block the lane; preparation tasks with a `beforeStepId` are placed backwards from the target step start and block that step until finished.
 - `flowPhasesWithLead()` positions advance tasks at `lead + targetStart - duration` using shared step start offsets, so targeted heat-up and requirement bars sit just before their dependent step and can appear inside the active timeline when lead is zero.
 - The effective lead time derives from each advance task's overflow past its target step start, with manual lead time as floor.
-- `taskActivity()`, `taskSpanMinutes()`, `taskActiveMinutes()` and `taskWaitMinutes()` classify busy versus waiting time and background timers.
+- `taskActivity()`, `taskSpanMinutes()`, `taskActiveMinutes()` and `taskWaitMinutes()` classify busy versus waiting time from explicit `activity`, background timers, substeps or text heuristics; preheat/heating tasks are waiting with zero active minutes.
+- `taskWaitActivity()`, `taskScheduleActivity()` and `waitActivityForInterval()` derive free (`waiting`) versus `blocked` waiting from whether another active task in the same lane overlaps the waiting interval. `deriveLaneWaits()` and `deriveMenuLaneWaits()` attach the derived activity state to each wait.
+- `scheduleAssistantTasks()` tracks single-capacity equipment intervals over full task spans including heating and passive process time; `buildTaskDependencies()` and `buildMenuDependencies()` add readiness edges from each tool heat-up task to every other task using that equipment.
 - `deriveLaneWaits()` computes handoff wait gaps and process waits for a lane.
 - `useProcessings()` loads the editable processing reference database for plan derivation.
 
@@ -60,12 +64,12 @@ Assistant planning data:
 - One row per role (`Chef` first, then assistant roles) with a lane label in a fixed, collapsible left column and a horizontal time track in a shared horizontal scroll container; only the timeline axis and tracks move and zoom.
 - `useTimelineViewport()` drives the shared viewport: 1×–16× zoom with anchor preservation via compact legend buttons, non-passive wheel and pointer pinch, viewport width measurement, plus pointer-drag panning on the background that skips draggable tasks, work step groups and interactive controls; it also remembers the collapsed lane description rail, which defaults collapsed on narrow screens.
 - `timelineAxisTicks()` in `src/lib/timelineTicks.ts` selects labeled major intervals and unlabeled minor subdivisions from pixels per minute so the axis behaves like a minute ruler from hours down to single minutes.
-- Task bars are positioned by start offset and total span, with an active busy fill and a patterned waiting fill for process waits.
+- Task bars are positioned by start offset and total span, with an active busy fill, a light patterned free-waiting fill and a red patterned blocked-waiting fill; each wait segment derives its state from overlapping active work in the same lane.
 - Group task bars render a neutral frame with the work step title, an expand/collapse toggle and nested substep segments proportional to their durations; each substep segment uses the busy or waiting fill from `taskActivity()`. Substeps are not draggable or assignable; dragging the group moves the whole work step.
 - Handoff waits render as patterned background segments between or before tasks; delivery deadlines render as markers on the delivering lane.
 - Task bars and groups are draggable between lanes; dropping calls the assignment callback. The assignment list below offers a role selector per task or group for touch and keyboard use and lists Unterschritte as non-interactive instructions.
 - Each task row shows start, end, activity state, delivery deadlines and incoming handoff waits in German.
-- A legend distinguishes work, process wait, handoff wait and delivery deadline in both themes.
+- A legend distinguishes work, free waiting, blocked waiting and delivery deadlines in both themes; task pills and tooltips label the three activity states in German.
 - The axis uses shared tick steps and remains readable on narrow screens.
 
 ## Persistence

@@ -159,3 +159,12 @@ Status: Accepted
 Decision: Menu plans carry preparation work steps with explicit or derived Unterschritte as one `MenuTask` with nested `substeps`. Menu Gantt timelines render them as collapsible group bars with nested substep segments; groups are dragged, assigned, commented and handed off as a whole, while Unterschritte remain instructions.
 
 Consequences: Global role assignment and backward scheduling treat a work step as one unit. Menu task keys use the work step group key and QR payload assignments remain stable across recipient devices.
+
+
+## D-020: Three-state activity and appliance readiness in the backward schedule
+
+Status: Accepted
+
+Decision: Menu tasks inherit the shared `activity` model: `busy` hands-on work, `waiting` free passive time (preheating, baking, resting, machine processes) with zero active time for heating and rest, and `blocked` wait intervals where nothing else is ready. Backward scheduling keeps passive waits off lane busy time while shared equipment occupancy covers full task spans including heating and passive process time. Every task using an appliance depends on that appliance's heat-up task finishing first, and explicit preheat tasks without a target step default to the first step using their equipment. Task bars, lane waits, task pills, tooltips and the timeline legend show Arbeit, Warten (frei) and Warten (blockiert).
+
+Consequences: Menu participants see whether they have capacity to help elsewhere during oven heating or resting phases, appliances are never double-booked or used before ready, and the backward global plan stays deterministic.

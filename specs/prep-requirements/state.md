@@ -11,8 +11,9 @@ Approval: pending user approval
 - Explicit preparation tasks can also declare a target step; untargeted tasks keep recipe start as target.
 - Heat-up, ingredient requirement and long explicit preparation tasks drive effective lead time through their overflow past the target step start, with the manual lead value as floor.
 - Effective lead time and advance tasks appear on recipe detail, ingredient check-in, prep checklist, time plan and flow graph; targeted bars appear at their reverse-scheduled position and can sit inside the active timeline when no lead is needed.
-- Assistant timelines and menu plans carry `beforeStepId` and schedule targeted tasks backwards from their dependent step.
-- Recipe Editor authors target steps for ingredients, equipment and preparation tasks; normalization and validation cover `.beforeStepId` references.
+- Assistant timelines and menu plans carry `beforeStepId` and schedule targeted tasks backwards from their dependent step. Heat-up and resting tasks are waiting with zero active minutes, explicit preheat tasks default to the first step using their equipment, and every task using an appliance waits for its heat-up task to finish; shared equipment occupancy covers full spans in the menu and assistant schedulers.
+- Ingredient requirements, preparation tasks, subtasks, steps, variants and processings support explicit `activity` (`busy` or `waiting`) with editor selectors and normalization.
+- Recipe Editor authors target steps and activity types for ingredients, preparation tasks, subtasks, steps, variants and processings; normalization and validation cover `.beforeStepId` references.
 - Seed equipment defaults and representative recipe requirements are in place; existing recipes get automatic step targeting from their step equipment and ingredient usage.
 - Type check, all tests and production build pass.
 

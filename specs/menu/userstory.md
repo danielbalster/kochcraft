@@ -26,8 +26,8 @@ As a home cook, I want one timeline across all menu recipes backwards from the s
 
 Acceptance criteria:
 - All entries finish their final active work at serving time; lead-time work is placed earlier.
-- Dependencies, participant lanes and shared single-capacity equipment do not conflict.
-- The plan shows start-before-serving, busy work and waiting times, with negative offsets to serving and clock times when a serving time is set.
+- Dependencies, participant lanes and shared single-capacity equipment do not conflict; tools are used only after their heat-up task has finished and shared equipment never overlaps over its full span.
+- The plan shows start-before-serving, busy work, free waiting where another task can run, and blocked waiting where nothing else is ready, with negative offsets to serving and clock times when a serving time is set.
 - Changing serving time, entries or assignments recomputes the schedule immediately.
 
 ## US-4: Cook the menu alone
@@ -143,3 +143,14 @@ Acceptance criteria:
 - Conflicting allergens and unmet dietary preferences produce German warnings such as `Achtung: enthält Gluten` or `Achtung: nicht vegetarisch`.
 - Warnings appear on the customization card, the entry card for affected guests, the guest section's conflict summary, the plate-label overview, role cards and the shared role view.
 - Warnings are informational and never block saving, scheduling or serving.
+
+
+## US-15: Distinguish free and blocked waiting in the menu timeline
+
+As a menu planner, I want preheating, resting and passive process waits to appear as free waiting that leaves participants available for other work, and blocked waits to be clearly marked, so that I can assign helpers efficiently.
+
+Acceptance criteria:
+- Heating, preheating, resting and passive process tasks do not block a participant lane and are not counted as active work.
+- When another active task overlaps a waiting period in the lane it is shown as free waiting; without overlapping work or while waiting for deliveries or serving it is shown as blocked.
+- Legend, task pills, tooltips and bars label Arbeit, Warten (frei) and Warten (blockiert).
+- Tasks using an appliance start only after its heat-up task and never overlap another task on the same single-capacity appliance.

@@ -147,3 +147,13 @@ Acceptance criteria:
 - Preparation tasks can depend on other preparation tasks; steps can depend on other steps and on preparation tasks.
 - Validation reports missing, self-referencing and cyclic dependencies in German.
 - Scheduling respects the dependencies across assistant lanes and menu timelines.
+
+
+## US-16: Mark activities as work or waiting
+
+As a recipe author, I want to mark ingredient states, preparation tasks, Unterschritte, steps and processings as work or waiting or leave them automatic, so that timelines and schedules treat them correctly.
+
+Acceptance criteria:
+- Ingredient requirements, preparation tasks, Unterschritte, steps, step variants and processings offer an `Aktivität` selector with `Automatisch`, `Arbeit` and `Warten`.
+- Automatic classification treats heating, resting and passive processes as waiting and active actions such as cutting or stirring as busy.
+- Explicit values survive import, export, compiler compilation and sub-recipe resolution and drive timeline styling and scheduling.

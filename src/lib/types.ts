@@ -2,6 +2,7 @@ export type Season = 'spring' | 'summer' | 'autumn' | 'winter';
 export type SeasonTag = Season | 'all';
 
 export type DietFlagKey = 'vegan' | 'vegetarian' | 'halal' | 'kosher';
+export type TaskActivity = 'busy' | 'waiting';
 
 export interface DietFlags {
   vegan?: boolean;
@@ -15,6 +16,7 @@ export interface IngredientPrepRequirement {
   description?: string;
   durationMinutes?: number;
   beforeStepId?: string;
+  activity?: TaskActivity;
 }
 
 export interface Ingredient extends DietFlags {
@@ -105,6 +107,7 @@ export interface ProcessingItem {
   description?: string;
   note?: string;
   action?: string;
+  activity?: TaskActivity;
 }
 
 export interface UnitItem {
@@ -235,6 +238,7 @@ export interface PreparationSubtask {
   title: string;
   description?: string;
   durationMinutes?: number;
+  activity?: TaskActivity;
   processings?: string[];
   ingredientIds?: string[];
   equipmentIds?: string[];
@@ -252,6 +256,7 @@ export interface PreparationTask {
   title: string;
   description?: string;
   durationMinutes?: number;
+  activity?: TaskActivity;
   productionRate?: ProductionRate;
   ingredientIds?: string[];
   equipmentIds?: string[];
@@ -275,6 +280,7 @@ export interface BackgroundTimerDefinition {
 export interface StepVariant {
   instruction: string;
   durationMinutes?: number;
+  activity?: TaskActivity;
   equipmentState?: string;
   equipmentIds?: string[];
   tests?: StepTest[];
@@ -286,6 +292,7 @@ export interface CookingStep {
   title: string;
   instruction: string;
   durationMinutes?: number;
+  activity?: TaskActivity;
   productionRate?: ProductionRate;
   concurrent?: boolean;
   dependsOnStepIds?: string[];
@@ -441,13 +448,15 @@ export interface RecipeState {
 
 export type AssistantTaskKind = 'preparation' | 'step';
 export type AssistantRoleKind = 'chef' | 'assistant';
-export type AssistantTaskActivity = 'busy' | 'waiting';
+export type AssistantTaskActivity = TaskActivity | 'blocked';
+export type LaneWaitActivity = 'waiting' | 'blocked';
 
 export interface TaskSubstep {
   id: string;
   title: string;
   instruction: string;
   durationMinutes?: number;
+  activity?: TaskActivity;
   processings?: string[];
   ingredientIds: string[];
   equipmentIds: string[];
@@ -465,6 +474,7 @@ export interface AssistantTask {
   parentTaskId?: string;
   substeps?: TaskSubstep[];
   durationMinutes?: number;
+  activity?: TaskActivity;
   productionRate?: ProductionRate;
   startOffsetMinutes: number;
   earliestStartMinutes?: number;
@@ -489,6 +499,7 @@ export interface AssistantLaneWait {
   startMinutes: number;
   endMinutes: number;
   reason: 'handoff' | 'process';
+  activity: LaneWaitActivity;
   taskId?: string;
   handoffId?: string;
   label: string;
@@ -621,6 +632,7 @@ export interface MenuTask {
   parentTaskKey?: string;
   substeps?: TaskSubstep[];
   durationMinutes?: number;
+  activity?: TaskActivity;
   productionRate?: ProductionRate;
   startOffsetMinutes: number;
   ingredientIds: string[];
@@ -657,6 +669,7 @@ export interface MenuLaneWait {
   startMinutes: number;
   endMinutes: number;
   reason: MenuLaneWaitReason;
+  activity: LaneWaitActivity;
   taskKey?: string;
   handoffId?: string;
   label: string;

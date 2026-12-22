@@ -1,5 +1,5 @@
 import { compileRecipe, hasCompiler, isCompilerSelectionReady, resolveCompilerSelection } from './foodCompiler.ts';
-import { preparationChecklist } from './prepRequirements.ts';
+import { isEquipmentHeatUpTask, preparationChecklist } from './prepRequirements.ts';
 import {
   getSelectedEquipment,
   normalizeText,
@@ -22,6 +22,7 @@ import type {
   ProductionRate,
   Recipe,
   StepTest,
+  TaskActivity,
 } from './types';
 
 export const MIN_ASSISTANTS = 1;
@@ -61,6 +62,7 @@ export interface PreparationSubtask {
   title: string;
   instruction: string;
   durationMinutes?: number;
+  activity?: TaskActivity;
   processings?: string[];
   ingredientIds: string[];
   equipmentIds: string[];
@@ -205,9 +207,10 @@ const ACTION_ADVERBS = new Set([
   'zwischen',
 ]);
 const PURE_WAIT_RE =
-  /\b(?:ruhen|gehen lassen|einweichen|ziehen lassen|marinieren|abkuhlen|kuhlen|kuhl|kalt stellen|stehen lassen|quellen|abtropfen|fermentieren)\b/;
+  /\b(?:ruhen|gehen lassen|einweichen|ziehen lassen|marinieren|abkuhlen|kuhlen|kuhl|kalt stellen|stehen lassen|quellen|abtropfen|fermentieren|antauen|auftauen|durchziehen)\b/;
 const PROCESS_WAIT_RE =
   /(vorheiz|aufheiz|backen|uberbacken|gratinieren|schmoren|kocheln|dampfen|garen|frittieren|timer)/;
+const HEAT_WAIT_RE = /(vorheiz|aufheiz)/;
 const GENERIC_PREP_RE =
   /(alle zutaten|wie in den schritten|arbeitsflache und|arbeitsplatz einrichten|zutaten vorbereiten)/;
 
@@ -337,6 +340,17 @@ function matchIngredientIds(text: string, recipe: Recipe): string[] {
   return matched;
 }
 
+function processingActivity(
+  ids: string[] | undefined,
+  processings: ProcessingItem[],
+): TaskActivity | undefined {
+  for (const id of ids ?? []) {
+    const explicit = processings.find((item) => item.id === id)?.activity;
+    if (explicit) return explicit;
+  }
+  return undefined;
+}
+
 export function splitPreparationTask(
   task: PreparationTask,
   recipe: Recipe,
@@ -370,6 +384,7 @@ export function splitPreparationTask(
         title: subtask.title,
         instruction: subtask.description?.trim() || subtask.title,
         durationMinutes: minutes,
+        activity: subtask.activity ?? processingActivity(subtask.processings, processings) ?? task.activity,
         processings: subtask.processings ? [...subtask.processings] : undefined,
         ingredientIds: subtask.ingredientIds ?? task.ingredientIds ?? [],
         equipmentIds: subtask.equipmentIds ?? task.equipmentIds ?? [],
@@ -385,6 +400,7 @@ export function splitPreparationTask(
       title: task.title,
       instruction: task.description ?? task.title,
       durationMinutes: task.durationMinutes,
+      activity: task.activity,
       ingredientIds: [...(task.ingredientIds ?? [])],
       equipmentIds: [...(task.equipmentIds ?? [])],
       tests: task.tests ? task.tests.map((test) => ({ ...test })) : undefined,
@@ -406,7 +422,7 @@ export function splitPreparationTask(
     recipe,
     task.ingredientIds ?? [],
     task.equipmentIds ?? [],
-  );
+  ).map((subtask) => ({ ...subtask, activity: task.activity }));
   return derived.length > 1 ? derived : single;
 }
 
@@ -449,6 +465,7 @@ export function splitStepTask(
       title: step.title,
       instruction: step.instruction,
       durationMinutes: step.durationMinutes,
+      activity: step.activity,
       ingredientIds: [...fallbackIngredientIds],
       equipmentIds: [...fallbackEquipmentIds],
     },
@@ -461,7 +478,7 @@ export function splitStepTask(
     recipe,
     fallbackIngredientIds,
     fallbackEquipmentIds,
-  );
+  ).map((subtask) => ({ ...subtask, activity: step.activity }));
   return derived.length > 1 ? derived : single;
 }
 
@@ -469,12 +486,14 @@ export type TaskSubstepTiming = {
   title: string;
   instruction: string;
   durationMinutes?: number;
+  activity?: TaskActivity;
 };
 
 export type TaskTimingLike = {
   title: string;
   instruction: string;
   durationMinutes?: number;
+  activity?: TaskActivity;
   productionRate?: ProductionRate;
   backgroundTimer?: { label: string; minutes: number; alertText?: string };
   substeps?: TaskSubstepTiming[];
@@ -539,23 +558,37 @@ export function pipelineProducerLatestStart(
   return latest;
 }
 
-function clauseActivity(title: string, instruction: string): AssistantTaskActivity {
+function clauseActivity(
+  title: string,
+  instruction: string,
+  explicit?: TaskActivity,
+): AssistantTaskActivity {
+  if (explicit === 'waiting') return 'waiting';
+  if (explicit === 'busy') return 'busy';
   const text = normalizeText(`${title} ${instruction}`);
   return PURE_WAIT_RE.test(text) || PROCESS_WAIT_RE.test(text) ? 'waiting' : 'busy';
 }
 
-function clauseActiveMinutes(title: string, instruction: string, span: number): number {
+function clauseActiveMinutes(
+  title: string,
+  instruction: string,
+  span: number,
+  explicit?: TaskActivity,
+): number {
   if (span <= 0) return 0;
+  if (explicit === 'waiting') return 0;
+  if (explicit === 'busy') return span;
   if (clauseActivity(title, instruction) === 'busy') return span;
   const text = normalizeText(`${title} ${instruction}`);
-  if (PURE_WAIT_RE.test(text)) return 0;
+  if (PURE_WAIT_RE.test(text) || HEAT_WAIT_RE.test(text)) return 0;
   return Math.min(2, span);
 }
 
 export function taskActivity(task: TaskTimingLike): AssistantTaskActivity {
+  if (task.activity === 'waiting' || task.activity === 'busy') return task.activity;
   if (task.backgroundTimer) return 'waiting';
   if (task.substeps && task.substeps.length > 0) {
-    return task.substeps.some((substep) => clauseActivity(substep.title, substep.instruction) === 'busy')
+    return task.substeps.some((substep) => clauseActivity(substep.title, substep.instruction, substep.activity) === 'busy')
       ? 'busy'
       : 'waiting';
   }
@@ -571,22 +604,70 @@ export function taskSpanMinutes(task: TaskTimingLike): number {
 export function taskActiveMinutes(task: TaskTimingLike): number {
   const span = taskSpanMinutes(task);
   if (span <= 0) return 0;
-  if (task.backgroundTimer) return Math.min(2, span);
+  if (task.activity === 'waiting') return 0;
+  if (task.activity === 'busy') return span;
+  if (task.backgroundTimer) {
+    const text = normalizeText(`${task.title} ${task.instruction}`);
+    return HEAT_WAIT_RE.test(text) ? 0 : Math.min(2, span);
+  }
   if (task.substeps && task.substeps.length > 0) {
     const active = task.substeps.reduce((sum, substep) => {
       const substepSpan =
         typeof substep.durationMinutes === 'number' && substep.durationMinutes > 0
           ? substep.durationMinutes
           : 0;
-      return sum + clauseActiveMinutes(substep.title, substep.instruction, substepSpan);
+      return sum + clauseActiveMinutes(substep.title, substep.instruction, substepSpan, substep.activity);
     }, 0);
     return Math.min(span, active);
   }
-  return clauseActiveMinutes(task.title, task.instruction, span);
+  return clauseActiveMinutes(task.title, task.instruction, span, task.activity);
 }
 
 export function taskWaitMinutes(task: TaskTimingLike): number {
   return Math.max(0, taskSpanMinutes(task) - taskActiveMinutes(task));
+}
+
+function intervalOverlaps(start: number, end: number, otherStart: number, otherEnd: number): boolean {
+  return start < otherEnd && otherStart < end;
+}
+
+export function waitActivityForInterval<T extends TaskTimingLike & { startOffsetMinutes: number }>(
+  start: number,
+  end: number,
+  roleTasks: T[],
+  excluded?: T,
+): 'waiting' | 'blocked' {
+  if (end <= start) return 'blocked';
+  const hasOtherWork = roleTasks.some((other) => {
+    if (other === excluded) return false;
+    const active = taskActiveMinutes(other);
+    if (active <= 0) return false;
+    return intervalOverlaps(other.startOffsetMinutes, other.startOffsetMinutes + active, start, end);
+  });
+  return hasOtherWork ? 'waiting' : 'blocked';
+}
+
+export function taskWaitActivity<T extends TaskTimingLike & { startOffsetMinutes: number }>(
+  task: T,
+  roleTasks: T[],
+): 'waiting' | 'blocked' | null {
+  const span = taskSpanMinutes(task);
+  const active = taskActiveMinutes(task);
+  if (span - active <= 0) return null;
+  return waitActivityForInterval(
+    task.startOffsetMinutes + active,
+    task.startOffsetMinutes + span,
+    roleTasks,
+    task,
+  );
+}
+
+export function taskScheduleActivity<T extends TaskTimingLike & { startOffsetMinutes: number }>(
+  task: T,
+  roleTasks: T[],
+): AssistantTaskActivity {
+  if (taskActiveMinutes(task) > 0) return 'busy';
+  return taskWaitActivity(task, roleTasks) ?? 'busy';
 }
 
 export interface TimelineRowEntry {
@@ -785,6 +866,7 @@ function buildTasks(
         title: subtask.title,
         instruction: subtask.instruction,
         durationMinutes: subtask.durationMinutes,
+        activity: subtask.activity ?? preparation.activity,
         productionRate: preparation.productionRate ? { ...preparation.productionRate } : undefined,
         startOffsetMinutes: 0,
         earliestStartMinutes: 0,
@@ -804,6 +886,7 @@ function buildTasks(
       title: subtask.title,
       instruction: subtask.instruction,
       durationMinutes: subtask.durationMinutes,
+      activity: subtask.activity,
       processings: subtask.processings ? [...subtask.processings] : undefined,
       ingredientIds: [...subtask.ingredientIds],
       equipmentIds: [...subtask.equipmentIds],
@@ -832,6 +915,7 @@ function buildTasks(
         groupSubsteps.map((subtask) => subtask.title).join(' · '),
       substeps: groupSubsteps,
       durationMinutes,
+      activity: preparation.activity,
       productionRate: preparation.productionRate ? { ...preparation.productionRate } : undefined,
       startOffsetMinutes: 0,
       earliestStartMinutes: 0,
@@ -867,6 +951,7 @@ function buildTasks(
             title: subtask.title,
             instruction: subtask.instruction,
             durationMinutes: subtask.durationMinutes,
+            activity: subtask.activity,
             processings: subtask.processings ? [...subtask.processings] : undefined,
             ingredientIds: [...subtask.ingredientIds],
             equipmentIds: [...subtask.equipmentIds],
@@ -886,6 +971,7 @@ function buildTasks(
       phaseId: step.phaseId,
       substeps: groupSubsteps,
       durationMinutes: resolved.durationMinutes,
+      activity: resolved.activity,
       productionRate: resolved.productionRate ? { ...resolved.productionRate } : undefined,
       startOffsetMinutes: startOffset,
       earliestStartMinutes: startOffset,
@@ -1107,6 +1193,19 @@ function buildTaskDependencies(tasks: AssistantTask[]): TaskDependencyGraph {
     const consumer = rated[index];
     if (pipelineRatesMatch(producer, consumer)) deps.get(consumer.id)!.add(producer.id);
   }
+  const readinessTasks = tasks.filter(
+    (task) => task.kind === 'preparation' && isEquipmentHeatUpTask(task) && task.equipmentIds.length > 0,
+  );
+  for (const readiness of readinessTasks) {
+    for (const equipmentId of readiness.equipmentIds) {
+      for (const task of tasks) {
+        if (task.id === readiness.id) continue;
+        if (!task.equipmentIds.includes(equipmentId)) continue;
+        if (task.kind === 'preparation' && isEquipmentHeatUpTask(task)) continue;
+        deps.get(task.id)!.add(readiness.id);
+      }
+    }
+  }
   const byId = new Map(tasks.map((task) => [task.id, task]));
   for (const task of tasks) {
     for (const depId of deps.get(task.id) ?? []) {
@@ -1125,6 +1224,7 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
   const byId = new Map(tasks.map((task) => [task.id, task]));
   const ends = new Map<string, number>();
   const laneBusy = new Map<string, Array<{ start: number; end: number }>>();
+  const equipmentBusy = new Map<string, Array<{ start: number; end: number }>>();
   const remaining = new Set(tasks.map((task) => task.id));
   const limit = tasks.length * tasks.length + tasks.length + 10;
 
@@ -1136,34 +1236,74 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
     laneBusy.set(roleId, list);
   };
 
-  const earliestLaneStart = (roleId: string, earliest: number, active: number): number => {
-    if (active <= 0) return earliest;
+  const addEquipmentIntervals = (task: AssistantTask, start: number) => {
+    const span = taskSpanMinutes(task);
+    if (span <= 0) return;
+    for (const equipmentId of new Set(task.equipmentIds)) {
+      const list = equipmentBusy.get(equipmentId) ?? [];
+      list.push({ start, end: start + span });
+      list.sort((a, b) => a.start - b.start);
+      equipmentBusy.set(equipmentId, list);
+    }
+  };
+
+  const conflictIntervals = (
+    task: AssistantTask,
+    roleId: string,
+    start: number,
+  ): Array<{ start: number; end: number; lane: boolean }> => {
+    const active = taskActiveMinutes(task);
+    const span = taskSpanMinutes(task);
+    const conflicts: Array<{ start: number; end: number; lane: boolean }> = [];
+    if (active > 0) {
+      for (const interval of laneBusy.get(roleId) ?? []) {
+        if (start < interval.end && start + active > interval.start) {
+          conflicts.push({ ...interval, lane: true });
+        }
+      }
+    }
+    if (span > 0) {
+      for (const equipmentId of new Set(task.equipmentIds)) {
+        for (const interval of equipmentBusy.get(equipmentId) ?? []) {
+          if (start < interval.end && start + span > interval.start) {
+            conflicts.push({ ...interval, lane: false });
+          }
+        }
+      }
+    }
+    return conflicts;
+  };
+
+  const earliestLaneStart = (task: AssistantTask, roleId: string, earliest: number): number => {
+    const active = taskActiveMinutes(task);
+    const span = taskSpanMinutes(task);
+    if (active <= 0 && span <= 0) return earliest;
     let start = earliest;
     for (let guard = 0; guard < 1000; guard += 1) {
-      const conflict = (laneBusy.get(roleId) ?? []).find(
-        (interval) => start < interval.end && start + active > interval.start,
-      );
-      if (!conflict) break;
-      start = conflict.end;
+      const conflicts = conflictIntervals(task, roleId, start);
+      if (conflicts.length === 0) break;
+      start = Math.min(...conflicts.map((interval) => interval.end));
     }
     return start;
   };
 
   const latestLaneStartBefore = (
+    task: AssistantTask,
     roleId: string,
     earliest: number,
     latest: number,
-    active: number,
   ): number | null => {
     if (latest < earliest) return null;
-    if (active <= 0) return latest;
+    const active = taskActiveMinutes(task);
+    const span = taskSpanMinutes(task);
+    if (active <= 0 && span <= 0) return latest;
     let start = latest;
     for (let guard = 0; guard < 1000; guard += 1) {
-      const conflicts = (laneBusy.get(roleId) ?? []).filter(
-        (interval) => start < interval.end && start + active > interval.start,
-      );
+      const conflicts = conflictIntervals(task, roleId, start);
       if (conflicts.length === 0) break;
-      start = Math.min(...conflicts.map((interval) => interval.start - active));
+      start = Math.min(
+        ...conflicts.map((interval) => interval.start - (interval.lane ? active : span)),
+      );
     }
     return start >= earliest ? start : null;
   };
@@ -1196,7 +1336,6 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
       if (!allDone) continue;
       const roleId = roleIds.has(task.roleId) ? task.roleId : chefId;
       const base = task.earliestStartMinutes ?? 0;
-      const active = taskActiveMinutes(task);
       const earliest = Math.max(base, depEnd, 0);
       const target = targetStep(task);
       let ready: number;
@@ -1204,13 +1343,13 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
         const targetEnd = target.earliestStartMinutes ?? target.startOffsetMinutes ?? 0;
         const desiredStart = targetEnd - taskSpanMinutes(task);
         if (desiredStart >= earliest) {
-          const latestStart = latestLaneStartBefore(roleId, earliest, desiredStart, active);
-          ready = latestStart !== null ? latestStart : earliestLaneStart(roleId, earliest, active);
+          const latestStart = latestLaneStartBefore(task, roleId, earliest, desiredStart);
+          ready = latestStart !== null ? latestStart : earliestLaneStart(task, roleId, earliest);
         } else {
-          ready = earliestLaneStart(roleId, earliest, active);
+          ready = earliestLaneStart(task, roleId, earliest);
         }
       } else {
-        ready = earliestLaneStart(roleId, earliest, active);
+        ready = earliestLaneStart(task, roleId, earliest);
       }
       const index = order.get(taskId) ?? 0;
       if (!best || ready < best.ready || (ready === best.ready && index < best.index)) {
@@ -1224,6 +1363,7 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
       task.startOffsetMinutes = task.earliestStartMinutes ?? 0;
       ends.set(task.id, taskEndOffset(task));
       addLaneInterval(task.roleId, task.startOffsetMinutes, taskActiveMinutes(task));
+      addEquipmentIntervals(task, task.startOffsetMinutes);
       remaining.delete(task.id);
       continue;
     }
@@ -1233,6 +1373,7 @@ export function scheduleAssistantTasks(tasks: AssistantTask[], roles: AssistantR
     task.startOffsetMinutes = ready;
     ends.set(task.id, taskEndOffset(task));
     addLaneInterval(roleId, ready, taskActiveMinutes(task));
+    addEquipmentIntervals(task, ready);
     remaining.delete(task.id);
   }
 }
@@ -1420,6 +1561,7 @@ export function deriveLaneWaits(plan: AssistantPlan, roleId: string): AssistantL
       startMinutes: start,
       endMinutes: end,
       reason: 'process',
+      activity: waitActivityForInterval(start, end, tasks, task),
       taskId: task.id,
       label: task.backgroundTimer?.label ?? `${task.title}: Prozess läuft`,
     });
@@ -1454,6 +1596,7 @@ export function deriveLaneWaits(plan: AssistantPlan, roleId: string): AssistantL
         startMinutes: waitStart,
         endMinutes: waitEnd,
         reason: 'handoff',
+        activity: waitActivityForInterval(waitStart, waitEnd, tasks),
         taskId: task.id,
         handoffId: latest.handoff.id,
         label: `Wartet auf ${latest.handoff.label}`,

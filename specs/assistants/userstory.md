@@ -106,3 +106,15 @@ Acceptance criteria:
 - Rated producer and consumer tasks overlap when their item counts match, and the handoff deadline is the first-item delivery at consumer start.
 - When rates or item counts do not match, the consumer keeps the full dependency on the producer.
 - The recipe editor authors and validates the rate, and the duration matches setup plus item count times minutes per item.
+
+
+## US-14: See free and blocked waiting and appliance readiness
+
+As a participant, I want to know whether a waiting period leaves room for other work and whether a tool is ready yet, so that I use my time well and never start on an appliance before it is ready.
+
+Acceptance criteria:
+- Heating, preheating, resting and passive process tasks appear as waiting with no busy time and do not block the participant lane.
+- Other tasks can be scheduled and shown overlapping a waiting period; waiting without overlapping work or on a delivery is marked blocked.
+- The legend, task pills and tooltips distinguish Arbeit, Warten (frei) and Warten (blockiert).
+- A task using an appliance starts only after the appliance heat-up task has finished, and shared appliances do not overlap in the plan.
+- Recipe authors can explicitly set an activity of busy or waiting on ingredients, preparation tasks, subtasks, steps, variants and processings.

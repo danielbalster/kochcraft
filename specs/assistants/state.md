@@ -14,7 +14,8 @@ Approval: pending user approval
 - The join screen offers an in-app camera scanner using `getUserMedia` and native `BarcodeDetector`, with German error guidance, manual link paste and phone camera fallback.
 - The shared role view provides local START, role overview, relative timeline with task bars and delivery markers, task list with scaled ingredients and alternatives, check-offs, step and background timers, alerts, notifications, wake lock, `Geliefert` confirmations and local session persistence.
 - Assistant session state stores payload scenario hash, role, start time, completed tasks, delivered handoffs, step timer and background timers in the `assistantSessions` IndexedDB store; assistant count and task assignments save in recipe state.
-- Targeted tests cover plan determinism, role filling, grouped substeps/processings, whole-group assignments, scheduling, waits, handoffs, payload codec and QR matrix output.
+- Activities distinguish busy work, free waiting (heating, resting and passive processes that leave the lane free for other tasks) and blocked waiting (nothing else ready, handoffs and holding waits). Heating tasks have zero active minutes, every task using an appliance waits for its heat-up task, and equipment occupancy covers full spans in the scheduler. Timeline bars, substeps, lane waits, pills, tooltips and the legend use Arbeit, Warten (frei) and Warten (blockiert).
+- Targeted tests cover plan determinism, role filling, grouped substeps/processings, whole-group assignments, scheduling, waits, three-state activity, tool readiness, handoffs, payload codec and QR matrix output.
 - Type check, tests and production build pass.
 
 ## Open Questions
