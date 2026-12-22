@@ -67,8 +67,17 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
   const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(() => new Set());
-  const { zoom, viewportRef, scrollRef, viewportWidth, isPanning, changeZoom, scrollHandlers } =
-    useTimelineViewport();
+  const {
+    zoom,
+    viewportRef,
+    scrollRef,
+    viewportWidth,
+    isPanning,
+    labelsCollapsed,
+    toggleLabels,
+    changeZoom,
+    scrollHandlers,
+  } = useTimelineViewport();
   const toggleGroup = (taskKey: string) => {
     setCollapsedGroups((current) => {
       const next = new Set(current);
@@ -161,24 +170,53 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
         </span>
       </div>
 
-      <div className="plan-timeline-body" ref={viewportRef}>
+      <div
+        className={`plan-timeline-body${labelsCollapsed ? ' plan-timeline-labels-collapsed' : ''}`}
+        ref={viewportRef}
+      >
         <div className="plan-timeline-labels">
-          <div className="plan-lane-label plan-lane-label-axis" aria-hidden="true" />
-          {roleRows.map(({ role, tasks, tone, height }) => (
-            <div
-              className="plan-lane-label plan-lane-label-row"
-              key={role.id}
-              style={{ height: `${height}px` }}
+          <div className="plan-lane-label plan-lane-label-axis">
+            <button
+              type="button"
+              className="plan-labels-toggle"
+              onClick={toggleLabels}
+              aria-expanded={!labelsCollapsed}
+              aria-label={
+                labelsCollapsed
+                  ? 'Spaltenbeschreibungen ausklappen'
+                  : 'Spaltenbeschreibungen einklappen'
+              }
+              title={
+                labelsCollapsed
+                  ? 'Spaltenbeschreibungen ausklappen'
+                  : 'Spaltenbeschreibungen einklappen'
+              }
             >
-              <span className={`flow-dot flow-tone-${tone}`} aria-hidden="true" />
-              <div>
-                <strong>{role.name}</strong>
-                <span className="fine-print">
-                  {role.kind === 'chef' ? 'Du' : `${tasks.length} Aufgaben`}
-                </span>
+              {labelsCollapsed ? '›' : '‹'}
+            </button>
+          </div>
+          {roleRows.map(({ role, tasks, tone, height }) => {
+            const label = `${role.name} · ${role.kind === 'chef' ? 'Du' : `${tasks.length} Aufgaben`}`;
+            return (
+              <div
+                className={`plan-lane-label plan-lane-label-row${labelsCollapsed ? ' plan-lane-label-row-collapsed' : ''}`}
+                key={role.id}
+                style={{ height: `${height}px` }}
+                title={labelsCollapsed ? label : undefined}
+                aria-label={labelsCollapsed ? label : undefined}
+              >
+                <span className={`flow-dot flow-tone-${tone}`} aria-hidden="true" />
+                {labelsCollapsed ? null : (
+                  <div>
+                    <strong>{role.name}</strong>
+                    <span className="fine-print">
+                      {role.kind === 'chef' ? 'Du' : `${tasks.length} Aufgaben`}
+                    </span>
+                  </div>
+                )}
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
         <div

@@ -98,6 +98,7 @@ Acceptance criteria:
 - The global timeline offers compact zoom controls from 1× to 16× at the right end of the legend, and zooms with the mouse wheel or a pinch gesture inside the control while keeping the time under the pointer or pinch center in place.
 - The timeline axis draws ruler-like ticks with labeled major marks and smaller unlabeled minor marks that become finer with zoom, resolving from hours down to minutes.
 - Dragging the timeline background pans it horizontally, while dragging a task or work step group still assigns roles; the lane labels on the left stay fixed and only the timeline moves and zooms.
+- The lane description column can collapse to a narrow colored-dot rail to give the timeline more room, especially on phones, and remembers the chosen state.
 - With a serving time such as `20:00`, timeline axis labels, tooltips, task list start/end times, delivery and waiting deadlines, role cards and the role view show absolute clock times derived from serving, including crossing midnight.
 - Without a serving time, relative offsets to serving remain in the plan and relative times from local start remain in the role view.
 - The plan summary shows the absolute start clock time when a serving time is set.

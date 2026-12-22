@@ -10,6 +10,7 @@ import {
 
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 16;
+const LABELS_COLLAPSED_KEY = 'kochcraft.timeline.labelsCollapsed';
 
 interface PointerPosition {
   x: number;
@@ -40,6 +41,8 @@ export interface TimelineViewport {
   scrollRef: RefObject<HTMLDivElement | null>;
   viewportWidth: number;
   isPanning: boolean;
+  labelsCollapsed: boolean;
+  toggleLabels: () => void;
   changeZoom: (delta: number) => void;
   scrollHandlers: {
     onPointerDown: (event: ReactPointerEvent<HTMLDivElement>) => void;
@@ -58,6 +61,17 @@ export function useTimelineViewport(): TimelineViewport {
   const [zoom, setZoom] = useState(MIN_ZOOM);
   const [viewportWidth, setViewportWidth] = useState(0);
   const [isPanning, setIsPanning] = useState(false);
+  const [labelsCollapsed, setLabelsCollapsed] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    try {
+      const stored = window.localStorage.getItem(LABELS_COLLAPSED_KEY);
+      if (stored === '1') return true;
+      if (stored === '0') return false;
+    } catch {
+      // Storage can be unavailable in private modes.
+    }
+    return window.matchMedia?.('(max-width: 640px)').matches ?? false;
+  });
   const zoomRef = useRef(MIN_ZOOM);
   const viewportRef = useRef<HTMLDivElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -103,6 +117,18 @@ export function useTimelineViewport(): TimelineViewport {
     },
     [applyZoom],
   );
+
+  const toggleLabels = useCallback(() => {
+    setLabelsCollapsed((current) => {
+      const next = !current;
+      try {
+        window.localStorage.setItem(LABELS_COLLAPSED_KEY, next ? '1' : '0');
+      } catch {
+        // Storage can be unavailable in private modes.
+      }
+      return next;
+    });
+  }, []);
 
   useEffect(() => {
     const scroll = scrollRef.current;
@@ -237,6 +263,8 @@ export function useTimelineViewport(): TimelineViewport {
     scrollRef,
     viewportWidth,
     isPanning,
+    labelsCollapsed,
+    toggleLabels,
     changeZoom,
     scrollHandlers: {
       onPointerDown,

@@ -25,3 +25,4 @@
 - [x] Chain non-concurrent steps across sequential phases in the assistant time plan so delayed earlier steps push later baking and serving steps; add a regression test.
 - [x] Add wheel and pinch zoom, pointer-drag panning on non-draggable timeline background and a fixed lane label column to the shared Gantt timeline.
 - [x] Raise timeline zoom to 16×, move compact zoom controls into the legend row and draw zoom-dependent minute ruler ticks with dynamic major and minor intervals.
+- [x] Make the left lane description column collapsible to a narrow colored-dot rail with a header toggle, defaulting collapsed on narrow phone layouts and persisted locally.

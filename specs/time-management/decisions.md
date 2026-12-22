@@ -109,7 +109,7 @@ Consequences: Batch work such as Panierstraße and frying overlaps without chang
 
 Status: Accepted
 
-Decision: The Gantt timeline supports wheel and pinch zoom from 1× to 16× and pointer-drag panning on the timeline background, excluding draggable tasks, work step groups and interactive controls. Zoom buttons sit at the right side of the legend and match its height; a dynamic minute ruler renders labeled major ticks and unlabeled minor ticks that resolve from hours to minutes with scale. Lane labels sit outside the horizontal scroll container so only the timeline axis and tracks move and scale; zooming anchors the time under the pointer or pinch center.
+Decision: The Gantt timeline supports wheel and pinch zoom from 1× to 16× and pointer-drag panning on the timeline background, excluding draggable tasks, work step groups and interactive controls. Zoom buttons sit at the right side of the legend and match its height; a dynamic minute ruler renders labeled major ticks and unlabeled minor ticks that resolve from hours to minutes with scale. Lane labels sit outside the horizontal scroll container so only the timeline axis and tracks move and scale, and the lane description column collapses to a narrow colored-dot rail; collapsed state defaults on narrow screens, toggles from the column header and persists locally. Zooming anchors the time under the pointer or pinch center.
 
 Consequences: Dense plans can be inspected quickly on desktop and touch devices without losing role context. Task drag-and-drop assignment stays separate from panning, and the timeline owns touch gestures inside its tracks.
 

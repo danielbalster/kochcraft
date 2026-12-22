@@ -57,8 +57,8 @@ Assistant planning data:
 
 ## Lane Timeline Rendering
 
-- One row per role (`Chef` first, then assistant roles) with a lane label in a fixed left column and a horizontal time track in a shared horizontal scroll container; only the timeline axis and tracks move and zoom.
-- `useTimelineViewport()` drives the shared viewport: 1×–16× zoom with anchor preservation via compact legend buttons, non-passive wheel and pointer pinch, viewport width measurement, plus pointer-drag panning on the background that skips draggable tasks, work step groups and interactive controls.
+- One row per role (`Chef` first, then assistant roles) with a lane label in a fixed, collapsible left column and a horizontal time track in a shared horizontal scroll container; only the timeline axis and tracks move and zoom.
+- `useTimelineViewport()` drives the shared viewport: 1×–16× zoom with anchor preservation via compact legend buttons, non-passive wheel and pointer pinch, viewport width measurement, plus pointer-drag panning on the background that skips draggable tasks, work step groups and interactive controls; it also remembers the collapsed lane description rail, which defaults collapsed on narrow screens.
 - `timelineAxisTicks()` in `src/lib/timelineTicks.ts` selects labeled major intervals and unlabeled minor subdivisions from pixels per minute so the axis behaves like a minute ruler from hours down to single minutes.
 - Task bars are positioned by start offset and total span, with an active busy fill and a patterned waiting fill for process waits.
 - Group task bars render a neutral frame with the work step title, an expand/collapse toggle and nested substep segments proportional to their durations; each substep segment uses the busy or waiting fill from `taskActivity()`. Substeps are not draggable or assignable; dragging the group moves the whole work step.

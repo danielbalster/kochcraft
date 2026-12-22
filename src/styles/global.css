@@ -4245,12 +4245,49 @@ ol {
   font-size: 0.86rem;
 }
 
+.plan-timeline-body.plan-timeline-labels-collapsed {
+  gap: 6px;
+}
+
+.plan-timeline-labels-collapsed .plan-timeline-labels {
+  width: 28px;
+}
+
 .plan-lane-label-axis {
   height: 34px;
+  justify-content: flex-end;
+}
+
+.plan-timeline-labels-collapsed .plan-lane-label-axis {
+  justify-content: center;
+}
+
+.plan-labels-toggle {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.plan-labels-toggle:hover {
+  background: var(--surface-2);
+  color: var(--text);
 }
 
 .plan-lane-label-row {
   min-height: 0;
+}
+
+.plan-lane-label-row-collapsed {
+  justify-content: center;
 }
 
 .plan-lane-label > div {

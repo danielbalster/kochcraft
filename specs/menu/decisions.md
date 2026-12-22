@@ -148,7 +148,7 @@ Consequences: Participant devices show the same guest labels and warnings as the
 
 Status: Accepted
 
-Decision: The shared Gantt timeline viewport supports wheel and pinch zoom from 1× to 16× and pointer-drag panning on the timeline background, excluding draggable tasks, work step groups and interactive controls. Zoom buttons sit at the right side of the legend and match its height; the axis renders a dynamic minute ruler whose labeled major ticks and unlabeled minor ticks adapt from hours to minutes with scale. The lane label column sits outside the horizontal scroll container so only the timeline axis and tracks move and scale. Zooming anchors the time under the pointer or pinch center.
+Decision: The shared Gantt timeline viewport supports wheel and pinch zoom from 1× to 16× and pointer-drag panning on the timeline background, excluding draggable tasks, work step groups and interactive controls. Zoom buttons sit at the right side of the legend and match its height; the axis renders a dynamic minute ruler whose labeled major ticks and unlabeled minor ticks adapt from hours to minutes with scale. The lane label column sits outside the horizontal scroll container so only the timeline axis and tracks move and scale, and it can collapse to a narrow rail with only the colored lane dots; collapsed state defaults on narrow screens, toggles from the column header and persists locally. Zooming anchors the time under the pointer or pinch center.
 
 Consequences: Dense menus can be explored quickly on desktop and touch devices without losing role context. Task drag-and-drop assignment remains separate from panning, and the timeline owns touch gestures inside its tracks.
 

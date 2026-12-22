@@ -96,6 +96,7 @@ Acceptance criteria:
 - The timeline axis draws ruler-like major and minor minute ticks that resolve dynamically from hours down to minutes with the zoom scale.
 - Dragging the timeline background pans it horizontally, while dragging a task bar or work step group still assigns the role.
 - The lane labels on the left stay fixed and only the timeline axis and tracks move and zoom.
+- The lane description column collapses to a narrow colored-dot rail to free timeline width, especially on phones, and remembers the chosen state.
 
 ## US-12: Pipeline repeated items with production rates
 
