@@ -9,7 +9,7 @@ import {
 } from 'react';
 
 const MIN_ZOOM = 1;
-const MAX_ZOOM = 4;
+const MAX_ZOOM = 16;
 
 interface PointerPosition {
   x: number;
@@ -38,6 +38,7 @@ export interface TimelineViewport {
   zoom: number;
   viewportRef: RefObject<HTMLDivElement | null>;
   scrollRef: RefObject<HTMLDivElement | null>;
+  viewportWidth: number;
   isPanning: boolean;
   changeZoom: (delta: number) => void;
   scrollHandlers: {
@@ -55,6 +56,7 @@ const INTERACTIVE_SELECTOR = '[draggable="true"], button, a, input, select, text
 
 export function useTimelineViewport(): TimelineViewport {
   const [zoom, setZoom] = useState(MIN_ZOOM);
+  const [viewportWidth, setViewportWidth] = useState(0);
   const [isPanning, setIsPanning] = useState(false);
   const zoomRef = useRef(MIN_ZOOM);
   const viewportRef = useRef<HTMLDivElement>(null);
@@ -101,6 +103,20 @@ export function useTimelineViewport(): TimelineViewport {
     },
     [applyZoom],
   );
+
+  useEffect(() => {
+    const scroll = scrollRef.current;
+    if (!scroll) return;
+    const update = () => setViewportWidth(scroll.clientWidth);
+    update();
+    if (typeof ResizeObserver === 'undefined') {
+      window.addEventListener('resize', update);
+      return () => window.removeEventListener('resize', update);
+    }
+    const observer = new ResizeObserver(update);
+    observer.observe(scroll);
+    return () => observer.disconnect();
+  }, []);
 
   useEffect(() => {
     const viewport = viewportRef.current;
@@ -219,6 +235,7 @@ export function useTimelineViewport(): TimelineViewport {
     zoom,
     viewportRef,
     scrollRef,
+    viewportWidth,
     isPanning,
     changeZoom,
     scrollHandlers: {

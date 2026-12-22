@@ -1,5 +1,4 @@
 import { useState, type DragEvent } from 'react';
-import { flowAxisTicks } from './FlowGraph';
 import { PlanGroupContent } from './PlanGroupContent';
 import {
   deriveMenuLaneWaits,
@@ -17,6 +16,7 @@ import {
 } from '../lib/menus';
 import { layoutTimelineRows } from '../lib/assistants';
 import { formatMinutes } from '../lib/recipes';
+import { timelineAxisTicks } from '../lib/timelineTicks';
 import { useTimelineViewport } from '../lib/useTimelineViewport';
 import type { MenuPlan, MenuTask } from '../lib/types';
 
@@ -67,7 +67,8 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
   const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(() => new Set());
-  const { zoom, viewportRef, scrollRef, isPanning, changeZoom, scrollHandlers } = useTimelineViewport();
+  const { zoom, viewportRef, scrollRef, viewportWidth, isPanning, changeZoom, scrollHandlers } =
+    useTimelineViewport();
   const toggleGroup = (taskKey: string) => {
     setCollapsedGroups((current) => {
       const next = new Set(current);
@@ -82,7 +83,8 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
     Math.min(0, -plan.startBeforeServeMinutes),
   );
   const total = Math.max(-minOffset, plan.startBeforeServeMinutes, 1);
-  const ticks = flowAxisTicks(total);
+  const axisWidth = viewportWidth > 0 ? viewportWidth : 480;
+  const ticks = timelineAxisTicks(total, (axisWidth * zoom) / total, 'end');
   const roleName = (id: string) => menuRoleById(plan, id)?.name ?? id;
   const entryById = new Map(plan.entries.map((entry) => [entry.id, entry]));
 
@@ -157,29 +159,6 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
           Gruppen mit Unterschritten werden nur als Ganzes verschoben. Mausrad oder Pinch zoomt, Ziehen im
           Hintergrund verschiebt die Zeitleiste.
         </span>
-        <div className="plan-zoom-controls" role="group" aria-label="Zeitplan-Zoom">
-          <button
-            type="button"
-            className="button button-small button-ghost"
-            onClick={() => changeZoom(-0.5)}
-            disabled={zoom <= 1}
-            aria-label="Zeitplan verkleinern"
-          >
-            −
-          </button>
-          <span className="plan-zoom-value" aria-live="polite">
-            {zoom}×
-          </span>
-          <button
-            type="button"
-            className="button button-small button-ghost"
-            onClick={() => changeZoom(0.5)}
-            disabled={zoom >= 4}
-            aria-label="Zeitplan vergrößern"
-          >
-            +
-          </button>
-        </div>
       </div>
 
       <div className="plan-timeline-body" ref={viewportRef}>
@@ -210,17 +189,20 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
           <div className="plan-timeline-rows" style={{ width: `${zoom * 100}%` }}>
             <div className="plan-axis">
               <div className="plan-axis-line" />
-              {ticks.map((tick, index) => {
+              {ticks.map((tick) => {
                 const left = total > 0 ? (tick.value / total) * 100 : 0;
-                const isFirst = index === 0;
-                const isLast = index === ticks.length - 1;
+                const isFirst = tick.major && left <= 0.001;
+                const isLast = tick.major && left >= 99.999;
                 return (
                   <span
                     key={tick.value}
-                    className={`plan-tick${isFirst ? ' plan-tick-first' : ''}${isLast ? ' plan-tick-last' : ''}`}
+                    className={`plan-tick${tick.major ? '' : ' plan-tick-minor'}${isFirst ? ' plan-tick-first' : ''}${isLast ? ' plan-tick-last' : ''}`}
                     style={{ left: `${left}%` }}
+                    aria-hidden={tick.major ? undefined : true}
                   >
-                    {timeLabel(tick.value - total)}
+                    {tick.major ? (
+                      <span className="plan-tick-label">{timeLabel(tick.value - total)}</span>
+                    ) : null}
                   </span>
                 );
               })}
@@ -323,28 +305,53 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
         </div>
       </div>
 
-      <ul className="plan-legend" aria-label="Legende">
-        <li>
-          <span className="plan-legend-swatch plan-legend-busy" />
-          Arbeit
-        </li>
-        <li>
-          <span className="plan-legend-swatch plan-legend-wait-process" />
-          Warten auf Prozess oder Gerät
-        </li>
-        <li>
-          <span className="plan-legend-swatch plan-legend-wait-handoff" />
-          Warten auf Lieferung oder Übergabe
-        </li>
-        <li>
-          <span className="plan-legend-swatch plan-legend-holding" />
-          Warten bis zum Servieren
-        </li>
-        <li>
-          <span className="plan-legend-swatch plan-legend-delivery" />
-          Liefertermin
-        </li>
-      </ul>
+      <div className="plan-legend-row">
+        <ul className="plan-legend" aria-label="Legende">
+          <li>
+            <span className="plan-legend-swatch plan-legend-busy" />
+            Arbeit
+          </li>
+          <li>
+            <span className="plan-legend-swatch plan-legend-wait-process" />
+            Warten auf Prozess oder Gerät
+          </li>
+          <li>
+            <span className="plan-legend-swatch plan-legend-wait-handoff" />
+            Warten auf Lieferung oder Übergabe
+          </li>
+          <li>
+            <span className="plan-legend-swatch plan-legend-holding" />
+            Warten bis zum Servieren
+          </li>
+          <li>
+            <span className="plan-legend-swatch plan-legend-delivery" />
+            Liefertermin
+          </li>
+        </ul>
+        <div className="plan-zoom-controls" role="group" aria-label="Zeitplan-Zoom">
+          <button
+            type="button"
+            className="button button-ghost plan-zoom-button"
+            onClick={() => changeZoom(-0.5)}
+            disabled={zoom <= 1}
+            aria-label="Zeitplan verkleinern"
+          >
+            −
+          </button>
+          <span className="plan-zoom-value" aria-live="polite">
+            {zoom}×
+          </span>
+          <button
+            type="button"
+            className="button button-ghost plan-zoom-button"
+            onClick={() => changeZoom(0.5)}
+            disabled={zoom >= 16}
+            aria-label="Zeitplan vergrößern"
+          >
+            +
+          </button>
+        </div>
+      </div>
 
       <details className="plan-assign" open>
         <summary>Aufgaben zuweisen ({orderedTasks.length})</summary>

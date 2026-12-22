@@ -39,3 +39,4 @@
 - [x] Chain non-concurrent steps across sequential phases in the assistant scheduler so delayed preparation cannot overlap later baking or serving steps; add a regression test.
 - [x] Remove duplicated generic preparation tasks from the new salmon and German companion recipes so task timelines do not repeat ingredient preparation.
 - [x] Add wheel and pinch zoom, pointer-drag panning on non-draggable timeline background and a fixed lane label column to the shared Gantt timeline.
+- [x] Raise timeline zoom to 16×, move compact zoom controls into the legend row and draw zoom-dependent minute ruler ticks with dynamic major and minor intervals.

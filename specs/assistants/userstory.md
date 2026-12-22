@@ -92,7 +92,8 @@ Acceptance criteria:
 As a planner, I want to zoom and pan the shared Gantt timeline directly so that I can inspect dense plans without losing the role labels.
 
 Acceptance criteria:
-- Zooming from 1× to 4× works with the zoom buttons, mouse wheel and pinch inside the timeline control, keeping the time under the pointer or pinch center in place.
+- Zooming from 1× to 16× works with the compact zoom buttons at the right end of the legend, mouse wheel and pinch inside the timeline control, keeping the time under the pointer or pinch center in place.
+- The timeline axis draws ruler-like major and minor minute ticks that resolve dynamically from hours down to minutes with the zoom scale.
 - Dragging the timeline background pans it horizontally, while dragging a task bar or work step group still assigns the role.
 - The lane labels on the left stay fixed and only the timeline axis and tracks move and zoom.
 

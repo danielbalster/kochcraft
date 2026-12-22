@@ -84,7 +84,7 @@ Consequences: Kitchen-specific notes travel with the menu across reloads and to 
 
 Status: Accepted
 
-Decision: The global menu timeline renders inside a horizontal scroll container whose inner timeline width scales with a 1× to 4× zoom control. When a serving time (`HH:MM`) is set, all task, delivery and waiting labels in the timeline, plan task list, tooltips, role cards and role view are derived as absolute clock times from the serving time; without a serving time they keep relative offsets to serving (in the plan) and to the device's local start (in the role view).
+Decision: The global menu timeline renders inside a horizontal scroll container whose inner timeline width scales with a 1× to 16× zoom control placed at the right end of the legend. Its axis draws a dynamic minute ruler with labeled major ticks and unlabeled minor ticks that resolve from hours down to single minutes as the scale grows, anchored to the serving time when one is set. When a serving time (`HH:MM`) is set, all task, delivery and waiting labels in the timeline, plan task list, tooltips, role cards and role view are derived as absolute clock times from the serving time; without a serving time they keep relative offsets to serving (in the plan) and to the device's local start (in the role view).
 
 Consequences: Dense menus stay readable on phones and desktop, and participants know exactly when to start, deliver and finish. Clock times wrap modulo 24 hours for long lead times crossing midnight. The planned clock times are anchored to the serving time; local timers still count down from each device's START.
 
@@ -148,7 +148,7 @@ Consequences: Participant devices show the same guest labels and warnings as the
 
 Status: Accepted
 
-Decision: The shared Gantt timeline viewport supports wheel and pinch zoom from 1× to 4× and pointer-drag panning on the timeline background, excluding draggable tasks, work step groups and interactive controls. The lane label column sits outside the horizontal scroll container so only the timeline axis and tracks move and scale. Zooming anchors the time under the pointer or pinch center.
+Decision: The shared Gantt timeline viewport supports wheel and pinch zoom from 1× to 16× and pointer-drag panning on the timeline background, excluding draggable tasks, work step groups and interactive controls. Zoom buttons sit at the right side of the legend and match its height; the axis renders a dynamic minute ruler whose labeled major ticks and unlabeled minor ticks adapt from hours to minutes with scale. The lane label column sits outside the horizontal scroll container so only the timeline axis and tracks move and scale. Zooming anchors the time under the pointer or pinch center.
 
 Consequences: Dense menus can be explored quickly on desktop and touch devices without losing role context. Task drag-and-drop assignment remains separate from panning, and the timeline owns touch gestures inside its tracks.
 

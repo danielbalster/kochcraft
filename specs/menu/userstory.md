@@ -95,7 +95,8 @@ Acceptance criteria:
 As a menu planner, I want to zoom and horizontally scroll the global timeline and see absolute clock times when I set a serving time, so that everyone knows exactly when to start, deliver and finish.
 
 Acceptance criteria:
-- The global timeline offers zoom controls from 1× to 4× and zooms with the mouse wheel or a pinch gesture inside the control while keeping the time under the pointer or pinch center in place.
+- The global timeline offers compact zoom controls from 1× to 16× at the right end of the legend, and zooms with the mouse wheel or a pinch gesture inside the control while keeping the time under the pointer or pinch center in place.
+- The timeline axis draws ruler-like ticks with labeled major marks and smaller unlabeled minor marks that become finer with zoom, resolving from hours down to minutes.
 - Dragging the timeline background pans it horizontally, while dragging a task or work step group still assigns roles; the lane labels on the left stay fixed and only the timeline moves and zooms.
 - With a serving time such as `20:00`, timeline axis labels, tooltips, task list start/end times, delivery and waiting deadlines, role cards and the role view show absolute clock times derived from serving, including crossing midnight.
 - Without a serving time, relative offsets to serving remain in the plan and relative times from local start remain in the role view.

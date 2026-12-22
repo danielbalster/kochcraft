@@ -76,7 +76,8 @@ Pure, deterministic helpers:
 - `src/pages/AssistantJoinPage.tsx` — join screen with scanner, manual paste and link fallback, or role view when a payload is present.
 - `src/components/AssistantRoleView.tsx` — shared role view: header, START gate, timeline, task list with checks, substep instructions, timers, delivery markers and `Geliefert` controls.
 - `src/components/AssistantPlanTimeline.tsx` — recipe lanes with a fixed lane label column and horizontally scrolled axis and tracks, drag-and-drop assignment, busy/waiting bars, stacked sub-rows for overlapping task spans, delivery markers, collapsible group bars with nested substep segments and task/group role selectors; shared by the time plan and assistants setup.
-- `src/lib/useTimelineViewport.ts` — shared timeline viewport state: 1×–4× zoom with anchor preservation, non-passive wheel and pointer pinch zoom, pointer-drag panning that ignores draggable and interactive targets, and panning state for the scroll container.
+- `src/lib/useTimelineViewport.ts` — shared timeline viewport state: 1×–16× zoom with anchor preservation, ResizeObserver viewport width measurement, non-passive wheel and pointer pinch zoom, pointer-drag panning that ignores draggable and interactive targets, and panning state for the scroll container.
+- `src/lib/timelineTicks.ts` — dynamic axis ruler ticks derived from total minutes and pixels per minute, choosing labeled major intervals and unlabeled minor subdivisions from hours down to minutes with start or end anchoring.
 - `src/components/AssistantQrScanner.tsx` — camera preview, scan state, German error states and cancel action.
 
 ## Screens and Interactions

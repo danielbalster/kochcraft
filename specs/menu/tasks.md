@@ -75,3 +75,4 @@
 - [x] Derive grouped task activity from substeps and stack overlapping task bars in the menu Gantt timeline into sub-rows.
 - [x] Support production-rate pipelining and first-item handoff deadlines in the backward menu scheduler.
 - [x] Add wheel and pinch zoom, pointer-drag panning on non-draggable timeline background and a fixed lane label column to the shared Gantt timeline.
+- [x] Raise timeline zoom to 16×, move compact zoom controls into the legend row and draw zoom-dependent minute ruler ticks with dynamic major and minor intervals.

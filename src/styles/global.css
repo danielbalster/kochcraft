@@ -4246,7 +4246,7 @@ ol {
 }
 
 .plan-lane-label-axis {
-  height: 26px;
+  height: 34px;
 }
 
 .plan-lane-label-row {
@@ -4267,12 +4267,12 @@ ol {
 
 .plan-axis {
   position: relative;
-  height: 26px;
+  height: 34px;
 }
 
 .plan-axis-line {
   position: absolute;
-  top: 5px;
+  top: 8px;
   left: 0;
   right: 0;
   height: 1px;
@@ -4281,18 +4281,45 @@ ol {
 
 .plan-tick {
   position: absolute;
-  top: 12px;
-  transform: translateX(-50%);
-  font-size: 0.7rem;
+  top: 0;
+  bottom: 0;
+  width: 0;
   color: var(--text-muted);
+  pointer-events: none;
+}
+
+.plan-tick::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 0;
+  width: 1px;
+  height: 8px;
+  background: var(--text-muted);
+  opacity: 0.55;
+  transform: translateX(-0.5px);
+}
+
+.plan-tick-minor::before {
+  height: 4px;
+  opacity: 0.35;
+}
+
+.plan-tick-label {
+  position: absolute;
+  top: 19px;
+  left: 0;
+  transform: translateX(-50%);
+  font-size: 0.68rem;
+  line-height: 1.1;
   white-space: nowrap;
 }
 
-.plan-tick-first {
+.plan-tick-first .plan-tick-label {
   transform: none;
 }
 
-.plan-tick-last {
+.plan-tick-last .plan-tick-label {
   transform: translateX(-100%);
 }
 
@@ -4412,9 +4439,18 @@ ol {
   transform: rotate(45deg);
 }
 
+.plan-legend-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+}
+
 .plan-legend {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 8px 16px;
   color: var(--text-muted);
   font-size: 0.8rem;
@@ -5182,14 +5218,26 @@ ol {
 .plan-zoom-controls {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.plan-zoom-button {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  line-height: 1;
 }
 
 .plan-zoom-value {
-  min-width: 2.4rem;
+  min-width: 2.2rem;
   text-align: center;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 600;
+  line-height: 1;
+  color: var(--text-muted);
 }
 
 .plan-timeline-scroll {
