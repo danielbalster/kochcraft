@@ -1,0 +1,1231 @@
+{
+  "id": "gulasch",
+  "title": "Gulasch",
+  "description": "Gulasch nach Baukasten: Fleisch von Rind über Schwein bis Wild, Paprika, Tomaten oder getrocknete Pflaumen und Mandeln dazu, Schoß aus Essig, Rotwein oder Brühe – mit Presets für die berühmten europäischen Gulasch-Varianten.",
+  "images": [
+    "media/recipes/gulasch.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Weitere Rezepte",
+    "Fleisch",
+    "Hauptgericht",
+    "Food Compiler",
+    "Gulasch",
+    "Schmortopf"
+  ],
+  "relatedRecipeIds": [
+    "de-rindergulasch",
+    "de-sauerbraten",
+    "de-westfaelischer-pfefferpotthast",
+    "auflauf"
+  ],
+  "totalMinutes": 125,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "note": "in Würfeln",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "name": "Öl oder Schweineschmalz",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver-scharf",
+      "catalogId": "paprikapulver-rosenscharf",
+      "name": "Paprikapulver rosenscharf",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kuemmel",
+      "catalogId": "kuemmel",
+      "name": "Kümmel",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "schmoren",
+      "name": "Schmoren",
+      "startMinute": 25,
+      "durationMinutes": 90
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 115,
+      "durationMinutes": 10
+    }
+  ],
+  "preparation": [
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Das gewählte Fleisch trocken tupfen und in große Würfel schneiden, Zwiebeln würfeln und Knoblauch bereitstellen.",
+      "durationMinutes": 15,
+      "ingredientIds": [
+        "zwiebel",
+        "knoblauch"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zwiebeln-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Zwiebeln goldbraun anbraten",
+      "instruction": "Öl im schweren Topf erhitzen und die Zwiebelwürfel bei mittlerer Hitze 8 Minuten goldbraun anbraten.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "goldbraun"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Zwiebeln sind goldbraun."
+        }
+      ]
+    },
+    {
+      "id": "fleisch-anbraten",
+      "phaseId": "vorbereiten",
+      "title": "Fleisch scharf anbraten",
+      "instruction": "Das Fleisch in Portionen kräftig anbraten, bis es rundum braun ist, dann beiseitestellen. Den Topf mit etwas Fett nachfetten.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "fleisch",
+          "form": "rundum angebraten"
+        }
+      ]
+    },
+    {
+      "id": "paprika-rosten",
+      "phaseId": "vorbereiten",
+      "title": "Paprikapulver rösten",
+      "instruction": "Topf vom Herd ziehen und das Paprikapulver mit einem Löffel der Schmorflüssigkeit oder etwas Fett glattrühren – so bleibt es rot und wird nie bitter.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "paprikapulver",
+          "form": "glattgerührt"
+        }
+      ]
+    },
+    {
+      "id": "abloeschen",
+      "phaseId": "vorbereiten",
+      "title": "Mit dem Schoß ablöschen",
+      "instruction": "Mit der gewählten Schmorflüssigkeit ablöschen und den Bodensatz gründlich herauslösen.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "schooss",
+          "form": "angerührt"
+        }
+      ]
+    },
+    {
+      "id": "schmoren",
+      "phaseId": "schmoren",
+      "title": "Gulasch schmoren",
+      "instruction": "Fleisch zurück in den Topf geben, Lorbeer und nach Wahl Kümmel zugeben und zugedeckt bei kleiner Hitze 90 Minuten sanft schmoren, gelegentlich umrühren.",
+      "durationMinutes": 90,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "ingredients": [
+        {
+          "id": "fleisch",
+          "form": "geschmort"
+        }
+      ],
+      "alertText": "Das Fleisch ist fast weich. Jetzt Beilage und extras nach Wunsch ergänzen.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung-fleisch",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Das Fleisch ist zart und die Sauce bindet leicht."
+        }
+      ]
+    },
+    {
+      "id": "abschmecken",
+      "phaseId": "fertig",
+      "title": "Abschmecken und servieren",
+      "instruction": "Lorbeer entfernen, Gulasch mit Salz, Pfeffer und nach Geschmack etwas Säure abschmecken und heiß servieren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "topf"
+      ],
+      "ingredients": [
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Fertig! Gulasch heiß servieren."
+    }
+  ],
+  "compiler": {
+    "guidance": [
+      {
+        "id": "gulasch-paprika",
+        "title": "Paprika nie verbrennen",
+        "text": "Das edelsüße Paprikapulver ist die Seele jedes Gulasch. Es kommt vom Herd ins Fett, nicht darüber – sonst wird es bitter. Rosenscharf nur dosiert für die steirisch-ungarische Schärfe.",
+        "slotId": "obst"
+      },
+      {
+        "id": "gulasch-fleisch",
+        "title": "Fleischwahl und Garzeit",
+        "text": "Rind und Lamm schmoren klassisch 90 Minuten, Schweinenacken wird schneller zart. Wild wie Reh, Hirsch und Wildschwein ist mager: marinieren, länger schmoren und mit Rotwein oder Bier ablöschen, damit es saftig bleibt.",
+        "slotId": "fleisch"
+      },
+      {
+        "id": "gulasch-schooss",
+        "title": "Der Schoß macht die Sauce",
+        "text": "Wasser mit Essig ist die ungarische Tradition, Rotwein verfeinert Wildgulasch, Rinderbrühe macht das deutsche Gulasch herzhaft und Bier gibt eine rustikale Tiefe. Erst ablöschen, dann Zugedeckt schmoren.",
+        "slotId": "schooss"
+      },
+      {
+        "id": "gulasch-beilage",
+        "title": "Die europäische Beilage",
+        "text": "In Ungarn serviert man Gulyás mit frischem Brot oder Erdäpfelknödeln, in Deutschland dazu Kartoffeln, in Böhmen Knödel. Die Beilage kommt zeitversetzt ins Gulasch, damit sie nicht zerfällt.",
+        "slotId": "beilage"
+      }
+    ],
+    "presets": [
+      {
+        "id": "gulasch-ungarisch",
+        "name": "Ungarisches Gulasch",
+        "description": "Rindergulasch mit Paprika, Wasser-Essig-Schoß und Erdäpfelknödeln – das Gulyás der Puszta.",
+        "selection": {
+          "fleisch": [
+            "rind"
+          ],
+          "obst": [
+            "paprika"
+          ],
+          "schooss": [
+            "wasser-essig"
+          ],
+          "beilage": [
+            "knoedel"
+          ]
+        }
+      },
+      {
+        "id": "gulasch-csabai",
+        "name": "Csabai Gulasch",
+        "description": "Aus Szeged: Rind mit viel Paprika, Tomaten und Tomatenmark, dazu Bandnudeln.",
+        "selection": {
+          "fleisch": [
+            "rind"
+          ],
+          "obst": [
+            "paprika",
+            "tomaten",
+            "tomatenmark"
+          ],
+          "schooss": [
+            "wasser-essig"
+          ],
+          "beilage": [
+            "nudeln"
+          ]
+        }
+      },
+      {
+        "id": "gulasch-erdaepfel",
+        "name": "Deutsches Erdäpfelgulasch",
+        "description": "Klassisches deutsches Gulasch mit Brühe, Paprika und Kartoffeln im Topf.",
+        "selection": {
+          "fleisch": [
+            "rind"
+          ],
+          "obst": [
+            "paprika",
+            "tomaten"
+          ],
+          "schooss": [
+            "rinderbruehe"
+          ],
+          "beilage": [
+            "kartoffeln"
+          ]
+        }
+      },
+      {
+        "id": "gulaschsuppe",
+        "name": "Ungarische Gulaschsuppe",
+        "description": "Flüssiger gekocht mit Rinderbrühe und Paprika, serviert mit frischem Brot.",
+        "selection": {
+          "fleisch": [
+            "rind"
+          ],
+          "obst": [
+            "paprika"
+          ],
+          "schooss": [
+            "rinderbruehe"
+          ],
+          "beilage": [
+            "brot"
+          ]
+        }
+      },
+      {
+        "id": "wildgulasch-reh",
+        "name": "Rehgulasch mit Rotwein",
+        "description": "Mageres Rehgulasch, mariniert und mit Rotwein geschmort, dazu Erdäpfelknödel.",
+        "selection": {
+          "fleisch": [
+            "reh"
+          ],
+          "obst": [
+            "paprika"
+          ],
+          "schooss": [
+            "rotwein"
+          ],
+          "beilage": [
+            "knoedel"
+          ]
+        }
+      },
+      {
+        "id": "wildgulasch-hirsch",
+        "name": "Hirschgulasch",
+        "description": "Kräftiges Hirschgulasch mit Rotwein und Tomaten, dazu Kartoffeln.",
+        "selection": {
+          "fleisch": [
+            "hirsch"
+          ],
+          "obst": [
+            "paprika",
+            "tomaten"
+          ],
+          "schooss": [
+            "rotwein"
+          ],
+          "beilage": [
+            "kartoffeln"
+          ]
+        }
+      },
+      {
+        "id": "wildschwein-bier",
+        "name": "Wildschweingulasch mit Bier",
+        "description": "Rustikales Wildschweingulasch, mit dunklem Bier abgelöscht, dazu Kartoffeln.",
+        "selection": {
+          "fleisch": [
+            "wildschwein"
+          ],
+          "obst": [
+            "paprika"
+          ],
+          "schooss": [
+            "bier"
+          ],
+          "beilage": [
+            "kartoffeln"
+          ]
+        }
+      },
+      {
+        "id": "lamm-pflaumen-mandeln",
+        "name": "Lammgulasch mit Pflaumen und Mandeln",
+        "description": "Süß-saure Variante mit Lamm, getrockneten Pflaumen und gerösteten Mandeln – eine Karawanserei-Kreuzung.",
+        "selection": {
+          "fleisch": [
+            "lamm"
+          ],
+          "obst": [
+            "paprika",
+            "pflaumen",
+            "mandeln"
+          ],
+          "schooss": [
+            "rotwein"
+          ],
+          "beilage": [
+            "nudeln"
+          ]
+        }
+      },
+      {
+        "id": "gulasch-vegetarisch",
+        "name": "Vegetarisches Gulasch",
+        "description": "Seitan-Gulasch mit Gemüsebrühe, Paprika und Tomaten, serviert mit Brot.",
+        "selection": {
+          "fleisch": [
+            "seitan"
+          ],
+          "obst": [
+            "paprika",
+            "tomaten"
+          ],
+          "schooss": [
+            "gemuesebruehe"
+          ],
+          "beilage": [
+            "brot"
+          ]
+        }
+      }
+    ],
+    "slots": [
+      {
+        "id": "fleisch",
+        "name": "Fleisch",
+        "description": "Das Fundament: von klassischem Rind über Schwein und Lamm bis Wild.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": [
+          "rind"
+        ],
+        "options": [
+          {
+            "id": "rind",
+            "name": "Rindergulasch",
+            "description": "Vom Nacken und der Schulter – der Klassiker für Gulyás.",
+            "ingredients": [
+              {
+                "id": "fleisch",
+                "catalogId": "rindergulasch",
+                "name": "Rindergulasch",
+                "mandatory": true,
+                "amount": 800,
+                "unit": "g",
+                "note": "Nacken und Schulter, in 2–3 cm Würfeln",
+                "alternatives": [
+                  "Schweinenacken (Schwein)",
+                  "Seitan-Gulasch (vegan)"
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "tip": "Große Würfel schmoren besser als zu kleine – sie gehen sonst trocken."
+          },
+          {
+            "id": "schwein",
+            "name": "Schweinegulasch",
+            "description": "Vom Marmorierung halber besonders saftiger Schweinenacken.",
+            "ingredients": [
+              {
+                "id": "fleisch",
+                "catalogId": "schweinenacken",
+                "name": "Schweinenacken",
+                "mandatory": true,
+                "amount": 800,
+                "unit": "g",
+                "note": "in 2–3 cm Würfeln",
+                "alternatives": [
+                  "Rindergulasch (Rind)",
+                  "Seitan-Gulasch (vegan)"
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "tip": "Schweinegulasch wird etwas schneller weich – bei 75 Minuten prüfen."
+          },
+          {
+            "id": "wildschwein",
+            "name": "Wildschweingulasch",
+            "description": "Kräftig und mager – mit Bier oder Rotwein geschmort.",
+            "ingredients": [
+              {
+                "id": "fleisch",
+                "catalogId": "wildschweinfleisch",
+                "name": "Wildschweinfleisch",
+                "mandatory": true,
+                "amount": 800,
+                "unit": "g",
+                "note": "aus Keule und Schulter",
+                "alternatives": [
+                  "Rehfleisch (Wild)",
+                  "Rindergulasch (Rind)"
+                ],
+                "prepRequirement": {
+                  "label": "Marinieren",
+                  "description": "Wildschwein mit Kräutern, Gewürzen und etwas Rotwein oder Bier über Nacht marinieren.",
+                  "durationMinutes": 720,
+                  "beforeStepId": "fleisch-anbraten"
+                },
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "steps": [
+              {
+                "id": "wildschwein-lang-schmoren",
+                "phaseId": "schmoren",
+                "afterStepId": "schmoren",
+                "title": "Länger schmoren",
+                "instruction": "Wildschwein ist magerer als Hausschwein: Zugedeckt weitere 30 Minuten sanft schmoren, bis die Sauce bindet.",
+                "durationMinutes": 30
+              }
+            ],
+            "tip": "Am besten mariniert über Nacht – das hält das mageres Wildbret saftig."
+          },
+          {
+            "id": "reh",
+            "name": "Rehgulasch",
+            "description": "Das magerste Wild – mariniert und mit Rotwein geschmort.",
+            "ingredients": [
+              {
+                "id": "fleisch",
+                "catalogId": "rehfleisch",
+                "name": "Rehfleisch",
+                "mandatory": true,
+                "amount": 700,
+                "unit": "g",
+                "note": "aus Schulter und Keule",
+                "alternatives": [
+                  "Hirschfleisch (Wild)",
+                  "Rindergulasch (Rind)"
+                ],
+                "prepRequirement": {
+                  "label": "Marinieren",
+                  "description": "Rehfleisch mit Rotwein, Kräutern und etwas Essig über Nacht marinieren.",
+                  "durationMinutes": 720,
+                  "beforeStepId": "fleisch-anbraten"
+                },
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "steps": [
+              {
+                "id": "reh-lang-schmoren",
+                "phaseId": "schmoren",
+                "afterStepId": "schmoren",
+                "title": "Länger schmoren",
+                "instruction": "Rehfleisch braucht Geduld: Zugedeckt weitere 45 Minuten bei kleiner Hitze schmoren, bis es butterzart ist.",
+                "durationMinutes": 45
+              }
+            ],
+            "tip": "Eine EL Preiselbeeren am Ende machen aus dem Rehgulasch ein Winterfest."
+          },
+          {
+            "id": "hirsch",
+            "name": "Hirschgulasch",
+            "description": "Tiefrot und kräftig im Aroma – für echte Wildfreunde.",
+            "ingredients": [
+              {
+                "id": "fleisch",
+                "catalogId": "hirschfleisch",
+                "name": "Hirschfleisch",
+                "mandatory": true,
+                "amount": 700,
+                "unit": "g",
+                "note": "aus Hals und Keule",
+                "alternatives": [
+                  "Rehfleisch (Wild)",
+                  "Rindergulasch (Rind)"
+                ],
+                "prepRequirement": {
+                  "label": "Marinieren",
+                  "description": "Hirschfleisch mit Rotwein, Wacholderbeeren und Kräutern über Nacht marinieren.",
+                  "durationMinutes": 720,
+                  "beforeStepId": "fleisch-anbraten"
+                },
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "steps": [
+              {
+                "id": "hirsch-lang-schmoren",
+                "phaseId": "schmoren",
+                "afterStepId": "schmoren",
+                "title": "Länger schmoren",
+                "instruction": "Hirschfleisch ist sehr mager: Zugedeckt weitere 45 Minuten bei kleiner Hitze schmoren, gelegentlich mit Schoß aufgießen.",
+                "durationMinutes": 45
+              }
+            ],
+            "tip": "Einige zerdrückte Wacholderbeeren in der Marinade unterstreichen das Wildaroma."
+          },
+          {
+            "id": "lamm",
+            "name": "Lammgulasch",
+            "description": "Fein-würzig vom Lamm – hervorragend mit Pflaumen und Mandeln.",
+            "ingredients": [
+              {
+                "id": "fleisch",
+                "catalogId": "lammfleisch",
+                "name": "Lammfleisch",
+                "mandatory": true,
+                "amount": 800,
+                "unit": "g",
+                "note": "aus Schulter",
+                "alternatives": [
+                  "Tofu (vegan)",
+                  "Rindergulasch (Rind)"
+                ],
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "tip": "Lamm braucht weniger Paprika als Rind – die feine Note soll durchscheinen."
+          },
+          {
+            "id": "seitan",
+            "name": "Seitan-Gulasch (vegan)",
+            "description": "Pflanzliches Gulasch für die vegetarische Variante.",
+            "ingredients": [
+              {
+                "id": "fleisch",
+                "name": "Seitan-Gulasch",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "g",
+                "note": "in großen Stücken",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "tip": "Seitan erst kurz vor dem Schmoren zugeben – 30 Minuten reichen."
+          }
+        ]
+      },
+      {
+        "id": "obst",
+        "name": "Paprika, Tomaten & Trockenfrüchte",
+        "description": "Das Herzstück: Paprika Pflicht, dazu nach Variante Tomaten, Pflaumen und Mandeln – bis zu fünf Extras.",
+        "selection": "multi",
+        "required": true,
+        "minSelections": 1,
+        "maxSelections": 5,
+        "defaultOptionIds": [
+          "paprika"
+        ],
+        "options": [
+          {
+            "id": "paprika",
+            "name": "Paprika",
+            "description": "Rote Paprika in Streifen – ohne sie ist es kein Gulasch.",
+            "ingredients": [
+              {
+                "id": "paprika",
+                "catalogId": "paprika",
+                "name": "Paprika",
+                "mandatory": true,
+                "amount": 3,
+                "unit": "Stk.",
+                "note": "in Streifen oder Würfel",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "tip": "Zusammen mit den Zwiebeln anschwitzen, damit sie weich werden."
+          },
+          {
+            "id": "tomaten",
+            "name": "Tomaten",
+            "description": "Frische Tomaten für eine saftige, leicht süßliche Sauce.",
+            "ingredients": [
+              {
+                "id": "tomaten",
+                "catalogId": "tomate",
+                "name": "Tomaten",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "g",
+                "note": "geviertelt",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "tomatenmark",
+            "name": "Tomatenmark",
+            "description": "Ein Löffel für Farbe, Tiefe und den Csabai-Typ.",
+            "ingredients": [
+              {
+                "id": "tomatenmark",
+                "catalogId": "tomatenmark",
+                "name": "Tomatenmark",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "EL",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "tomatenmark-roesten",
+                "phaseId": "vorbereiten",
+                "afterStepId": "paprika-rosten",
+                "title": "Tomatenmark anrösten",
+                "instruction": "Tomatenmark kurz mitrösten, bis es dunkler wird und süßlich duftet – das nimmt die Säure.",
+                "durationMinutes": 2,
+                "equipmentIds": [
+                  "topf"
+                ],
+                "ingredients": [
+                  {
+                    "id": "tomatenmark",
+                    "form": "angeröstet"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "pflaumen",
+            "name": "Getrocknete Pflaumen",
+            "description": "Süß-säuerlich wie im Orient – passt hervorragend zu Lamm.",
+            "ingredients": [
+              {
+                "id": "pflaumen",
+                "catalogId": "getrocknete-pflaumen",
+                "name": "Getrocknete Pflaumen",
+                "mandatory": true,
+                "amount": 150,
+                "unit": "g",
+                "note": "in Stücken, ggf. eingeweicht",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "pflaumen-zugeben",
+                "phaseId": "schmoren",
+                "afterStepId": "schmoren",
+                "title": "Pflaumen zugeben",
+                "instruction": "In den letzten 20 Minuten die Pflaumen mit einem Schuss Einweichwasser oder Saft zum Gulasch geben.",
+                "durationMinutes": 5,
+                "equipmentIds": [
+                  "topf"
+                ],
+                "ingredients": [
+                  {
+                    "id": "pflaumen",
+                    "form": "in der Sauce gegart"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mandeln",
+            "name": "Geröstete Mandeln",
+            "description": "Knackige Mandeln obendrauf wie im marokkanischen Stil.",
+            "ingredients": [
+              {
+                "id": "mandeln",
+                "catalogId": "mandeln",
+                "name": "Mandeln",
+                "mandatory": true,
+                "amount": 80,
+                "unit": "g",
+                "note": "grob gehackt",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "nuts"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "pfanne",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "mandeln-roesten",
+                "phaseId": "fertig",
+                "afterStepId": "abschmecken",
+                "title": "Mandeln rösten und streuen",
+                "instruction": "Mandeln in einer trockenen Pfanne goldbraun rösten und über das fertige Gulasch streuen.",
+                "durationMinutes": 5,
+                "equipmentIds": [
+                  "pfanne",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "mandeln",
+                    "form": "goldbraun geröstet"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "schooss",
+        "name": "Schoß & Schmorflüssigkeit",
+        "description": "Womit abgelöscht und geschmort wird – die europäische Variation steckt im Schoß.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": [
+          "wasser-essig"
+        ],
+        "options": [
+          {
+            "id": "wasser-essig",
+            "name": "Wasser mit Essig",
+            "description": "Die ungarische Tradition: Wasser, ein Schuss Essig und viel Paprika.",
+            "ingredients": [
+              {
+                "id": "schooss",
+                "name": "Wasser",
+                "mandatory": true,
+                "amount": 400,
+                "unit": "ml",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              },
+              {
+                "id": "essig",
+                "catalogId": "essig",
+                "name": "Essig",
+                "mandatory": true,
+                "amount": 2,
+                "unit": "EL",
+                "note": "milder Rotessig oder Weissweinessig",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "rotwein",
+            "name": "Rotwein",
+            "description": "Der burgundische Schoß für Wildgulasch – Alkohol verdampft, das Aroma bleibt.",
+            "ingredients": [
+              {
+                "id": "schooss",
+                "catalogId": "rotwein",
+                "name": "Rotwein",
+                "mandatory": true,
+                "amount": 300,
+                "unit": "ml",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false,
+                "allergenIds": [
+                  "sulphites"
+                ]
+              },
+              {
+                "id": "rinderbruehe",
+                "catalogId": "rinderbruehe",
+                "name": "Rinderbrühe",
+                "mandatory": true,
+                "amount": 200,
+                "unit": "ml",
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false,
+                "allergenIds": [
+                  "celery"
+                ]
+              }
+            ],
+            "tip": "Eine kräftige Rotweinsorte wie Blaufränkisch oder Zinfandel passt am besten."
+          },
+          {
+            "id": "rinderbruehe",
+            "name": "Rinderbrühe",
+            "description": "Herzhaft deutsch: volle 600 ml Rinderbrühe für die klassische Sauce.",
+            "ingredients": [
+              {
+                "id": "schooss",
+                "catalogId": "rinderbruehe",
+                "name": "Rinderbrühe",
+                "mandatory": true,
+                "amount": 600,
+                "unit": "ml",
+                "vegan": false,
+                "vegetarian": false,
+                "halal": false,
+                "kosher": false,
+                "allergenIds": [
+                  "celery"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "bier",
+            "name": "Dunkles Bier",
+            "description": "Rustikale Tiefe vom Biergulasch wie in Wirtshäusern.",
+            "ingredients": [
+              {
+                "id": "schooss",
+                "catalogId": "bier",
+                "name": "Dunkles Bier",
+                "mandatory": true,
+                "amount": 500,
+                "unit": "ml",
+                "note": "Malz oder Dunkel",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "tip": "Ein Schuss Essig nebenbei hebt die Süße des Bieres."
+          },
+          {
+            "id": "gemuesebruehe",
+            "name": "Gemüsebrühe",
+            "description": "Die vegetarische Basis für Seitan- und Gemüse-Gulasch.",
+            "ingredients": [
+              {
+                "id": "schooss",
+                "catalogId": "gemuesebruehe",
+                "name": "Gemüsebrühe",
+                "mandatory": true,
+                "amount": 600,
+                "unit": "ml",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "celery",
+                  "gluten"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "beilage",
+        "name": "Beilage",
+        "description": "Die europäische Begleitung: Knödel, Brot, Kartoffeln oder Nudeln.",
+        "selection": "single",
+        "required": true,
+        "defaultOptionIds": [
+          "keine"
+        ],
+        "options": [
+          {
+            "id": "keine",
+            "name": "Ohne Beilage",
+            "description": "Das Gulasch pur – Beilage nach persönlichem Gusto."
+          },
+          {
+            "id": "kartoffeln",
+            "name": "Kartoffeln",
+            "description": "Festkochende Kartoffeln, direkt im Gulasch gegart.",
+            "ingredients": [
+              {
+                "id": "kartoffeln",
+                "catalogId": "kartoffel-festkochend",
+                "name": "Kartoffeln",
+                "mandatory": true,
+                "amount": 800,
+                "unit": "g",
+                "note": "festkochend, geschält und gewürfelt",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "kartoffeln-zugeben",
+                "phaseId": "fertig",
+                "afterStepId": "schmoren",
+                "title": "Kartoffeln ergänzen",
+                "instruction": "Kartoffeln würfeln und in den heißen Gulasch geben. Zugedeckt 20 Minuten garen, bis sie weich sind.",
+                "durationMinutes": 20,
+                "equipmentIds": [
+                  "schaeler",
+                  "messer",
+                  "schneidebrett",
+                  "topf",
+                  "herd"
+                ],
+                "ingredients": [
+                  {
+                    "id": "kartoffeln",
+                    "form": "gewürfelt, weich gegart"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "knoedel",
+            "name": "Erdäpfelknödel",
+            "description": "Die ungarisch-böhmische Klassik – fertig oder selbst gemacht.",
+            "ingredients": [
+              {
+                "id": "knoedel",
+                "name": "Erdäpfelknödel",
+                "mandatory": true,
+                "amount": 8,
+                "unit": "Stk.",
+                "note": "fertig gekauft oder nach Rezept selbst gemacht",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": false,
+                "kosher": false
+              }
+            ],
+            "tip": "Knödel in Salzwasser ziehen lassen, bevor sie ins Gulasch wandern."
+          },
+          {
+            "id": "brot",
+            "name": "Frisches Brot",
+            "description": "Krustiges Weissbrot oder Bauernbrot, wie in Puszta und Wirtshaus.",
+            "ingredients": [
+              {
+                "id": "brot",
+                "name": "Frisches Brot",
+                "mandatory": true,
+                "amount": 6,
+                "unit": "Scheiben",
+                "note": "in Scheiben geschnitten",
+                "vegan": true,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true
+              }
+            ]
+          },
+          {
+            "id": "nudeln",
+            "name": "Bandnudeln",
+            "description": "Hausmannskost oder Nudeln wie im Csabai – selbst kochen.",
+            "ingredients": [
+              {
+                "id": "nudeln",
+                "catalogId": "pasta",
+                "name": "Bandnudeln",
+                "mandatory": true,
+                "amount": 300,
+                "unit": "g",
+                "note": "Eier-Nudeln oder Hartweizennudeln",
+                "vegan": false,
+                "vegetarian": true,
+                "halal": true,
+                "kosher": true,
+                "allergenIds": [
+                  "gluten",
+                  "eggs"
+                ]
+              }
+            ],
+            "equipment": [
+              {
+                "id": "sieb",
+                "mandatory": true
+              }
+            ],
+            "steps": [
+              {
+                "id": "nudeln-kochen",
+                "phaseId": "vorbereiten",
+                "afterStepId": "zwiebeln-anbraten",
+                "title": "Bandnudeln kochen",
+                "instruction": "Bandnudeln in Salzwasser al dente kochen und im Sieb abgießen.",
+                "durationMinutes": 12,
+                "equipmentIds": [
+                  "topf",
+                  "herd",
+                  "sieb"
+                ],
+                "ingredients": [
+                  {
+                    "id": "nudeln",
+                    "form": "al dente gekocht"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

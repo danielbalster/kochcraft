@@ -25,7 +25,7 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Cooking Mode](specs/cooking-mode/state.md) | implemented | pending user approval | Step flow, timers, parallel timers, alerts, resume, dish image on completion |
 | [Recipe Editor](specs/recipe-editor/state.md) | implemented | pending user approval | Draft workspace, auto ids, local reference databases with processings action verbs, editable preparation subtasks, merge/branch, machine interface, validation, export, compiler authoring, dietary and hygiene fields |
 | [Install QR](specs/install-qr/state.md) | implemented | approved | QR install page, native prompt, platform guidance, printable poster |
-| [Food Compiler](specs/food-compiler/state.md) | implemented | approved | Configurable slots, presets, guidance, compiled flow, seed compilers including Tapas-Platte, editor authoring, dietary option filtering |
+| [Food Compiler](specs/food-compiler/state.md) | implemented | pending user approval | Configurable slots, presets, guidance, compiled flow, seed compilers including Tapas-Platte and the new Gulasch compiler with European variations, editor authoring, dietary option filtering |
 | [Development Workflow](specs/development-workflow/state.md) | implemented | approved | Skill, specs, approval gate, handover |
 | [Sub-Recipes](specs/sub-recipes/state.md) | implemented | approved | Base recipes referenced from ingredients, pre-made by default, optional full include, recipe refactor |
 | [Dietary Filters](specs/dietary-filters/state.md) | implemented | pending user approval | Vegan/vegetarian/halal/kosher flags, persisted strict filters with on/off switch in local settings, hygiene notes |
@@ -62,7 +62,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - Fish and meat ingredients provide replacement alternatives; many recipes include optional appliance variants.
 - Existing recipes link ingredients to the ingredient reference database and list only accessories and appliances that match their content.
 - Food Compiler configurator on recipe pages with slots, presets, guidance and compiled recipe summary.
-- German seed compiler recipes with images: Pizza, Pasta, Bowl, Salat, Curry, Belegte Brote & Schnittchen, Sushi, Hefebrot Grundrezept (Brot backen), Couscous-Salat, Flammkuchen (typical savoury toppings as presets), Auflauf (noodle or potato base, sauces, cheeses, vegetables and protein options) and Tapas-Platte (two to five tapas, extras, presets and guidance), extended with cuisine-specific options and presets.
+- German seed compiler recipes with images: Pizza, Pasta, Bowl, Salat, Curry, Belegte Brote & Schnittchen, Sushi, Hefebrot Grundrezept (Brot backen), Couscous-Salat, Flammkuchen (typical savoury toppings as presets), Auflauf (noodle or potato base, sauces, cheeses, vegetables and protein options), Tapas-Platte (two to five tapas, extras, presets and guidance) and Gulasch (meat slot Rind/Schwein/Wildschwein/Reh/Hirsch/Lamm/Seitan, paprika/tomatoes/tomato-mark/prunes/almonds, liquid slot Essig/Rotwein/Rinderbrühe/Bier/Gemüsebrühe, side slot potatoes/dumplings/bread/noodles and presets for the famous European goulash variations), extended with cuisine-specific options and presets.
+- Goulash ingredients Rindergulasch, Schweinenacken, Wildschwein, Rehfleisch, Hirschfleisch, Lammfleisch, Rotwein, Rinderbrühe, Tomatenmark and getrocknete Pflaumen are full catalog entries with knowledge fields and dietary flags; their reference images and the gulasch recipe preview await free GPU memory and are generated with the Z-Image-Turbo catalog pipeline.
 - Sub-recipe refactor covers pizza and bread doughs, pastry and flatbread doughs, pasta and base sauces, dressings, marinades, spice pastes, tzatziki, béchamel, potato purée and apple sauce, with parent recipes and compiler options referencing them.
 - Persisted compiler selections that compile into the existing check-in, time plan, equipment, preparation and cooking flow.
 - Sub-recipes as first-class `Basisrezepte` recipes: parent ingredients reference them by id, default to pre-made/available, and offer `Selbst zubereiten` to merge scaled ingredients, equipment, preparation, phases, steps and sequential time into the parent flow; recipe detail and ingredient check-in expose links and toggles; base recipes have their own catalog category and stay out of daily suggestion and discovery.
@@ -105,6 +106,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 ## Open Points Needing User Input
 
+- Generate the gulasch recipe preview and the ten goulash ingredient reference images once the GPU is free (a local LLM runtime currently occupies the VRAM).
+- Review and approve the Gulasch Food Compiler and the goulash catalog ingredient additions in `specs/food-compiler/`.
 - Review and approve the Favorites feature in `specs/favorites/`.
 - Review and approve the Cooking History feature in `specs/cooking-history/`.
 - Review and approve the dish image on the cooking mode completion screen.

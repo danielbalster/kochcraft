@@ -153,6 +153,27 @@ test('Auflauf compiler offers noodle and potato bases with sauce, cheese, vegeta
   assert.ok(slots.get('protein')?.options.some((option) => option.id === 'tofu'));
 });
 
+test('Gulasch compiler covers European meat, fruit and liquid variations with presets', () => {
+  const { recipes } = loadRecipes();
+  const gulasch = recipes.find((recipe) => recipe.id === 'gulasch');
+  assert.ok(gulasch?.compiler, 'Gulasch compiler should exist');
+  const slots = new Map(gulasch.compiler.slots.map((slot) => [slot.id, slot]));
+  const meatIds = (slots.get('fleisch')?.options ?? []).map((option) => option.id);
+  assert.deepEqual(meatIds, ['rind', 'schwein', 'wildschwein', 'reh', 'hirsch', 'lamm', 'seitan']);
+  const extraIds = (slots.get('obst')?.options ?? []).map((option) => option.id);
+  for (const id of ['paprika', 'tomaten', 'tomatenmark', 'pflaumen', 'mandeln']) {
+    assert.ok(extraIds.includes(id), `obst slot should offer ${id}`);
+  }
+  const schoossIds = (slots.get('schooss')?.options ?? []).map((option) => option.id);
+  for (const id of ['wasser-essig', 'rotwein', 'rinderbruehe', 'bier', 'gemuesebruehe']) {
+    assert.ok(schoossIds.includes(id), `schooss slot should offer ${id}`);
+  }
+  const presetIds = (gulasch.compiler.presets ?? []).map((preset) => preset.id);
+  for (const id of ['gulasch-ungarisch', 'gulasch-csabai', 'gulasch-erdaepfel', 'gulaschsuppe', 'wildgulasch-reh', 'wildgulasch-hirsch', 'wildschwein-bier', 'lamm-pflaumen-mandeln', 'gulasch-vegetarisch']) {
+    assert.ok(presetIds.includes(id), `preset ${id} should exist`);
+  }
+});
+
 test('Spanish tapas category provides at least 30 tapas and a Tapas Food Compiler', () => {
   const { recipes } = loadRecipes();
   const category = recipeCategories.find((entry) => entry.id === 'tapas');

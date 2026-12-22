@@ -7609,5 +7609,301 @@
     "allergenIds": [
       "gluten"
     ]
+  },
+  {
+    "id": "rindergulasch",
+    "name": "Rindergulasch",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Aus Nacken und Schulter in 2–3 cm große Würfel schneiden. Für Gulasch und Schmorgerichte geeignet; vor dem Schmoren scharf anbraten.",
+    "storage": "Frisch gekühlt und zeitnah verarbeiten; tiefgekühlt bis zum Gebrauch monatelang haltbar.",
+    "stock": "Diced beef goulash meat from neck and shoulder, raw pink-red cubes with fine fat marbling on a wooden board.",
+    "freshness": "Frisch wenige Tage; tiefgekühlt mehrere Monate.",
+    "cooling": "Bei 2–4 °C kühlen oder tiefkühlen.",
+    "nutrition": "Proteinreich; Schmorstücke liefern Kollagen, das beim langen Garen weich wird.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Rindergulasch stammt aus robusten Teilen wie Nacken und Schulter. Das Kollagen baut sich beim langen Schmoren zu softer Sauce ab – die Grundlage des ungarischen Gulyás.",
+    "tags": [
+      "Fleisch",
+      "Schmoren"
+    ],
+    "similarIds": [
+      "schweinenacken",
+      "wildschweinfleisch",
+      "rehfleisch",
+      "hirschfleisch",
+      "lammfleisch"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Diced beef goulash meat from neck and shoulder, raw pink-red cubes with fine fat marbling on a wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rindergulasch.webp"
+  },
+  {
+    "id": "schweinenacken",
+    "name": "Schweinenacken",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "In 2–3 cm große Würfel schneiden. Der Marmorierung halber besonders saftig beim Schmoren; auch zum Grillen als Spieß.",
+    "storage": "Frisch gekühlt und zeitnah verarbeiten; tiefgekühlt bis zum Gebrauch monatelang haltbar.",
+    "stock": "Der Marmorierung halber besonders saftig beim Schmoren; auch als Spieß und Bratwurst.",
+    "freshness": "Frisch wenige Tage; tiefgekühlt mehrere Monate.",
+    "cooling": "Bei 2–4 °C kühlen oder tiefkühlen.",
+    "nutrition": "Proteinreich, liefersensorisch abhängig vom Schnitt; Schmorstücke liefern Kollagen, das beim langen Garen weich wird.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Der Schweinenacken ist ein Klassiker für Schmorgerichte, Spieße und Bratwurst. Seine Fetteinlagerung hält das Fleisch auch bei langer Garzeit saftig.",
+    "tags": [
+      "Fleisch",
+      "Schmoren"
+    ],
+    "similarIds": [
+      "rindergulasch",
+      "speck",
+      "wildschweinfleisch"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Raw pork neck cubes with delicate fat marbling on a wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/schweinenacken.webp"
+  },
+  {
+    "id": "wildschweinfleisch",
+    "name": "Wildschwein",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "In große Würfel schneiden und am besten über Nacht mariniert schmoren. Wild hat weniger Fett und braucht längere Garzeit als Hausschwein.",
+    "storage": "Frisch gekühlt und zeitnah verarbeiten; tiefgekühlt bis zum Gebrauch monatelang haltbar.",
+    "stock": "Dark red raw wild boar meat cubes, lean and deep colored, on a wooden board.",
+    "freshness": "Frisch wenige Tage; tiefgekühlt mehrere Monate.",
+    "cooling": "Bei 2–4 °C kühlen oder tiefkühlen.",
+    "nutrition": "Proteinreich, liefersensorisch abhängig vom Schnitt; Schmorstücke liefern Kollagen, das beim langen Garen weich wird.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Wildschweinfleisch ist dunkler und magerer als Hausschweinefleisch und stammt aus der Jagd. Es duftet kräftig wild und wird traditionell lang geschmort oder mariniert.",
+    "tags": [
+      "Fleisch",
+      "Schmoren"
+    ],
+    "similarIds": [
+      "rehfleisch",
+      "hirschfleisch",
+      "rindergulasch"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Dark red raw wild boar meat cubes, lean and deep colored, on a wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/wildschweinfleisch.webp"
+  },
+  {
+    "id": "rehfleisch",
+    "name": "Rehfleisch",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Aus Schulter und Keule würfeln, mariniert garen und besonders langsam schmoren. Reh ist mager und wird sonst schnell trocken.",
+    "storage": "Frisch gekühlt und zeitnah verarbeiten; tiefgekühlt bis zum Gebrauch monatelang haltbar.",
+    "stock": "Lean dark red raw venison cubes from roe deer on a wooden board.",
+    "freshness": "Frisch wenige Tage; tiefgekühlt mehrere Monate.",
+    "cooling": "Bei 2–4 °C kühlen oder tiefkühlen.",
+    "nutrition": "Proteinreich, liefersensorisch abhängig vom Schnitt; Schmorstücke liefern Kollagen, das beim langen Garen weich wird.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Rehfleisch ist das magerste Wildfleisch und ein winterliches Delikatessstück der deutschen Küche. Es wird traditionell mariniert, mit Rotwein und langsam geschmort.",
+    "tags": [
+      "Fleisch",
+      "Schmoren"
+    ],
+    "similarIds": [
+      "hirschfleisch",
+      "wildschweinfleisch",
+      "preiselbeeren"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Lean dark red raw venison cubes from roe deer on a wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rehfleisch.webp"
+  },
+  {
+    "id": "hirschfleisch",
+    "name": "Hirschfleisch",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Aus Hals und Keule würfeln, über Nacht marinieren und lange schmoren. Hirsch ist kräftig im Aroma und sehr mager.",
+    "storage": "Frisch gekühlt und zeitnah verarbeiten; tiefgekühlt bis zum Gebrauch monatelang haltbar.",
+    "stock": "Very dark red raw red deer meat cubes on a wooden board.",
+    "freshness": "Frisch wenige Tage; tiefgekühlt mehrere Monate.",
+    "cooling": "Bei 2–4 °C kühlen oder tiefkühlen.",
+    "nutrition": "Proteinreich, liefersensorisch abhängig vom Schnitt; Schmorstücke liefern Kollagen, das beim langen Garen weich wird.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Hirschfleisch stammt vom Rothirsch, ist tiefrot und im Aroma kräftiger als Reh. Es prägt die klassische deutsche Wildküche mit Rotwein, Wacholder und Preiselbeeren.",
+    "tags": [
+      "Fleisch",
+      "Schmoren"
+    ],
+    "similarIds": [
+      "rehfleisch",
+      "wildschweinfleisch",
+      "preiselbeeren"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Very dark red raw red deer meat cubes on a wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/hirschfleisch.webp"
+  },
+  {
+    "id": "lammfleisch",
+    "name": "Lammfleisch",
+    "category": "Tierische Produkte",
+    "defaultUnit": "g",
+    "preparation": "Schulter in Würfel schneiden und langsam schmoren; auch Keule und Rippen eignen sich. Lamm wird bei schonender Garzeit besonders zart.",
+    "storage": "Frisch gekühlt und zeitnah verarbeiten; tiefgekühlt bis zum Gebrauch monatelang haltbar.",
+    "stock": "Raw lamb shoulder cubes, pink-red with a fine fat layer, on a wooden board.",
+    "freshness": "Frisch wenige Tage; tiefgekühlt mehrere Monate.",
+    "cooling": "Bei 2–4 °C kühlen oder tiefkühlen.",
+    "nutrition": "Proteinreich, liefersensorisch abhängig vom Schnitt; Schmorstücke liefern Kollagen, das beim langen Garen weich wird.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Lammfleisch prägt die Küche des östlichen Mittelmeers und des Nahen Ostens. Schulter und Keule eignen sich hervorragend für langsames Schmoren zu Gulasch und Ragout.",
+    "tags": [
+      "Fleisch",
+      "Schmoren"
+    ],
+    "similarIds": [
+      "rindergulasch",
+      "schweinenacken"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "imagePrompt": "Raw lamb shoulder cubes, pink-red with a fine fat layer, on a wooden board. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/lammfleisch.webp"
+  },
+  {
+    "id": "rotwein",
+    "name": "Rotwein",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "ml",
+    "preparation": "Beim Garen meist gekocht verwendet, damit der Alkohol verdampft und nur das Aroma bleibt.",
+    "storage": "Geöffnet gekühlt und zeitnah verwenden; ungeöffnet dunkel und kühl lagern.",
+    "stock": "Schoß für Wildgulasch, Soßen und Schmorgerichte.",
+    "freshness": "Ungeöffnet jahrelang haltbar; geöffnet wenige Tage.",
+    "cooling": "Nach dem Öffnen gekühlt lagern.",
+    "nutrition": "Kaum nennenswerte Nährstoffe; liefert Gerbstoffe und Farbe.",
+    "allergies": "Enthält Sulfite; Spuren von Milch und Ei als Klärmittel möglich.",
+    "background": "Rotwein ist der klassische Schoß für Wild- und Gulaschgerichte in ganz Mitteleuropa; beim Schmoren verdampft der Alkohol und das Aroma bleibt.",
+    "tags": [
+      "Vorrat",
+      "Schoß"
+    ],
+    "similarIds": [
+      "bier",
+      "essig",
+      "jerez-essig"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": false,
+    "kosher": false,
+    "allergenIds": [
+      "sulphites"
+    ],
+    "imagePrompt": "A glass of deep red wine beside a small bottle, rich ruby color. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rotwein.webp"
+  },
+  {
+    "id": "rinderbruehe",
+    "name": "Rinderbrühe",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "ml",
+    "preparation": "Nach Packungsangabe anrühren oder direkt als Basis für Gulasch und Soßen verwenden.",
+    "storage": "Pulver oder Würfel trocken lagern; geöffnete Flüssigbrühe gekühlt.",
+    "stock": "Grundwürze für Gulasch, Eintöpfe und dunkle Soßen.",
+    "freshness": "Pulver lange haltbar; geöffnete Flüssigbrühe wenige Tage.",
+    "cooling": "Geöffnete Flüssigbrühe bei 4 °C lagern.",
+    "nutrition": "Liefert Würze und Salz; enthält Protein und Aminosäuren aus Rinderknochen.",
+    "allergies": "Je nach Sorte Sellerie, Hefe oder Gluten.",
+    "background": "Rinderbrühe ist die klassische Brühe für deutsches Gulasch und Eintöpfe; sie liefert Tiefe durch Geröstetes und Kollagen.",
+    "tags": [
+      "Vorrat",
+      "Würzen"
+    ],
+    "similarIds": [
+      "gemuesebruehe",
+      "salz"
+    ],
+    "vegan": false,
+    "vegetarian": false,
+    "halal": false,
+    "kosher": false,
+    "allergenIds": [
+      "celery"
+    ],
+    "imagePrompt": "A small pot of dark golden beef broth with a wooden spoon. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/rinderbruehe.webp"
+  },
+  {
+    "id": "tomatenmark",
+    "name": "Tomatenmark",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "EL",
+    "preparation": "Kurz mit anbraten, damit die Säure verschwindet und die Süße hervortritt.",
+    "storage": "Geöffnet luftdicht gekühlt lagern.",
+    "stock": "Würzige Basis für Gulasch, Soßen und Eintöpfe.",
+    "freshness": "Geöffnet wenige Tage gekühlt haltbar.",
+    "cooling": "Nach dem Öffnen bei 4 °C lagern.",
+    "nutrition": "Lycopin und Ballaststoffe, wenig Kalorien.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Tomatenmark ist eingekochtes, konzentriertes Tomatenpuree und gibt Gulasch und Bratensoßen Farbe und Tiefe.",
+    "tags": [
+      "Vorrat",
+      "Konserve"
+    ],
+    "similarIds": [
+      "passierte-tomaten",
+      "tomate"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A small glass jar and a spoon of intense dark red tomato paste. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/tomatenmark.webp"
+  },
+  {
+    "id": "getrocknete-pflaumen",
+    "name": "Getrocknete Pflaumen",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Falls trocken, kurz in warmem Wasser oder Saft einweichen und abgießen; dann zum Garen zugeben.",
+    "storage": "Luftdicht und kühl lagern.",
+    "stock": "Süß-saure Ergänzung für Wildgulasch, Eintöpfe und orientalische Gerichte.",
+    "freshness": "Mehrere Monate haltbar.",
+    "cooling": "Nicht erforderlich; nach dem Öffnen kühl.",
+    "nutrition": "Liefert Ballaststoffe, Sorbit und Kalium.",
+    "allergies": "Kann mit Schwefeldioxid behandelt sein.",
+    "background": "Getrocknete Pflaumen sind eine traditionelle Süße in der Wild- und orientalischen Küche und machen aus deftigem Schmoren eine feine süß-saure Kombination.",
+    "tags": [
+      "Vorrat",
+      "Trockenfrüchte"
+    ],
+    "similarIds": [
+      "datteln"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "sulphites"
+    ],
+    "imagePrompt": "A small bowl of dark wrinkled dried plums, some halved showing amber flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/getrocknete-pflaumen.webp"
   }
 ]

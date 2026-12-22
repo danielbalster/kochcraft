@@ -20,7 +20,8 @@
     "de-schweinebraten",
     "de-linsensuppe",
     "de-moehreneintopf",
-    "de-westfaelischer-pfefferpotthast"
+    "de-westfaelischer-pfefferpotthast",
+    "gulasch"
   ],
   "totalMinutes": 115,
   "leadTimeMinutes": 0,
@@ -39,7 +40,8 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "catalogId": "rindergulasch"
     },
     {
       "id": "zwiebel",

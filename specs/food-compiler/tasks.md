@@ -16,3 +16,6 @@
 - [x] Verify with type check, targeted tests and production build.
 - [x] Review and approve the food compiler feature with the user.
 - [x] Add the Tapas-Platte Food Compiler with configurable tapas and extras slots, presets, guidance and step integration.
+- [x] Add the Gulasch Food Compiler with meat, paprika/tomatoes/prunes-almonds, liquid and side slots, European variation presets, guidance and wild-meat marinating prep requirements.
+- [x] Add goulash ingredients as full catalog entries with knowledge fields, dietary flags and reference images.
+- [ ] Generate the goulash recipe preview and goulash ingredient reference images once GPU memory is free.

@@ -39,7 +39,8 @@
       "vegan": false,
       "vegetarian": false,
       "halal": false,
-      "kosher": false
+      "kosher": false,
+      "catalogId": "lammfleisch"
     },
     {
       "id": "joghurt",
