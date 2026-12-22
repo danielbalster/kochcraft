@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { REPOSITORY_URL } from '../lib/legal';
 import { assetUrl } from '../lib/recipes';
 import { useTheme } from '../lib/useTheme';
-import { ChefIcon, EditIcon, HistoryIcon, MoonIcon, QrCodeIcon, ScanIcon, SettingsIcon, SunIcon, WarningIcon } from './Icons';
+import { ChefIcon, EditIcon, HistoryIcon, MoonIcon, QrCodeIcon, ScanIcon, SettingsIcon, SunIcon } from './Icons';
 import { SettingsDialog } from './SettingsDialog';
 
 export function AppShell({ children }: { children: ReactNode }) {
@@ -24,17 +24,6 @@ export function AppShell({ children }: { children: ReactNode }) {
                 <span className="brand-tagline">Entspannt kochen</span>
               </span>
             </Link>
-            <button
-              type="button"
-              className="brand-warning"
-              aria-label="Achtung: diese Seite ist nur für mich, nicht für Sie gedacht. Nicht nutzen!"
-              title="Achtung: diese Seite ist nur für mich, nicht für Sie gedacht. Nicht nutzen!"
-              onClick={() =>
-                window.alert('Achtung: diese Seite ist nur für mich, nicht für Sie gedacht. Nicht nutzen!')
-              }
-            >
-              <WarningIcon width={24} height={24} />
-            </button>
           </div>
           <div className="header-actions">
             <Link
