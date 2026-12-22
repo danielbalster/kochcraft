@@ -83,3 +83,6 @@
 - [x] Add Lachsfilet, Blätterteig and Bier to the ingredient database with relations, dietary flags, allergens and generated cookbook images; advance the editor seed version and recipes version.
 - [x] Generate realistic editorial previews for all new recipes and verify tests, type check and build.
 - [x] Remove duplicated generic `Zutaten vorbereiten` preparation tasks from the new salmon and German companion recipes so each recipe has one clear preparation workflow.
+
+- [x] Move `Arbeitsplatz einrichten` to the first preparation position in every seed recipe that carries it and remove duplicated workspace setup wording from generic `Zutaten vorbereiten` descriptions.
+- [x] Add a regression test asserting workspace setup precedes ingredient preparation across seed recipes.

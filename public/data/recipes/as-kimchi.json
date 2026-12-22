@@ -164,9 +164,24 @@
   ],
   "preparation": [
     {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schüssel, Sieb, Topf und Fermentationsgläser griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "sieb",
+        "topf",
+        "herd",
+        "fermentationsglas"
+      ]
+    },
+    {
       "id": "zutaten-vorbereiten",
       "title": "Zutaten vorbereiten",
-      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden.",
       "durationMinutes": 10,
       "ingredientIds": [
         "chinakohl",
@@ -180,21 +195,6 @@
         "messer",
         "schneidebrett",
         "waage"
-      ]
-    },
-    {
-      "id": "arbeitsplatz-einrichten",
-      "title": "Arbeitsplatz einrichten",
-      "description": "Schüssel, Sieb, Topf und Fermentationsgläser griffbereit aufstellen, damit der Ablauf zügig gelingt.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schuessel",
-        "sieb",
-        "topf",
-        "herd",
-        "fermentationsglas"
       ]
     },
     {

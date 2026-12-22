@@ -151,6 +151,19 @@
   ],
   "preparation": [
     {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schuessel",
+        "waage",
+        "messbecher"
+      ]
+    },
+    {
       "id": "zutaten-vorbereiten",
       "title": "Zutaten vorbereiten",
       "description": "Alle Zutaten und Geräte vor dem Verarbeiten gut kühlen und auf saubere Hände und Arbeitsfläche achten. Mett bis zum Servieren durchgehend kalt halten.",
@@ -167,19 +180,6 @@
       "equipmentIds": [
         "messer",
         "schneidebrett"
-      ]
-    },
-    {
-      "id": "arbeitsplatz-einrichten",
-      "title": "Arbeitsplatz einrichten",
-      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schuessel",
-        "waage",
-        "messbecher"
       ]
     }
   ],

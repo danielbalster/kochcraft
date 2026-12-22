@@ -139,3 +139,8 @@
 - Fish and meat ingredients carry replacement alternatives; the recipes reference existing catalog ingredients such as `spinat`, `feta-schaf`, `brokkoli`, `kohlrabi`, `blumenkohl`, `bohnen-gruen`, `lauch`, `kaese`, `milch`, `sahne`, `reis-rundkorn`, `zucker` and `zimt` via `catalogId`.
 - `de-lachsschnitzel` uses the shared `Arbeitsplatz einrichten` and `Panierstraße` preparation structure with production rates for four cutlets; `de-lachshappen-im-bierteig` uses the fryer with a frying production rate for twenty bites.
 - Cookbook-style ingredient images are generated with `npm run catalog-images -- --kind ingredient --only lachs,blaetterteig,bier` and recipe previews with `npm run recipe-previews -- --only <ids>`; `scripts/recipe-preview-overrides.json` holds dedicated prompts for all new dishes.
+
+
+## Workspace setup ordering
+
+- Seed recipes with an `arbeitsplatz-einrichten` preparation task keep it at index 0 of `preparation`; the generic `zutaten-vorbereiten` task follows without `Arbeitsfläche und Geräte bereitstellen.` in its description. A content test enforces the ordering and wording across the catalog.

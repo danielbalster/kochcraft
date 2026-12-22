@@ -164,6 +164,20 @@
   ],
   "preparation": [
     {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "sieb",
+        "schuessel",
+        "messbecher",
+        "waage"
+      ]
+    },
+    {
       "id": "zutaten-vorbereiten",
       "title": "Zutaten vorbereiten",
       "description": "Alle Zutaten waschen und abwiegen. Rucola trocken schleudern, damit das Dressing nicht verwässert.",
@@ -180,20 +194,6 @@
       "equipmentIds": [
         "messer",
         "schneidebrett"
-      ]
-    },
-    {
-      "id": "arbeitsplatz-einrichten",
-      "title": "Arbeitsplatz einrichten",
-      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "sieb",
-        "schuessel",
-        "messbecher",
-        "waage"
       ]
     }
   ],

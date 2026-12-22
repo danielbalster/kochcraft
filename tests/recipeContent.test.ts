@@ -371,3 +371,28 @@ test('seed recipes carry production rates where items are produced in batches', 
   assert.equal(formStep?.productionRate?.itemCount, 8);
   assert.equal(fryStep?.productionRate?.itemCount, 8);
 });
+
+test('workspace setup is the first preparation task and not duplicated in ingredient prep', () => {
+  const { recipes } = loadRecipes();
+  const withWorkspace = recipes.filter((recipe) =>
+    (recipe.preparation ?? []).some((task) => task.title === 'Arbeitsplatz einrichten'),
+  );
+  assert.ok(withWorkspace.length >= 200, `expected broad workspace setup coverage, got ${withWorkspace.length}`);
+  for (const recipe of withWorkspace) {
+    const preparation = recipe.preparation ?? [];
+    assert.equal(
+      preparation[0]?.title,
+      'Arbeitsplatz einrichten',
+      `${recipe.id} starts preparation with Arbeitsplatz einrichten`,
+    );
+    for (const task of preparation) {
+      if (task.title === 'Zutaten vorbereiten') {
+        assert.equal(
+          (task.description ?? '').includes('Arbeitsfläche und Geräte bereitstellen'),
+          false,
+          `${recipe.id} ingredient prep does not repeat workspace setup`,
+        );
+      }
+    }
+  }
+});

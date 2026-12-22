@@ -228,6 +228,21 @@
   ],
   "preparation": [
     {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "messbecher",
+        "waage"
+      ]
+    },
+    {
       "id": "zutaten-vorbereiten",
       "title": "Zutaten vorbereiten",
       "description": "Möhren, Kartoffeln und Sellerie waschen, schälen und wie beschrieben würfeln. Alle Gewürze und die Brühe bereitstellen.",
@@ -249,21 +264,6 @@
       "equipmentIds": [
         "messer",
         "schneidebrett"
-      ]
-    },
-    {
-      "id": "arbeitsplatz-einrichten",
-      "title": "Arbeitsplatz einrichten",
-      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler",
-        "topf",
-        "herd",
-        "messbecher",
-        "waage"
       ]
     }
   ],

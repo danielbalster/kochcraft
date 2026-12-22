@@ -251,9 +251,25 @@
   ],
   "preparation": [
     {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler",
+        "topf",
+        "herd",
+        "schuessel",
+        "messbecher",
+        "waage"
+      ]
+    },
+    {
       "id": "zutaten-vorbereiten",
       "title": "Zutaten vorbereiten",
-      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden.",
       "durationMinutes": 8,
       "ingredientIds": [
         "hering",
@@ -273,22 +289,6 @@
       "equipmentIds": [
         "messer",
         "schneidebrett"
-      ]
-    },
-    {
-      "id": "arbeitsplatz-einrichten",
-      "title": "Arbeitsplatz einrichten",
-      "description": "Geräte und Arbeitsmittel griffbereit aufstellen, damit der Ablauf zügig gelingt.",
-      "durationMinutes": 5,
-      "equipmentIds": [
-        "messer",
-        "schneidebrett",
-        "schaeler",
-        "topf",
-        "herd",
-        "schuessel",
-        "messbecher",
-        "waage"
       ]
     }
   ],

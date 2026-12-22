@@ -191,3 +191,12 @@ Status: Accepted
 Decision: Add Lachs im Blätterteig mit Spinat und Fetakäse, Lachsschnitzel, Lachshappen im Bierteig and Brokkoli Rahmsuppe as German classics, and add Kohlrabi in Rahmsauce, Blumenkohl mit Béchamel, Grüne Bohnen in Rahmsauce mit Kartoffeln, Käse-Lauch-Suppe, Rahmspinat mit Kartoffeln and Milchreis mit Zimt und Zucker as vegetarian German companions to preserve the category balance. Add Lachsfilet, Blätterteig and Bier to the ingredient seed database with relations, dietary flags, allergens and generated catalog images, and advance the editor seed version and recipes version.
 
 Consequences: The German section covers the requested salmon and broccoli soup content while keeping roughly three quarters vegetarian recipes; the new ingredients merge into existing editor databases and every new recipe has a realistic editorial preview.
+
+
+## D-025: Workspace setup precedes ingredient preparation in all recipes
+
+Status: Accepted
+
+Decision: Every seed recipe that carries an `Arbeitsplatz einrichten` preparation task lists it as the first preparation task before `Zutaten vorbereiten` and all other preparation. The generic `Zutaten vorbereiten` description no longer claims `Arbeitsfläche und Geräte bereitstellen.` when a dedicated workspace setup task exists, so setup instructions are stated once at the start.
+
+Consequences: The workspace and required tools are ready before cutting, weighing or mixing ingredients, timelines and checklists show setup first, and authors keep the dedicated workspace task distinct from ingredient preparation.

@@ -146,22 +146,6 @@
   ],
   "preparation": [
     {
-      "id": "zutaten-vorbereiten",
-      "title": "Zutaten vorbereiten",
-      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden. Arbeitsfläche und Geräte bereitstellen.",
-      "durationMinutes": 10,
-      "ingredientIds": [
-        "spargel",
-        "kartoffeln",
-        "petersilie",
-        "sauce"
-      ],
-      "equipmentIds": [
-        "messer",
-        "schneidebrett"
-      ]
-    },
-    {
       "id": "arbeitsplatz-einrichten",
       "title": "Arbeitsplatz einrichten",
       "description": "Schneidebrett, Messer, Töpfe, Schüsseln und Formen griffbereit aufstellen, damit der Ablauf zügig gelingt.",
@@ -172,6 +156,22 @@
         "topf",
         "herd",
         "sieb"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten waschen, abwiegen und wie in den Schritten beschrieben zuschneiden.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "spargel",
+        "kartoffeln",
+        "petersilie",
+        "sauce"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
       ]
     }
   ],
