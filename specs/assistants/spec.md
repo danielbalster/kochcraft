@@ -43,6 +43,7 @@ Out of scope: real-time inter-device sync or websockets, backend services or acc
   - Overlapping task spans within a role lane are stacked in sub-rows in the Gantt timeline so task bars never overlay each other.
 - The setup preview shows each role with its name and ordered task list, including durations and ingredients, before anything is started.
 - The setup displays the shared Chef and assistant timeline as a zoomable, horizontally scrollable Gantt view with drag-and-drop and role-select assignment, collapsible work step groups whose Unterschritte are nested instructions with their own busy or waiting style inside a neutral group frame, stacked sub-rows for overlapping task spans, delivery markers and a reset to automatic assignment, matching the menu editor timeline. Combined salt and pepper seasoning is normalized to `Würzen` in derived Unterschritte.
+- The shared Gantt timeline zooms from 1× to 4× with its buttons, the mouse wheel or a pinch gesture inside the control while keeping the time under the pointer or pinch center in place. Dragging or pointing on the timeline background pans horizontally, while dragging task bars and work step groups keeps assigning roles; the lane labels on the left stay fixed and only the timeline axis and tracks move and zoom.
 - Each role QR card shows the QR code first with the role information and task list below.
 
 ### QR code and scenario payload

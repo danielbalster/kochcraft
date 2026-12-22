@@ -77,7 +77,8 @@ Out of scope: automatic menu suggestions or menu generation, aggregated shopping
 - Shared equipment constraints are respected: tasks occupying the same appliance or equipment resource do not overlap while that resource is in single capacity.
 - The plan reports the overall start-before-serving duration as the earliest task start to serving, including lead time.
 - Busy work, process waits, handoff waits and holding waits until serving are distinguished and visualized like in the recipe time plan.
-- The global timeline can be zoomed from 1× to 4× and scrolls horizontally, so dense menus and narrow screens stay readable.
+- The global timeline can be zoomed from 1× to 4× with its zoom buttons, the mouse wheel or a pinch gesture inside the timeline control, keeping the time under the pointer or pinch center in place.
+- The timeline can be panned horizontally by dragging or pointing on its background; dragging task bars and work step groups keeps assigning roles and never starts a pan. The lane label column on the left stays fixed while only the timeline axis and tracks move and zoom.
 - The timeline axis shows negative offsets relative to serving when no serving clock time is set.
 - When a serving clock time is configured, the timeline axis, task tooltips, task list, delivery deadlines, role cards and role view show absolute clock times derived from the serving time, including wrapping past midnight, so every participant knows exactly when to start, deliver and finish.
 - The plan summary shows the absolute start time before serving when a serving clock time is configured.

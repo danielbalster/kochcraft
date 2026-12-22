@@ -74,3 +74,4 @@
 - [x] Honor explicit preparation and step dependency fields in menu backward scheduling.
 - [x] Derive grouped task activity from substeps and stack overlapping task bars in the menu Gantt timeline into sub-rows.
 - [x] Support production-rate pipelining and first-item handoff deadlines in the backward menu scheduler.
+- [x] Add wheel and pinch zoom, pointer-drag panning on non-draggable timeline background and a fixed lane label column to the shared Gantt timeline.

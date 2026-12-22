@@ -87,6 +87,15 @@ Acceptance criteria:
 - Overlapping task spans in the same role lane are rendered in separate sub-rows and never overlay each other.
 
 
+## US-13: Navigate the Gantt timeline quickly
+
+As a planner, I want to zoom and pan the shared Gantt timeline directly so that I can inspect dense plans without losing the role labels.
+
+Acceptance criteria:
+- Zooming from 1× to 4× works with the zoom buttons, mouse wheel and pinch inside the timeline control, keeping the time under the pointer or pinch center in place.
+- Dragging the timeline background pans it horizontally, while dragging a task bar or work step group still assigns the role.
+- The lane labels on the left stay fixed and only the timeline axis and tracks move and zoom.
+
 ## US-12: Pipeline repeated items with production rates
 
 As a participant, I want batch-like tasks such as a Panierstraße to produce items at a rate so that frying can begin as soon as the first schnitzel is ready.

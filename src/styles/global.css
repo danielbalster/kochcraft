@@ -4222,15 +4222,19 @@ ol {
   gap: 10px;
 }
 
-.plan-lane {
-  display: grid;
-  grid-template-columns: minmax(110px, 170px) minmax(0, 1fr);
-  align-items: center;
+.plan-timeline-body {
+  display: flex;
+  align-items: flex-start;
   gap: 12px;
+  min-width: 0;
 }
 
-.plan-lane-axis {
-  align-items: end;
+.plan-timeline-labels {
+  flex: 0 0 auto;
+  width: clamp(96px, 22vw, 170px);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .plan-lane-label {
@@ -4239,6 +4243,14 @@ ol {
   gap: 8px;
   min-width: 0;
   font-size: 0.86rem;
+}
+
+.plan-lane-label-axis {
+  height: 26px;
+}
+
+.plan-lane-label-row {
+  min-height: 0;
 }
 
 .plan-lane-label > div {
@@ -4527,17 +4539,17 @@ ol {
 }
 
 @media (max-width: 640px) {
-  .plan-lane {
-    grid-template-columns: 1fr;
-    gap: 4px;
+  .plan-timeline-body {
+    gap: 8px;
   }
 
-  .plan-lane-axis {
-    grid-template-columns: 1fr;
+  .plan-timeline-labels {
+    width: 96px;
   }
 
-  .plan-lane-axis .plan-lane-label {
-    display: none;
+  .plan-lane-label {
+    gap: 6px;
+    font-size: 0.78rem;
   }
 
   .plan-lane-track {
@@ -5181,9 +5193,19 @@ ol {
 }
 
 .plan-timeline-scroll {
+  flex: 1 1 auto;
+  min-width: 0;
   overflow-x: auto;
+  overflow-y: hidden;
   -webkit-overflow-scrolling: touch;
   padding-bottom: 4px;
+  touch-action: none;
+  cursor: grab;
+  user-select: none;
+}
+
+.plan-timeline-scroll.plan-timeline-panning {
+  cursor: grabbing;
 }
 
 .plan-timeline-scroll .plan-timeline-rows {

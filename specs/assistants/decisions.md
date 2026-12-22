@@ -130,6 +130,14 @@ Decision: Preparation tasks and cooking steps may carry `productionRate: { itemC
 
 Consequences: Batch-like work such as Panierstraße and frying pipelines model real item flow and reduce makespan without changing role assignments. Recipe duration and rate must agree, enforced by validation and editor normalization.
 
+## D-018: Direct timeline navigation with fixed lane labels
+
+Status: Accepted
+
+Decision: The shared Gantt timeline viewport used by the time plan, assistants setup and menu editor supports wheel and pinch zoom from 1× to 4× and pointer-drag panning on the timeline background, skipping draggable tasks, work step groups and interactive controls. The lane label column sits outside the horizontal scroll container so only the timeline axis and tracks move and scale. Zooming anchors the time under the pointer or pinch center.
+
+Consequences: Dense plans can be explored quickly on desktop and touch devices without losing role context. Task drag-and-drop assignment stays distinct from panning, and the timeline owns touch gestures inside its tracks.
+
 ## D-017: Cross-phase ordering for sequential cooking steps
 
 Status: Accepted

@@ -38,3 +38,4 @@
 - [x] Copy explicit `dependsOnStepIds` onto assistant tasks and keep concurrent or explicitly dependent steps free from sequential phase offsets, with a regression test for parallel steps across sequential phases.
 - [x] Chain non-concurrent steps across sequential phases in the assistant scheduler so delayed preparation cannot overlap later baking or serving steps; add a regression test.
 - [x] Remove duplicated generic preparation tasks from the new salmon and German companion recipes so task timelines do not repeat ingredient preparation.
+- [x] Add wheel and pinch zoom, pointer-drag panning on non-draggable timeline background and a fixed lane label column to the shared Gantt timeline.

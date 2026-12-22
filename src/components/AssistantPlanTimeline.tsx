@@ -17,6 +17,7 @@ import {
 } from '../lib/assistants';
 import { formatMinutes } from '../lib/recipes';
 import type { AssistantPlan, AssistantTask } from '../lib/types';
+import { useTimelineViewport } from '../lib/useTimelineViewport';
 
 interface AssistantPlanTimelineProps {
   plan: AssistantPlan;
@@ -54,7 +55,7 @@ export function AssistantPlanTimeline({
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
   const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(() => new Set());
-  const [zoom, setZoom] = useState(1);
+  const { zoom, viewportRef, scrollRef, isPanning, changeZoom, scrollHandlers } = useTimelineViewport();
   const toggleGroup = (taskId: string) => {
     setCollapsedGroups((current) => {
       const next = new Set(current);
@@ -62,9 +63,6 @@ export function AssistantPlanTimeline({
       else next.add(taskId);
       return next;
     });
-  };
-  const changeZoom = (delta: number) => {
-    setZoom((current) => Math.max(1, Math.min(4, Math.round((current + delta) * 2) / 2)));
   };
   const total = Math.max(planDurationMinutes(plan), 1);
   const ticks = flowAxisTicks(total);
@@ -102,13 +100,37 @@ export function AssistantPlanTimeline({
       roleName(a.roleId).localeCompare(roleName(b.roleId)) ||
       a.title.localeCompare(b.title),
   );
+  const roleRows = plan.roles.map((role, roleIndex) => {
+    const tasks = roleTasks(plan, role.id);
+    const rowLayout = layoutTimelineRows(
+      tasks.map((task) => ({
+        id: task.id,
+        startMinutes: task.startOffsetMinutes,
+        endMinutes: taskEndOffset(task),
+      })),
+    );
+    const handoffWaits = deriveLaneWaits(plan, role.id).filter(
+      (wait) => wait.reason === 'handoff',
+    );
+    const deliveries = plan.handoffs.filter((handoff) => handoff.fromRoleId === role.id);
+    return {
+      role,
+      tasks,
+      rowLayout,
+      handoffWaits,
+      deliveries,
+      tone: (roleIndex % 5) + 1,
+      height: rowLayout.rowCount * 46 + 8,
+    };
+  });
 
   return (
     <div className="plan-timeline">
       <div className="plan-timeline-toolbar">
         <span className="fine-print">
           Zeiten beziehen sich auf den Kochstart. Aufgaben lassen sich per Ziehen oder Auswahl einer Rolle zuweisen;
-          Gruppen mit Unterschritten werden nur als Ganzes verschoben.
+          Gruppen mit Unterschritten werden nur als Ganzes verschoben. Mausrad oder Pinch zoomt, Ziehen im
+          Hintergrund verschiebt die Zeitleiste.
         </span>
         <div className="plan-zoom-controls" role="group" aria-label="Zeitplan-Zoom">
           <button
@@ -135,61 +157,57 @@ export function AssistantPlanTimeline({
         </div>
       </div>
 
-      <div className="plan-timeline-scroll">
-        <div className="plan-timeline-rows" style={{ width: `${zoom * 100}%` }}>
-        <div className="plan-lane plan-lane-axis">
-          <div className="plan-lane-label" />
-          <div className="plan-axis">
-            <div className="plan-axis-line" />
-            {ticks.map((tick, index) => {
-              const left = (tick.value / total) * 100;
-              const isFirst = index === 0;
-              const isLast = index === ticks.length - 1;
-              return (
-                <span
-                  key={tick.value}
-                  className={`plan-tick${isFirst ? ' plan-tick-first' : ''}${isLast ? ' plan-tick-last' : ''}`}
-                  style={{ left: `${left}%` }}
-                >
-                  {tick.label}
+      <div className="plan-timeline-body" ref={viewportRef}>
+        <div className="plan-timeline-labels">
+          <div className="plan-lane-label plan-lane-label-axis" aria-hidden="true" />
+          {roleRows.map(({ role, tasks, tone, height }) => (
+            <div
+              className="plan-lane-label plan-lane-label-row"
+              key={role.id}
+              style={{ height: `${height}px` }}
+            >
+              <span className={`flow-dot flow-tone-${tone}`} aria-hidden="true" />
+              <div>
+                <strong>{role.name}</strong>
+                <span className="fine-print">
+                  {role.kind === 'chef' ? 'Du' : `${tasks.length} Aufgaben`}
                 </span>
-              );
-            })}
-          </div>
+              </div>
+            </div>
+          ))}
         </div>
 
-        {plan.roles.map((role, roleIndex) => {
-          const tasks = roleTasks(plan, role.id);
-          const rowLayout = layoutTimelineRows(
-            tasks.map((task) => ({
-              id: task.id,
-              startMinutes: task.startOffsetMinutes,
-              endMinutes: taskEndOffset(task),
-            })),
-          );
-          const handoffWaits = deriveLaneWaits(plan, role.id).filter(
-            (wait) => wait.reason === 'handoff',
-          );
-          const deliveries = plan.handoffs.filter(
-            (handoff) => handoff.fromRoleId === role.id,
-          );
-          const tone = (roleIndex % 5) + 1;
-          return (
-            <div className="plan-lane" key={role.id}>
-              <div className="plan-lane-label">
-                <span className={`flow-dot flow-tone-${tone}`} aria-hidden="true" />
-                <div>
-                  <strong>{role.name}</strong>
-                  <span className="fine-print">
-                    {role.kind === 'chef' ? 'Du' : `${tasks.length} Aufgaben`}
+        <div
+          className={`plan-timeline-scroll${isPanning ? ' plan-timeline-panning' : ''}`}
+          ref={scrollRef}
+          {...scrollHandlers}
+        >
+          <div className="plan-timeline-rows" style={{ width: `${zoom * 100}%` }}>
+            <div className="plan-axis">
+              <div className="plan-axis-line" />
+              {ticks.map((tick, index) => {
+                const left = (tick.value / total) * 100;
+                const isFirst = index === 0;
+                const isLast = index === ticks.length - 1;
+                return (
+                  <span
+                    key={tick.value}
+                    className={`plan-tick${isFirst ? ' plan-tick-first' : ''}${isLast ? ' plan-tick-last' : ''}`}
+                    style={{ left: `${left}%` }}
+                  >
+                    {tick.label}
                   </span>
-                </div>
-              </div>
+                );
+              })}
+            </div>
+
+            {roleRows.map(({ role, tasks, rowLayout, handoffWaits, deliveries, height }) => (
               <div
                 className={`plan-lane-track${dragOverRole === role.id ? ' plan-lane-track-drop' : ''}`}
+                key={role.id}
                 role="group"
                 aria-label={`Zeitspur ${role.name}`}
-                style={{ height: `${rowLayout.rowCount * 46 + 8}px` }}
+                style={{ height: `${height}px` }}
                 onDragOver={(event) => {
                   event.preventDefault();
                   event.dataTransfer.dropEffect = 'move';
@@ -277,9 +295,8 @@ export function AssistantPlanTimeline({
                   />
                 ))}
               </div>
-            </div>
-          );
-        })}
+            ))}
+          </div>
         </div>
       </div>
 

@@ -70,6 +70,15 @@ Acceptance criteria:
 - Gaps waiting for a delivery or handover are highlighted and explained.
 - A legend labels busy, process wait, handoff wait and delivery deadlines.
 
+## US-9: Navigate the Gantt timeline
+
+As a planner, I want to zoom and pan the Gantt timeline directly so that I can inspect dense plans while keeping the lane labels visible.
+
+Acceptance criteria:
+- The timeline zooms from 1× to 4× with its buttons, the mouse wheel or a pinch gesture inside the control, keeping the time under the pointer or pinch center in place.
+- Dragging or pointing on the timeline background pans horizontally, while dragging a task bar or work step group still assigns the role.
+- Lane labels on the left stay fixed and only the timeline axis and tracks move and zoom.
+
 ## US-8: Work steps with Unterschritten as collapsible groups
 
 As a participant, I want a work step with Unterschritten to appear as one group in the Gantt timeline so that I see my whole task and its instructions without separately delegated pieces.

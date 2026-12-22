@@ -144,6 +144,14 @@ Decision: The compact menu payload is bumped to version 4. It encodes the guest 
 
 Consequences: Participant devices show the same guest labels and warnings as the master. Outdated payloads remain readable and keep working through migration.
 
+## D-019: Direct timeline navigation with fixed lane labels
+
+Status: Accepted
+
+Decision: The shared Gantt timeline viewport supports wheel and pinch zoom from 1× to 4× and pointer-drag panning on the timeline background, excluding draggable tasks, work step groups and interactive controls. The lane label column sits outside the horizontal scroll container so only the timeline axis and tracks move and scale. Zooming anchors the time under the pointer or pinch center.
+
+Consequences: Dense menus can be explored quickly on desktop and touch devices without losing role context. Task drag-and-drop assignment remains separate from panning, and the timeline owns touch gestures inside its tracks.
+
 ## D-013: Menu work step groups with Unterschritte
 
 Status: Accepted

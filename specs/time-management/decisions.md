@@ -105,6 +105,14 @@ Decision: Preparation tasks and cooking steps can declare `productionRate: { ite
 
 Consequences: Batch work such as Panierstraße and frying overlaps without changing role lanes, reducing total calendar time while keeping duration and rate validation aligned.
 
+## D-015: Direct timeline navigation with fixed lane labels
+
+Status: Accepted
+
+Decision: The Gantt timeline supports wheel and pinch zoom from 1× to 4× and pointer-drag panning on the timeline background, excluding draggable tasks, work step groups and interactive controls. Lane labels sit outside the horizontal scroll container so only the timeline axis and tracks move and scale; zooming anchors the time under the pointer or pinch center.
+
+Consequences: Dense plans can be inspected quickly on desktop and touch devices without losing role context. Task drag-and-drop assignment stays separate from panning, and the timeline owns touch gestures inside its tracks.
+
 ## D-014: Sequential cooking steps across phases
 
 Status: Accepted

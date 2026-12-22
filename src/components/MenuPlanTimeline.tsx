@@ -17,6 +17,7 @@ import {
 } from '../lib/menus';
 import { layoutTimelineRows } from '../lib/assistants';
 import { formatMinutes } from '../lib/recipes';
+import { useTimelineViewport } from '../lib/useTimelineViewport';
 import type { MenuPlan, MenuTask } from '../lib/types';
 
 interface MenuPlanTimelineProps {
@@ -66,7 +67,7 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
   const [dragOverRole, setDragOverRole] = useState<string | null>(null);
   const [draggingTask, setDraggingTask] = useState<string | null>(null);
   const [collapsedGroups, setCollapsedGroups] = useState<Set<string>>(() => new Set());
-  const [zoom, setZoom] = useState(1);
+  const { zoom, viewportRef, scrollRef, isPanning, changeZoom, scrollHandlers } = useTimelineViewport();
   const toggleGroup = (taskKey: string) => {
     setCollapsedGroups((current) => {
       const next = new Set(current);
@@ -76,9 +77,6 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
     });
   };
   const timeLabel = (offset: number) => menuTimeLabel(offset, plan.serveAt);
-  const changeZoom = (delta: number) => {
-    setZoom((current) => Math.max(1, Math.min(4, Math.round((current + delta) * 2) / 2)));
-  };
   const minOffset = plan.tasks.reduce(
     (min, task) => Math.min(min, task.startOffsetMinutes),
     Math.min(0, -plan.startBeforeServeMinutes),
@@ -125,6 +123,29 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
   );
 
   const roleTone = (index: number) => (index % 5) + 1;
+  const roleRows = plan.roles.map((role, roleIndex) => {
+    const tasks = menuRoleTasks(plan, role.id);
+    const rowLayout = layoutTimelineRows(
+      tasks.map((task) => ({
+        id: task.key,
+        startMinutes: task.startOffsetMinutes,
+        endMinutes: menuTaskEndOffset(task),
+      })),
+    );
+    const waits = deriveMenuLaneWaits(plan, role.id).filter(
+      (wait) => wait.reason === 'handoff' || wait.reason === 'holding',
+    );
+    const deliveries = plan.handoffs.filter((handoff) => handoff.fromRoleId === role.id);
+    return {
+      role,
+      tasks,
+      rowLayout,
+      tone: roleTone(roleIndex),
+      waits,
+      deliveries,
+      height: rowLayout.rowCount * 46 + 8,
+    };
+  });
 
   return (
     <div className="plan-timeline menu-plan-timeline">
@@ -133,7 +154,8 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
           {plan.serveAt
             ? `Uhrzeiten beziehen sich auf das Servieren um ${plan.serveAt} Uhr.`
             : 'Zeiten relativ zum Servieren. Lege eine Servierzeit fest, um Uhrzeiten anzuzeigen.'}{' '}
-          Gruppen mit Unterschritten werden nur als Ganzes verschoben.
+          Gruppen mit Unterschritten werden nur als Ganzes verschoben. Mausrad oder Pinch zoomt, Ziehen im
+          Hintergrund verschiebt die Zeitleiste.
         </span>
         <div className="plan-zoom-controls" role="group" aria-label="Zeitplan-Zoom">
           <button
@@ -160,10 +182,32 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
         </div>
       </div>
 
-      <div className="plan-timeline-scroll">
-        <div className="plan-timeline-rows" style={{ width: `${zoom * 100}%` }}>
-          <div className="plan-lane plan-lane-axis">
-            <div className="plan-lane-label" />
+      <div className="plan-timeline-body" ref={viewportRef}>
+        <div className="plan-timeline-labels">
+          <div className="plan-lane-label plan-lane-label-axis" aria-hidden="true" />
+          {roleRows.map(({ role, tasks, tone, height }) => (
+            <div
+              className="plan-lane-label plan-lane-label-row"
+              key={role.id}
+              style={{ height: `${height}px` }}
+            >
+              <span className={`flow-dot flow-tone-${tone}`} aria-hidden="true" />
+              <div>
+                <strong>{role.name}</strong>
+                <span className="fine-print">
+                  {role.kind === 'chef' ? 'Du' : `${tasks.length} Aufgaben`}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div
+          className={`plan-timeline-scroll${isPanning ? ' plan-timeline-panning' : ''}`}
+          ref={scrollRef}
+          {...scrollHandlers}
+        >
+          <div className="plan-timeline-rows" style={{ width: `${zoom * 100}%` }}>
             <div className="plan-axis">
               <div className="plan-axis-line" />
               {ticks.map((tick, index) => {
@@ -181,38 +225,14 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                 );
               })}
             </div>
-          </div>
 
-          {plan.roles.map((role, roleIndex) => {
-          const tasks = menuRoleTasks(plan, role.id);
-          const rowLayout = layoutTimelineRows(
-            tasks.map((task) => ({
-              id: task.key,
-              startMinutes: task.startOffsetMinutes,
-              endMinutes: menuTaskEndOffset(task),
-            })),
-          );
-          const tone = roleTone(roleIndex);
-          const waits = deriveMenuLaneWaits(plan, role.id).filter(
-            (wait) => wait.reason === 'handoff' || wait.reason === 'holding',
-          );
-          const deliveries = plan.handoffs.filter((handoff) => handoff.fromRoleId === role.id);
-          return (
-            <div className="plan-lane" key={role.id}>
-              <div className="plan-lane-label">
-                <span className={`flow-dot flow-tone-${tone}`} aria-hidden="true" />
-                <div>
-                  <strong>{role.name}</strong>
-                  <span className="fine-print">
-                    {role.kind === 'chef' ? 'Du' : `${tasks.length} Aufgaben`}
-                  </span>
-                </div>
-              </div>
+            {roleRows.map(({ role, tasks, rowLayout, waits, deliveries, height }) => (
               <div
                 className={`plan-lane-track${dragOverRole === role.id ? ' plan-lane-track-drop' : ''}`}
+                key={role.id}
                 role="group"
                 aria-label={`Zeitspur ${role.name}`}
-                style={{ height: `${rowLayout.rowCount * 46 + 8}px` }}
+                style={{ height: `${height}px` }}
                 onDragOver={(event) => {
                   event.preventDefault();
                   event.dataTransfer.dropEffect = 'move';
@@ -298,9 +318,8 @@ export function MenuPlanTimeline({ plan, onAssign, onCommentChange }: MenuPlanTi
                   />
                 ))}
               </div>
-            </div>
-          );
-          })}
+            ))}
+          </div>
         </div>
       </div>
 

@@ -23,3 +23,4 @@
 - [x] Derive grouped task activity and active time from substeps and stack overlapping task bars into sub-rows in the Gantt timeline.
 - [x] Pipeline rated preparation and cooking tasks with matching item counts in the shared scheduler and seed countable batch recipes.
 - [x] Chain non-concurrent steps across sequential phases in the assistant time plan so delayed earlier steps push later baking and serving steps; add a regression test.
+- [x] Add wheel and pinch zoom, pointer-drag panning on non-draggable timeline background and a fixed lane label column to the shared Gantt timeline.
