@@ -54,6 +54,8 @@ A feature is final only after explicit user approval. Completed implementation i
 | [user-content](user-content/spec.md) | implemented | pending user approval | User content layer for new, overridden and deleted recipes and catalog entries blended with project master data, reference-protected deletion, update reconciliation with conflict branching, hard schema conflict warning, modifications overview and JSON export/import |
 | [favorites](favorites/spec.md) | implemented | pending user approval | Locally stored recipe favorites with one-click heart toggles on recipe cards and detail pages and a `Favoriten` chip with count on the home page combinable with search and dietary filters |
 | [cooking-history](cooking-history/spec.md) | implemented | pending user approval | Local history of completed recipes and menus, 0–5 star ratings on completion screens, rating badge on recipe previews and editable history view with links |
+| [cooking-quiz](cooking-quiz/spec.md) | implemented | pending user approval | Multiple-choice cooking trivia with image, ingredient and equipment questions, ten-question rounds, explanations and local best score |
+| [coloring-templates](coloring-templates/spec.md) | implemented | pending user approval | Printable child-friendly line-art coloring sheets for twelve typical dish types with a print-only sheet and header shortcut |
 
 ## Current Snapshot
 
@@ -85,4 +87,6 @@ A feature is final only after explicit user approval. Completed implementation i
 - User content is implemented: an IndexedDB user content layer for new, overridden and deleted recipes and catalog entries blends with project master data across all screens, blocks deletion while references exist, keeps and branches user modifications on project updates, warns on hard schema conflicts with an export option, and offers a `Meine Änderungen` overview with JSON export/import and a `window.kochcraft.userContent` machine interface.
 - Favorites are implemented: recipe cards and the recipe detail page carry a heart toggle that persists recipe favorites locally in IndexedDB, and the home page offers a `Favoriten` chip with count that filters the grid and combines with search and dietary filters.
 - Cooking history is implemented: completed recipes and menus are stored locally in IndexedDB, the completion screens offer 0–5 star ratings per recipe, recipe preview images show the latest positive rating as a star badge beside the favorite heart, and `/verlauf` lists entries newest first with links and editable ratings.
+- Cooking quiz is implemented: `/quiz` offers mixed multiple-choice questions about recipe images, ingredient images, equipment images, recipe ingredients and required tools, with immediate feedback, explanations and a locally stored best score.
+- Coloring templates are implemented: `/malvorlagen` offers twelve white-and-black line-art dish templates with no text, a large preview sheet and an `An Drucker senden` print action that prints only the selected template.
 - See `HANDOVER.md` for current focus and next steps.

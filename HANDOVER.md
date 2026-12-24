@@ -42,6 +42,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 | [Equipment Variations](specs/equipment-variations/state.md) | implemented | pending user approval | Behälter tool with class, size and material variations, GN typical uses, info page and search, per-recipe selection, editor authoring |
 | [Favorites](specs/favorites/state.md) | implemented | pending user approval | Locally stored recipe favorites, heart toggles on cards and detail page, `Favoriten` home chip with count |
 | [Cooking History](specs/cooking-history/state.md) | implemented | pending user approval | Local history of completed recipes and menus, 0–5 star ratings on completion screens, editable `/verlauf` view |
+| [Cooking Quiz](specs/cooking-quiz/state.md) | implemented | pending user approval | Header shortcut to `/quiz`, six multiple-choice question types from recipe and catalog data, feedback and local best score |
+| [Coloring Templates](specs/coloring-templates/state.md) | implemented | pending user approval | Header shortcut to `/malvorlagen`, twelve printable line-art dish templates for children and print-only output |
 
 ## What Exists
 
@@ -91,6 +93,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 - User Content: an IndexedDB user content layer (`userContent` store, key `main`) stores new, modified and deleted recipes and ingredient/equipment/processing/unit/allergen entries with embedded data URL media; resolution helpers blend it with project master data across every catalog, cooking, compiler, sub-recipe, relation, info, allergen, menu and assistant screen. The recipe editor applies validated drafts as new recipes or overrides and shows the draft target; the database manager writes overrides and new items with `Eigene`/`Geändert` markers. Deletions and hiding are reference-protected with a German warning list and navigation links, overrides revert and hidden items restore in `Meine Änderungen`, project updates reconcile by base signature and branch conflicts to variant ids with German summaries, hard schema conflicts show a warning dialog with export before discard, and modifications export/import as one JSON document. `window.kochcraft.userContent` exposes the layer.
 - Favorites: recipe cards show a one-click heart toggle at the top right of the cover image and the recipe detail page shows the same toggle next to the title; favorites persist locally in IndexedDB with a localStorage cache; the home page offers a `Favoriten` chip with count that shows only favorited recipes and combines with search and dietary filters while hiding the daily suggestion and discovery carousel.
 - Cooking History: completed recipes and menus are stored in a local IndexedDB history, the recipe and menu completion screens show 0–5 star rating controls per recipe, recipe cards overlay the latest positive rating as a five-star badge on the preview image beside the favorite heart, and the `/verlauf` page lists entries newest first with recipe and menu links and editable ratings; header and home page link to the history.
+- Cooking Quiz at `/quiz` reachable from the header: ten-question rounds mixing recipe, ingredient and equipment image identification with recipe ingredient-in, ingredient-out and required-tool questions; four options per question, immediate feedback with explanations, result screen and a locally persisted best score.
+- Coloring Templates at `/malvorlagen` reachable from the header: twelve typical dish types as white line-art templates with thick black outlines and no text, selectable preview grid, large white preview sheet and an `An Drucker senden` action that prints only the selected sheet.
 - Spec-driven workflow with skill, feature documents, handover files and approval tracking.
 - GitHub Actions for CI, GitHub Pages deployment from main, and tagged releases with a zipped PWA build.
 
@@ -109,6 +113,8 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 
 - Review and approve the Gulasch Food Compiler and the goulash catalog ingredient additions in `specs/food-compiler/`.
 - Review and approve the Favorites feature in `specs/favorites/`.
+- Review and approve the Cooking Quiz feature in `specs/cooking-quiz/`.
+- Review and approve the Coloring Templates feature in `specs/coloring-templates/`.
 - Review and approve the Cooking History feature in `specs/cooking-history/`.
 - Review and approve the dish image on the cooking mode completion screen.
 - Review and approve the updated Equipment Mode with replacement-aware alternatives, full flow variants and grill and teppan equipment.
@@ -132,22 +138,23 @@ The application foundation, the cooking flow, the QR install onboarding, the Rec
 ## Next Steps
 
 1. Review and approve the three-state activity model, tool-readiness gating and activity authoring across Time Management, Assistants, Menu, Prep Requirements and Recipe Editor.
-2. Review and approve the Favorites feature, the Cooking History feature and the User Content feature in `specs/`.
-3. Review and approve the Menu extension: menu-wide guest list with dietary preferences and allergens, guest-referenced customizations with per-person compiler variations, `Anpassungen pro Person` at the top of entry settings, food preference conflict warnings and QR payload version 4.
-4. Review and approve the updated Equipment Mode with alternatives, flow variants, plancha, teppan and grill adaptations.
-5. Review and approve the Equipment Variations feature, including the Behälter variation axes and GN typical uses.
-6. Review and approve the Catalog Relations feature, including seeded related recipes, ingredient/tool relations and tool processing tags.
-7. Review and approve Local Settings with the manual app update check and the updated Dietary Filters feature; review Allergens and refine classifications on request.
-8. Review and approve the Menu feature, Step Tests feature and Menu Service Photos feature.
-9. Test assistant and menu QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
-10. Test camera photo capture and the `Service!` phase on real Android and iOS phones.
-11. Refine common test templates and seeded recipe tests based on user feedback.
-12. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
-13. Refine menu scheduling equipment capacity assumptions and holding-wait presentation based on user feedback.
-14. Refine heat-up defaults and seed ingredient requirements based on user feedback.
-15. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
-16. Use own food photographs as recipe previews where available, replacing the generated editorial previews.
-17. Continue using the spec-driven-development skill for new features, changes and session close.
+2. Review and approve the Cooking Quiz and Coloring Templates features.
+3. Review and approve the Favorites feature, the Cooking History feature and the User Content feature in `specs/`.
+4. Review and approve the Menu extension: menu-wide guest list with dietary preferences and allergens, guest-referenced customizations with per-person compiler variations, `Anpassungen pro Person` at the top of entry settings, food preference conflict warnings and QR payload version 4.
+5. Review and approve the updated Equipment Mode with alternatives, flow variants, plancha, teppan and grill adaptations.
+6. Review and approve the Equipment Variations feature, including the Behälter variation axes and GN typical uses.
+7. Review and approve the Catalog Relations feature, including seeded related recipes, ingredient/tool relations and tool processing tags.
+8. Review and approve Local Settings with the manual app update check and the updated Dietary Filters feature; review Allergens and refine classifications on request.
+9. Review and approve the Menu feature, Step Tests feature and Menu Service Photos feature.
+10. Test assistant and menu QR scanning, delegated timeline assignments and role sessions on real Android and iOS phones.
+11. Test camera photo capture and the `Service!` phase on real Android and iOS phones.
+12. Refine common test templates and seeded recipe tests based on user feedback.
+13. Refine action verbs, processings seed entries, subtask splitting granularity, role naming, lane balancing and handoff heuristics based on user feedback.
+14. Refine menu scheduling equipment capacity assumptions and holding-wait presentation based on user feedback.
+15. Refine heat-up defaults and seed ingredient requirements based on user feedback.
+16. Refine individual recipes, categories, dietary classifications or presets based on user feedback.
+17. Use own food photographs as recipe previews where available, replacing the generated editorial previews.
+18. Continue using the spec-driven-development skill for new features, changes and session close.
 
 ## Resume in a Fresh Session
 

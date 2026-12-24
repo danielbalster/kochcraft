@@ -220,3 +220,32 @@ export function HeartIcon({ filled, ...props }: IconProps & { filled?: boolean }
     </svg>
   );
 }
+
+export function QuestionIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <circle cx="12" cy="12" r="9" />
+      <path d="M9.4 9.2a2.7 2.7 0 1 1 4.1 2.3c-.9.6-1.5 1.1-1.5 2.2M12 16.8v.2" />
+    </svg>
+  );
+}
+
+export function PaletteIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M12 3a9 9 0 1 0 0 18h1.4a2 2 0 0 0 1.6-3.2c-.9-1.2-.1-2.8 1.4-2.8H18a3 3 0 0 0 3-3A9 9 0 0 0 12 3z" />
+      <circle cx="7.6" cy="10.2" r=".9" fill="currentColor" stroke="none" />
+      <circle cx="10.4" cy="6.9" r=".9" fill="currentColor" stroke="none" />
+      <circle cx="15.2" cy="7.4" r=".9" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+export function PrinterIcon(props: IconProps) {
+  return (
+    <svg {...base} {...props}>
+      <path d="M7 9V4h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2" />
+      <rect x="7" y="14" width="10" height="6" rx="1" />
+    </svg>
+  );
+}

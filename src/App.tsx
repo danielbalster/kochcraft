@@ -6,6 +6,7 @@ import { UserContentConflictDialog } from './components/UserContentConflictDialo
 import { AssistantJoinPage } from './pages/AssistantJoinPage';
 import { AssistantsPage } from './pages/AssistantsPage';
 import { EquipmentInfoPage, IngredientInfoPage } from './pages/CatalogInfoPage';
+import { ColoringPage } from './pages/ColoringPage';
 import { CookingPage } from './pages/CookingPage';
 import { EditorPage } from './pages/EditorPage';
 import { EquipmentPage } from './pages/EquipmentPage';
@@ -20,6 +21,7 @@ import { MenuPage } from './pages/MenuPage';
 import { MenusPage } from './pages/MenusPage';
 import { PreparationPage } from './pages/PreparationPage';
 import { PrivacyPage } from './pages/PrivacyPage';
+import { QuizPage } from './pages/QuizPage';
 import { RecipePage } from './pages/RecipePage';
 import { TimePlanPage } from './pages/TimePlanPage';
 
@@ -40,6 +42,8 @@ export default function App() {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/installieren" element={<InstallPage />} />
+            <Route path="/quiz" element={<QuizPage />} />
+            <Route path="/malvorlagen" element={<ColoringPage />} />
             <Route path="/impressum" element={<ImprintPage />} />
             <Route path="/datenschutz" element={<PrivacyPage />} />
             <Route path="/editor" element={<EditorPage />} />
