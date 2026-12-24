@@ -1,0 +1,435 @@
+{
+  "id": "bolognese-pflanzlich",
+  "title": "Bolognese (Pflanzlich)",
+  "description": "Herzhafte pflanzliche Bolognese aus Soffritto, Sojaschnetzel und Tomaten, langsam in der Küchenmaschine mit Kochfunktion geschmort und mit Pasta serviert.",
+  "images": [
+    "media/recipes/bolognese-pflanzlich.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Vegetarisch",
+    "Vegan",
+    "Hauptgericht",
+    "Pasta"
+  ],
+  "relatedRecipeIds": [
+    "it-spaghetti-bolognese",
+    "it-lasagne-bolognese",
+    "basis-sauce-bolognese",
+    "it-pasta-alla-norma"
+  ],
+  "totalMinutes": 58,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "soffritto",
+      "subRecipeId": "basis-soffritto",
+      "name": "Soffritto",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Rezept",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
+    },
+    {
+      "id": "sojaschnetzel",
+      "catalogId": "sojaschnetzel",
+      "name": "Sojaschnetzel",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "alternatives": [
+        "Sojagranulat",
+        "Braune Linsen"
+      ],
+      "note": "trocken",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "soybeans"
+      ]
+    },
+    {
+      "id": "tomate",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 700,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomatenmark",
+      "catalogId": "tomatenmark",
+      "name": "Tomatenmark",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "oregano",
+      "catalogId": "oregano",
+      "name": "Oregano",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "basilikum",
+      "catalogId": "basilikum",
+      "name": "Basilikum",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": false,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pasta",
+      "catalogId": "pasta",
+      "name": "Spaghetti oder Pasta",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "hefeflocken",
+      "name": "Hefeflocken",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "kuechenmaschine",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "pasta",
+      "name": "Pasta garen",
+      "startMinute": 0,
+      "durationMinutes": 12
+    },
+    {
+      "id": "anroesten",
+      "name": "Soffritto anrösten",
+      "startMinute": 12,
+      "durationMinutes": 10
+    },
+    {
+      "id": "schmoren",
+      "name": "Bolognese schmoren",
+      "startMinute": 22,
+      "durationMinutes": 30
+    },
+    {
+      "id": "verbinden",
+      "name": "Verbinden und anrichten",
+      "startMinute": 52,
+      "durationMinutes": 6
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Küchenmaschine mit Kochfunktion, Sieb, Teller und Besteck bereitstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine",
+        "sieb"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Sojaschnetzel in den Behälter der Küchenmaschine wiegen, mit heißem Wasser übergießen, 10 Minuten quellen lassen und anschließend gut ausdrücken. Knoblauch und Kräuter bereitstellen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "soffritto",
+        "sojaschnetzel",
+        "tomate",
+        "tomatenmark",
+        "knoblauch",
+        "bruehe",
+        "oregano",
+        "thymian",
+        "basilikum",
+        "zucker",
+        "salz",
+        "pfeffer",
+        "pasta",
+        "hefeflocken"
+      ],
+      "equipmentIds": [
+        "kuechenmaschine"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "pasta-garen",
+      "phaseId": "pasta",
+      "title": "Pasta bissfest garen",
+      "instruction": "Pasta in den Behälter der Küchenmaschine mit Kochfunktion wiegen, mit etwa 1,5 l Wasser und Salz auffüllen und 10–12 Minuten bei 100 °C mit Rührwerk bissfest garen. Über einem Sieb abgießen, abtropfen lassen und beiseitestellen.",
+      "durationMinutes": 12,
+      "equipmentIds": [
+        "kuechenmaschine",
+        "sieb"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk; Sieb zum Abgießen",
+      "ingredients": [
+        {
+          "id": "pasta",
+          "form": "400 g"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL ins Kochwasser"
+        }
+      ],
+      "alertText": "Die Pasta ist bissfest abgetropft. Jetzt die Bolognese ansetzen.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Pasta ist bissfest und nicht weich gekocht."
+        }
+      ]
+    },
+    {
+      "id": "soffritto-anroesten",
+      "phaseId": "anroesten",
+      "title": "Soffritto und Sojaschnetzel anrösten",
+      "instruction": "Soffritto in den Behälter der Küchenmaschine geben. Die ausgedrückten Sojaschnetzel, den gehackten Knoblauch und das Tomatenmark zugeben und 10 Minuten bei 120 °C mit langsamem Rührwerk kräftig anrösten.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "soffritto",
+          "form": "1 Rezept"
+        },
+        {
+          "id": "sojaschnetzel",
+          "form": "eingeweicht und ausgedrückt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "tomatenmark",
+          "form": "2 EL"
+        }
+      ],
+      "alertText": "Sojaschnetzel und Soffritto sind angeröstet. Jetzt ablöschen und schmoren."
+    },
+    {
+      "id": "bolognese-schmoren",
+      "phaseId": "schmoren",
+      "title": "Bolognese schmoren",
+      "instruction": "Passierte Tomaten und Gemüsebrühe zugeben, mit Oregano, optional Thymian, Salz, Pfeffer und einer Prise Zucker würzen. Alles 30 Minuten bei 100 °C mit langsamem Rührwerk zu einer sämigen Sauce schmoren.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "tomate",
+          "form": "700 g"
+        },
+        {
+          "id": "bruehe",
+          "form": "200 ml"
+        },
+        {
+          "id": "oregano",
+          "form": "1 TL"
+        },
+        {
+          "id": "thymian",
+          "form": "1 TL, optional"
+        },
+        {
+          "id": "zucker",
+          "form": "1 Prise"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Bolognese ist sämig, intensiv rot und nicht wässrig."
+        }
+      ],
+      "alertText": "Die pflanzliche Bolognese ist fertig geschmort. Jetzt die Pasta unterheben."
+    },
+    {
+      "id": "pasta-unterheben",
+      "phaseId": "verbinden",
+      "title": "Pasta unter die Bolognese heben",
+      "instruction": "Die gegarte Pasta zugeben und 2–3 Minuten bei 100 °C mit langsamem Rührwerk unter die Sauce heben, bis alles gleichmäßig benetzt ist.",
+      "durationMinutes": 3,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "pasta",
+          "form": "gegart"
+        }
+      ],
+      "alertText": "Pasta und Sauce sind verbunden. Jetzt anrichten."
+    },
+    {
+      "id": "bolognese-anrichten",
+      "phaseId": "verbinden",
+      "title": "Anrichten und servieren",
+      "instruction": "Bolognese auf vorgewärmten Tellern anrichten, mit Basilikum und optional Hefeflocken bestreuen und heiß servieren.",
+      "durationMinutes": 3,
+      "ingredients": [
+        {
+          "id": "basilikum",
+          "form": "in Streifen, optional"
+        },
+        {
+          "id": "hefeflocken",
+          "form": "2 EL, optional"
+        }
+      ],
+      "alertText": "Fertig! Pflanzliche Bolognese heiß servieren."
+    }
+  ]
+}

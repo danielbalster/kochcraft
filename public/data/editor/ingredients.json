@@ -7905,5 +7905,216 @@
     ],
     "imagePrompt": "A small bowl of dark wrinkled dried plums, some halved showing amber flesh. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
     "image": "media/ingredients/getrocknete-pflaumen.webp"
+  },
+  {
+    "id": "quark",
+    "name": "Quark",
+    "category": "Milchprodukte",
+    "defaultUnit": "g",
+    "preparation": "Glatt rühren, bevor er in Teige, Cremes oder Dips kommt; für Quarkbällchen und Quarkkeulchen abtropfen lassen und kühl verarbeiten.",
+    "storage": "Im Kühlschrank in der geschlossenen Packung lagern.",
+    "stock": "Frischprodukt für Teige, Desserts und herzhafte Brotaufstriche.",
+    "freshness": "Ungeöffnet bis zum Mindesthaltbarkeitsdatum, geöffnet wenige Tage haltbar.",
+    "cooling": "Bei 2–6 °C kühl lagern.",
+    "nutrition": "Eiweißreich und enthält Milchzucker sowie Calcium.",
+    "allergies": "Milch und Milchprodukte (Laktose).",
+    "background": "Quark entsteht durch Sauermilchgerinnung aus Magermilch oder Vollmilch und ist in der deutschen Küche Grundlage von Teigen, Desserts und Quarkbällchen.",
+    "tags": [
+      "Milchprodukt",
+      "Grundzutat"
+    ],
+    "similarIds": [
+      "joghurt",
+      "sahne",
+      "milch"
+    ],
+    "vegan": false,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "milk"
+    ],
+    "imagePrompt": "A white ceramic bowl filled with creamy white quark curd, smooth and slightly grainy in texture, with a small spoonful lifted at the edge. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/quark.webp"
+  },
+  {
+    "id": "puderzucker",
+    "name": "Puderzucker",
+    "category": "Getreide & Backzutaten",
+    "defaultUnit": "g",
+    "preparation": "Zum Bestreuen von Gebäck und Desserts locker in ein feines Sieb geben; zum Wälzen in eine flache Schale schütten.",
+    "storage": "Trocken und dicht verschlossen lagern, damit keine Klumpen entstehen.",
+    "stock": "Backvorrat für Verzierungen und süße Teige.",
+    "freshness": "Bei trockener Lagerung viele Monate haltbar.",
+    "cooling": "Nicht kühlen, sondern trocken bei Raumtemperatur lagern.",
+    "nutrition": "Fast reiner Zucker, oft mit etwas Stärke vermischt.",
+    "allergies": "Kann Stärke enthalten; bei Zöliakie auf glutenfreie Kennzeichnung achten.",
+    "background": "Puderzucker wird aus fein gemahlenem Zucker hergestellt und lässt sich mit einer Küchenmaschine mit Mixaufsatz auch selbst aus Haushaltszucker pulverisieren.",
+    "tags": [
+      "Backzutat",
+      "Süßmittel"
+    ],
+    "similarIds": [
+      "zucker"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A small glass bowl heaped with fine white powdered sugar, lightly dusted around the rim, with a small wire sieve beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/puderzucker.webp"
+  },
+  {
+    "id": "sauerkraut",
+    "name": "Sauerkraut",
+    "category": "Konserven & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Vor dem Kochen gut abtropfen lassen und nach Geschmack leicht ausdrücken; zum Schmoren und Aufläufen direkt in den Behälter geben.",
+    "storage": "Ungeöffnet kühl und dunkel lagern; geöffnet im Kühlschrank aufbewahren.",
+    "stock": "Vorrat für Eintöpfe, Aufläufe und Beilagen.",
+    "freshness": "Ungeöffnet lange haltbar, geöffnet wenige Tage bis Wochen im Kühlschrank.",
+    "cooling": "Geöffnet bei 4 °C kühl lagern.",
+    "nutrition": "Reich an Ballaststoffen, Vitamin C und milchsäurebildenden Bakterien.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Sauerkraut entsteht durch natürliche Milchsäuregärung von gehobeltem Weißkraut mit Salz und ist in der deutschen und österreichischen Küche ein traditionsreicher Vorrat.",
+    "tags": [
+      "Vorrat",
+      "Gemüse",
+      "Fermentation"
+    ],
+    "similarIds": [
+      "weisskraut",
+      "spitzkohl",
+      "chinakohl"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A bowl of finely shredded fermented white sauerkraut, pale golden-green strands glistening with juices, with a few whole juniper berries and a small wooden fork beside it. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sauerkraut.webp"
+  },
+  {
+    "id": "weisskraut",
+    "name": "Weißkraut",
+    "category": "Gemüse",
+    "defaultUnit": "g",
+    "preparation": "Strunk entfernen, den Kopf vierteln oder halbieren und in feine Streifen hobeln oder schneiden; zum Schmoren langsam mit etwas Fett und Zucker garen.",
+    "storage": "Kühl, dunkel und luftig lagern; angeschnitten im Gemüsefach des Kühlschranks.",
+    "stock": "Frischgemüse für Salate, Krautfleckerl, Eintöpfe und Sauerkraut.",
+    "freshness": "Ganz im kühlen Keller mehrere Wochen, angeschnitten etwa eine Woche haltbar.",
+    "cooling": "Angeschnitten im Gemüsefach bei 4–8 °C lagern.",
+    "nutrition": "Reich an Ballaststoffen und Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Weißkraut ist der klassische Kopfkohl Mitteleuropas und wird frisch für Krautsalate und Krautfleckerl sowie durch Milchsäuregärung zu Sauerkraut verarbeitet.",
+    "tags": [
+      "Gemüse",
+      "Kohl",
+      "Winter"
+    ],
+    "similarIds": [
+      "sauerkraut",
+      "spitzkohl",
+      "wirsing",
+      "chinakohl"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A whole firm head of pale green-white white cabbage with tightly layered crisp leaves, one wedge cut out to show the dense pale interior. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/weisskraut.webp"
+  },
+  {
+    "id": "petersilienwurzel",
+    "name": "Petersilienwurzel",
+    "category": "Gemüse",
+    "defaultUnit": "Stk.",
+    "preparation": "Schälen oder gründlich bürsten und in Würfel oder Stifte schneiden; klassisch zusammen mit Möhre, Sellerie und Lauch als Suppengrün verwenden.",
+    "storage": "Kühl, dunkel und feucht lagern; im Gemüsefach hält sie sich einige Wochen.",
+    "stock": "Wurzelgemüse für Suppen, Brühen, Eintöpfe und Soffritto.",
+    "freshness": "Ohne Grün mehrere Wochen haltbar, wird aber mit der Zeit holzig.",
+    "cooling": "Im Gemüsefach des Kühlschranks bei 4–8 °C lagern.",
+    "nutrition": "Enthält ätherische Öle, Ballaststoffe und Vitamin C.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Die Petersilienwurzel ist die verdickte Wurzel der Petersilie und gehört in Deutschland traditionell zum Suppengrün sowie in Italien zum Soffritto.",
+    "tags": [
+      "Gemüse",
+      "Wurzelgemüse"
+    ],
+    "similarIds": [
+      "moehre",
+      "pastinake",
+      "sellerie-knolle"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "A whole pale ivory parsley root with its fresh green parsley leaves still attached, scrubbed and lying on a simple surface. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/petersilienwurzel.webp"
+  },
+  {
+    "id": "sojaschnetzel",
+    "name": "Sojaschnetzel",
+    "category": "Hülsenfrüchte & Vorrat",
+    "defaultUnit": "g",
+    "preparation": "Mit heißem Wasser oder Gemüsebrühe übergießen, 10–15 Minuten quellen lassen, gut ausdrücken und anschließend wie Hackfleisch anbraten oder schmoren.",
+    "storage": "Trocken und luftdicht lagern.",
+    "stock": "Pflanzlicher Vorrat für Bolognese, Chili und gefüllte Gerichte.",
+    "freshness": "Trocken mehrere Monate haltbar; nach dem Einweichen im Kühlschrank einen Tag.",
+    "cooling": "Trocken lagern, nicht kühlen; eingeweichte Reste kühl aufbewahren.",
+    "nutrition": "Reich an pflanzlichem Eiweiß und Ballaststoffen.",
+    "allergies": "Sojabohnen.",
+    "background": "Sojaschnetzel sind texturiertes Sojaeiweiß aus entöltem Sojamehl und werden in der vegetarischen Küche als fleischähnliche Einlage für Saucen und Schmorgerichte verwendet.",
+    "tags": [
+      "Hülsenfrucht",
+      "Fleischersatz",
+      "Vorrat"
+    ],
+    "similarIds": [
+      "tofu",
+      "linse-braun",
+      "kichererbse"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "allergenIds": [
+      "soybeans"
+    ],
+    "imagePrompt": "A small bowl of dry golden-beige soy protein strips and chunks, irregular in size, piled loosely with a few scattered on the wooden surface. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/sojaschnetzel.webp"
+  },
+  {
+    "id": "apfel",
+    "name": "Apfel",
+    "category": "Obst",
+    "defaultUnit": "Stk.",
+    "preparation": "Waschen, je nach Rezept schälen, das Kerngehäuse entfernen und in Spalten oder Würfel schneiden; zum Schmoren und Backen säurehaltige Sorten wählen.",
+    "storage": "Kühl, dunkel und luftig lagern, nicht neben anderen stark duftenden Lebensmitteln.",
+    "stock": "Obstvorrat für Desserts, Kuchen, Chutneys und herzhafte Gerichte.",
+    "freshness": "Je nach Sorte einige Wochen im kühlen Keller oder Gemüsefach haltbar.",
+    "cooling": "Im Gemüsefach des Kühlschranks bei 4–8 °C lagern.",
+    "nutrition": "Enthält Ballaststoffe, Vitamin C und Fruchtsäuren.",
+    "allergies": "Keine bekannten Allergene.",
+    "background": "Äpfel sind in Mitteleuropa das wichtigste Kernobst und in Küche und Backstube vielseitig, von Apfelmus und Kuchen bis zu Sauerkraut, Chutney und Aufläufen.",
+    "tags": [
+      "Obst",
+      "Grundzutat"
+    ],
+    "similarIds": [
+      "mango",
+      "datteln",
+      "sanddorn"
+    ],
+    "vegan": true,
+    "vegetarian": true,
+    "halal": true,
+    "kosher": true,
+    "imagePrompt": "Two crisp red-yellow apples, one whole with a short stem and one halved showing pale cream flesh and dark seeds. Cookbook ingredient glossary photograph, isolated on a plain warm off-white studio background, soft natural daylight, gentle shadow, realistic color and texture, the ingredient fills most of the frame, typical and representative for a cookbook, no text, no labels, no packaging, no watermark, no hands.",
+    "image": "media/ingredients/apfel.webp"
   }
 ]

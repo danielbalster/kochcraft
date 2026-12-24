@@ -1,0 +1,346 @@
+{
+  "id": "one-pot-pasta-vegetarisch",
+  "title": "One Pot Pasta (vegetarisch)",
+  "description": "Cremige One-Pot-Pasta mit Tomaten, Knoblauch und Basilikum, komplett in der Küchenmaschine mit Kochfunktion gewogen, gerührt und gekocht. Nudeln und Sauce garen gemeinsam in einem Behälter.",
+  "images": [
+    "media/recipes/one-pot-pasta-vegetarisch.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Italienische Evergreens",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Pasta",
+    "Küchenmaschine"
+  ],
+  "relatedRecipeIds": [
+    "it-spaghetti-pomodoro",
+    "it-penne-arrabbiata",
+    "bolognese-pflanzlich",
+    "it-pasta-alla-norma"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "pasta",
+      "catalogId": "pasta",
+      "name": "Spaghetti",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "passierte-tomaten",
+      "catalogId": "passierte-tomaten",
+      "name": "Passierte Tomaten",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oregano",
+      "catalogId": "oregano",
+      "name": "Oregano",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "basilikum",
+      "catalogId": "basilikum",
+      "name": "Basilikum",
+      "mandatory": true,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "chiliflocken",
+      "catalogId": "chiliflocken",
+      "name": "Chiliflocken",
+      "mandatory": false,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "parmesan",
+      "catalogId": "parmesan",
+      "name": "Parmesan",
+      "mandatory": false,
+      "amount": 40,
+      "unit": "g",
+      "alternatives": [
+        "Hefeflocken (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": false,
+      "kosher": false,
+      "allergenIds": [
+        "milk"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "kuechenmaschine",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Wiegen und Zerkleinern",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "kochen",
+      "name": "One Pot Pasta garen",
+      "startMinute": 5,
+      "durationMinutes": 16
+    },
+    {
+      "id": "fertig",
+      "name": "Fertigstellen",
+      "startMinute": 21,
+      "durationMinutes": 4
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Küchenmaschine mit Kochfunktion, Deckel, Teller und Basilikum bereitstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "one-pot-ansetzen",
+      "phaseId": "vorbereiten",
+      "title": "Zutaten in der Küchenmaschine wiegen und mischen",
+      "instruction": "Zwiebel, Knoblauch und Tomaten in den Behälter der Küchenmaschine mit Kochfunktion wiegen und 8 Sekunden auf mittlerer Stufe grob zerkleinern. Spaghetti, passierte Tomaten, Gemüsebrühe, Olivenöl, Oregano, Salz, Pfeffer und optional Chiliflocken zugeben und 30 Sekunden mit dem Rührwerk mischen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: integrierte Waage, Mixstufe",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "geviertelt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "geschält"
+        },
+        {
+          "id": "tomate",
+          "form": "grob zerkleinert"
+        },
+        {
+          "id": "pasta",
+          "form": "400 g"
+        },
+        {
+          "id": "passierte-tomaten",
+          "form": "400 g"
+        },
+        {
+          "id": "bruehe",
+          "form": "800 ml"
+        },
+        {
+          "id": "oel",
+          "form": "3 EL"
+        },
+        {
+          "id": "oregano",
+          "form": "1 TL"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "chiliflocken",
+          "form": "1 Prise, optional"
+        }
+      ],
+      "alertText": "Alles ist in der Küchenmaschine. Jetzt die Pasta garen."
+    },
+    {
+      "id": "one-pot-garen",
+      "phaseId": "kochen",
+      "title": "One Pot Pasta garen",
+      "instruction": "Alles 16 Minuten bei 100 °C mit langsamem Rührwerk garen, bis die Pasta al dente ist und die Flüssigkeit sämig aufgenommen wurde. Gelegentlich mit dem Spatel kontrollieren, dass nichts am Boden ansetzt.",
+      "durationMinutes": 16,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "pasta",
+          "form": "al dente"
+        },
+        {
+          "id": "bruehe",
+          "form": "sämig aufgenommen"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Pasta ist al dente, die Sauce sämig und nicht wässrig."
+        }
+      ],
+      "alertText": "Die One Pot Pasta ist fertig gegart. Jetzt Basilikum unterheben."
+    },
+    {
+      "id": "one-pot-basilikum",
+      "phaseId": "fertig",
+      "title": "Basilikum unterheben und servieren",
+      "instruction": "Basilikum in Streifen schneiden und unterheben. 1 Minute bei 90 °C mit dem Rührwerk ziehen lassen. Auf Tellern anrichten und optional mit Parmesan bestreuen.",
+      "durationMinutes": 4,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 90 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "basilikum",
+          "form": "in Streifen"
+        },
+        {
+          "id": "parmesan",
+          "form": "gerieben, optional"
+        }
+      ],
+      "alertText": "Fertig! One Pot Pasta heiß servieren."
+    }
+  ]
+}

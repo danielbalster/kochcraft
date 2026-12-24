@@ -1,0 +1,317 @@
+{
+  "id": "weihnachts-chutney",
+  "title": "Weihnachts-Chutney",
+  "description": "Fruchtig-würziges Weihnachts-Chutney mit Äpfeln, Datteln und Wintergewürzen, direkt in der Küchenmaschine mit Kochfunktion gewogen, gemixt und gekocht. Passt zu Käse, Braten und Brot.",
+  "images": [
+    "media/recipes/weihnachts-chutney.webp"
+  ],
+  "servings": 8,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Vegan",
+    "Sauce",
+    "Weihnachten",
+    "Winter"
+  ],
+  "relatedRecipeIds": [
+    "de-sauerkraut",
+    "de-rotkohl",
+    "basis-apfelmus",
+    "de-weihnachtskekse"
+  ],
+  "totalMinutes": 40,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "apfel",
+      "catalogId": "apfel",
+      "name": "Äpfel",
+      "mandatory": true,
+      "amount": 500,
+      "unit": "g",
+      "note": "geschält und entkernt",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "datteln",
+      "catalogId": "datteln",
+      "name": "Datteln",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "alternatives": [
+        "Getrocknete Pflaumen"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "sulphites"
+      ]
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Brauner Zucker",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "essig",
+      "catalogId": "essig",
+      "name": "Apfelessig",
+      "mandatory": true,
+      "amount": 200,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "senfkoerner",
+      "catalogId": "senfkoerner",
+      "name": "Senfkörner",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "mustard"
+      ]
+    },
+    {
+      "id": "ingwer",
+      "catalogId": "ingwer",
+      "name": "Ingwer",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "nelken",
+      "catalogId": "nelken",
+      "name": "Nelken",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Kardamom",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Kapseln",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sternanis",
+      "catalogId": "sternanis",
+      "name": "Sternanis",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "kuechenmaschine",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Wiegen und Zerkleinern",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "kochen",
+      "name": "Chutney einkochen",
+      "startMinute": 5,
+      "durationMinutes": 30
+    },
+    {
+      "id": "abfuellen",
+      "name": "Abfüllen",
+      "startMinute": 35,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Küchenmaschine mit Kochfunktion, Deckel und saubere Gläser mit Schraubdeckeln bereitstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "chutney-zerkleinern",
+      "phaseId": "vorbereiten",
+      "title": "Äpfel, Zwiebeln und Datteln wiegen und zerkleinern",
+      "instruction": "Äpfel und Zwiebeln in den Behälter der Küchenmaschine mit Kochfunktion wiegen, Datteln und Ingwer zugeben und 10 Sekunden auf mittlerer Stufe grob zerkleinern.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: integrierte Waage, Mixstufe",
+      "ingredients": [
+        {
+          "id": "apfel",
+          "form": "geschält, entkernt, gewürfelt"
+        },
+        {
+          "id": "zwiebel",
+          "form": "geviertelt"
+        },
+        {
+          "id": "datteln",
+          "form": "grob zerkleinert"
+        },
+        {
+          "id": "ingwer",
+          "form": "geschält, in Scheiben"
+        }
+      ],
+      "alertText": "Alles ist zerkleinert. Jetzt Gewürze und Flüssigkeit zugeben."
+    },
+    {
+      "id": "chutney-kochen",
+      "phaseId": "kochen",
+      "title": "Chutney rühren und einkochen",
+      "instruction": "Zucker, Apfelessig, Senfkörner, Zimt, Nelken, Kardamom, Sternanis und Salz zugeben. Alles 30 Minuten bei 100 °C mit langsamem Rührwerk einkochen, bis das Chutney dunkel glänzt und sämig ist. Gelegentlich mit dem Spatel kontrollieren, dass nichts am Boden ansetzt.",
+      "durationMinutes": 30,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "zucker",
+          "form": "120 g"
+        },
+        {
+          "id": "essig",
+          "form": "200 ml"
+        },
+        {
+          "id": "senfkoerner",
+          "form": "1 EL"
+        },
+        {
+          "id": "zimt",
+          "form": "1 TL"
+        },
+        {
+          "id": "nelken",
+          "form": "3 Stk."
+        },
+        {
+          "id": "kardamom",
+          "form": "2 Kapseln"
+        },
+        {
+          "id": "sternanis",
+          "form": "1 Stk."
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Das Chutney ist dunkel, glänzend und sämig; ein Löffel zieht eine deutliche Spur."
+        }
+      ],
+      "alertText": "Das Chutney ist fertig eingekocht. Jetzt in Gläser füllen."
+    },
+    {
+      "id": "chutney-abfuellen",
+      "phaseId": "abfuellen",
+      "title": "Chutney abfüllen",
+      "instruction": "Sternanis und Nelken entfernen. Das heiße Chutney in saubere Gläser füllen, sofort verschließen und vollständig auskühlen lassen. Geöffnet im Kühlschrank aufbewahren.",
+      "durationMinutes": 5,
+      "alertText": "Fertig! Das Weihnachts-Chutney ist abgefüllt und haltbar gemacht."
+    }
+  ]
+}

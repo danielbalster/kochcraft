@@ -1,0 +1,333 @@
+{
+  "id": "feine-quarkbaellchen",
+  "title": "Feine Quarkbällchen",
+  "description": "Luftige Quarkbällchen aus Quark, Mehl, Öl und Ei, direkt in der Küchenmaschine mit Kochfunktion abgewogen und gerührt, im Ofen goldbraun gebacken und mit selbst pulverisiertem Zucker bestreut.",
+  "images": [
+    "media/recipes/feine-quarkbaellchen.webp"
+  ],
+  "servings": 6,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Süß",
+    "Backen",
+    "Küchenmaschine"
+  ],
+  "relatedRecipeIds": [
+    "de-saechsische-quarkkeulchen",
+    "de-apfel-pfannkuchen",
+    "de-kaiserschmarrn",
+    "de-dresdner-stollen"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "quark",
+      "catalogId": "quark",
+      "name": "Quark",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "Veganer Quark"
+      ],
+      "note": "20 % Fett",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "weizenmehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "oel",
+      "name": "Sonnenblumenöl",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "vanille",
+      "catalogId": "vanilleschote",
+      "name": "Vanilleschote",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker-puder",
+      "catalogId": "zucker",
+      "name": "Zucker für Puderzucker",
+      "mandatory": true,
+      "amount": 80,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "kuechenmaschine",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig anrühren",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "formen",
+      "name": "Bällchen formen",
+      "startMinute": 10,
+      "durationMinutes": 8
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 18,
+      "durationMinutes": 20
+    },
+    {
+      "id": "puderzucker",
+      "name": "Puderzucker und Servieren",
+      "startMinute": 38,
+      "durationMinutes": 7
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Küchenmaschine mit Kochfunktion, Backblech mit Backpapier, Backofen und Kuchentuch bereitstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "quarkteig-ruehren",
+      "phaseId": "teig",
+      "title": "Teig in der Küchenmaschine wiegen und rühren",
+      "instruction": "Quark, Mehl, Backpulver, Eier, Öl, 80 g Zucker, Salz und optional das Mark der Vanilleschote in den Behälter der Küchenmaschine mit Kochfunktion wiegen. 2 Minuten auf mittlerer Stufe zu einem glatten, weichen Teig rühren.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: integrierte Waage, Rührwerk mittlere Stufe",
+      "ingredients": [
+        {
+          "id": "quark",
+          "form": "250 g"
+        },
+        {
+          "id": "weizenmehl",
+          "form": "250 g"
+        },
+        {
+          "id": "backpulver",
+          "form": "2 TL"
+        },
+        {
+          "id": "eier",
+          "form": "2 Stk."
+        },
+        {
+          "id": "oel",
+          "form": "3 EL"
+        },
+        {
+          "id": "zucker",
+          "form": "80 g"
+        },
+        {
+          "id": "vanille",
+          "form": "ausgekratzt, optional"
+        },
+        {
+          "id": "salz",
+          "form": "1 Prise"
+        }
+      ],
+      "alertText": "Der Teig ist glatt gerührt. Jetzt Bällchen abstechen."
+    },
+    {
+      "id": "baellchen-formen",
+      "phaseId": "formen",
+      "title": "Teig zu Bällchen abstechen",
+      "instruction": "Backblech mit Backpapier belegen. Mit zwei Teelöffeln etwa 24 kleine Bällchen vom Teig abstechen und mit etwas Abstand auf das Backblech setzen.",
+      "durationMinutes": 8,
+      "productionRate": {
+        "itemCount": 24,
+        "minutesPerItem": 0.25,
+        "setupMinutes": 2
+      },
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "weizenmehl",
+          "form": "zum Bemehlen der Löffel"
+        }
+      ],
+      "alertText": "Die Bällchen sind aufgesetzt. Jetzt in den Backofen schieben."
+    },
+    {
+      "id": "quarkbaellchen-backen",
+      "phaseId": "backen",
+      "title": "Quarkbällchen goldbraun backen",
+      "instruction": "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Die Quarkbällchen auf mittlerer Schiene 18–20 Minuten goldbraun backen. Kurz auf dem Blech abkühlen lassen.",
+      "durationMinutes": 20,
+      "productionRate": {
+        "itemCount": 24,
+        "minutesPerItem": 0.75,
+        "setupMinutes": 2
+      },
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "Ober-/Unterhitze 180 °C, mittlere Schiene",
+      "alertText": "Die Quarkbällchen sind goldbraun. Jetzt den Zucker pulverisieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Quarkbällchen sind gleichmäßig goldbraun und leicht aufgegangen."
+        }
+      ]
+    },
+    {
+      "id": "zucker-pulverisieren",
+      "phaseId": "puderzucker",
+      "title": "Zucker zu Puderzucker pulverisieren",
+      "instruction": "80 g Zucker in den trockenen Behälter der Küchenmaschine mit Kochfunktion wiegen und 1–2 Minuten auf höchster Stufe zu feinem Puderzucker pulverisieren.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: höchste Stufe, trockener Behälter",
+      "ingredients": [
+        {
+          "id": "zucker-puder",
+          "form": "80 g"
+        }
+      ],
+      "alertText": "Der Puderzucker ist fein gemahlen. Jetzt die Quarkbällchen wälzen."
+    },
+    {
+      "id": "quarkbaellchen-servieren",
+      "phaseId": "puderzucker",
+      "title": "In Puderzucker wälzen und servieren",
+      "instruction": "Die noch warmen Quarkbällchen in dem selbst hergestellten Puderzucker wälzen und großzügig bestreut servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "zucker-puder",
+          "form": "zum Wälzen"
+        }
+      ],
+      "alertText": "Fertig! Feine Quarkbällchen warm servieren."
+    }
+  ]
+}

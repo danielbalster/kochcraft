@@ -1,0 +1,259 @@
+{
+  "id": "basis-mirepoix",
+  "title": "Mirepoix",
+  "description": "Basisrezept für französische Mirepoix aus fein gewürfelten Zwiebeln, Möhren und Staudensellerie im Verhältnis 2:1:1, langsam in Butter angeschwitzt. Die aromatische Grundlage für französische Saucen, Schmorgerichte und Suppen.",
+  "images": [
+    "media/recipes/basis-mirepoix.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "relatedRecipeIds": [
+    "basis-soffritto",
+    "basis-sofrito-refogado",
+    "basis-sauce-espagnole",
+    "basis-bechamel"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-stange",
+      "name": "Staudensellerie",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stangen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 30,
+      "unit": "g",
+      "alternatives": [
+        "Olivenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "thymian",
+      "catalogId": "thymian",
+      "name": "Thymian",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "lorbeer",
+      "catalogId": "lorbeerblatt",
+      "name": "Lorbeerblatt",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Blatt",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": false,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Gemüse fein würfeln",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "anschwitzen",
+      "name": "In Butter anschwitzen",
+      "startMinute": 10,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-wuerfeln",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse fein würfeln",
+      "instruction": "Zwiebeln, Möhren und Staudensellerie schälen bzw. putzen, Fäden bei Bedarf abziehen und alle Zutaten in gleichmäßige kleine Würfel schneiden.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "moehre",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "sellerie",
+          "form": "fein gewürfelt"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebeln, Möhren und Staudensellerie in den Behälter der Küchenmaschine mit Kochfunktion geben und 8–10 Sekunden auf mittlerer Stufe fein zerkleinern.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Mixstufe, 8–10 Sekunden",
+          "equipmentIds": [
+            "kuechenmaschine"
+          ]
+        }
+      },
+      "alertText": "Die Mirepoix ist fein gewürfelt. Jetzt langsam in Butter anschwitzen."
+    },
+    {
+      "id": "mirepoix-anschwitzen",
+      "phaseId": "anschwitzen",
+      "title": "Mirepoix in Butter anschwitzen",
+      "instruction": "Butter im Topf bei mittlerer Hitze schmelzen. Gemüse zugeben und 12–15 Minuten langsam anschwitzen, ohne es zu bräunen. Optional Thymian und Lorbeerblatt mitziehen lassen, mit Salz würzen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis kleine Hitze, offen",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "30 g im Topf"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "moehre",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "sellerie",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "thymian",
+          "form": "optional"
+        },
+        {
+          "id": "lorbeer",
+          "form": "optional"
+        },
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Butter in den Behälter der Küchenmaschine mit Kochfunktion geben, das zerkleinerte Gemüse zugeben und 15 Minuten bei 110 °C mit langsamem Rührwerk anschwitzen. Optional Thymian und Lorbeerblatt mitziehen lassen, mit Salz würzen.",
+          "durationMinutes": 15,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 110 °C, Rührwerk langsam",
+          "equipmentIds": [
+            "kuechenmaschine"
+          ]
+        }
+      },
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Das Gemüse ist weich und glasig, aber nicht gebräunt."
+        }
+      ],
+      "alertText": "Die Mirepoix ist fertig und kann weiterverwendet werden."
+    }
+  ]
+}

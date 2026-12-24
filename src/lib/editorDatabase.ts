@@ -259,10 +259,10 @@ export function loadSeedDatabase(): Promise<SeedDatabase> {
     seedPromise = (async () => {
       const [meta, ingredients, equipment, processing, units, allergens] = await Promise.all([
         fetchOptional<SeedFile>('data/editor/version.json', {
-          seedVersion: '2026-12-21.4',
+          seedVersion: '2026-12-24.1',
           schemaVersion: 2,
           contentSchemaVersion: 1,
-          recipesVersion: '2026-12-21.2',
+          recipesVersion: '2026-12-24.1',
         }),
         fetchOptional<IngredientCatalogItem[]>('data/editor/ingredients.json', []),
         fetchOptional<{ equipment?: EquipmentItem[] }>('data/equipment.json', { equipment: [] }),

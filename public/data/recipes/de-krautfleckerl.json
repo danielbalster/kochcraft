@@ -1,0 +1,394 @@
+{
+  "id": "de-krautfleckerl",
+  "title": "Krautfleckerl",
+  "description": "Wiener Krautfleckerl: quadratische Nudeln mit langsam geschmortem Weißkraut, Zwiebeln, Kümmel und einer Prise Zucker. Der vegetarische Klassiker aus Österreich.",
+  "images": [
+    "media/recipes/de-krautfleckerl.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Hauptgericht",
+    "Österreichisch",
+    "Klassiker"
+  ],
+  "relatedRecipeIds": [
+    "de-krautsalat",
+    "de-sauerkraut",
+    "de-rotkohl",
+    "de-bratkartoffeln"
+  ],
+  "totalMinutes": 45,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "fleckerln",
+      "catalogId": "pasta",
+      "name": "Fleckerln (quadratische Nudeln)",
+      "mandatory": true,
+      "amount": 400,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "weisskraut",
+      "catalogId": "weisskraut",
+      "name": "Weißkraut",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzenöl (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kuemmel",
+      "catalogId": "kuemmel",
+      "name": "Kümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Majoran",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "pfanne",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "garen",
+      "name": "Kochen und Schmoren",
+      "startMinute": 10,
+      "durationMinutes": 30
+    },
+    {
+      "id": "fertig",
+      "name": "Anrichten",
+      "startMinute": 40,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Messer, Schneidebrett, Topf, Pfanne, Sieb und Herd griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "topf",
+        "pfanne",
+        "herd",
+        "sieb"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Weißkraut putzen und fein hobeln oder in schmale Streifen schneiden, Zwiebeln schälen und würfeln, Fleckerln und Gewürze abwiegen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "fleckerln",
+        "weisskraut",
+        "zwiebel",
+        "butter",
+        "zucker",
+        "kuemmel",
+        "majoran",
+        "salz",
+        "pfeffer",
+        "petersilie"
+      ],
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "waage"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kraut-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Weißkraut und Zwiebeln vorbereiten",
+      "instruction": "Weißkraut putzen, den Strunk entfernen und das Kraut fein hobeln oder in schmale Streifen schneiden. Zwiebeln schälen und fein würfeln.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "weisskraut",
+          "form": "fein gehobelt"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        }
+      ],
+      "alertText": "Kraut und Zwiebeln sind vorbereitet. Jetzt die Fleckerln aufsetzen."
+    },
+    {
+      "id": "fleckerln-kochen",
+      "phaseId": "garen",
+      "title": "Fleckerln bissfest kochen",
+      "instruction": "Reichlich Salzwasser in einem großen Topf zum Kochen bringen. Die Fleckerln einrühren und bissfest kochen. In ein Sieb abgießen und gut abtropfen lassen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "topf",
+        "herd",
+        "sieb"
+      ],
+      "equipmentState": "Sprudelnd kochendes Salzwasser",
+      "ingredients": [
+        {
+          "id": "fleckerln",
+          "form": "400 g"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL ins Kochwasser"
+        }
+      ],
+      "alertText": "Die Fleckerln sind bissfest abgetropft. Jetzt das Kraut schmoren.",
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Fleckerln sind bissfest und noch leicht bissfest im Kern."
+        }
+      ]
+    },
+    {
+      "id": "kraut-schmoren",
+      "phaseId": "garen",
+      "title": "Weißkraut schmoren",
+      "instruction": "Butter in einer großen Pfanne schmelzen und die Zwiebeln darin glasig anschwitzen. Das Kraut zugeben, mit Zucker, Kümmel, Majoran, Salz und Pfeffer würzen und bei mittlerer Hitze 15–20 Minuten schmoren, bis es weich und leicht karamellisiert ist.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "pfanne",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, zugedeckt",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "50 g"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "weisskraut",
+          "form": "fein gehobelt"
+        },
+        {
+          "id": "zucker",
+          "form": "2 TL"
+        },
+        {
+          "id": "kuemmel",
+          "form": "1 TL"
+        },
+        {
+          "id": "majoran",
+          "form": "1 TL, optional"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Das Kraut ist weich und leicht karamellisiert. Jetzt die Fleckerln unterheben."
+    },
+    {
+      "id": "fleckerln-mischen",
+      "phaseId": "garen",
+      "title": "Fleckerln unter das Kraut heben",
+      "instruction": "Die abgetropften Fleckerln direkt in die Pfanne geben und bei kleiner Hitze 2 Minuten vorsichtig unter das geschmorte Kraut heben. Mit Salz und Pfeffer abschmecken.",
+      "durationMinutes": 2,
+      "equipmentIds": [
+        "pfanne"
+      ],
+      "ingredients": [
+        {
+          "id": "fleckerln",
+          "form": "abgetropft"
+        },
+        {
+          "id": "weisskraut",
+          "form": "geschmort"
+        },
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Alles ist vermischt. Jetzt anrichten."
+    },
+    {
+      "id": "krautfleckerl-anrichten",
+      "phaseId": "fertig",
+      "title": "Anrichten und servieren",
+      "instruction": "Krautfleckerl auf vorgewärmten Tellern anrichten, optional mit gehackter Petersilie bestreuen und heiß servieren.",
+      "durationMinutes": 5,
+      "ingredients": [
+        {
+          "id": "petersilie",
+          "form": "gehackt, optional"
+        }
+      ],
+      "alertText": "Fertig! Krautfleckerl heiß servieren."
+    }
+  ]
+}

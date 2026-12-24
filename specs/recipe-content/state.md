@@ -5,6 +5,10 @@ Approval: pending user approval
 
 ## Current State
 
+- The German classics add Weihnachtskekse and Krautfleckerl; four new `Basisrezepte` cover Soffritto, Sofrito/Refogado, Suppengrün and Mirepoix with optional kitchen-machine step variants.
+- Six recipes require the kitchen machine with cooking function as mandatory equipment with all weighing, chopping, mixing, stirring and cooking steps adapted to it: Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch); Bolognese (Pflanzlich) references `basis-soffritto` and Kartoffelsuppe (vegetarisch) references `basis-suppengruen`.
+- The ingredient database adds Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel with German knowledge fields, dietary flags, allergens, relations and cookbook-style reference images; `public/data/editor/version.json` advances the seed version and recipes version.
+- All new recipes carry incrementally generated realistic editorial preview images under `public/media/recipes/`.
 - The German classics add Lachs im Blätterteig mit Spinat und Fetakäse, Lachsschnitzel, Lachshappen im Bierteig and Brokkoli Rahmsuppe, accompanied by Kohlrabi in Rahmsauce, Blumenkohl mit Béchamel, Grüne Bohnen in Rahmsauce mit Kartoffeln, Käse-Lauch-Suppe, Rahmspinat mit Kartoffeln and Milchreis mit Zimt und Zucker so the category keeps its vegetarian balance.
 - The ingredient database adds Lachsfilet, Blätterteig and Bier with German knowledge fields, dietary flags, allergens, relations and cookbook-style reference images; `public/data/editor/version.json` advances the seed version and recipes version.
 - All new recipes carry incrementally generated realistic editorial preview images under `public/media/recipes/`.

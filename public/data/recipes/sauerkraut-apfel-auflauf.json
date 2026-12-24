@@ -1,0 +1,432 @@
+{
+  "id": "sauerkraut-apfel-auflauf",
+  "title": "Sauerkraut-Apfel-Auflauf (vegetarisch)",
+  "description": "Herzhafter vegetarischer Auflauf aus geschmortem Sauerkraut und Äpfeln unter einer goldbraunen Kartoffel-Käse-Kruste, vorbereitet in der Küchenmaschine mit Kochfunktion und im Ofen überbacken.",
+  "images": [
+    "media/recipes/sauerkraut-apfel-auflauf.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Auflauf",
+    "Ofen",
+    "Herbst",
+    "Winter",
+    "Küchenmaschine"
+  ],
+  "relatedRecipeIds": [
+    "de-sauerkraut",
+    "de-kartoffelgratin",
+    "de-rotkohl",
+    "de-wirsingeintopf"
+  ],
+  "totalMinutes": 73,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "sauerkraut",
+      "catalogId": "sauerkraut",
+      "name": "Sauerkraut",
+      "mandatory": true,
+      "amount": 600,
+      "unit": "g",
+      "note": "abgetropft",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "apfel",
+      "catalogId": "apfel",
+      "name": "Äpfel",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 50,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "milch",
+      "catalogId": "milch",
+      "name": "Milch",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "ml",
+      "alternatives": [
+        "Haferdrink (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "kaese",
+      "catalogId": "kaese",
+      "name": "Geriebener Käse",
+      "mandatory": true,
+      "amount": 120,
+      "unit": "g",
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "kuemmel",
+      "catalogId": "kuemmel",
+      "name": "Kümmel",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "semmelbroesel",
+      "name": "Semmelbrösel",
+      "mandatory": false,
+      "amount": 2,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    }
+  ],
+  "equipment": [
+    {
+      "id": "kuechenmaschine",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "kraut",
+      "name": "Sauerkraut-Apfel-Mischung",
+      "startMinute": 0,
+      "durationMinutes": 20
+    },
+    {
+      "id": "puree",
+      "name": "Kartoffelpüree",
+      "startMinute": 20,
+      "durationMinutes": 20
+    },
+    {
+      "id": "schichten",
+      "name": "Auflauf schichten",
+      "startMinute": 40,
+      "durationMinutes": 8
+    },
+    {
+      "id": "ueberbacken",
+      "name": "Überbacken",
+      "startMinute": 48,
+      "durationMinutes": 25
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Küchenmaschine mit Kochfunktion, Auflaufform, Backofen und Backblech bereitstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine",
+        "backofen",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "zwiebel-apfel-zerkleinern",
+      "phaseId": "kraut",
+      "title": "Zwiebel und Apfel im Gerät zerkleinern",
+      "instruction": "Zwiebel und geschälte, entkernte Äpfel in den Behälter der Küchenmaschine mit Kochfunktion wiegen und 5 Sekunden auf mittlerer Stufe zerkleinern. 20 g Butter zugeben.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: integrierte Waage, Mixstufe",
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "grob zerkleinert"
+        },
+        {
+          "id": "apfel",
+          "form": "geschält, entkernt, zerkleinert"
+        },
+        {
+          "id": "butter",
+          "form": "20 g"
+        }
+      ],
+      "alertText": "Zwiebel und Apfel sind zerkleinert. Jetzt Sauerkraut zugeben."
+    },
+    {
+      "id": "sauerkraut-schmoren",
+      "phaseId": "kraut",
+      "title": "Sauerkraut mit Apfel schmoren",
+      "instruction": "Sauerkraut, Kümmel, Zucker, Gemüsebrühe, Salz und Pfeffer zugeben und 15 Minuten bei 120 °C mit langsamem Rührwerk schmoren. Die Mischung in eine Auflaufform umfüllen und gleichmäßig verteilen.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "sauerkraut",
+          "form": "abgetropft"
+        },
+        {
+          "id": "apfel",
+          "form": "weich geschmort"
+        },
+        {
+          "id": "zwiebel",
+          "form": "weich"
+        },
+        {
+          "id": "kuemmel",
+          "form": "1 TL"
+        },
+        {
+          "id": "zucker",
+          "form": "1 TL"
+        },
+        {
+          "id": "bruehe",
+          "form": "150 ml"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
+      ],
+      "alertText": "Die Sauerkraut-Apfel-Mischung ist fertig. Jetzt das Kartoffelpüree zubereiten."
+    },
+    {
+      "id": "kartoffelpueree",
+      "phaseId": "puree",
+      "title": "Kartoffeln garen und zu Püree mixen",
+      "instruction": "Geschälte Kartoffelwürfel in den Behälter der Küchenmaschine wiegen, mit etwa 300 ml Wasser 15 Minuten bei 100 °C mit langsamem Rührwerk garen. Wenn das Wasser fast aufgesogen ist, Milch, restliche Butter, Muskat und Salz zugeben und 30 Sekunden auf höchster Stufe zu cremigem Püree mixen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C garen, dann höchste Stufe mixen",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "geschält, gewürfelt"
+        },
+        {
+          "id": "milch",
+          "form": "150 ml"
+        },
+        {
+          "id": "butter",
+          "form": "30 g"
+        },
+        {
+          "id": "muskat",
+          "form": "1 Prise"
+        },
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Das Kartoffelpüree ist cremig, geschmeidig und ohne Stücke."
+        }
+      ],
+      "alertText": "Das Kartoffelpüree ist fertig. Jetzt den Auflauf schichten."
+    },
+    {
+      "id": "auflauf-schichten",
+      "phaseId": "schichten",
+      "title": "Auflauf schichten und bestreuen",
+      "instruction": "Das Kartoffelpüree über der Sauerkraut-Apfel-Mischung in der Auflaufform verteilen und glatt streichen. Mit geriebenem Käse und optional Semmelbröseln bestreuen.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "kaese",
+          "form": "gerieben"
+        },
+        {
+          "id": "semmelbroesel",
+          "form": "2 EL, optional"
+        }
+      ],
+      "alertText": "Der Auflauf ist geschichtet. Jetzt in den Backofen schieben."
+    },
+    {
+      "id": "auflauf-ueberbacken",
+      "phaseId": "ueberbacken",
+      "title": "Im Ofen goldbraun überbacken",
+      "instruction": "Backofen auf 200 °C Ober-/Unterhitze vorheizen und den Auflauf 25 Minuten backen, bis der Käse goldbraun ist und die Füllung leicht blubbert.",
+      "durationMinutes": 25,
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "Ober-/Unterhitze 200 °C, mittlere Schiene",
+      "alertText": "Fertig! Sauerkraut-Apfel-Auflauf heiß servieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Käsekruste ist goldbraun und die Füllung blubbert leicht."
+        }
+      ]
+    }
+  ]
+}

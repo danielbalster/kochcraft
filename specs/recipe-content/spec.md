@@ -176,3 +176,13 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 - Brokkoli Rahmsuppe joins the German classics as a creamy vegetarian soup, accompanied by Kohlrabi in Rahmsauce, Blumenkohl mit Béchamel, Grüne Bohnen in Rahmsauce mit Kartoffeln, Käse-Lauch-Suppe, Rahmspinat mit Kartoffeln and Milchreis mit Zimt und Zucker so the German category keeps its vegetarian balance.
 - The ingredient database adds Lachsfilet, Blätterteig and Bier with German knowledge fields, relations, dietary flags, allergen tags and cookbook-style reference images; the editor seed version and recipes version advance.
 - Every new recipe carries German instructions, timing, equipment, dietary flags, step tests where applicable and an incrementally generated realistic editorial preview.
+
+### Christmas cookies, Krautfleckerl, base preparations and kitchen machine recipes
+
+- The German classics add Weihnachtskekse as festive cut-out butter cookies with winter spices and powdered sugar, and Krautfleckerl as Austrian square noodles with braised white cabbage as a vegetarian main dish.
+- Four reusable `Basisrezepte` join the base recipe category: Soffritto (onions, celery, carrots, optional parsley root and olive oil), Sofrito/Refogado with additional garlic, paprika and tomato, Suppengrün as the German version with leek and parsley root, and Mirepoix as the French version with onion, carrot and celery sweated in butter. Each base recipe provides an optional kitchen-machine step variant.
+- Six recipes are authored specifically for the kitchen machine with cooking function and declare it as mandatory equipment with all weighing, chopping, mixing, stirring and cooking steps adapted to the machine: Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch).
+- The kitchen-machine recipes weigh ingredients with the integrated scale, chop and mix with the mixer, stir and cook at controlled temperature, and use the oven where baking or gratinating is required; Feine Quarkbällchen pulverizes the remaining sugar to powdered sugar in the machine.
+- Bolognese (Pflanzlich) references `basis-soffritto` as a sub-recipe, and Kartoffelsuppe (vegetarisch) references `basis-suppengruen`.
+- The ingredient database adds Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel with German knowledge fields, relations, dietary flags, allergen tags and cookbook-style reference images; the editor seed version and recipes version advance.
+- Every new recipe carries German instructions, timing, equipment, dietary flags, step tests where applicable and an incrementally generated realistic editorial preview.

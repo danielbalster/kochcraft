@@ -144,3 +144,12 @@
 ## Workspace setup ordering
 
 - Seed recipes with an `arbeitsplatz-einrichten` preparation task keep it at index 0 of `preparation`; the generic `zutaten-vorbereiten` task follows without `Arbeitsfläche und Geräte bereitstellen.` in its description. A content test enforces the ordering and wording across the catalog.
+
+## Christmas Cookies, Krautfleckerl, Base Preparations and Kitchen Machine Recipes
+
+- Base recipe additions: `basis-soffritto`, `basis-sofrito-refogado`, `basis-suppengruen`, `basis-mirepoix`. Each is tagged `Basisrezepte`, references related recipes and provides `kuechenmaschine` step variants with optional kitchen-machine equipment.
+- German classic additions: `de-weihnachtskekse` (cut-out butter cookies with production rates for 40 cookies) and `de-krautfleckerl` (Viennese square noodles with braised white cabbage).
+- Kitchen-machine recipes with mandatory `kuechenmaschine`: `weihnachts-chutney`, `bolognese-pflanzlich`, `feine-quarkbaellchen`, `kartoffelsuppe-vegetarisch`, `one-pot-pasta-vegetarisch`, `sauerkraut-apfel-auflauf`. Steps reference `kuechenmaschine` with temperature, mixing and stirring states; `feine-quarkbaellchen` and `sauerkraut-apfel-auflauf` additionally declare `backofen` and `backblech`.
+- Sub-recipe references: `bolognese-pflanzlich` lists `soffritto` with `subRecipeId: 'basis-soffritto'`; `kartoffelsuppe-vegetarisch` lists `suppengruen` with `subRecipeId: 'basis-suppengruen'`.
+- `public/data/editor/ingredients.json` adds `quark`, `puderzucker`, `sauerkraut`, `weisskraut`, `petersilienwurzel`, `sojaschnetzel` and `apfel` with German knowledge fields, dietary flags, allergen tags, relations and unique image prompts; `public/data/editor/version.json` advances `seedVersion` and `recipesVersion`, and `src/lib/editorDatabase.ts` keeps matching fallback versions.
+- Cookbook-style ingredient images are generated with `npm run catalog-images -- --kind ingredient --only quark,puderzucker,sauerkraut,weisskraut,petersilienwurzel,sojaschnetzel,apfel`; recipe previews are generated with `npm run recipe-previews -- --only <ids>`; `scripts/recipe-preview-overrides.json` holds dedicated prompts for all twelve new recipes.

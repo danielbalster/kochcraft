@@ -147,3 +147,15 @@ Acceptance criteria:
 - Kohlrabi in Rahmsauce, Blumenkohl mit Béchamel, Grüne Bohnen in Rahmsauce mit Kartoffeln, Käse-Lauch-Suppe, Rahmspinat mit Kartoffeln and Milchreis mit Zimt und Zucker keep the German category at roughly three quarters vegetarian recipes.
 - Lachsfilet, Blätterteig and Bier are available in the ingredient database with reference images and relations.
 - Every new recipe has a generated realistic editorial preview image.
+
+## US-16: Cook Christmas cookies, Krautfleckerl, aromatic bases and kitchen-machine recipes
+
+As a home cook, I want festive cookies, Austrian Krautfleckerl, reusable Soffritto, Sofrito, Suppengrün and Mirepoix bases, and recipes designed around my kitchen machine with cooking function so that I can prepare both classic dishes and convenient machine-cooked meals.
+
+Acceptance criteria:
+- Weihnachtskekse and Krautfleckerl are available in the German classics.
+- Soffritto, Sofrito/Refogado, Suppengrün and Mirepoix are available as `Basisrezepte`, can be referenced as sub-recipes and offer a kitchen-machine step variant.
+- Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch) require the kitchen machine with cooking function and adapt weighing, chopping, mixing, stirring and cooking steps to it.
+- Feine Quarkbällchen pulverizes the remaining sugar to powdered sugar in the machine; Bolognese (Pflanzlich) uses the Soffritto base and Kartoffelsuppe (vegetarisch) uses the Suppengrün base.
+- Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel are available in the ingredient database with reference images and relations.
+- Every new recipe has a generated realistic editorial preview image.

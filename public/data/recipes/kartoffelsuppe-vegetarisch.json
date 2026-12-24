@@ -1,0 +1,334 @@
+{
+  "id": "kartoffelsuppe-vegetarisch",
+  "title": "Kartoffelsuppe (vegetarisch)",
+  "description": "Cremige vegetarische Kartoffelsuppe mit Suppengrün, Muskat und Majoran, wie gewogen, zerkleinert, gerührt und gekocht in der Küchenmaschine mit Kochfunktion.",
+  "images": [
+    "media/recipes/kartoffelsuppe-vegetarisch.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "autumn",
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Suppe",
+    "Herbst",
+    "Winter",
+    "Küchenmaschine"
+  ],
+  "relatedRecipeIds": [
+    "de-kartoffelsuppe",
+    "de-brokkoli-rahmsuppe",
+    "basis-suppengruen",
+    "de-moehreneintopf"
+  ],
+  "totalMinutes": 35,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "suppengruen",
+      "subRecipeId": "basis-suppengruen",
+      "name": "Suppengrün",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Rezept",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
+    },
+    {
+      "id": "kartoffeln",
+      "catalogId": "kartoffel-mehligkochend",
+      "name": "Mehligkochende Kartoffeln",
+      "mandatory": true,
+      "amount": 800,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "bruehe",
+      "catalogId": "gemuesebruehe",
+      "name": "Gemüsebrühe",
+      "mandatory": true,
+      "amount": 1000,
+      "unit": "ml",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery",
+        "gluten"
+      ]
+    },
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Butter",
+      "mandatory": true,
+      "amount": 20,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "sahne",
+      "catalogId": "sahne",
+      "name": "Sahne",
+      "mandatory": false,
+      "amount": 100,
+      "unit": "ml",
+      "alternatives": [
+        "Hafercreme (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "majoran",
+      "catalogId": "majoran",
+      "name": "Majoran",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "kuechenmaschine",
+      "mandatory": true
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Wiegen und Zerkleinern",
+      "startMinute": 0,
+      "durationMinutes": 5
+    },
+    {
+      "id": "anduensten",
+      "name": "Andünsten",
+      "startMinute": 5,
+      "durationMinutes": 5
+    },
+    {
+      "id": "kochen",
+      "name": "Suppe kochen",
+      "startMinute": 10,
+      "durationMinutes": 20
+    },
+    {
+      "id": "mixen",
+      "name": "Mixen und Abschmecken",
+      "startMinute": 30,
+      "durationMinutes": 5
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Küchenmaschine mit Kochfunktion, Deckel, Schalen und Suppenteller bereitstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "kartoffeln-suppengruen-zerkleinern",
+      "phaseId": "vorbereiten",
+      "title": "Kartoffeln und Suppengrün wiegen und zerkleinern",
+      "instruction": "Geschälte Kartoffeln und das Suppengrün in den Behälter der Küchenmaschine mit Kochfunktion wiegen und 8 Sekunden auf mittlerer Stufe grob zerkleinern. Butter zugeben.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: integrierte Waage, Mixstufe",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "geschält, in Stücken"
+        },
+        {
+          "id": "suppengruen",
+          "form": "1 Rezept"
+        },
+        {
+          "id": "butter",
+          "form": "20 g"
+        }
+      ],
+      "alertText": "Alles ist zerkleinert. Jetzt kurz andünsten."
+    },
+    {
+      "id": "gemuese-anduensten",
+      "phaseId": "anduensten",
+      "title": "Gemüse andünsten",
+      "instruction": "Das Gemüse 5 Minuten bei 120 °C mit langsamem Rührwerk andünsten.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "kartoffeln",
+          "form": "angedünstet"
+        },
+        {
+          "id": "suppengruen",
+          "form": "angedünstet"
+        },
+        {
+          "id": "butter",
+          "form": "geschmolzen"
+        }
+      ],
+      "alertText": "Das Gemüse ist angedünstet. Jetzt die Brühe angießen."
+    },
+    {
+      "id": "suppe-kochen",
+      "phaseId": "kochen",
+      "title": "Suppe kochen",
+      "instruction": "Gemüsebrühe, Salz, Majoran und Muskat zugeben und 20 Minuten bei 100 °C mit langsamem Rührwerk kochen, bis die Kartoffeln weich sind.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: 100 °C, Rührwerk langsam",
+      "ingredients": [
+        {
+          "id": "bruehe",
+          "form": "1000 ml"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        },
+        {
+          "id": "majoran",
+          "form": "1 TL"
+        },
+        {
+          "id": "muskat",
+          "form": "1 Prise"
+        }
+      ],
+      "alertText": "Die Kartoffeln sind weich. Jetzt die Suppe cremig mixen."
+    },
+    {
+      "id": "suppe-mixen",
+      "phaseId": "mixen",
+      "title": "Suppe mixen und abschmecken",
+      "instruction": "Sahne zugeben und 30 Sekunden auf mittlerer bis hoher Stufe cremig mixen. Mit Salz und Pfeffer abschmecken, mit gehackter Petersilie bestreuen und heiß servieren.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "kuechenmaschine"
+      ],
+      "equipmentState": "Küchenmaschine mit Kochfunktion: Mixstufe, dann 90 °C Rührwerk",
+      "ingredients": [
+        {
+          "id": "sahne",
+          "form": "100 ml, optional"
+        },
+        {
+          "id": "petersilie",
+          "form": "gehackt, optional"
+        },
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        }
+      ],
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Die Suppe ist cremig, fein püriert und hat eine samtige Konsistenz."
+        }
+      ],
+      "alertText": "Fertig! Cremige Kartoffelsuppe heiß servieren."
+    }
+  ]
+}

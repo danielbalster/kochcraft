@@ -1,0 +1,432 @@
+{
+  "id": "de-weihnachtskekse",
+  "title": "Weihnachtskekse",
+  "description": "Mürbe Weihnachtskekse mit Butter, Zimt und winterlichen Gewürzen, ausgestochen, goldbraun gebacken und mit Puderzucker bestreut. Der Klassiker für die Adventszeit.",
+  "images": [
+    "media/recipes/de-weihnachtskekse.webp"
+  ],
+  "servings": 10,
+  "seasons": [
+    "winter"
+  ],
+  "tags": [
+    "Deutsche Klassiker",
+    "Vegetarisch",
+    "Süß",
+    "Backen",
+    "Weihnachten",
+    "Winter"
+  ],
+  "relatedRecipeIds": [
+    "de-dresdner-stollen",
+    "de-saechsische-quarkkeulchen",
+    "de-apfelstrudel",
+    "de-kaiserschmarrn"
+  ],
+  "totalMinutes": 73,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "butter",
+      "catalogId": "butter",
+      "name": "Weiche Butter",
+      "mandatory": true,
+      "amount": 250,
+      "unit": "g",
+      "alternatives": [
+        "Pflanzengartbutter (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "milk"
+      ]
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": true,
+      "amount": 140,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "eier",
+      "catalogId": "eier",
+      "name": "Eier",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "alternatives": [
+        "2 EL Leinsamenei (vegan)"
+      ],
+      "vegan": false,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "eggs"
+      ]
+    },
+    {
+      "id": "weizenmehl",
+      "catalogId": "weizenmehl",
+      "name": "Weizenmehl",
+      "mandatory": true,
+      "amount": 420,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "gluten"
+      ]
+    },
+    {
+      "id": "backpulver",
+      "catalogId": "backpulver",
+      "name": "Backpulver",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zimt",
+      "catalogId": "zimt",
+      "name": "Zimt",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "nelken",
+      "catalogId": "nelken",
+      "name": "Gemahlene Nelken",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "kardamom",
+      "catalogId": "kardamom",
+      "name": "Gemahlener Kardamom",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "muskat",
+      "catalogId": "muskatnuss",
+      "name": "Muskatnuss",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "piment",
+      "catalogId": "piment",
+      "name": "Piment",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "mandeln",
+      "catalogId": "mandeln",
+      "name": "Mandelstifte",
+      "mandatory": false,
+      "amount": 50,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "nuts"
+      ]
+    },
+    {
+      "id": "puderzucker",
+      "catalogId": "puderzucker",
+      "name": "Puderzucker",
+      "mandatory": false,
+      "amount": 60,
+      "unit": "g",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "schuessel",
+      "mandatory": true
+    },
+    {
+      "id": "handmixer",
+      "mandatory": true
+    },
+    {
+      "id": "waage",
+      "mandatory": true
+    },
+    {
+      "id": "backofen",
+      "mandatory": true
+    },
+    {
+      "id": "backblech",
+      "mandatory": true
+    },
+    {
+      "id": "sieb",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "teig",
+      "name": "Teig vorbereiten",
+      "startMinute": 0,
+      "durationMinutes": 25
+    },
+    {
+      "id": "ausstechen",
+      "name": "Kekse ausstechen",
+      "startMinute": 25,
+      "durationMinutes": 20
+    },
+    {
+      "id": "backen",
+      "name": "Backen",
+      "startMinute": 45,
+      "durationMinutes": 20
+    },
+    {
+      "id": "verzieren",
+      "name": "Verzieren",
+      "startMinute": 65,
+      "durationMinutes": 8
+    }
+  ],
+  "preparation": [
+    {
+      "id": "arbeitsplatz-einrichten",
+      "title": "Arbeitsplatz einrichten",
+      "description": "Schüssel, Handmixer, Waage, Backblech und Backofen griffbereit aufstellen.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "schuessel",
+        "handmixer",
+        "waage",
+        "backofen",
+        "backblech"
+      ]
+    },
+    {
+      "id": "zutaten-vorbereiten",
+      "title": "Zutaten vorbereiten",
+      "description": "Alle Zutaten abwiegen und bereitstellen, Butter rechtzeitig weich werden lassen, Mandeln hacken und Backbleche mit Backpapier belegen.",
+      "durationMinutes": 10,
+      "ingredientIds": [
+        "butter",
+        "zucker",
+        "eier",
+        "weizenmehl",
+        "backpulver",
+        "zimt",
+        "nelken",
+        "kardamom",
+        "muskat",
+        "piment",
+        "salz",
+        "mandeln",
+        "puderzucker"
+      ],
+      "equipmentIds": [
+        "waage",
+        "backblech"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "id": "teig-anruehren",
+      "phaseId": "teig",
+      "title": "Keksteig anrühren",
+      "instruction": "Weiche Butter mit Zucker und Salz in einer Schüssel cremig rühren. Eier einzeln unterrühren. Mehl mit Backpulver, Zimt, Nelken, Kardamom, Muskat und Piment mischen und portionsweise unterrühren, bis ein glatter Teig entsteht.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "schuessel",
+        "handmixer",
+        "waage"
+      ],
+      "equipmentState": "Handmixer auf mittlerer Stufe",
+      "ingredients": [
+        {
+          "id": "butter",
+          "form": "weich"
+        },
+        {
+          "id": "zucker",
+          "form": "140 g"
+        },
+        {
+          "id": "salz",
+          "form": "1 Prise"
+        },
+        {
+          "id": "eier",
+          "form": "einzeln"
+        },
+        {
+          "id": "weizenmehl",
+          "form": "420 g"
+        },
+        {
+          "id": "backpulver",
+          "form": "2 TL"
+        },
+        {
+          "id": "zimt",
+          "form": "2 TL"
+        },
+        {
+          "id": "nelken",
+          "form": "1 Prise"
+        },
+        {
+          "id": "kardamom",
+          "form": "1 Prise"
+        },
+        {
+          "id": "muskat",
+          "form": "1 Prise"
+        },
+        {
+          "id": "piment",
+          "form": "1 Prise"
+        }
+      ],
+      "alertText": "Der Teig ist glatt gerührt. Jetzt kurz kalt stellen."
+    },
+    {
+      "id": "teig-kuehlen",
+      "phaseId": "teig",
+      "title": "Teig ruhen lassen",
+      "instruction": "Teig zu einer Kugel formen, abdecken und 10 Minuten kalt stellen, damit er sich besser ausstechen lässt.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "schuessel"
+      ],
+      "alertText": "Der Teig ist bereit zum Ausstechen."
+    },
+    {
+      "id": "kekse-ausstechen",
+      "phaseId": "ausstechen",
+      "title": "Kekse ausstechen",
+      "instruction": "Teig auf leicht bemehlter Fläche etwa 5 mm dick ausrollen und beliebige Formen ausstechen. Die Kekse mit Abstand auf die vorbereiteten Backbleche setzen und Teigreste erneut ausrollen.",
+      "durationMinutes": 20,
+      "productionRate": {
+        "itemCount": 40,
+        "minutesPerItem": 0.5
+      },
+      "equipmentIds": [
+        "backblech"
+      ],
+      "ingredients": [
+        {
+          "id": "weizenmehl",
+          "form": "zum Bestäuben der Fläche"
+        }
+      ],
+      "alertText": "Alle Kekse sind ausgestochen. Jetzt in den Backofen schieben."
+    },
+    {
+      "id": "kekse-backen",
+      "phaseId": "backen",
+      "title": "Kekse goldbraun backen",
+      "instruction": "Backofen auf 180 °C Ober-/Unterhitze vorheizen. Die Kekse nacheinander auf mittlerer Schiene je 8–10 Minuten goldbraun backen. Nach dem Backen kurz auf dem Blech abkühlen lassen und auf einem Kuchengitter vollständig auskühlen.",
+      "durationMinutes": 20,
+      "productionRate": {
+        "itemCount": 40,
+        "minutesPerItem": 0.5
+      },
+      "equipmentIds": [
+        "backofen",
+        "backblech"
+      ],
+      "equipmentState": "Ober-/Unterhitze 180 °C, mittlere Schiene",
+      "alertText": "Die Kekse sind goldbraun. Jetzt abkühlen lassen und verzieren.",
+      "tests": [
+        {
+          "id": "pruefung-optische-pruefung",
+          "kind": "visual",
+          "label": "Optische Prüfung",
+          "description": "Die Kekse sind gleichmäßig goldbraun und an den Rändern leicht gebräunt."
+        }
+      ]
+    },
+    {
+      "id": "kekse-verzieren",
+      "phaseId": "verzieren",
+      "title": "Mit Puderzucker bestreuen",
+      "instruction": "Abgekühlte Kekse mit Puderzucker bestreuen und nach Belieben mit gehackten Mandeln verzieren. In gut schließenden Dosen aufbewahren.",
+      "durationMinutes": 8,
+      "equipmentIds": [
+        "sieb"
+      ],
+      "ingredients": [
+        {
+          "id": "puderzucker",
+          "form": "zum Bestreuen"
+        },
+        {
+          "id": "mandeln",
+          "form": "Mandelstifte, optional"
+        }
+      ],
+      "alertText": "Fertig! Weihnachtskekse sind gebacken und verziert."
+    }
+  ]
+}

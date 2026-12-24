@@ -1,0 +1,240 @@
+{
+  "id": "basis-soffritto",
+  "title": "Soffritto",
+  "description": "Basisrezept für italienisches Soffritto aus Zwiebeln, Sellerie, Möhren und optionaler Petersilienwurzel, langsam in Olivenöl angeschwitzt. Verwendbar als fertige Basis oder zum Mitkochen in Saucen, Schmorgerichten und Suppen.",
+  "images": [
+    "media/recipes/basis-soffritto.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "relatedRecipeIds": [
+    "basis-sofrito-refogado",
+    "basis-mirepoix",
+    "basis-suppengruen",
+    "bolognese-pflanzlich"
+  ],
+  "totalMinutes": 25,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Sellerie (Knolle oder Staude)",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Staudensellerie"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilienwurzel",
+      "catalogId": "petersilienwurzel",
+      "name": "Petersilienwurzel",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "note": "optional, gibt zusätzliche Tiefe",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": false,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Gemüse fein würfeln",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "anduensten",
+      "name": "Langsam anschwitzen",
+      "startMinute": 10,
+      "durationMinutes": 15
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-wuerfeln",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse fein würfeln",
+      "instruction": "Zwiebeln schälen. Sellerie, Möhren und optional die Petersilienwurzel schälen bzw. gründlich putzen und alle Zutaten sehr fein und gleichmäßig würfeln.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "sellerie",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "moehre",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "petersilienwurzel",
+          "form": "fein gewürfelt, optional"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebeln, Sellerie, Möhren und optional die Petersilienwurzel in den Behälter der Küchenmaschine mit Kochfunktion geben und 8–10 Sekunden auf mittlerer Stufe fein zerkleinern. Die Hälfte kurz zur Seite nehmen, damit die Stücke nicht zu fein werden.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Mixstufe, 8–10 Sekunden",
+          "equipmentIds": [
+            "kuechenmaschine"
+          ]
+        }
+      },
+      "alertText": "Das Gemüse ist fein gewürfelt. Jetzt langsam in Olivenöl anschwitzen."
+    },
+    {
+      "id": "soffritto-anschwitzen",
+      "phaseId": "anduensten",
+      "title": "Soffritto langsam anschwitzen",
+      "instruction": "Olivenöl im Topf bei mittlerer Hitze erhitzen. Das fein gewürfelte Gemüse zugeben und bei mittlerer bis kleiner Hitze 12–15 Minuten weich und glasig anschwitzen, ohne es zu bräunen. Gelegentlich umrühren und mit Salz abschmecken.",
+      "durationMinutes": 15,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere bis kleine Hitze, offen",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "4 EL im Topf"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "sellerie",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "moehre",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "petersilienwurzel",
+          "form": "fein gewürfelt, optional"
+        },
+        {
+          "id": "salz",
+          "form": "nach Geschmack"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Olivenöl in den Behälter der Küchenmaschine mit Kochfunktion geben, das zerkleinerte Gemüse zugeben und 15 Minuten bei 110 °C mit langsamem Rührwerk weich und glasig anschwitzen. Mit Salz abschmecken.",
+          "durationMinutes": 15,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 110 °C, Rührwerk langsam",
+          "equipmentIds": [
+            "kuechenmaschine"
+          ]
+        }
+      },
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Das Gemüse ist weich, glasig und leicht glänzend, aber nicht gebräunt."
+        }
+      ],
+      "alertText": "Soffritto ist fertig. Es kann direkt weiterverwendet oder abgekühlt aufbewahrt werden."
+    }
+  ]
+}

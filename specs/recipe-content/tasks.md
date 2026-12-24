@@ -86,3 +86,8 @@
 
 - [x] Move `Arbeitsplatz einrichten` to the first preparation position in every seed recipe that carries it and remove duplicated workspace setup wording from generic `Zutaten vorbereiten` descriptions.
 - [x] Add a regression test asserting workspace setup precedes ingredient preparation across seed recipes.
+- [x] Add Soffritto, Sofrito/Refogado, Suppengrün and Mirepoix as reusable base recipes with optional kitchen-machine step variants.
+- [x] Add Weihnachtskekse and Krautfleckerl to the German classics.
+- [x] Add Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch) as kitchen-machine recipes with mandatory kitchen machine and adapted steps.
+- [x] Add Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel to the ingredient database with relations, dietary flags, allergens and generated cookbook images; advance the editor seed version and recipes version.
+- [x] Generate realistic editorial previews for all new recipes and verify tests, type check and build.

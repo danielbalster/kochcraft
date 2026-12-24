@@ -1,0 +1,200 @@
+{
+  "id": "basis-suppengruen",
+  "title": "Suppengrün",
+  "description": "Basisrezept für deutsches Suppengrün mit Möhre, Sellerie, Lauch (Porree) und optionaler Petersilienwurzel. Geputzt und geschnitten bildet es die Grundlage für Brühen, Suppen und Eintöpfe.",
+  "images": [
+    "media/recipes/basis-suppengruen.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "relatedRecipeIds": [
+    "basis-soffritto",
+    "basis-mirepoix",
+    "basis-gemuesebruehe",
+    "kartoffelsuppe-vegetarisch"
+  ],
+  "totalMinutes": 12,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Sellerie",
+      "mandatory": true,
+      "amount": 150,
+      "unit": "g",
+      "alternatives": [
+        "Staudensellerie"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
+    },
+    {
+      "id": "lauch",
+      "catalogId": "lauch",
+      "name": "Lauch (Porree)",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stange",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilienwurzel",
+      "catalogId": "petersilienwurzel",
+      "name": "Petersilienwurzel",
+      "mandatory": false,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "petersilie",
+      "catalogId": "petersilie",
+      "name": "Petersilie",
+      "mandatory": false,
+      "amount": 0.5,
+      "unit": "Bund",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "schaeler",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Suppengrün putzen und schneiden",
+      "startMinute": 0,
+      "durationMinutes": 12
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "suppengruen-putzen",
+      "phaseId": "vorbereiten",
+      "title": "Suppengrün putzen und waschen",
+      "instruction": "Möhren, Sellerie und optional die Petersilienwurzel schälen oder gründlich bürsten. Lauch der Länge nach aufschlitzen, gründlich waschen und Sand aus den Blattachseln entfernen. Petersilie waschen und trocken schütteln.",
+      "durationMinutes": 5,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett",
+        "schaeler"
+      ],
+      "ingredients": [
+        {
+          "id": "moehre",
+          "form": "geschält oder gebürstet"
+        },
+        {
+          "id": "sellerie",
+          "form": "geschält"
+        },
+        {
+          "id": "lauch",
+          "form": "längs aufgeschlitzt und gewaschen"
+        },
+        {
+          "id": "petersilienwurzel",
+          "form": "geschält, optional"
+        },
+        {
+          "id": "petersilie",
+          "form": "gewaschen, optional"
+        }
+      ],
+      "alertText": "Das Suppengrün ist geputzt. Jetzt in Stücke schneiden."
+    },
+    {
+      "id": "suppengruen-schneiden",
+      "phaseId": "vorbereiten",
+      "title": "Suppengrün schneiden",
+      "instruction": "Möhren, Sellerie und optional die Petersilienwurzel in grobe Stücke oder Würfel schneiden, den Lauch in breite Ringe. Die Petersilie grob hacken. Das Suppengrün kann sofort in Brühen und Suppen verwendet oder für bis zu zwei Tage kühl aufbewahrt werden.",
+      "durationMinutes": 7,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "moehre",
+          "form": "in groben Stücken"
+        },
+        {
+          "id": "sellerie",
+          "form": "in groben Würfeln"
+        },
+        {
+          "id": "lauch",
+          "form": "in breiten Ringen"
+        },
+        {
+          "id": "petersilienwurzel",
+          "form": "in groben Stücken, optional"
+        },
+        {
+          "id": "petersilie",
+          "form": "grob gehackt, optional"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Das geputzte Suppengrün in den Behälter der Küchenmaschine mit Kochfunktion geben und 5 Sekunden auf mittlerer Stufe grob zerkleinern. Petersilie anschließend grob unterheben.",
+          "durationMinutes": 7,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Mixstufe, 5 Sekunden",
+          "equipmentIds": [
+            "kuechenmaschine"
+          ]
+        }
+      },
+      "alertText": "Suppengrün ist fertig geschnitten und zum Kochen bereit."
+    }
+  ]
+}

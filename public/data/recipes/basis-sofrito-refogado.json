@@ -1,0 +1,326 @@
+{
+  "id": "basis-sofrito-refogado",
+  "title": "Sofrito / Refogado",
+  "description": "Basisrezept für Sofrito bzw. Refogado als Variation des Soffritto mit zusätzlich Knoblauch, Paprika und Tomate. Langsam geschmort bildet es die aromatische Basis für spanische und portugiesische Saucen, Eintöpfe und Reispfannen.",
+  "images": [
+    "media/recipes/basis-sofrito-refogado.webp"
+  ],
+  "servings": 4,
+  "seasons": [
+    "all"
+  ],
+  "tags": [
+    "Basisrezepte"
+  ],
+  "relatedRecipeIds": [
+    "basis-soffritto",
+    "basis-mirepoix",
+    "basis-suppengruen",
+    "es-pisto-manchego"
+  ],
+  "totalMinutes": 30,
+  "leadTimeMinutes": 0,
+  "bufferMinutes": 5,
+  "ingredients": [
+    {
+      "id": "zwiebel",
+      "catalogId": "zwiebel-gelb",
+      "name": "Zwiebeln",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "sellerie",
+      "catalogId": "sellerie-knolle",
+      "name": "Sellerie",
+      "mandatory": true,
+      "amount": 100,
+      "unit": "g",
+      "alternatives": [
+        "Staudensellerie"
+      ],
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true,
+      "allergenIds": [
+        "celery"
+      ]
+    },
+    {
+      "id": "moehre",
+      "catalogId": "moehre",
+      "name": "Möhren",
+      "mandatory": true,
+      "amount": 2,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "knoblauch",
+      "catalogId": "knoblauch",
+      "name": "Knoblauch",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Zehen",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprika",
+      "catalogId": "paprika",
+      "name": "Rote Paprika",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "tomate",
+      "catalogId": "tomate",
+      "name": "Tomaten",
+      "mandatory": true,
+      "amount": 3,
+      "unit": "Stk.",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "oel",
+      "catalogId": "olivenoel",
+      "name": "Olivenöl",
+      "mandatory": true,
+      "amount": 4,
+      "unit": "EL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "paprikapulver",
+      "catalogId": "paprikapulver-edelsuess",
+      "name": "Paprikapulver edelsüß",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "salz",
+      "catalogId": "salz",
+      "name": "Salz",
+      "mandatory": true,
+      "amount": 1,
+      "unit": "TL",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "pfeffer",
+      "catalogId": "pfeffer-schwarz",
+      "name": "Pfeffer",
+      "mandatory": false,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    },
+    {
+      "id": "zucker",
+      "catalogId": "zucker",
+      "name": "Zucker",
+      "mandatory": false,
+      "unit": "Prise",
+      "vegan": true,
+      "vegetarian": true,
+      "halal": true,
+      "kosher": true
+    }
+  ],
+  "equipment": [
+    {
+      "id": "messer",
+      "mandatory": true
+    },
+    {
+      "id": "schneidebrett",
+      "mandatory": true
+    },
+    {
+      "id": "topf",
+      "mandatory": true
+    },
+    {
+      "id": "herd",
+      "mandatory": true
+    },
+    {
+      "id": "kuechenmaschine",
+      "mandatory": false
+    }
+  ],
+  "phases": [
+    {
+      "id": "vorbereiten",
+      "name": "Gemüse fein würfeln",
+      "startMinute": 0,
+      "durationMinutes": 10
+    },
+    {
+      "id": "schmoren",
+      "name": "Sofrito schmoren",
+      "startMinute": 10,
+      "durationMinutes": 20
+    }
+  ],
+  "preparation": [],
+  "steps": [
+    {
+      "id": "gemuese-vorbereiten",
+      "phaseId": "vorbereiten",
+      "title": "Gemüse fein würfeln",
+      "instruction": "Zwiebeln, Sellerie, Möhren und Paprika schälen bzw. putzen und fein würfeln. Knoblauch fein hacken. Tomaten waschen, Strunk entfernen und ebenfalls fein würfeln.",
+      "durationMinutes": 10,
+      "equipmentIds": [
+        "messer",
+        "schneidebrett"
+      ],
+      "ingredients": [
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "sellerie",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "moehre",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "paprika",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "tomate",
+          "form": "fein gewürfelt"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Zwiebeln, Sellerie, Möhren, Paprika und Knoblauch in den Behälter der Küchenmaschine mit Kochfunktion geben und 8–10 Sekunden auf mittlerer Stufe fein zerkleinern. Tomaten separat in kleine Würfel schneiden oder kurz mit zerkleinern.",
+          "durationMinutes": 10,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: Mixstufe, 8–10 Sekunden",
+          "equipmentIds": [
+            "kuechenmaschine"
+          ]
+        }
+      },
+      "alertText": "Alles ist vorbereitet. Jetzt das Sofrito langsam anrüsten."
+    },
+    {
+      "id": "sofrito-schmoren",
+      "phaseId": "schmoren",
+      "title": "Sofrito anrüsten und schmoren",
+      "instruction": "Olivenöl im Topf bei mittlerer Hitze erhitzen. Zwiebel, Sellerie und Möhre 8 Minuten weich anschwitzen. Knoblauch, Paprika und Paprikapulver zugeben und 2 Minuten mitbraten. Tomaten zugeben, mit Salz, Pfeffer und einer Prise Zucker würzen und weitere 10 Minuten offen zu einer sämigen, tief roten Basis einkochen.",
+      "durationMinutes": 20,
+      "equipmentIds": [
+        "topf",
+        "herd"
+      ],
+      "equipmentState": "Mittlere Hitze, offen einkochen",
+      "ingredients": [
+        {
+          "id": "oel",
+          "form": "4 EL im Topf"
+        },
+        {
+          "id": "zwiebel",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "sellerie",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "moehre",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "knoblauch",
+          "form": "fein gehackt"
+        },
+        {
+          "id": "paprika",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "paprikapulver",
+          "form": "1 TL"
+        },
+        {
+          "id": "tomate",
+          "form": "fein gewürfelt"
+        },
+        {
+          "id": "salz",
+          "form": "1 TL"
+        },
+        {
+          "id": "pfeffer",
+          "form": "nach Geschmack"
+        },
+        {
+          "id": "zucker",
+          "form": "1 Prise"
+        }
+      ],
+      "variants": {
+        "kuechenmaschine": {
+          "instruction": "Olivenöl in den Behälter der Küchenmaschine mit Kochfunktion geben, Zwiebel, Sellerie, Möhre, Knoblauch und Paprika zugeben und 8 Minuten bei 120 °C mit langsamem Rührwerk andünsten. Paprikapulver, Tomaten, Salz, Pfeffer und Zucker zugeben und 12 Minuten bei 100 °C offen zu einer sämigen Basis einkochen.",
+          "durationMinutes": 20,
+          "equipmentState": "Küchenmaschine mit Kochfunktion: 120 °C, dann 100 °C, Rührwerk langsam",
+          "equipmentIds": [
+            "kuechenmaschine"
+          ]
+        }
+      },
+      "tests": [
+        {
+          "id": "pruefung-konsistenz",
+          "kind": "consistency",
+          "label": "Konsistenz prüfen",
+          "description": "Das Sofrito ist weich, sämig und tief rot, ohne am Boden anzubrennen."
+        }
+      ],
+      "alertText": "Sofrito ist fertig. Es kann direkt als Basis weiterverwendet werden."
+    }
+  ]
+}

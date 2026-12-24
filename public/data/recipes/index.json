@@ -525,6 +525,18 @@
     "es-aioli.json",
     "es-mojo-verde.json",
     "es-mojo-rojo.json",
-    "gulasch.json"
+    "gulasch.json",
+    "basis-soffritto.json",
+    "basis-sofrito-refogado.json",
+    "basis-suppengruen.json",
+    "basis-mirepoix.json",
+    "de-weihnachtskekse.json",
+    "de-krautfleckerl.json",
+    "weihnachts-chutney.json",
+    "bolognese-pflanzlich.json",
+    "feine-quarkbaellchen.json",
+    "kartoffelsuppe-vegetarisch.json",
+    "one-pot-pasta-vegetarisch.json",
+    "sauerkraut-apfel-auflauf.json"
   ]
 }

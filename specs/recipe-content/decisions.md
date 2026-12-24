@@ -200,3 +200,11 @@ Status: Accepted
 Decision: Every seed recipe that carries an `Arbeitsplatz einrichten` preparation task lists it as the first preparation task before `Zutaten vorbereiten` and all other preparation. The generic `Zutaten vorbereiten` description no longer claims `Arbeitsfläche und Geräte bereitstellen.` when a dedicated workspace setup task exists, so setup instructions are stated once at the start.
 
 Consequences: The workspace and required tools are ready before cutting, weighing or mixing ingredients, timelines and checklists show setup first, and authors keep the dedicated workspace task distinct from ingredient preparation.
+
+## D-026: Christmas cookies, Krautfleckerl, base preparations and kitchen-machine recipes
+
+Status: Accepted
+
+Decision: Add Weihnachtskekse and Krautfleckerl as German classics and add Soffritto, Sofrito/Refogado, Suppengrün and Mirepoix as reusable `Basisrezepte` with optional kitchen-machine step variants. Add six recipes designed around the mandatory kitchen machine with cooking function: Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch), with all weighing, chopping, mixing, stirring and cooking steps written for the machine and the oven used only where baking or gratinating is required. Add Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel to the ingredient seed database with relations, dietary flags, allergens, unique image prompts and generated catalog images; advance the editor seed version and recipes version.
+
+Consequences: The catalog gains reusable Mediterranean and German aromatic bases, festive and Austrian classics and a distinct group of recipes that require the kitchen machine with cooking function; Bolognese (Pflanzlich) and Kartoffelsuppe (vegetarisch) reference the Soffritto and Suppengrün base recipes, the German and Italian categories keep their vegetarian balance, and every new recipe ships with a realistic editorial preview.
