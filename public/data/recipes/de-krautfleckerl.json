@@ -1,7 +1,7 @@
 {
   "id": "de-krautfleckerl",
   "title": "Krautfleckerl",
-  "description": "Wiener Krautfleckerl: quadratische Nudeln mit langsam geschmortem Weißkraut, Zwiebeln, Kümmel und einer Prise Zucker. Der vegetarische Klassiker aus Österreich.",
+  "description": "Wiener Krautfleckerl: Fleckerln – kleine, quadratische Eiernudeln – mit langsam geschmortem Weißkraut, Zwiebeln, Kümmel und einer Prise Zucker. Der vegetarische Klassiker aus Österreich, ganz ohne Speck.",
   "images": [
     "media/recipes/de-krautfleckerl.webp"
   ],
@@ -30,7 +30,7 @@
     {
       "id": "fleckerln",
       "catalogId": "pasta",
-      "name": "Fleckerln (quadratische Nudeln)",
+      "name": "Fleckerln (kleine quadratische Eiernudeln)",
       "mandatory": true,
       "amount": 400,
       "unit": "g",

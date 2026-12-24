@@ -179,7 +179,7 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 
 ### Christmas cookies, Krautfleckerl, base preparations and kitchen machine recipes
 
-- The German classics add Weihnachtskekse as festive cut-out butter cookies with winter spices and powdered sugar, and Krautfleckerl as Austrian square noodles with braised white cabbage as a vegetarian main dish.
+- The German classics add Weihnachtskekse as festive cut-out butter cookies with winter spices and powdered sugar, and Krautfleckerl as an Austrian vegetarian main dish of Fleckerln, small flat square egg noodles, with braised white cabbage and caramelized onions, without bacon or potatoes.
 - Four reusable `Basisrezepte` join the base recipe category: Soffritto (onions, celery, carrots, optional parsley root and olive oil), Sofrito/Refogado with additional garlic, paprika and tomato, Suppengrün as the German version with leek and parsley root, and Mirepoix as the French version with onion, carrot and celery sweated in butter. Each base recipe provides an optional kitchen-machine step variant.
 - Six recipes are authored specifically for the kitchen machine with cooking function and declare it as mandatory equipment with all weighing, chopping, mixing, stirring and cooking steps adapted to the machine: Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch).
 - The kitchen-machine recipes weigh ingredients with the integrated scale, chop and mix with the mixer, stir and cook at controlled temperature, and use the oven where baking or gratinating is required; Feine Quarkbällchen pulverizes the remaining sugar to powdered sugar in the machine.
