@@ -5,6 +5,7 @@ Approval: pending user approval
 
 ## Current State
 
+- The new search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` are populated through secondary recipe tags on suitable recipes while every recipe keeps its primary cuisine category.
 - The German classics add Weihnachtskekse and Krautfleckerl; four new `Basisrezepte` cover Soffritto, Sofrito/Refogado, Suppengrün and Mirepoix with optional kitchen-machine step variants.
 - Six recipes require the kitchen machine with cooking function as mandatory equipment with all weighing, chopping, mixing, stirring and cooking steps adapted to it: Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch); Bolognese (Pflanzlich) references `basis-soffritto` and Kartoffelsuppe (vegetarisch) references `basis-suppengruen`.
 - The ingredient database adds Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel with German knowledge fields, dietary flags, allergens, relations and cookbook-style reference images; `public/data/editor/version.json` advances the seed version and recipes version.

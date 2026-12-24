@@ -208,3 +208,12 @@ Status: Accepted
 Decision: Add Weihnachtskekse and Krautfleckerl as German classics and add Soffritto, Sofrito/Refogado, Suppengrün and Mirepoix as reusable `Basisrezepte` with optional kitchen-machine step variants. Add six recipes designed around the mandatory kitchen machine with cooking function: Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch), with all weighing, chopping, mixing, stirring and cooking steps written for the machine and the oven used only where baking or gratinating is required. Add Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel to the ingredient seed database with relations, dietary flags, allergens, unique image prompts and generated catalog images; advance the editor seed version and recipes version.
 
 Consequences: The catalog gains reusable Mediterranean and German aromatic bases, festive and Austrian classics and a distinct group of recipes that require the kitchen machine with cooking function; Bolognese (Pflanzlich) and Kartoffelsuppe (vegetarisch) reference the Soffritto and Suppengrün base recipes, the German and Italian categories keep their vegetarian balance, and every new recipe ships with a realistic editorial preview.
+
+## D-027: Cross-cutting search categories for kitchen machine, air fryer and cold kitchen
+
+Status: Accepted
+
+Decision: Add `Küchenmaschine`, `Heißluft` and `Kalte Küche` as secondary recipe tags on suitable seed recipes and define matching catalog categories. Kitchen-machine and air-fryer membership covers recipes that require or explicitly offer the appliance; cold-kitchen membership covers dishes without hot equipment or cooking steps. Primary category tags stay unchanged.
+
+Consequences: The catalog offers dedicated filters for the appliances and cold preparation without removing recipes from regional cuisines or disturbing the cuisine diet balance.
+

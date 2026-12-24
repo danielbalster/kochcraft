@@ -91,3 +91,4 @@
 - [x] Add Weihnachts-Chutney, Bolognese (Pflanzlich), Feine Quarkbällchen, Kartoffelsuppe (vegetarisch), One Pot Pasta (vegetarisch) and Sauerkraut-Apfel-Auflauf (vegetarisch) as kitchen-machine recipes with mandatory kitchen machine and adapted steps.
 - [x] Add Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel to the ingredient database with relations, dietary flags, allergens and generated cookbook images; advance the editor seed version and recipes version.
 - [x] Generate realistic editorial previews for all new recipes and verify tests, type check and build.
+- [x] Tag suitable seed recipes for the cross-cutting `Küchenmaschine`, `Heißluft` and `Kalte Küche` search categories and verify tests, type check and build.

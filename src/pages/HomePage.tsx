@@ -21,7 +21,7 @@ import {
   isBaseRecipe,
   pickDailySuggestion,
   recipeCategories,
-  recipeCategory,
+  recipeMatchesCategory,
   recipeSeasonsLabel,
   searchRecipes,
   seasonLabel,
@@ -75,9 +75,9 @@ export function HomePage() {
   );
   const categoryCounts = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const recipe of filteredRecipes) {
-      const id = recipeCategory(recipe).id;
-      counts.set(id, (counts.get(id) ?? 0) + 1);
+    for (const category of recipeCategories) {
+      const count = filteredRecipes.filter((recipe) => recipeMatchesCategory(recipe, category.id)).length;
+      if (count > 0) counts.set(category.id, count);
     }
     return counts;
   }, [filteredRecipes]);
@@ -85,7 +85,7 @@ export function HomePage() {
     if (!recipes) return [];
     if (favoritesOnly) return favoriteRecipes;
     if (categoryId === 'all') return filteredRecipes;
-    return filteredRecipes.filter((recipe) => recipeCategory(recipe).id === categoryId);
+    return filteredRecipes.filter((recipe) => recipeMatchesCategory(recipe, categoryId));
   }, [recipes, filteredRecipes, favoriteRecipes, favoritesOnly, categoryId]);
   const activeCategory = activeCategoryFor(categoryId);
   const daily = useMemo(

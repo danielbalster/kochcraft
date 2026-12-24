@@ -58,3 +58,12 @@ As a German-speaking home cook, I want the interface and recipe content in Germa
 Acceptance criteria:
 - Titles, descriptions, tags, season names, labels and buttons are German.
 - Durations and amounts use German formatting.
+
+## US-7: Find recipes by appliance or preparation style
+
+As a home cook, I want to filter recipes for my kitchen machine, air fryer or cold kitchen so that I can cook with the equipment and style I have in mind.
+
+Acceptance criteria:
+- The home screen offers the search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` with recipe counts.
+- Each category shows suitable recipes across cuisines, while those recipes remain in their cuisine category.
+- `Kalte Küche` lists dishes without hot equipment or cooking steps.

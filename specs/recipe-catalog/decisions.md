@@ -71,3 +71,13 @@ Status: Accepted
 Decision: Present a randomized discovery carousel and a seeded-shuffle recipe grid loaded in finite batches of twelve with a load-more button and reshuffle action; avoid infinite scrolling.
 
 Consequences: The home page does not dump every recipe in the same order on every visit, users keep control over loading more, and search results remain in relevance order.
+
+## D-010: Cross-cutting appliance and preparation search categories
+
+Status: Accepted
+
+Decision: Add the search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` as additional tags on suitable recipes instead of changing their primary category. Category filtering uses tag membership through `recipeMatchesCategory()`, while `recipeCategory()` keeps returning the cuisine category as the primary category for relation scoring, labels and fallback.
+
+Consequences: Recipes stay in their regional cuisine sections and keep the three-quarter vegetarian balance, while users can browse all kitchen-machine, air-fryer and cold-kitchen recipes from dedicated filter chips; counts include recipes in every matching category. Category tags populate through recipe tags without schema changes.
+
+Decision: Populate `Küchenmaschine` with the six mandatory kitchen-machine recipes and recipes with full kitchen-machine flow variants, `Heißluft` with recipes that require or explicitly offer the air fryer, and `Kalte Küche` with cold salads, dips, cold tapas, Brotzeit dishes and desserts without hot equipment or cooking steps.

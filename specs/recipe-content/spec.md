@@ -186,3 +186,11 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 - Bolognese (Pflanzlich) references `basis-soffritto` as a sub-recipe, and Kartoffelsuppe (vegetarisch) references `basis-suppengruen`.
 - The ingredient database adds Quark, Puderzucker, Sauerkraut, Weißkraut, Petersilienwurzel, Sojaschnetzel and Apfel with German knowledge fields, relations, dietary flags, allergen tags and cookbook-style reference images; the editor seed version and recipes version advance.
 - Every new recipe carries German instructions, timing, equipment, dietary flags, step tests where applicable and an incrementally generated realistic editorial preview.
+
+### Search categories for kitchen machine, air fryer and cold kitchen
+
+- The catalog defines cross-cutting search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` populated through additional recipe tags.
+- `Küchenmaschine` contains the six recipes with mandatory kitchen machine with cooking function plus the soup, curry and risotto recipes with a full kitchen-machine flow variant.
+- `Heißluft` contains the air-fryer recipes including Süßkartoffelpommes, Reisblatt-Frühlingsrollen, Tandoori Chicken, Tandoori Paneer, Kartoffelpuffer, Flammkuchen, Pommes frites, Pakora, Samosa, Kolokithokeftedes, Tomatokeftedes, Scones, Ofengemüse mit Feta and Chinesische Frühlingsrollen.
+- `Kalte Küche` contains cold salads, dips, cold tapas, Brotzeit dishes and cold desserts that need no hot equipment or cooking steps, including Bauernsalat, Hummus, Aioli, Tiramisu and Gurkensalat.
+- Tagging keeps each recipe in its cuisine category and keeps the cuisine category counts and diet balance unchanged.

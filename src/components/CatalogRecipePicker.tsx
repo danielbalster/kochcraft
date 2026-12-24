@@ -1,5 +1,5 @@
 import { useMemo, useState, type FormEvent } from 'react';
-import { normalizeText, recipeCategories, recipeCategory } from '../lib/recipes';
+import { normalizeText, recipeCategories, recipeCategory, recipeMatchesCategory } from '../lib/recipes';
 import { useUserContent, userContentStatusLabel } from '../lib/useUserContent';
 import type { Recipe } from '../lib/types';
 
@@ -30,16 +30,17 @@ export function CatalogRecipePicker({
     return Array.from(set).sort((a, b) => a.localeCompare(b, 'de'));
   }, [recipes]);
 
-  const categories = useMemo(() => {
-    const available = new Set(recipes.map((recipe) => recipeCategory(recipe).id));
-    return recipeCategories.filter((category) => available.has(category.id));
-  }, [recipes]);
+  const categories = useMemo(
+    () =>
+      recipeCategories.filter((category) => recipes.some((recipe) => recipeMatchesCategory(recipe, category.id))),
+    [recipes],
+  );
 
   const results = useMemo(() => {
     const nameToken = normalizeText(filters.name.trim());
     return recipes.filter((recipe) => {
       if (nameToken && !normalizeText(recipe.title).includes(nameToken)) return false;
-      if (filters.categoryId !== 'all' && recipeCategory(recipe).id !== filters.categoryId) return false;
+      if (!recipeMatchesCategory(recipe, filters.categoryId)) return false;
       if (filters.tag !== 'all' && !recipe.tags.includes(filters.tag)) return false;
       return true;
     });

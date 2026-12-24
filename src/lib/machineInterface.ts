@@ -10,7 +10,7 @@ import { filterRecipesByDiet, ingredientMatchesDiet, normalizeDietFlags } from '
 import { createDraftFromRecipe, createEmptyRecipe, normalizeImportedRecipe, type RecipeDraft } from './recipeEditor';
 import { loadStoredDietaryFilters, storeDietaryFilters } from './useDietaryFilters';
 import { validateRecipe, type ValidationIssue } from './recipeValidation';
-import { normalizeText, recipeCategories, recipeCategory, searchRecipes } from './recipes';
+import { normalizeText, recipeCategories, recipeMatchesCategory, searchRecipes } from './recipes';
 import {
   DATABASE_COLLECTIONS,
   LEGACY_DATABASE_CHANGED_EVENT,
@@ -251,7 +251,7 @@ export function createMachineInterface(): KochcraftMachineApi {
               normalizeText(entry.tag) === categoryQuery,
           );
           if (category) {
-            recipes = recipes.filter((recipe) => recipeCategory(recipe).id === category.id);
+            recipes = recipes.filter((recipe) => recipeMatchesCategory(recipe, category.id));
           }
         }
         if (filter.tag) {

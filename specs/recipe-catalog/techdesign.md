@@ -41,8 +41,9 @@ Cooking step fields: `id`, `phaseId`, `title`, `instruction`, optional `duration
 ## Categories
 
 - `recipeCategories` in `src/lib/recipes.ts` defines category ids, German labels, tags and descriptions.
-- `recipeCategory(recipe)` maps a recipe to its category via tags and falls back to `Weitere Rezepte`.
-- `HomePage` computes per-category counts, renders filter chips and filters the grid when a category is selected; search remains global.
+- `recipeCategory(recipe)` maps a recipe to its primary category via tags in category order and falls back to `Weitere Rezepte`.
+- `recipeMatchesCategory(recipe, categoryId)` returns whether a recipe belongs to a category by its tag and drives cross-cutting categories such as `Küchenmaschine`, `Heißluft` and `Kalte Küche`; `base-recipes` keeps the dedicated base-recipe rule.
+- `HomePage` computes per-category counts with `recipeMatchesCategory()`, renders filter chips and filters the grid when a category is selected; search remains global, and the Recipe Editor picker and `window.kochcraft.recipes.list` use the same matching.
 
 ## Search
 

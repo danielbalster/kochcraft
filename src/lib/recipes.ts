@@ -162,12 +162,38 @@ export const recipeCategories: RecipeCategory[] = [
     description: 'Bausteine wie Teige, Saucen, Dressings, Marinaden und Pasten zum Vorbereiten oder Mitkochen.',
   },
   {
+    id: 'kuechenmaschine',
+    label: 'Küchenmaschine (mit Kochfunktion)',
+    tag: 'Küchenmaschine',
+    description: 'Gerichte, die in der Küchenmaschine mit Kochfunktion zubereitet werden – mit vollständigem Ablauf für die Maschine.',
+  },
+  {
+    id: 'heissluft',
+    label: 'Heißluft (Heißluftfritteuse)',
+    tag: 'Heißluft',
+    description: 'Knusprige Gerichte aus der Heißluftfritteuse – Pommes, Frühlingsrollen, Tandoori und mehr.',
+  },
+  {
+    id: 'kalte-kueche',
+    label: 'Kalte Küche',
+    tag: 'Kalte Küche',
+    description: 'Salate, Dips, kalte Tapas und Brotzeit ohne Kochen.',
+  },
+  {
     id: 'more',
     label: 'Weitere Rezepte',
     tag: 'Weitere Rezepte',
     description: 'Bowl, Salat und Compiler-Rezepte für jeden Tag.',
   },
 ];
+
+export function recipeMatchesCategory(recipe: Recipe, categoryId: string): boolean {
+  if (categoryId === 'all') return true;
+  const category = recipeCategories.find((entry) => entry.id === categoryId);
+  if (!category) return false;
+  if (category.id === 'base-recipes') return isBaseRecipe(recipe);
+  return recipe.tags.includes(category.tag);
+}
 
 export function isBaseRecipe(recipe: Recipe): boolean {
   return recipe.tags.includes('Basisrezepte');

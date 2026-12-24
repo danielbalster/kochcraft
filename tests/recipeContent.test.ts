@@ -3,7 +3,7 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { validateRecipe } from '../src/lib/recipeValidation.ts';
-import { recipeCategories, recipeCategory, recipeEquipmentIds } from '../src/lib/recipes.ts';
+import { recipeCategories, recipeCategory, recipeEquipmentIds, recipeMatchesCategory } from '../src/lib/recipes.ts';
 import type { Recipe } from '../src/lib/types.ts';
 
 const recipeDir = join(process.cwd(), 'public', 'data', 'recipes');
@@ -43,7 +43,10 @@ test('every requested category has the required recipe count with 3/4 vegetarian
       category.id !== 'more' &&
       category.id !== 'bread' &&
       category.id !== 'base-recipes' &&
-      category.id !== 'blitzschnell',
+      category.id !== 'blitzschnell' &&
+      category.id !== 'kuechenmaschine' &&
+      category.id !== 'heissluft' &&
+      category.id !== 'kalte-kueche',
   );
   for (const category of required) {
     const inCategory = recipes.filter((recipe) => recipeCategory(recipe).id === category.id);
@@ -57,6 +60,45 @@ test('every requested category has the required recipe count with 3/4 vegetarian
     assert.ok(animal >= inCategory.length * 0.2, `${category.label} should include about 1/4 fish or meat recipes`);
     assert.ok(vegetarian > animal * 2, `${category.label} should be predominantly vegetarian`);
   }
+});
+
+test('search categories for kitchen machine, air fryer and cold kitchen are populated without leaving cuisines', () => {
+  const { recipes } = loadRecipes();
+  const kitchenMachine = recipeCategories.find((category) => category.id === 'kuechenmaschine');
+  const airFryer = recipeCategories.find((category) => category.id === 'heissluft');
+  const coldKitchen = recipeCategories.find((category) => category.id === 'kalte-kueche');
+  assert.equal(kitchenMachine?.label, 'Küchenmaschine (mit Kochfunktion)');
+  assert.equal(airFryer?.label, 'Heißluft (Heißluftfritteuse)');
+  assert.equal(coldKitchen?.label, 'Kalte Küche');
+
+  const inKitchenMachine = recipes.filter((recipe) => recipeMatchesCategory(recipe, 'kuechenmaschine'));
+  assert.ok(inKitchenMachine.length >= 6, 'kitchen machine category should list the machine recipes');
+  for (const id of ['weihnachts-chutney', 'bolognese-pflanzlich', 'feine-quarkbaellchen', 'kartoffelsuppe-vegetarisch', 'one-pot-pasta-vegetarisch', 'sauerkraut-apfel-auflauf']) {
+    const recipe = inKitchenMachine.find((entry) => entry.id === id);
+    assert.ok(recipe, `${id} should appear in the kitchen machine category`);
+    assert.equal(recipe.equipment.some((item) => item.id === 'kuechenmaschine' && item.mandatory), true);
+  }
+
+  const inAirFryer = recipes.filter((recipe) => recipeMatchesCategory(recipe, 'heissluft'));
+  assert.ok(inAirFryer.length >= 10, 'air fryer category should list suitable recipes');
+  for (const id of ['wk-suesskartoffelpommes', 'as-reisblatt-fruehlingsrollen', 'in-tandoori-chicken', 'de-kartoffelpuffer']) {
+    assert.ok(inAirFryer.some((recipe) => recipe.id === id), `${id} should appear in the air fryer category`);
+  }
+
+  const inColdKitchen = recipes.filter((recipe) => recipeMatchesCategory(recipe, 'kalte-kueche'));
+  assert.ok(inColdKitchen.length >= 20, 'cold kitchen category should list many cold dishes');
+  for (const id of ['gr-bauernsalat', 'ar-hummus', 'es-aioli', 'it-tiramisu', 'de-gurkensalat']) {
+    assert.ok(inColdKitchen.some((recipe) => recipe.id === id), `${id} should appear in the cold kitchen category`);
+  }
+  for (const recipe of inColdKitchen) {
+    const hotEquipment = recipe.equipment.filter((item) =>
+      ['herd', 'backofen', 'mikrowelle', 'gasgrill', 'holzkohlegrill', 'dampfgarer', 'sousvide', 'airfryer', 'fritteuse'].includes(item.id),
+    );
+    assert.deepEqual(hotEquipment, [], `${recipe.id} should not require hot equipment in cold kitchen`);
+  }
+
+  const german = recipes.filter((recipe) => recipeMatchesCategory(recipe, 'german'));
+  assert.ok(german.some((recipe) => recipe.id === 'de-gurkensalat'), 'cuisine categories stay intact');
 });
 
 test('fish and meat ingredients provide replacement alternatives', () => {

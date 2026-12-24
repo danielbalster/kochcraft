@@ -37,8 +37,9 @@ Out of scope: user-generated recipes (covered by Recipe Editor), ratings, accoun
 ### Categories
 
 - Recipes carry a cuisine or content category tag, including a `Blitzschnell` section for quick microwave recipes and a `Brot backen` section.
+- Cross-cutting search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` group suitable recipes across cuisines without moving them out of their cuisine category.
 - The home screen offers category filters with recipe counts and a short category description.
-- Selecting a category filters the recipe grid to that section; searching covers the whole collection.
+- Selecting a category filters the recipe grid to that section; a recipe appears in every category it is tagged for, while its primary category stays its cuisine; searching covers the whole collection.
 
 ### Dietary filters
 
