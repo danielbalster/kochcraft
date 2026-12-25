@@ -68,7 +68,7 @@ Consequences: Recipe equipment screens and cooking steps show tools that fit the
 
 Status: Accepted
 
-Decision: Add the categories `Afrikanische Küche`, `Arabische Küche`, `Südostasiatische Küche` (20 recipes each with a 3/4 vegetarian share) and `Weltklassiker` (10 recipes with an 8/2 vegetarian to fish or meat split). Expand the ingredient database with additional pepper, lentil, salad and vegetable varieties that are available in Germany, and require every ingredient in the seed database to be used in at least one recipe or compiler option.
+Decision: Add the categories `Afrikanisch`, `Arabisch`, `Südostasiatisch` (20 recipes each with a 3/4 vegetarian share) and `Weltklassiker` (10 recipes with an 8/2 vegetarian to fish or meat split). Expand the ingredient database with additional pepper, lentil, salad and vegetable varieties that are available in Germany, and require every ingredient in the seed database to be used in at least one recipe or compiler option.
 
 Consequences: The catalog offers four additional browsable sections with varied dishes; ingredient entries stay practical for German shopping and no seed ingredient remains unused. The recipe content test checks category counts, the world classics minimum and full ingredient usage.
 
@@ -164,7 +164,7 @@ Consequences: Flammkuchen behaves like Pizza with configurable typical toppings 
 
 Status: Accepted
 
-Decision: Add Spanish tapas as a dedicated `Spanische Tapas` catalog category with 30 recipes, a new `tapas` Food Compiler, 21 Spanish ingredient catalog entries and two dedicated tools (`Cazuela`, `Tortillapfanne`), keeping the category at roughly three quarters vegetarian with animal recipes tagged `Fleisch` or `Fisch`.
+Decision: Add Spanish tapas as a dedicated `Spanisch` catalog category with 30 recipes, a new `tapas` Food Compiler, 21 Spanish ingredient catalog entries and two dedicated tools (`Cazuela`, `Tortillapfanne`), keeping the category at roughly three quarters vegetarian with animal recipes tagged `Fleisch` or `Fisch`.
 
 Consequences: Tapas are browsable as their own cuisine category with its own compiler; `tests/recipeContent.test.ts` checks the category, compiler and new equipment, and `tests/foodCompiler.test.ts` expects thirteen seed compilers.
 

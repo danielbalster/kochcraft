@@ -71,7 +71,8 @@
 - [x] Add Tandoori Chicken and Tandoori Paneer with oven, air fryer, gas grill and charcoal grill variants.
 - [x] Add Aloo Paratha, Chana Chaat and Dal Palak as vegetarian Indian companions to keep the category diet balance.
 - [x] Generate realistic editorial previews incrementally for the new recipes with the recipe-previews script and verify tests, type check and build.
-- [x] Add 30 Spanish tapas recipes in a new Spanische Tapas category with German content, diet flags, alternatives, step tests and preview images.
+- [x] Add 30 Spanish tapas recipes in a new Spanisch category with German content, diet flags, alternatives, step tests and preview images.
+- [x] Rename category labels and recipe tags to concise German names while preserving primary categories by first tag.
 - [x] Add Spanish ingredient catalog entries and the Cazuela and Tortillapfanne equipment entries with images, allergens, relations, dietary flags and hygiene notes.
 - [x] Add the Tapas Food Compiler with tapa and extras slots, presets and guidance, and verify tests, type check and build.
 - [x] Add Lágrimas de pollo, Alitas de pollo, Tortilla española, Jamón Serrano, Jamón Ibérico, Aceitunas and the dips Aioli, Mojo verde and Mojo rojo with ingredients, previews and corrected images for Dátiles con bacon, Chorizo al vino and Huevos rotos.

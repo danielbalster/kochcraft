@@ -70,7 +70,7 @@ Acceptance criteria:
 As a home cook, I want additional regional cuisines and world classics with ingredients I can buy in Germany, so that I can discover varied dishes and shop for them locally.
 
 Acceptance criteria:
-- `Afrikanische Küche`, `Arabische Küche` and `Südostasiatische Küche` each offer at least 20 recipes with a balanced vegetarian share.
+- `Afrikanisch`, `Arabisch` and `Südostasiatisch` each offer at least 20 recipes with a balanced vegetarian share.
 - `Weltklassiker` offers 10 international classic recipes.
 - Additional pepper, lentil, salad and vegetable varieties are available in the ingredient database and used in recipes.
 - Every ingredient in the seed database is used in at least one recipe or compiler option.

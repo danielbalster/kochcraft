@@ -74,14 +74,14 @@ test('resolveRelatedRecipes prefers explicit ids and falls back deterministicall
   const current = recipe({
     id: 'current',
     title: 'Aktuell',
-    tags: ['Italienische Evergreens', 'Vegetarisch', 'Pasta'],
+    tags: ['Italienisch', 'Vegetarisch', 'Pasta'],
     ingredients: [{ id: 'i1', catalogId: 'tomate', name: 'Tomate', mandatory: true }],
   });
   const explicit = recipe({ id: 'explicit', title: 'Explizit' });
   const similar = recipe({
     id: 'similar',
     title: 'Ähnlich',
-    tags: ['Italienische Evergreens', 'Vegetarisch', 'Pasta'],
+    tags: ['Italienisch', 'Vegetarisch', 'Pasta'],
     ingredients: [{ id: 'i2', catalogId: 'tomate', name: 'Tomate', mandatory: true }],
   });
   const base = recipe({
@@ -90,7 +90,7 @@ test('resolveRelatedRecipes prefers explicit ids and falls back deterministicall
     tags: ['Basisrezepte'],
     ingredients: [{ id: 'i3', catalogId: 'tomate', name: 'Tomate', mandatory: true }],
   });
-  const other = recipe({ id: 'other', title: 'Andere', tags: ['Asiatische Küche'] });
+  const other = recipe({ id: 'other', title: 'Andere', tags: ['Asiatisch'] });
 
   const withExplicit = resolveRelatedRecipes({ ...current, relatedRecipeIds: ['explicit', 'missing', 'current'] }, [
     current,
@@ -106,7 +106,7 @@ test('resolveRelatedRecipes prefers explicit ids and falls back deterministicall
   const baseParent = recipe({
     id: 'parent',
     title: 'Eltern',
-    tags: ['Deutsche Klassiker'],
+    tags: ['Deutsch'],
     ingredients: [{ id: 'i4', subRecipeId: 'base', name: 'Basis', mandatory: true }],
   });
   const otherBase = recipe({ id: 'other-base', title: 'Andere Basis', tags: ['Basisrezepte'] });

@@ -17,5 +17,6 @@
 - [x] Add shuffled browsing with finite batch loading and load-more button.
 - [x] Add tests for deterministic recipe shuffling.
 - [x] Review and approve the recipe catalog feature with the user.
-- [x] Add the cross-cutting search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` with tag-based membership.
+- [x] Add the cross-cutting search categories `Küchenmaschine`, `Heißluft` and `Kalte Küche` with tag-based membership.
+- [x] Use the concise category labels and tags `Deutsch`, `Italienisch`, `Französisch`, `Asiatisch`, `Indisch`, `Britisch`, `Griechisch`, `Spanisch`, `Baltisch`, `Afrikanisch`, `Arabisch`, `Südostasiatisch`, `Küchenmaschine` and `Heißluft`.
 - [x] Populate the new categories with suitable recipes and cover them with a seed content test.

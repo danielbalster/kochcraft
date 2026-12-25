@@ -64,6 +64,6 @@ Acceptance criteria:
 As a home cook, I want to filter recipes for my kitchen machine, air fryer or cold kitchen so that I can cook with the equipment and style I have in mind.
 
 Acceptance criteria:
-- The home screen offers the search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` with recipe counts.
+- The home screen offers the search categories `Küchenmaschine`, `Heißluft` and `Kalte Küche` with recipe counts.
 - Each category shows suitable recipes across cuisines, while those recipes remain in their cuisine category.
 - `Kalte Küche` lists dishes without hot equipment or cooking steps.

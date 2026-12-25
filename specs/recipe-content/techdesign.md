@@ -3,9 +3,9 @@
 ## Data and Categorization
 
 - Recipes live as JSON files under `public/data/recipes/` and are listed in `index.json`.
-- The first tag names the category: `Deutsche Klassiker`, `Italienische Evergreens`, `Französische Klassiker`, `Asiatische Küche`, `Indische Küche`, `Britische Küche`, `Griechische Küche`, `Baltische & Nordische Küche`, `Brot backen` or `Weitere Rezepte`.
+- The first tag names the category: `Deutsch`, `Italienisch`, `Französisch`, `Asiatisch`, `Indisch`, `Britisch`, `Griechisch`, `Spanisch`, `Baltisch`, `Afrikanisch`, `Arabisch`, `Südostasiatisch`, `Brot backen` or `Weitere Rezepte`.
 - The second tag names the diet: `Vegetarisch`, `Fleisch` or `Fisch`.
-- `recipeCategories` and `recipeCategory()` in `src/lib/recipes.ts` map recipe tags to category objects with id, label, tag and description.
+- `recipeCategories` and `recipeCategory()` in `src/lib/recipes.ts` map recipe tags to category objects with id, label, tag and description; the first recipe tag determines the primary category, while `recipeMatchesCategory()` matches secondary cross-cutting tags.
 - `HomePage` computes per-category counts, renders category filter chips and filters the recipe grid to the selected section; free-text search runs across all recipes.
 
 ## Creative Conventions
@@ -40,7 +40,7 @@
 - `public/data/editor/ingredients.json` extends the seed database with detailed German entries for vegetarian base ingredients, including preparation, storage, stock, freshness, cooling, nutrition, allergies, background and tags.
 - The seed version in `public/data/editor/version.json` advances so existing editor databases merge the new entries automatically.
 - `public/data/equipment.json` adds generic entries for preparation and multifunction tools without brand names.
-- `public/data/recipes/as-kimchi.json` is listed in `index.json`, uses `public/media/recipes/as-kimchi.webp`, and carries the `Asiatische Küche` and `Vegetarisch` tags.
+- `public/data/recipes/as-kimchi.json` is listed in `index.json`, uses `public/media/recipes/as-kimchi.webp`, and carries the `Asiatisch` and `Vegetarisch` tags.
 
 ## Dietary Flags and Hygiene Data
 

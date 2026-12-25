@@ -67,74 +67,74 @@ export interface RecipeCategory {
 export const recipeCategories: RecipeCategory[] = [
   {
     id: 'german',
-    label: 'Deutsche Klassiker',
-    tag: 'Deutsche Klassiker',
+    label: 'Deutsch',
+    tag: 'Deutsch',
     description: 'Herzhafte Klassiker von Kartoffelsalat bis Sauerbraten.',
   },
   {
     id: 'italian',
-    label: 'Italienische Evergreens',
-    tag: 'Italienische Evergreens',
+    label: 'Italienisch',
+    tag: 'Italienisch',
     description: 'Pasta, Pizza und Risotto – die italienischen Lieblinge.',
   },
   {
     id: 'french',
-    label: 'Französische Klassiker',
-    tag: 'Französische Klassiker',
+    label: 'Französisch',
+    tag: 'Französisch',
     description: 'Bistro-Küche, Ofengerichte und süße Klassiker.',
   },
   {
     id: 'asian',
-    label: 'Asiatische Küche',
-    tag: 'Asiatische Küche',
+    label: 'Asiatisch',
+    tag: 'Asiatisch',
     description: 'Japanisch, koreanisch, chinesisch, thailändisch und indonesisch.',
   },
   {
     id: 'indian',
-    label: 'Indische Küche',
-    tag: 'Indische Küche',
+    label: 'Indisch',
+    tag: 'Indisch',
     description: 'Currys, Dals und Biryanis mit viel Gewürz.',
   },
   {
     id: 'british',
-    label: 'Britische Küche',
-    tag: 'Britische Küche',
+    label: 'Britisch',
+    tag: 'Britisch',
     description: 'Pub-Klassiker, Tea Time und Sonntagsbraten.',
   },
   {
     id: 'greek',
-    label: 'Griechische Küche',
-    tag: 'Griechische Küche',
+    label: 'Griechisch',
+    tag: 'Griechisch',
     description: 'Mediterrane Klassiker von der Vorspeise bis zum Ofengericht.',
   },
   {
     id: 'tapas',
-    label: 'Spanische Tapas',
-    tag: 'Spanische Tapas',
+    label: 'Spanisch',
+    tag: 'Spanisch',
     description: 'Kleine spanische Häppchen von Patatas bravas bis Gambas al ajillo.',
   },
   {
     id: 'baltic',
-    label: 'Baltische & Nordische Küche',
-    tag: 'Baltische & Nordische Küche',
+    label: 'Baltisch',
+    tag: 'Baltisch',
     description: 'Lettland, Finnland, Russland, Schweden, Dänemark und Norwegen.',
   },
   {
     id: 'african',
-    label: 'Afrikanische Küche',
-    tag: 'Afrikanische Küche',
+    label: 'Afrikanisch',
+    tag: 'Afrikanisch',
     description: 'Nord-, west-, ost- und südafrikanische Klassiker von Misir Wot bis Bobotie.',
   },
   {
     id: 'arabic',
-    label: 'Arabische Küche',
-    tag: 'Arabische Küche',
+    label: 'Arabisch',
+    tag: 'Arabisch',
     description: 'Mezze, Reisgerichte und Schmorgerichte aus der Levante, Ägypten und den Golfstaaten.',
   },
   {
     id: 'southeast-asian',
-    label: 'Südostasiatische Küche',
-    tag: 'Südostasiatische Küche',
+    label: 'Südostasiatisch',
+    tag: 'Südostasiatisch',
     description: 'Vietnam, Thailand, Malaysia, Indonesien, Philippinen, Myanmar, Kambodscha und Singapur.',
   },
   {
@@ -163,13 +163,13 @@ export const recipeCategories: RecipeCategory[] = [
   },
   {
     id: 'kuechenmaschine',
-    label: 'Küchenmaschine (mit Kochfunktion)',
+    label: 'Küchenmaschine',
     tag: 'Küchenmaschine',
     description: 'Gerichte, die in der Küchenmaschine mit Kochfunktion zubereitet werden – mit vollständigem Ablauf für die Maschine.',
   },
   {
     id: 'heissluft',
-    label: 'Heißluft (Heißluftfritteuse)',
+    label: 'Heißluft',
     tag: 'Heißluft',
     description: 'Knusprige Gerichte aus der Heißluftfritteuse – Pommes, Frühlingsrollen, Tandoori und mehr.',
   },
@@ -203,8 +203,9 @@ export function recipeCategory(recipe: Recipe): RecipeCategory {
   if (isBaseRecipe(recipe)) {
     return recipeCategories.find((category) => category.id === 'base-recipes') ?? recipeCategories[recipeCategories.length - 1];
   }
+  const primaryTag = recipe.tags[0];
   return (
-    recipeCategories.find((category) => recipe.tags.includes(category.tag)) ??
+    recipeCategories.find((category) => category.id !== 'base-recipes' && category.tag === primaryTag) ??
     recipeCategories[recipeCategories.length - 1]
   );
 }

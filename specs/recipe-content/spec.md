@@ -120,7 +120,7 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 
 ### Additional cuisines and ingredient varieties
 
-- `Afrikanische Küche`, `Arabische Küche` and `Südostasiatische Küche` each provide at least 20 recipes with a vegetarian share of about three quarters and a fish or meat share of about one quarter.
+- `Afrikanisch`, `Arabisch` and `Südostasiatisch` each provide at least 20 recipes with a vegetarian share of about three quarters and a fish or meat share of about one quarter.
 - `Weltklassiker` provides 10 international classic recipes with the same vegetarian and fish or meat balance.
 - Recipes use ingredients that can be purchased in Germany through supermarkets, Asian and African shops or well-stocked spice retailers.
 - The ingredient database expands pepper varieties (`Langer Pfeffer`, `Kubebenpfeffer`, `Paradieskörner`, `Aleppo-Pfeffer`), lentil varieties (`Rote Linsen`, `Grüne Linsen`, `Belugalinsen`, `Puy-Linsen`, `Gelbe Linsen`, `Braune Linsen`, `Schwarzaugenbohnen`, `Favabohnen`), salad and leaf vegetables (`Kopfsalat`, `Römersalat`, `Rucola`, `Feldsalat`, `Eisbergsalat`, `Endivie`, `Radicchio`) and further vegetables such as aubergine, broccoli, pak choi, okra, squashes and root vegetables.
@@ -165,7 +165,7 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 
 ### Spanish tapas
 
-- A `Spanische Tapas` category provides 39 Spanish tapas recipes with a roughly three quarters vegetarian share and a fish or meat share, including Albóndigas en salsa de tomate, Patatas fritas, Patatas bravas, Patatas alioli, Tortilla de patatas, Tortilla española, Pan con tomate, Pimientos de Padrón, Aceitunas, Aceitunas aliñadas, Almendras tostadas, Champiñones al ajillo, Berenjena frita, Croquetas de espinaca, Salmorejo, Ajo blanco, Ensaladilla rusa, Pisto manchego, Escalivada, Queso manchego con membrillo, Huevos rotos, Pimientos del piquillo confitados, Alcachofas al ajillo, Migas extremeñas, Espárragos a la plancha, Jamón Serrano, Jamón Ibérico, Lágrimas de pollo, Alitas de pollo, Gambas al ajillo, Pulpo a la gallega, Boquerones en vinagre, Croquetas de jamón, Chorizo al vino, Calamares fritos, Dátiles con bacon and the dips Aioli, Mojo verde and Mojo rojo.
+- A `Spanisch` category provides 39 Spanish tapas recipes with a roughly three quarters vegetarian share and a fish or meat share, including Albóndigas en salsa de tomate, Patatas fritas, Patatas bravas, Patatas alioli, Tortilla de patatas, Tortilla española, Pan con tomate, Pimientos de Padrón, Aceitunas, Aceitunas aliñadas, Almendras tostadas, Champiñones al ajillo, Berenjena frita, Croquetas de espinaca, Salmorejo, Ajo blanco, Ensaladilla rusa, Pisto manchego, Escalivada, Queso manchego con membrillo, Huevos rotos, Pimientos del piquillo confitados, Alcachofas al ajillo, Migas extremeñas, Espárragos a la plancha, Jamón Serrano, Jamón Ibérico, Lágrimas de pollo, Alitas de pollo, Gambas al ajillo, Pulpo a la gallega, Boquerones en vinagre, Croquetas de jamón, Chorizo al vino, Calamares fritos, Dátiles con bacon and the dips Aioli, Mojo verde and Mojo rojo.
 - The ingredient database adds Spanish ingredients such as Oliven, Baguette, Sherry-Essig, Sherry, Jamón Serrano, Jamón Ibérico, Durchwachsener Speck, Chorizo, Hähnchenbrustfilet, Hähnchenflügel, Gambas, Pulpo, Calamares, Boquerones, Manchego, Membrillo, Pimientos de Padrón, Pimientos del Piquillo, Artischockenherzen, Mandeln and Mayonnaise with German descriptions, dietary flags, allergens, image prompts and reference images.
 - The equipment catalog adds `Cazuela` and `Tortillapfanne` with descriptions, hygiene notes, relations and reference images.
 - Every new recipe includes German instructions, timing, equipment, dietary flags, step tests where applicable and an incrementally generated preview image.
@@ -189,7 +189,7 @@ Out of scope: own food photographs, external recipe feeds, user-generated recipe
 
 ### Search categories for kitchen machine, air fryer and cold kitchen
 
-- The catalog defines cross-cutting search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` populated through additional recipe tags.
+- The catalog defines cross-cutting search categories `Küchenmaschine`, `Heißluft` and `Kalte Küche` populated through additional recipe tags.
 - `Küchenmaschine` contains the six recipes with mandatory kitchen machine with cooking function plus the soup, curry and risotto recipes with a full kitchen-machine flow variant.
 - `Heißluft` contains the air-fryer recipes including Süßkartoffelpommes, Reisblatt-Frühlingsrollen, Tandoori Chicken, Tandoori Paneer, Kartoffelpuffer, Flammkuchen, Pommes frites, Pakora, Samosa, Kolokithokeftedes, Tomatokeftedes, Scones, Ofengemüse mit Feta and Chinesische Frühlingsrollen.
 - `Kalte Küche` contains cold salads, dips, cold tapas, Brotzeit dishes and cold desserts that need no hot equipment or cooking steps, including Bauernsalat, Hummus, Aioli, Tiramisu and Gurkensalat.

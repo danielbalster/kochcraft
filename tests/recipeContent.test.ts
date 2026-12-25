@@ -67,8 +67,8 @@ test('search categories for kitchen machine, air fryer and cold kitchen are popu
   const kitchenMachine = recipeCategories.find((category) => category.id === 'kuechenmaschine');
   const airFryer = recipeCategories.find((category) => category.id === 'heissluft');
   const coldKitchen = recipeCategories.find((category) => category.id === 'kalte-kueche');
-  assert.equal(kitchenMachine?.label, 'Küchenmaschine (mit Kochfunktion)');
-  assert.equal(airFryer?.label, 'Heißluft (Heißluftfritteuse)');
+  assert.equal(kitchenMachine?.label, 'Küchenmaschine');
+  assert.equal(airFryer?.label, 'Heißluft');
   assert.equal(coldKitchen?.label, 'Kalte Küche');
 
   const inKitchenMachine = recipes.filter((recipe) => recipeMatchesCategory(recipe, 'kuechenmaschine'));
@@ -219,7 +219,7 @@ test('Gulasch compiler covers European meat, fruit and liquid variations with pr
 test('Spanish tapas category provides at least 30 tapas and a Tapas Food Compiler', () => {
   const { recipes } = loadRecipes();
   const category = recipeCategories.find((entry) => entry.id === 'tapas');
-  assert.ok(category, 'Spanische Tapas category should exist');
+  assert.ok(category, 'Spanisch category should exist');
   const tapas = recipes.filter((recipe) => recipeCategory(recipe).id === 'tapas');
   const compiler = tapas.find((recipe) => recipe.id === 'tapas');
   assert.ok(compiler?.compiler, 'Tapas compiler should exist');

@@ -46,7 +46,7 @@ function recipe(id: string, title = id, overrides: Partial<Recipe> = {}): Recipe
     images: [],
     servings: 2,
     seasons: ['all'],
-    tags: ['Deutsche Klassiker'],
+    tags: ['Deutsch'],
     totalMinutes: 20,
     leadTimeMinutes: 0,
     bufferMinutes: 5,

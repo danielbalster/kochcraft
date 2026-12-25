@@ -76,7 +76,7 @@ Consequences: The home page does not dump every recipe in the same order on ever
 
 Status: Accepted
 
-Decision: Add the search categories `Küchenmaschine (mit Kochfunktion)`, `Heißluft (Heißluftfritteuse)` and `Kalte Küche` as additional tags on suitable recipes instead of changing their primary category. Category filtering uses tag membership through `recipeMatchesCategory()`, while `recipeCategory()` keeps returning the cuisine category as the primary category for relation scoring, labels and fallback.
+Decision: Add the search categories `Küchenmaschine`, `Heißluft` and `Kalte Küche` as additional tags on suitable recipes instead of changing their primary category. Category filtering uses tag membership through `recipeMatchesCategory()`, while `recipeCategory()` determines the primary category from the first recipe tag for relation scoring, labels and fallback.
 
 Consequences: Recipes stay in their regional cuisine sections and keep the three-quarter vegetarian balance, while users can browse all kitchen-machine, air-fryer and cold-kitchen recipes from dedicated filter chips; counts include recipes in every matching category. Category tags populate through recipe tags without schema changes.
 
